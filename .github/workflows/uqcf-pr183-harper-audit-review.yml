@@ -1,0 +1,149 @@
+name: UQCF PR183 Harper audit independent review
+
+# Independent Gemini review of PR #183 (Harper / Hofstadter coherence audit).
+# No push-to-main trigger. workflow_dispatch, or pull_request for this workflow PR only.
+
+on:
+  workflow_dispatch:
+    inputs:
+      packet_sha:
+        description: Pinned PR #183 head SHA to review
+        required: false
+        default: b09808acf6aac33e6385c4956253b130420a3059
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/uqcf-pr183-harper-audit-review.yml'
+      - '.github/scripts/uqcf_pr183_integrity.py'
+      - '.github/scripts/uqcf_pr183_review.py'
+      - '.github/scripts/uqcf_pr183_publication.py'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: uqcf-pr183-harper-audit-review
+  cancel-in-progress: false
+
+env:
+  PACKET_SHA: ${{ inputs.packet_sha || 'b09808acf6aac33e6385c4956253b130420a3059' }}
+  UQCF_WORKFLOW_SHA: ${{ github.workflow_sha }}
+
+jobs:
+  integrity:
+    name: integrity
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout review scripts
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            .github/workflows
+      - name: Checkout pinned PR #183 packet
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.PACKET_SHA }}
+          path: packet
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/research/physical-bridge/harper-coherence-audit
+            ResearchHistory/UQCF-GEM/demos/v15.23-sufficient-channel-family
+      - name: Install replay dependencies
+        run: python3 -m pip install --user 'numpy==2.3.5' 'scipy==1.17.0'
+      - name: Integrity checks and Harper replay
+        env:
+          PACKET_ROOT: ${{ github.workspace }}/packet
+        run: python3 .github/scripts/uqcf_pr183_integrity.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pr183-integrity-${{ github.run_attempt }}
+          path: pr183_integrity
+          if-no-files-found: error
+          retention-days: 90
+
+  argument-review:
+    name: argument-review
+    needs: integrity
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Checkout review scripts
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            .github/workflows
+      - name: Checkout pinned PR #183 packet
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.PACKET_SHA }}
+          path: packet
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/research/physical-bridge/harper-coherence-audit
+            ResearchHistory/UQCF-GEM/demos/v15.23-sufficient-channel-family
+      - uses: actions/download-artifact@v4
+        with:
+          name: pr183-integrity-${{ github.run_attempt }}
+          path: pr183_integrity
+      - name: Fresh independent Gemini review of jobs (a) and (b)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PACKET_ROOT: ${{ github.workspace }}/packet
+        run: python3 .github/scripts/uqcf_pr183_review.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pr183-review-${{ github.run_attempt }}
+          path: pr183_review
+          if-no-files-found: error
+          retention-days: 90
+
+  publication-audit:
+    name: publication-audit
+    needs: [integrity, argument-review]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout review scripts
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            .github/workflows
+      - name: Checkout pinned PR #183 packet
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.PACKET_SHA }}
+          path: packet
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/research/physical-bridge/harper-coherence-audit
+            ResearchHistory/UQCF-GEM/demos/v15.23-sufficient-channel-family
+      - uses: actions/download-artifact@v4
+        with:
+          name: pr183-integrity-${{ github.run_attempt }}
+          path: pr183_integrity
+      - uses: actions/download-artifact@v4
+        with:
+          name: pr183-review-${{ github.run_attempt }}
+          path: pr183_review
+      - name: Immutable GitHub readback and publication audit
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+          PACKET_ROOT: ${{ github.workspace }}/packet
+        run: python3 .github/scripts/uqcf_pr183_publication.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pr183-publication-${{ github.run_attempt }}
+          path: pr183_publication
+          if-no-files-found: error
+          retention-days: 90
