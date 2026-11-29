@@ -1,0 +1,92 @@
+{
+  "P1_erase_trigger": false,
+  "common_normal_form_four_state_checks": 4,
+  "edges": 5,
+  "nonterminal_cycle": [
+    "root",
+    "P1",
+    "root"
+  ],
+  "raw_W_loss_after_delivery_verified": true,
+  "states": [
+    {
+      "W": [
+        0
+      ],
+      "invariant_copy_to": [
+        "P1"
+      ],
+      "invariant_loss_to": [],
+      "raw_common_single_losses": [],
+      "state": "root"
+    },
+    {
+      "W": [
+        0
+      ],
+      "invariant_copy_to": [
+        "branches"
+      ],
+      "invariant_loss_to": [
+        "root"
+      ],
+      "raw_common_single_losses": [
+        [
+          "P1",
+          1
+        ]
+      ],
+      "state": "P1"
+    },
+    {
+      "W": [
+        0
+      ],
+      "invariant_copy_to": [
+        "tips"
+      ],
+      "invariant_loss_to": [
+        "P1"
+      ],
+      "raw_common_single_losses": [
+        [
+          "H",
+          1
+        ],
+        [
+          "P2",
+          1
+        ]
+      ],
+      "state": "branches"
+    },
+    {
+      "W": [
+        0,
+        1
+      ],
+      "invariant_copy_to": [],
+      "invariant_loss_to": [],
+      "raw_common_single_losses": [
+        [
+          "T",
+          0
+        ],
+        [
+          "T",
+          1
+        ],
+        [
+          "W",
+          0
+        ],
+        [
+          "W",
+          1
+        ]
+      ],
+      "state": "tips"
+    }
+  ],
+  "unique_terminal": "tips"
+}

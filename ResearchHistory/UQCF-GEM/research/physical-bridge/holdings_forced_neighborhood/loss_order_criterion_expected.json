@@ -1,0 +1,80 @@
+{
+  "P1": [
+    {
+      "complete_loss_endpoints": 1,
+      "initial_options": 1,
+      "trigger": false
+    },
+    {
+      "complete_loss_endpoints": 1,
+      "initial_options": 1,
+      "trigger": false
+    }
+  ],
+  "panels": [
+    {
+      "nonunique_without_immediate_profile_change": 10,
+      "palette": 3,
+      "parents": [
+        -1,
+        0,
+        0
+      ],
+      "tables": 49,
+      "unique_full_endpoint": 15
+    },
+    {
+      "nonunique_without_immediate_profile_change": 109,
+      "palette": 3,
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "tables": 343,
+      "unique_full_endpoint": 54
+    },
+    {
+      "nonunique_without_immediate_profile_change": 1,
+      "palette": 2,
+      "parents": [
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tables": 81,
+      "unique_full_endpoint": 52
+    },
+    {
+      "nonunique_without_immediate_profile_change": 166,
+      "palette": 3,
+      "parents": [
+        -1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "tables": 553,
+      "unique_full_endpoint": 75
+    },
+    {
+      "nonunique_without_immediate_profile_change": 15,
+      "palette": 2,
+      "parents": [
+        -1,
+        0,
+        1,
+        1,
+        0,
+        4,
+        4
+      ],
+      "tables": 121,
+      "unique_full_endpoint": 30
+    }
+  ]
+}

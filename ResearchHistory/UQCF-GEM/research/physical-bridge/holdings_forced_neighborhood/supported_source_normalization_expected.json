@@ -1,0 +1,165 @@
+{
+  "independently_enumerated_scales": 16,
+  "matched_native_runs": [
+    {
+      "common_source": {
+        "active_labels": 5,
+        "atomic_losses_at_endpoint": 0,
+        "atomic_losses_before": 0,
+        "inner_width": 4,
+        "max_deviation": 1,
+        "normalization_idempotent_at_endpoint": true,
+        "overlap": 1,
+        "primitive_edits": 48
+      },
+      "different_prepared_rows": [
+        "R",
+        "R.0"
+      ],
+      "initial_remote_overlap": 1,
+      "m": 1,
+      "no_common_source": {
+        "active_labels": 6,
+        "atomic_losses_at_endpoint": 0,
+        "atomic_losses_before": 0,
+        "inner_width": 6,
+        "max_deviation": 1,
+        "normalization_idempotent_at_endpoint": true,
+        "overlap": 0,
+        "primitive_edits": 36
+      },
+      "sites": 25,
+      "tip": "R.0"
+    },
+    {
+      "common_source": {
+        "active_labels": 10,
+        "atomic_losses_at_endpoint": 0,
+        "atomic_losses_before": 0,
+        "inner_width": 8,
+        "max_deviation": 1,
+        "normalization_idempotent_at_endpoint": true,
+        "overlap": 2,
+        "primitive_edits": 240
+      },
+      "different_prepared_rows": [
+        "R",
+        "R.0",
+        "R.0.0"
+      ],
+      "initial_remote_overlap": 2,
+      "m": 2,
+      "no_common_source": {
+        "active_labels": 12,
+        "atomic_losses_at_endpoint": 0,
+        "atomic_losses_before": 0,
+        "inner_width": 12,
+        "max_deviation": 1,
+        "normalization_idempotent_at_endpoint": true,
+        "overlap": 0,
+        "primitive_edits": 204
+      },
+      "sites": 53,
+      "tip": "R.0.0"
+    },
+    {
+      "common_source": {
+        "active_labels": 15,
+        "atomic_losses_at_endpoint": 0,
+        "atomic_losses_before": 0,
+        "inner_width": 12,
+        "max_deviation": 1,
+        "normalization_idempotent_at_endpoint": true,
+        "overlap": 3,
+        "primitive_edits": 516
+      },
+      "different_prepared_rows": [
+        "R",
+        "R.0",
+        "R.0.0",
+        "R.0.0.0"
+      ],
+      "initial_remote_overlap": 3,
+      "m": 3,
+      "no_common_source": {
+        "active_labels": 18,
+        "atomic_losses_at_endpoint": 0,
+        "atomic_losses_before": 0,
+        "inner_width": 18,
+        "max_deviation": 1,
+        "normalization_idempotent_at_endpoint": true,
+        "overlap": 0,
+        "primitive_edits": 434
+      },
+      "sites": 87,
+      "tip": "R.0.0.0"
+    },
+    {
+      "common_source": {
+        "active_labels": 20,
+        "atomic_losses_at_endpoint": 0,
+        "atomic_losses_before": 0,
+        "inner_width": 16,
+        "max_deviation": 1,
+        "normalization_idempotent_at_endpoint": true,
+        "overlap": 4,
+        "primitive_edits": 754
+      },
+      "different_prepared_rows": [
+        "R",
+        "R.0",
+        "R.0.0",
+        "R.0.0.0"
+      ],
+      "initial_remote_overlap": 4,
+      "m": 4,
+      "no_common_source": {
+        "active_labels": 24,
+        "atomic_losses_at_endpoint": 0,
+        "atomic_losses_before": 0,
+        "inner_width": 24,
+        "max_deviation": 1,
+        "normalization_idempotent_at_endpoint": true,
+        "overlap": 0,
+        "primitive_edits": 656
+      },
+      "sites": 109,
+      "tip": "R.0.0.0"
+    }
+  ],
+  "preemption_controls": [
+    {
+      "changes_from_frames_at_original_exact_profile": 0,
+      "changes_to_remeasured_overlap": 8,
+      "frame_and_legal_atomic_losses": 101,
+      "witness": {
+        "after_primitive": 25,
+        "optional_loss": [
+          "A.0",
+          0
+        ],
+        "restart_after_loss": 1,
+        "restart_without_loss": 0,
+        "trigger": true,
+        "uninterrupted_overlap": 1
+      }
+    },
+    {
+      "changes_from_frames_at_original_exact_profile": 0,
+      "changes_to_remeasured_overlap": 2,
+      "frame_and_legal_atomic_losses": 40,
+      "witness": {
+        "after_primitive": 17,
+        "optional_loss": [
+          "A",
+          2
+        ],
+        "restart_after_loss": 0,
+        "restart_without_loss": 3,
+        "trigger": true,
+        "uninterrupted_overlap": 0
+      }
+    }
+  ],
+  "small_matched_order_controls": 12
+}
