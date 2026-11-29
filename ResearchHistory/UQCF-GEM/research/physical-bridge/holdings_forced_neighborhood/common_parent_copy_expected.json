@@ -1,0 +1,92 @@
+{
+  "cycle": {
+    "accessible_held_sets": 1,
+    "all_footprint_subsets_checked": 64,
+    "can_complete_with_any_one_fixed": true,
+    "compatible_trees": 30,
+    "sites": 7,
+    "universally_writeable_nonroot_sites": 0
+  },
+  "family": [
+    {
+      "copy_rounds": [
+        [
+          "P1"
+        ],
+        [
+          "H",
+          "P2"
+        ],
+        [
+          "T",
+          "W"
+        ]
+      ],
+      "single_write_orders": 4,
+      "sites": 17,
+      "tip_parent_alternatives": [
+        "H",
+        "P2"
+      ],
+      "trees": 2
+    },
+    {
+      "copy_rounds": [
+        [
+          "P1"
+        ],
+        [
+          "H",
+          "P2"
+        ],
+        [
+          "P3"
+        ],
+        [
+          "T",
+          "W"
+        ]
+      ],
+      "single_write_orders": 6,
+      "sites": 21,
+      "tip_parent_alternatives": [
+        "H",
+        "P3"
+      ],
+      "trees": 2
+    },
+    {
+      "copy_rounds": [
+        [
+          "P1"
+        ],
+        [
+          "H",
+          "P2"
+        ],
+        [
+          "P3"
+        ],
+        [
+          "P4"
+        ],
+        [
+          "T",
+          "W"
+        ]
+      ],
+      "single_write_orders": 8,
+      "sites": 25,
+      "tip_parent_alternatives": [
+        "H",
+        "P4"
+      ],
+      "trees": 2
+    }
+  ],
+  "small_equivalence_check": {
+    "footprint_subsets": 590,
+    "profiles": 68,
+    "reachable_held_sets": 437
+  }
+}

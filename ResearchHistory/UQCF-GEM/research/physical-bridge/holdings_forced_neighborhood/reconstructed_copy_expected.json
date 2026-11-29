@@ -1,0 +1,468 @@
+{
+  "private_label_counterexample": {
+    "first_failure_after_writes": 3,
+    "orders_passing_all_new_trees": 648,
+    "orders_rejected": 72,
+    "stock_start_tree_orders": 720,
+    "witness": {
+      "alternate_parent_of_P2": "H",
+      "cover_at_H": [
+        4,
+        3
+      ],
+      "prior_additions": [
+        [
+          "H",
+          8
+        ],
+        [
+          "H",
+          9
+        ],
+        [
+          "H",
+          10
+        ]
+      ],
+      "refused": [
+        "P2",
+        5
+      ]
+    }
+  },
+  "reversible_alternative": {
+    "W_has_1_anywhere_in_loop": false,
+    "both_actions_have_legal_joint_order": false,
+    "competing_copy": [
+      [
+        "H",
+        1
+      ],
+      [
+        "P2",
+        1
+      ]
+    ],
+    "loop": [
+      [
+        [
+          "P1",
+          1,
+          "add"
+        ]
+      ],
+      [
+        [
+          "P1",
+          1,
+          "withdraw"
+        ]
+      ]
+    ],
+    "stock_losses_when_P1_alone_below_root_has_1": 1,
+    "stock_losses_when_P1_lacks_1": 0
+  },
+  "source_cut_experiment": {
+    "exhaust_loss_0": {
+      "edges": 0,
+      "final_W_rows": [
+        [
+          0
+        ]
+      ],
+      "maximal_histories_by_W_bit": {
+        "0": 1
+      },
+      "possible_trees_at_start": 1,
+      "states": 1,
+      "target_profile": {
+        "H": 4,
+        "P1": 4,
+        "P2": 4,
+        "R": 4
+      },
+      "terminal_tables": 1,
+      "terminal_tables_by_W_bit": {
+        "0": 1
+      }
+    },
+    "exhaust_loss_1": {
+      "edges": 3,
+      "final_W_rows": [
+        [
+          0,
+          1
+        ]
+      ],
+      "maximal_histories_by_W_bit": {
+        "1": 1
+      },
+      "possible_trees_at_start": 2,
+      "states": 4,
+      "target_profile": {
+        "H": 4,
+        "P1": 3,
+        "P2": 4,
+        "R": 4
+      },
+      "terminal_tables": 1,
+      "terminal_tables_by_W_bit": {
+        "1": 1
+      }
+    },
+    "first_loss_0": {
+      "edges": 7,
+      "final_W_rows": [
+        [
+          0
+        ]
+      ],
+      "maximal_histories_by_W_bit": {
+        "0": 4
+      },
+      "possible_trees_at_start": 1,
+      "states": 6,
+      "target_profile": {
+        "H": 4,
+        "P1": 3,
+        "P2": 4,
+        "R": 4
+      },
+      "terminal_tables": 2,
+      "terminal_tables_by_W_bit": {
+        "0": 2
+      }
+    },
+    "first_loss_1": {
+      "edges": 57,
+      "final_W_rows": [
+        [
+          0,
+          1
+        ]
+      ],
+      "maximal_histories_by_W_bit": {
+        "1": 42
+      },
+      "possible_trees_at_start": 2,
+      "states": 30,
+      "target_profile": {
+        "H": 4,
+        "P1": 3,
+        "P2": 4,
+        "R": 4
+      },
+      "terminal_tables": 6,
+      "terminal_tables_by_W_bit": {
+        "1": 6
+      }
+    },
+    "no_cut": {
+      "edges": 165,
+      "final_W_rows": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          0,
+          1,
+          8,
+          9,
+          10
+        ]
+      ],
+      "maximal_histories_by_W_bit": {
+        "0": 7,
+        "1": 154
+      },
+      "possible_trees_at_start": 1,
+      "states": 82,
+      "target_profile": {
+        "H": 4,
+        "P1": 3,
+        "P2": 4,
+        "R": 4
+      },
+      "terminal_tables": 15,
+      "terminal_tables_by_W_bit": {
+        "0": 1,
+        "1": 14
+      }
+    }
+  },
+  "source_examples": {
+    "after_loss_0": {
+      "both_writes_legal_across_all_trees": true,
+      "first_write_orbit": [
+        [
+          "H",
+          1
+        ],
+        [
+          "H",
+          8
+        ],
+        [
+          "H",
+          9
+        ],
+        [
+          "H",
+          10
+        ]
+      ],
+      "two_individual_writes": [
+        [
+          "H",
+          1
+        ],
+        [
+          "W",
+          1
+        ]
+      ]
+    },
+    "after_loss_1": {
+      "both_writes_legal_across_all_trees": true,
+      "first_write_orbit": [
+        [
+          "H",
+          1
+        ]
+      ],
+      "two_individual_writes": [
+        [
+          "H",
+          1
+        ],
+        [
+          "W",
+          1
+        ]
+      ]
+    },
+    "invariant_two_batch_witness_after_loss_1": [
+      [
+        [
+          "H",
+          1
+        ]
+      ],
+      [
+        [
+          "T",
+          1
+        ],
+        [
+          "W",
+          1
+        ]
+      ]
+    ]
+  },
+  "tree_refresh": {
+    "L0_0": {
+      "reconstruct_between_batches": {
+        "edges": 1,
+        "ends": [
+          {
+            "receiver_rows": {
+              "T": [
+                0
+              ],
+              "W": [
+                0
+              ]
+            },
+            "trees": 40
+          }
+        ],
+        "histories": 1,
+        "states": 2,
+        "tree_counts": [
+          2,
+          40
+        ]
+      },
+      "reconstruct_between_primitives": {
+        "edges": 0,
+        "ends": [
+          {
+            "receiver_rows": {
+              "T": [
+                0
+              ],
+              "W": [
+                0
+              ]
+            },
+            "trees": 2
+          }
+        ],
+        "histories": 1,
+        "states": 1,
+        "tree_counts": [
+          2
+        ]
+      }
+    },
+    "L0_1": {
+      "reconstruct_between_batches": {
+        "edges": 1,
+        "ends": [
+          {
+            "receiver_rows": {
+              "T": [
+                0
+              ],
+              "W": [
+                0
+              ]
+            },
+            "trees": 40
+          }
+        ],
+        "histories": 1,
+        "states": 2,
+        "tree_counts": [
+          2,
+          40
+        ]
+      },
+      "reconstruct_between_primitives": {
+        "edges": 0,
+        "ends": [
+          {
+            "receiver_rows": {
+              "T": [
+                0
+              ],
+              "W": [
+                0
+              ]
+            },
+            "trees": 2
+          }
+        ],
+        "histories": 1,
+        "states": 1,
+        "tree_counts": [
+          2
+        ]
+      }
+    },
+    "L0_2": {
+      "reconstruct_between_batches": {
+        "edges": 1,
+        "ends": [
+          {
+            "receiver_rows": {
+              "T": [
+                0
+              ],
+              "W": [
+                0
+              ]
+            },
+            "trees": 40
+          }
+        ],
+        "histories": 1,
+        "states": 2,
+        "tree_counts": [
+          2,
+          40
+        ]
+      },
+      "reconstruct_between_primitives": {
+        "edges": 0,
+        "ends": [
+          {
+            "receiver_rows": {
+              "T": [
+                0
+              ],
+              "W": [
+                0
+              ]
+            },
+            "trees": 2
+          }
+        ],
+        "histories": 1,
+        "states": 1,
+        "tree_counts": [
+          2
+        ]
+      }
+    },
+    "original": {
+      "reconstruct_between_batches": {
+        "edges": 13,
+        "ends": [
+          {
+            "receiver_rows": {
+              "T": [
+                0,
+                1
+              ],
+              "W": [
+                0,
+                1
+              ]
+            },
+            "trees": 40
+          }
+        ],
+        "histories": 7,
+        "states": 8,
+        "tree_counts": [
+          2,
+          40
+        ]
+      },
+      "reconstruct_between_primitives": {
+        "edges": 3,
+        "ends": [
+          {
+            "receiver_rows": {
+              "T": [
+                0,
+                1
+              ],
+              "W": [
+                0,
+                1
+              ]
+            },
+            "trees": 2
+          }
+        ],
+        "histories": 1,
+        "states": 4,
+        "tree_counts": [
+          2
+        ]
+      }
+    }
+  }
+}
