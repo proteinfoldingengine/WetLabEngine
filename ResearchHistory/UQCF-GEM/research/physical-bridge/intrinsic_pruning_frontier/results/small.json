@@ -1,0 +1,107 @@
+{
+  "by_size": [
+    {
+      "endpoint_pairs": 1,
+      "labels": 1,
+      "paths": 1,
+      "sites": 1,
+      "states": 1,
+      "trees": 1
+    },
+    {
+      "endpoint_pairs": 1,
+      "labels": 2,
+      "paths": 1,
+      "sites": 1,
+      "states": 1,
+      "trees": 1
+    },
+    {
+      "endpoint_pairs": 1,
+      "labels": 3,
+      "paths": 1,
+      "sites": 1,
+      "states": 1,
+      "trees": 1
+    },
+    {
+      "endpoint_pairs": 1,
+      "labels": 1,
+      "paths": 1,
+      "sites": 2,
+      "states": 1,
+      "trees": 1
+    },
+    {
+      "endpoint_pairs": 4,
+      "labels": 2,
+      "paths": 4,
+      "sites": 2,
+      "states": 3,
+      "trees": 1
+    },
+    {
+      "endpoint_pairs": 12,
+      "labels": 3,
+      "paths": 15,
+      "sites": 2,
+      "states": 7,
+      "trees": 1
+    },
+    {
+      "endpoint_pairs": 2,
+      "labels": 1,
+      "paths": 2,
+      "sites": 3,
+      "states": 2,
+      "trees": 2
+    },
+    {
+      "endpoint_pairs": 22,
+      "labels": 2,
+      "paths": 26,
+      "sites": 3,
+      "states": 14,
+      "trees": 2
+    },
+    {
+      "endpoint_pairs": 171,
+      "labels": 3,
+      "paths": 642,
+      "sites": 3,
+      "states": 68,
+      "trees": 2
+    },
+    {
+      "endpoint_pairs": 6,
+      "labels": 1,
+      "paths": 6,
+      "sites": 4,
+      "states": 6,
+      "trees": 6
+    },
+    {
+      "endpoint_pairs": 162,
+      "labels": 2,
+      "paths": 266,
+      "sites": 4,
+      "states": 90,
+      "trees": 6
+    },
+    {
+      "endpoint_pairs": 2943,
+      "labels": 3,
+      "paths": 68514,
+      "sites": 4,
+      "states": 858,
+      "trees": 6
+    }
+  ],
+  "sha256": "bb5ea8dec53a66bee06d5cdaf76eb8724b2f586959b7a818cb84ed4d43118063",
+  "totals": {
+    "endpoint_pairs": 3326,
+    "paths": 69479,
+    "states": 1052,
+    "trees": 30
+  }
+}
