@@ -1,0 +1,125 @@
+[
+  {
+    "exact_states": 12,
+    "exact_transitions": 23,
+    "final_label_1_sites": [
+      "H",
+      "P1",
+      "P2",
+      "R",
+      "T",
+      "W"
+    ],
+    "initial_nonempty_choices": 3,
+    "maximal_batch_histories": 25,
+    "native_primitive_edges_checked": 4215,
+    "one_extra_membership": null,
+    "receiver_endpoints": {
+      "T": [
+        0,
+        1,
+        5,
+        11,
+        12
+      ],
+      "W": [
+        0,
+        1,
+        8,
+        9,
+        10
+      ]
+    },
+    "unique_terminal": true
+  },
+  {
+    "exact_states": 3,
+    "exact_transitions": 2,
+    "final_label_1_sites": [
+      "L0_0",
+      "R"
+    ],
+    "initial_nonempty_choices": 1,
+    "maximal_batch_histories": 1,
+    "native_primitive_edges_checked": 384,
+    "one_extra_membership": [
+      "L0_0",
+      1
+    ],
+    "receiver_endpoints": {
+      "T": [
+        0,
+        5,
+        11,
+        12
+      ],
+      "W": [
+        0,
+        8,
+        9,
+        10
+      ]
+    },
+    "unique_terminal": true
+  },
+  {
+    "exact_states": 3,
+    "exact_transitions": 2,
+    "final_label_1_sites": [
+      "L0_1",
+      "R"
+    ],
+    "initial_nonempty_choices": 1,
+    "maximal_batch_histories": 1,
+    "native_primitive_edges_checked": 384,
+    "one_extra_membership": [
+      "L0_1",
+      1
+    ],
+    "receiver_endpoints": {
+      "T": [
+        0,
+        5,
+        11,
+        12
+      ],
+      "W": [
+        0,
+        8,
+        9,
+        10
+      ]
+    },
+    "unique_terminal": true
+  },
+  {
+    "exact_states": 3,
+    "exact_transitions": 2,
+    "final_label_1_sites": [
+      "L0_2",
+      "R"
+    ],
+    "initial_nonempty_choices": 1,
+    "maximal_batch_histories": 1,
+    "native_primitive_edges_checked": 384,
+    "one_extra_membership": [
+      "L0_2",
+      1
+    ],
+    "receiver_endpoints": {
+      "T": [
+        0,
+        5,
+        11,
+        12
+      ],
+      "W": [
+        0,
+        8,
+        9,
+        10
+      ]
+    },
+    "unique_terminal": true
+  }
+]
