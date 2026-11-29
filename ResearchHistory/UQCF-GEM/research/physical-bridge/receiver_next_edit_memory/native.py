@@ -89,8 +89,15 @@ def solve(folder):
                           **classify([bit])))
     original = [word[0] for word in words]
     squares = [dict(prefix=order,**classify(order)) for order in (original,list(reversed(original)))]
+    unrestricted = []
+    for code in range(len(names) * 7):
+        if legal(start ^ (1 << code)):
+            site, slot = divmod(code,7)
+            unrestricted.append(dict(code=code,site=names[site],label=palette[slot],
+                                     gain=not bool(start & (1 << code))))
     return dict(fork_hex=hex(start)[2:],reunion_hex=hex(end)[2:],target=target,
-                hamming=length,first=first,original_first_pair=squares)
+                hamming=length,first=first,original_first_pair=squares,
+                admissible_first_edits_without_endpoint=unrestricted)
 
 
 if __name__ == "__main__":

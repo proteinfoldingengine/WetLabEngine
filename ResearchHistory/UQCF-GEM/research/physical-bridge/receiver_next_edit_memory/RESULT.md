@@ -15,7 +15,23 @@ For each candidate we changed its bit and checked that all sites remain nonempty
 | U.0, U.1, U.2, or U.3 | Gain label 6 at the chosen tip | 29 edits for each choice |
 | V or R | Gain label 6 at the chosen root | 29 edits for each choice |
 
+The local membership tables explain the count. At the fork U holds both 0 and 6. Its four tips hold only 0. V and R and their eight tips also hold only 0. At the reunion all 15 of these sites hold only 6. Thus 15 differences remove label 0 and 14 add label 6. Removing 0 immediately would empty a tip, empty a branch root, or remove a label still held by U's children. Eight candidate gains are at tips whose parent V or R has yet to acquire 6. The six other gains pass both the membership and cover tests. Membership alone therefore gives the same first-edit upper bound for these particular boundary states.
+
 The original fork chose between U.0 and V. Both edits can legally occur in immediate succession in either order, followed by a verified completion. This gives a four-edge square in the native state graph. The recorded shortest-route graph lacks this square. Its two actual 40-edit paths have no common state at matching depths 1 through 28, meet at depth 29, and share the last 11 edits. The two 29-edit prefixes are permutations of the same 29 distinct signed changes. The computation publishes a provenance reference for all 58 recorded edges before reunion. The shorter two-step comparison and the full paths use the same fixed presentation and target. [Archived fork and paths](results/marked.json)
+
+### Removing the endpoint
+
+A [follow-up control](https://github.com/proteinfoldingengine/WetLabEngine/pull/189#issuecomment-7264633164) was recorded after this inspection and before evaluating unrestricted edits. We kept exactly the same initial holdings and retained cover target, removed the destination and minimum-length requirement, and tested every one of the 168 possible one-bit changes. **28 first edits across 13 sites are admissible. All seven labels occur.** This shows precisely where the six-recipient result depends on the boundary condition. The control tests immediate admissibility without a required completion.
+
+| Physical label | Admitted gains | Admitted losses |
+|---|---:|---:|
+| 0 | 2 | 0 |
+| 1 | 4 | 0 |
+| 2 | 4 | 0 |
+| 3 | 3 | 0 |
+| 4 | 3 | 0 |
+| 5 | 2 | 0 |
+| 6 | 9 | 1 |
 
 ## How much history identifies the original next move?
 

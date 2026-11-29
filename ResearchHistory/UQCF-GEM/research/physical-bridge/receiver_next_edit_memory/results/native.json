@@ -1,4 +1,174 @@
 {
+  "admissible_first_edits_without_endpoint": [
+    {
+      "code": 8,
+      "gain": true,
+      "label": 6,
+      "site": "A"
+    },
+    {
+      "code": 9,
+      "gain": true,
+      "label": 0,
+      "site": "A"
+    },
+    {
+      "code": 10,
+      "gain": true,
+      "label": 1,
+      "site": "A"
+    },
+    {
+      "code": 11,
+      "gain": true,
+      "label": 2,
+      "site": "A"
+    },
+    {
+      "code": 12,
+      "gain": true,
+      "label": 3,
+      "site": "A"
+    },
+    {
+      "code": 13,
+      "gain": true,
+      "label": 4,
+      "site": "A"
+    },
+    {
+      "code": 28,
+      "gain": true,
+      "label": 5,
+      "site": "H"
+    },
+    {
+      "code": 31,
+      "gain": true,
+      "label": 1,
+      "site": "H"
+    },
+    {
+      "code": 32,
+      "gain": true,
+      "label": 2,
+      "site": "H"
+    },
+    {
+      "code": 33,
+      "gain": true,
+      "label": 3,
+      "site": "H"
+    },
+    {
+      "code": 34,
+      "gain": true,
+      "label": 4,
+      "site": "H"
+    },
+    {
+      "code": 36,
+      "gain": false,
+      "label": 6,
+      "site": "U"
+    },
+    {
+      "code": 43,
+      "gain": true,
+      "label": 6,
+      "site": "U.0"
+    },
+    {
+      "code": 50,
+      "gain": true,
+      "label": 6,
+      "site": "U.1"
+    },
+    {
+      "code": 57,
+      "gain": true,
+      "label": 6,
+      "site": "U.2"
+    },
+    {
+      "code": 64,
+      "gain": true,
+      "label": 6,
+      "site": "U.3"
+    },
+    {
+      "code": 71,
+      "gain": true,
+      "label": 6,
+      "site": "V"
+    },
+    {
+      "code": 106,
+      "gain": true,
+      "label": 6,
+      "site": "R"
+    },
+    {
+      "code": 140,
+      "gain": true,
+      "label": 5,
+      "site": "B"
+    },
+    {
+      "code": 142,
+      "gain": true,
+      "label": 0,
+      "site": "B"
+    },
+    {
+      "code": 145,
+      "gain": true,
+      "label": 3,
+      "site": "B"
+    },
+    {
+      "code": 146,
+      "gain": true,
+      "label": 4,
+      "site": "B"
+    },
+    {
+      "code": 150,
+      "gain": true,
+      "label": 1,
+      "site": "B.0"
+    },
+    {
+      "code": 151,
+      "gain": true,
+      "label": 2,
+      "site": "B.0"
+    },
+    {
+      "code": 155,
+      "gain": true,
+      "label": 6,
+      "site": "B.1"
+    },
+    {
+      "code": 158,
+      "gain": true,
+      "label": 2,
+      "site": "B.1"
+    },
+    {
+      "code": 162,
+      "gain": true,
+      "label": 6,
+      "site": "B.2"
+    },
+    {
+      "code": 164,
+      "gain": true,
+      "label": 1,
+      "site": "B.2"
+    }
+  ],
   "first": [
     {
       "code": 37,

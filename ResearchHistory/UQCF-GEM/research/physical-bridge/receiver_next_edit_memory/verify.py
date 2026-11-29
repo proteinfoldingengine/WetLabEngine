@@ -265,6 +265,14 @@ def verify_native(folder, data, marked):
         completion(row,order)
     assert valid(start ^ (1<<first[0]) ^ (1<<first[1]))
     must_reject(lambda:completion(squares[0],list(reversed(first))))
+    expected = []
+    for v, name in enumerate(checker.names):
+        for j, label in enumerate(checker.palette):
+            code = 7*v+j
+            after = start ^ (1<<code)
+            if valid(after):
+                expected.append(dict(code=code,site=name,label=label,gain=after>start))
+    assert result["admissible_first_edits_without_endpoint"] == expected
 
 
 def verify(key,folder):
