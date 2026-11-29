@@ -1,0 +1,65 @@
+name: Reproduce interrupted receiver normalization
+on:
+  push:
+    branches: [research/uqcf-interrupted-receiver-normalization]
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      STUDY: ResearchHistory/UQCF-GEM/research/physical-bridge/interrupted_receiver_normalization
+      PARENT: ResearchHistory/UQCF-GEM/research/physical-bridge/one_loss_remote_receiver_geometry
+      FCV: ResearchHistory/UQCF-GEM/foundational-closure-verification
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Record exact inputs
+        shell: bash
+        run: |
+          mkdir -p evidence
+          git rev-parse HEAD | tee evidence/scientific-head.txt
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rev-parse HEAD:.github/workflows/uqcf-receiver-interruption.yml > evidence/workflow-blob.txt
+          python -VV > evidence/python.txt
+          git archive --format=zip HEAD "$STUDY" "$PARENT" "$FCV" ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent .github/workflows/uqcf-receiver-interruption.yml > evidence/source.zip
+      - name: Replay all indexed frames and compare the seven evidence files
+        shell: bash
+        run: |
+          set -o pipefail
+          dest="$GITHUB_WORKSPACE/evidence"
+          cd "$STUDY"
+          sha256sum -c SHA256SUMS | tee "$dest/published-manifest.log"
+          python -B run.py "$dest/replayed" | tee "$dest/producer.log"
+          python -B audit.py "$dest/replayed" | tee "$dest/audit.log"
+          diff -qr results "$dest/replayed"
+      - name: Check inherited foundational results
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m pip install sympy==1.13.3 mpmath==1.3.0
+          python -m pip freeze > evidence/dependencies.txt
+          (cd "$FCV" && python tests/test_fcv.py) 2>&1 | tee evidence/foundation-tests.log
+          (cd ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction && python -m unittest -v test_pruning_consistency_audit) 2>&1 | tee evidence/pruning.log
+          (cd ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent && python -m unittest -v && python gate.py) 2>&1 | tee evidence/descent.log
+          (cd "$FCV" && python produce_certificates.py && python verify_certificates.py) 2>&1 | tee evidence/foundation-certificates.log
+          cp -r "$FCV/evidence" evidence/foundation
+      - name: Hash run evidence
+        if: always()
+        shell: bash
+        run: |
+          cd evidence
+          find . -type f ! -path ./SHA256SUMS -print0 | LC_ALL=C sort -z | xargs -0 -r sha256sum > SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: receiver-interruption-${{ github.sha }}
+          if-no-files-found: error
+          path: evidence
