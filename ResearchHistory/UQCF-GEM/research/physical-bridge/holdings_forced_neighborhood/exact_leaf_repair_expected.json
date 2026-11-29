@@ -1,0 +1,189 @@
+{
+  "global_replays": [
+    {
+      "depth": 2,
+      "exact_endpoints_after_first_addition_using_losses": 1,
+      "exact_global_endpoints": 2,
+      "possible_first_losses_and_required_followons": [
+        [
+          [
+            "Q5",
+            0
+          ],
+          [
+            "W",
+            5
+          ]
+        ],
+        [
+          [
+            "Q5",
+            5
+          ],
+          [
+            "W",
+            0
+          ]
+        ],
+        [
+          [
+            "W",
+            0
+          ],
+          [
+            "Q5",
+            5
+          ]
+        ],
+        [
+          [
+            "W",
+            5
+          ],
+          [
+            "Q5",
+            0
+          ]
+        ]
+      ],
+      "rejected_by_full_rank_band": [
+        [
+          "H",
+          0
+        ]
+      ],
+      "sites": 17
+    },
+    {
+      "depth": 3,
+      "exact_endpoints_after_first_addition_using_losses": 1,
+      "exact_global_endpoints": 2,
+      "possible_first_losses_and_required_followons": [
+        [
+          [
+            "Q5",
+            0
+          ],
+          [
+            "W",
+            5
+          ]
+        ],
+        [
+          [
+            "Q5",
+            5
+          ],
+          [
+            "W",
+            0
+          ]
+        ],
+        [
+          [
+            "W",
+            0
+          ],
+          [
+            "Q5",
+            5
+          ]
+        ],
+        [
+          [
+            "W",
+            5
+          ],
+          [
+            "Q5",
+            0
+          ]
+        ]
+      ],
+      "rejected_by_full_rank_band": [
+        [
+          "H",
+          0
+        ]
+      ],
+      "sites": 21
+    },
+    {
+      "depth": 4,
+      "exact_endpoints_after_first_addition_using_losses": 1,
+      "exact_global_endpoints": 2,
+      "possible_first_losses_and_required_followons": [
+        [
+          [
+            "Q5",
+            0
+          ],
+          [
+            "W",
+            5
+          ]
+        ],
+        [
+          [
+            "Q5",
+            5
+          ],
+          [
+            "W",
+            0
+          ]
+        ],
+        [
+          [
+            "W",
+            0
+          ],
+          [
+            "Q5",
+            5
+          ]
+        ],
+        [
+          [
+            "W",
+            5
+          ],
+          [
+            "Q5",
+            0
+          ]
+        ]
+      ],
+      "rejected_by_full_rank_band": [
+        [
+          "H",
+          0
+        ]
+      ],
+      "sites": 25
+    }
+  ],
+  "stars": {
+    "2": {
+      "all_tables": 9,
+      "recoverable": 7,
+      "recoverable_in_band": 7,
+      "unique_assignment_in_band": 6,
+      "within_rank_band": 9
+    },
+    "3": {
+      "all_tables": 343,
+      "recoverable": 247,
+      "recoverable_in_band": 129,
+      "unique_assignment_in_band": 96,
+      "within_rank_band": 174
+    },
+    "4": {
+      "all_tables": 50625,
+      "recoverable": 37823,
+      "recoverable_in_band": 2160,
+      "unique_assignment_in_band": 1560,
+      "within_rank_band": 2976
+    }
+  }
+}
