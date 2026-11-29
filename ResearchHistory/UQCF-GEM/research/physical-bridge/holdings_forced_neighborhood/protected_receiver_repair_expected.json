@@ -1,0 +1,308 @@
+{
+  "protected_stars": [
+    {
+      "can_recover_with_frozen_rows": 23,
+      "palette": 2,
+      "siblings": 2,
+      "table_and_frozen_sets": 36,
+      "tables_in_band": 9
+    },
+    {
+      "can_recover_with_frozen_rows": 145,
+      "palette": 3,
+      "siblings": 2,
+      "table_and_frozen_sets": 196,
+      "tables_in_band": 49
+    },
+    {
+      "can_recover_with_frozen_rows": 603,
+      "palette": 3,
+      "siblings": 3,
+      "table_and_frozen_sets": 1392,
+      "tables_in_band": 174
+    },
+    {
+      "can_recover_with_frozen_rows": 7326,
+      "palette": 4,
+      "siblings": 3,
+      "table_and_frozen_sets": 13440,
+      "tables_in_band": 1680
+    },
+    {
+      "can_recover_with_frozen_rows": 17664,
+      "palette": 4,
+      "siblings": 4,
+      "table_and_frozen_sets": 47616,
+      "tables_in_band": 2976
+    }
+  ],
+  "whole_networks": [
+    {
+      "all_admissible_next_edits": 35,
+      "depth": 2,
+      "double_swap_controls": {
+        "borrowed_label": 6,
+        "one_unit_borrowing_edits": 12,
+        "two_unit_edits": 8,
+        "two_unit_rejected_by_old_guard": true
+      },
+      "double_swap_edits": [
+        [
+          "Q11",
+          12,
+          true
+        ],
+        [
+          "Q11",
+          11,
+          false
+        ],
+        [
+          "Q5",
+          11,
+          true
+        ],
+        [
+          "Q5",
+          5,
+          false
+        ],
+        [
+          "W",
+          5,
+          true
+        ],
+        [
+          "W",
+          0,
+          false
+        ],
+        [
+          "Q5",
+          0,
+          true
+        ],
+        [
+          "Q5",
+          11,
+          false
+        ],
+        [
+          "Q12",
+          11,
+          true
+        ],
+        [
+          "Q12",
+          12,
+          false
+        ]
+      ],
+      "exact_in_one_edit": [
+        [
+          "W",
+          5,
+          false
+        ]
+      ],
+      "first_exact_H_assignments_by_edits": {
+        "1": 1,
+        "3": 1,
+        "5": 6,
+        "7": 9,
+        "9": 7
+      },
+      "held_fixed": "W",
+      "shortest_fixed_W_labels_and_readout_change": {
+        "6": 1,
+        "7": 1,
+        "8": -1,
+        "9": -1,
+        "10": -1
+      },
+      "sites": 17,
+      "smallest_fixed_W_repair": 3
+    },
+    {
+      "all_admissible_next_edits": 44,
+      "depth": 3,
+      "double_swap_controls": {
+        "borrowed_label": 6,
+        "one_unit_borrowing_edits": 12,
+        "two_unit_edits": 8,
+        "two_unit_rejected_by_old_guard": true
+      },
+      "double_swap_edits": [
+        [
+          "Q14",
+          15,
+          true
+        ],
+        [
+          "Q14",
+          14,
+          false
+        ],
+        [
+          "Q5",
+          14,
+          true
+        ],
+        [
+          "Q5",
+          5,
+          false
+        ],
+        [
+          "W",
+          5,
+          true
+        ],
+        [
+          "W",
+          0,
+          false
+        ],
+        [
+          "Q5",
+          0,
+          true
+        ],
+        [
+          "Q5",
+          14,
+          false
+        ],
+        [
+          "Q15",
+          14,
+          true
+        ],
+        [
+          "Q15",
+          15,
+          false
+        ]
+      ],
+      "exact_in_one_edit": [
+        [
+          "W",
+          5,
+          false
+        ]
+      ],
+      "first_exact_H_assignments_by_edits": {
+        "1": 1,
+        "3": 1,
+        "5": 6,
+        "7": 9,
+        "9": 7
+      },
+      "held_fixed": "W",
+      "shortest_fixed_W_labels_and_readout_change": {
+        "6": 1,
+        "7": 1,
+        "8": -1,
+        "9": -1,
+        "10": -1,
+        "11": -1,
+        "12": -1,
+        "13": -1
+      },
+      "sites": 21,
+      "smallest_fixed_W_repair": 3
+    },
+    {
+      "all_admissible_next_edits": 53,
+      "depth": 4,
+      "double_swap_controls": {
+        "borrowed_label": 6,
+        "one_unit_borrowing_edits": 12,
+        "two_unit_edits": 8,
+        "two_unit_rejected_by_old_guard": true
+      },
+      "double_swap_edits": [
+        [
+          "Q17",
+          18,
+          true
+        ],
+        [
+          "Q17",
+          17,
+          false
+        ],
+        [
+          "Q5",
+          17,
+          true
+        ],
+        [
+          "Q5",
+          5,
+          false
+        ],
+        [
+          "W",
+          5,
+          true
+        ],
+        [
+          "W",
+          0,
+          false
+        ],
+        [
+          "Q5",
+          0,
+          true
+        ],
+        [
+          "Q5",
+          17,
+          false
+        ],
+        [
+          "Q18",
+          17,
+          true
+        ],
+        [
+          "Q18",
+          18,
+          false
+        ]
+      ],
+      "exact_in_one_edit": [
+        [
+          "W",
+          5,
+          false
+        ]
+      ],
+      "first_exact_H_assignments_by_edits": {
+        "1": 1,
+        "3": 1,
+        "5": 6,
+        "7": 9,
+        "9": 7
+      },
+      "held_fixed": "W",
+      "shortest_fixed_W_labels_and_readout_change": {
+        "6": 1,
+        "7": 1,
+        "8": -1,
+        "9": -1,
+        "10": -1,
+        "11": -1,
+        "12": -1,
+        "13": -1,
+        "14": -1,
+        "15": -1,
+        "16": -1
+      },
+      "sites": 25,
+      "smallest_fixed_W_repair": 3
+    }
+  ]
+}

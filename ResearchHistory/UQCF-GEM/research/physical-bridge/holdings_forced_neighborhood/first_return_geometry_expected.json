@@ -1,0 +1,135 @@
+{
+  "double_swap_single_link_witnesses": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "exhaustive_graphs": [
+    {
+      "distances": [
+        {
+          "cycles": 1,
+          "first_return": 4,
+          "moved": 2,
+          "ordinary": 4,
+          "targets": 1
+        }
+      ],
+      "exact": 2,
+      "one_below": 7,
+      "siblings": 2,
+      "undirected_edges": 12
+    },
+    {
+      "distances": [
+        {
+          "cycles": 1,
+          "first_return": 4,
+          "moved": 2,
+          "ordinary": 4,
+          "targets": 3
+        },
+        {
+          "cycles": 1,
+          "first_return": 6,
+          "moved": 3,
+          "ordinary": 6,
+          "targets": 2
+        }
+      ],
+      "exact": 6,
+      "one_below": 168,
+      "siblings": 3,
+      "undirected_edges": 486
+    },
+    {
+      "distances": [
+        {
+          "cycles": 1,
+          "first_return": 4,
+          "moved": 2,
+          "ordinary": 4,
+          "targets": 6
+        },
+        {
+          "cycles": 1,
+          "first_return": 6,
+          "moved": 3,
+          "ordinary": 6,
+          "targets": 8
+        },
+        {
+          "cycles": 1,
+          "first_return": 8,
+          "moved": 4,
+          "ordinary": 8,
+          "targets": 6
+        },
+        {
+          "cycles": 2,
+          "first_return": 10,
+          "moved": 4,
+          "ordinary": 8,
+          "targets": 3
+        }
+      ],
+      "exact": 24,
+      "one_below": 2952,
+      "siblings": 4,
+      "undirected_edges": 10464
+    }
+  ],
+  "stock_paths_by_sibling_count": {
+    "2": 1,
+    "3": 5,
+    "4": 26,
+    "5": 154,
+    "6": 1044
+  },
+  "three_disjoint_swaps": {
+    "columns": [
+      "max_edits",
+      "max_excursions"
+    ],
+    "rejected": [
+      [
+        14,
+        1
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "visited_state_budget_pairs": 1046
+  }
+}
