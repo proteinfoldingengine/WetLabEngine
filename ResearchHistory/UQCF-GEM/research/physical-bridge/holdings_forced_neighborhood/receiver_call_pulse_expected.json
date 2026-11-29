@@ -1,0 +1,303 @@
+{
+  "common_admitted_requests": {
+    "accessible_pairs": 3,
+    "common": null
+  },
+  "contract_controls": {
+    "accepted_positive_without_joint_pulse": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "accepted_split_with_joint_pulse": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "positive_alternate_peak": 1,
+    "stationary_canonical_normalization_certificate": true,
+    "verified_zero_write_interfaces": [
+      "v16.26 same-target factor",
+      "v16.54 empty M4 sequence"
+    ],
+    "wrong_stationary_positive_endpoint_rejected": true
+  },
+  "declines_ignored_shortest": {
+    "commands": [
+      [
+        "clone",
+        1,
+        0
+      ],
+      [
+        "loss",
+        0,
+        1
+      ],
+      [
+        "loss",
+        1,
+        0
+      ]
+    ],
+    "common": [
+      1,
+      2
+    ]
+  },
+  "explicit_blind_word": [
+    [
+      "clone",
+      1,
+      0
+    ],
+    [
+      "loss",
+      0,
+      1
+    ],
+    [
+      "loss",
+      1,
+      0
+    ]
+  ],
+  "matched_replays": [
+    {
+      "accepted": [
+        true,
+        true,
+        true
+      ],
+      "states": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "accepted": [
+        true,
+        false,
+        false
+      ],
+      "states": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "physical_order": "S then W; masks 1={0}, 2={1}, 3={0,1}",
+  "presentations": [
+    {
+      "palette_order": [
+        0,
+        1
+      ],
+      "positive_W_endings": [
+        1,
+        3
+      ],
+      "site_order": [
+        0,
+        1
+      ],
+      "split_W_endings": [
+        2
+      ]
+    },
+    {
+      "palette_order": [
+        1,
+        0
+      ],
+      "positive_W_endings": [
+        2,
+        3
+      ],
+      "site_order": [
+        0,
+        1
+      ],
+      "split_W_endings": [
+        1,
+        2
+      ]
+    },
+    {
+      "palette_order": [
+        0,
+        1
+      ],
+      "positive_W_endings": [
+        1,
+        3
+      ],
+      "site_order": [
+        1,
+        0
+      ],
+      "split_W_endings": [
+        1,
+        2
+      ]
+    },
+    {
+      "palette_order": [
+        1,
+        0
+      ],
+      "positive_W_endings": [
+        2,
+        3
+      ],
+      "site_order": [
+        1,
+        0
+      ],
+      "split_W_endings": [
+        2
+      ]
+    }
+  ],
+  "receipt_controls": {
+    "merger_loss_receipts_by_order": [
+      [
+        {
+          "parent": 0,
+          "site": "S",
+          "trigger": false
+        },
+        {
+          "parent": 0,
+          "site": "W",
+          "trigger": true
+        }
+      ],
+      [
+        {
+          "parent": 0,
+          "site": "W",
+          "trigger": false
+        },
+        {
+          "parent": 0,
+          "site": "S",
+          "trigger": true
+        }
+      ]
+    ],
+    "nonexact_clone_receipts": [
+      {
+        "atomic_triggers": 0,
+        "clone_receipt_delta": 1,
+        "command": [
+          2,
+          1
+        ],
+        "end": [
+          1,
+          2,
+          4
+        ],
+        "ranks": [
+          2,
+          3
+        ],
+        "start": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "atomic_triggers": 0,
+        "clone_receipt_delta": -1,
+        "command": [
+          0,
+          2
+        ],
+        "end": [
+          7,
+          2
+        ],
+        "ranks": [
+          2,
+          1
+        ],
+        "start": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "shared_compressed_W_histories_in_same_presentation": [
+    [
+      2,
+      3,
+      1
+    ]
+  ]
+}
