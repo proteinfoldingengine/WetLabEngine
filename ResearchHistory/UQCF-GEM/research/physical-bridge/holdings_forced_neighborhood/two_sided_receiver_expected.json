@@ -1,0 +1,390 @@
+{
+  "full_depth_two": {
+    "directed_exchanges": 663552,
+    "directed_withdrawals": 34560,
+    "physical_states": 41472,
+    "stage_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "states_per_stage": {
+      "0": 6912,
+      "1": 6912,
+      "2": 6912,
+      "3": 6912,
+      "4": 6912,
+      "5": 6912
+    }
+  },
+  "interrupted_controls": {
+    "2": [
+      {
+        "abandoned_exchange": [
+          "L2_0",
+          "L2_1"
+        ],
+        "anonymous_star_history": {
+          "control_tip": [
+            0,
+            1
+          ],
+          "fixed_label_transposition": [
+            1,
+            8
+          ],
+          "genuine_terminal_tip": [
+            0
+          ],
+          "visible_distinct_frames": 3
+        },
+        "baseline": 7,
+        "erased_label": 8,
+        "final_distance": 6,
+        "genuine_and_control_p1_cover_receipt": [
+          3,
+          3,
+          false
+        ],
+        "tip": [
+          0,
+          1
+        ],
+        "withdrawals": [
+          "L2_0",
+          "P2",
+          "P1"
+        ]
+      },
+      {
+        "abandoned_exchange": [
+          "W",
+          "Q5"
+        ],
+        "anonymous_star_history": null,
+        "baseline": 7,
+        "erased_label": 0,
+        "final_distance": 8,
+        "genuine_and_control_p1_cover_receipt": [
+          3,
+          4,
+          true
+        ],
+        "tip": [
+          0,
+          1
+        ],
+        "withdrawals": [
+          "W",
+          "H"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "abandoned_exchange": [
+          "L3_0",
+          "L3_1"
+        ],
+        "anonymous_star_history": {
+          "control_tip": [
+            0,
+            1
+          ],
+          "fixed_label_transposition": [
+            1,
+            11
+          ],
+          "genuine_terminal_tip": [
+            0
+          ],
+          "visible_distinct_frames": 3
+        },
+        "baseline": 10,
+        "erased_label": 11,
+        "final_distance": 9,
+        "genuine_and_control_p1_cover_receipt": [
+          3,
+          3,
+          false
+        ],
+        "tip": [
+          0,
+          1
+        ],
+        "withdrawals": [
+          "L3_0",
+          "P3",
+          "P2",
+          "P1"
+        ]
+      },
+      {
+        "abandoned_exchange": [
+          "W",
+          "Q5"
+        ],
+        "anonymous_star_history": null,
+        "baseline": 10,
+        "erased_label": 0,
+        "final_distance": 11,
+        "genuine_and_control_p1_cover_receipt": [
+          3,
+          4,
+          true
+        ],
+        "tip": [
+          0,
+          1
+        ],
+        "withdrawals": [
+          "W",
+          "H"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "abandoned_exchange": [
+          "L4_0",
+          "L4_1"
+        ],
+        "anonymous_star_history": {
+          "control_tip": [
+            0,
+            1
+          ],
+          "fixed_label_transposition": [
+            1,
+            14
+          ],
+          "genuine_terminal_tip": [
+            0
+          ],
+          "visible_distinct_frames": 3
+        },
+        "baseline": 13,
+        "erased_label": 14,
+        "final_distance": 12,
+        "genuine_and_control_p1_cover_receipt": [
+          3,
+          3,
+          false
+        ],
+        "tip": [
+          0,
+          1
+        ],
+        "withdrawals": [
+          "L4_0",
+          "P4",
+          "P3",
+          "P2",
+          "P1"
+        ]
+      },
+      {
+        "abandoned_exchange": [
+          "W",
+          "Q5"
+        ],
+        "anonymous_star_history": null,
+        "baseline": 13,
+        "erased_label": 0,
+        "final_distance": 14,
+        "genuine_and_control_p1_cover_receipt": [
+          3,
+          4,
+          true
+        ],
+        "tip": [
+          0,
+          1
+        ],
+        "withdrawals": [
+          "W",
+          "H"
+        ]
+      }
+    ]
+  },
+  "panel": [
+    {
+      "cut_one": [
+        {
+          "distance": 7,
+          "own_count": 10,
+          "trigger": false,
+          "write": "T"
+        },
+        {
+          "distance": 6,
+          "own_count": 10,
+          "trigger": false,
+          "write": "P2"
+        },
+        {
+          "distance": 6,
+          "own_count": 9,
+          "trigger": false,
+          "write": "P1"
+        }
+      ],
+      "cut_zero": [
+        {
+          "distance": 7,
+          "own_count": 10,
+          "trigger": false,
+          "write": "T"
+        },
+        {
+          "distance": 8,
+          "own_count": 10,
+          "trigger": true,
+          "write": "P2"
+        }
+      ],
+      "depth": 2,
+      "initial_distance": 7,
+      "initial_receiver_size": 10,
+      "sites": 17,
+      "swaps_per_state": 16
+    },
+    {
+      "cut_one": [
+        {
+          "distance": 10,
+          "own_count": 13,
+          "trigger": false,
+          "write": "T"
+        },
+        {
+          "distance": 10,
+          "own_count": 13,
+          "trigger": false,
+          "write": "P3"
+        },
+        {
+          "distance": 9,
+          "own_count": 13,
+          "trigger": false,
+          "write": "P2"
+        },
+        {
+          "distance": 9,
+          "own_count": 12,
+          "trigger": false,
+          "write": "P1"
+        }
+      ],
+      "cut_zero": [
+        {
+          "distance": 10,
+          "own_count": 13,
+          "trigger": false,
+          "write": "T"
+        },
+        {
+          "distance": 10,
+          "own_count": 13,
+          "trigger": false,
+          "write": "P3"
+        },
+        {
+          "distance": 11,
+          "own_count": 13,
+          "trigger": true,
+          "write": "P2"
+        }
+      ],
+      "depth": 3,
+      "initial_distance": 10,
+      "initial_receiver_size": 13,
+      "sites": 21,
+      "swaps_per_state": 19
+    },
+    {
+      "cut_one": [
+        {
+          "distance": 13,
+          "own_count": 16,
+          "trigger": false,
+          "write": "T"
+        },
+        {
+          "distance": 13,
+          "own_count": 16,
+          "trigger": false,
+          "write": "P4"
+        },
+        {
+          "distance": 13,
+          "own_count": 16,
+          "trigger": false,
+          "write": "P3"
+        },
+        {
+          "distance": 12,
+          "own_count": 16,
+          "trigger": false,
+          "write": "P2"
+        },
+        {
+          "distance": 12,
+          "own_count": 15,
+          "trigger": false,
+          "write": "P1"
+        }
+      ],
+      "cut_zero": [
+        {
+          "distance": 13,
+          "own_count": 16,
+          "trigger": false,
+          "write": "T"
+        },
+        {
+          "distance": 13,
+          "own_count": 16,
+          "trigger": false,
+          "write": "P4"
+        },
+        {
+          "distance": 13,
+          "own_count": 16,
+          "trigger": false,
+          "write": "P3"
+        },
+        {
+          "distance": 14,
+          "own_count": 16,
+          "trigger": true,
+          "write": "P2"
+        }
+      ],
+      "depth": 4,
+      "initial_distance": 13,
+      "initial_receiver_size": 16,
+      "sites": 25,
+      "swaps_per_state": 22
+    }
+  ],
+  "reversed_presentations_match": true
+}
