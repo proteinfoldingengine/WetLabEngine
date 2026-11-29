@@ -1,0 +1,208 @@
+{
+  "depth_one_control": {
+    "after_loss_of_one_compatible_trees": 5,
+    "all_moves_across_trees": [
+      [
+        "H",
+        5
+      ],
+      [
+        "H",
+        8
+      ],
+      [
+        "H",
+        9
+      ],
+      [
+        "P1",
+        1
+      ]
+    ],
+    "common_moves": [
+      [
+        "P1",
+        1
+      ]
+    ]
+  },
+  "panel": [
+    {
+      "arms": [
+        {
+          "cut_label": 0,
+          "flagged_sites": [
+            "P2"
+          ],
+          "forced_sites": [
+            "P2"
+          ],
+          "receiver_signal_labels": [
+            0,
+            1
+          ],
+          "receiver_size": 10,
+          "receiver_sizes_after_cut": [
+            10,
+            10
+          ],
+          "tree_counts": [
+            1,
+            1
+          ]
+        },
+        {
+          "cut_label": 1,
+          "flagged_sites": [],
+          "forced_sites": [
+            "P2",
+            "P1"
+          ],
+          "receiver_signal_labels": [
+            0
+          ],
+          "receiver_size": 9,
+          "receiver_sizes_after_cut": [
+            10,
+            10,
+            9
+          ],
+          "tree_counts": [
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "complete_states": 6,
+      "depth": 2,
+      "initial_receiver_size": 10,
+      "labels": 13,
+      "sites": 17
+    },
+    {
+      "arms": [
+        {
+          "cut_label": 0,
+          "flagged_sites": [
+            "P2"
+          ],
+          "forced_sites": [
+            "P3",
+            "P2"
+          ],
+          "receiver_signal_labels": [
+            0,
+            1
+          ],
+          "receiver_size": 13,
+          "receiver_sizes_after_cut": [
+            13,
+            13,
+            13
+          ],
+          "tree_counts": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cut_label": 1,
+          "flagged_sites": [],
+          "forced_sites": [
+            "P3",
+            "P2",
+            "P1"
+          ],
+          "receiver_signal_labels": [
+            0
+          ],
+          "receiver_size": 12,
+          "receiver_sizes_after_cut": [
+            13,
+            13,
+            13,
+            12
+          ],
+          "tree_counts": [
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "complete_states": 8,
+      "depth": 3,
+      "initial_receiver_size": 13,
+      "labels": 16,
+      "sites": 21
+    },
+    {
+      "arms": [
+        {
+          "cut_label": 0,
+          "flagged_sites": [
+            "P2"
+          ],
+          "forced_sites": [
+            "P4",
+            "P3",
+            "P2"
+          ],
+          "receiver_signal_labels": [
+            0,
+            1
+          ],
+          "receiver_size": 16,
+          "receiver_sizes_after_cut": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "tree_counts": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "cut_label": 1,
+          "flagged_sites": [],
+          "forced_sites": [
+            "P4",
+            "P3",
+            "P2",
+            "P1"
+          ],
+          "receiver_signal_labels": [
+            0
+          ],
+          "receiver_size": 15,
+          "receiver_sizes_after_cut": [
+            16,
+            16,
+            16,
+            16,
+            15
+          ],
+          "tree_counts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "complete_states": 10,
+      "depth": 4,
+      "initial_receiver_size": 16,
+      "labels": 19,
+      "sites": 25
+    }
+  ]
+}

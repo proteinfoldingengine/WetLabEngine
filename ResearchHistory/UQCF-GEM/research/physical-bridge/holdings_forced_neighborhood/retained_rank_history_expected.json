@@ -1,0 +1,269 @@
+{
+  "assignment_intervention": {
+    "2": [
+      {
+        "attempted_last_frame": [
+          15,
+          17
+        ],
+        "entry_rank": 1,
+        "injected_assignment_rank": 2,
+        "producer_error": "recursive call requires exact parent"
+      },
+      {
+        "attempted_last_frame": [
+          31,
+          1
+        ],
+        "entry_rank": 2,
+        "injected_assignment_rank": 1,
+        "producer_error": "recursive call requires exact parent"
+      }
+    ],
+    "3": [
+      {
+        "attempted_last_frame": [
+          15,
+          17,
+          1
+        ],
+        "entry_rank": 1,
+        "injected_assignment_rank": 2,
+        "producer_error": "recursive call requires exact parent"
+      },
+      {
+        "attempted_last_frame": [
+          31,
+          1,
+          1
+        ],
+        "entry_rank": 2,
+        "injected_assignment_rank": 1,
+        "producer_error": "recursive call requires exact parent"
+      }
+    ]
+  },
+  "campaign_blob": "9dd2e4445bca36dfe59f10fc7b7debd1ee2bc81e",
+  "census": {
+    "archived_runs": 2351,
+    "by_palette_and_entry_rank": {
+      "(1, 1)": 1,
+      "(2, 1)": 31,
+      "(2, 2)": 50,
+      "(3, 1)": 721,
+      "(3, 2)": 1548
+    },
+    "distinct_suffixes_per_visible_state": {
+      "1": 1984,
+      "2": 358,
+      "3": 9
+    },
+    "three_suffix_example": {
+      "label_masks": [
+        31,
+        29
+      ],
+      "occurrences": [
+        [
+          257,
+          5,
+          1
+        ],
+        [
+          258,
+          5,
+          2
+        ],
+        [
+          283,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "family": [
+    {
+      "all_full_frame": 3,
+      "consecutive_common_frames": 5,
+      "entry_ranks": [
+        1,
+        2
+      ],
+      "first_common": 2,
+      "k": 2,
+      "last_common": 6,
+      "next_edits": [
+        [
+          4,
+          1,
+          false
+        ],
+        [
+          4,
+          0,
+          false
+        ]
+      ],
+      "total_frames": 8
+    },
+    {
+      "all_full_frame": 6,
+      "consecutive_common_frames": 10,
+      "entry_ranks": [
+        1,
+        2
+      ],
+      "first_common": 3,
+      "k": 3,
+      "last_common": 12,
+      "next_edits": [
+        [
+          4,
+          1,
+          false
+        ],
+        [
+          4,
+          0,
+          false
+        ]
+      ],
+      "total_frames": 15
+    },
+    {
+      "all_full_frame": 9,
+      "consecutive_common_frames": 15,
+      "entry_ranks": [
+        1,
+        2
+      ],
+      "first_common": 4,
+      "k": 4,
+      "last_common": 18,
+      "next_edits": [
+        [
+          4,
+          1,
+          false
+        ],
+        [
+          4,
+          0,
+          false
+        ]
+      ],
+      "total_frames": 22
+    },
+    {
+      "all_full_frame": 12,
+      "consecutive_common_frames": 20,
+      "entry_ranks": [
+        1,
+        2
+      ],
+      "first_common": 5,
+      "k": 5,
+      "last_common": 24,
+      "next_edits": [
+        [
+          4,
+          1,
+          false
+        ],
+        [
+          4,
+          0,
+          false
+        ]
+      ],
+      "total_frames": 29
+    },
+    {
+      "all_full_frame": 21,
+      "consecutive_common_frames": 35,
+      "entry_ranks": [
+        1,
+        2
+      ],
+      "first_common": 8,
+      "k": 8,
+      "last_common": 42,
+      "next_edits": [
+        [
+          4,
+          1,
+          false
+        ],
+        [
+          4,
+          0,
+          false
+        ]
+      ],
+      "total_frames": 50
+    },
+    {
+      "all_full_frame": 45,
+      "consecutive_common_frames": 75,
+      "entry_ranks": [
+        1,
+        2
+      ],
+      "first_common": 16,
+      "k": 16,
+      "last_common": 90,
+      "next_edits": [
+        [
+          4,
+          1,
+          false
+        ],
+        [
+          4,
+          0,
+          false
+        ]
+      ],
+      "total_frames": 106
+    },
+    {
+      "all_full_frame": 93,
+      "consecutive_common_frames": 155,
+      "entry_ranks": [
+        1,
+        2
+      ],
+      "first_common": 32,
+      "k": 32,
+      "last_common": 186,
+      "next_edits": [
+        [
+          4,
+          1,
+          false
+        ],
+        [
+          4,
+          0,
+          false
+        ]
+      ],
+      "total_frames": 218
+    }
+  ],
+  "full_campaign_records": 2863,
+  "six_site": {
+    "any_shared_frame": 0,
+    "matched_presentations": 1440
+  },
+  "two_label_permutations": {
+    "differing_terminal_site_counts": {
+      "1": 12,
+      "2": 12,
+      "3": 12,
+      "4": 12
+    },
+    "matched_presentations": 48
+  }
+}

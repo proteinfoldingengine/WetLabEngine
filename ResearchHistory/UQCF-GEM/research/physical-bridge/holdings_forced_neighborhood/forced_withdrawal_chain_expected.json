@@ -1,0 +1,157 @@
+{
+  "reference": [
+    {
+      "all_withdrawals_preserve_height_four": true,
+      "depth": 1,
+      "forced_followons_per_cut": 1,
+      "general_tree_cross_checks": 5,
+      "labels": 8,
+      "post_cut_paths": [
+        [
+          [
+            "P1",
+            0
+          ]
+        ],
+        [
+          [
+            "P1",
+            1
+          ]
+        ]
+      ],
+      "sites": 9,
+      "states": 5,
+      "stock_trigger_count": 0,
+      "terminal_receiver_records_differ": 1,
+      "verified_edges": 4
+    },
+    {
+      "all_withdrawals_preserve_height_four": true,
+      "depth": 2,
+      "forced_followons_per_cut": 2,
+      "general_tree_cross_checks": 7,
+      "labels": 11,
+      "post_cut_paths": [
+        [
+          [
+            "P2",
+            0
+          ],
+          [
+            "P1",
+            0
+          ]
+        ],
+        [
+          [
+            "P2",
+            1
+          ],
+          [
+            "P1",
+            1
+          ]
+        ]
+      ],
+      "sites": 13,
+      "states": 7,
+      "stock_trigger_count": 0,
+      "terminal_receiver_records_differ": 2,
+      "verified_edges": 6
+    },
+    {
+      "all_withdrawals_preserve_height_four": true,
+      "depth": 3,
+      "forced_followons_per_cut": 3,
+      "general_tree_cross_checks": 0,
+      "labels": 14,
+      "post_cut_paths": [
+        [
+          [
+            "P3",
+            0
+          ],
+          [
+            "P2",
+            0
+          ],
+          [
+            "P1",
+            0
+          ]
+        ],
+        [
+          [
+            "P3",
+            1
+          ],
+          [
+            "P2",
+            1
+          ],
+          [
+            "P1",
+            1
+          ]
+        ]
+      ],
+      "sites": 17,
+      "states": 9,
+      "stock_trigger_count": 0,
+      "terminal_receiver_records_differ": 3,
+      "verified_edges": 8
+    },
+    {
+      "all_withdrawals_preserve_height_four": true,
+      "depth": 4,
+      "forced_followons_per_cut": 4,
+      "general_tree_cross_checks": 0,
+      "labels": 17,
+      "post_cut_paths": [
+        [
+          [
+            "P4",
+            0
+          ],
+          [
+            "P3",
+            0
+          ],
+          [
+            "P2",
+            0
+          ],
+          [
+            "P1",
+            0
+          ]
+        ],
+        [
+          [
+            "P4",
+            1
+          ],
+          [
+            "P3",
+            1
+          ],
+          [
+            "P2",
+            1
+          ],
+          [
+            "P1",
+            1
+          ]
+        ]
+      ],
+      "sites": 21,
+      "states": 11,
+      "stock_trigger_count": 0,
+      "terminal_receiver_records_differ": 4,
+      "verified_edges": 10
+    }
+  ],
+  "reversed_label_and_site_order_matches": true
+}
