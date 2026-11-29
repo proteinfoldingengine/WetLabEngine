@@ -1,0 +1,363 @@
+{
+  "2": {
+    "all_orders": {
+      "active_labels": 10,
+      "equal_X": 440572176,
+      "gain_vs_no_gain": 29975616,
+      "total": 479001600,
+      "two_different_gains": 8453808
+    },
+    "row_control": {
+      "required_before": {
+        "E": [
+          "A"
+        ],
+        "F": [
+          "A"
+        ],
+        "H": [
+          "B"
+        ],
+        "X": [
+          "B"
+        ],
+        "Y": [
+          "A"
+        ],
+        "Z": [
+          "A"
+        ]
+      },
+      "total": 6227020800,
+      "valid_both": 415134720
+    },
+    "stock_cases": {
+      "exchanged_priority": [
+        {
+          "X": [
+            0,
+            1
+          ],
+          "changed_sites": [
+            "A",
+            "C",
+            "E",
+            "F",
+            "Y",
+            "Z"
+          ],
+          "cover": [
+            11,
+            1,
+            2,
+            6
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 7,
+          "packet": [
+            6,
+            2
+          ]
+        },
+        {
+          "X": [
+            0,
+            1,
+            3
+          ],
+          "changed_sites": [
+            "B",
+            "E",
+            "H",
+            "X"
+          ],
+          "cover": [
+            11,
+            5,
+            1,
+            3
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 5,
+          "packet": [
+            3,
+            1
+          ]
+        }
+      ],
+      "numerical": [
+        {
+          "X": [
+            0,
+            1
+          ],
+          "changed_sites": [
+            "A",
+            "D",
+            "F"
+          ],
+          "cover": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 4,
+          "packet": [
+            5,
+            3
+          ]
+        },
+        {
+          "X": [
+            0,
+            1
+          ],
+          "changed_sites": [
+            "A",
+            "D",
+            "F"
+          ],
+          "cover": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 4,
+          "packet": [
+            5,
+            3
+          ]
+        }
+      ],
+      "tested_witness": [
+        {
+          "X": [
+            0,
+            1,
+            3
+          ],
+          "changed_sites": [
+            "B",
+            "E",
+            "H",
+            "X"
+          ],
+          "cover": [
+            10,
+            5,
+            1,
+            3
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 5,
+          "packet": [
+            3,
+            1
+          ]
+        },
+        {
+          "X": [
+            0,
+            1
+          ],
+          "changed_sites": [
+            "A",
+            "C",
+            "E",
+            "F",
+            "Y",
+            "Z"
+          ],
+          "cover": [
+            10,
+            1,
+            2,
+            6
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 7,
+          "packet": [
+            6,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "5": {
+    "all_orders": {
+      "active_labels": 10,
+      "equal_X": 440572176,
+      "gain_vs_no_gain": 29975616,
+      "total": 479001600,
+      "two_different_gains": 8453808
+    },
+    "row_control": {
+      "required_before": {
+        "H": [
+          "B"
+        ]
+      },
+      "total": 6227020800,
+      "valid_both": 3113510400
+    },
+    "stock_cases": {
+      "exchanged_priority": [
+        {
+          "X": [
+            0,
+            1,
+            3
+          ],
+          "changed_sites": [
+            "B",
+            "E",
+            "H",
+            "X"
+          ],
+          "cover": [
+            11,
+            5,
+            1,
+            3
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 5,
+          "packet": [
+            3,
+            1
+          ]
+        },
+        {
+          "X": [
+            0,
+            1,
+            3
+          ],
+          "changed_sites": [
+            "B",
+            "E",
+            "H",
+            "X"
+          ],
+          "cover": [
+            11,
+            5,
+            1,
+            3
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 5,
+          "packet": [
+            3,
+            1
+          ]
+        }
+      ],
+      "numerical": [
+        {
+          "X": [
+            0,
+            1
+          ],
+          "changed_sites": [
+            "A",
+            "D",
+            "F"
+          ],
+          "cover": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 4,
+          "packet": [
+            5,
+            3
+          ]
+        },
+        {
+          "X": [
+            0,
+            1
+          ],
+          "changed_sites": [
+            "A",
+            "D",
+            "F"
+          ],
+          "cover": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 4,
+          "packet": [
+            5,
+            3
+          ]
+        }
+      ],
+      "tested_witness": [
+        {
+          "X": [
+            0,
+            1,
+            3
+          ],
+          "changed_sites": [
+            "B",
+            "E",
+            "H",
+            "X"
+          ],
+          "cover": [
+            10,
+            5,
+            1,
+            3
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 5,
+          "packet": [
+            3,
+            1
+          ]
+        },
+        {
+          "X": [
+            0,
+            1,
+            3
+          ],
+          "changed_sites": [
+            "B",
+            "E",
+            "H",
+            "X"
+          ],
+          "cover": [
+            10,
+            5,
+            1,
+            3
+          ],
+          "full_return_path_preserves_tree": true,
+          "leg_frames": 5,
+          "packet": [
+            3,
+            1
+          ]
+        }
+      ]
+    }
+  }
+}
