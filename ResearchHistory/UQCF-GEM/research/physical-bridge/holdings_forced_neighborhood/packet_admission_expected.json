@@ -1,0 +1,60 @@
+{
+  "four_label": {
+    "families": 32767,
+    "rank_dropped_one": 190200,
+    "rank_kept": 203004
+  },
+  "six_site": {
+    "counts_both_Y_only_Z_only_neither": [
+      16,
+      2,
+      2,
+      0
+    ],
+    "examples": {
+      "1 from 0, cut Y": {
+        "edits": 3,
+        "profile_after": [
+          1,
+          1
+        ]
+      },
+      "1 from 0, cut Z": {
+        "edits": 2,
+        "profile_after": [
+          2,
+          1
+        ]
+      },
+      "2 from 0, cut Y": {
+        "edits": 3,
+        "profile_after": [
+          1,
+          2
+        ]
+      },
+      "2 from 0, cut Z": {
+        "edits": 4,
+        "profile_after": [
+          1,
+          1
+        ]
+      }
+    },
+    "forbidden_unordered": {
+      "Y": [
+        [
+          0,
+          1
+        ]
+      ],
+      "Z": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "paired_presentations_for_two_examples": 1440
+  }
+}
