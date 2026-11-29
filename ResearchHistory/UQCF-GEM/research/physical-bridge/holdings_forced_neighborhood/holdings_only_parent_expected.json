@@ -1,0 +1,499 @@
+{
+  "controls": {
+    "original_sparse_controls": [
+      {
+        "active_tips": 3,
+        "clone": [
+          2,
+          5
+        ],
+        "compatible_trees": 138,
+        "first_scope_widths": [
+          2,
+          3
+        ],
+        "possible_roots": [
+          0,
+          5
+        ]
+      },
+      {
+        "active_tips": 4,
+        "clone": [
+          3,
+          6
+        ],
+        "compatible_trees": 458,
+        "first_scope_widths": [
+          3,
+          4
+        ],
+        "possible_roots": [
+          0,
+          6
+        ]
+      }
+    ],
+    "third_possible_record": {
+      "after": [
+        0,
+        2
+      ],
+      "before": [
+        2
+      ],
+      "call": [
+        2,
+        1
+      ],
+      "changed_site": 4,
+      "compatible_trees_after_normalization": 4,
+      "named_source_unchanged": true,
+      "parent_width_after_normalization": 1,
+      "possible_active_parents": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "valid_endpoint_invalid_path": {
+      "endpoint_nested": true,
+      "endpoint_total_rank_deviation": 1,
+      "nested_verifier_errors": [
+        "native nesting"
+      ],
+      "operation": [
+        0,
+        2
+      ],
+      "physical_site_order": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  },
+  "interruption": {
+    "all_these_frames_have_the_same_unique_tree": true,
+    "four_tip_W_widths_on_restart": [
+      1,
+      2
+    ],
+    "four_tip_low_frame_two_trees": [
+      [
+        -1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        6,
+        6,
+        0,
+        9,
+        9,
+        0,
+        12,
+        12
+      ],
+      [
+        -1,
+        0,
+        3,
+        1,
+        3,
+        1,
+        0,
+        6,
+        6,
+        0,
+        9,
+        9,
+        0,
+        12,
+        12
+      ]
+    ],
+    "high_frame_two_equals_postcut_low": true,
+    "low_frame_two_equals_entire_settled_high_table": true,
+    "restart_at_high_frame_one_width": 2,
+    "restart_at_low_frame_two_width": 3,
+    "resume_low_parent_width": 2,
+    "three_tip_frames": [
+      30,
+      5
+    ]
+  },
+  "protected": [
+    {
+      "active_tips": 3,
+      "additional_atomic_choice_at_arity_five": [
+        [
+          1,
+          2
+        ]
+      ],
+      "arbitrary_site_label_renamings_checked": 12,
+      "arms": [
+        {
+          "all_orders": {
+            "after_available_withdrawal": {
+              "endpoint_cover_excursion": 20,
+              "endpoint_nesting": 110,
+              "interior_nesting": 12,
+              "refused_pairs": 8,
+              "stationary_schedules": 7
+            },
+            "normalized": {
+              "endpoint_cover_excursion": 20,
+              "endpoint_nesting": 110,
+              "interior_nesting": 12,
+              "refused_pairs": 8,
+              "stationary_schedules": 7
+            },
+            "post_cut": {
+              "endpoint_nesting": 119,
+              "interior_nesting": 18,
+              "refused_pairs": 8,
+              "stationary_schedules": 7
+            },
+            "reverse_normalized": {
+              "endpoint_cover_excursion": 20,
+              "endpoint_nesting": 110,
+              "interior_nesting": 12,
+              "refused_pairs": 8,
+              "stationary_schedules": 7
+            }
+          },
+          "before_parent_width": 3,
+          "remaining_atomic_options": [
+            [
+              1,
+              1
+            ]
+          ],
+          "removed": 1,
+          "stock_m4": {
+            "after_available_withdrawal": {
+              "nested_rejection": 57,
+              "producer_refusal": 8,
+              "stationary": 7
+            },
+            "normalized": {
+              "nested_rejection": 57,
+              "producer_refusal": 8,
+              "stationary": 7
+            },
+            "post_cut": {
+              "nested_rejection": 57,
+              "producer_refusal": 8,
+              "stationary": 7
+            },
+            "reverse_normalized": {
+              "nested_rejection": 57,
+              "producer_refusal": 8,
+              "stationary": 7
+            }
+          },
+          "stored_parent_width": 2,
+          "tree_count_at_each_tested_return": 1,
+          "trigger": false
+        },
+        {
+          "all_orders": {
+            "after_available_withdrawal": {
+              "endpoint_nesting": 120,
+              "stationary_schedules": 12
+            },
+            "normalized": {
+              "endpoint_nesting": 120,
+              "stationary_schedules": 12
+            },
+            "post_cut": {
+              "endpoint_nesting": 120,
+              "stationary_schedules": 12
+            },
+            "reverse_normalized": {
+              "endpoint_nesting": 120,
+              "stationary_schedules": 12
+            }
+          },
+          "before_parent_width": 3,
+          "remaining_atomic_options": [],
+          "removed": 0,
+          "stock_m4": {
+            "after_available_withdrawal": {
+              "nested_rejection": 60,
+              "stationary": 12
+            },
+            "normalized": {
+              "nested_rejection": 60,
+              "stationary": 12
+            },
+            "post_cut": {
+              "nested_rejection": 60,
+              "stationary": 12
+            },
+            "reverse_normalized": {
+              "nested_rejection": 60,
+              "stationary": 12
+            }
+          },
+          "stored_parent_width": 3,
+          "tree_count_at_each_tested_return": 1,
+          "trigger": true
+        }
+      ],
+      "inferred_parents": [
+        -1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        5,
+        5,
+        0,
+        8,
+        8,
+        0,
+        11,
+        11
+      ],
+      "initial_atomic_choices": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "initial_changing_clone_sites": [
+        [
+          1,
+          2,
+          [
+            2
+          ]
+        ],
+        [
+          2,
+          1,
+          [
+            4
+          ]
+        ]
+      ],
+      "initial_m4": {
+        "change": 2,
+        "nested_rejection": 56,
+        "producer_refusal": 8,
+        "stationary": 6
+      },
+      "palette": 9,
+      "parent_of_forced_source": 1,
+      "sites": 14
+    },
+    {
+      "active_tips": 4,
+      "additional_atomic_choice_at_arity_five": [
+        [
+          1,
+          3
+        ]
+      ],
+      "arbitrary_site_label_renamings_checked": 12,
+      "arms": [
+        {
+          "all_orders": {
+            "after_available_withdrawal": {
+              "endpoint_cover_excursion": 22,
+              "endpoint_nesting": 136,
+              "interior_nesting": 12,
+              "refused_pairs": 9,
+              "stationary_schedules": 10
+            },
+            "normalized": {
+              "endpoint_cover_excursion": 22,
+              "endpoint_nesting": 136,
+              "interior_nesting": 12,
+              "refused_pairs": 9,
+              "stationary_schedules": 10
+            },
+            "post_cut": {
+              "endpoint_nesting": 146,
+              "interior_nesting": 18,
+              "refused_pairs": 9,
+              "stationary_schedules": 10
+            },
+            "reverse_normalized": {
+              "endpoint_cover_excursion": 22,
+              "endpoint_nesting": 136,
+              "interior_nesting": 12,
+              "refused_pairs": 9,
+              "stationary_schedules": 10
+            }
+          },
+          "before_parent_width": 4,
+          "remaining_atomic_options": [
+            [
+              1,
+              1
+            ]
+          ],
+          "removed": 1,
+          "stock_m4": {
+            "after_available_withdrawal": {
+              "nested_rejection": 71,
+              "producer_refusal": 9,
+              "stationary": 10
+            },
+            "normalized": {
+              "nested_rejection": 71,
+              "producer_refusal": 9,
+              "stationary": 10
+            },
+            "post_cut": {
+              "nested_rejection": 71,
+              "producer_refusal": 9,
+              "stationary": 10
+            },
+            "reverse_normalized": {
+              "nested_rejection": 71,
+              "producer_refusal": 9,
+              "stationary": 10
+            }
+          },
+          "stored_parent_width": 3,
+          "tree_count_at_each_tested_return": 1,
+          "trigger": false
+        },
+        {
+          "all_orders": {
+            "after_available_withdrawal": {
+              "endpoint_nesting": 144,
+              "stationary_schedules": 18
+            },
+            "normalized": {
+              "endpoint_nesting": 144,
+              "stationary_schedules": 18
+            },
+            "post_cut": {
+              "endpoint_nesting": 144,
+              "stationary_schedules": 18
+            },
+            "reverse_normalized": {
+              "endpoint_nesting": 144,
+              "stationary_schedules": 18
+            }
+          },
+          "before_parent_width": 4,
+          "remaining_atomic_options": [],
+          "removed": 0,
+          "stock_m4": {
+            "after_available_withdrawal": {
+              "nested_rejection": 72,
+              "stationary": 18
+            },
+            "normalized": {
+              "nested_rejection": 72,
+              "stationary": 18
+            },
+            "post_cut": {
+              "nested_rejection": 72,
+              "stationary": 18
+            },
+            "reverse_normalized": {
+              "nested_rejection": 72,
+              "stationary": 18
+            }
+          },
+          "stored_parent_width": 4,
+          "tree_count_at_each_tested_return": 1,
+          "trigger": true
+        }
+      ],
+      "inferred_parents": [
+        -1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        6,
+        6,
+        0,
+        9,
+        9,
+        0,
+        12,
+        12
+      ],
+      "initial_atomic_choices": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "initial_changing_clone_sites": [
+        [
+          1,
+          2,
+          [
+            2
+          ]
+        ],
+        [
+          1,
+          3,
+          [
+            2
+          ]
+        ],
+        [
+          2,
+          1,
+          [
+            4
+          ]
+        ],
+        [
+          3,
+          1,
+          [
+            5
+          ]
+        ]
+      ],
+      "initial_m4": {
+        "change": 4,
+        "nested_rejection": 69,
+        "producer_refusal": 9,
+        "stationary": 8
+      },
+      "palette": 10,
+      "parent_of_forced_source": 1,
+      "sites": 15
+    }
+  ]
+}
