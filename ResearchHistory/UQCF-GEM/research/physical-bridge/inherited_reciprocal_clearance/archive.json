@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "M6_PASS": 92,
+    "M6_REFUSED": 84,
+    "M9_PASS": 4
+  },
+  "parent_handoff": {
+    "bytes": 20383,
+    "index_zero_based": 2064310,
+    "record_line_sha256": "36074e96ea0a5b5687639304d74d783724855ab2b9c8f987810254e88b275d93"
+  },
+  "records": [
+    {
+      "bytes": 329767,
+      "h": 3,
+      "index_zero_based": 2393446,
+      "matched_pairs": 3,
+      "max_nonsingleton_leaves": 1,
+      "q": 4,
+      "record_line_sha256": "8f158daa442e7e153f4aaa8fa2408ded7a5b7755d6e185e6d42a12b67b5d6cb8"
+    },
+    {
+      "bytes": 15247,
+      "h": 2,
+      "index_zero_based": 2393447,
+      "matched_pairs": 2,
+      "max_nonsingleton_leaves": 1,
+      "q": 3,
+      "record_line_sha256": "4341d70cc3ee321b37ddb64202743ca55482c261f6c512d69ab03483c98e1ff3"
+    },
+    {
+      "bytes": 45400,
+      "h": 3,
+      "index_zero_based": 2393448,
+      "matched_pairs": 3,
+      "max_nonsingleton_leaves": 1,
+      "q": 3,
+      "record_line_sha256": "faf1ae83095b9f38b4ef8a7f9828a823ccc2b49996163b337e5a36e63202bb09"
+    },
+    {
+      "bytes": 71166,
+      "h": 2,
+      "index_zero_based": 2393449,
+      "matched_pairs": 2,
+      "max_nonsingleton_leaves": 1,
+      "q": 4,
+      "record_line_sha256": "257d11545a8ba240ba72ea09de8d7576e4750b55b7291b5b455f0032d653b413"
+    }
+  ],
+  "run": 37075311542
+}

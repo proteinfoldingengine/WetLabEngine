@@ -1,0 +1,165 @@
+{
+  "local_word_witness": {
+    "h": 2,
+    "leaves": [
+      2,
+      3
+    ],
+    "pad": 1,
+    "q": 4,
+    "shift": 2,
+    "updates": [
+      [],
+      [
+        [
+          2,
+          [
+            3
+          ]
+        ]
+      ]
+    ],
+    "word": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    ]
+  },
+  "panel": {
+    "equal_local_words": 138,
+    "equal_local_words_different_write": 34,
+    "matched_pad_comparisons": 276,
+    "shortcut_exact": 12,
+    "shortcut_undefined": 65,
+    "shortcut_wrong": 15
+  },
+  "remote_tests": [
+    {
+      "counts": {
+        "single_incidence_interventions": 20,
+        "unchanged_receiving_subtree_stop_comparisons": 64
+      },
+      "example": {
+        "added": 1,
+        "changed_node": 23,
+        "remote_expected": [
+          [
+            27,
+            [
+              2
+            ]
+          ]
+        ],
+        "remote_parent": 25,
+        "two_minimum_pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "h": 2
+    },
+    {
+      "counts": {
+        "single_incidence_interventions": 54,
+        "unchanged_receiving_subtree_stop_comparisons": 288
+      },
+      "example": {
+        "added": 2,
+        "changed_node": 46,
+        "remote_expected": [
+          [
+            66,
+            [
+              4
+            ]
+          ]
+        ],
+        "remote_parent": 65,
+        "two_minimum_pairs": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      "h": 3
+    }
+  ]
+}
