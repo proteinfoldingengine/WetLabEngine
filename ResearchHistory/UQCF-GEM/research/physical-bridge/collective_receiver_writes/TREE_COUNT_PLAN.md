@@ -1,0 +1,5 @@
+# Follow-up after observing the counts at two through six sites
+
+For a single cyclic assignment, compiled counts at q=2 through 6 are 1,3,10,35,126 undirected trees and double these many directed trees. These data motivated the following explanation, which is retrospective at those sizes. Fix the final (root) site r. Predict exactly the rooted ordered trees whose preorder is the cyclic site order beginning at r, all realized by processing each desired tree in left-to-right postorder. Predict q times Catalan(q-1) directed trees. An undirected tree should admit exactly two roots (r and the last child of r) for that cyclic order. Test against actual stock frames for the held-out q=7 full cycle and all 5040 physical visit orders, comparing the complete candidate sets, not merely their counts. Predict 924 directed, 462 undirected, 132 per root.
+
+As a separate route control for the X–Y transposition, explicitly route it through Z by composing X–Z, Y–Z, X–Z with the temporary color. Check its primitive edits and endpoint against the archive graph. This distinguishes a stock-generated edge from an edge compulsory on all exact-cover paths.

@@ -1,0 +1,93 @@
+{
+  "archive_sha256": "f2de35e7f7fea13621c332cae71dbdc69da63cf8dd806827601fa90b07145a25",
+  "counts": {
+    "an_arm_starts_the_loop_complete": 48,
+    "first_arm_more": 72,
+    "matched_orders": 144,
+    "same_first_actor_and_labels_different_receiver": 32,
+    "second_arm_more": 72
+  },
+  "different_sequence_of_incoming_labels": {
+    "X": 32,
+    "Y": 72,
+    "Z": 72
+  },
+  "distinct_archive_records_verified": 24,
+  "domain": {
+    "cover_rank": 3,
+    "leaves": 3,
+    "palette": 4
+  },
+  "examples": {
+    "matched_first_actor": [
+      {
+        "entry": [
+          "b",
+          "a",
+          "c"
+        ],
+        "loop_entry_frame": 0,
+        "record": 787,
+        "transfers": [
+          {
+            "actor": "X",
+            "receiver": "Y",
+            "sent": "b",
+            "sought": "a",
+            "start_frame": 0
+          }
+        ]
+      },
+      {
+        "entry": [
+          "b",
+          "c",
+          "a"
+        ],
+        "loop_entry_frame": 0,
+        "record": 1619,
+        "transfers": [
+          {
+            "actor": "X",
+            "receiver": "Z",
+            "sent": "b",
+            "sought": "a",
+            "start_frame": 0
+          },
+          {
+            "actor": "Y",
+            "receiver": "Z",
+            "sent": "c",
+            "sought": "b",
+            "start_frame": 6
+          }
+        ]
+      }
+    ],
+    "receiver_becomes_next_actor": {
+      "entry": [
+        "c",
+        "a",
+        "b"
+      ],
+      "loop_entry_frame": 0,
+      "record": 907,
+      "transfers": [
+        {
+          "actor": "X",
+          "receiver": "Y",
+          "sent": "c",
+          "sought": "a",
+          "start_frame": 0
+        },
+        {
+          "actor": "Y",
+          "receiver": "Z",
+          "sent": "c",
+          "sought": "b",
+          "start_frame": 6
+        }
+      ]
+    }
+  }
+}
