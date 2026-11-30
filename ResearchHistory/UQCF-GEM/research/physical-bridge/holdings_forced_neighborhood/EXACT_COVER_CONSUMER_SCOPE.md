@@ -1,0 +1,3 @@
+# Can an archived worker consume the shared-label arrangement?
+
+Screen the original v16.43 four-leaf, four-label star domain. Hold the receiver doubleton, the full footprints of its two labels, and the cover number fixed. Seek opposite first receiver losses forced across all minimum covers in the two arms. Test stronger controls on row sizes, label multiplicities, maximum support two, and presentation dependence. Check original worker paths against the original verifier and separate commitment to a founding rule from consequences of running that worker. Record any change of scale from the earlier 21-site packet construction.
