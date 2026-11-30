@@ -1,0 +1,3 @@
+# Remote readout with matched cover profiles
+
+Test a stricter comparison than restoration versus replacement. Compare two replacement histories with the same root and local cover targets and the same actual cover ranks. Hold the receiving group's holdings, the M1 request, and both queried label footprints fixed. Test whether the original nested guard distinguishes overlapping from disjoint pairs of root children that can share a covering label. Compare flat local write paths, accepted prefixes and full-path admission. Separate any verifier-conditioned endpoint readout from passive information and shared successful packet dynamics.
