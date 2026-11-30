@@ -14,3 +14,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: S2 (point identity / receiver-source separating label).
 - Next: Q869 - NC non-central overlap: can p A_{t+1} p carry q-dependent contrast when central covers of p,q in A_{t+1} are orthogonal?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 12:15 MST - Q869
+- Question: NC retained inclusion: can receiver t+1 effects carry source contrast with receiver/source distinct at t+1?
+- Result: EXACT obstruction (negative). Orthogonal covers in A_{t+1} give exactly zero. Central (inherited) owners have central covers; acquired contrast sits on a central summand shared with the source image (Q868 coalescence verbatim). Meet-zero non-orthogonal overlap (witness M_3 (x) M_2, contrast eps/2) needs a non-central owner = S2 plus a supplied angle.
+- RESULT: 2026-11-30_1215_q869_RESULT.md (sha256 832b70fc0d0d139cbe9d31ca9a35484315e2936cba76bc42b1b97b3967f4bff1).
+- SUPPLIED: S2 (non-central owner section), relative angle of receiver to source support.
+- Next: Q870 - relational target: receiver = coalesced central summand e; does W_R/W_E on 1_e give delivery, or does T-394 close it?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
