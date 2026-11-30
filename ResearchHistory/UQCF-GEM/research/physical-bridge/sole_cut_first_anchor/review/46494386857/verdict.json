@@ -1,0 +1,22 @@
+{
+  "constructive_analysis": [
+    "The sole eligible deletion under fixed-union atomic semantics is correctly identified as the removal of label 'a' from child 'C'. Removing 'b' from 'C' would disconnect descendants 'D' and 'E', and removing 'a' from 'U' or 'V' would shrink the union.",
+    "The old singleton cover's native trigger is correctly evaluated. The cover size increases from 1 to 2, triggering the native condition and recording the rank transition.",
+    "The same-index rank transition and first overlap on all 24 inputs are verified. The first anchor candidate is exactly 'a' on 'U' and 'V' across all permutations.",
+    "The downstream branch on widths 1,1,1 and the 12, 8, and 4 counts match the provided results.json and independent.py logic (8 cases of 'a'/'a', 4 of 'a'/'b', 4 of 'b'/'a', and 8 of 'b'/'b').",
+    "The independent checker accurately reconstructs the deletion, cover, anchor, and all 48 complete paths in physical sets without relying on stock modules.",
+    "The six-site bound is structurally minimal for a ternary root with two distinct proper receiver descendants of one source child.",
+    "The text correctly acknowledges the limitations on historical identifiability and explicitly leaves the native handoff open, avoiding any false claims of an unprovided handoff or scheduling priority."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The handoff between the v16.26 atomic deletion and the v16.52 normalizer is explicitly supplied by the test harness and was not found in the audited historical production entries.",
+    "The downstream path alone cannot certify the occurrence of the contraction, as the compact initializer can construct the identical post-cut table directly in the 8 cases where the receiver endpoints differ.",
+    "The atomic event record distinguishes its own history but is not an input to the original anchor, limiting historical identifiability from the receiver's perspective."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Identify a historical caller that passes the v16.26 after-views into the original anchor, or formally prove that no such uninterrupted historical invocation exists.",
+  "verdict": "ACCEPTED"
+}
