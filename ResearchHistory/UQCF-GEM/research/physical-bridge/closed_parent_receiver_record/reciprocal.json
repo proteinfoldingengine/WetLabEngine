@@ -1,0 +1,257 @@
+[
+  {
+    "case_parameters": [
+      2,
+      4,
+      0,
+      0
+    ],
+    "eligible_initially": false,
+    "final_singleton_covers": [
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "first_eligible": {
+      "edit": 72,
+      "pads": [
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "pair": [
+        2,
+        3
+      ]
+    },
+    "first_final_pair": 72,
+    "h": 2,
+    "outer_return_edit": 128,
+    "pair": [
+      2,
+      3
+    ],
+    "physical_leaf_additions": [
+      [
+        27,
+        2
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        29,
+        3
+      ]
+    ],
+    "physical_orders": 24,
+    "projected_final_rows": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "reversed_pair_order_additions": [
+      [
+        24,
+        3
+      ],
+      [
+        29,
+        3
+      ],
+      [
+        27,
+        2
+      ],
+      [
+        32,
+        2
+      ]
+    ],
+    "subset_states": 16,
+    "tested_active_label_orders": 24,
+    "verified_edges": 32
+  },
+  {
+    "case_parameters": [
+      3,
+      4,
+      0,
+      0
+    ],
+    "eligible_initially": false,
+    "final_singleton_covers": [
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "first_eligible": {
+      "edit": 144,
+      "pads": [
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37
+      ],
+      "pair": [
+        3,
+        4
+      ]
+    },
+    "first_final_pair": 144,
+    "h": 3,
+    "outer_return_edit": 258,
+    "pair": [
+      3,
+      4
+    ],
+    "physical_leaf_additions": [
+      [
+        52,
+        3
+      ],
+      [
+        59,
+        3
+      ],
+      [
+        70,
+        3
+      ],
+      [
+        48,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        66,
+        4
+      ]
+    ],
+    "physical_orders": 720,
+    "projected_final_rows": [
+      [
+        0,
+        1,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    "reversed_pair_order_additions": [
+      [
+        48,
+        4
+      ],
+      [
+        55,
+        4
+      ],
+      [
+        66,
+        4
+      ],
+      [
+        52,
+        3
+      ],
+      [
+        59,
+        3
+      ],
+      [
+        70,
+        3
+      ]
+    ],
+    "subset_states": 64,
+    "tested_active_label_orders": 120,
+    "verified_edges": 192
+  }
+]
