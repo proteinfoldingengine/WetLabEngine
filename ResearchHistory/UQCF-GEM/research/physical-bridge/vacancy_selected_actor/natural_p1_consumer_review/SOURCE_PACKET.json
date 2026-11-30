@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "commit": "bcdabff5a43839e60f8cc68868e0863c2b177572",
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition/producer.py",
+      "git_blob": "90108c926299ca7cb66dca6acc4530bafcdb4a7e",
+      "line_ranges": [[1, 27], [63, 78], [81, 133]]
+    },
+    {
+      "commit": "bcdabff5a43839e60f8cc68868e0863c2b177572",
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition/verifier.py",
+      "git_blob": "93fb1a7f40e304fc8fd05767a086b912cf4288a6",
+      "line_ranges": [[1, 18], [76, 97]]
+    },
+    {
+      "commit": "bcdabff5a43839e60f8cc68868e0863c2b177572",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/vacancy_selected_actor/historical.py",
+      "git_blob": "e3ec3e2d363bc637a76d96a619aba640ecfdaac9",
+      "line_ranges": [[1, 80]]
+    },
+    {
+      "commit": "bcdabff5a43839e60f8cc68868e0863c2b177572",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/vacancy_selected_actor/historical.json",
+      "git_blob": "6f9f4416c5896db9debab02121ed72a3cd1c059a",
+      "line_ranges": [[1, 43]]
+    },
+    {
+      "commit": "5edb7634cfe9b094bf46f88c616f27b13ee6a26e",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/incidence_grade_realization/RESULT.md",
+      "git_blob": "d9a0a5b43e5c029adf5926a9ec0b14fd135951c2",
+      "line_ranges": [[1, 15], [19, 41], [72, 86]]
+    },
+    {
+      "commit": "5edb7634cfe9b094bf46f88c616f27b13ee6a26e",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/incidence_grade_realization/ACCEPTANCE.md",
+      "git_blob": "01cf301ccbb02573af6394e304ea56e581a1c2a0",
+      "line_ranges": [[1, 42]]
+    }
+  ]
+}
