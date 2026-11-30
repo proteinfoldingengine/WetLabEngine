@@ -1,0 +1,19 @@
+{
+  "claim": "two natural P1 vacancy gates change inherited-call executability and retained descendant writes; opening donor remains supplied",
+  "documents": {
+    "RESULT.md": "1a82f2979d11bca1b5fc713d25eeed47ee20f8c15a9547ca4031f12354ca79f9",
+    "SOURCE_PACKET.json": "64ad145bf09f0cbc00176a2561652754bcd682a04eaa438235906614ed602a54"
+  },
+  "historical_witness": {
+    "case": 266,
+    "domain": "single deterministic v16.52 archived witness plus one supplied donor-order control; no new campaign",
+    "tree": "F",
+    "k": 3,
+    "q": [2, 2, 2],
+    "mode": "compact",
+    "permutation": "reversal",
+    "original_edits": 20,
+    "control_edits": 22
+  },
+  "native_bridge_status": "NOT_DERIVED"
+}
