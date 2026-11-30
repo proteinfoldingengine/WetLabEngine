@@ -59,7 +59,20 @@ def rejecting_controls():
     overlap_c = [z for z, mask in enumerate(C)
                  if mask & source_root and mask & receiver_root]
     assert overlap_c == [0, 1]
-    assert A == A  # duplicated arm has identical record by construction
+    # Execute the default presentation twice from the duplicated arm and
+    # require identical anchor, receiver-return record, and endpoint.
+    tree = p.TREES["F"]
+    duplicated = []
+    for state in (A, A):
+        trace = []
+        path = p.normalize(state, tree, K, Q, trace=trace)
+        anchor = trace[0]
+        boundary = next(x["end"] for x in trace
+                        if x["kind"] == "child_normalization" and x["child"] == 5)
+        holding = sorted(z for z in range(K) if path[boundary][z] >> 6 & 1)
+        duplicated.append((anchor["pair"], anchor["label"], holding, path[-1]))
+    assert duplicated[0] == duplicated[1]
+    assert duplicated[0][:3] == ([0, 1], 0, [0])
     assert (C[3] & sum(1 << z for z in (2, 3, 4))) == ((1 << 2) | (1 << 4))
     receiver_substitution = A[:]
     receiver_substitution[0] ^= 1 << 6
@@ -67,7 +80,7 @@ def rejecting_controls():
                for x, y in zip(A, receiver_substitution))
     return {
         "missing_deletion_unique_overlap": "REJECTED_TWO_LABEL_OVERLAP",
-        "duplicated_arm_contrast": "REJECTED_IDENTICAL_ARMS",
+        "duplicated_arm_contrast": "REJECTED_BY_IDENTICAL_STOCK_RECORD_AND_ENDPOINT",
         "wrong_expected_label": "REJECTED_BY_EXACT_HOLDING_ASSERTION",
         "receiver_substitution": "REJECTED_CHANGED_RECEIVER_RESTRICTION",
         "delete_label_3_at_source_root": "REJECTED_NONLEAF_SUPPORT",

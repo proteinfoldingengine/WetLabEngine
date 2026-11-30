@@ -42,7 +42,20 @@ def main(path):
     src = 1 << 1
     rec = 1 << 5
     assert [i for i, m in enumerate(PRECURSOR) if m & src and m & rec] == [0, 1]
-    assert STATES[0] == STATES[0]
+    duplicate_facts = []
+    for state in (list(STATES[0]), list(STATES[0])):
+        duplicate_events = []
+        duplicate_route = stock.normalize(state, tree, 6, q, trace=duplicate_events)
+        duplicate_return = next(event["end"] for event in duplicate_events
+                                if event["kind"] == "child_normalization"
+                                and event["child"] == 5)
+        duplicate_holding = sorted(label for label in range(6)
+                                   if duplicate_route[duplicate_return][label] >> 6 & 1)
+        duplicate_facts.append((duplicate_events[0]["pair"],
+                                duplicate_events[0]["label"],
+                                duplicate_holding, duplicate_route[-1]))
+    assert duplicate_facts[0] == duplicate_facts[1]
+    assert duplicate_facts[0][:3] == ([0, 1], 0, [0])
     assert PRECURSOR[3] & ((1 << 2) | (1 << 3) | (1 << 4))
     altered_receiver = list(STATES[0]); altered_receiver[0] ^= 1 << 6
     assert any((a ^ b) & sum(1 << z for z in (5, 6, 7, 8))
