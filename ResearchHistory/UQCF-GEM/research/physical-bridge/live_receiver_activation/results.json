@@ -1,0 +1,126 @@
+{
+  "six_site_closure": {
+    "a": {
+      "normalization_first": {
+        "root_covers": [
+          2
+        ],
+        "states": 18
+      },
+      "withdrawal_first": {
+        "root_covers": [
+          2
+        ],
+        "states": 18
+      }
+    },
+    "c": {
+      "normalization_first": {
+        "root_covers": [
+          2
+        ],
+        "states": 18
+      },
+      "withdrawal_first": {
+        "root_covers": [
+          3
+        ],
+        "states": 6
+      }
+    }
+  },
+  "six_site_parent": {
+    "a": {
+      "crossed_leaf_flip": 72,
+      "initial_positive_trigger": 0,
+      "matched_parent_response": 72,
+      "verified_inverse_gain": 72
+    },
+    "c": {
+      "crossed_leaf_flip": 72,
+      "initial_positive_trigger": 72,
+      "matched_parent_response": 72,
+      "verified_inverse_gain": 72
+    }
+  },
+  "six_site_probe": {
+    "arms": {
+      "a": {
+        "ever_active": 0,
+        "peak_cover": 1,
+        "presentations": 72,
+        "projected_frames": 912
+      },
+      "c": {
+        "ever_active": 0,
+        "peak_cover": 1,
+        "presentations": 72,
+        "projected_frames": 912
+      }
+    },
+    "first_active_example": null,
+    "matched_terminal_tables": 72
+  },
+  "ten_site_probe": {
+    "arms": {
+      "a": {
+        "ever_active": 0,
+        "peak_cover": 1,
+        "presentations": 288,
+        "projected_frames": 7488
+      },
+      "c": {
+        "active_frames": 1152,
+        "ever_active": 288,
+        "peak_cover": 2,
+        "presentations": 288,
+        "projected_frames": 7488
+      }
+    },
+    "first_active_example": {
+      "certified_path_edits": 3,
+      "edit_index": 5,
+      "leg_edits": [
+        1,
+        2
+      ],
+      "outer_preorder": [
+        "O",
+        "S",
+        "B",
+        "R",
+        "u",
+        "u0",
+        "u1",
+        "v",
+        "v0",
+        "v1"
+      ],
+      "palette": [
+        "a",
+        "b",
+        "c"
+      ],
+      "receiver_rows": [
+        "ac",
+        "ac",
+        "c",
+        "ac",
+        "ac",
+        "a",
+        "a"
+      ],
+      "receiver_sites": [
+        "R",
+        "u",
+        "u0",
+        "u1",
+        "v",
+        "v0",
+        "v1"
+      ],
+      "source": "c"
+    },
+    "matched_terminal_tables": 288
+  }
+}
