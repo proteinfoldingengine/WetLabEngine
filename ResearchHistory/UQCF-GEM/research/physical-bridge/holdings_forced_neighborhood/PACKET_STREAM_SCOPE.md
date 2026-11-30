@@ -1,0 +1,3 @@
+# Prospective test of a single packet history
+
+On the eight-label balanced family, recover the hidden perfect matching using one evolving preparation per trial. Give the decoder the palette and family, plus the counts returned by its own M1 requests. Try pivoting on one unresolved label and querying the others with that donor. Preserve changes between queries. Check every matching against the archived flat worker, and separately check nested certificates against both the initial targets and the targets immediately preceding each call. Record failures. Probe choice is external. No autonomous initiation claim.
