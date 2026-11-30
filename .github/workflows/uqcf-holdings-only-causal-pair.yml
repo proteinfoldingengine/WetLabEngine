@@ -1,0 +1,73 @@
+name: Reproduce holdings-only causal pairs and unbounded tree controls
+on:
+  push:
+    branches: [research/uqcf-holdings-only-causal-pair]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      STUDY: ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_only_causal_pair
+      BRIDGE: ResearchHistory/UQCF-GEM/research/physical-bridge
+      FCV: ResearchHistory/UQCF-GEM/foundational-closure-verification
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_only_causal_pair
+            ResearchHistory/UQCF-GEM/research/physical-bridge/intrinsic_pruning_frontier
+            ResearchHistory/UQCF-GEM/research/physical-bridge/one_loss_remote_receiver_geometry
+            ResearchHistory/UQCF-GEM/foundational-closure-verification
+            ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction
+            ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent
+            .github/workflows
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Save scientific source and runtime
+        shell: bash
+        run: |
+          mkdir -p evidence
+          git rev-parse HEAD > evidence/checkout-sha.txt
+          test "$(cat evidence/checkout-sha.txt)" = "$GITHUB_SHA"
+          git rev-parse HEAD:.github/workflows/uqcf-holdings-only-causal-pair.yml > evidence/workflow-blob.txt
+          python -VV > evidence/python.txt
+          git archive --format=zip HEAD "$STUDY" "$BRIDGE/intrinsic_pruning_frontier" "$BRIDGE/one_loss_remote_receiver_geometry" .github/workflows/uqcf-holdings-only-causal-pair.yml > evidence/source.zip
+      - name: Reconstruct all causal certificates and check the historical cover change
+        shell: bash
+        run: |
+          set -o pipefail
+          out="$GITHUB_WORKSPACE/evidence"
+          cd "$STUDY"
+          sha256sum -c SHA256SUMS | tee "$out/package-checksums.log"
+          python -B study.py "$out/replayed" | tee "$out/study.log"
+          python -B unbounded.py "$out/replayed" | tee "$out/unbounded.log"
+          python -B cover.py "$out/replayed" | tee "$out/cover.log"
+          python -B audit.py "$out/replayed" | tee "$out/verification.log"
+          diff -qr results "$out/replayed"
+      - name: Run inherited regressions and certificates
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m pip install sympy==1.13.3 mpmath==1.3.0
+          python -m pip freeze > evidence/dependencies.txt
+          (cd "$FCV" && python tests/test_fcv.py) 2>&1 | tee evidence/foundation-tests.log
+          (cd ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction && python -m unittest -v test_pruning_consistency_audit) 2>&1 | tee evidence/pruning-tests.log
+          (cd ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent && python -m unittest -v && python gate.py) 2>&1 | tee evidence/descent-tests.log
+          (cd "$FCV" && python produce_certificates.py && python verify_certificates.py) 2>&1 | tee evidence/foundation-verification.log
+      - name: Hash execution evidence
+        if: always()
+        shell: bash
+        run: |
+          cd evidence
+          find . -type f ! -path ./SHA256SUMS -print0 | LC_ALL=C sort -z | xargs -0 -r sha256sum > SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: holdings-only-causal-pair-${{ github.sha }}
+          if-no-files-found: error
+          path: evidence
