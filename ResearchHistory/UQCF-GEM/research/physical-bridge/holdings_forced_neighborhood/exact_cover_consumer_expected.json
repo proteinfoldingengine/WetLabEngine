@@ -1,0 +1,25 @@
+{
+  "archive_identity_indices": [
+    8787,
+    8757,
+    8677
+  ],
+  "census": {
+    "also_named_sizes_and_width_two": 12,
+    "fixed_footprints_and_rank": 726
+  },
+  "endpoint_detours": [
+    {
+      "edits_to_reverse_first_loss": 2,
+      "other_site": 1,
+      "toggled_label": 1
+    },
+    {
+      "edits_to_reverse_first_loss": 2,
+      "other_site": 2,
+      "toggled_label": 0
+    }
+  ],
+  "matched_presentations": 576,
+  "one_site_presentations": 576
+}
