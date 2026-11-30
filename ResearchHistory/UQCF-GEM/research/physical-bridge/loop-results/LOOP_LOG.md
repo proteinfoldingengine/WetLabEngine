@@ -38,3 +38,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none used.
 - Next: Q872 - does the single-step merge count |B_y| (Q867.4, the only recorded history datum) carry source contrast or a receiver-owned record? Dedup Q867.4, Q868.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 15:20 MST - Q872
+- Question: does the merge count |B_y| carry source contrast or a receiver-owned record?
+- Result: EXACT negative. Count is source-independent inclusion data (source dependence only under S1); count-weighted effects are fixed multiples of 1_y, so Q868 coalescence applies; count is source-anonymous, not receiver-owned. Benchmark m0/m1/m2.
+- RESULT: 2026-11-30_1520_q872_RESULT.md (sha256 5da2a7595c43bea98b0f37ce2014eedfe62d9493bdd258797dbea3fa3c7d7d2a).
+- SUPPLIED: none used (S1 named).
+- Also: GPT 7292602643 reviewed Q871 and corrected the restatement (nonrejoin sufficient, not necessary; alternatives: earlier justified acquisition, nonrejoin, earned external receiver-owned carrier) - accepted locally. GPT 7292530117: 96/96 archive splices rejoin - consistent.
+- Next: Q873 - earlier justified acquisition while tables still differ.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
