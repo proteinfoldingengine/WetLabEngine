@@ -1,0 +1,140 @@
+{
+  "current_parent_table_classes": [
+    {
+      "class_sizes": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "h": 2,
+      "q": 3
+    },
+    {
+      "class_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        7,
+        7
+      ],
+      "h": 2,
+      "q": 4
+    },
+    {
+      "class_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        5
+      ],
+      "h": 3,
+      "q": 3
+    },
+    {
+      "class_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        11,
+        11
+      ],
+      "h": 3,
+      "q": 4
+    }
+  ],
+  "substitutions": [
+    {
+      "actual_donor_commands": 3,
+      "h": 2,
+      "q": 3,
+      "reverse": 0,
+      "slot_values": 4
+    },
+    {
+      "actual_donor_commands": 3,
+      "h": 2,
+      "q": 3,
+      "reverse": 1,
+      "slot_values": 4
+    },
+    {
+      "actual_donor_commands": 6,
+      "h": 2,
+      "q": 4,
+      "reverse": 0,
+      "slot_values": 7
+    },
+    {
+      "actual_donor_commands": 6,
+      "h": 2,
+      "q": 4,
+      "reverse": 1,
+      "slot_values": 7
+    },
+    {
+      "actual_donor_commands": 4,
+      "h": 3,
+      "q": 3,
+      "reverse": 0,
+      "slot_values": 5
+    },
+    {
+      "actual_donor_commands": 4,
+      "h": 3,
+      "q": 3,
+      "reverse": 1,
+      "slot_values": 5
+    },
+    {
+      "actual_donor_commands": 10,
+      "h": 3,
+      "q": 4,
+      "reverse": 0,
+      "slot_values": 11
+    },
+    {
+      "actual_donor_commands": 10,
+      "h": 3,
+      "q": 4,
+      "reverse": 1,
+      "slot_values": 11
+    }
+  ],
+  "totals": {
+    "assignment_exact_records": 92,
+    "byte_matched_archived_M6": 92,
+    "byte_matched_archived_M9": 4,
+    "one_slot_exact_records": 92,
+    "runs_reading_no_slot": 38,
+    "runs_reading_one_slot": 54
+  }
+}

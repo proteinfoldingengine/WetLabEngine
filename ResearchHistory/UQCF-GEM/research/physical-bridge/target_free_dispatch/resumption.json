@@ -1,0 +1,67 @@
+{
+  "focal_124": {
+    "markers": [
+      0
+    ],
+    "remaining_nested_edits": 32,
+    "remaining_parent_edits": 16
+  },
+  "panel": {
+    "acceptances": 568,
+    "active_starts": 496,
+    "completed_stops": 72,
+    "first_row_acceptances": 333,
+    "frames": 19466,
+    "runs": 92
+  },
+  "registered": {
+    "acceptances": 19,
+    "active_starts": 15,
+    "completed_stops": 4,
+    "first_row_acceptances": 0,
+    "frames": 734,
+    "runs": 4
+  },
+  "registered_cases": [
+    {
+      "acceptances": 2,
+      "active_starts": 1,
+      "completed_stops": 1,
+      "first_row_acceptances": 0,
+      "frames": 69,
+      "h": 2,
+      "q": 3,
+      "runs": 1
+    },
+    {
+      "acceptances": 5,
+      "active_starts": 4,
+      "completed_stops": 1,
+      "first_row_acceptances": 0,
+      "frames": 169,
+      "h": 2,
+      "q": 4,
+      "runs": 1
+    },
+    {
+      "acceptances": 3,
+      "active_starts": 2,
+      "completed_stops": 1,
+      "first_row_acceptances": 0,
+      "frames": 125,
+      "h": 3,
+      "q": 3,
+      "runs": 1
+    },
+    {
+      "acceptances": 9,
+      "active_starts": 8,
+      "completed_stops": 1,
+      "first_row_acceptances": 0,
+      "frames": 371,
+      "h": 3,
+      "q": 4,
+      "runs": 1
+    }
+  ]
+}

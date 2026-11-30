@@ -1,0 +1,57 @@
+{
+  "at_edit_124": {
+    "candidates_one_row": [
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "candidates_two_rows": [
+      [
+        7,
+        0
+      ]
+    ],
+    "complete_remaining_edits": 16,
+    "physical_parent_step": 76,
+    "recovered_from": [
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  },
+  "examples": {
+    "correct_suffix": {
+      "command": [
+        7,
+        0
+      ],
+      "nested_edit": 104,
+      "parent_step": 64
+    },
+    "refused": {
+      "command": [
+        7,
+        0
+      ],
+      "nested_edit": 105,
+      "parent_step": 65
+    }
+  },
+  "full_trajectories_with_same_two_rows": {
+    "(7, 0)": 53
+  },
+  "restart_outcomes_at_parent_boundaries": {
+    "correct_suffix": 6,
+    "refused": 23
+  }
+}

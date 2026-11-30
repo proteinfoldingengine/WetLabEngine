@@ -1,0 +1,134 @@
+[
+  {
+    "entire_prefix": {
+      "ambiguous_decision": 2,
+      "ambiguous_suffix": 2,
+      "distinct_observations": 506,
+      "max_distinct_outcomes": 4,
+      "multiple_distinct_swaps": 2,
+      "observations_at_a_decision": 41,
+      "one_complete_suffix": 39,
+      "one_decision": 39,
+      "recognized_by_structural_decoder": 23,
+      "stop_and_swap": 1,
+      "wait_and_swap": 0,
+      "wait_only": 465
+    },
+    "h": 2,
+    "q": 3,
+    "state_only": {
+      "ambiguous_decision": 2,
+      "ambiguous_suffix": 2,
+      "distinct_observations": 506,
+      "max_distinct_outcomes": 4,
+      "multiple_distinct_swaps": 2,
+      "observations_at_a_decision": 41,
+      "one_complete_suffix": 39,
+      "one_decision": 39,
+      "recognized_by_structural_decoder": 23,
+      "stop_and_swap": 1,
+      "wait_and_swap": 0,
+      "wait_only": 465
+    },
+    "structurally_recognized_visits": 23
+  },
+  {
+    "entire_prefix": {
+      "ambiguous_decision": 2,
+      "ambiguous_suffix": 2,
+      "distinct_observations": 2109,
+      "max_distinct_outcomes": 7,
+      "multiple_distinct_swaps": 2,
+      "observations_at_a_decision": 157,
+      "one_complete_suffix": 155,
+      "one_decision": 155,
+      "recognized_by_structural_decoder": 118,
+      "stop_and_swap": 1,
+      "wait_and_swap": 0,
+      "wait_only": 1952
+    },
+    "h": 2,
+    "q": 4,
+    "state_only": {
+      "ambiguous_decision": 2,
+      "ambiguous_suffix": 2,
+      "distinct_observations": 2107,
+      "max_distinct_outcomes": 7,
+      "multiple_distinct_swaps": 2,
+      "observations_at_a_decision": 157,
+      "one_complete_suffix": 155,
+      "one_decision": 155,
+      "recognized_by_structural_decoder": 118,
+      "stop_and_swap": 1,
+      "wait_and_swap": 0,
+      "wait_only": 1950
+    },
+    "structurally_recognized_visits": 118
+  },
+  {
+    "entire_prefix": {
+      "ambiguous_decision": 2,
+      "ambiguous_suffix": 2,
+      "distinct_observations": 1147,
+      "max_distinct_outcomes": 5,
+      "multiple_distinct_swaps": 2,
+      "observations_at_a_decision": 70,
+      "one_complete_suffix": 68,
+      "one_decision": 68,
+      "recognized_by_structural_decoder": 45,
+      "stop_and_swap": 1,
+      "wait_and_swap": 0,
+      "wait_only": 1077
+    },
+    "h": 3,
+    "q": 3,
+    "state_only": {
+      "ambiguous_decision": 2,
+      "ambiguous_suffix": 2,
+      "distinct_observations": 1146,
+      "max_distinct_outcomes": 5,
+      "multiple_distinct_swaps": 2,
+      "observations_at_a_decision": 70,
+      "one_complete_suffix": 68,
+      "one_decision": 68,
+      "recognized_by_structural_decoder": 45,
+      "stop_and_swap": 1,
+      "wait_and_swap": 0,
+      "wait_only": 1076
+    },
+    "structurally_recognized_visits": 45
+  },
+  {
+    "entire_prefix": {
+      "ambiguous_decision": 2,
+      "ambiguous_suffix": 2,
+      "distinct_observations": 7447,
+      "max_distinct_outcomes": 11,
+      "multiple_distinct_swaps": 2,
+      "observations_at_a_decision": 451,
+      "one_complete_suffix": 449,
+      "one_decision": 449,
+      "recognized_by_structural_decoder": 382,
+      "stop_and_swap": 1,
+      "wait_and_swap": 0,
+      "wait_only": 6996
+    },
+    "h": 3,
+    "q": 4,
+    "state_only": {
+      "ambiguous_decision": 2,
+      "ambiguous_suffix": 2,
+      "distinct_observations": 7439,
+      "max_distinct_outcomes": 11,
+      "multiple_distinct_swaps": 2,
+      "observations_at_a_decision": 451,
+      "one_complete_suffix": 449,
+      "one_decision": 449,
+      "recognized_by_structural_decoder": 382,
+      "stop_and_swap": 1,
+      "wait_and_swap": 0,
+      "wait_only": 6988
+    },
+    "structurally_recognized_visits": 382
+  }
+]

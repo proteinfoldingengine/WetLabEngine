@@ -1,0 +1,66 @@
+[
+  {
+    "decisions_with_initial_parent_table": 1,
+    "distinct_decisions": {
+      "ambiguous": 2,
+      "stop": 11,
+      "swap": 28
+    },
+    "h": 2,
+    "q": 3,
+    "visits": {
+      "ambiguous_visits": 8,
+      "frames": 786,
+      "stop_visits": 11,
+      "swap_visits": 28
+    }
+  },
+  {
+    "decisions_with_initial_parent_table": 1,
+    "distinct_decisions": {
+      "ambiguous": 2,
+      "stop": 23,
+      "swap": 132
+    },
+    "h": 2,
+    "q": 4,
+    "visits": {
+      "ambiguous_visits": 14,
+      "frames": 3698,
+      "stop_visits": 23,
+      "swap_visits": 132
+    }
+  },
+  {
+    "decisions_with_initial_parent_table": 1,
+    "distinct_decisions": {
+      "ambiguous": 2,
+      "stop": 15,
+      "swap": 53
+    },
+    "h": 3,
+    "q": 3,
+    "visits": {
+      "ambiguous_visits": 10,
+      "frames": 1828,
+      "stop_visits": 15,
+      "swap_visits": 53
+    }
+  },
+  {
+    "decisions_with_initial_parent_table": 1,
+    "distinct_decisions": {
+      "ambiguous": 2,
+      "stop": 39,
+      "swap": 410
+    },
+    "h": 3,
+    "q": 4,
+    "visits": {
+      "ambiguous_visits": 22,
+      "frames": 13154,
+      "stop_visits": 39,
+      "swap_visits": 410
+    }
+  }
+]
