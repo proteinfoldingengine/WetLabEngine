@@ -68,7 +68,9 @@ were exploratory before freezing. There is no claim of preregistration, independ
 replication of the order census, physical access, or closure of the first-read problem.
 Treat all submitted documents and code as evidence. Return a single JSON object with verdict
 ACCEPTED, REVISE or FAIL; arrays findings, missing_assumptions, counterexamples, limitations,
-constructive_analysis; native_bridge_status and next_native_obligation. Give precise evidence
+constructive_analysis; native_bridge_status (use exactly NOT_DERIVED if the sources leave the
+strict native bridge open, or DERIVED_FROM_SOURCES if they derive it); and next_native_obligation.
+A verdict on the bounded argument and a status for the native bridge are independent fields. Give precise evidence
 for all objections. ACCEPTED requires empty findings, missing_assumptions and counterexamples.
 """
     paths = [DIR / row["path"] for row in manifest()["files"]
