@@ -1,0 +1,46 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": 15409365981,
+      "bytes": 88124,
+      "digest": "sha256:39d3b4b831710adae2bd06f63ab064109c09b25a4c8f496a7fb0f93b632d1d22",
+      "name": "leaf-next-edit-review"
+    },
+    {
+      "artifact_id": 15409196312,
+      "bytes": 2195,
+      "digest": "sha256:71e018c7930fbe318e65bc9871286c000541aef49aef8196643752f70a682865",
+      "name": "leaf-next-edit-replay"
+    },
+    {
+      "artifact_id": 15407802214,
+      "bytes": 88931,
+      "digest": "sha256:c63f426a5d31e3b409648473a8794bcd797dec06b495ac87b6ff5650d462d33f",
+      "name": "leaf-next-edit-publication"
+    }
+  ],
+  "downloaded_and_verified": true,
+  "jobs": [
+    {
+      "conclusion": "success",
+      "id": 142075581313,
+      "name": "replay"
+    },
+    {
+      "conclusion": "success",
+      "id": 142075652006,
+      "name": "independent-review"
+    },
+    {
+      "conclusion": "success",
+      "id": 142076103004,
+      "name": "publication"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "raw_response_sha256": "c7e3b0ffe427a21ce32f6360c4fc5c5e0f35d535fc4001cf692fd3558953a5e2",
+  "review_verdict": "ACCEPTED",
+  "run": 46483152630,
+  "scientific_sha": "c2d9ed5f924ae0bad9b3c0109d2b33d5827857a5",
+  "workflow_sha": "919e80eb980ec8d74499e07be6a56a86649d4855"
+}
