@@ -1,0 +1,74 @@
+{
+  "certificate_pairs": {
+    "(1, 0, 2)": {
+      "certificate_indices": [
+        519,
+        787,
+        1663
+      ],
+      "identity_order_index": 787,
+      "physical_arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "presentations": 6
+    },
+    "(2, 1, 0)": {
+      "certificate_indices": [
+        519,
+        787,
+        1663
+      ],
+      "identity_order_index": 1663,
+      "physical_arcs": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "presentations": 6
+    }
+  },
+  "fixed_target_census": {
+    "2": {
+      "directed_trees_for_one_full_cycle": 2,
+      "distinct_encoded_stock_inputs": 2,
+      "presentations": 4,
+      "undirected_trees_for_one_full_cycle": 1
+    },
+    "3": {
+      "directed_trees_for_one_full_cycle": 6,
+      "distinct_encoded_stock_inputs": 6,
+      "presentations": 36,
+      "undirected_trees_for_one_full_cycle": 3
+    },
+    "4": {
+      "directed_trees_for_one_full_cycle": 20,
+      "distinct_encoded_stock_inputs": 24,
+      "presentations": 576,
+      "undirected_trees_for_one_full_cycle": 10
+    },
+    "5": {
+      "directed_trees_for_one_full_cycle": 70,
+      "distinct_encoded_stock_inputs": 120,
+      "presentations": 14400,
+      "undirected_trees_for_one_full_cycle": 35
+    },
+    "6": {
+      "directed_trees_for_one_full_cycle": 252,
+      "distinct_encoded_stock_inputs": 720,
+      "presentations": 518400,
+      "undirected_trees_for_one_full_cycle": 126
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "detour": {
+    "detour_swap_edges": [
+      "XZ",
+      "YZ",
+      "XZ"
+    ],
+    "exact_cover": 3,
+    "primitive_edits": 18,
+    "start_record": 787,
+    "stock_swap_edges": [
+      "XY"
+    ]
+  },
+  "held_out": {
+    "directed": 924,
+    "exact_candidate_set_match": true,
+    "per_root": 132,
+    "postorder_orders_verified": 924,
+    "sites": 7,
+    "undirected": 462,
+    "visit_orders": 5040
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "focal": {
+    "compared_equal_entry_site_instances": 51840,
+    "differential_writes_at_equal_entry": 0,
+    "distinct_exterior_rewrite_in_some_arm": 17280,
+    "lift_example": {
+      "palette": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "sites": [
+        "S",
+        "AC1",
+        "AC2",
+        "AD1",
+        "BD",
+        "AD2"
+      ]
+    },
+    "opposite_parity_by_exterior_pair": {
+      "AC1/AC2": 0,
+      "AC1/AD1": 17280,
+      "AC1/AD2": 17280,
+      "AC1/BD": 0,
+      "AC2/AD1": 17280,
+      "AC2/AD2": 17280,
+      "AC2/BD": 0,
+      "AD1/AD2": 0,
+      "AD1/BD": 17280,
+      "BD/AD2": 17280
+    },
+    "opposite_total_parity": 17280,
+    "physical_sets_with_different_activity": {
+      "AC1,AC2,BD": 8640,
+      "S,AD1,AD2": 8640
+    },
+    "presentations": 17280,
+    "site_rewrite_difference_counts": {
+      "AC1": 8640,
+      "AC2": 8640,
+      "AD1": 8640,
+      "AD2": 8640,
+      "BD": 8640,
+      "S": 8640
+    },
+    "spare_writes": 0
+  },
+  "normalizer_sha256": "e6a0338a682220a59918ccc7e4e4ff42e4ab55f86b6822ec32e771c219cb7376",
+  "paired_order_census": [
+    {
+      "colors": 2,
+      "fixed_palette_two_color_checks": 36,
+      "leaves": 3,
+      "ordered_state_pairs": 36
+    },
+    {
+      "colors": 2,
+      "fixed_palette_two_color_checks": 196,
+      "leaves": 4,
+      "ordered_state_pairs": 196
+    },
+    {
+      "colors": 2,
+      "fixed_palette_two_color_checks": 900,
+      "leaves": 5,
+      "ordered_state_pairs": 900
+    },
+    {
+      "colors": 2,
+      "fixed_palette_two_color_checks": 3844,
+      "leaves": 6,
+      "ordered_state_pairs": 3844
+    },
+    {
+      "colors": 3,
+      "fixed_palette_two_color_checks": 0,
+      "leaves": 4,
+      "ordered_state_pairs": 1296
+    },
+    {
+      "colors": 3,
+      "fixed_palette_two_color_checks": 0,
+      "leaves": 5,
+      "ordered_state_pairs": 22500
+    },
+    {
+      "colors": 4,
+      "fixed_palette_two_color_checks": 0,
+      "leaves": 5,
+      "ordered_state_pairs": 57600
+    }
+  ],
+  "rank_three_fixed_order": {
+    "(False, True)": 8,
+    "(True, False)": 8,
+    "(True, True)": 8
+  }
+}
