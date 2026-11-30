@@ -1,0 +1,31 @@
+{
+  "run_id": 46496268612,
+  "run_url": "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46496268612",
+  "scientific_sha": "604e9fd35fe8178fc44d1e8cec759197b7023b7d",
+  "workflow_sha": "d8e0812d74bacddf8e3be3b44e6ef389c78e8df4",
+  "model": "gemini-3.1-pro-preview",
+  "verdict": "ACCEPTED",
+  "native_bridge_status": "NOT_DERIVED",
+  "response_sha256": "0671d79250b519b0dba68658ee591c7db7bf9f1970281f91175134c95f899736",
+  "artifacts": [
+    {
+      "id": 15415475524,
+      "name": "trim-correction-replay",
+      "bytes": 929,
+      "sha256": "67472999578f9aa8b73ad80f76ba551fe7e29af19a585800a2154c1bd64659b7"
+    },
+    {
+      "id": 15413154310,
+      "name": "trim-correction-review",
+      "bytes": 44314,
+      "sha256": "c4b110ff09c2f0eb5a80bd7b1bf7404dd88069c5c1367a369a5b6d0b0010b578"
+    },
+    {
+      "id": 15413822932,
+      "name": "trim-correction-publication",
+      "bytes": 45084,
+      "sha256": "f74fadfe0fce57ff687ba3241114f5241da655c968aca14f45b672295a3c2eae"
+    }
+  ],
+  "downloaded_and_hashed_utc": "2026-11-30T19:34Z"
+}
