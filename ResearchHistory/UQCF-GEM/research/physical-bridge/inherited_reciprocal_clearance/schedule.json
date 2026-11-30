@@ -1,0 +1,64 @@
+[
+  {
+    "deletion_schedules": {
+      "nonreciprocal": 2,
+      "reciprocal": 2
+    },
+    "encodings": 24,
+    "exclusive_width": 2,
+    "first_nonreciprocal": {
+      "left_deletions": [
+        0,
+        1
+      ],
+      "left_map": {
+        "0": 2,
+        "1": 3
+      },
+      "right_deletions": [
+        3,
+        2
+      ],
+      "right_map": {
+        "2": 1,
+        "3": 0
+      }
+    },
+    "matchings": 2,
+    "presentations_per_matching": 12,
+    "stop_at_union_child_edits": 0
+  },
+  {
+    "deletion_schedules": {
+      "nonreciprocal": 30,
+      "reciprocal": 6
+    },
+    "encodings": 720,
+    "exclusive_width": 3,
+    "first_nonreciprocal": {
+      "left_deletions": [
+        0,
+        1,
+        2
+      ],
+      "left_map": {
+        "0": 3,
+        "1": 4,
+        "2": 5
+      },
+      "right_deletions": [
+        3,
+        5,
+        4
+      ],
+      "right_map": {
+        "3": 0,
+        "4": 2,
+        "5": 1
+      }
+    },
+    "matchings": 6,
+    "presentations_per_matching": 120,
+    "stop_at_union_child_edits": 0
+  }
+]

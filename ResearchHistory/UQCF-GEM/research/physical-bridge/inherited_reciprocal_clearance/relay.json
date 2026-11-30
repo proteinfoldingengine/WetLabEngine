@@ -1,0 +1,152 @@
+{
+  "examples": {
+    "any": {
+      "case": [
+        2,
+        3,
+        2,
+        0
+      ],
+      "clearance_starts": [
+        42,
+        52,
+        58
+      ],
+      "first": [
+        20,
+        28,
+        2,
+        3
+      ],
+      "first_tight": true,
+      "joint": 3,
+      "leaf": 11,
+      "newly_at_second_source": false,
+      "next_holding": 0,
+      "prior": 0,
+      "prior_candidates": [
+        4
+      ],
+      "received": 3,
+      "second": [
+        28,
+        36,
+        3,
+        4
+      ],
+      "second_candidates": [
+        4
+      ],
+      "second_tight": true,
+      "third_keeps": false,
+      "third_leaf": 14,
+      "third_prior": 0,
+      "third_row": 4,
+      "third_unedited_since_entry": true,
+      "third_unedited_since_first_swap": true
+    },
+    "newly_located_tight": {
+      "case": [
+        2,
+        4,
+        7,
+        0
+      ],
+      "clearance_starts": [
+        121,
+        129,
+        126
+      ],
+      "first": [
+        72,
+        76,
+        7,
+        11
+      ],
+      "first_tight": true,
+      "joint": 11,
+      "leaf": 36,
+      "newly_at_second_source": true,
+      "next_holding": 3,
+      "prior": 1,
+      "prior_candidates": [],
+      "received": 2,
+      "second": [
+        76,
+        80,
+        8,
+        11
+      ],
+      "second_candidates": [
+        11
+      ],
+      "second_tight": true,
+      "third_keeps": true,
+      "third_leaf": 27,
+      "third_prior": 3,
+      "third_row": 8,
+      "third_unedited_since_entry": false,
+      "third_unedited_since_first_swap": true
+    },
+    "untouched_tight": {
+      "case": [
+        2,
+        3,
+        2,
+        0
+      ],
+      "clearance_starts": [
+        42,
+        52,
+        58
+      ],
+      "first": [
+        20,
+        28,
+        2,
+        3
+      ],
+      "first_tight": true,
+      "joint": 3,
+      "leaf": 11,
+      "newly_at_second_source": false,
+      "next_holding": 0,
+      "prior": 0,
+      "prior_candidates": [
+        4
+      ],
+      "received": 3,
+      "second": [
+        28,
+        36,
+        3,
+        4
+      ],
+      "second_candidates": [
+        4
+      ],
+      "second_tight": true,
+      "third_keeps": false,
+      "third_leaf": 14,
+      "third_prior": 0,
+      "third_row": 4,
+      "third_unedited_since_entry": true,
+      "third_unedited_since_first_swap": true
+    }
+  },
+  "panel": {
+    "both_tight": 70,
+    "cases": 92,
+    "cases_with_relay": 21,
+    "new_source_location": 15,
+    "receipts": 79,
+    "third_holds_through_outer_return": 35,
+    "third_initially_untouched": 27,
+    "third_untouched_since_first": 79
+  },
+  "registered": {
+    "cases": 4,
+    "cases_with_relay": 0,
+    "receipts": 0
+  }
+}
