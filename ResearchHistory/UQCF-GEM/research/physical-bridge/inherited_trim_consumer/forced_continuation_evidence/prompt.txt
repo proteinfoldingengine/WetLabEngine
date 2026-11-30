@@ -1,0 +1,807 @@
+Independently reconstruct and challenge this UQCF-GEM Path-A analytical argument.
+
+The proposed theorem concerns the inherited v16.26 atomic retained-view deletion. It proves exactly
+how the endpoint-free legal deletion set can change after one legal deletion. The strongest positive
+construction uses an original v16.27 paired witness: two first events start from the same table, leave
+site 1 with the same owner fiber, but each after-table admits exactly one legal continuation in the
+same view as the first event. Accepting actual continued occurrence, that second inherited deletion
+writes distinct terminal owner fibers at site 1. The stock archived paths take those continuations.
+
+Reconstruct Theorems 3.1 and 4.1 from the definitions. In particular check whether only the parent of
+the removed leaf can newly become deletable in the changed view, whether only moves at the removed
+site can lose union preservation, and whether the paired singleton legal sets genuinely make the
+endpoint irrelevant in the fixed witness. Check the producer against the immutable stock v16.26
+source and original v16.27 archive. Check the independent checker without relying on producer decision
+functions and inspect all rejecting controls.
+
+Challenge every interpretation boundary. The stock v16.27 legal_steps implementation is endpoint
+filtered; the analytical singleton result, not that software enumerator, must remove endpoint choice
+for the focal arms. Actual atemporal occurrence is accepted input, but an arbitrary mathematical
+deletion is not thereby identified with a physical event. The second deletion is earned only as an
+existing system-side operation consuming the exact retained after-table. A vertex, view index,
+singleton legal move, owner fiber, certificate or software enumeration is not a receiver or available
+observation. Decide whether the proof earns only a same-object event/state/consumer/state trace and
+leaves receiver ownership/access as the first unsupported correspondence.
+
+The disclosed archive scan counts are exploratory diagnostics and are not part of the theorem or a
+new prospectively enumerated campaign. The frozen claim is the general analytical proof plus the two
+fixed original witness arms. Q872 is included to prevent reusing anonymous merge counts as a receiver.
+
+Return JSON with verdict ACCEPTED, REVISE, or FAIL; arrays findings, missing_assumptions,
+counterexamples, limitations, and constructive_analysis; native_bridge_status (exactly NOT_DERIVED
+unless a native receiver and access are actually derived); and next_native_obligation. Give concrete
+evidence for objections. ACCEPTED requires empty findings, missing_assumptions, and counterexamples.
+
+DOCUMENT ResearchHistory/UQCF-GEM/research/physical-bridge/inherited_trim_consumer/FORCED_CONTINUATION_RECORD.md - 7876 bytes
+# Forced continuation writes a retained owner-fiber contrast
+
+Date: 2026-11-30 America/Phoenix.  Status: strongest positive analytical
+construction frozen before verification code.  Proposed category B result in
+support of the operation-first Path-A trace; not a physical receiver result.
+
+## 1. New inherited source and target
+
+The new source unavailable to the matched-trim attempt is the original v16.26
+atomic retained-view deletion together with v16.27's consecutive use of an
+event's actual `after` table as the next event's input.  The stock v16.27
+enumerator filters by a supplied endpoint, but the theorem below proves that
+the focal continuation is already the only endpoint-free legal atomic move.
+Thus the endpoint does not choose that continuation in the focal arms.
+
+The target is a same-provenance two-step trace.  Two first deletions start from
+the same table and leave the candidate site with the same owner fiber.  The
+current retained table then determines a unique legal second deletion, and
+that inherited deletion writes different terminal owner fibers at the same
+site.  This earns system-side consumption and a retained mathematical
+distinction.  It does not identify that site with a physical receiver or make
+the owner fiber accessible to one.
+
+## 2. Frozen objects
+
+Let `p` be a finite rooted parent map.  A retained table
+`S=(S_0,...,S_{m-1})` is a tuple of nonempty ancestor-closed vertex sets, each
+containing the root.  Its owner fiber is
+
+`O_S(v) = { i : v in S_i }`.
+
+The union is `U(S)=union_i S_i`.  For a nonroot `u in S_i`, the inherited
+atomic deletion `d=(i,u)` is legal exactly when
+
+1. `u` is a leaf of the induced view `S_i`; and
+2. `|O_S(u)| >= 2`, so deleting `u` from `S_i` preserves `U(S)`.
+
+Write `D(S)` for the set of all such endpoint-free legal deletions and
+`S-d` for the inherited after-table.  No archive endpoint, priority, order or
+reader is part of `D`.
+
+## 3. Enabled-move locality theorem
+
+**Theorem 3.1.**  Let `d=(i,u)` be legal in `S`, let `a=p(u)`, and put
+`T=S-d`.  Then
+
+`D(T) \ D(S) subset {(i,a)}`.
+
+The candidate `(i,a)` belongs to the difference exactly when `a` is nonroot,
+`u` was the last child of `a` present in `S_i`, and `|O_T(a)| >= 2`.
+
+Every lost move other than the executed `(i,u)` has site `u`; it is a deletion
+`(j,u)` whose union-preservation condition is destroyed when `i` ceases to own
+`u`.  In particular, every move at a site outside `{u,a}` keeps the same
+legality.
+
+**Proof.**  Only the membership of `u` in view `i` changes.  The leaf status in
+every other view is unchanged.  In view `i`, deleting a leaf cannot alter the
+child set of any vertex except its parent `a`; hence only `a` can newly become
+a leaf.  Ownership changes only at `u`, so the union-preservation condition is
+unchanged at every site other than `u`.  This proves the inclusion and the
+stated three conditions for `(i,a)`.  It also shows that a previously legal
+move can be lost only at `u`, apart from the executed move itself.  QED.
+
+**Corollary 3.2 (endpoint-free source-view handoff).**  If
+
+`D(T) = {(i,a)}` and `(i,a) notin D(S)`,
+
+then the actual retained after-table has exactly one legal continuation.  Its
+view `i` is the view changed by the first event and its site is the parent of
+the first cut.  An endpoint-filtered caller that takes this continuation did
+not need its endpoint to select among legal atomic moves.
+
+This is conditional on one more actual deletion occurring.  It does not prove
+universal completion or install an autonomous scheduler.
+
+## 4. Retained owner-fiber write
+
+**Theorem 4.1.**  Fix one precursor `S`, one nonroot site `u` with nonroot
+parent `a`, and distinct views `i != j`.  Suppose both `(i,u)` and `(j,u)` are
+legal.  Let
+
+`T_i=S-(i,u)` and `T_j=S-(j,u)`.
+
+Assume
+
+`D(T_i)={(i,a)}` and D(T_j)={(j,a)}`,
+
+and accept the actual continuation in each arm.  Put
+
+`R_i=T_i-(i,a)` and `R_j=T_j-(j,a)`.
+
+Then
+
+1. `O_S(a)=O_{T_i}(a)=O_{T_j}(a)`: the candidate site's complete owner fiber
+   is the same initially and immediately after either first event;
+2. `O_{R_i}(a)=O_S(a)\{i}` and `O_{R_j}(a)=O_S(a)\{j}`, so the retained outputs
+   are distinct;
+3. the second inherited deletion consumes the exact actual after-table from
+   the first event; its identity is fixed by that table's singleton legal set;
+4. if `D(R_i)=D(R_j)=empty`, the distinct owner fibers are terminal under the
+   inherited same-union deletion grammar.
+
+**Proof.**  The first deletions remove `u`, not `a`, so the owner fiber at `a`
+is unchanged.  The singleton sets make the stated second deletions the only
+legal continuations.  Those deletions remove `a` from view `i` or `j`
+respectively, giving the two displayed fibers.  Distinct views yield distinct
+sets.  Empty terminal legal sets give the final statement.  QED.
+
+This is a source-event -> retained-state -> inherited-consumer -> retained-state
+trace on one indexed table.  It does not yet establish event -> receiver
+record.
+
+## 5. Existing original witness
+
+Use the original v16.27 `((())())` group, cases 2 and 3 (zero-based):
+
+`p=(-1,0,0,1)`,
+`S_x={0,1,3}` and `S_y={0,1,2,3}`.
+
+The common precursor has exactly two endpoint-free legal cuts, `(x,3)` and
+`(y,3)`.  In both arms `O(1)={x,y}` after the first cut.  Direct evaluation of
+the inherited atomic rule gives
+
+- after `(x,3)`: `D={(x,1)}`;
+- after `(y,3)`: `D={(y,1)}`.
+
+Each is the next deletion in the original archived path.  The outputs satisfy
+
+- x-arm: `O(1)={y}`;
+- y-arm: `O(1)={x}`;
+
+and both have empty endpoint-free legal sets.  View `y` is structurally
+distinguished without a numerical name because it alone owns root child 2 in
+the precursor.  Cases 6 and 7 repeat the construction with an additional
+root-only view.
+
+The original certificate is historical evidence, not a newly discovered
+preregistered count.  Its disclosed exploratory scan over 56,498 paths and
+3,881 distinct transitions is diagnostic only and is not needed for Theorems
+3.1 or 4.1.
+
+## 6. Adversarial boundary and controls
+
+The construction fails, as it should, under each of these controls:
+
+1. if `u` is not the last `i`-child of `a`, `(i,a)` is not newly enabled;
+2. if `a` is the root, it cannot be deleted;
+3. if `|O_T(a)|=1`, deleting `(i,a)` would break union preservation;
+4. if another legal move remains, the table does not uniquely determine the
+   next event;
+5. if the continuation does not actually occur, legality alone writes no
+   output;
+6. if the owner fiber is not justified as receiver-owned and accessible, the
+   distinct terminal table rows are not an observation.
+
+The endpoint-filtered stock `legal_steps` is not treated as a physical reader.
+The earned consumer is only the second inherited atomic deletion, whose input
+is the first event's actual retained after-table and whose legality is unique
+without the endpoint.  Actual atemporal occurrence is accepted input, but an
+identification of this mathematical deletion sequence with the physical event
+and a receiver association for `O(a)` remain unearned.
+
+## 7. Credit and next unsupported correspondence
+
+- **Necessary mathematics proposed:** the first atomic deletion can force the
+  identity of the only legal continuation, and the continued inherited
+  operation writes a terminal owner-fiber contrast at a site whose initial
+  owner fiber was identical.
+- **Physical identification:** none.  A vertex, view index, legal move or
+  software enumeration is not a receiver.
+- **First unsupported correspondence:** a native source tying the owner fiber
+  `O(a)` to an identifiable receiver with available access, or another
+  inherited operation that consumes `R_i/R_j` and delivers their distinction
+  to such a receiver.
+
+Path B remains closed.  No probability law, geometry, clock, external
+alignment, tensor split, copy gate, READS graph, instrument or reader is added.
+Broad C3/C4-C6 and physical origin remain open.
+
+END DOCUMENT
+
+DOCUMENT ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/engine.py - 4677 bytes
+from itertools import combinations,product
+import hashlib,json
+GENESIS='v16.26-common-genesis'
+def need(x,m):
+ if not x:raise ValueError(m)
+def parents(raw):
+ p=tuple(raw);need(p and all(type(x)is int for x in p) and p[0]==-1,'parents');need(all(0<=p[i]<len(p) for i in range(1,len(p))),'endpoint');return p
+def view(p,y):
+ y=tuple(y);need(y and 0 in y and len(set(y))==len(y),'view');need(all(type(v)is int and 0<=v<len(p) for v in y),'identity');need(all(v==0 or p[v] in y for v in y),'ancestor');return y
+def h(p,ys):
+ U=set().union(*map(set,ys));a=[1]
+ for v in U:
+  kids={w for w in U if w and p[w]==v}
+  if kids:a.append(min(r for r in range(1,len(ys)+1) if any(kids<=set().union(*(set(ys[i]) for i in S)) for S in combinations(range(len(ys)),r))))
+ return max(a)
+def tau_at(p,ys,v):
+ U=set().union(*map(set,ys));kids={w for w in U if w and p[w]==v}
+ if not kids:return 0
+ return min(r for r in range(1,len(ys)+1) if any(kids<=set().union(*(set(ys[i]) for i in S)) for S in combinations(range(len(ys)),r)))
+def trigger(p,ys,zs,parent):
+ t=tau_at(p,ys,parent);U=set().union(*map(set,ys));kids={w for w in U if w and p[w]==parent}
+ old=[S for S in combinations(range(len(ys)),t) if kids<=set().union(*(set(ys[i]) for i in S))]
+ return bool(old) and all(not kids<=set().union(*(set(zs[i]) for i in S)) for S in old)
+def atomic(raw,before,index,leaf):
+ p=parents(raw);ys=tuple(view(p,y) for y in before);need(type(index)is int and 0<=index<len(ys),'index');y=ys[index];need(leaf in y and leaf!=0,'leaf');need(not any(p[w]==leaf and w in y for w in y),'non-leaf');z=tuple(v for v in y if v!=leaf);zs=list(ys);zs[index]=z;zs=tuple(zs);need(set().union(*map(set,ys))==set().union(*map(set,zs)),'same union');hb,ha=h(p,ys),h(p,zs);par=p[leaf];tr=trigger(p,ys,zs,par)
+ return {'version':'16.26','genesis':GENESIS,'parents':list(p),'before':[list(x) for x in ys],'after':[list(x) for x in zs],'index':index,'leaf':leaf,'parent':par,'tau_before':tau_at(p,ys,par),'tau_after':tau_at(p,zs,par),'h_before':hb,'h_after':ha,'delta_h':ha-hb,'trigger':tr}
+def factor(raw,before,after):
+ p=parents(raw);cur=[view(p,y) for y in before];zs=tuple(view(p,z) for z in after);need(len(cur)==len(zs) and all(set(z)<=set(y) for y,z in zip(cur,zs)),'endpoint');need(set().union(*map(set,cur))==set().union(*map(set,zs)),'same union');hb=h(p,cur);steps=[]
+ while tuple(cur)!=zs:
+  moved=False
+  for i,(y,z) in enumerate(zip(cur,zs)):
+   rem=[v for v in y if v not in z and not any(p[w]==v and w in y and w not in z for w in y)]
+   if rem:
+    d=atomic(p,cur,i,max(rem));steps.append(d);cur=[tuple(x) for x in d['after']];moved=True;break
+  need(moved,'factor')
+ return {'version':'16.26','genesis':GENESIS,'parents':list(p),'before':[list(x) for x in before],'after':[list(x) for x in zs],'h_before':hb,'h_after':h(p,zs),'steps':steps}
+def code(p):
+ ch={v:[] for v in range(len(p))}
+ for w in range(1,len(p)):ch[p[w]].append(w)
+ def rec(v):return '('+''.join(sorted(rec(w) for w in ch[v]))+')'
+ return rec(0)
+def shapes(nmax):
+ d={}
+ for n in range(1,nmax+1):
+  for q in product(*(range(i) for i in range(1,n))):
+   p=(-1,)+q;d.setdefault(code(p),p)
+ return [(k,d[k]) for k in sorted(d,key=lambda x:(len(x),x))]
+def legal(p):
+ out=[]
+ for mask in range(1,1<<len(p),2):
+  y=tuple(i for i in range(len(p)) if mask>>i&1)
+  if all(v==0 or p[v] in y for v in y):out.append(y)
+ return out
+def covers(p):
+ L=legal(p)
+ for n in range(1,min(4,len(L))+1):
+  for ys in combinations(L,n):
+   if set().union(*map(set,ys))==set(range(len(p))):yield ys
+def produce(bound=5):
+ inst=[];total=strict=trigs=0
+ for sc,p in shapes(bound):
+  cnt=inc=tg=0;hist={};dig=hashlib.sha256()
+  for ys in covers(p):
+   for i,y in enumerate(ys):
+    for leaf in y:
+     if leaf and not any(p[w]==leaf and w in y for w in y):
+      try:d=atomic(p,ys,i,leaf)
+      except ValueError:continue
+      cnt+=1;inc+=d['delta_h']==1;tg+=d['trigger'];k=f"{d['h_before']}->{d['h_after']}";hist[k]=hist.get(k,0)+1;dig.update((repr((ys,i,leaf,d['tau_before'],d['tau_after'],d['h_before'],d['h_after'],d['trigger']))+'\n').encode())
+  total+=cnt;strict+=inc;trigs+=tg;inst.append({'code':sc,'parents':list(p),'atomic':cnt,'strict':inc,'triggers':tg,'transitions':hist,'digest':dig.hexdigest()})
+ return {'version':'16.26','genesis':GENESIS,'bound':bound,'atomic':total,'strict':strict,'triggers':trigs,'instances':inst}
+
+if __name__=='__main__':
+ import pathlib
+ d=produce(5);p=pathlib.Path(__file__).resolve().parent/'evidence';p.mkdir(exist_ok=True);(p/'PRODUCTION.json').write_text(json.dumps(d,sort_keys=True,indent=2)+'\n');print(json.dumps({'atomic':d['atomic'],'strict':d['strict'],'triggers':d['triggers'],'shapes':len(d['instances'])}))
+
+END DOCUMENT
+
+DOCUMENT ResearchHistory/UQCF-GEM/demos/v16.27-increment-attribution-closure/engine.py - 2480 bytes
+from itertools import combinations,product
+import importlib.util,pathlib,json,hashlib
+P=pathlib.Path(__file__).resolve().parents[1]/'v16.26-consistency-increment-law'/'engine.py';s=importlib.util.spec_from_file_location('v26',P);v26=importlib.util.module_from_spec(s);s.loader.exec_module(v26)
+def legal_steps(p,cur,target):
+ out=[]
+ for i,(y,z) in enumerate(zip(cur,target)):
+  for leaf in y:
+   if leaf in z or leaf==0:continue
+   if any(p[w]==leaf and w in y for w in y):continue
+   try:d=v26.atomic(p,cur,i,leaf)
+   except ValueError:continue
+   out.append(d)
+ return out
+def paths(p,before,after,limit=20000):
+ out=[]
+ def rec(cur,rows):
+  if tuple(cur)==tuple(after):out.append(rows);return
+  if len(out)>=limit:return
+  for d in legal_steps(p,cur,after):rec(tuple(map(tuple,d['after'])),rows+[d])
+ rec(tuple(before),[]);return out
+def endpoint_cases(bound):
+ for _,p in v26.shapes(bound):
+  L=v26.legal(p)
+  for n in range(1,min(4,len(L))+1):
+   for ys in combinations(L,n):
+    if set().union(*map(set,ys))!=set(range(len(p))):continue
+    pools=[[z for z in L if set(z)<=set(y)] for y in ys]
+    for zs in product(*pools):
+     if set().union(*map(set,zs))!=set(range(len(p))):continue
+     removed=sum(len(set(y)-set(z)) for y,z in zip(ys,zs))
+     if 2<=removed<=5:yield p,ys,zs
+def event_map(path):return {(d['index'],d['leaf']):d['delta_h'] for d in path}
+def witness(p,ys,zs,ps):
+ for a,b in combinations(ps,2):
+  A,B=event_map(a),event_map(b);chg=sorted(k for k in A if A[k]!=B[k])
+  if chg:return {'version':'16.27','parents':list(p),'before':[list(x) for x in ys],'after':[list(x) for x in zs],'path_a':a,'path_b':b,'changed_events':[list(x) for x in chg]}
+def find_witness(bound=4):
+ for p,ys,zs in endpoint_cases(bound):
+  ps=paths(p,ys,zs)
+  if len(ps)>1:
+   w=witness(p,ys,zs,ps)
+   if w:return w
+def produce(bound=4):
+ endpoints=multi=dependent=paths_total=0;first=None;digest=hashlib.sha256()
+ for p,ys,zs in endpoint_cases(bound):
+  ps=paths(p,ys,zs);endpoints+=1;paths_total+=len(ps);multi+=len(ps)>1
+  w=witness(p,ys,zs,ps) if len(ps)>1 else None
+  if w:dependent+=1;first=first or w
+  sig=sorted(tuple(sorted(event_map(x).items())) for x in ps);digest.update((repr((p,ys,zs,sig))+'\n').encode())
+ return {'version':'16.27','bound':bound,'endpoints':endpoints,'multi_path':multi,'path_dependent':dependent,'paths':paths_total,'first_witness':first,'digest':digest.hexdigest()}
+
+if __name__=='__main__':
+ d=produce(4);print(json.dumps(d,sort_keys=True));
+
+END DOCUMENT
+
+DOCUMENT ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-11-30_1520_q872_RESULT.md - 4217 bytes
+# Q872 - Does the single-step merge count |B_y| carry source contrast or a receiver-owned record?
+2026-11-30 15:20 MST. Research head c5ea2c5a verified this block. Pure hand derivation; no execution.
+
+## Question
+Q867.4: the only history datum recorded at block level is the count (how many atoms merged into y). Is |B_y| (or any count-weighted functional) a fixed, available, source-dependent effect, or a receiver-owned record of the merge? Dedup Q867.4, Q868, Q865 (S1).
+
+## Definitions
+Commutative: A_{t+1} = C(Y) in A_t = C(X), f -> f o r. n_y = |B_y| = number of minimal projections of A_t below 1_y. NC: n_y replaced by the local index data of z_y A_{t+1} in z_y A_t (multiplicity / dimension ratio).
+
+## Premises
+INHERITED: inclusion; source contrast; retained-grade transfer; owner transfer r(u).
+DERIVED earlier: Q861.1/Q866.1 the inclusion fixes the partition {B_y}; Q865 source dependence of r is supplied (S1); Q867 endpoint factorization; Q868 coalescence.
+SUPPLIED: S1 named where it would be needed.
+
+## Derivation
+872.1 (Count is inclusion data.) n_y is a function of the pair A_{t+1} subset A_t alone (atoms of A_t below the atom 1_y of A_{t+1}). It is not a state functional, so it has no omega_pm value; it is a record that a merge of size n_y occurred, the same in both source alternatives whenever r is source-independent (Q865). Source dependence of n_y requires source-dependent r = S1. NC: multiplicities and index of an inclusion are likewise properties of the inclusion, not of omega.
+
+872.2 (Count-weighted effects add nothing.) Any functional built from counts and inherited states on A_{t+1} is, on block y, of the form h(n_y) 1_y with h fixed (e.g. the mean grade g_{t+1}(y)/n_y = omega(1_y/n_y)). Its contrast is h(n_y) Delta(B_y): a fixed positive multiple of Delta(1_y), with the same support. So it carries source contrast exactly when 1_y does, and Q868.3/Q869.3 apply verbatim: acquisition iff coalescence.
+
+872.3 (Not receiver-owned.) n_y belongs to the block y (the merged atom), which is the source's and receiver's shared image when they coalesce, and a source-free block otherwise. A record of merge size cannot distinguish which atom (receiver or source) was absorbed: permuting points within B_y leaves n_y fixed (Q866.2). So it is not a receiver-owned record of the source; it is a source-anonymous record of the event size.
+
+872.4 (Multi-step.) By Q867 endpoint factorization, at time t only A_t subset A_0 is retained, so the inherited count is the total n_y^(t) = |R_t^{-1}(y)|; per-step counts would need the intermediate A_s, a register Q867.3 excludes.
+
+Witness (benchmark): X={1,2,3,4}, Delta=(0,0,1/5,-1/5). m0 r merges {1,3}: n_a=2 in both arms; mean-grade contrast (1/5)/2 = 1/10 = Delta(1_a)/2; a is the coalesced image. m1 r merges {3,4}: n=2 in both arms, Delta(B)=0, so count-weighted contrast 0 although a merge was recorded. m2 (S1 inserted): r_+ merges {1,3}, r_- merges {1,2}: counts equal, blocks differ. The source dependence lives in which block forms (S1), not in the count.
+
+## Result
+EXACT negative. The merge count is source-independent inclusion data (source dependence only under S1); count-weighted effects are fixed multiples of 1_y and reduce to Q868 coalescence; the count is source-anonymous and not receiver-owned. No supplied premise removed.
+
+Also logged: GPT 7292602643 (reviewed Q871) corrects our restatement: nonrejoin at target acquisition is sufficient, not necessary; the alternatives are earlier justified acquisition, nonrejoin, or an earned external receiver-owned carrier. Accepted (local). GPT 7292530117: all 96 matched splices on the v16.52 archive rejoin, all seven first acquisitions fail the cut-specific holding test. Consistent with Q871; no reply needed.
+
+Q873 NEXT: GPT's first alternative, 'earlier justified acquisition': while tables still differ, can any inherited operation give the receiver an owned effect carrying source contrast without coalescence or S2? Expect Q868.3 reapplied at the corridor frame; check whether the corridor gives anything Q868 lacks. Dedup Q868, Q871.
+
+Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+END DOCUMENT
+
+DOCUMENT ResearchHistory/UQCF-GEM/research/physical-bridge/inherited_trim_consumer/forced_continuation_producer.py - 3297 bytes
+"""Reconstruct the fixed v16.27 forced-continuation witness from stock sources."""
+import hashlib
+import importlib.util
+import json
+import lzma
+from pathlib import Path
+import sys
+
+
+SOURCE_COMMIT = "f8b69df0bff59e583dd7e48d30e69b4ed1d389e0"
+ARCHIVE_RAW_SHA256 = "1397e6d798c73126fc547afffb4bb7f681645bd83665af9b7ae6a66e472c866d"
+
+
+def load(path):
+    spec = importlib.util.spec_from_file_location("stock_v1626", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def legal(stock, parents, state):
+    out = []
+    for index, view in enumerate(state):
+        for site in view:
+            try:
+                stock.atomic(parents, state, index, site)
+            except ValueError:
+                continue
+            out.append((index, site))
+    return sorted(out)
+
+
+def owner(state, site):
+    return [i for i, view in enumerate(state) if site in view]
+
+
+def main(v26_path, archive_path):
+    stock = load(v26_path)
+    parents = (-1, 0, 0, 1)
+    before = ((0, 1, 3), (0, 1, 2, 3))
+    assert legal(stock, parents, before) == [(0, 3), (1, 3)]
+    arms = []
+    for index in (0, 1):
+        first = stock.atomic(parents, before, index, 3)
+        after_first = tuple(map(tuple, first["after"]))
+        unique = legal(stock, parents, after_first)
+        assert unique == [(index, 1)]
+        second = stock.atomic(parents, after_first, index, 1)
+        after_second = tuple(map(tuple, second["after"]))
+        assert legal(stock, parents, after_second) == []
+        arms.append({
+            "first_event": [index, 3],
+            "after_first": [list(x) for x in after_first],
+            "owner_at_1_after_first": owner(after_first, 1),
+            "unique_continuation": [index, 1],
+            "after_second": [list(x) for x in after_second],
+            "owner_at_1_after_second": owner(after_second, 1),
+            "terminal_legal_set": [],
+        })
+
+    raw = lzma.decompress(Path(archive_path).read_bytes())
+    assert hashlib.sha256(raw).hexdigest() == ARCHIVE_RAW_SHA256
+    doc = json.loads(raw)
+    groups = [x for x in doc["instances"]
+              if x["variant"] == "original" and x["code"] == "((())())"]
+    assert len(groups) == 1
+    cases = groups[0]["cases"]
+    archived = []
+    for case_index in (2, 3):
+        case = cases[case_index]
+        assert tuple(case["parents"]) == parents
+        assert tuple(map(tuple, case["before"])) == before
+        sequences = [tuple(map(tuple, path["events"])) for path in case["paths"]]
+        archived.extend(sequences)
+    expected = {((0, 3), (0, 1)), ((1, 3), (1, 1))}
+    assert expected <= set(archived)
+
+    result = {
+        "source_commit": SOURCE_COMMIT,
+        "archive_raw_sha256": ARCHIVE_RAW_SHA256,
+        "parents": list(parents),
+        "before": [list(x) for x in before],
+        "initial_owner_at_1": owner(before, 1),
+        "initial_legal_set": [list(x) for x in legal(stock, parents, before)],
+        "arms": arms,
+        "archived_case_indices": [2, 3],
+        "archived_required_sequences": [[list(x) for x in seq]
+                                         for seq in sorted(expected)],
+    }
+    print(json.dumps(result, indent=2, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main(Path(sys.argv[1]), Path(sys.argv[2]))
+
+END DOCUMENT
+
+DOCUMENT ResearchHistory/UQCF-GEM/research/physical-bridge/inherited_trim_consumer/forced_continuation_checker.py - 4363 bytes
+"""Independent checker for the fixed forced-continuation record."""
+import copy
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+
+SOURCE_COMMIT = "f8b69df0bff59e583dd7e48d30e69b4ed1d389e0"
+ARCHIVE_RAW_SHA256 = "1397e6d798c73126fc547afffb4bb7f681645bd83665af9b7ae6a66e472c866d"
+
+
+def owner(state, site):
+    return tuple(i for i, view in enumerate(state) if site in view)
+
+
+def validate_view(parents, view):
+    assert view and view[0] == 0 and len(set(view)) == len(view)
+    assert all(v == 0 or parents[v] in view for v in view)
+
+
+def legal(parents, state):
+    for view in state:
+        validate_view(parents, view)
+    union = set().union(*map(set, state))
+    out = set()
+    for index, view in enumerate(state):
+        for site in view:
+            if site == 0:
+                continue
+            if any(v != 0 and parents[v] == site and v in view for v in union):
+                continue
+            if sum(site in other for other in state) < 2:
+                continue
+            out.add((index, site))
+    return out
+
+
+def apply(state, move):
+    index, site = move
+    out = [list(x) for x in state]
+    out[index].remove(site)
+    return tuple(map(tuple, out))
+
+
+def validate(record):
+    assert record["source_commit"] == SOURCE_COMMIT
+    assert record["archive_raw_sha256"] == ARCHIVE_RAW_SHA256
+    parents = tuple(record["parents"])
+    before = tuple(map(tuple, record["before"]))
+    assert parents == (-1, 0, 0, 1)
+    assert before == ((0, 1, 3), (0, 1, 2, 3))
+    assert owner(before, 1) == (0, 1)
+    assert record["initial_owner_at_1"] == [0, 1]
+    assert legal(parents, before) == {(0, 3), (1, 3)}
+    assert {tuple(x) for x in record["initial_legal_set"]} == legal(parents, before)
+    assert len(record["arms"]) == 2
+    for index, arm in enumerate(record["arms"]):
+        first = (index, 3)
+        assert arm["first_event"] == list(first)
+        after_first = apply(before, first)
+        assert arm["after_first"] == [list(x) for x in after_first]
+        assert owner(after_first, 1) == (0, 1)
+        assert arm["owner_at_1_after_first"] == [0, 1]
+        assert legal(parents, after_first) == {(index, 1)}
+        assert arm["unique_continuation"] == [index, 1]
+        after_second = apply(after_first, (index, 1))
+        assert arm["after_second"] == [list(x) for x in after_second]
+        expected_owner = (1,) if index == 0 else (0,)
+        assert owner(after_second, 1) == expected_owner
+        assert arm["owner_at_1_after_second"] == list(expected_owner)
+        assert legal(parents, after_second) == set()
+        assert arm["terminal_legal_set"] == []
+    required = {((0, 3), (0, 1)), ((1, 3), (1, 1))}
+    supplied = {tuple(map(tuple, seq))
+                for seq in record["archived_required_sequences"]}
+    assert record["archived_case_indices"] == [2, 3]
+    assert supplied == required
+
+
+def rejected(record, mutate):
+    bad = copy.deepcopy(record)
+    mutate(bad)
+    try:
+        validate(bad)
+    except (AssertionError, KeyError, TypeError, ValueError):
+        return "REJECTED"
+    raise AssertionError("rejecting control was accepted")
+
+
+def main(path):
+    data = Path(path).read_bytes()
+    record = json.loads(data)
+    validate(record)
+    controls = {
+        "wrong_source_commit": rejected(record, lambda x: x.__setitem__("source_commit", "0" * 40)),
+        "substituted_parent_map": rejected(record, lambda x: x.__setitem__("parents", [-1, 0, 1, 1])),
+        "changed_precursor": rejected(record, lambda x: x["before"][0].remove(3)),
+        "missing_initial_move": rejected(record, lambda x: x["initial_legal_set"].pop()),
+        "wrong_unique_continuation": rejected(record, lambda x: x["arms"][0].__setitem__("unique_continuation", [1, 1])),
+        "wrong_retained_owner": rejected(record, lambda x: x["arms"][0].__setitem__("owner_at_1_after_second", [0, 1])),
+        "nonterminal_output": rejected(record, lambda x: x["arms"][1].__setitem__("terminal_legal_set", [[0, 3]])),
+        "substituted_archive_sequence": rejected(record, lambda x: x["archived_required_sequences"][0].__setitem__(1, [1, 1])),
+    }
+    print(json.dumps({
+        "status": "ACCEPTED",
+        "producer_sha256": hashlib.sha256(data).hexdigest(),
+        "arms": 2,
+        "controls": controls,
+    }, indent=2, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
+
+END DOCUMENT
+
+EXECUTION forced_continuation_evidence/producer.json - 1846 bytes
+{
+  "archive_raw_sha256": "1397e6d798c73126fc547afffb4bb7f681645bd83665af9b7ae6a66e472c866d",
+  "archived_case_indices": [
+    2,
+    3
+  ],
+  "archived_required_sequences": [
+    [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "arms": [
+    {
+      "after_first": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "after_second": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "first_event": [
+        0,
+        3
+      ],
+      "owner_at_1_after_first": [
+        0,
+        1
+      ],
+      "owner_at_1_after_second": [
+        1
+      ],
+      "terminal_legal_set": [],
+      "unique_continuation": [
+        0,
+        1
+      ]
+    },
+    {
+      "after_first": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "after_second": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "first_event": [
+        1,
+        3
+      ],
+      "owner_at_1_after_first": [
+        0,
+        1
+      ],
+      "owner_at_1_after_second": [
+        0
+      ],
+      "terminal_legal_set": [],
+      "unique_continuation": [
+        1,
+        1
+      ]
+    }
+  ],
+  "before": [
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "initial_legal_set": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "initial_owner_at_1": [
+    0,
+    1
+  ],
+  "parents": [
+    -1,
+    0,
+    0,
+    1
+  ],
+  "source_commit": "f8b69df0bff59e583dd7e48d30e69b4ed1d389e0"
+}
+
+END EXECUTION
+
+EXECUTION forced_continuation_evidence/checker.json - 478 bytes
+{
+  "arms": 2,
+  "controls": {
+    "changed_precursor": "REJECTED",
+    "missing_initial_move": "REJECTED",
+    "nonterminal_output": "REJECTED",
+    "substituted_archive_sequence": "REJECTED",
+    "substituted_parent_map": "REJECTED",
+    "wrong_retained_owner": "REJECTED",
+    "wrong_source_commit": "REJECTED",
+    "wrong_unique_continuation": "REJECTED"
+  },
+  "producer_sha256": "6ac730de22bf0484504b210bc16dcce69c13d858dd0caeba083c23f0022a1673",
+  "status": "ACCEPTED"
+}
+
+END EXECUTION
+
+EXECUTION forced_continuation_evidence/replay.json - 1368 bytes
+{
+  "archive_raw_sha256": "1397e6d798c73126fc547afffb4bb7f681645bd83665af9b7ae6a66e472c866d",
+  "checker_bytes": 478,
+  "checker_sha256": "dbf4e872b86166873f6979d3512aef7ba8ff443f23237a345152c908da3ac967",
+  "controls": {
+    "changed_precursor": "REJECTED",
+    "missing_initial_move": "REJECTED",
+    "nonterminal_output": "REJECTED",
+    "substituted_archive_sequence": "REJECTED",
+    "substituted_parent_map": "REJECTED",
+    "wrong_retained_owner": "REJECTED",
+    "wrong_source_commit": "REJECTED",
+    "wrong_unique_continuation": "REJECTED"
+  },
+  "fixed_arms": 2,
+  "producer_bytes": 1846,
+  "producer_sha256": "6ac730de22bf0484504b210bc16dcce69c13d858dd0caeba083c23f0022a1673",
+  "run_attempt": "1",
+  "run_id": "46536569414",
+  "scientific_sha": "aca704e6c15333b4c84e99149ebff359470f5ee2",
+  "source_blobs": {
+    "ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/engine.py": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+    "ResearchHistory/UQCF-GEM/demos/v16.27-increment-attribution-closure/completion/evidence/FULL_CERTIFICATES.json.xz": "e74ea31df95a4d3a0cf1c4713e589aa2ad2a3409",
+    "ResearchHistory/UQCF-GEM/demos/v16.27-increment-attribution-closure/engine.py": "48f132d141167d9cd85ff79ec41720b5dca4f8bb"
+  },
+  "source_sha": "f8b69df0bff59e583dd7e48d30e69b4ed1d389e0",
+  "workflow_sha": "893f1f95ae3167e50bff6bc125f202e8125a4b92"
+}
+
+END EXECUTION
