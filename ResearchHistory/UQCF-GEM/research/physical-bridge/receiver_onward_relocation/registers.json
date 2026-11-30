@@ -1,0 +1,43 @@
+{
+  "commit_offsets": {
+    "0": 1296
+  },
+  "incomplete_or_mistimed": [],
+  "original": {
+    "all_commit_frames": {
+      "0": 96,
+      "1": 96,
+      "2": 96,
+      "3": 96,
+      "4": 96,
+      "5": 96,
+      "6": 96,
+      "7": 96,
+      "8": 96
+    },
+    "destination": [
+      0,
+      5
+    ],
+    "distinct_core_triples": 30,
+    "frame": 96,
+    "frames_read_after_boundary": 0,
+    "migrant": 1,
+    "reverse_site_visitation_equal": true,
+    "state": "07cdc62e5d6f84b512f656c80b5cea40a28bed1c360b9971d4cabe23b63750a5",
+    "target_triple_added": [
+      0,
+      1,
+      5
+    ]
+  },
+  "totals": {
+    "committed_registers": 1296,
+    "consistent_complete_successors": 144,
+    "exact_lifted_supports": 48,
+    "exact_stock_supports": 96,
+    "locally_terminal_registers": 1296,
+    "verified_runs": 144,
+    "wrong_single_copy_rejected": 144
+  }
+}
