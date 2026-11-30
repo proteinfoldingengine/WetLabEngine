@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "exact_rollback_and_remote_gains": 288,
+    "false_peak_rejected_same_generated_paths": 288,
+    "first_leg_remote": 144,
+    "first_leg_rollback": 144,
+    "orientations_swapped_by_probe_palette_reversal": 288,
+    "quiet_path_contains_both_remote_gains": 288
+  },
+  "example": {
+    "crossing_edit": [
+      "u0",
+      "lose",
+      "a"
+    ],
+    "false_peak_verifier_errors": [
+      "layer endpoints/peak mismatch",
+      "prescribed repeated-merge endpoints changed"
+    ],
+    "two_native_legs": [
+      [
+        [
+          "u0",
+          "a"
+        ]
+      ],
+      [
+        [
+          "v0",
+          "c"
+        ],
+        [
+          "v1",
+          "c"
+        ]
+      ]
+    ]
+  },
+  "remote_tips_across_presentations": {
+    "u0,u1": 144,
+    "v0,v1": 144
+  }
+}
