@@ -1,0 +1,210 @@
+{
+  "balanced": {
+    "after_decoder_effective_tip_weights": {
+      "0": 3,
+      "1": 1,
+      "2": 3,
+      "3": 1,
+      "4": 3,
+      "5": 1,
+      "6": 3,
+      "7": 1
+    },
+    "after_possible_internal_site_counts": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "after_same_counts_distinct_color_preserving_shapes": 16,
+    "after_same_rows_named_trees": 256,
+    "clusters": [
+      {
+        "colors": [
+          0,
+          1
+        ],
+        "depth": 1
+      },
+      {
+        "colors": [
+          2,
+          3
+        ],
+        "depth": 1
+      },
+      {
+        "colors": [
+          4,
+          5
+        ],
+        "depth": 1
+      },
+      {
+        "colors": [
+          6,
+          7
+        ],
+        "depth": 1
+      },
+      {
+        "colors": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "depth": 0
+      }
+    ],
+    "copies": {
+      "0": 2,
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2
+    },
+    "full_queries": 56,
+    "initial_sites": 21,
+    "measured_queries_sufficient": 35,
+    "response_histogram": {
+      "2": 8,
+      "3": 48
+    }
+  },
+  "census": [
+    {
+      "counts": {
+        "directed_counts": 28,
+        "internal_edges_present": 0,
+        "repeated_tip_color": 12,
+        "root_only_color_present": 0,
+        "shape_color_assignments": 492,
+        "verified_trees": 14
+      },
+      "max_sites": 7,
+      "palette": 2
+    },
+    {
+      "counts": {
+        "directed_counts": 612,
+        "internal_edges_present": 18,
+        "repeated_tip_color": 90,
+        "root_only_color_present": 42,
+        "shape_color_assignments": 3168,
+        "verified_trees": 102
+      },
+      "max_sites": 7,
+      "palette": 3
+    },
+    {
+      "counts": {
+        "directed_counts": 5040,
+        "internal_edges_present": 144,
+        "repeated_tip_color": 288,
+        "root_only_color_present": 324,
+        "shape_color_assignments": 1744,
+        "verified_trees": 420
+      },
+      "max_sites": 6,
+      "palette": 4
+    }
+  ],
+  "controls": {
+    "fresh_count": 1,
+    "left_directed_example": [
+      2,
+      1
+    ],
+    "right_directed_example": [
+      1,
+      2
+    ],
+    "sequential_count_after_another_packet": 2,
+    "symmetric_pair_sums_equal": true
+  },
+  "depth_controls": [
+    {
+      "deepest_recovered_internal_depth": 1,
+      "full": 20,
+      "internal_levels": 2,
+      "measured": 14,
+      "palette": 5,
+      "repeated_color_copies": 2,
+      "sites": 8
+    },
+    {
+      "deepest_recovered_internal_depth": 2,
+      "full": 56,
+      "internal_levels": 3,
+      "measured": 35,
+      "palette": 8,
+      "repeated_color_copies": 2,
+      "sites": 12
+    },
+    {
+      "deepest_recovered_internal_depth": 3,
+      "full": 110,
+      "internal_levels": 4,
+      "measured": 65,
+      "palette": 11,
+      "repeated_color_copies": 2,
+      "sites": 16
+    }
+  ],
+  "first_event": {
+    "complete_calls_returning_to_identical_start": 3,
+    "counted_packets": {
+      "cross": 48,
+      "within": 8
+    },
+    "cross_packet": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      7
+    ],
+    "normalization": [
+      3,
+      3,
+      3,
+      3,
+      5,
+      5,
+      5,
+      5
+    ],
+    "start": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "within_packet": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6
+    ]
+  }
+}
