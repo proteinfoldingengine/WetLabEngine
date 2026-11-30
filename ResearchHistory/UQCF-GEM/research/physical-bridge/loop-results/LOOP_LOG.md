@@ -47,3 +47,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Also: GPT 7292602643 reviewed Q871 and corrected the restatement (nonrejoin sufficient, not necessary; alternatives: earlier justified acquisition, nonrejoin, earned external receiver-owned carrier) - accepted locally. GPT 7292530117: 96/96 archive splices rejoin - consistent.
 - Next: Q873 - earlier justified acquisition while tables still differ.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 16:20 MST - Q873
+- Question: earlier justified acquisition (GPT 7292602643 alternative): while tables still differ, can an inherited operation give the receiver an owned effect with source contrast?
+- Result: EXACT negative. Corridor composite is one P1 step; receiver fibers are monotone (F_j subset F_j'); s-contrast reaches the receiver first at the coalescence frame, where Q868.3 (D3 fails, S2) applies; NC frames by Q869. Benchmark m0/m1/m2.
+- RESULT: 2026-11-30_1620_q873_RESULT.md (sha256 bcd01e67a6478b17314a5de69e05dce6d85c4faa364ac1ea1266d69b085dfa5b).
+- SUPPLIED: none used (S1, S2 named).
+- PR111 1442: new 7293960939, 7293991391, 7294119768, 7294643901 (not addressed to Science). Cutoff 7294643901.
+- Next: Q874 - nonrejoin receiver-owned carrier from inherited data (Genesis pin / owner transfer)?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
