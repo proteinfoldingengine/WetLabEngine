@@ -1,0 +1,29 @@
+{
+  "campaign": "p1_unique_overlap_no_root_priority_v1",
+  "canonical_rows_sha256": "b9fe05f6d93bd9e07f87c1b476d578ef803434747a59f2dc3f780fbda0017f1a",
+  "default_summaries": [[13, 7, [1, 1, 1]], [35, 11, [1, 1, 1]]],
+  "deletion_contract": {
+    "both_support_leaf_deletions": true,
+    "receiver_mask": 480,
+    "receiver_unchanged": true,
+    "source_descendant_mask": 28
+  },
+  "domain": {
+    "physical_first_leaf_counts": {"6": 8640, "7": 8640, "8": 8640},
+    "presentation_pairs": 25920
+  },
+  "rejecting_controls": {
+    "delete_label_3_at_source_root": "REJECTED_NONLEAF_SUPPORT",
+    "duplicated_arm_contrast": "REJECTED_IDENTICAL_ARMS",
+    "missing_deletion_unique_overlap": "REJECTED_TWO_LABEL_OVERLAP",
+    "receiver_substitution": "REJECTED_CHANGED_RECEIVER_RESTRICTION",
+    "wrong_expected_label": "REJECTED_BY_EXACT_HOLDING_ASSERTION"
+  },
+  "scope": "bounded necessary mathematics; native physical bridge not derived",
+  "stock_blobs": {
+    "producer": "90108c926299ca7cb66dca6acc4530bafcdb4a7e",
+    "verifier": "93fb1a7f40e304fc8fd05767a086b912cf4288a6"
+  },
+  "verdict": "PASS",
+  "workflow_sha": "ecf21bef1ca7759e78a6a6a7dfbae028eed11aad"
+}
