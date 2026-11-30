@@ -1,0 +1,42 @@
+{
+  "archive_sha256": "374769815047dbfeebf14cc73b628ca4510dc385075cfb67e440b5a20533f0b9",
+  "counts": {
+    "candidate_successful_cases": 1860,
+    "cases_with_verified_reversal": 29,
+    "verified_reversal_calls": 29
+  },
+  "first_witness": {
+    "calls": [
+      {
+        "edits": 14,
+        "hole": 1,
+        "old_roles": [
+          2,
+          0
+        ],
+        "physical_support_sizes_in_child": [
+          2,
+          3
+        ],
+        "target_roles": [
+          0,
+          2
+        ]
+      }
+    ],
+    "spec": {
+      "k": 3,
+      "mode": "compact",
+      "permutation": "reversal",
+      "q": [
+        2,
+        2,
+        2
+      ],
+      "tree": "F"
+    },
+    "whole_path_edits": 20,
+    "zero_based_case": 266
+  },
+  "original_cases": 7236
+}

@@ -1,0 +1,161 @@
+{
+  "panel": 983,
+  "word_results": {
+    "N_named": {
+      "active_words": 5,
+      "collision_example": null,
+      "matched_differences": 983,
+      "quiet_words": 5,
+      "words_common_across_presentations": 0
+    },
+    "N_size": {
+      "active_words": 2,
+      "collision_example": {
+        "active": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          "bacde"
+        ],
+        "quiet": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          "abcde"
+        ],
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      "matched_differences": 983,
+      "quiet_words": 2,
+      "words_common_across_presentations": 1
+    },
+    "W_named": {
+      "active_words": 36,
+      "collision_example": null,
+      "matched_differences": 983,
+      "quiet_words": 36,
+      "words_common_across_presentations": 0
+    },
+    "W_size": {
+      "active_words": 5,
+      "collision_example": {
+        "active": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          "bcade"
+        ],
+        "quiet": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          "acbde"
+        ],
+        "word": [
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2
+        ]
+      },
+      "matched_differences": 983,
+      "quiet_words": 5,
+      "words_common_across_presentations": 2
+    }
+  }
+}

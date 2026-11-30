@@ -1,0 +1,93 @@
+{
+  "exact": {
+    "shortest": 6,
+    "shortest_first_tips": [
+      2
+    ],
+    "shortest_paths": 1,
+    "shortest_with_U_first": 8,
+    "witness_U_first": [
+      [
+        7,
+        4,
+        2
+      ],
+      [
+        7,
+        5,
+        2
+      ],
+      [
+        7,
+        4,
+        2
+      ],
+      [
+        7,
+        4,
+        3
+      ],
+      [
+        7,
+        4,
+        1
+      ],
+      [
+        7,
+        6,
+        1
+      ],
+      [
+        7,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        1
+      ]
+    ]
+  },
+  "one_unit_excursion": {
+    "shortest": 6,
+    "shortest_first_tips": [
+      1,
+      2
+    ],
+    "shortest_paths": 20,
+    "shortest_with_U_first": 6,
+    "witness_U_first": [
+      [
+        7,
+        4,
+        2
+      ],
+      [
+        7,
+        6,
+        2
+      ],
+      [
+        7,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        1
+      ]
+    ]
+  }
+}
