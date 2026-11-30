@@ -1,0 +1,77 @@
+{
+  "derived_capacity_sets": {
+    "(23, 26)": 216
+  },
+  "first_online_signal_minus_second_completion": {
+    "no_signal": 216
+  },
+  "initial_sizes": [
+    1,
+    4,
+    3
+  ],
+  "original_order_matched_witnesses": [
+    {
+      "after_arrival": "93dfa948959a3e556d023fe0cd51ec7b0b165037b7df7420dfcd9311048031ca",
+      "after_third": null,
+      "before_arrival": "c437309be28607980e1e739de275e4ccd0098857d66bc054c9b8e5d37db59171",
+      "directed_width_gaps": [
+        0,
+        1
+      ],
+      "first": 5,
+      "frames": [
+        36,
+        70
+      ],
+      "incoming": 1,
+      "rotation": 0,
+      "third": null
+    },
+    {
+      "after_arrival": "93dfa948959a3e556d023fe0cd51ec7b0b165037b7df7420dfcd9311048031ca",
+      "after_third": null,
+      "before_arrival": "c437309be28607980e1e739de275e4ccd0098857d66bc054c9b8e5d37db59171",
+      "directed_width_gaps": [
+        0,
+        1
+      ],
+      "first": 5,
+      "frames": [
+        36,
+        66
+      ],
+      "incoming": 1,
+      "rotation": 1,
+      "third": null
+    },
+    {
+      "after_arrival": "93dfa948959a3e556d023fe0cd51ec7b0b165037b7df7420dfcd9311048031ca",
+      "after_third": null,
+      "before_arrival": "c437309be28607980e1e739de275e4ccd0098857d66bc054c9b8e5d37db59171",
+      "directed_width_gaps": [
+        0,
+        1
+      ],
+      "first": 5,
+      "frames": [
+        30,
+        62
+      ],
+      "incoming": 1,
+      "rotation": 2,
+      "third": null
+    }
+  ],
+  "registered_baseline": true,
+  "third_primitive_leg_length_range": [
+    0,
+    0
+  ],
+  "totals": {
+    "matched_rotation_triples": 36,
+    "no_third_relocation": 108,
+    "resident_reads": 216,
+    "verified_runs": 108
+  }
+}

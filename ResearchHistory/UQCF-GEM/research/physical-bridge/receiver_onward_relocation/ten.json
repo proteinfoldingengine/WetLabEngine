@@ -1,0 +1,83 @@
+{
+  "derived_capacity_sets": {
+    "(54, 60)": 72
+  },
+  "first_online_signal_minus_second_completion": {
+    "no_signal": 72
+  },
+  "initial_sizes": [
+    1,
+    5,
+    4
+  ],
+  "original_order_matched_witnesses": [
+    {
+      "after_arrival": "665605068b74e80eafb59195f4ff6c8e6e3af7d55625f59be7a38285f7507335",
+      "after_third": "4959e2a729455148500944b6d274d0eef45a624e3b185865d4febea1a68926df",
+      "before_arrival": "40e370315ace98b1755f55867677e9896af21fb7158617f3bf7ddba46ed4498a",
+      "directed_width_gaps": [
+        1,
+        2
+      ],
+      "first": 6,
+      "frames": [
+        82,
+        148,
+        201
+      ],
+      "incoming": 1,
+      "rotation": 0,
+      "third": 1
+    },
+    {
+      "after_arrival": "665605068b74e80eafb59195f4ff6c8e6e3af7d55625f59be7a38285f7507335",
+      "after_third": "4959e2a729455148500944b6d274d0eef45a624e3b185865d4febea1a68926df",
+      "before_arrival": "40e370315ace98b1755f55867677e9896af21fb7158617f3bf7ddba46ed4498a",
+      "directed_width_gaps": [
+        1,
+        2
+      ],
+      "first": 6,
+      "frames": [
+        82,
+        164,
+        213
+      ],
+      "incoming": 1,
+      "rotation": 1,
+      "third": 1
+    },
+    {
+      "after_arrival": "665605068b74e80eafb59195f4ff6c8e6e3af7d55625f59be7a38285f7507335",
+      "after_third": "5d3a769ff4adbfc1985d39274a4d288554def3bdf3687c93635b6dda7694cb0c",
+      "before_arrival": "40e370315ace98b1755f55867677e9896af21fb7158617f3bf7ddba46ed4498a",
+      "directed_width_gaps": [
+        1,
+        2
+      ],
+      "first": 6,
+      "frames": [
+        82,
+        160,
+        215
+      ],
+      "incoming": 1,
+      "rotation": 2,
+      "third": 7
+    }
+  ],
+  "registered_baseline": false,
+  "third_primitive_leg_length_range": [
+    49,
+    57
+  ],
+  "totals": {
+    "completed_destination_checks": 72,
+    "exact_helper_leg_replays": 24,
+    "matched_rotation_triples": 8,
+    "resident_reads": 72,
+    "stock_forwarded_arrival": 16,
+    "stock_sent_resident": 8,
+    "verified_runs": 24
+  }
+}
