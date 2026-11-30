@@ -1,0 +1,189 @@
+{
+  "activation": {
+    "empty_clone_edits": 0,
+    "same_target_factor_edits": 0,
+    "static_profile": [
+      4,
+      2,
+      2,
+      2,
+      2
+    ],
+    "stationary_start_as_end_path_valid": true,
+    "stationary_stock_normalization_rejected": true
+  },
+  "archive": {
+    "archive_records_reproduced": 2863,
+    "balanced_binary_record_indices": [
+      261,
+      267,
+      269,
+      285,
+      287,
+      293
+    ],
+    "git_blob": "9dd2e4445bca36dfe59f10fc7b7debd1ee2bc81e"
+  },
+  "outputs": {
+    "full_replays_of_minority_vectors": 256,
+    "named_endpoints": 10321920,
+    "palette_endpoints_checked": 40320,
+    "physical_change_controls": [
+      {
+        "changed_tips": 4,
+        "primitive_edits": 32
+      },
+      {
+        "changed_tips": 6,
+        "primitive_edits": 32
+      },
+      {
+        "changed_tips": 8,
+        "primitive_edits": 32
+      },
+      {
+        "changed_tips": 10,
+        "primitive_edits": 32
+      },
+      {
+        "changed_tips": 12,
+        "primitive_edits": 32
+      }
+    ]
+  },
+  "panels": [
+    {
+      "accepted_flat_clones": 56,
+      "accepted_nested_clones": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "accepted_normalization_on_every_tree": true,
+      "admitted_withdrawals": 0,
+      "balanced_blocks": 0,
+      "balanced_blocks_after_normalization": 0,
+      "compatible_trees": 256,
+      "slot_schedules": {
+        "endpoint_violates_ancestry": 360,
+        "interior_violates_ancestry": 288,
+        "stationary": 4
+      }
+    },
+    {
+      "accepted_flat_clones": 56,
+      "accepted_nested_clones": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "accepted_normalization_on_every_tree": true,
+      "admitted_withdrawals": 0,
+      "balanced_blocks": 1,
+      "balanced_blocks_after_normalization": 0,
+      "compatible_trees": 64,
+      "slot_schedules": {
+        "endpoint_violates_ancestry": 322,
+        "interior_violates_ancestry": 240,
+        "stationary": 3
+      }
+    },
+    {
+      "accepted_flat_clones": 56,
+      "accepted_nested_clones": [
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "accepted_normalization_on_every_tree": true,
+      "admitted_withdrawals": 0,
+      "balanced_blocks": 2,
+      "balanced_blocks_after_normalization": 0,
+      "compatible_trees": 16,
+      "slot_schedules": {
+        "endpoint_violates_ancestry": 284,
+        "interior_violates_ancestry": 192,
+        "stationary": 2
+      }
+    },
+    {
+      "accepted_flat_clones": 56,
+      "accepted_nested_clones": [
+        [
+          7,
+          6
+        ]
+      ],
+      "accepted_normalization_on_every_tree": true,
+      "admitted_withdrawals": 0,
+      "balanced_blocks": 3,
+      "balanced_blocks_after_normalization": 0,
+      "compatible_trees": 4,
+      "slot_schedules": {
+        "endpoint_violates_ancestry": 246,
+        "interior_violates_ancestry": 144,
+        "stationary": 1
+      }
+    },
+    {
+      "accepted_flat_clones": 56,
+      "accepted_nested_clones": [],
+      "accepted_normalization_on_every_tree": true,
+      "admitted_withdrawals": 0,
+      "balanced_blocks": 4,
+      "balanced_blocks_after_normalization": 0,
+      "compatible_trees": 1,
+      "slot_schedules": {
+        "endpoint_violates_ancestry": 208,
+        "interior_violates_ancestry": 96
+      }
+    }
+  ],
+  "symmetry": {
+    "burnside_fixed_counts": {
+      "32": 6,
+      "36": 8,
+      "192": 6,
+      "384": 3,
+      "40320": 1
+    },
+    "burnside_sum": 43104,
+    "input_relative_orbits": 1796,
+    "reduced_orbit_sizes": {
+      "1": 2,
+      "3": 6,
+      "4": 2,
+      "6": 42,
+      "8": 16,
+      "12": 130,
+      "24": 1598
+    }
+  }
+}

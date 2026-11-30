@@ -1,0 +1,97 @@
+{
+  "active_cycle": {
+    "balanced_blocks_persisting_on_every_cycle": 3,
+    "packet": [
+      6,
+      7
+    ],
+    "palette": 9,
+    "primitive_edits_per_cycle": 2,
+    "sites": 20,
+    "uniquely_decoded_before_and_after_packet": true,
+    "withdrawing_site": 18,
+    "withdrawn_label": 6
+  },
+  "alternate_topologies": {
+    "homogeneous_hubs_atomic_options": [
+      [
+        1,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        16,
+        0
+      ]
+    ],
+    "homogeneous_hubs_packet_rank_drop_sites": [
+      [],
+      []
+    ],
+    "mixed_hubs_packet_rank_drop_sites": [
+      [
+        1,
+        6,
+        11,
+        16
+      ],
+      [
+        1,
+        6,
+        11,
+        16
+      ]
+    ],
+    "physical_holdings_identical": true,
+    "supplied_mixed_tree_only_family_among_four": "normalization"
+  },
+  "expanded_inventory": {
+    "admitted_m1_packets": 56,
+    "changes": {
+      "cross_pair_three_site_writes": 48,
+      "within_pair_two_tip_writes": 8
+    },
+    "same_guard_and_floors_as_m4": true
+  },
+  "small_trees": [
+    {
+      "counts": {
+        "directed_packets_all_preparations": 248,
+        "directed_packets_on_unique_trees": 36,
+        "exact_single_branch_point_drops": 28,
+        "ordered_shapes": 10,
+        "shape_and_coloring_preparations": 124,
+        "uniquely_reconstructed_preparations": 18
+      },
+      "drop_counts_all_preparations": {
+        "0": 40,
+        "1": 184,
+        "2": 24
+      },
+      "palette": 2
+    },
+    {
+      "counts": {
+        "directed_packets_all_preparations": 3456,
+        "directed_packets_on_unique_trees": 648,
+        "exact_single_branch_point_drops": 444,
+        "ordered_shapes": 10,
+        "shape_and_coloring_preparations": 576,
+        "uniquely_reconstructed_preparations": 108
+      },
+      "drop_counts_all_preparations": {
+        "0": 1572,
+        "1": 1812,
+        "2": 72
+      },
+      "palette": 3
+    }
+  ]
+}
