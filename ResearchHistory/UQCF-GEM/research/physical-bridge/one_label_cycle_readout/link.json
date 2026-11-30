@@ -1,0 +1,34 @@
+{
+  "6": {
+    "distinct_links": 116,
+    "histogram_distinct_links_by_completions": {
+      "1": 100,
+      "5": 16
+    },
+    "partitions": 180
+  },
+  "7": {
+    "distinct_links": 442,
+    "histogram_distinct_links_by_completions": {
+      "1": 410,
+      "6": 32
+    },
+    "partitions": 602
+  },
+  "8": {
+    "distinct_links": 1548,
+    "histogram_distinct_links_by_completions": {
+      "1": 1484,
+      "7": 64
+    },
+    "partitions": 1932
+  },
+  "9": {
+    "distinct_links": 5154,
+    "histogram_distinct_links_by_completions": {
+      "1": 5026,
+      "8": 128
+    },
+    "partitions": 6050
+  }
+}
