@@ -42,17 +42,25 @@ class Destination:
     def __init__(self, anchor, initial):
         self.anchor = anchor
         self.initial_edges = link(initial, anchor)
+        self.seen = {anchor}
+        self.invalidations = 0
         self.palette = self.capacity = self.previous = self.last_view = None
 
-    def accept(self, local):
+    def observe(self, local):
         if local == self.last_view:
             return None
         self.last_view = local
         edges = link(local, self.anchor)
+        for row, _ in local:
+            self.seen.update(row)
+        if self.palette is not None and not self.seen <= self.palette:
+            self.invalidations += 1
+            self.palette = self.capacity = self.previous = None
         if self.palette is None:
-            self.palette = infer_palette(edges, self.anchor)
-            if self.palette is None:
+            proposed = infer_palette(edges, self.anchor)
+            if proposed is None or not self.seen <= proposed:
                 return None
+            self.palette = proposed
             capacities = {core_size(g) for g in completions(self.palette, self.anchor, self.initial_edges)}
             if len(capacities) == 1:
                 self.capacity = capacities.pop()
@@ -68,7 +76,10 @@ class Destination:
         prior, self.previous = self.previous, groups
         if prior is None or groups == prior:
             return None
-        step = incoming_step(prior, groups)
+        return incoming_step(prior, groups)
+
+    def accept(self, local):
+        step = self.observe(local)
         if step is None:
             return None
         (source, target, other), y = step

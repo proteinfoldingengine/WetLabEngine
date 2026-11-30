@@ -3,7 +3,7 @@ from collections import Counter
 import json
 from random import Random
 
-from destination import Destination, view
+from destination import Destination, infer_palette, link, view
 from experiment import (StockPath, core, fingerprint, make_case, parts, plain, predicate_core,
                         produce, relocate, shifted, support, verify_record)
 from verifier import _primitive, _states
@@ -69,6 +69,7 @@ def check(case, names, summary, offsets, samples, sample):
                 assert (matches_stock == (actual == y))
                 changed_one = changed - {frozenset(A | {y})}
                 assert changed_one != projected
+        summary["provisional_palette_invalidations"] += observer.invalidations
         if observer.capacity is None:
             summary["observers_without_capacity"] += 1
     intended = {(z, post, y) for z in A}
@@ -102,7 +103,16 @@ def run():
                     case = make_case("M5", "balance", 9, [3] * len(rows), 6, initial, {},
                                      form="cyclic", h=3, sizes=list(map(len, groups)), extras="P", d=0)
                     check(case, names, summary, offsets, samples, j == b == c == 0)
-    return {"totals": dict(summary), "emission_offsets_from_completion": dict(offsets),
+    rows = core(parts((1, 4, 4)), 3, True)
+    original = make_case("M5", "balance", 9, [3] * len(rows), 6, rows, {},
+                         form="cyclic", h=3, sizes=[1, 4, 4], extras="P", d=0)
+    path = produce(original)["path"]
+    candidate = infer_palette(link(view(path[5], 0), 0), 0)
+    contradiction = set().union(*link(view(path[6], 0), 0)) - candidate
+    assert candidate == {0, 1, 2, 5, 6, 7, 8} and contradiction == {3}
+    return {"original_failure": {"observer": 0, "frame5_candidate": sorted(candidate),
+                                 "frame6_new_neighbor": sorted(contradiction)},
+            "totals": dict(summary), "emission_offsets_from_completion": dict(offsets),
             "witnesses_and_discrepancies": samples}
 
 

@@ -1,0 +1,131 @@
+{
+  "emission_offsets_from_completion": {
+    "0": 288
+  },
+  "original_failure": {
+    "frame5_candidate": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+    ],
+    "frame6_new_neighbor": [
+      3
+    ],
+    "observer": 0
+  },
+  "totals": {
+    "admissible_alternate_legs": 48,
+    "emissions_matching_onward_construction": 288,
+    "emissions_matching_stock_endpoint": 192,
+    "exact_both_targets_only_at_handoff": 144,
+    "no_receipt_stuttering_controls": 1296,
+    "provisional_palette_invalidations": 32,
+    "total_emissions": 288,
+    "verified_runs": 144
+  },
+  "witnesses_and_discrepancies": [
+    {
+      "constructed_core_sha256": "07cdc62e5d6f84b512f656c80b5cea40a28bed1c360b9971d4cabe23b63750a5",
+      "emissions": [
+        [
+          0,
+          96,
+          1
+        ],
+        [
+          5,
+          96,
+          1
+        ]
+      ],
+      "expected_targets": [
+        0,
+        5
+      ],
+      "incoming": 1,
+      "names": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "second_end": 96,
+      "stock_third": 1
+    },
+    {
+      "constructed_core_sha256": "07cdc62e5d6f84b512f656c80b5cea40a28bed1c360b9971d4cabe23b63750a5",
+      "emissions": [
+        [
+          0,
+          92,
+          1
+        ],
+        [
+          5,
+          92,
+          1
+        ]
+      ],
+      "expected_targets": [
+        0,
+        5
+      ],
+      "incoming": 1,
+      "names": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        0
+      ],
+      "second_end": 92,
+      "stock_third": 1
+    },
+    {
+      "constructed_core_sha256": "07cdc62e5d6f84b512f656c80b5cea40a28bed1c360b9971d4cabe23b63750a5",
+      "emissions": [
+        [
+          0,
+          96,
+          1
+        ],
+        [
+          5,
+          96,
+          1
+        ]
+      ],
+      "expected_targets": [
+        0,
+        5
+      ],
+      "incoming": 1,
+      "names": [
+        5,
+        6,
+        7,
+        8,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "second_end": 96,
+      "stock_third": 6
+    }
+  ]
+}
