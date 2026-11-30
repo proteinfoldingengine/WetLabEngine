@@ -1,0 +1,18 @@
+{
+  "constructive_analysis": [
+    "The definitions for complete table, table-retained record, fixed later acquisition, and pre-rejoin consumer are linearly constructed from the base concept of the indexed table and exhibit no circularity.",
+    "The proof of the rejoin lemma is mathematically sound: if two states are identical, any component or function of those states must also be identical.",
+    "The application to case 813 strictly follows from the previously reviewed exact rejoin at stock frame 22 occurring before the receiver-7 acquisition at stock frame 23.",
+    "The rejecting controls correctly delineate the boundaries of the lemma, accurately identifying when the complete-rejoin premise fails (persistent mark, no-rejoin) or when the conclusion's scope is exceeded (earlier acquisition, off-table control).",
+    "The challenge to the proposed restatement is successful: the text explicitly acknowledges in Section 4 that an earlier justified acquisition is a valid logical alternative that escapes the later-record lemma, preventing a false dichotomy.",
+    "The document explicitly guards against silent promotions in Sections 1 and 4, stating that verifiers, guards, frame logs, control states, invocation bits, and role priorities are not physical receivers or earned external carriers.",
+    "Section 7 correctly scopes the result as a necessary mathematical boundary on the declared table, explicitly disclaiming any derivation of event/state/record correspondence, actual-event typing, or physical no-go theorems."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Derive a native consumer that reads the provenance-bound object before the exact rejoin, or establish an earned external retained carrier, along with physical receiver access and actual-event identification.",
+  "verdict": "ACCEPTED"
+}

@@ -1,0 +1,15 @@
+{
+  "arms": 2,
+  "controls": {
+    "changed_precursor": "REJECTED",
+    "missing_initial_move": "REJECTED",
+    "nonterminal_output": "REJECTED",
+    "substituted_archive_sequence": "REJECTED",
+    "substituted_parent_map": "REJECTED",
+    "wrong_retained_owner": "REJECTED",
+    "wrong_source_commit": "REJECTED",
+    "wrong_unique_continuation": "REJECTED"
+  },
+  "producer_sha256": "6ac730de22bf0484504b210bc16dcce69c13d858dd0caeba083c23f0022a1673",
+  "status": "ACCEPTED"
+}

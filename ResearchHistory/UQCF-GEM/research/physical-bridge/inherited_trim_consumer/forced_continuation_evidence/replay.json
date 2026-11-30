@@ -1,0 +1,28 @@
+{
+  "archive_raw_sha256": "1397e6d798c73126fc547afffb4bb7f681645bd83665af9b7ae6a66e472c866d",
+  "checker_bytes": 478,
+  "checker_sha256": "dbf4e872b86166873f6979d3512aef7ba8ff443f23237a345152c908da3ac967",
+  "controls": {
+    "changed_precursor": "REJECTED",
+    "missing_initial_move": "REJECTED",
+    "nonterminal_output": "REJECTED",
+    "substituted_archive_sequence": "REJECTED",
+    "substituted_parent_map": "REJECTED",
+    "wrong_retained_owner": "REJECTED",
+    "wrong_source_commit": "REJECTED",
+    "wrong_unique_continuation": "REJECTED"
+  },
+  "fixed_arms": 2,
+  "producer_bytes": 1846,
+  "producer_sha256": "6ac730de22bf0484504b210bc16dcce69c13d858dd0caeba083c23f0022a1673",
+  "run_attempt": "1",
+  "run_id": "46536569414",
+  "scientific_sha": "aca704e6c15333b4c84e99149ebff359470f5ee2",
+  "source_blobs": {
+    "ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/engine.py": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+    "ResearchHistory/UQCF-GEM/demos/v16.27-increment-attribution-closure/completion/evidence/FULL_CERTIFICATES.json.xz": "e74ea31df95a4d3a0cf1c4713e589aa2ad2a3409",
+    "ResearchHistory/UQCF-GEM/demos/v16.27-increment-attribution-closure/engine.py": "48f132d141167d9cd85ff79ec41720b5dca4f8bb"
+  },
+  "source_sha": "f8b69df0bff59e583dd7e48d30e69b4ed1d389e0",
+  "workflow_sha": "893f1f95ae3167e50bff6bc125f202e8125a4b92"
+}

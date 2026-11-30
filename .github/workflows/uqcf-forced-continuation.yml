@@ -1,0 +1,90 @@
+name: UQCF forced-continuation retained contrast review
+on:
+  push:
+    branches: [research/uqcf-inherited-trim-consumer]
+    paths:
+      - '.github/workflows/uqcf-forced-continuation.yml'
+      - '.github/scripts/uqcf_forced_continuation.py'
+permissions:
+  contents: read
+env:
+  UQCF_WORKFLOW_SHA: ${{ github.workflow_sha }}
+jobs:
+  verification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: &checkout
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch and pin authoritative source commit
+        run: |
+          git fetch --no-tags https://github.com/proteinfoldingengine/WetLabEngine.git research/uqcf-overlapping-guard-exchange
+          git cat-file -e f8b69df0bff59e583dd7e48d30e69b4ed1d389e0^{commit}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - run: python -B .github/scripts/uqcf_forced_continuation.py replay
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: forced-continuation-verification
+          path: forced_continuation_evidence/
+          if-no-files-found: error
+  independent-review:
+    needs: verification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: *checkout
+      - name: Fetch and pin authoritative source commit
+        run: |
+          git fetch --no-tags https://github.com/proteinfoldingengine/WetLabEngine.git research/uqcf-overlapping-guard-exchange
+          git cat-file -e f8b69df0bff59e583dd7e48d30e69b4ed1d389e0^{commit}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: forced-continuation-verification
+          path: forced_continuation_evidence/
+      - name: Review the complete frozen argument
+        run: python -B .github/scripts/uqcf_forced_continuation.py review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: forced-continuation-review
+          path: forced_continuation_evidence/
+          if-no-files-found: error
+  publication:
+    needs: independent-review
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: *checkout
+      - name: Fetch and pin authoritative source commit
+        run: |
+          git fetch --no-tags https://github.com/proteinfoldingengine/WetLabEngine.git research/uqcf-overlapping-guard-exchange
+          git cat-file -e f8b69df0bff59e583dd7e48d30e69b4ed1d389e0^{commit}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: forced-continuation-review
+          path: forced_continuation_evidence/
+      - run: python -B .github/scripts/uqcf_forced_continuation.py audit
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: forced-continuation-publication
+          path: forced_continuation_evidence/
+          if-no-files-found: error
+      - name: Check the analytical verdict
+        run: python -c "import json; assert json.load(open('forced_continuation_evidence/verdict.json'))['verdict'] == 'ACCEPTED'"

@@ -1,0 +1,40 @@
+{
+  "run_id": 46524278842,
+  "attempt": 1,
+  "scientific_sha": "e708a113ded4e853b860564010c0484171ff693a",
+  "workflow_sha": "af8d110a29bb48076b31d3f2a86598a7a5c64367",
+  "jobs": {
+    "campaign": 142221018373,
+    "independent_review": 142229407663,
+    "publication": 142229878552
+  },
+  "artifacts": {
+    "matched-trim-campaign": {
+      "id": 15430521150,
+      "size_in_bytes": 53703619,
+      "sha256": "c25e22eb74d8ca89efb87937e822488c3e6600e26e916f3436a78ad4788d6ec1"
+    },
+    "matched-trim-review": {
+      "id": 15430162071,
+      "size_in_bytes": 53840951,
+      "sha256": "97228c3b1e419d82f3cc17c40ad5870eb911e7a24748851b75703dac590aa38b"
+    },
+    "matched-trim-publication": {
+      "id": 15429298082,
+      "size_in_bytes": 53846340,
+      "sha256": "fc943a78eee37e8cd0a7e34a2c77417eeff6f7b3277a2a43eda200c74aca90a7"
+    }
+  },
+  "records_sha256": "9235d20bd6395d9d2c35e1b3b42607f8d2be9128f3fef50010351d11a2c8047b",
+  "prompt_sha256": "d099417b299489ead49cc32d09f8a3e638e51d815389f338e6c34639a3aecd88",
+  "response_sha256": "cbe505211b5c8a14dba6e138ad761b2d0e310b52945e8dc06ce5b48c61704e5d",
+  "verdict": "ACCEPTED",
+  "native_bridge_status": "NOT_DERIVED",
+  "prior_failure_preserved": {
+    "run_id": 46522594813,
+    "job_id": 142215073708,
+    "artifact_id": 15428321307,
+    "artifact_sha256": "2648b3033da5061ec8ac9f235a26f0ecf4ff883c79927796575989344c168340",
+    "classification": "operational_shallow_history_no_review_verdict"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "constructive_analysis": [
+    "The independent checker successfully reconstructed the 96 matched incidences and 7 fresh-tip records from raw table transitions without importing the producer's dynamic capture or decisions.",
+    "Every constructed cancellation splice was admitted by the unmodified inherited verifier with the exact stock start, canonical endpoint, and peak tuple.",
+    "Direct word comparison confirmed that the complete local word at every non-source site was identical between the stock path and the splice.",
+    "All eight frozen rejecting controls (missing record, duplicate record, substituted case, wrong peak, wrong fresh tip, wrong archive digest, changed non-source word, invalid primitive sequence) correctly failed.",
+    "The inherited 1,071-test/79-control v16.52 stack passed, confirming the stability of the verifier and the exact 7,236-case archive."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The counterpath is not a second execution of the stock normalizer, so it does not erase the literal scheduled stock guard's dependence on the present vacancy.",
+    "The theorem is bounded to this exact matched-trim family and does not cover all contractions, simultaneous cancellations, non-table state, earlier receiver-owned observations, nonrejoining target records, or an earned external receiver carrier.",
+    "Software paths, verifier admission, local holding words, frames, and logs are mathematical evidence and are not promoted to a physical receiver.",
+    "Actual-event identification, receiver ownership/access, and the native event/state/record correspondence remain open."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "One inherited operation that earns either an earlier receiver-owned observation, a nonrejoining retained target record, or an external receiver-owned retained carrier on the same provenance-bound object.",
+  "verdict": "ACCEPTED"
+}

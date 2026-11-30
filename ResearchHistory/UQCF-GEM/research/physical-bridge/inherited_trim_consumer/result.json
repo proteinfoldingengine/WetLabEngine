@@ -1,0 +1,117 @@
+{
+  "archive_sha256": "374769815047dbfeebf14cc73b628ca4510dc385075cfb67e440b5a20533f0b9",
+  "calls_by_tree": {
+    "A": 2,
+    "F": 3,
+    "G": 26,
+    "H": 15,
+    "J": 50
+  },
+  "counts": {
+    "anchor_reads": 9468,
+    "calls_with_descendant_present_at_return": 91,
+    "cases": 7236,
+    "cases_with_calls": 85,
+    "child_memberships_compared": 28404,
+    "nested_anchor_reads": 7056,
+    "nonascending_local_palettes": 260,
+    "qualifying_calls": 96,
+    "top_level_trims": 11979
+  },
+  "outside_footprint_control": {
+    "case": 37,
+    "frame": 4,
+    "label": 0,
+    "receiver": 1,
+    "restored_site": 5
+  },
+  "witness": {
+    "at_return": [
+      2,
+      3,
+      4
+    ],
+    "call_begin": 4,
+    "call_input": [
+      65,
+      63
+    ],
+    "call_path": [
+      [
+        65,
+        63
+      ],
+      [
+        67,
+        63
+      ],
+      [
+        71,
+        63
+      ],
+      [
+        79,
+        63
+      ],
+      [
+        95,
+        63
+      ],
+      [
+        95,
+        47
+      ],
+      [
+        95,
+        39
+      ],
+      [
+        95,
+        35
+      ],
+      [
+        95,
+        33
+      ]
+    ],
+    "case": 37,
+    "child": 1,
+    "continuously_held": [
+      2,
+      3,
+      4
+    ],
+    "donor": 1,
+    "label": 0,
+    "peaks": [
+      0,
+      0,
+      0
+    ],
+    "spec": {
+      "k": 2,
+      "mode": "inflated",
+      "permutation": "identity",
+      "q": [
+        2,
+        1
+      ],
+      "tree": "A"
+    },
+    "trim_after": [
+      65,
+      63
+    ],
+    "trim_before": [
+      67,
+      63
+    ],
+    "trim_end": 4,
+    "used": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

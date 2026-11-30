@@ -1,0 +1,30 @@
+{
+  "checker_bytes": 531,
+  "checker_sha256": "b4c0291d61a3edb8c08198fb8bd5ab3c527b2910a15ad00f3ac5dd9185fe7917",
+  "controls": {
+    "changed_non_source_word": "REJECTED",
+    "duplicate_record": "REJECTED",
+    "invalid_primitive_sequence": "REJECTED",
+    "missing_record": "REJECTED",
+    "substituted_case": "REJECTED",
+    "wrong_archive_digest": "REJECTED",
+    "wrong_fresh_tip": "REJECTED",
+    "wrong_peak": "REJECTED"
+  },
+  "counts": {
+    "cases": 7236,
+    "fresh_matches": 7,
+    "fresh_tip_sites": 13,
+    "matches": 96
+  },
+  "inherited_campaign_status": "VERIFIED",
+  "inherited_new_controls": 79,
+  "inherited_tests": 1071,
+  "producer_bytes": 15269,
+  "producer_sha256": "c52d58645aefb0b8598e7852dcdd0cc8696b37fea1b0dae0ee00df34cea178e6",
+  "records_sha256": "9235d20bd6395d9d2c35e1b3b42607f8d2be9128f3fef50010351d11a2c8047b",
+  "run_attempt": "1",
+  "run_id": "46524278842",
+  "scientific_sha": "e708a113ded4e853b860564010c0484171ff693a",
+  "workflow_sha": "af8d110a29bb48076b31d3f2a86598a7a5c64367"
+}
