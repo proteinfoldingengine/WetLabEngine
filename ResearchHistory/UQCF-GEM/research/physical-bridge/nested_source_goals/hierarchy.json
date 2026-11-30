@@ -1,0 +1,54 @@
+{
+  "hierarchies": {
+    "tagged1": {
+      "inherited_arities": 19,
+      "native_52": 1,
+      "supplied_ranks": 2,
+      "ternary": 1,
+      "ternary_and_ranks": 1,
+      "union": 1,
+      "union_and_ranks": 1
+    },
+    "tagged2": {
+      "inherited_arities": 19,
+      "native_52": 1,
+      "supplied_ranks": 2,
+      "ternary": 1,
+      "ternary_and_ranks": 1,
+      "union": 1,
+      "union_and_ranks": 1
+    },
+    "untagged1": {
+      "inherited_arities": 280,
+      "native_52": 40,
+      "supplied_ranks": 32,
+      "ternary": 40,
+      "ternary_and_ranks": 12,
+      "union": 24,
+      "union_and_ranks": 16
+    },
+    "untagged2": {
+      "inherited_arities": 280,
+      "native_52": 40,
+      "supplied_ranks": 32,
+      "ternary": 40,
+      "ternary_and_ranks": 12,
+      "union": 24,
+      "union_and_ranks": 16
+    }
+  },
+  "tagged_matched_presentations": 282,
+  "visit_order_control": {
+    "outer_source_trim_when_visited_first": "bf to b",
+    "remaining_local_edits": [
+      4,
+      0
+    ],
+    "same_computed_word": [
+      0,
+      1,
+      2
+    ],
+    "same_global_prefix_states": 5
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "controls": {
+    "one_loss_controls": "both legal at fixed measured profile",
+    "outer_overlap_moved_off_receiving_chain": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "unresolved_outer_doubleton": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ]
+  },
+  "example": {
+    "b_continuation": [
+      [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    "c_continuation": [
+      [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ]
+    ],
+    "common_prefix": [
+      [
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ]
+    ],
+    "terminal_after_full_outer_call": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  "panel": {
+    "common_nonempty_first_transfer": 620,
+    "first_receiver_forwards_to_untouched_third": 310,
+    "paired_presentations": 930,
+    "peak_full_path_profile_defect": 1,
+    "source_b_continues": 465,
+    "source_c_continues": 465
+  },
+  "scope": "constructed inputs to pinned v16.53",
+  "target_law": [
+    {
+      "ambient_active_orders": 6,
+      "anchors": [
+        0
+      ],
+      "words": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "ambient_active_orders": 6,
+      "anchors": [
+        0,
+        0
+      ],
+      "words": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "ambient_active_orders": 6,
+      "anchors": [
+        1,
+        0
+      ],
+      "words": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "ambient_active_orders": 6,
+      "anchors": [
+        0,
+        1,
+        0
+      ],
+      "words": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "ambient_active_orders": 24,
+      "anchors": [
+        2,
+        1,
+        0
+      ],
+      "words": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  ]
+}
