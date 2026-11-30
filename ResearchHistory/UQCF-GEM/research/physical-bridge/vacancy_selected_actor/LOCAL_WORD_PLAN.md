@@ -1,0 +1,3 @@
+# Whole-call receipt control
+
+The wide receiver verified its fixed W–N–W sequence inside H transport. Before inspecting the complete one-site words, test what W and N themselves retain from this difference. For each matched presentation in the declared wide panel, project the entire global path onto the physical site, delete repetitions, and compare (i) named holdings and (ii) just their sizes, deleting size repetitions. Score paired differences and the intersection of the two sets of possible words across presentations. Endpoint equality alone does not decide either test. For each site keep a concrete context-blind collision if one occurs. If the panel has incomplete coverage of mixed orders, any absence of a collision is a bounded observation unless separately proved.
