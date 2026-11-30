@@ -1,0 +1,4 @@
+# Same-receiver source control
+
+For each (h,q,shift), compare the two registered M6 targets with reversal zero and one, through the same inherited M9 lift. Only the M6 command changes. The initial full nested table and the final set and holdings of full-palette parents should match within every pair. The other exterior target rows can differ. Before inspecting this panel, ask whether the two nontrivial source actions can select distinct unique minimum pairs, or enable the reciprocal rule in one arm and disable it in the other. Scan all 46 matched pairs. Keep actual M9-registered arms marked, and distinguish a rank-one refusal, a tied cover and a unique larger cover. Where both arms enable distinct pairs, run both physical outputs and verify the write sites and endpoint. This tests whether the after-return rule responds to the source with the same receiver carrier and supplied continuation in both arms.
+

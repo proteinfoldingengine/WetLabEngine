@@ -1,0 +1,16 @@
+{
+  "finite": {
+    "cases": 4802,
+    "distinct_subset_states_checked": 28188,
+    "enabled": 2310,
+    "enabled_with_multiple_occurrences": 710,
+    "enabled_with_nonsingleton_child": 860
+  },
+  "outer": {
+    "changed_returns": 26,
+    "cold_fixed": 92,
+    "equivariance_tests": 368,
+    "registered_changed": 0,
+    "tested_returns": 92
+  }
+}

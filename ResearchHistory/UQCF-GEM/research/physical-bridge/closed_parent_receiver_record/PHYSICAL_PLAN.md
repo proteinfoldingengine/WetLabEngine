@@ -1,0 +1,5 @@
+# Physical realization control
+
+In the returned q=4 pad family, the prospective stock shadow on per-pad child unions selects two labels x,y. Test a minimal write back to physical holdings in a separate, explicitly supplied composition. For each pad whose union currently contains y and lacks x, call the existing model.Path.packet(x,y) on the pad's actual child holdings. Predict precisely one write at its y-holding leaf, no change to the complete parent table, the stock shadow endpoint as the new per-pad unions, and exact initial rank at every node throughout. Repeat both directions and compute the count combinatorially. Check the direction-exchanging full-state symmetry.
+
+As a falsifier of unique physical routing from rank and the union output alone, put one addition on a different child of a changed pad. Predict the same union projection and exact cover. The membership rule then supplies a stronger requirement than the union endpoint. These applications require an invocation and the proposed read/write composition; they do not show an automatic dispatch after the M9 entry returns.

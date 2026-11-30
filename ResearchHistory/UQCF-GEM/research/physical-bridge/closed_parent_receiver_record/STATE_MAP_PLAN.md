@@ -1,0 +1,6 @@
+# One-step continuation on a returned state
+
+Implement the proposed continuation as an explicit map of only (current holdings, current rooted incidence). It identifies the full-palette parents, reads unions of their direct children's holdings, requires a unique minimum hitting pair, and uses the existing packet on each exclusive parent to write the absent member into the children holding the other. Predict exact agreement with the reciprocal M1 paths on the demonstrations, idempotence on repeat, equivariance under reindexing sites and renaming labels, and identity on controls. This map is a new dispatch rule. The registered source worker does not call it.
+
+For any eligible pad the new label had empty child support, and during the packet its support stays inside the unchanged old label's support. Predict the minimum hitting number at that parent is preserved under every partial set of its additions even when children overlap and a label has multiple holders. Verify the general argument on a small exhaustive non-singleton domain; compare both operational orientations with the direction-free endpoint. This statement concerns the mathematical update and the availability of its inputs; physical co-location or acquisition of all pad holdings remains open.
+
