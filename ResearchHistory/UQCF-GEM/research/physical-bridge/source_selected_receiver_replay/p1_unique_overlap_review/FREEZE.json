@@ -1,0 +1,28 @@
+{
+  "claim": "p1_unique_overlap_priority_free_receiver_record_v1",
+  "native_bridge_status": "NOT_DERIVED",
+  "science_parent": "ecf21bef1ca7759e78a6a6a7dfbae028eed11aad",
+  "campaign_run": 46468366142,
+  "failed_red_run": 46467790219,
+  "campaign_artifacts": {
+    "checked_id": 15400988934,
+    "checked_digest": "6d27b443f98253a9296bfb7182817b27f28df7c8f3f2c597064f152190bd6fee",
+    "producer_id": 15402461461,
+    "producer_digest": "5bfb9fab400646e4d8df8c8892162e55a6ce877a9fa0fcc4348246b3cc4e842c"
+  },
+  "documents": {
+    "RESULT.md": "3bcba10c6a4e15bdfddfaa7d58ddf40a9c8bc0e67b210598b5541098badc1fb0",
+    "SOURCE_PACKET.json": "ec1afb8d020813944ffd3362c44cace673d121f59a13c7cb44e92b8a6e7778b3",
+    "RED_EVIDENCE.md": "e36b6b0116471d8a1c4d193afb6b4fc11ea59795d4a9c33f889bb08302b80a0a",
+    "campaign.json": "f7715b12feb01078f1734cc36361d64955ab78fb33b647ad837da3826871f90e",
+    "checker.json": "14f149386f10ec2ab88ccaec9c753cae1fc90b4b8e609d04294594c1668ecaf8",
+    "SHA256SUMS": "e22079b745697349d8223b3ff6b868892045eab30be594c4e75b1bd813423bef"
+  },
+  "scope": {
+    "necessary_mathematics": "two competing P1 support-leaf contractions force a singleton source-receiver overlap without root-child or root-label priority on the frozen carrier",
+    "software_identification": "stock normalizer consumes the singleton and produces the verified receiver-return record for all frozen presentations",
+    "physical_identification": "NOT_DERIVED"
+  },
+  "mandatory_correction": "the receiver-return label is the complementary surviving label, not the contracted label; same-label and same-object provenance are unearned",
+  "next_native_obligation": "an inherited pre-anchor contraction and same-provenance native consumer, without dispatcher, restart, priority, reader, or cross-label declaration"
+}
