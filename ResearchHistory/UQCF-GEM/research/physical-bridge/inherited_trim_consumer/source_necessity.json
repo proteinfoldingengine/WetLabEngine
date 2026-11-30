@@ -1,0 +1,86 @@
+{
+  "archive_sha256": "374769815047dbfeebf14cc73b628ca4510dc385075cfb67e440b5a20533f0b9",
+  "receiver": 7,
+  "receiver_local_word": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2
+    ]
+  ],
+  "rejecting_direct_receiver_insertion": {
+    "error": "state admission",
+    "required_profile": [
+      2,
+      1,
+      2,
+      2
+    ]
+  },
+  "scope": "admissible splice; not a second output of the stock normalizer",
+  "sites_with_changed_local_word": [
+    5
+  ],
+  "spec": {
+    "k": 4,
+    "mode": "inflated",
+    "permutation": "reversal",
+    "q": [
+      2,
+      1,
+      2,
+      2
+    ],
+    "tree": "G"
+  },
+  "splice": {
+    "corresponding_stock_index": 22,
+    "endpoint": [
+      5663,
+      2913,
+      161,
+      1
+    ],
+    "exact_rejoin_index": 20,
+    "frames": 40,
+    "peaks": [
+      1,
+      1,
+      1
+    ],
+    "receiver_first_acquisition": 21
+  },
+  "stock": {
+    "endpoint": [
+      5663,
+      2913,
+      161,
+      1
+    ],
+    "frames": 42,
+    "peaks": [
+      1,
+      1,
+      1
+    ],
+    "receiver_first_acquisition": 23,
+    "source_cut": 16,
+    "source_restore": 22
+  }
+}
