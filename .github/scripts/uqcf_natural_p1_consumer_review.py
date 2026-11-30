@@ -174,7 +174,8 @@ def main():
             (OUT / ("http-error-" + mode + ".bin")).write_bytes(exc.read())
         write_json(OUT / ("failure-" + mode + ".json"),
                    {"status": "REVIEW_NOT_ACCEPTED_OR_INFRASTRUCTURE_FAILURE",
-                    "error_type": type(exc).__name__, "http_status": getattr(exc, "code", None)})
+                    "error_type": type(exc).__name__, "error": str(exc),
+                    "http_status": getattr(exc, "code", None)})
         raise SystemExit("Review gate failed; sanitized failure and raw evidence retained.")
     finally:
         write_json(OUT / "artifact_manifest.json", {
