@@ -1,0 +1,36 @@
+{
+  "controls": {
+    "earlier_receiver_observation": {
+      "complete_rejoin_later": true,
+      "earlier_observation_may_distinguish": true,
+      "later_table_record_can_distinguish": false
+    },
+    "no_rejoin_at_acquisition": {
+      "complete_rejoin": false,
+      "later_table_record_can_distinguish": true,
+      "theorem_applies": false
+    },
+    "off_table_register": {
+      "complete_rejoin": true,
+      "native_receiver_access_earned": false,
+      "outside_table_theorem": true
+    },
+    "persistent_table_mark": {
+      "complete_rejoin": false,
+      "later_table_record_can_distinguish": true,
+      "theorem_applies": false
+    },
+    "transient_read": {
+      "complete_rejoin": true,
+      "later_table_record_can_distinguish": false,
+      "theorem_applies": true
+    }
+  },
+  "prior_review_response_sha256": "0671d79250b519b0dba68658ee591c7db7bf9f1970281f91175134c95f899736",
+  "prior_review_run": 46496268612,
+  "run_attempt": "1",
+  "run_id": "46517174637",
+  "scientific_sha": "ab33f2e54e149d537b6b543b9f2c03a0271f29b3",
+  "source_json_sha256": "0035ab6fbf5133a5cb1b2ab298419bce522f7615f20f4895bb1215300341a5a1",
+  "workflow_sha": "1cf3206512e2c3a59ca014363b7398065d9e37fd"
+}

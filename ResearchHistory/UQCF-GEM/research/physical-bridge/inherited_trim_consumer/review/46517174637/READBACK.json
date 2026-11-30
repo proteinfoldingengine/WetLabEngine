@@ -1,0 +1,31 @@
+{
+  "run_id": 46517174637,
+  "run_url": "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46517174637",
+  "scientific_sha": "ab33f2e54e149d537b6b543b9f2c03a0271f29b3",
+  "workflow_sha": "1cf3206512e2c3a59ca014363b7398065d9e37fd",
+  "model": "gemini-3.1-pro-preview",
+  "verdict": "ACCEPTED",
+  "native_bridge_status": "NOT_DERIVED",
+  "response_sha256": "1761ec3cda7f4d2fbc95c5b2cb69048cb10d00b636bf464616a10852e02f08f0",
+  "artifacts": [
+    {
+      "id": 15426087031,
+      "name": "rejoin-boundary-replay",
+      "bytes": 609,
+      "sha256": "4c6d9ea5af8ecc6fa58f0c1bd30681fdf80c29e60423b4550d6422e6876be2d8"
+    },
+    {
+      "id": 15424378576,
+      "name": "rejoin-boundary-review",
+      "bytes": 29527,
+      "sha256": "207451f347466766bc4b5f384e147efe436f5d97b8c071e0837f3b889f6ab4de"
+    },
+    {
+      "id": 15424877195,
+      "name": "rejoin-boundary-publication",
+      "bytes": 30247,
+      "sha256": "90bad2c5ad03e01b05235493230e00a8e020240937dfa32022a8b7e70c9f2fc1"
+    }
+  ],
+  "downloaded_and_hashed_utc": "2026-11-30T21:30Z"
+}
