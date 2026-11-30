@@ -64,9 +64,9 @@ def main(path):
                                       else PHYSICAL_GROUPS[branch])
             local_first = physical_sites.index(leaf_order[0])
             assert local_first == stock.layout(local_tree)[receiver_root][0]
-            totals[leaf_order[0]] += 1
             endpoint = verifier.model(local_tree, local_ranks, 6)[2]
             for label_order in permutations(range(6)):
+                totals[leaf_order[0]] += 1
                 facts = []
                 final_states = []
                 for expected_label, physical_state in enumerate(STATES):
