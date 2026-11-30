@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "verified_common_orders": 216
+  },
+  "first_X_results_by_source_b_then_c": {
+    "XYZ": [
+      "Y->Z:c",
+      "stop"
+    ],
+    "XZY": [
+      "stop",
+      "Z->Y:b"
+    ]
+  },
+  "tree_recovered_from_both_scramblings": [
+    "root",
+    {
+      "M": [
+        "R",
+        "d",
+        "inner"
+      ],
+      "R": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "root": [
+        "M",
+        "e",
+        "outer"
+      ]
+    }
+  ]
+}
