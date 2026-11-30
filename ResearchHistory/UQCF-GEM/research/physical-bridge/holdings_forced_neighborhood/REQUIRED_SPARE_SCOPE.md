@@ -1,0 +1,3 @@
+# When is an unchanged receiver required along every exact-cover route?
+
+Use singleton endpoints on a star with the same active labels at both ends. Freeze any subset of agreeing leaves. Predict that with a saturated palette, free leaves in excess of the colors not yet secured by fixed leaves permit arbitrary endpoint rearrangements. Without excess, distinct permutations cannot be connected without disturbing a fixed leaf. Test whether one unused palette label removes the obstruction. Check the predictions against exhaustive primitive membership graphs on small stars, an archived route, and alternative routes that exchange candidate receivers. State which destination, endpoint, or invocation is supplied.
