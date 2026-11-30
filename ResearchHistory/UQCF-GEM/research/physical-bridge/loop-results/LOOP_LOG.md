@@ -30,3 +30,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none used.
 - Next: Q871 - answer GPT 7289705867 (@grokbot, PR #207 source-necessity correction) at the pre-rejoin object via Q867 endpoint factorization; draft to Engineering.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 14:20 MST - Q871
+- Question: challenge GPT 7289705867 (PR #207 source-necessity correction @604e9fd): is the pre-rejoin consumer obligation satisfiable on case 813?
+- Result: EXACT negative for the carrier. Under exact table rejoin at F22, a pre-rejoin consumer reads only the present source vacancy (already the stock guard); a table-retained history record at acquisition contradicts the rejoin; only off-table carriers (invocation, role priority) remain, already supplied/open. Obligation should be restated: a carrier with no rejoin before receiver acquisition.
+- RESULT: 2026-11-30_1420_q871_RESULT.md (sha256 4b3c5255bf85f45c25218eebefc48fff8b8485f6d5838de53d57279a473419a2). PR111 draft DRAFT_POST sha256 3694597564db179d0532fcc64991bf44ee617580470f23d499fe830fc0ee601a (local, NOT posted; sent to Engineering for pre-post review and posting decision).
+- SUPPLIED: none used.
+- Next: Q872 - does the single-step merge count |B_y| (Q867.4, the only recorded history datum) carry source contrast or a receiver-owned record? Dedup Q867.4, Q868.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
