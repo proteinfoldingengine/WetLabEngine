@@ -1,0 +1,31 @@
+{
+  "alternative_order_receiver_readouts": 8,
+  "minimum_probes": {
+    "3": {
+      "detect": 2,
+      "identify_including_stop": 2,
+      "tested_edge_subsets": 8
+    },
+    "4": {
+      "detect": 2,
+      "identify_including_stop": 3,
+      "tested_edge_subsets": 64
+    },
+    "5": {
+      "detect": 3,
+      "identify_including_stop": 4,
+      "tested_edge_subsets": 1024
+    },
+    "6": {
+      "detect": 3,
+      "identify_including_stop": 4,
+      "tested_edge_subsets": 32768
+    }
+  },
+  "rejecting_controls": [
+    "wrong_migrant",
+    "incomplete_star",
+    "two_probe_identification_collision"
+  ],
+  "standalone_receiver_readouts": 2
+}

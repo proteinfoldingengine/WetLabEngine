@@ -1,0 +1,93 @@
+{
+  "row_orders": {
+    "original": {
+      "arrival_frame_range": [
+        2,
+        2
+      ],
+      "distinct_migrant_pairs": 12,
+      "edits_before_handoff_range": [
+        30,
+        34
+      ],
+      "lost_gained_untouched_counts": [
+        7,
+        5,
+        6
+      ],
+      "runs": 144,
+      "stock_verifier_verdicts": [
+        {
+          "errors": [],
+          "runs": 144
+        }
+      ]
+    },
+    "reversed": {
+      "arrival_frame_range": [
+        4,
+        4
+      ],
+      "distinct_migrant_pairs": 12,
+      "edits_before_handoff_range": [
+        30,
+        36
+      ],
+      "lost_gained_untouched_counts": [
+        7,
+        5,
+        6
+      ],
+      "runs": 144,
+      "stock_verifier_verdicts": [
+        {
+          "errors": [],
+          "runs": 144
+        }
+      ]
+    },
+    "shuffle181": {
+      "arrival_frame_range": [
+        2,
+        4
+      ],
+      "distinct_migrant_pairs": 12,
+      "edits_before_handoff_range": [
+        30,
+        36
+      ],
+      "lost_gained_untouched_counts": [
+        7,
+        5,
+        6
+      ],
+      "runs": 144,
+      "stock_verifier_verdicts": [
+        {
+          "errors": [],
+          "runs": 144
+        }
+      ]
+    }
+  },
+  "seconds_per_fixed_first_migrant_and_snapshot": {
+    "5": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "6": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "7": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}
