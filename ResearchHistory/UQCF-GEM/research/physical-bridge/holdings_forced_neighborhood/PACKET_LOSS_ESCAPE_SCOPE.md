@@ -1,0 +1,3 @@
+# Withdrawal after the first packet under the fixed initial targets
+
+Test all directed openings of the 21-site balanced preparation, stratified by whether the queried colors share a group. On its starting hierarchy, enumerate the entire graph of subsequent single archived v16.26 withdrawals accepted by the fixed initial v16.54 nested guard. Test whether and when a packet between two untouched groups becomes legal again. Measure restoration, order dependence and trapping at withdrawal exhaustion. Distinguish a possible withdrawal from a required event or specified loss priority. Keep the fixed reference throughout.
