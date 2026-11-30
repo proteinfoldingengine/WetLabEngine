@@ -1,0 +1,3 @@
+# Can one source change drive the isolated D-to-E relay?
+
+Test stars of four leaves/four labels and five leaves/three labels from v16.43. Require preparations differing at just one exterior leaf S, a common exact cover number, the same first receiver D doubleton with opposite singleton retentions forced across minimum covers, and a different singleton site E initially untouched through the comparison boundary. At the same indexed color-loop stage, require all holdings outside D to agree and the original record at D to survive. Compare E's subsequent local histories. Examine presentation dependence analytically, including attempts to suppress an E write by ordering its traversal and palette. Keep endpoint, invocation and search assumptions visible.
