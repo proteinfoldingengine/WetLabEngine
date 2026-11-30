@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "observed_first_loss_groups": 9696,
+    "unconditional_two_different_sites": 0,
+    "unconditional_unique_first": 168,
+    "unique_remote_after_loss": 1080,
+    "unique_remote_gain_of_lost_label": 0
+  },
+  "maximum_support_witnesses": {
+    "unique_remote_after_loss": {
+      "first": "K-1",
+      "next": "D-1",
+      "presentations": 72,
+      "rows": [
+        "0",
+        "0",
+        "01",
+        "01"
+      ]
+    }
+  },
+  "presentations": 345744,
+  "states": 2401,
+  "support_histograms": {
+    "unique_remote_after_loss": {
+      "24": 72,
+      "36": 576,
+      "72": 432
+    }
+  }
+}

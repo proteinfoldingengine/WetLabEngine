@@ -1,0 +1,16 @@
+{
+  "common_prior": {
+    "propagation_prefix": 9,
+    "rollback_prefix": 11,
+    "shared_endpoint_example": null,
+    "shared_endpoints": 0,
+    "tested": 720
+  },
+  "paired": {
+    "both_first_named_loss": 360,
+    "focal_endpoint_presentations": 12,
+    "paired_presentations": 720,
+    "specified_contrast": 7,
+    "specified_contrast_at_focal_endpoint": 2
+  }
+}
