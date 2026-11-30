@@ -1,0 +1,6 @@
+# Prospective direction-free packet test
+
+The q=4 returns have one minimum pair, but the full unlabeled structure admits a symmetry exchanging its two members. Test the archived M1 double_packet on the two reciprocal roles of that unique pair, using its actual original-membership snapshot. Both possible schedules should have the exact same indexed endpoint and set of writes. Apply both to the same post-return physical leaves using the previously declared union-to-leaf rule. Predict 2h distinct leaf additions, no repeated site, one exact write per selected pad, and unchanged rank at every node. Every order of those additions should be legal. Afterward each selected parent's child union contains both labels, the minimum cover has size one, and the same unique-pair eligibility condition switches itself off. In the direction-subset model the only nonempty choice invariant under pair exchange is to run both. The decision to use this class of operations and to take a step is supplied.
+
+Check invariance under row reordering and relabeling, projected and physical path verification, and scan the original M9 trajectories for the first point where the pair condition already held. Return eligibility need not mean eligibility first arose at return. These are new compositions, not registered end-to-end M9-to-M1 calls.
+
