@@ -1,0 +1,12 @@
+{
+  "campaign": "p1_unique_overlap_no_root_priority_v1",
+  "independent_reconstruction": {
+    "canonical_rows_sha256": "b9fe05f6d93bd9e07f87c1b476d578ef803434747a59f2dc3f780fbda0017f1a",
+    "default_summaries": [[13, 7, [1, 1, 1]], [35, 11, [1, 1, 1]]],
+    "physical_first_leaf_counts": {"6": 8640, "7": 8640, "8": 8640},
+    "presentation_pairs": 25920
+  },
+  "producer_checker_exact_identity": true,
+  "rejecting_controls_reconstructed": true,
+  "verdict": "PASS"
+}

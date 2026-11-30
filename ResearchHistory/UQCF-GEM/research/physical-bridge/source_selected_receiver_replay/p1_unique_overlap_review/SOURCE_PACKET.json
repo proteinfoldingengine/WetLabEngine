@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "commit": "2b9988887921b38d238ca9acf7bc0753c4ff9dc3",
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition/producer.py",
+      "git_blob": "90108c926299ca7cb66dca6acc4530bafcdb4a7e",
+      "line_ranges": [[1, 41], [63, 80], [81, 135], [156, 159]]
+    },
+    {
+      "commit": "2b9988887921b38d238ca9acf7bc0753c4ff9dc3",
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition/verifier.py",
+      "git_blob": "93fb1a7f40e304fc8fd05767a086b912cf4288a6",
+      "line_ranges": [[1, 23], [37, 95]]
+    },
+    {
+      "commit": "d6ebd6fc2662645ed0dececdbf9f3066dcd446de",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign/producer.py",
+      "git_blob": "ebd5408e38a1e9828e1494aeb520cd0718bf72be",
+      "line_ranges": [[1, 37], [40, 87], [90, 177]]
+    },
+    {
+      "commit": "d6ebd6fc2662645ed0dececdbf9f3066dcd446de",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign/checker.py",
+      "git_blob": "aec22c135b9d5853a979edd041fb2651cecde009",
+      "line_ranges": [[1, 32], [35, 147]]
+    }
+  ]
+}

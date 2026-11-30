@@ -1,0 +1,35 @@
+{
+  "claim": "p1_unique_overlap_priority_free_receiver_record_v1",
+  "native_bridge_status": "NOT_DERIVED",
+  "science_parent": "d6ebd6fc2662645ed0dececdbf9f3066dcd446de",
+  "campaign_run": 46471516588,
+  "failed_red_run": 46467790219,
+  "adverse_review": {
+    "run": 46470494061,
+    "artifact_id": 15403231341,
+    "artifact_digest": "5b9f4dbbba3e7bcb25565654ae3074795732f5ae3b4e0e35bb82d5f472c115fd",
+    "verdict": "REVISE",
+    "resolved_finding": "duplicated-arm control was vacuous and is now an executed stock record/endpoint comparison"
+  },
+  "campaign_artifacts": {
+    "checked_id": 15404635047,
+    "checked_digest": "acb609b235c7c1f659eb8bb14805d1dba5aab17cbb846cc400117ff71dae2291",
+    "producer_id": 15404235503,
+    "producer_digest": "24bbfdd709a883e65d6de8ad4f424c4d031aa1f224d76566ce52750732ab6849"
+  },
+  "documents": {
+    "RESULT.md": "97ad27a89bdf6707d74c35e03efdd7113bf1e54c4dfd406854ec89dd3621cd33",
+    "SOURCE_PACKET.json": "efb10a6f4cc44ea5d5f075c289d76981287687319e4a26a41938398a59cde883",
+    "RED_EVIDENCE.md": "64ec234bb373e100eb5ad43f33755150c6d79581e6c46d227107acf1d5b44fd6",
+    "campaign.json": "10098d5abaddb9526e9aea1b52cc8d80f32ebf877630a8eb0f335c46f7bd6857",
+    "checker.json": "14f149386f10ec2ab88ccaec9c753cae1fc90b4b8e609d04294594c1668ecaf8",
+    "SHA256SUMS": "b3c7f2019b740cbfb55b02cc2d2c72e6160b17d3f72e000576d48f6eef95bdbf"
+  },
+  "scope": {
+    "necessary_mathematics": "two competing P1 support-leaf contractions force a singleton source-receiver overlap without root-child or root-label priority on the frozen carrier",
+    "software_identification": "stock normalizer consumes the singleton and produces the verified receiver-return record for all frozen presentations",
+    "physical_identification": "NOT_DERIVED"
+  },
+  "mandatory_correction": "the receiver-return label is the complementary surviving label, not the contracted label; same-label and same-object provenance are unearned",
+  "next_native_obligation": "an inherited pre-anchor contraction and same-provenance native consumer, without dispatcher, restart, priority, reader, or cross-label declaration"
+}

@@ -1,0 +1,7 @@
+# Ordering and timing controls after the discovery screen
+
+The original compact/inflated case pairs 314/315 and 316/317 have the same receiver subtree within each pair. Their preparations differ by adding label 0 at source node 1 and then at its child 2. Replay the actual intermediate state to separate these changes. Predict that its entire receiver-local update sequence equals the inflated arm. Check the recursive call boundary, later parent transport and complete return separately.
+
+For each pair, keep the prepared states and track site and label identities while varying all six presentations of the root branches and all 24 label orders. The source and receiver have an alternative common label before the addition. The source also overlaps the third branch while the receiver does not. Predict a different receiver return precisely when the source–receiver pair is inspected before the source–third pair and label 0 precedes both old shared labels. This gives 24 of 144 presentations per pair. The selected shared label is moved to the first position in the recursive receiver palette. Test the prediction on every presentation. The initially registered orders form only two original case pairs; the other presentations are controls.
+
+As a timing control, case 884 has an actual late deletion of label 1 at node 5. Test whether a fresh restart that reproduces the suffix corresponds to a real second read of the root anchor in the original caller. Exact suffix agreement alone cannot establish that the read took place.

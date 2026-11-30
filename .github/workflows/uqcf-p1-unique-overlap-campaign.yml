@@ -1,0 +1,70 @@
+name: UQCF P1 unique-overlap campaign
+on:
+  push:
+    branches: [research/uqcf-source-selected-receiver-replay]
+    paths:
+      - 'ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign/**'
+      - '.github/workflows/uqcf-p1-unique-overlap-campaign.yml'
+permissions:
+  contents: read
+concurrency:
+  group: uqcf-p1-unique-overlap-campaign
+  cancel-in-progress: false
+jobs:
+  produce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition
+            ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign
+      - name: Compile frozen producer and checker
+        run: |
+          python3 -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign/producer.py
+          python3 -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign/checker.py
+      - name: Produce complete frozen universe
+        run: |
+          mkdir -p p1_unique_overlap_artifact
+          python3 -B ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign/producer.py > p1_unique_overlap_artifact/campaign.json
+          cp ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign/{PLAN.md,FREEZE.json,producer.py,checker.py} p1_unique_overlap_artifact/
+          git rev-parse HEAD > p1_unique_overlap_artifact/workflow-head.txt
+          sha256sum p1_unique_overlap_artifact/* > p1_unique_overlap_artifact/SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: p1-unique-overlap-producer-${{ github.run_attempt }}
+          path: p1_unique_overlap_artifact
+          if-no-files-found: error
+          retention-days: 90
+  check:
+    needs: produce
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition
+            ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: p1-unique-overlap-producer-${{ github.run_attempt }}
+          path: p1_unique_overlap_artifact
+      - name: Independently reconstruct and compare every presentation
+        run: |
+          python3 -B ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign/checker.py p1_unique_overlap_artifact/campaign.json > p1_unique_overlap_artifact/checker.json
+          test "$(cat p1_unique_overlap_artifact/workflow-head.txt)" = "$(git rev-parse HEAD)"
+          sha256sum -c p1_unique_overlap_artifact/SHA256SUMS
+          sha256sum p1_unique_overlap_artifact/checker.json >> p1_unique_overlap_artifact/SHA256SUMS
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: p1-unique-overlap-checked-${{ github.run_attempt }}
+          path: p1_unique_overlap_artifact
+          if-no-files-found: error
+          retention-days: 90
