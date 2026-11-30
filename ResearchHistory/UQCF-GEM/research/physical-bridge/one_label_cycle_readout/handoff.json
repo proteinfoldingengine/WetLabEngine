@@ -1,0 +1,488 @@
+{
+  "controls": {
+    "balance_has_successor": true,
+    "balance_path_frames": 229,
+    "changed_prior": {
+      "identical_end_of_moves_link": true,
+      "identical_middle_link": false,
+      "second_migrants": [
+        1,
+        6
+      ]
+    },
+    "identical_global_prefix_including_frame": 36,
+    "standalone_has_successor": false,
+    "standalone_path_frames": 37,
+    "unknown_palette": {
+      "alternative_enabled_arcs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "alternative_groups": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "original_enabled_arcs": [
+        [
+          2,
+          0
+        ]
+      ],
+      "same_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "local_slot_calibration": 26,
+  "original_local_true_intervals": {
+    "0": {
+      "balanced": [
+        [
+          70,
+          70
+        ],
+        [
+          88,
+          90
+        ]
+      ],
+      "handoff": [
+        [
+          36,
+          36
+        ]
+      ]
+    },
+    "1": {
+      "balanced": [
+        [
+          70,
+          70
+        ],
+        [
+          90,
+          90
+        ]
+      ],
+      "handoff": [
+        [
+          36,
+          36
+        ]
+      ]
+    },
+    "2": {
+      "balanced": [
+        [
+          70,
+          71
+        ],
+        [
+          86,
+          90
+        ]
+      ],
+      "handoff": [
+        [
+          36,
+          38
+        ]
+      ]
+    },
+    "3": {
+      "balanced": [
+        [
+          70,
+          73
+        ],
+        [
+          87,
+          90
+        ]
+      ],
+      "handoff": [
+        [
+          36,
+          38
+        ],
+        [
+          44,
+          54
+        ]
+      ]
+    },
+    "4": {
+      "balanced": [
+        [
+          70,
+          75
+        ],
+        [
+          88,
+          90
+        ]
+      ],
+      "handoff": [
+        [
+          36,
+          42
+        ],
+        [
+          46,
+          60
+        ]
+      ]
+    },
+    "5": {
+      "balanced": [
+        [
+          70,
+          71
+        ],
+        [
+          89,
+          90
+        ]
+      ],
+      "handoff": [
+        [
+          36,
+          36
+        ]
+      ]
+    },
+    "6": {
+      "balanced": [
+        [
+          70,
+          70
+        ],
+        [
+          90,
+          90
+        ]
+      ],
+      "handoff": [
+        [
+          36,
+          37
+        ]
+      ]
+    },
+    "7": {
+      "balanced": [
+        [
+          70,
+          72
+        ],
+        [
+          90,
+          90
+        ]
+      ],
+      "handoff": [
+        [
+          36,
+          41
+        ]
+      ]
+    }
+  },
+  "presentations": {
+    "original": {
+      "boundary_frame_pairs": [
+        {
+          "balanced": 62,
+          "handoff": 32,
+          "runs": 12
+        },
+        {
+          "balanced": 64,
+          "handoff": 32,
+          "runs": 18
+        },
+        {
+          "balanced": 66,
+          "handoff": 32,
+          "runs": 6
+        },
+        {
+          "balanced": 64,
+          "handoff": 34,
+          "runs": 24
+        },
+        {
+          "balanced": 66,
+          "handoff": 34,
+          "runs": 36
+        },
+        {
+          "balanced": 68,
+          "handoff": 34,
+          "runs": 12
+        },
+        {
+          "balanced": 66,
+          "handoff": 36,
+          "runs": 12
+        },
+        {
+          "balanced": 68,
+          "handoff": 36,
+          "runs": 18
+        },
+        {
+          "balanced": 70,
+          "handoff": 36,
+          "runs": 6
+        }
+      ],
+      "verified_runs": 144
+    },
+    "reversed": {
+      "boundary_frame_pairs": [
+        {
+          "balanced": 62,
+          "handoff": 34,
+          "runs": 3
+        },
+        {
+          "balanced": 64,
+          "handoff": 34,
+          "runs": 3
+        },
+        {
+          "balanced": 66,
+          "handoff": 34,
+          "runs": 3
+        },
+        {
+          "balanced": 68,
+          "handoff": 34,
+          "runs": 3
+        },
+        {
+          "balanced": 64,
+          "handoff": 36,
+          "runs": 18
+        },
+        {
+          "balanced": 66,
+          "handoff": 36,
+          "runs": 12
+        },
+        {
+          "balanced": 68,
+          "handoff": 36,
+          "runs": 24
+        },
+        {
+          "balanced": 70,
+          "handoff": 36,
+          "runs": 12
+        },
+        {
+          "balanced": 72,
+          "handoff": 36,
+          "runs": 6
+        },
+        {
+          "balanced": 66,
+          "handoff": 38,
+          "runs": 3
+        },
+        {
+          "balanced": 68,
+          "handoff": 38,
+          "runs": 6
+        },
+        {
+          "balanced": 70,
+          "handoff": 38,
+          "runs": 12
+        },
+        {
+          "balanced": 72,
+          "handoff": 38,
+          "runs": 6
+        },
+        {
+          "balanced": 74,
+          "handoff": 38,
+          "runs": 9
+        },
+        {
+          "balanced": 70,
+          "handoff": 40,
+          "runs": 3
+        },
+        {
+          "balanced": 72,
+          "handoff": 40,
+          "runs": 9
+        },
+        {
+          "balanced": 74,
+          "handoff": 40,
+          "runs": 3
+        },
+        {
+          "balanced": 76,
+          "handoff": 40,
+          "runs": 9
+        }
+      ],
+      "verified_runs": 144
+    },
+    "shuffle_181": {
+      "boundary_frame_pairs": [
+        {
+          "balanced": 58,
+          "handoff": 32,
+          "runs": 3
+        },
+        {
+          "balanced": 60,
+          "handoff": 32,
+          "runs": 3
+        },
+        {
+          "balanced": 62,
+          "handoff": 32,
+          "runs": 7
+        },
+        {
+          "balanced": 64,
+          "handoff": 32,
+          "runs": 3
+        },
+        {
+          "balanced": 60,
+          "handoff": 34,
+          "runs": 1
+        },
+        {
+          "balanced": 62,
+          "handoff": 34,
+          "runs": 1
+        },
+        {
+          "balanced": 64,
+          "handoff": 34,
+          "runs": 7
+        },
+        {
+          "balanced": 66,
+          "handoff": 34,
+          "runs": 19
+        },
+        {
+          "balanced": 68,
+          "handoff": 34,
+          "runs": 8
+        },
+        {
+          "balanced": 70,
+          "handoff": 34,
+          "runs": 1
+        },
+        {
+          "balanced": 72,
+          "handoff": 34,
+          "runs": 2
+        },
+        {
+          "balanced": 74,
+          "handoff": 34,
+          "runs": 1
+        },
+        {
+          "balanced": 64,
+          "handoff": 36,
+          "runs": 3
+        },
+        {
+          "balanced": 66,
+          "handoff": 36,
+          "runs": 6
+        },
+        {
+          "balanced": 68,
+          "handoff": 36,
+          "runs": 17
+        },
+        {
+          "balanced": 70,
+          "handoff": 36,
+          "runs": 26
+        },
+        {
+          "balanced": 72,
+          "handoff": 36,
+          "runs": 12
+        },
+        {
+          "balanced": 64,
+          "handoff": 38,
+          "runs": 1
+        },
+        {
+          "balanced": 66,
+          "handoff": 38,
+          "runs": 1
+        },
+        {
+          "balanced": 68,
+          "handoff": 38,
+          "runs": 3
+        },
+        {
+          "balanced": 70,
+          "handoff": 38,
+          "runs": 7
+        },
+        {
+          "balanced": 72,
+          "handoff": 38,
+          "runs": 8
+        },
+        {
+          "balanced": 74,
+          "handoff": 38,
+          "runs": 4
+        }
+      ],
+      "verified_runs": 144
+    }
+  }
+}

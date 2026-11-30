@@ -1,0 +1,301 @@
+{
+  "archive_boundaries": [
+    {
+      "anchor_0_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "completions_by_anchor": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        7,
+        7,
+        7
+      ],
+      "frame": 0,
+      "groups": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "guard": [
+        [
+          [
+            5,
+            6,
+            7
+          ],
+          [
+            0
+          ]
+        ]
+      ],
+      "visible_labels_from_anchor_0": [
+        0,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "anchor_0_pairs": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "completions_by_anchor": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "frame": 36,
+      "groups": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "guard": [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      ],
+      "visible_labels_from_anchor_0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "anchor_0_pairs": [
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "completions_by_anchor": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "frame": 70,
+      "groups": [
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          6,
+          7
+        ]
+      ],
+      "guard": [],
+      "visible_labels_from_anchor_0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "presentations": {
+    "anchor_0_at_start_middle_end_of_moves_canonical_end": [
+      {
+        "distinct_links": 1,
+        "fiber_sizes": {
+          "12": 1
+        },
+        "x_counts_per_link": [
+          3
+        ],
+        "y_counts_per_link": [
+          4
+        ]
+      },
+      {
+        "distinct_links": 3,
+        "fiber_sizes": {
+          "4": 3
+        },
+        "x_counts_per_link": [
+          1
+        ],
+        "y_counts_per_link": [
+          4
+        ]
+      },
+      {
+        "distinct_links": 12,
+        "fiber_sizes": {
+          "1": 12
+        },
+        "x_counts_per_link": [
+          1
+        ],
+        "y_counts_per_link": [
+          1
+        ]
+      },
+      {
+        "distinct_links": 4,
+        "fiber_sizes": {
+          "3": 4
+        },
+        "x_counts_per_link": [
+          3
+        ],
+        "y_counts_per_link": [
+          1
+        ]
+      }
+    ],
+    "migrant_pairs": 12,
+    "presentations_per_pair": [
+      12
+    ],
+    "verified_presentations": 144
+  },
+  "registered_starts": [
+    {
+      "command": {},
+      "first_arc": [
+        2,
+        0
+      ],
+      "first_migrant": 5,
+      "operation": "balance",
+      "relocations": 2
+    },
+    {
+      "command": [
+        1,
+        2
+      ],
+      "first_arc": [
+        1,
+        2
+      ],
+      "first_migrant": 1,
+      "operation": "relocate",
+      "relocations": 1
+    },
+    {
+      "command": [
+        2,
+        0
+      ],
+      "first_arc": [
+        2,
+        0
+      ],
+      "first_migrant": 5,
+      "operation": "relocate",
+      "relocations": 1
+    }
+  ]
+}
