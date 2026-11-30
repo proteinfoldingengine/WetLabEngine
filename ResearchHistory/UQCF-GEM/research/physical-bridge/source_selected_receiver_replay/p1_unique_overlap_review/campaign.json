@@ -14,7 +14,7 @@
   },
   "rejecting_controls": {
     "delete_label_3_at_source_root": "REJECTED_NONLEAF_SUPPORT",
-    "duplicated_arm_contrast": "REJECTED_IDENTICAL_ARMS",
+    "duplicated_arm_contrast": "REJECTED_BY_IDENTICAL_STOCK_RECORD_AND_ENDPOINT",
     "missing_deletion_unique_overlap": "REJECTED_TWO_LABEL_OVERLAP",
     "receiver_substitution": "REJECTED_CHANGED_RECEIVER_RESTRICTION",
     "wrong_expected_label": "REJECTED_BY_EXACT_HOLDING_ASSERTION"
@@ -25,5 +25,5 @@
     "verifier": "93fb1a7f40e304fc8fd05767a086b912cf4288a6"
   },
   "verdict": "PASS",
-  "workflow_sha": "ecf21bef1ca7759e78a6a6a7dfbae028eed11aad"
+  "workflow_sha": "d6ebd6fc2662645ed0dececdbf9f3066dcd446de"
 }

@@ -34,7 +34,7 @@ matched presentation pairs.  For every pair, both independent implementations es
 
 The producer and independent checker agree on canonical-row digest `b9fe05f6d93bd9e07f87c1b476d578ef803434747a59f2dc3f780fbda0017f1a`.  Each physical receiver leaf 6, 7, and 8 is first in exactly 8,640 presentation pairs.  Under the default presentation the arms have summaries `(13 edits, receiver return 7, peaks [1,1,1])` and `(35 edits, receiver return 11, peaks [1,1,1])`.
 
-The frozen rejecting controls also pass: omitting the deletion leaves a two-label overlap; duplicating an arm removes the contrast; a wrong expected label fails the exact holding assertion; changing a receiver bit fails the same-receiver contract; and deleting label 3 at source root 1 is rejected because label 3 remains on source descendants.
+The frozen rejecting controls also pass: omitting the deletion leaves a two-label overlap; the duplicated-arm control executes the stock normalizer twice from `A` and requires identical anchor, receiver-return holding `[0]`, and endpoint; a wrong expected label fails the exact holding assertion; changing a receiver bit fails the same-receiver contract; and deleting label 3 at source root 1 is rejected because label 3 remains on source descendants.
 
 ## Necessary correction: provenance is complementary
 
@@ -49,7 +49,7 @@ Thus the receiver observes a system-side consequence of which source membership 
 
 ## Preserved adverse evidence
 
-The first frozen workflow run failed its declared per-site multiplicity assertion.  The implementation counted one occurrence per receiver-leaf order rather than one per label presentation.  No positive artifact was published.  The workflow trigger was paused; producer and independent checker were corrected; then the frozen workflow was restored and rerun.  `RED_EVIDENCE.md` identifies the failed run, exact assertion, correction commits, and successful replacement run.  The failed run is part of the evidence, not erased.
+The first frozen workflow run failed its declared per-site multiplicity assertion.  The implementation counted one occurrence per receiver-leaf order rather than one per label presentation.  No positive artifact was published.  The workflow trigger was paused; producer and independent checker were corrected; then the frozen workflow was restored and rerun.  The first whole-argument review subsequently returned `REVISE` because the duplicated-arm control was a vacuous equality assertion in both implementations.  That adverse review is preserved.  Both implementations were corrected to execute the duplicated stock arm and compare its actual receiver record and endpoint, and the entire frozen campaign was rerun successfully.  `RED_EVIDENCE.md` identifies both adverse records and the correction chain.
 
 ## What is derived, verified, and still supplied
 
