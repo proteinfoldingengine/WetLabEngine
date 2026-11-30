@@ -1,0 +1,41 @@
+{
+  "(4, 4)": {
+    "counts": {
+      "archive_routes_checked": 30048,
+      "forced_matched": 18,
+      "order_selected_matched": 6172,
+      "order_selected_positive": 12,
+      "positive_source_bits_1": 6,
+      "positive_source_bits_2": 6
+    },
+    "first_examples": {
+      "one_bit": {
+        "first_receiver": 3,
+        "records": [
+          6417,
+          6594
+        ],
+        "second_receiver": 2,
+        "source": 0,
+        "stage": 0
+      },
+      "order_selected": {
+        "first_receiver": 3,
+        "records": [
+          6417,
+          6593
+        ],
+        "second_receiver": 2,
+        "source": 0,
+        "stage": 0
+      }
+    }
+  },
+  "(5, 3)": {
+    "counts": {
+      "archive_routes_checked": 14760,
+      "order_selected_matched": 4674
+    },
+    "first_examples": {}
+  }
+}

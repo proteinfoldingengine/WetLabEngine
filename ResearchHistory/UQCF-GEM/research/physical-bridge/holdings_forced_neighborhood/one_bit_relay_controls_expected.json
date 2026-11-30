@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "full_relay_at_entry": 4,
+    "isolated_at_entry": 72,
+    "presentations": 576
+  },
+  "examples": {
+    "(0, 1, 2, 3)": {
+      "E_histories": [
+        [
+          4,
+          6,
+          2,
+          6,
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "boundary_frames": [
+        3,
+        2
+      ],
+      "records": [
+        6417,
+        6594
+      ]
+    },
+    "(3, 1, 2, 0)": {
+      "E_histories": [
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "boundary_frames": [
+        3,
+        2
+      ],
+      "records": [
+        5277,
+        6521
+      ]
+    }
+  }
+}
