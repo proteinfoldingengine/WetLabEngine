@@ -1,0 +1,733 @@
+﻿2026-11-30T22:10:04.2686212Z Current runner version: '2.338.2'
+2026-11-30T22:10:04.2712656Z ##[group]Runner Image Provisioner
+2026-11-30T22:10:04.2713817Z Hosted Compute Agent
+2026-11-30T22:10:04.2714459Z Version: 20261111.635
+2026-11-30T22:10:04.2715082Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-30T22:10:04.2715944Z Build Date: 2026-11-11T01:49:01Z
+2026-11-30T22:10:04.2716681Z Worker ID: {bc4d4243-0865-4de0-8f24-34710c51504f}
+2026-11-30T22:10:04.2717858Z Region: eastus
+2026-11-30T22:10:04.2718464Z Cloud: Azure
+2026-11-30T22:10:04.2718989Z ##[endgroup]
+2026-11-30T22:10:04.2720597Z ##[group]Operating System
+2026-11-30T22:10:04.2721258Z Ubuntu
+2026-11-30T22:10:04.2721852Z 24.04.5
+2026-11-30T22:10:04.2722426Z LTS
+2026-11-30T22:10:04.2722984Z ##[endgroup]
+2026-11-30T22:10:04.2723631Z ##[group]Runner Image
+2026-11-30T22:10:04.2724239Z Image: ubuntu-24.04
+2026-11-30T22:10:04.2725215Z Version: 20261122.23.1
+2026-11-30T22:10:04.2726596Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-30T22:10:04.2728645Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-11-30T22:10:04.2729632Z ##[endgroup]
+2026-11-30T22:10:04.2730846Z ##[group]GITHUB_TOKEN Permissions
+2026-11-30T22:10:04.2733154Z Contents: read
+2026-11-30T22:10:04.2733882Z Metadata: read
+2026-11-30T22:10:04.2734485Z ##[endgroup]
+2026-11-30T22:10:04.2737119Z Secret source: Actions
+2026-11-30T22:10:04.2738320Z Cache mode: write
+2026-11-30T22:10:04.2739394Z Prepare workflow directory
+2026-11-30T22:10:04.3266236Z Prepare all required actions
+2026-11-30T22:10:04.3337895Z Getting action download info
+2026-11-30T22:10:04.5954492Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-30T22:10:04.7572786Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-11-30T22:10:04.8415496Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-30T22:10:05.0963113Z Complete job name: campaign
+2026-11-30T22:10:05.1781645Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-11-30T22:10:05.1782738Z with:
+2026-11-30T22:10:05.1783208Z   ref: af8d110a29bb48076b31d3f2a86598a7a5c64367
+2026-11-30T22:10:05.1783854Z   fetch-depth: 0
+2026-11-30T22:10:05.1784314Z   persist-credentials: false
+2026-11-30T22:10:05.1784875Z   repository: proteinfoldingengine/WetLabEngine
+2026-11-30T22:10:05.1788731Z   token: ***
+2026-11-30T22:10:05.1789166Z   ssh-strict: true
+2026-11-30T22:10:05.1789595Z   ssh-user: git
+2026-11-30T22:10:05.1790015Z   clean: true
+2026-11-30T22:10:05.1790461Z   sparse-checkout-cone-mode: true
+2026-11-30T22:10:05.1790980Z   fetch-tags: false
+2026-11-30T22:10:05.1791426Z   show-progress: true
+2026-11-30T22:10:05.1791870Z   lfs: false
+2026-11-30T22:10:05.1792288Z   submodules: false
+2026-11-30T22:10:05.1792752Z   set-safe-directory: true
+2026-11-30T22:10:05.1793256Z   allow-unsafe-pr-checkout: false
+2026-11-30T22:10:05.1794025Z env:
+2026-11-30T22:10:05.1794587Z   UQCF_WORKFLOW_SHA: af8d110a29bb48076b31d3f2a86598a7a5c64367
+2026-11-30T22:10:05.1795229Z ##[endgroup]
+2026-11-30T22:10:05.4689779Z Syncing repository: proteinfoldingengine/WetLabEngine
+2026-11-30T22:10:05.4692181Z ##[group]Getting Git version info
+2026-11-30T22:10:05.4693007Z Working directory is '/home/runner/work/WetLabEngine/WetLabEngine'
+2026-11-30T22:10:05.4694082Z [command]/usr/bin/git version
+2026-11-30T22:10:05.4791545Z git version 2.56.1
+2026-11-30T22:10:05.4815692Z ##[endgroup]
+2026-11-30T22:10:05.4833386Z Temporarily overriding HOME='/home/runner/work/_temp/6239401f-f146-4daa-ae03-944ff076ab25' before making global git config changes
+2026-11-30T22:10:05.4836374Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-30T22:10:05.4840457Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/WetLabEngine/WetLabEngine
+2026-11-30T22:10:05.4903376Z Deleting the contents of '/home/runner/work/WetLabEngine/WetLabEngine'
+2026-11-30T22:10:05.4907390Z ##[group]Initializing the repository
+2026-11-30T22:10:05.4913703Z [command]/usr/bin/git init /home/runner/work/WetLabEngine/WetLabEngine
+2026-11-30T22:10:05.5089140Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-30T22:10:05.5090958Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-30T22:10:05.5092463Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-30T22:10:05.5093755Z hint: call:
+2026-11-30T22:10:05.5094416Z hint:
+2026-11-30T22:10:05.5095251Z hint: 	git config --global init.defaultBranch <name>
+2026-11-30T22:10:05.5096260Z hint:
+2026-11-30T22:10:05.5097432Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-30T22:10:05.5099305Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-30T22:10:05.5100966Z hint:
+2026-11-30T22:10:05.5102201Z hint: 	git branch -m <name>
+2026-11-30T22:10:05.5102999Z hint:
+2026-11-30T22:10:05.5104005Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-30T22:10:05.5105818Z Initialized empty Git repository in /home/runner/work/WetLabEngine/WetLabEngine/.git/
+2026-11-30T22:10:05.5112896Z [command]/usr/bin/git remote add origin https://github.com/proteinfoldingengine/WetLabEngine
+2026-11-30T22:10:05.5182390Z ##[endgroup]
+2026-11-30T22:10:05.5184017Z ##[group]Disabling automatic garbage collection
+2026-11-30T22:10:05.5195882Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-30T22:10:05.5253527Z ##[endgroup]
+2026-11-30T22:10:05.5255442Z ##[group]Setting up auth
+2026-11-30T22:10:05.5257423Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-30T22:10:05.5316485Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-30T22:10:05.5776031Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-30T22:10:05.5824606Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-30T22:10:05.6074933Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-30T22:10:05.6123498Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-30T22:10:05.6376226Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-30T22:10:05.6431149Z ##[endgroup]
+2026-11-30T22:10:05.6432024Z ##[group]Fetching the repository
+2026-11-30T22:10:05.6446413Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+2026-11-30T22:10:47.1109517Z From https://github.com/proteinfoldingengine/WetLabEngine
+2026-11-30T22:10:47.1111280Z  * [new branch]        agent/retire-legacy-retained-atlas-loop -> origin/agent/retire-legacy-retained-atlas-loop
+2026-11-30T22:10:47.1112904Z  * [new branch]        archive/v15.28-scientific-source-34892900423 -> origin/archive/v15.28-scientific-source-34892900423
+2026-11-30T22:10:47.1114327Z  * [new branch]        backup/sturdy-xylophone-2026-10-22 -> origin/backup/sturdy-xylophone-2026-10-22
+2026-11-30T22:10:47.1115457Z  * [new branch]        ci/pr183-harper-audit-review -> origin/ci/pr183-harper-audit-review
+2026-11-30T22:10:47.1116503Z  * [new branch]        ci/retained-execution-audit -> origin/ci/retained-execution-audit
+2026-11-30T22:10:47.1118174Z  * [new branch]        ci/retained-execution-optimization -> origin/ci/retained-execution-optimization
+2026-11-30T22:10:47.1120091Z  * [new branch]        engineering/uqcf-execution-efficiency -> origin/engineering/uqcf-execution-efficiency
+2026-11-30T22:10:47.1121553Z  * [new branch]        gen3-historical-backbone-reconstruction-v1 -> origin/gen3-historical-backbone-reconstruction-v1
+2026-11-30T22:10:47.1122952Z  * [new branch]        gpt/archived-buffer-local-word-review -> origin/gpt/archived-buffer-local-word-review
+2026-11-30T22:10:47.1124315Z  * [new branch]        gpt/archived-generated-balance-review -> origin/gpt/archived-generated-balance-review
+2026-11-30T22:10:47.1125656Z  * [new branch]        gpt/archived-release-occupancy-review -> origin/gpt/archived-release-occupancy-review
+2026-11-30T22:10:47.1127158Z  * [new branch]        gpt/atrium-owner-trace-20261114 -> origin/gpt/atrium-owner-trace-20261114
+2026-11-30T22:10:47.1128260Z  * [new branch]        gpt/charge-channel-20261114 -> origin/gpt/charge-channel-20261114
+2026-11-30T22:10:47.1129288Z  * [new branch]        gpt/charge-selection-20261113 -> origin/gpt/charge-selection-20261113
+2026-11-30T22:10:47.1130073Z  * [new branch]        gpt/charge-statistics-20261113 -> origin/gpt/charge-statistics-20261113
+2026-11-30T22:10:47.1130810Z  * [new branch]        gpt/clifford-block-ownership -> origin/gpt/clifford-block-ownership
+2026-11-30T22:10:47.1131538Z  * [new branch]        gpt/clone-address-equivariance-review -> origin/gpt/clone-address-equivariance-review
+2026-11-30T22:10:47.1132285Z  * [new branch]        gpt/current-view-leaf-withdrawal -> origin/gpt/current-view-leaf-withdrawal
+2026-11-30T22:10:47.1133324Z  * [new branch]        gpt/equal-population-overlap -> origin/gpt/equal-population-overlap
+2026-11-30T22:10:47.1134403Z  * [new branch]        gpt/equal-population-receiver-writes -> origin/gpt/equal-population-receiver-writes
+2026-11-30T22:10:47.1135201Z  * [new branch]        gpt/event-correspondence-boundary -> origin/gpt/event-correspondence-boundary
+2026-11-30T22:10:47.1135859Z  * [new branch]        gpt/fixed-effect-review -> origin/gpt/fixed-effect-review
+2026-11-30T22:10:47.1136483Z  * [new branch]        gpt/fixed-exterior-records -> origin/gpt/fixed-exterior-records
+2026-11-30T22:10:47.1137930Z  * [new branch]        gpt/fixed-quantum-recovery-review -> origin/gpt/fixed-quantum-recovery-review
+2026-11-30T22:10:47.1138694Z  * [new branch]        gpt/four-chart-exact-surface -> origin/gpt/four-chart-exact-surface
+2026-11-30T22:10:47.1139385Z  * [new branch]        gpt/four-leaf-distinct-actor -> origin/gpt/four-leaf-distinct-actor
+2026-11-30T22:10:47.1140079Z  * [new branch]        gpt/full-atlas-trigger-receivers -> origin/gpt/full-atlas-trigger-receivers
+2026-11-30T22:10:47.1140938Z  * [new branch]        gpt/genesis-receiver-order-record -> origin/gpt/genesis-receiver-order-record
+2026-11-30T22:10:47.1142298Z  * [new branch]        gpt/geometry-depth-two-proof -> origin/gpt/geometry-depth-two-proof
+2026-11-30T22:10:47.1143544Z  * [new branch]        gpt/groupoid-identity-ownership -> origin/gpt/groupoid-identity-ownership
+2026-11-30T22:10:47.1144371Z  * [new branch]        gpt/intrinsic-first-actor -> origin/gpt/intrinsic-first-actor
+2026-11-30T22:10:47.1145188Z  * [new branch]        gpt/intrinsic-incidence-grade-20261030 -> origin/gpt/intrinsic-incidence-grade-20261030
+2026-11-30T22:10:47.1145995Z  * [new branch]        gpt/joint-withdrawal-constraint -> origin/gpt/joint-withdrawal-constraint
+2026-11-30T22:10:47.1147008Z  * [new branch]        gpt/ledger-center-correction-review -> origin/gpt/ledger-center-correction-review
+2026-11-30T22:10:47.1147832Z  * [new branch]        gpt/native-owner-calibration-boundary -> origin/gpt/native-owner-calibration-boundary
+2026-11-30T22:10:47.1148607Z  * [new branch]        gpt/native-source-audit-publication -> origin/gpt/native-source-audit-publication
+2026-11-30T22:10:47.1149359Z  * [new branch]        gpt/native-structure-resource-audit -> origin/gpt/native-structure-resource-audit
+2026-11-30T22:10:47.1150069Z  * [new branch]        gpt/p1-receiver-access-review -> origin/gpt/p1-receiver-access-review
+2026-11-30T22:10:47.1150951Z  * [new branch]        gpt/parity-weight-review -> origin/gpt/parity-weight-review
+2026-11-30T22:10:47.1151595Z  * [new branch]        gpt/phase51-provenance-20261118 -> origin/gpt/phase51-provenance-20261118
+2026-11-30T22:10:47.1152357Z  * [new branch]        gpt/post-gain-stock-normalization-review -> origin/gpt/post-gain-stock-normalization-review
+2026-11-30T22:10:47.1153124Z  * [new branch]        gpt/postmerge-integrity-20261112 -> origin/gpt/postmerge-integrity-20261112
+2026-11-30T22:10:47.1153840Z  * [new branch]        gpt/prepared-charge-domain-20261113 -> origin/gpt/prepared-charge-domain-20261113
+2026-11-30T22:10:47.1154538Z  * [new branch]        gpt/product-action-review -> origin/gpt/product-action-review
+2026-11-30T22:10:47.1155160Z  * [new branch]        gpt/profile-receiver-signal -> origin/gpt/profile-receiver-signal
+2026-11-30T22:10:47.1155876Z  * [new branch]        gpt/quiet-reference-contrast-20261112 -> origin/gpt/quiet-reference-contrast-20261112
+2026-11-30T22:10:47.1157167Z  * [new branch]        gpt/quiet-reference-robustness-20261113 -> origin/gpt/quiet-reference-robustness-20261113
+2026-11-30T22:10:47.1157979Z  * [new branch]        gpt/receipt-remote-withdrawals -> origin/gpt/receipt-remote-withdrawals
+2026-11-30T22:10:47.1158637Z  * [new branch]        gpt/receipt-trigger-fidelity -> origin/gpt/receipt-trigger-fidelity
+2026-11-30T22:10:47.1159269Z  * [new branch]        gpt/retained-grade-transport -> origin/gpt/retained-grade-transport
+2026-11-30T22:10:47.1159927Z  * [new branch]        gpt/retained-records-after-loop -> origin/gpt/retained-records-after-loop
+2026-11-30T22:10:47.1160552Z  * [new branch]        gpt/roc1-coupling-review -> origin/gpt/roc1-coupling-review
+2026-11-30T22:10:47.1161142Z  * [new branch]        gpt/saved-auc-audit-20261114 -> origin/gpt/saved-auc-audit-20261114
+2026-11-30T22:10:47.1161771Z  * [new branch]        gpt/selective-record-consumer -> origin/gpt/selective-record-consumer
+2026-11-30T22:10:47.1162424Z  * [new branch]        gpt/shifted-boundary-response -> origin/gpt/shifted-boundary-response
+2026-11-30T22:10:47.1163401Z  * [new branch]        gpt/single-event-challenge-scope-20261020 -> origin/gpt/single-event-challenge-scope-20261020
+2026-11-30T22:10:47.1164182Z  * [new branch]        gpt/single-pruning-consumer -> origin/gpt/single-pruning-consumer
+2026-11-30T22:10:47.1164797Z  * [new branch]        gpt/thermal-bath-closeout -> origin/gpt/thermal-bath-closeout
+2026-11-30T22:10:47.1165434Z  * [new branch]        gpt/two-feature-receiver-signal -> origin/gpt/two-feature-receiver-signal
+2026-11-30T22:10:47.1166206Z  * [new branch]        gpt/uqcf-compact-receipt-control-20261125 -> origin/gpt/uqcf-compact-receipt-control-20261125
+2026-11-30T22:10:47.1167267Z  * [new branch]        gpt/uqcf-cover-forced-prefix-20261121 -> origin/gpt/uqcf-cover-forced-prefix-20261121
+2026-11-30T22:10:47.1167992Z  * [new branch]        gpt/uqcf-incident-completion -> origin/gpt/uqcf-incident-completion
+2026-11-30T22:10:47.1168624Z  * [new branch]        gpt/uqcf-local-cover-memory -> origin/gpt/uqcf-local-cover-memory
+2026-11-30T22:10:47.1169280Z  * [new branch]        gpt/uqcf-marked-branch-origin -> origin/gpt/uqcf-marked-branch-origin
+2026-11-30T22:10:47.1170040Z  * [new branch]        gpt/uqcf-minimum-work-equalities-20261125 -> origin/gpt/uqcf-minimum-work-equalities-20261125
+2026-11-30T22:10:47.1170821Z  * [new branch]        gpt/uqcf-receipt-and-last-holder -> origin/gpt/uqcf-receipt-and-last-holder
+2026-11-30T22:10:47.1171548Z  * [new branch]        gpt/uqcf-receiver-work-response -> origin/gpt/uqcf-receiver-work-response
+2026-11-30T22:10:47.1172224Z  * [new branch]        gpt/uqcf-retained-event-work -> origin/gpt/uqcf-retained-event-work
+2026-11-30T22:10:47.1172953Z  * [new branch]        gpt/uqcf-source-leaf-witness-20261121 -> origin/gpt/uqcf-source-leaf-witness-20261121
+2026-11-30T22:10:47.1173755Z  * [new branch]        gpt/v1686-recombination-audit-20261118 -> origin/gpt/v1686-recombination-audit-20261118
+2026-11-30T22:10:47.1174470Z  * [new branch]        gpt/weight-polar-lift-review -> origin/gpt/weight-polar-lift-review
+2026-11-30T22:10:47.1175265Z  * [new branch]        grok/agent-thread       -> origin/grok/agent-thread
+2026-11-30T22:10:47.1175840Z  * [new branch]        grok/derivation-pass-t235 -> origin/grok/derivation-pass-t235
+2026-11-30T22:10:47.1176445Z  * [new branch]        grok/ealpha-premise-test -> origin/grok/ealpha-premise-test
+2026-11-30T22:10:47.1177455Z  * [new branch]        grok/ordering-reduction-theorem-o -> origin/grok/ordering-reduction-theorem-o
+2026-11-30T22:10:47.1178149Z  * [new branch]        grok/receiver-delivery-t240 -> origin/grok/receiver-delivery-t240
+2026-11-30T22:10:47.1178874Z  * [new branch]        grok/recoverable-pruning-ledger-freeze -> origin/grok/recoverable-pruning-ledger-freeze
+2026-11-30T22:10:47.1179665Z  * [new branch]        grok/relational-reference-admission -> origin/grok/relational-reference-admission
+2026-11-30T22:10:47.1180442Z  * [new branch]        grok/source-event-realization-20261020 -> origin/grok/source-event-realization-20261020
+2026-11-30T22:10:47.1181176Z  * [new branch]        grok/thermal-bath-purity-test -> origin/grok/thermal-bath-purity-test
+2026-11-30T22:10:47.1181724Z  * [new branch]        main                    -> origin/main
+2026-11-30T22:10:47.1182160Z  * [new branch]        mainmain                -> origin/mainmain
+2026-11-30T22:10:47.1182712Z  * [new branch]        maintenance/v15.01-checker-repro -> origin/maintenance/v15.01-checker-repro
+2026-11-30T22:10:47.1183473Z  * [new branch]        maintenance/withdrawn-lab-history-cleanup -> origin/maintenance/withdrawn-lab-history-cleanup
+2026-11-30T22:10:47.1184241Z  * [new branch]        publication/uqcf-v1544-v1545-main -> origin/publication/uqcf-v1544-v1545-main
+2026-11-30T22:10:47.1184956Z  * [new branch]        reports/uqcf-gem-status-2026-11-29 -> origin/reports/uqcf-gem-status-2026-11-29
+2026-11-30T22:10:47.1186046Z  * [new branch]        research/a12-evidence-37500570046-1 -> origin/research/a12-evidence-37500570046-1
+2026-11-30T22:10:47.1187442Z  * [new branch]        research/a12-evidence-37500792495-1 -> origin/research/a12-evidence-37500792495-1
+2026-11-30T22:10:47.1188385Z  * [new branch]        research/a12-evidence-37502203890-1 -> origin/research/a12-evidence-37502203890-1
+2026-11-30T22:10:47.1189136Z  * [new branch]        research/a12-evidence-37835021712-1 -> origin/research/a12-evidence-37835021712-1
+2026-11-30T22:10:47.1189872Z  * [new branch]        research/a12-evidence-37835473620-1 -> origin/research/a12-evidence-37835473620-1
+2026-11-30T22:10:47.1190858Z  * [new branch]        research/a12-evidence-37835621311-1 -> origin/research/a12-evidence-37835621311-1
+2026-11-30T22:10:47.1191763Z  * [new branch]        research/c3-artifact-recovery-20261008 -> origin/research/c3-artifact-recovery-20261008
+2026-11-30T22:10:47.1192618Z  * [new branch]        research/common-prior-fork-record -> origin/research/common-prior-fork-record
+2026-11-30T22:10:47.1193426Z  * [new branch]        research/foundational-closure-verification -> origin/research/foundational-closure-verification
+2026-11-30T22:10:47.1194592Z  * [new branch]        research/gemini-review-evidence-20261026 -> origin/research/gemini-review-evidence-20261026
+2026-11-30T22:10:47.1195566Z  * [new branch]        research/gpt-source-event-construction-20261020 -> origin/research/gpt-source-event-construction-20261020
+2026-11-30T22:10:47.1196452Z  * [new branch]        research/harper-coherence-audit -> origin/research/harper-coherence-audit
+2026-11-30T22:10:47.1197487Z  * [new branch]        research/harper-coherence-audit-main -> origin/research/harper-coherence-audit-main
+2026-11-30T22:10:47.1198301Z  * [new branch]        research/holdings-forced-neighborhood -> origin/research/holdings-forced-neighborhood
+2026-11-30T22:10:47.1199180Z  * [new branch]        research/p1-loss-kernel-event-identification -> origin/research/p1-loss-kernel-event-identification
+2026-11-30T22:10:47.1200084Z  * [new branch]        research/p1-reviewed-publication-20261027 -> origin/research/p1-reviewed-publication-20261027
+2026-11-30T22:10:47.1201197Z  * [new branch]        research/protected-grading-provenance-20261026 -> origin/research/protected-grading-provenance-20261026
+2026-11-30T22:10:47.1202910Z  * [new branch]        research/protein-p0-v9-native-information-audit -> origin/research/protein-p0-v9-native-information-audit
+2026-11-30T22:10:47.1204437Z  * [new branch]        research/protein-p1-v9-regularizer-reduction -> origin/research/protein-p1-v9-regularizer-reduction
+2026-11-30T22:10:47.1205928Z  * [new branch]        research/protein-p4-backbone-tpo-replay -> origin/research/protein-p4-backbone-tpo-replay
+2026-11-30T22:10:47.1207732Z  * [new branch]        research/protein-p5-constrained-backbone-survival -> origin/research/protein-p5-constrained-backbone-survival
+2026-11-30T22:10:47.1209064Z  * [new branch]        research/protein-p6-continuation-decision -> origin/research/protein-p6-continuation-decision
+2026-11-30T22:10:47.1210398Z  * [new branch]        research/protein-p6-native-blind-preorganization -> origin/research/protein-p6-native-blind-preorganization
+2026-11-30T22:10:47.1211816Z  * [new branch]        research/protein-p7-early-backbone-controller-survival -> origin/research/protein-p7-early-backbone-controller-survival
+2026-11-30T22:10:47.1212789Z  * [new branch]        research/protein-p8-patch622-624-reopen -> origin/research/protein-p8-patch622-624-reopen
+2026-11-30T22:10:47.1213716Z  * [new branch]        research/protein-p8-patch622-624-reopen-certification -> origin/research/protein-p8-patch622-624-reopen-certification
+2026-11-30T22:10:47.1214668Z  * [new branch]        research/protein-p8b-authoritative-launch -> origin/research/protein-p8b-authoritative-launch
+2026-11-30T22:10:47.1215524Z  * [new branch]        research/protein-p8b-independent-verifier -> origin/research/protein-p8b-independent-verifier
+2026-11-30T22:10:47.1305383Z  * [new branch]        research/protein-p8b-measurement-layer -> origin/research/protein-p8b-measurement-layer
+2026-11-30T22:10:47.1307716Z  * [new branch]        research/protein-p8b-result-record -> origin/research/protein-p8b-result-record
+2026-11-30T22:10:47.1309616Z  * [new branch]        research/protein-p8b-valid-backbone-controller-gate -> origin/research/protein-p8b-valid-backbone-controller-gate
+2026-11-30T22:10:47.1311374Z  * [new branch]        research/protein-p9-coherence-state-falsifier -> origin/research/protein-p9-coherence-state-falsifier
+2026-11-30T22:10:47.1313051Z  * [new branch]        research/protein-p9-retained-coherence-falsifier -> origin/research/protein-p9-retained-coherence-falsifier
+2026-11-30T22:10:47.1314716Z  * [new branch]        research/protein-program-go-no-go-closeout -> origin/research/protein-program-go-no-go-closeout
+2026-11-30T22:10:47.1316305Z  * [new branch]        research/protein-program-post-p6-closeout -> origin/research/protein-program-post-p6-closeout
+2026-11-30T22:10:47.1317994Z  * [new branch]        research/protein-ufi-foldability-audit -> origin/research/protein-ufi-foldability-audit
+2026-11-30T22:10:47.1319521Z  * [new branch]        research/source-only-receiver-continuation -> origin/research/source-only-receiver-continuation
+2026-11-30T22:10:47.1321101Z  * [new branch]        research/uqcf-closed-parent-receiver-record -> origin/research/uqcf-closed-parent-receiver-record
+2026-11-30T22:10:47.1322712Z  * [new branch]        research/uqcf-collective-receiver-writes -> origin/research/uqcf-collective-receiver-writes
+2026-11-30T22:10:47.1324222Z  * [new branch]        research/uqcf-empirical-instrument-benchmark -> origin/research/uqcf-empirical-instrument-benchmark
+2026-11-30T22:10:47.1325804Z  * [new branch]        research/uqcf-event-source-correspondence-review -> origin/research/uqcf-event-source-correspondence-review
+2026-11-30T22:10:47.1327068Z  * [new branch]        research/uqcf-first-response-sector-coverage -> origin/research/uqcf-first-response-sector-coverage
+2026-11-30T22:10:47.1328005Z  * [new branch]        research/uqcf-holdings-only-causal-pair -> origin/research/uqcf-holdings-only-causal-pair
+2026-11-30T22:10:47.1329096Z  * [new branch]        research/uqcf-inherited-first-write -> origin/research/uqcf-inherited-first-write
+2026-11-30T22:10:47.1329956Z  * [new branch]        research/uqcf-inherited-reciprocal-clearance -> origin/research/uqcf-inherited-reciprocal-clearance
+2026-11-30T22:10:47.1330803Z  * [new branch]        research/uqcf-inherited-trim-consumer -> origin/research/uqcf-inherited-trim-consumer
+2026-11-30T22:10:47.1331678Z  * [new branch]        research/uqcf-interrupted-receiver-normalization -> origin/research/uqcf-interrupted-receiver-normalization
+2026-11-30T22:10:47.1332595Z  * [new branch]        research/uqcf-intrinsic-pruning-frontier -> origin/research/uqcf-intrinsic-pruning-frontier
+2026-11-30T22:10:47.1333408Z  * [new branch]        research/uqcf-live-receiver-activation -> origin/research/uqcf-live-receiver-activation
+2026-11-30T22:10:47.1334158Z  * [new branch]        research/uqcf-native-source-audit -> origin/research/uqcf-native-source-audit
+2026-11-30T22:10:47.1334873Z  * [new branch]        research/uqcf-nested-source-goals -> origin/research/uqcf-nested-source-goals
+2026-11-30T22:10:47.1335666Z  * [new branch]        research/uqcf-next-relocation-local-arrival -> origin/research/uqcf-next-relocation-local-arrival
+2026-11-30T22:10:47.1336487Z  * [new branch]        research/uqcf-one-label-cycle-readout -> origin/research/uqcf-one-label-cycle-readout
+2026-11-30T22:10:47.1337689Z  * [new branch]        research/uqcf-one-loss-remote-receiver-geometry -> origin/research/uqcf-one-loss-remote-receiver-geometry
+2026-11-30T22:10:47.1338761Z  * [new branch]        research/uqcf-overlapping-guard-exchange -> origin/research/uqcf-overlapping-guard-exchange
+2026-11-30T22:10:47.1339520Z  * [new branch]        research/uqcf-owner-scope-review -> origin/research/uqcf-owner-scope-review
+2026-11-30T22:10:47.1340247Z  * [new branch]        research/uqcf-p1-location-integration -> origin/research/uqcf-p1-location-integration
+2026-11-30T22:10:47.1341087Z  * [new branch]        research/uqcf-p1-receiver-location-resolution -> origin/research/uqcf-p1-receiver-location-resolution
+2026-11-30T22:10:47.1342154Z  * [new branch]        research/uqcf-pair-spinor-action-review -> origin/research/uqcf-pair-spinor-action-review
+2026-11-30T22:10:47.1342906Z  * [new branch]        research/uqcf-pr129-merge-audit -> origin/research/uqcf-pr129-merge-audit
+2026-11-30T22:10:47.1343584Z  * [new branch]        research/uqcf-pre-anchor-reentry -> origin/research/uqcf-pre-anchor-reentry
+2026-11-30T22:10:47.1344366Z  * [new branch]        research/uqcf-preanchor-operation-audit -> origin/research/uqcf-preanchor-operation-audit
+2026-11-30T22:10:47.1345137Z  * [new branch]        research/uqcf-rd8-correction-review -> origin/research/uqcf-rd8-correction-review
+2026-11-30T22:10:47.1345882Z  * [new branch]        research/uqcf-receiver-leaf-next-edit -> origin/research/uqcf-receiver-leaf-next-edit
+2026-11-30T22:10:47.1346666Z  * [new branch]        research/uqcf-receiver-next-edit-memory -> origin/research/uqcf-receiver-next-edit-memory
+2026-11-30T22:10:47.1347802Z  * [new branch]        research/uqcf-receiver-onward-relocation -> origin/research/uqcf-receiver-onward-relocation
+2026-11-30T22:10:47.1348670Z  * [new branch]        research/uqcf-retained-order-source-followup -> origin/research/uqcf-retained-order-source-followup
+2026-11-30T22:10:47.1349553Z  * [new branch]        research/uqcf-reversible-tree-identification -> origin/research/uqcf-reversible-tree-identification
+2026-11-30T22:10:47.1350413Z  * [new branch]        research/uqcf-single-call-receiver-choice -> origin/research/uqcf-single-call-receiver-choice
+2026-11-30T22:10:47.1351233Z  * [new branch]        research/uqcf-so9-clifford-action-review -> origin/research/uqcf-so9-clifford-action-review
+2026-11-30T22:10:47.1352004Z  * [new branch]        research/uqcf-sole-cut-first-anchor -> origin/research/uqcf-sole-cut-first-anchor
+2026-11-30T22:10:47.1353172Z  * [new branch]        research/uqcf-source-generator-composition -> origin/research/uqcf-source-generator-composition
+2026-11-30T22:10:47.1355009Z  * [new branch]        research/uqcf-source-selected-receiver-replay -> origin/research/uqcf-source-selected-receiver-replay
+2026-11-30T22:10:47.1356333Z  * [new branch]        research/uqcf-t273-rank-refinement-review -> origin/research/uqcf-t273-rank-refinement-review
+2026-11-30T22:10:47.1357448Z  * [new branch]        research/uqcf-target-free-dispatch -> origin/research/uqcf-target-free-dispatch
+2026-11-30T22:10:47.1358221Z  * [new branch]        research/uqcf-vacancy-selected-actor -> origin/research/uqcf-vacancy-selected-actor
+2026-11-30T22:10:47.1358898Z  * [new branch]        research/v13.26-rscl-origin -> origin/research/v13.26-rscl-origin
+2026-11-30T22:10:47.1359579Z  * [new branch]        research/v13.27-gravity-progress-demo -> origin/research/v13.27-gravity-progress-demo
+2026-11-30T22:10:47.1360270Z  * [new branch]        research/v13.27-peer-review -> origin/research/v13.27-peer-review
+2026-11-30T22:10:47.1360884Z  * [new branch]        research/v13.27-peer-review-2 -> origin/research/v13.27-peer-review-2
+2026-11-30T22:10:47.1361634Z  * [new branch]        research/v13.27-projective-coupled-source -> origin/research/v13.27-projective-coupled-source
+2026-11-30T22:10:47.1362367Z  * [new branch]        research/v13.27-rescope-revision -> origin/research/v13.27-rescope-revision
+2026-11-30T22:10:47.1363043Z  * [new branch]        research/v13.28-rgcl-pairing-audit -> origin/research/v13.28-rgcl-pairing-audit
+2026-11-30T22:10:47.1363760Z  * [new branch]        research/v14.01-global-admissibility -> origin/research/v14.01-global-admissibility
+2026-11-30T22:10:47.1364463Z  * [new branch]        research/v14.02-convex-dual-normal -> origin/research/v14.02-convex-dual-normal
+2026-11-30T22:10:47.1365171Z  * [new branch]        research/v14.03-projective-source-ray -> origin/research/v14.03-projective-source-ray
+2026-11-30T22:10:47.1365949Z  * [new branch]        research/v14.04-provenance-representation -> origin/research/v14.04-provenance-representation
+2026-11-30T22:10:47.1367459Z  * [new branch]        research/v15.01-common-parent-representation -> origin/research/v15.01-common-parent-representation
+2026-11-30T22:10:47.1368927Z  * [new branch]        research/v15.01-red-proof -> origin/research/v15.01-red-proof
+2026-11-30T22:10:47.1370177Z  * [new branch]        research/v15.02-shared-label-equivariance -> origin/research/v15.02-shared-label-equivariance
+2026-11-30T22:10:47.1371599Z  * [new branch]        research/v15.03-graph-site-source-lift -> origin/research/v15.03-graph-site-source-lift
+2026-11-30T22:10:47.1373018Z  * [new branch]        research/v15.04-spectral-source-freedom -> origin/research/v15.04-spectral-source-freedom
+2026-11-30T22:10:47.1374569Z  * [new branch]        research/v15.05-composition-selector-boundary -> origin/research/v15.05-composition-selector-boundary
+2026-11-30T22:10:47.1376352Z  * [new branch]        research/v15.06-recoverability-multiplicativity-boundary -> origin/research/v15.06-recoverability-multiplicativity-boundary
+2026-11-30T22:10:47.1378740Z  * [new branch]        research/v15.07-canonical-neutral-reference -> origin/research/v15.07-canonical-neutral-reference
+2026-11-30T22:10:47.1380248Z  * [new branch]        research/v15.08-genesis-source-semantics -> origin/research/v15.08-genesis-source-semantics
+2026-11-30T22:10:47.1381636Z  * [new branch]        research/v15.09-quantum-carrier-origin -> origin/research/v15.09-quantum-carrier-origin
+2026-11-30T22:10:47.1383064Z  * [new branch]        research/v15.10-pruning-order-emergent-time -> origin/research/v15.10-pruning-order-emergent-time
+2026-11-30T22:10:47.1384703Z  * [new branch]        research/v15.11-ontology-continuity-reconciliation -> origin/research/v15.11-ontology-continuity-reconciliation
+2026-11-30T22:10:47.1386291Z  * [new branch]        research/v15.12-integrated-pretime-history -> origin/research/v15.12-integrated-pretime-history
+2026-11-30T22:10:47.1387802Z  * [new branch]        research/v15.13-independent-events -> origin/research/v15.13-independent-events
+2026-11-30T22:10:47.1389324Z  * [new branch]        research/v15.14-record-dependencies -> origin/research/v15.14-record-dependencies
+2026-11-30T22:10:47.1390543Z  * [new branch]        research/v15.15-coherent-records -> origin/research/v15.15-coherent-records
+2026-11-30T22:10:47.1391696Z  * [new branch]        research/v15.16-partial-pruning -> origin/research/v15.16-partial-pruning
+2026-11-30T22:10:47.1392831Z  * [new branch]        research/v15.17-retained-motion -> origin/research/v15.17-retained-motion
+2026-11-30T22:10:47.1394089Z  * [new branch]        research/v15.20-artifact-preservation -> origin/research/v15.20-artifact-preservation
+2026-11-30T22:10:47.1395389Z  * [new branch]        research/v15.20-results-archive -> origin/research/v15.20-results-archive
+2026-11-30T22:10:47.1396494Z  * [new branch]        research/v15.21-record-readout -> origin/research/v15.21-record-readout
+2026-11-30T22:10:47.1397791Z  * [new branch]        research/v15.22-event-sufficiency -> origin/research/v15.22-event-sufficiency
+2026-11-30T22:10:47.1399114Z  * [new branch]        research/v15.23-sufficient-channel-family -> origin/research/v15.23-sufficient-channel-family
+2026-11-30T22:10:47.1400439Z  * [new branch]        research/v15.24-composition-gate -> origin/research/v15.24-composition-gate
+2026-11-30T22:10:47.1401701Z  * [new branch]        research/v15.25-pretime-gravity-canary -> origin/research/v15.25-pretime-gravity-canary
+2026-11-30T22:10:47.1403047Z  * [new branch]        research/v15.26-response-selector-rank -> origin/research/v15.26-response-selector-rank
+2026-11-30T22:10:47.1404250Z  * [new branch]        research/v15.27-target-origin -> origin/research/v15.27-target-origin
+2026-11-30T22:10:47.1405328Z  * [new branch]        research/v15.28-coupling-space -> origin/research/v15.28-coupling-space
+2026-11-30T22:10:47.1406574Z  * [new branch]        research/v15.29-provenance-faithfulness -> origin/research/v15.29-provenance-faithfulness
+2026-11-30T22:10:47.1408206Z  * [new branch]        research/v15.30-provenance-fiber-definability -> origin/research/v15.30-provenance-fiber-definability
+2026-11-30T22:10:47.1409961Z  * [new branch]        research/v15.31-source-extension-minimality -> origin/research/v15.31-source-extension-minimality
+2026-11-30T22:10:47.1411507Z  * [new branch]        research/v15.32-commutant-sector-decomposition -> origin/research/v15.32-commutant-sector-decomposition
+2026-11-30T22:10:47.1413104Z  * [new branch]        research/v15.33-sector-weight-constraint-audit -> origin/research/v15.33-sector-weight-constraint-audit
+2026-11-30T22:10:47.1414668Z  * [new branch]        research/v15.34-canonical-adjacency-commutant -> origin/research/v15.34-canonical-adjacency-commutant
+2026-11-30T22:10:47.1416131Z  * [new branch]        research/v15.35-support-radius-locality -> origin/research/v15.35-support-radius-locality
+2026-11-30T22:10:47.1417734Z  * [new branch]        research/v15.36-order-semigroup-constraint -> origin/research/v15.36-order-semigroup-constraint
+2026-11-30T22:10:47.1419312Z  * [new branch]        research/v15.37-response-selector-irreducibility -> origin/research/v15.37-response-selector-irreducibility
+2026-11-30T22:10:47.1420934Z  * [new branch]        research/v15.38-response-axiom-admissibility -> origin/research/v15.38-response-axiom-admissibility
+2026-11-30T22:10:47.1422486Z  * [new branch]        research/v15.39-higher-incidence-source-axioms -> origin/research/v15.39-higher-incidence-source-axioms
+2026-11-30T22:10:47.1424172Z  * [new branch]        research/v15.40-global-balance-geometry-specificity -> origin/research/v15.40-global-balance-geometry-specificity
+2026-11-30T22:10:47.1426163Z  * [new branch]        research/v15.41-formal-connection-curvature-source-correspondence -> origin/research/v15.41-formal-connection-curvature-source-correspondence
+2026-11-30T22:10:47.1428333Z  * [new branch]        research/v15.42-duality-covariant-transport-repair -> origin/research/v15.42-duality-covariant-transport-repair
+2026-11-30T22:10:47.1429955Z  * [new branch]        research/v15.43-certified-response-geometry -> origin/research/v15.43-certified-response-geometry
+2026-11-30T22:10:47.1431727Z  * [new branch]        research/v15.44-intrinsic-curvature-interpretation -> origin/research/v15.44-intrinsic-curvature-interpretation
+2026-11-30T22:10:47.1433506Z  * [new branch]        research/v15.45-curvature-factorization-spectral-boundary -> origin/research/v15.45-curvature-factorization-spectral-boundary
+2026-11-30T22:10:47.1435316Z  * [new branch]        research/v15.46-primitive-joint-source-admissibility -> origin/research/v15.46-primitive-joint-source-admissibility
+2026-11-30T22:10:47.1437123Z  * [new branch]        research/v15.55-source-compatibility-response -> origin/research/v15.55-source-compatibility-response
+2026-11-30T22:10:47.1438649Z  * [new branch]        research/v15.56-response-selector-obstruction -> origin/research/v15.56-response-selector-obstruction
+2026-11-30T22:10:47.1440100Z  * [new branch]        research/v15.56-source-edge-factorization -> origin/research/v15.56-source-edge-factorization
+2026-11-30T22:10:47.1441451Z  * [new branch]        research/v15.57-source-law-specificity -> origin/research/v15.57-source-law-specificity
+2026-11-30T22:10:47.1442824Z  * [new branch]        research/v15.58-asymmetric-heldout-ensemble -> origin/research/v15.58-asymmetric-heldout-ensemble
+2026-11-30T22:10:47.1444236Z  * [new branch]        research/v15.59-nonclosed-source-class -> origin/research/v15.59-nonclosed-source-class
+2026-11-30T22:10:47.1445550Z  * [new branch]        research/v15.60-shared-response-geometry -> origin/research/v15.60-shared-response-geometry
+2026-11-30T22:10:47.1447191Z  * [new branch]        research/v15.61-source-derivative-classification -> origin/research/v15.61-source-derivative-classification
+2026-11-30T22:10:47.1448636Z  * [new branch]        research/v15.62-symmetric-leakage-null -> origin/research/v15.62-symmetric-leakage-null
+2026-11-30T22:10:47.1449987Z  * [new branch]        research/v15.63-global-symmetric-null-lift -> origin/research/v15.63-global-symmetric-null-lift
+2026-11-30T22:10:47.1451381Z  * [new branch]        research/v15.64-source-vector-field-null -> origin/research/v15.64-source-vector-field-null
+2026-11-30T22:10:47.1452924Z  * [new branch]        research/v15.65-null-asymptotic-scaling -> origin/research/v15.65-null-asymptotic-scaling
+2026-11-30T22:10:47.1454297Z  * [new branch]        research/v15.66-polar-derivative-numerics -> origin/research/v15.66-polar-derivative-numerics
+2026-11-30T22:10:47.1455730Z  * [new branch]        research/v15.67-highprecision-identity-audit -> origin/research/v15.67-highprecision-identity-audit
+2026-11-30T22:10:47.1457368Z  * [new branch]        research/v15.68-complex-highprecision-repair -> origin/research/v15.68-complex-highprecision-repair
+2026-11-30T22:10:47.1458792Z  * [new branch]        research/v15.69-covariant-symmetric-null -> origin/research/v15.69-covariant-symmetric-null
+2026-11-30T22:10:47.1460171Z  * [new branch]        research/v15.70-atlas-descent-composition -> origin/research/v15.70-atlas-descent-composition
+2026-11-30T22:10:47.1461503Z  * [new branch]        research/v15.71-memory-enriched-null -> origin/research/v15.71-memory-enriched-null
+2026-11-30T22:10:47.1462796Z  * [new branch]        research/v15.71-minimal-extension-memory -> origin/research/v15.71-minimal-extension-memory
+2026-11-30T22:10:47.1464162Z  * [new branch]        research/v15.72-extension-memory-numerics -> origin/research/v15.72-extension-memory-numerics
+2026-11-30T22:10:47.1465629Z  * [new branch]        research/v15.72-operational-mixture-affinity -> origin/research/v15.72-operational-mixture-affinity
+2026-11-30T22:10:47.1467225Z  * [new branch]        research/v15.73-two-body-unitary-source -> origin/research/v15.73-two-body-unitary-source
+2026-11-30T22:10:47.1468702Z  * [new branch]        research/v15.74-hamiltonian-null-classification -> origin/research/v15.74-hamiltonian-null-classification
+2026-11-30T22:10:47.1470099Z  * [new branch]        research/v15.75-affine-open-null -> origin/research/v15.75-affine-open-null
+2026-11-30T22:10:47.1471613Z  * [new branch]        research/v15.76-cptp-null-composition -> origin/research/v15.76-cptp-null-composition
+2026-11-30T22:10:47.1472936Z  * [new branch]        research/v15.77-active-baseline-null -> origin/research/v15.77-active-baseline-null
+2026-11-30T22:10:47.1474266Z  * [new branch]        research/v15.78-source-free-covariance -> origin/research/v15.78-source-free-covariance
+2026-11-30T22:10:47.1475661Z  * [new branch]        research/v15.79-covariant-source-couplings -> origin/research/v15.79-covariant-source-couplings
+2026-11-30T22:10:47.1477195Z  * [new branch]        research/v15.80-signed-cptp-tangents -> origin/research/v15.80-signed-cptp-tangents
+2026-11-30T22:10:47.1478565Z  * [new branch]        research/v15.81-source-component-interference -> origin/research/v15.81-source-component-interference
+2026-11-30T22:10:47.1480077Z  * [new branch]        research/v15.82-polar-boundary-obstruction -> origin/research/v15.82-polar-boundary-obstruction
+2026-11-30T22:10:47.1481502Z  * [new branch]        research/v15.83-support-loop-composition -> origin/research/v15.83-support-loop-composition
+2026-11-30T22:10:47.1482925Z  * [new branch]        research/v15.84-loop-channel-recoverability -> origin/research/v15.84-loop-channel-recoverability
+2026-11-30T22:10:47.1484386Z  * [new branch]        research/v15.85-affine-shift-obstruction -> origin/research/v15.85-affine-shift-obstruction
+2026-11-30T22:10:47.1485745Z  * [new branch]        research/v15.86-cptp-support-completion -> origin/research/v15.86-cptp-support-completion
+2026-11-30T22:10:47.1487180Z  * [new branch]        research/v15.87-cptp-erasure-cost -> origin/research/v15.87-cptp-erasure-cost
+2026-11-30T22:10:47.1488481Z  * [new branch]        research/v15.88-exact-erasure-entanglement -> origin/research/v15.88-exact-erasure-entanglement
+2026-11-30T22:10:47.1490076Z  * [new branch]        research/v15.89-weakest-direction-entanglement-bound -> origin/research/v15.89-weakest-direction-entanglement-bound
+2026-11-30T22:10:47.1491687Z  * [new branch]        research/v15.90-arbitrary-input-negativity -> origin/research/v15.90-arbitrary-input-negativity
+2026-11-30T22:10:47.1493426Z  * [new branch]        research/v15.91-separable-output-rotation -> origin/research/v15.91-separable-output-rotation
+2026-11-30T22:10:47.1495016Z  * [new branch]        research/v15.92-preparation-span-obstruction -> origin/research/v15.92-preparation-span-obstruction
+2026-11-30T22:10:47.1496485Z  * [new branch]        research/v15.93-oriented-rank-two-response -> origin/research/v15.93-oriented-rank-two-response
+2026-11-30T22:10:47.1498287Z  * [new branch]        research/v15.94-oriented-composition-compatibility -> origin/research/v15.94-oriented-composition-compatibility
+2026-11-30T22:10:47.1499919Z  * [new branch]        research/v15.95-compatible-holonomy-reduction -> origin/research/v15.95-compatible-holonomy-reduction
+2026-11-30T22:10:47.1501520Z  * [new branch]        research/v15.96-overlap-holonomy-common-line -> origin/research/v15.96-overlap-holonomy-common-line
+2026-11-30T22:10:47.1503057Z  * [new branch]        research/v15.97-overlap-hidden-response -> origin/research/v15.97-overlap-hidden-response
+2026-11-30T22:10:47.1504643Z  * [new branch]        research/v15.98-composed-four-body-response -> origin/research/v15.98-composed-four-body-response
+2026-11-30T22:10:47.1506070Z  * [new branch]        research/v15.99-intermediate-eb-retention -> origin/research/v15.99-intermediate-eb-retention
+2026-11-30T22:10:47.1507699Z  * [new branch]        research/v16.00-precision-readout-audit -> origin/research/v16.00-precision-readout-audit
+2026-11-30T22:10:47.1509023Z  * [new branch]        research/v16.01-global-input-precision -> origin/research/v16.01-global-input-precision
+2026-11-30T22:10:47.1510346Z  * [new branch]        research/v16.02-full-ensemble-precision -> origin/research/v16.02-full-ensemble-precision
+2026-11-30T22:10:47.1511709Z  * [new branch]        research/v16.03-finite-source-continuation -> origin/research/v16.03-finite-source-continuation
+2026-11-30T22:10:47.1513412Z  * [new branch]        research/v16.04-inserted-channel-factorization -> origin/research/v16.04-inserted-channel-factorization
+2026-11-30T22:10:47.1514930Z  * [new branch]        research/v16.05-retained-edge-localization -> origin/research/v16.05-retained-edge-localization
+2026-11-30T22:10:47.1516256Z  * [new branch]        research/v16.06-sixth-edge-domain -> origin/research/v16.06-sixth-edge-domain
+2026-11-30T22:10:47.1517745Z  * [new branch]        research/v16.07-support-stratum-stability -> origin/research/v16.07-support-stratum-stability
+2026-11-30T22:10:47.1519142Z  * [new branch]        research/v16.08-physical-channel-paths -> origin/research/v16.08-physical-channel-paths
+2026-11-30T22:10:47.1520491Z  * [new branch]        research/v16.09-boundary-polar-limits -> origin/research/v16.09-boundary-polar-limits
+2026-11-30T22:10:47.1521760Z  * [new branch]        research/v16.10-source-reversal -> origin/research/v16.10-source-reversal
+2026-11-30T22:10:47.1522872Z  * [new branch]        research/v16.11-coherence-family -> origin/research/v16.11-coherence-family
+2026-11-30T22:10:47.1524035Z  * [new branch]        research/v16.12-continuous-response -> origin/research/v16.12-continuous-response
+2026-11-30T22:10:47.1525231Z  * [new branch]        research/v16.13-local-gauge-content -> origin/research/v16.13-local-gauge-content
+2026-11-30T22:10:47.1526580Z  * [new branch]        research/v16.13F-foundational-closure -> origin/research/v16.13F-foundational-closure
+2026-11-30T22:10:47.1528101Z  * [new branch]        research/v16.14-closed-network-response -> origin/research/v16.14-closed-network-response
+2026-11-30T22:10:47.1529556Z  * [new branch]        research/v16.14F-obstruction-carrier-closure -> origin/research/v16.14F-obstruction-carrier-closure
+2026-11-30T22:10:47.1530987Z  * [new branch]        research/v16.15-network-interpretation -> origin/research/v16.15-network-interpretation
+2026-11-30T22:10:47.1532402Z  * [new branch]        research/v16.15F-graded-obstruction-descent -> origin/research/v16.15F-graded-obstruction-descent
+2026-11-30T22:10:47.1534002Z  * [new branch]        research/v16.16-information-exhaust -> origin/research/v16.16-information-exhaust
+2026-11-30T22:10:47.1535400Z  * [new branch]        research/v16.19-response-information-kernel -> origin/research/v16.19-response-information-kernel
+2026-11-30T22:10:47.1536985Z  * [new branch]        research/v16.20-second-order-information -> origin/research/v16.20-second-order-information
+2026-11-30T22:10:47.1538539Z  * [new branch]        research/v16.21-foundational-closure-verification -> origin/research/v16.21-foundational-closure-verification
+2026-11-30T22:10:47.1540112Z  * [new branch]        research/v16.22-response-selection-closure -> origin/research/v16.22-response-selection-closure
+2026-11-30T22:10:47.1541393Z  * [new branch]        research/v16.23-overlap-descent -> origin/research/v16.23-overlap-descent
+2026-11-30T22:10:47.1542535Z  * [new branch]        research/v16.24-consistency-order -> origin/research/v16.24-consistency-order
+2026-11-30T22:10:47.1543877Z  * [new branch]        research/v16.25-pruning-refinement-closure -> origin/research/v16.25-pruning-refinement-closure
+2026-11-30T22:10:47.1545328Z  * [new branch]        research/v16.26-consistency-increment-law -> origin/research/v16.26-consistency-increment-law
+2026-11-30T22:10:47.1547040Z  * [new branch]        research/v16.27-increment-attribution-closure -> origin/research/v16.27-increment-attribution-closure
+2026-11-30T22:10:47.1548562Z  * [new branch]        research/v16.28-diamond-attribution-closure -> origin/research/v16.28-diamond-attribution-closure
+2026-11-30T22:10:47.1549963Z  * [new branch]        research/v16.29-local-profile-closure -> origin/research/v16.29-local-profile-closure
+2026-11-30T22:10:47.1551384Z  * [new branch]        research/v16.30-interaction-component-closure -> origin/research/v16.30-interaction-component-closure
+2026-11-30T22:10:47.1552957Z  * [new branch]        research/v16.31-global-component-factorization -> origin/research/v16.31-global-component-factorization
+2026-11-30T22:10:47.1554767Z  * [new branch]        research/v16.32-retained-state-reconstruction -> origin/research/v16.32-retained-state-reconstruction
+2026-11-30T22:10:47.1556286Z  * [new branch]        research/v16.33-consistency-quotient-kernel -> origin/research/v16.33-consistency-quotient-kernel
+2026-11-30T22:10:47.1557947Z  * [new branch]        research/v16.34-fiber-component-invariant -> origin/research/v16.34-fiber-component-invariant
+2026-11-30T22:10:47.1559312Z  * [new branch]        research/v16.35-fiber-barrier-closure -> origin/research/v16.35-fiber-barrier-closure
+2026-11-30T22:10:47.1560598Z  * [new branch]        research/v16.36-barrier-law-closure -> origin/research/v16.36-barrier-law-closure
+2026-11-30T22:10:47.1561942Z  * [new branch]        research/v16.36-pair-completeness-closure -> origin/research/v16.36-pair-completeness-closure
+2026-11-30T22:10:47.1563301Z  * [new branch]        research/v16.36-proof-ledger-closure -> origin/research/v16.36-proof-ledger-closure
+2026-11-30T22:10:47.1564503Z  * [new branch]        research/v16.37-audit-receipt -> origin/research/v16.37-audit-receipt
+2026-11-30T22:10:47.1565642Z  * [new branch]        research/v16.37-certified-closure -> origin/research/v16.37-certified-closure
+2026-11-30T22:10:47.1567118Z  * [new branch]        research/v16.37-minimax-structural-audit -> origin/research/v16.37-minimax-structural-audit
+2026-11-30T22:10:47.1568322Z  * [new branch]        research/v16.38-audit-receipt -> origin/research/v16.38-audit-receipt
+2026-11-30T22:10:47.1569431Z  * [new branch]        research/v16.38-six-vertex-barriers -> origin/research/v16.38-six-vertex-barriers
+2026-11-30T22:10:47.1570549Z  * [new branch]        research/v16.39-audit-receipt -> origin/research/v16.39-audit-receipt
+2026-11-30T22:10:47.1571727Z  * [new branch]        research/v16.39-structural-unit-barrier -> origin/research/v16.39-structural-unit-barrier
+2026-11-30T22:10:47.1572970Z  * [new branch]        research/v16.39-theorem-validation -> origin/research/v16.39-theorem-validation
+2026-11-30T22:10:47.1574264Z  * [new branch]        research/v16.40-audit-receipt -> origin/research/v16.40-audit-receipt
+2026-11-30T22:10:47.1575444Z  * [new branch]        research/v16.40-coordinate-obstruction -> origin/research/v16.40-coordinate-obstruction
+2026-11-30T22:10:47.1576604Z  * [new branch]        research/v16.41-audit-receipt -> origin/research/v16.41-audit-receipt
+2026-11-30T22:10:47.1577963Z  * [new branch]        research/v16.41-unit-barrier-dichotomy -> origin/research/v16.41-unit-barrier-dichotomy
+2026-11-30T22:10:47.1579120Z  * [new branch]        research/v16.42-audit-receipt -> origin/research/v16.42-audit-receipt
+2026-11-30T22:10:47.1580305Z  * [new branch]        research/v16.42-overlapping-core-repair -> origin/research/v16.42-overlapping-core-repair
+2026-11-30T22:10:47.1581478Z  * [new branch]        research/v16.43-audit-receipt -> origin/research/v16.43-audit-receipt
+2026-11-30T22:10:47.1582701Z  * [new branch]        research/v16.43-star-fiber-classification -> origin/research/v16.43-star-fiber-classification
+2026-11-30T22:10:47.1583978Z  * [new branch]        research/v16.44-audit-receipt -> origin/research/v16.44-audit-receipt
+2026-11-30T22:10:47.1585188Z  * [new branch]        research/v16.44-two-branch-unit-barrier -> origin/research/v16.44-two-branch-unit-barrier
+2026-11-30T22:10:47.1586409Z  * [new branch]        research/v16.45-audit-receipt -> origin/research/v16.45-audit-receipt
+2026-11-30T22:10:47.1587950Z  * [new branch]        research/v16.45-binary-fork-unit-barrier -> origin/research/v16.45-binary-fork-unit-barrier
+2026-11-30T22:10:47.1589192Z  * [new branch]        research/v16.46-audit-receipt -> origin/research/v16.46-audit-receipt
+2026-11-30T22:10:47.1590386Z  * [new branch]        research/v16.46-nested-chain-repair -> origin/research/v16.46-nested-chain-repair
+2026-11-30T22:10:47.1591679Z  * [new branch]        research/v16.47-audit-receipt -> origin/research/v16.47-audit-receipt
+2026-11-30T22:10:47.1593196Z  * [new branch]        research/v16.47-saturated-chain-repair -> origin/research/v16.47-saturated-chain-repair
+2026-11-30T22:10:47.1594479Z  * [new branch]        research/v16.48-audit-receipt -> origin/research/v16.48-audit-receipt
+2026-11-30T22:10:47.1595717Z  * [new branch]        research/v16.48-recursive-chain-repair -> origin/research/v16.48-recursive-chain-repair
+2026-11-30T22:10:47.1597127Z  * [new branch]        research/v16.49-audit-receipt -> origin/research/v16.49-audit-receipt
+2026-11-30T22:10:47.1598340Z  * [new branch]        research/v16.49-fork-chain-interface -> origin/research/v16.49-fork-chain-interface
+2026-11-30T22:10:47.1599493Z  * [new branch]        research/v16.50-audit-receipt -> origin/research/v16.50-audit-receipt
+2026-11-30T22:10:47.1600751Z  * [new branch]        research/v16.50-recursive-binary-composition -> origin/research/v16.50-recursive-binary-composition
+2026-11-30T22:10:47.1602008Z  * [new branch]        research/v16.51-audit-receipt -> origin/research/v16.51-audit-receipt
+2026-11-30T22:10:47.1603138Z  * [new branch]        research/v16.51-ternary-interface -> origin/research/v16.51-ternary-interface
+2026-11-30T22:10:47.1604343Z  * [new branch]        research/v16.52-artifact-transfer -> origin/research/v16.52-artifact-transfer
+2026-11-30T22:10:47.1605485Z  * [new branch]        research/v16.52-audit-receipt -> origin/research/v16.52-audit-receipt
+2026-11-30T22:10:47.1607011Z  * [new branch]        research/v16.52-recursive-ternary-composition -> origin/research/v16.52-recursive-ternary-composition
+2026-11-30T22:10:47.1608383Z  * [new branch]        research/v16.53-artifact-transfer -> origin/research/v16.53-artifact-transfer
+2026-11-30T22:10:47.1609492Z  * [new branch]        research/v16.53-audit-receipt -> origin/research/v16.53-audit-receipt
+2026-11-30T22:10:47.1610624Z  * [new branch]        research/v16.53-four-child-boundary -> origin/research/v16.53-four-child-boundary
+2026-11-30T22:10:47.1611914Z  * [new branch]        research/v16.54-evidence-37069220208-1 -> origin/research/v16.54-evidence-37069220208-1
+2026-11-30T22:10:47.1613420Z  * [new branch]        research/v16.54-evidence-37074296257-1 -> origin/research/v16.54-evidence-37074296257-1
+2026-11-30T22:10:47.1614645Z  * [new branch]        research/v16.54-evidence-37085148218-1 -> origin/research/v16.54-evidence-37085148218-1
+2026-11-30T22:10:47.1615959Z  * [new branch]        research/v16.54-parent-support-connectivity -> origin/research/v16.54-parent-support-connectivity
+2026-11-30T22:10:47.1617823Z  * [new branch]        research/v16.55-actual-merge-checkpoint-37211847122-1 -> origin/research/v16.55-actual-merge-checkpoint-37211847122-1
+2026-11-30T22:10:47.1619552Z  * [new branch]        research/v16.55-actual-merge-evidence-37211847122-1 -> origin/research/v16.55-actual-merge-evidence-37211847122-1
+2026-11-30T22:10:47.1621056Z  * [new branch]        research/v16.55-evidence-37207960846-1 -> origin/research/v16.55-evidence-37207960846-1
+2026-11-30T22:10:47.1622285Z  * [new branch]        research/v16.55-renewable-guard-repair -> origin/research/v16.55-renewable-guard-repair
+2026-11-30T22:10:47.1622992Z  * [new branch]        uqcf-history-assembly   -> origin/uqcf-history-assembly
+2026-11-30T22:10:47.1623590Z  * [new branch]        uqcf-history-backfill-final -> origin/uqcf-history-backfill-final
+2026-11-30T22:10:47.1624203Z  * [new branch]        uqcf-history-backfill-v13 -> origin/uqcf-history-backfill-v13
+2026-11-30T22:10:47.1624845Z  * [new branch]        uqcf-history-backfill-v13-final -> origin/uqcf-history-backfill-v13-final
+2026-11-30T22:10:47.1625451Z  * [new branch]        uqcf-history-finalize   -> origin/uqcf-history-finalize
+2026-11-30T22:10:47.1625982Z  * [new branch]        uqcf-history-publish    -> origin/uqcf-history-publish
+2026-11-30T22:10:47.1626532Z  * [new branch]        uqcf-history-v13-backfill -> origin/uqcf-history-v13-backfill
+2026-11-30T22:10:47.1627542Z  * [new branch]        uqcf-v13-24-publish     -> origin/uqcf-v13-24-publish
+2026-11-30T22:10:47.1628452Z  * [new branch]        uqcf-v13-24-publish2    -> origin/uqcf-v13-24-publish2
+2026-11-30T22:10:47.1632758Z  * [new branch]        uqcf-v13-24-publish3    -> origin/uqcf-v13-24-publish3
+2026-11-30T22:10:47.1633560Z  * [new branch]        uqcf-v13-24-publish4    -> origin/uqcf-v13-24-publish4
+2026-11-30T22:10:47.1634420Z  * [new branch]        uqcf-v13-24-publish5    -> origin/uqcf-v13-24-publish5
+2026-11-30T22:10:47.1634940Z  * [new branch]        uqcf-v13-24-publish6    -> origin/uqcf-v13-24-publish6
+2026-11-30T22:10:47.1635441Z  * [new branch]        uqcf-v13-24-publish7    -> origin/uqcf-v13-24-publish7
+2026-11-30T22:10:47.1635945Z  * [new branch]        uqcf-v13-24-publish8    -> origin/uqcf-v13-24-publish8
+2026-11-30T22:10:47.1636445Z  * [new branch]        uqcf-v13-24-publish9    -> origin/uqcf-v13-24-publish9
+2026-11-30T22:10:47.1637336Z  * [new tag]           uqcf-gem-v15.20-artifacts-34798361336-a1 -> uqcf-gem-v15.20-artifacts-34798361336-a1
+2026-11-30T22:10:47.1637996Z  * [new tag]           uqcf-gem-v15.21-34800673289-a1 -> uqcf-gem-v15.21-34800673289-a1
+2026-11-30T22:10:47.1638555Z  * [new tag]           uqcf-gem-v15.22-34802604073-a1 -> uqcf-gem-v15.22-34802604073-a1
+2026-11-30T22:10:47.1639106Z  * [new tag]           uqcf-gem-v15.23-34847969675-a1 -> uqcf-gem-v15.23-34847969675-a1
+2026-11-30T22:10:47.1639632Z  * [new tag]           uqcf-gem-v15.24-34861726829-a1 -> uqcf-gem-v15.24-34861726829-a1
+2026-11-30T22:10:47.1640164Z  * [new tag]           uqcf-gem-v15.25-34869134143-a1 -> uqcf-gem-v15.25-34869134143-a1
+2026-11-30T22:10:47.1640691Z  * [new tag]           uqcf-gem-v15.26-34870478027-a1 -> uqcf-gem-v15.26-34870478027-a1
+2026-11-30T22:10:47.1641216Z  * [new tag]           uqcf-gem-v15.27-34876560680-a1 -> uqcf-gem-v15.27-34876560680-a1
+2026-11-30T22:10:47.1641741Z  * [new tag]           uqcf-gem-v15.28-34892900423-a1 -> uqcf-gem-v15.28-34892900423-a1
+2026-11-30T22:10:47.1642269Z  * [new tag]           uqcf-gem-v15.29-35251080495-a2 -> uqcf-gem-v15.29-35251080495-a2
+2026-11-30T22:10:47.1642800Z  * [new tag]           uqcf-gem-v15.30-35266670939-a1 -> uqcf-gem-v15.30-35266670939-a1
+2026-11-30T22:10:47.1644847Z [command]/usr/bin/git rev-parse --verify --quiet af8d110a29bb48076b31d3f2a86598a7a5c64367^{object}
+2026-11-30T22:10:47.1645441Z af8d110a29bb48076b31d3f2a86598a7a5c64367
+2026-11-30T22:10:47.1646310Z ##[endgroup]
+2026-11-30T22:10:47.1647006Z ##[group]Determining the checkout info
+2026-11-30T22:10:47.1647537Z ##[endgroup]
+2026-11-30T22:10:47.1647827Z [command]/usr/bin/git sparse-checkout disable
+2026-11-30T22:10:47.1648643Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-30T22:10:47.1649609Z ##[group]Checking out the ref
+2026-11-30T22:10:47.1650086Z [command]/usr/bin/git checkout --progress --force af8d110a29bb48076b31d3f2a86598a7a5c64367
+2026-11-30T22:10:48.3364776Z Updating files:  20% (3367/16346)
+2026-11-30T22:10:49.0068634Z Updating files:  21% (3433/16346)
+2026-11-30T22:10:49.1800908Z Updating files:  22% (3597/16346)
+2026-11-30T22:10:49.6845567Z Updating files:  22% (3638/16346)
+2026-11-30T22:10:50.2224162Z Updating files:  23% (3760/16346)
+2026-11-30T22:10:50.4999089Z Updating files:  23% (3823/16346)
+2026-11-30T22:10:51.1967337Z Updating files:  24% (3924/16346)
+2026-11-30T22:10:51.4162674Z Updating files:  24% (4007/16346)
+2026-11-30T22:10:52.1061223Z Updating files:  25% (4087/16346)
+2026-11-30T22:10:52.2264478Z Updating files:  26% (4250/16346)
+2026-11-30T22:10:52.9452913Z Updating files:  26% (4260/16346)
+2026-11-30T22:10:53.1701497Z Updating files:  27% (4414/16346)
+2026-11-30T22:10:53.3067347Z Updating files:  27% (4484/16346)
+2026-11-30T22:10:54.1889450Z Updating files:  28% (4577/16346)
+2026-11-30T22:10:54.1984990Z Updating files:  28% (4719/16346)
+2026-11-30T22:10:55.1484753Z Updating files:  29% (4741/16346)
+2026-11-30T22:10:55.1879881Z Updating files:  30% (4904/16346)
+2026-11-30T22:10:55.4915423Z Updating files:  30% (4934/16346)
+2026-11-30T22:10:56.2288237Z Updating files:  31% (5068/16346)
+2026-11-30T22:10:56.5184374Z Updating files:  31% (5130/16346)
+2026-11-30T22:10:57.1432789Z Updating files:  32% (5231/16346)
+2026-11-30T22:10:57.1797591Z Updating files:  33% (5395/16346)
+2026-11-30T22:10:57.7737090Z Updating files:  33% (5397/16346)
+2026-11-30T22:10:58.1568857Z Updating files:  34% (5558/16346)
+2026-11-30T22:10:58.1578370Z Updating files:  34% (5719/16346)
+2026-11-30T22:10:59.0503139Z Updating files:  35% (5722/16346)
+2026-11-30T22:10:59.0861230Z Updating files:  36% (5885/16346)
+2026-11-30T22:10:59.1685693Z Updating files:  37% (6049/16346)
+2026-11-30T22:10:59.7335590Z Updating files:  37% (6125/16346)
+2026-11-30T22:10:59.7611524Z Updating files:  38% (6212/16346)
+2026-11-30T22:10:59.7805985Z Updating files:  39% (6375/16346)
+2026-11-30T22:10:59.7937631Z Updating files:  40% (6539/16346)
+2026-11-30T22:10:59.8047127Z Updating files:  41% (6702/16346)
+2026-11-30T22:10:59.8166192Z Updating files:  42% (6866/16346)
+2026-11-30T22:10:59.8276335Z Updating files:  43% (7029/16346)
+2026-11-30T22:10:59.8511068Z Updating files:  44% (7193/16346)
+2026-11-30T22:10:59.8755700Z Updating files:  45% (7356/16346)
+2026-11-30T22:11:00.1775067Z Updating files:  46% (7520/16346)
+2026-11-30T22:11:00.6871846Z Updating files:  46% (7652/16346)
+2026-11-30T22:11:01.2673161Z Updating files:  47% (7683/16346)
+2026-11-30T22:11:02.1810237Z Updating files:  47% (7739/16346)
+2026-11-30T22:11:02.2652143Z Updating files:  47% (7767/16346)
+2026-11-30T22:11:02.2867603Z Updating files:  48% (7847/16346)
+2026-11-30T22:11:02.3026337Z Updating files:  49% (8010/16346)
+2026-11-30T22:11:02.3227707Z Updating files:  50% (8173/16346)
+2026-11-30T22:11:02.3749386Z Updating files:  51% (8337/16346)
+2026-11-30T22:11:02.3877733Z Updating files:  52% (8500/16346)
+2026-11-30T22:11:02.5058286Z Updating files:  53% (8664/16346)
+2026-11-30T22:11:02.5238497Z Updating files:  54% (8827/16346)
+2026-11-30T22:11:02.7539858Z Updating files:  55% (8991/16346)
+2026-11-30T22:11:02.8262982Z Updating files:  56% (9154/16346)
+2026-11-30T22:11:03.1583314Z Updating files:  57% (9318/16346)
+2026-11-30T22:11:04.0707394Z Updating files:  57% (9384/16346)
+2026-11-30T22:11:04.1929562Z Updating files:  58% (9481/16346)
+2026-11-30T22:11:04.9816938Z Updating files:  58% (9547/16346)
+2026-11-30T22:11:05.0007560Z Updating files:  59% (9645/16346)
+2026-11-30T22:11:05.0233674Z Updating files:  60% (9808/16346)
+2026-11-30T22:11:05.0406978Z Updating files:  61% (9972/16346)
+2026-11-30T22:11:05.0581137Z Updating files:  62% (10135/16346)
+2026-11-30T22:11:05.0807067Z Updating files:  63% (10298/16346)
+2026-11-30T22:11:05.2072163Z Updating files:  64% (10462/16346)
+2026-11-30T22:11:05.2583013Z Updating files:  64% (10576/16346)
+2026-11-30T22:11:06.2123501Z Updating files:  65% (10625/16346)
+2026-11-30T22:11:06.3592487Z Updating files:  65% (10762/16346)
+2026-11-30T22:11:06.3767387Z Updating files:  66% (10789/16346)
+2026-11-30T22:11:06.3962098Z Updating files:  67% (10952/16346)
+2026-11-30T22:11:07.2741306Z Updating files:  68% (11116/16346)
+2026-11-30T22:11:07.6720307Z Updating files:  68% (11200/16346)
+2026-11-30T22:11:08.1729641Z Updating files:  69% (11279/16346)
+2026-11-30T22:11:09.1912350Z Updating files:  69% (11418/16346)
+2026-11-30T22:11:09.3747475Z Updating files:  69% (11441/16346)
+2026-11-30T22:11:09.6857186Z Updating files:  70% (11443/16346)
+2026-11-30T22:11:09.9069783Z Updating files:  71% (11606/16346)
+2026-11-30T22:11:09.9320633Z Updating files:  72% (11770/16346)
+2026-11-30T22:11:09.9530569Z Updating files:  73% (11933/16346)
+2026-11-30T22:11:10.2333879Z Updating files:  74% (12097/16346)
+2026-11-30T22:11:11.1739694Z Updating files:  74% (12191/16346)
+2026-11-30T22:11:11.1790631Z Updating files:  74% (12219/16346)
+2026-11-30T22:11:11.8082572Z Updating files:  75% (12260/16346)
+2026-11-30T22:11:12.2098792Z Updating files:  76% (12423/16346)
+2026-11-30T22:11:13.2030929Z Updating files:  76% (12512/16346)
+2026-11-30T22:11:13.3484158Z Updating files:  76% (12539/16346)
+2026-11-30T22:11:13.3680382Z Updating files:  77% (12587/16346)
+2026-11-30T22:11:13.3823448Z Updating files:  78% (12750/16346)
+2026-11-30T22:11:13.3994391Z Updating files:  79% (12914/16346)
+2026-11-30T22:11:14.2028334Z Updating files:  80% (13077/16346)
+2026-11-30T22:11:14.8272290Z Updating files:  80% (13186/16346)
+2026-11-30T22:11:15.0755418Z Updating files:  81% (13241/16346)
+2026-11-30T22:11:15.1614619Z Updating files:  82% (13404/16346)
+2026-11-30T22:11:15.2688019Z Updating files:  82% (13437/16346)
+2026-11-30T22:11:15.5513760Z Updating files:  83% (13568/16346)
+2026-11-30T22:11:15.5652152Z Updating files:  84% (13731/16346)
+2026-11-30T22:11:15.6427435Z Updating files:  85% (13895/16346)
+2026-11-30T22:11:15.6613196Z Updating files:  86% (14058/16346)
+2026-11-30T22:11:15.6977756Z Updating files:  87% (14222/16346)
+2026-11-30T22:11:15.8701980Z Updating files:  88% (14385/16346)
+2026-11-30T22:11:16.1578192Z Updating files:  89% (14548/16346)
+2026-11-30T22:11:16.2230350Z Updating files:  89% (14687/16346)
+2026-11-30T22:11:16.4460528Z Updating files:  90% (14712/16346)
+2026-11-30T22:11:16.5121932Z Updating files:  91% (14875/16346)
+2026-11-30T22:11:16.5217713Z Updating files:  92% (15039/16346)
+2026-11-30T22:11:16.5322676Z Updating files:  93% (15202/16346)
+2026-11-30T22:11:16.5536683Z Updating files:  94% (15366/16346)
+2026-11-30T22:11:16.9710639Z Updating files:  95% (15529/16346)
+2026-11-30T22:11:17.0395187Z Updating files:  96% (15693/16346)
+2026-11-30T22:11:17.0996123Z Updating files:  97% (15856/16346)
+2026-11-30T22:11:17.1318456Z Updating files:  98% (16020/16346)
+2026-11-30T22:11:17.1590859Z Updating files:  99% (16183/16346)
+2026-11-30T22:11:17.1800435Z Updating files:  99% (16302/16346)
+2026-11-30T22:11:17.1801449Z Updating files: 100% (16346/16346)
+2026-11-30T22:11:17.1801833Z Updating files: 100% (16346/16346), done.
+2026-11-30T22:11:17.2014740Z Note: switching to 'af8d110a29bb48076b31d3f2a86598a7a5c64367'.
+2026-11-30T22:11:17.2015376Z 
+2026-11-30T22:11:17.2015879Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-11-30T22:11:17.2017203Z changes and commit them, and you can discard any commits you make in this
+2026-11-30T22:11:17.2017947Z state without impacting any branches by switching back to a branch.
+2026-11-30T22:11:17.2018353Z 
+2026-11-30T22:11:17.2018927Z If you want to create a new branch to retain commits you create, you may
+2026-11-30T22:11:17.2019588Z do so (now or later) by using -c with the switch command. Example:
+2026-11-30T22:11:17.2019967Z 
+2026-11-30T22:11:17.2020112Z   git switch -c <new-branch-name>
+2026-11-30T22:11:17.2020365Z 
+2026-11-30T22:11:17.2020501Z Or undo this operation with:
+2026-11-30T22:11:17.2020730Z 
+2026-11-30T22:11:17.2020853Z   git switch -
+2026-11-30T22:11:17.2021022Z 
+2026-11-30T22:11:17.2021330Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-11-30T22:11:17.2021784Z 
+2026-11-30T22:11:17.2022075Z HEAD is now at af8d110a Fetch full history for matched-trim inherited stack
+2026-11-30T22:11:17.2521062Z ##[endgroup]
+2026-11-30T22:11:17.2575601Z [command]/usr/bin/git log -1 --format=%H
+2026-11-30T22:11:17.2611574Z af8d110a29bb48076b31d3f2a86598a7a5c64367
+2026-11-30T22:11:17.2622055Z ##[group]Removing auth
+2026-11-30T22:11:17.2626573Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-30T22:11:17.2669211Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-30T22:11:17.2972856Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-30T22:11:17.3005648Z http.https://github.com/.extraheader
+2026-11-30T22:11:17.3014995Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-30T22:11:17.3064366Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-30T22:11:17.3334222Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-30T22:11:17.3373712Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-30T22:11:17.3641173Z ##[endgroup]
+2026-11-30T22:11:17.3908727Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+2026-11-30T22:11:17.3909167Z with:
+2026-11-30T22:11:17.3909382Z   python-version: 3.11
+2026-11-30T22:11:17.3909609Z   check-latest: false
+2026-11-30T22:11:17.3911925Z   token: ***
+2026-11-30T22:11:17.3912139Z   update-environment: true
+2026-11-30T22:11:17.3912385Z   allow-prereleases: false
+2026-11-30T22:11:17.3912618Z   freethreaded: false
+2026-11-30T22:11:17.3912831Z env:
+2026-11-30T22:11:17.3913081Z   UQCF_WORKFLOW_SHA: af8d110a29bb48076b31d3f2a86598a7a5c64367
+2026-11-30T22:11:17.3913413Z ##[endgroup]
+2026-11-30T22:11:17.5337905Z ##[group]Installed versions
+2026-11-30T22:11:17.5445586Z (node:2448) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:11:17.5446879Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:11:17.5447680Z Successfully set up CPython (3.11.18)
+2026-11-30T22:11:17.5448529Z ##[endgroup]
+2026-11-30T22:11:17.5683585Z ##[group]Run python -m pip install sympy==1.13.3 mpmath==1.3.0
+2026-11-30T22:11:17.5684367Z [36;1mpython -m pip install sympy==1.13.3 mpmath==1.3.0[0m
+2026-11-30T22:11:17.7023429Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:11:17.7023718Z env:
+2026-11-30T22:11:17.7024014Z   UQCF_WORKFLOW_SHA: af8d110a29bb48076b31d3f2a86598a7a5c64367
+2026-11-30T22:11:17.7024456Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:11:17.7024923Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-11-30T22:11:17.7025389Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:11:17.7025796Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:11:17.7026207Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:11:17.7026628Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-11-30T22:11:17.7027174Z ##[endgroup]
+2026-11-30T22:11:20.5462144Z Collecting sympy==1.13.3
+2026-11-30T22:11:20.6008314Z   Downloading sympy-1.13.3-py3-none-any.whl.metadata (12 kB)
+2026-11-30T22:11:20.6277613Z Collecting mpmath==1.3.0
+2026-11-30T22:11:20.6437902Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+2026-11-30T22:11:20.6668858Z Downloading sympy-1.13.3-py3-none-any.whl (6.2 MB)
+2026-11-30T22:11:20.7421394Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 100.7 MB/s  0:00:00
+2026-11-30T22:11:20.7469361Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+2026-11-30T22:11:20.7609502Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 57.1 MB/s  0:00:00
+2026-11-30T22:11:20.9746255Z Installing collected packages: mpmath, sympy
+2026-11-30T22:11:26.3135844Z 
+2026-11-30T22:11:26.3144421Z Successfully installed mpmath-1.3.0 sympy-1.13.3
+2026-11-30T22:11:26.3626427Z ##[group]Run python -B .github/scripts/uqcf_matched_trim_family.py replay
+2026-11-30T22:11:26.3627299Z [36;1mpython -B .github/scripts/uqcf_matched_trim_family.py replay[0m
+2026-11-30T22:11:26.3675057Z shell: /usr/bin/bash -e {0}
+2026-11-30T22:11:26.3675316Z env:
+2026-11-30T22:11:26.3675594Z   UQCF_WORKFLOW_SHA: af8d110a29bb48076b31d3f2a86598a7a5c64367
+2026-11-30T22:11:26.3676001Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:11:26.3676449Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-11-30T22:11:26.3677039Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:11:26.3677420Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:11:26.3677796Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:11:26.3678173Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-11-30T22:11:26.3678499Z ##[endgroup]
+2026-11-30T22:23:51.4030994Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-11-30T22:23:51.4031638Z with:
+2026-11-30T22:23:51.4031845Z   name: matched-trim-campaign
+2026-11-30T22:23:51.4032109Z   path: matched_trim_evidence/
+2026-11-30T22:23:51.4032353Z   if-no-files-found: error
+2026-11-30T22:23:51.4032581Z   compression-level: 6
+2026-11-30T22:23:51.4032793Z   overwrite: false
+2026-11-30T22:23:51.4033001Z   include-hidden-files: false
+2026-11-30T22:23:51.4033223Z env:
+2026-11-30T22:23:51.4033470Z   UQCF_WORKFLOW_SHA: af8d110a29bb48076b31d3f2a86598a7a5c64367
+2026-11-30T22:23:51.4033869Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:23:51.4034307Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-11-30T22:23:51.4034738Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:23:51.4035125Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:23:51.4035550Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-11-30T22:23:51.4035936Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-11-30T22:23:51.4036267Z ##[endgroup]
+2026-11-30T22:23:51.5851201Z (node:2922) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:23:51.5852464Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:23:51.6356354Z With the provided path, there will be 110 files uploaded
+2026-11-30T22:23:51.6368125Z Artifact name is valid!
+2026-11-30T22:23:51.6368702Z Root directory input is valid!
+2026-11-30T22:23:51.8776018Z Beginning upload of artifact content to blob storage
+2026-11-30T22:23:52.3312564Z (node:2922) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-30T22:23:52.5205594Z Uploaded bytes 8388608
+2026-11-30T22:23:52.9007127Z Uploaded bytes 16777216
+2026-11-30T22:23:53.1721460Z Uploaded bytes 25165824
+2026-11-30T22:23:53.4965844Z Uploaded bytes 33554432
+2026-11-30T22:23:53.7269179Z Uploaded bytes 41943040
+2026-11-30T22:23:54.1577715Z Uploaded bytes 50331648
+2026-11-30T22:23:54.2666543Z Uploaded bytes 53703619
+2026-11-30T22:23:54.2865251Z Finished uploading artifact content to blob storage!
+2026-11-30T22:23:54.2869154Z SHA256 digest of uploaded artifact zip is c25e22eb74d8ca89efb87937e822488c3e6600e26e916f3436a78ad4788d6ec1
+2026-11-30T22:23:54.2870917Z Finalizing artifact upload
+2026-11-30T22:23:54.6222689Z Artifact matched-trim-campaign.zip successfully finalized. Artifact ID 15430521150
+2026-11-30T22:23:54.6224419Z Artifact matched-trim-campaign has been successfully uploaded! Final size is 53703619 bytes. Artifact ID is 15430521150
+2026-11-30T22:23:54.6232259Z Artifact download URL: https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46524278842/artifacts/15430521150
+2026-11-30T22:23:54.6481074Z Post job cleanup.
+2026-11-30T22:23:54.7771554Z (node:2936) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-30T22:23:54.7772734Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-30T22:23:54.7936342Z Post job cleanup.
+2026-11-30T22:23:54.9041858Z [command]/usr/bin/git version
+2026-11-30T22:23:54.9108687Z git version 2.56.1
+2026-11-30T22:23:54.9153451Z Temporarily overriding HOME='/home/runner/work/_temp/86115219-e477-4cf7-b844-a4c47cf29dc0' before making global git config changes
+2026-11-30T22:23:54.9155454Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-30T22:23:54.9160695Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/WetLabEngine/WetLabEngine
+2026-11-30T22:23:54.9218680Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-30T22:23:54.9291599Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-30T22:23:54.9713157Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-30T22:23:54.9767250Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-30T22:23:55.0151092Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-30T22:23:55.0221794Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-30T22:23:55.0707418Z Cleaning up orphan processes
+2026-11-30T22:23:55.1343108Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
