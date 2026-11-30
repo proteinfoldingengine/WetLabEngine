@@ -1,0 +1,21 @@
+{
+  "first_fixed_target_failure": {
+    "2": 30,
+    "3": 15,
+    "4": 15,
+    "5": 15,
+    "6": 15,
+    "7": 15
+  },
+  "sibling_opening_closure": {
+    "accepted": 60,
+    "refused": 1620
+  },
+  "totals": {
+    "fixed_target_passes": 330,
+    "flat_writes": 4410,
+    "matchings": 105,
+    "packets": 1575,
+    "per_call_target_passes": 1575
+  }
+}
