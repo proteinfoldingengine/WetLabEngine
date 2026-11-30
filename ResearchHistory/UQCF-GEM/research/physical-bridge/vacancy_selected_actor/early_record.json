@@ -1,0 +1,34 @@
+{
+  "native_read": {
+    "baseline": [
+      [
+        "b",
+        "ab",
+        "a"
+      ],
+      [
+        "a"
+      ]
+    ],
+    "changed_N_only": [
+      [
+        "c"
+      ],
+      [
+        "c",
+        "bc",
+        "b"
+      ]
+    ]
+  },
+  "prefix": {
+    "a": {
+      "active_predicted_next_two_local_changes": 983,
+      "matched_pairs": 983
+    },
+    "b": {
+      "active_predicted_next_two_local_changes": 983,
+      "matched_pairs": 983
+    }
+  }
+}

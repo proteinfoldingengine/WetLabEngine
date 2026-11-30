@@ -1,0 +1,105 @@
+{
+  "live_intervention": {
+    "eight_edit_suffix_matches_opposite_natural_boundary": true,
+    "sham": [
+      [
+        "bc",
+        "b",
+        "c"
+      ],
+      [
+        "abc",
+        "b",
+        "c"
+      ],
+      [
+        "abc",
+        "ab",
+        "c"
+      ],
+      [
+        "abc",
+        "a",
+        "c"
+      ],
+      [
+        "ac",
+        "a",
+        "c"
+      ],
+      [
+        "abc",
+        "a",
+        "c"
+      ],
+      [
+        "abc",
+        "a",
+        "bc"
+      ],
+      [
+        "abc",
+        "a",
+        "b"
+      ],
+      [
+        "ab",
+        "a",
+        "b"
+      ]
+    ],
+    "swapped": [
+      [
+        "bc",
+        "c",
+        "b"
+      ],
+      [
+        "abc",
+        "c",
+        "b"
+      ],
+      [
+        "abc",
+        "c",
+        "ab"
+      ],
+      [
+        "abc",
+        "c",
+        "a"
+      ],
+      [
+        "ac",
+        "c",
+        "a"
+      ],
+      [
+        "abc",
+        "c",
+        "a"
+      ],
+      [
+        "abc",
+        "bc",
+        "a"
+      ],
+      [
+        "abc",
+        "b",
+        "a"
+      ],
+      [
+        "ab",
+        "b",
+        "a"
+      ]
+    ]
+  },
+  "wide_receiver": {
+    "all_outer_endpoints_equal": 983,
+    "fixed_wide_branch_first_proper_site_on_both_replacements": 983,
+    "matched_presentations": 983,
+    "narrow_site_changes_only_in_middle_replacement": 983
+  }
+}

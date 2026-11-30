@@ -1,0 +1,111 @@
+{
+  "controls": {
+    "active_remaining_local_edits": 8,
+    "fresh_order_and_label_encodings": 12,
+    "prefix": [
+      [
+        "ab",
+        "b",
+        "a"
+      ],
+      [
+        "abc",
+        "b",
+        "a"
+      ],
+      [
+        "abc",
+        "b",
+        "ac"
+      ],
+      [
+        "abc",
+        "b",
+        "c"
+      ],
+      [
+        "bc",
+        "b",
+        "c"
+      ]
+    ],
+    "restored_occupancy_rejections": 12,
+    "stop_remaining_local_edits": 0
+  },
+  "panel": {
+    "counts": {
+      "matched_presentations": 670,
+      "peak_full_path_defect": 1,
+      "positive_full_12_edit_blocks": 670,
+      "quiet_H_transports": 670
+    },
+    "first_tip_by_physical_name": {
+      "X": 335,
+      "Y": 335
+    },
+    "identity_order_sample": {
+      "boundary": [
+        "bc",
+        "b",
+        "c"
+      ],
+      "events": [
+        [
+          "H",
+          "+c"
+        ],
+        [
+          "Y",
+          "+c"
+        ],
+        [
+          "Y",
+          "-a"
+        ],
+        [
+          "H",
+          "-a"
+        ],
+        [
+          "H",
+          "+a"
+        ],
+        [
+          "X",
+          "+a"
+        ],
+        [
+          "X",
+          "-b"
+        ],
+        [
+          "H",
+          "-b"
+        ],
+        [
+          "H",
+          "+b"
+        ],
+        [
+          "Y",
+          "+b"
+        ],
+        [
+          "Y",
+          "-c"
+        ],
+        [
+          "H",
+          "-c"
+        ]
+      ],
+      "full_path_block_start": 0,
+      "full_path_edits": 87,
+      "local_finish": [
+        "ab",
+        "a",
+        "b"
+      ]
+    }
+  }
+}

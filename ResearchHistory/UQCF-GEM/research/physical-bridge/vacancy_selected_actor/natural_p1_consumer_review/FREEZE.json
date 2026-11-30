@@ -1,0 +1,17 @@
+{
+  "claim": "natural same-label P1 contraction followed by later stock support consumer",
+  "documents": {
+    "RESULT.md": "c831710bb0ef393ec1c90afe0263af500348717ed3eb1f9bb9d7cca5c79f3990",
+    "SOURCE_PACKET.json": "85fc0536e8108ab626744eb2dbe6e2c6539bbf1c85e77455946b391730a90bcf"
+  },
+  "historical_witness": {
+    "case": 266,
+    "domain": "single deterministic v16.52 archived witness; no new campaign",
+    "tree": "F",
+    "k": 3,
+    "q": [2, 2, 2],
+    "mode": "compact",
+    "permutation": "reversal"
+  },
+  "native_bridge_status": "NOT_DERIVED"
+}
