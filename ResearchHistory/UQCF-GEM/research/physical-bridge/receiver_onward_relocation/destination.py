@@ -44,6 +44,7 @@ class Destination:
         self.initial_edges = link(initial, anchor)
         self.seen = {anchor}
         self.invalidations = 0
+        self.last_full_count = -1
         self.palette = self.capacity = self.previous = self.last_view = None
 
     def observe(self, local):
@@ -55,6 +56,7 @@ class Destination:
             self.seen.update(row)
         if self.palette is not None and not self.seen <= self.palette:
             self.invalidations += 1
+            self.last_full_count = -1
             self.palette = self.capacity = self.previous = None
         if self.palette is None:
             proposed = infer_palette(edges, self.anchor)
@@ -71,8 +73,9 @@ class Destination:
             return None
         groups, = possibilities
         full = sum(n for r, n in local if r == self.palette)
-        if core_size(groups) + full != self.capacity:
+        if core_size(groups) + full != self.capacity or full <= self.last_full_count:
             return None
+        self.last_full_count = full
         prior, self.previous = self.previous, groups
         if prior is None or groups == prior:
             return None
