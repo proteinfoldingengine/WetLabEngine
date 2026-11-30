@@ -1,0 +1,7 @@
+# One-call common-prior and presentation controls
+
+The fixed-order census found seven five-leaf matched pairs and zero four-leaf pairs. In the minimum witness the ordered rows are ({2},{0},{1,2},{1} or {0},{1}), with leaf 2 as source, leaf 1 as receiver, and leaf 3 as the intervention site. In every matched pair the remote gain was already legal before the common source loss in the propagation arm.
+
+For this witness only, compare the two prepared arms in all 120 shared leaf orders and six shared palette orders. Report the a priori specified contrast: in both arms the first edit is leaf 2 losing label 2; the next is restoration at leaf 2 for leaf 3={1} and gain at leaf 1 for leaf 3={0}. Report separately cases matching the focal physical endpoint.
+
+Next set leaf 3 to the union {0,1}, holding all else fixed, to make one common starting state in the archived domain. Test both single primitive losses at leaf 3 under exact cover. From this common start enumerate all 720 stock presentations. Seek the three-edit prefix in either arm: leaf 3 reduces to {0} or {1}, leaf 2 loses 2, then leaf 1 or leaf 2 gains 2 respectively. Count all successes and common physical endpoints across the two sets. Record a matched-endpoint witness if one exists. Orders are allowed to differ between these common-prior histories, and the enumeration also counts other outcomes. Distinguish this from the two-start fixed-presentation result.
