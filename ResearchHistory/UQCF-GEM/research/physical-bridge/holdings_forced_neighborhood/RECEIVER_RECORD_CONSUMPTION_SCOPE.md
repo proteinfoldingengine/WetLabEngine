@@ -1,0 +1,3 @@
+# Does an archived continuation consume the receiver distinction?
+
+Start from the four-leaf v16.43 exact-cover comparison. Inspect the live singleton states entering the stock color-count loop after trimming and renaming. Screen for two executions agreeing everywhere except D at that boundary and for a next nonempty edit at another leaf that depends on D. Distinguish a stored execution pair from a hypothetical splice, inherited operation from new call, and an unchanged receiver label from a recoded label. Test the two original witnesses first, then broaden to four-leaf pairs with matched receiver footprints and rank. Report presentation or label-order restrictions and negative controls.
