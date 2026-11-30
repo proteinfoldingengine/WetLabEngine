@@ -1,0 +1,5 @@
+# Full archived four-leaf census of the next write
+
+Added before running the focal comparison or census. The original v16.43 certificate is available and its SHA-256 matches the publication record. Test all 7^4 = 2,401 indexed nonempty four-leaf states on three labels with a full root, and all 24 leaf permutations and 6 palette permutations from each. Compare complete native traces to the saved certificate. No canonical endpoint filter in this census.
+
+Count states for which every presentation has the same first signed edit and the same second signed edit at a different leaf. Separately group by (starting holdings, observed first loss), retaining STOP at the next position. Count groups with a unique next signed edit at a different leaf, and those in which the later leaf immediately gains the exact label lost. Count the number of supporting presentations and report a witness for the strongest positive if any. Distinguish an observed first event from a generated fully invariant first event. Exact negative answers are limited to the stated archived domain and two adjacent writes.
