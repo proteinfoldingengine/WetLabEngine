@@ -96,9 +96,9 @@ def main():
                            ((5,) + receiver_leaves if i == 1 else GROUPS[i])]
             first = sites.index(receiver_leaves[0])
             assert first == p.layout(shape)[receiver][0]
-            counts[f"physical_first_{sites[first]}"] += 1
             expected = v.model(shape, ranks, K)[2]
             for labels in permutations(range(K)):
+                counts[f"physical_first_{sites[first]}"] += 1
                 arms = []
                 endpoints = []
                 for arm, physical in enumerate((A, B)):
