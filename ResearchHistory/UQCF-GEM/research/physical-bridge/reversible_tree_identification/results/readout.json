@@ -1,0 +1,307 @@
+{
+  "endpoints": [
+    {
+      "readings": [
+        {
+          "minimum_covers": [
+            [
+              "p0.1",
+              "x"
+            ]
+          ],
+          "rank": 2,
+          "tree": 5
+        },
+        {
+          "minimum_covers": [
+            [
+              "p0.1",
+              "x"
+            ]
+          ],
+          "rank": 2,
+          "tree": 6
+        },
+        {
+          "minimum_covers": [
+            [
+              "p0.1",
+              "x"
+            ]
+          ],
+          "rank": 2,
+          "tree": 7
+        },
+        {
+          "minimum_covers": [
+            [
+              "p0.1",
+              "x"
+            ]
+          ],
+          "rank": 2,
+          "tree": 8
+        }
+      ],
+      "state": 12
+    },
+    {
+      "readings": [
+        {
+          "minimum_covers": [
+            [
+              "p0.2",
+              "x"
+            ]
+          ],
+          "rank": 2,
+          "tree": 29
+        },
+        {
+          "minimum_covers": [
+            [
+              "p0.2",
+              "x"
+            ]
+          ],
+          "rank": 2,
+          "tree": 30
+        },
+        {
+          "minimum_covers": [
+            [
+              "p0.2",
+              "x"
+            ]
+          ],
+          "rank": 2,
+          "tree": 31
+        },
+        {
+          "minimum_covers": [
+            [
+              "p0.2",
+              "x"
+            ]
+          ],
+          "rank": 2,
+          "tree": 32
+        }
+      ],
+      "state": 42
+    }
+  ],
+  "initial": {
+    "minimum_covers": [
+      [
+        "p0.1",
+        "p0.2",
+        "x"
+      ]
+    ],
+    "rank": 3
+  },
+  "roundtrip": [
+    {
+      "minimum_covers": [
+        [
+          "p0.1",
+          "p0.2",
+          "x"
+        ]
+      ],
+      "rank": 3,
+      "state": 0,
+      "tree": 0
+    },
+    {
+      "minimum_covers": [
+        [
+          "a",
+          "p0.1",
+          "p0.2"
+        ],
+        [
+          "b",
+          "p0.1",
+          "p0.2"
+        ],
+        [
+          "c",
+          "p0.1",
+          "p0.2"
+        ],
+        [
+          "p0.1",
+          "p0.2",
+          "x"
+        ]
+      ],
+      "rank": 3,
+      "state": 4,
+      "tree": 0
+    },
+    {
+      "minimum_covers": [
+        [
+          "p0.2",
+          "x"
+        ]
+      ],
+      "rank": 2,
+      "state": 4,
+      "tree": 1
+    },
+    {
+      "minimum_covers": [
+        [
+          "p0.2",
+          "x"
+        ]
+      ],
+      "rank": 2,
+      "state": 11,
+      "tree": 1
+    },
+    {
+      "minimum_covers": [
+        [
+          "a",
+          "p2.0"
+        ],
+        [
+          "b",
+          "p2.0"
+        ],
+        [
+          "c",
+          "p2.0"
+        ],
+        [
+          "p2.0",
+          "x"
+        ]
+      ],
+      "rank": 2,
+      "state": 11,
+      "tree": 21
+    },
+    {
+      "minimum_covers": [
+        [
+          "p0.1",
+          "x"
+        ]
+      ],
+      "rank": 2,
+      "state": 11,
+      "tree": 5
+    },
+    {
+      "minimum_covers": [
+        [
+          "p0.1",
+          "x"
+        ]
+      ],
+      "rank": 2,
+      "state": 12,
+      "tree": 5
+    },
+    {
+      "minimum_covers": [
+        [
+          "p0.1",
+          "x"
+        ]
+      ],
+      "rank": 2,
+      "state": 11,
+      "tree": 5
+    },
+    {
+      "minimum_covers": [
+        [
+          "a",
+          "p2.0"
+        ],
+        [
+          "b",
+          "p2.0"
+        ],
+        [
+          "c",
+          "p2.0"
+        ],
+        [
+          "p2.0",
+          "x"
+        ]
+      ],
+      "rank": 2,
+      "state": 11,
+      "tree": 21
+    },
+    {
+      "minimum_covers": [
+        [
+          "p0.2",
+          "x"
+        ]
+      ],
+      "rank": 2,
+      "state": 11,
+      "tree": 1
+    },
+    {
+      "minimum_covers": [
+        [
+          "p0.2",
+          "x"
+        ]
+      ],
+      "rank": 2,
+      "state": 4,
+      "tree": 1
+    },
+    {
+      "minimum_covers": [
+        [
+          "a",
+          "p0.1",
+          "p0.2"
+        ],
+        [
+          "b",
+          "p0.1",
+          "p0.2"
+        ],
+        [
+          "c",
+          "p0.1",
+          "p0.2"
+        ],
+        [
+          "p0.1",
+          "p0.2",
+          "x"
+        ]
+      ],
+      "rank": 3,
+      "state": 4,
+      "tree": 0
+    },
+    {
+      "minimum_covers": [
+        [
+          "p0.1",
+          "p0.2",
+          "x"
+        ]
+      ],
+      "rank": 3,
+      "state": 0,
+      "tree": 0
+    }
+  ]
+}
