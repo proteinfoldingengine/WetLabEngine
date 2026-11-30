@@ -1,0 +1,195 @@
+{
+  "4": {
+    "archived_starts": 2401,
+    "changed_bits": {},
+    "pairs": 0,
+    "remote_gain_legal_before_by_arm_rollback_then_propagation": {},
+    "witness_minimum_bits": null
+  },
+  "5": {
+    "archived_starts": 16807,
+    "changed_bits": {
+      "2": 7
+    },
+    "pairs": 7,
+    "remote_gain_legal_before_by_arm_rollback_then_propagation": {
+      "(False, True)": 7
+    },
+    "witness_minimum_bits": {
+      "canonical_endpoint": [
+        "0",
+        "1",
+        "2",
+        "0",
+        "0"
+      ],
+      "intervention_site": 3,
+      "label": 2,
+      "propagation": {
+        "archive_id": 4037,
+        "archived_path": [
+          4037,
+          4035,
+          4036,
+          3231,
+          3604,
+          3603,
+          3605,
+          3555,
+          3573,
+          3571,
+          12055,
+          11767
+        ],
+        "events": [
+          [
+            2,
+            2,
+            -1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            4,
+            0,
+            1
+          ],
+          [
+            4,
+            1,
+            -1
+          ]
+        ],
+        "initial_rows": [
+          "2",
+          "0",
+          "12",
+          "0",
+          "1"
+        ]
+      },
+      "q": 3,
+      "receiver": 1,
+      "rollback": {
+        "archive_id": 797,
+        "archived_path": [
+          797,
+          795,
+          797,
+          747,
+          1132,
+          1131,
+          1163,
+          439,
+          3715,
+          3571,
+          12055,
+          11767
+        ],
+        "events": [
+          [
+            2,
+            2,
+            -1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            -1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            3,
+            0,
+            1
+          ],
+          [
+            3,
+            1,
+            -1
+          ],
+          [
+            4,
+            0,
+            1
+          ],
+          [
+            4,
+            1,
+            -1
+          ]
+        ],
+        "initial_rows": [
+          "2",
+          "0",
+          "12",
+          "1",
+          "1"
+        ]
+      },
+      "source": 2
+    }
+  }
+}

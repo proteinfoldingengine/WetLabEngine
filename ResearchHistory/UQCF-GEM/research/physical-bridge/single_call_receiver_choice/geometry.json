@@ -1,0 +1,76 @@
+{
+  "conditional_census": {
+    "counts": {
+      "second_first_some_presentation": 1080,
+      "second_is_loss": 1080,
+      "second_legal_at_start": 1080,
+      "stock_reverse_order_pair": 1080,
+      "total": 1080
+    },
+    "exceptions": []
+  },
+  "doubleton_losses_checked": 144,
+  "focal_graph": {
+    "all_shortest_routes_realized_by_stock": true,
+    "endpoint_reachable_while_both_S_D_avoid_nonzero_singletons": false,
+    "exact_component_size": 132,
+    "exact_shortest_length": 8,
+    "exact_shortest_routes": [
+      [
+        "D+1",
+        "D-0",
+        "K+2",
+        "K-1",
+        "J+1",
+        "J-2",
+        "D+0",
+        "D-1"
+      ],
+      [
+        "D+2",
+        "D-0",
+        "J+1",
+        "J-2",
+        "K+2",
+        "K-1",
+        "D+0",
+        "D-2"
+      ],
+      [
+        "S+1",
+        "S-0",
+        "K+2",
+        "K-1",
+        "J+1",
+        "J-2",
+        "S+0",
+        "S-1"
+      ],
+      [
+        "S+2",
+        "S-0",
+        "J+1",
+        "J-2",
+        "K+2",
+        "K-1",
+        "S+0",
+        "S-2"
+      ]
+    ],
+    "initial_menu": [
+      "S+1",
+      "S-0",
+      "S-2"
+    ],
+    "one_unit_all_shortest_avoid_S_D": true,
+    "one_unit_remote_payload_legal_before_loss": true,
+    "one_unit_shortest_count": 6,
+    "one_unit_shortest_length": 4,
+    "post_loss_menu": [
+      "D+1",
+      "D+2",
+      "S+1",
+      "S+2"
+    ]
+  }
+}
