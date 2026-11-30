@@ -1,0 +1,138 @@
+{
+  "forbidden_subset_transitions": 0,
+  "guard_admissible_orders": 362880,
+  "guard_rejected_orders": 0,
+  "orders_by_first_arrival": {
+    "1": 90720,
+    "2": 90720,
+    "3": 90720,
+    "4": 90720
+  },
+  "replacement_slots": [
+    0,
+    1,
+    5,
+    9,
+    12,
+    16,
+    19,
+    22,
+    25
+  ],
+  "tested_subset_transitions": 2304,
+  "total_slot_orders": 362880,
+  "visible_orders": {
+    "1234": 15120,
+    "1243": 15120,
+    "1324": 15120,
+    "1342": 15120,
+    "1423": 15120,
+    "1432": 15120,
+    "2134": 15120,
+    "2143": 15120,
+    "2314": 15120,
+    "2341": 15120,
+    "2413": 15120,
+    "2431": 15120,
+    "3124": 15120,
+    "3142": 15120,
+    "3214": 15120,
+    "3241": 15120,
+    "3412": 15120,
+    "3421": 15120,
+    "4123": 15120,
+    "4132": 15120,
+    "4213": 15120,
+    "4231": 15120,
+    "4312": 15120,
+    "4321": 15120
+  },
+  "witnesses": [
+    {
+      "first_arrival": 1,
+      "full_verifier_errors": [],
+      "prefix_cover_range": [
+        4,
+        5
+      ],
+      "same_indexed_handoff_and_suffix": true,
+      "storage_slots_in_order": [
+        0,
+        1,
+        5,
+        9,
+        12,
+        16,
+        19,
+        22,
+        25
+      ]
+    },
+    {
+      "first_arrival": 2,
+      "full_verifier_errors": [
+        "star/canonicalization complete trace mismatch"
+      ],
+      "prefix_cover_range": [
+        4,
+        5
+      ],
+      "same_indexed_handoff_and_suffix": true,
+      "storage_slots_in_order": [
+        1,
+        0,
+        5,
+        9,
+        12,
+        16,
+        19,
+        22,
+        25
+      ]
+    },
+    {
+      "first_arrival": 3,
+      "full_verifier_errors": [
+        "star/canonicalization complete trace mismatch"
+      ],
+      "prefix_cover_range": [
+        4,
+        5
+      ],
+      "same_indexed_handoff_and_suffix": true,
+      "storage_slots_in_order": [
+        5,
+        0,
+        1,
+        9,
+        12,
+        16,
+        19,
+        22,
+        25
+      ]
+    },
+    {
+      "first_arrival": 4,
+      "full_verifier_errors": [
+        "star/canonicalization complete trace mismatch"
+      ],
+      "prefix_cover_range": [
+        4,
+        5
+      ],
+      "same_indexed_handoff_and_suffix": true,
+      "storage_slots_in_order": [
+        9,
+        0,
+        1,
+        5,
+        12,
+        16,
+        19,
+        22,
+        25
+      ]
+    }
+  ]
+}
