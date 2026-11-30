@@ -1,0 +1,67 @@
+{
+  "baseline": {
+    "actual_path": [
+      [
+        383,
+        161,
+        5633,
+        2561
+      ],
+      [
+        383,
+        161,
+        5665,
+        2561
+      ],
+      [
+        383,
+        161,
+        5793,
+        2561
+      ],
+      [
+        383,
+        33,
+        5793,
+        2561
+      ],
+      [
+        383,
+        1,
+        5793,
+        2561
+      ]
+    ],
+    "call": 21,
+    "exterior_site": 1,
+    "finish": 25,
+    "first_acquisition": [
+      23
+    ],
+    "outer_end": 41,
+    "refusal": "role destination occupied",
+    "rejected_edits": 0,
+    "restored_input": [
+      383,
+      161,
+      5665,
+      2561
+    ],
+    "trim": [
+      16
+    ]
+  },
+  "matches_by_root_order": {
+    "(1, 5, 9)": 2,
+    "(1, 9, 5)": 0,
+    "(5, 1, 9)": 0,
+    "(5, 9, 1)": 0,
+    "(9, 1, 5)": 0,
+    "(9, 5, 1)": 0
+  },
+  "totals": {
+    "runs": 864,
+    "same_helper_fresh_at_7_and_retained": 2,
+    "trim_at_physical_5": 192
+  }
+}
