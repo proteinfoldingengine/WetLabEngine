@@ -3,7 +3,8 @@ on:
   push:
     branches: [research/uqcf-source-selected-receiver-replay]
     paths:
-      - '.github/workflows/manual-only-never'
+      - 'ResearchHistory/UQCF-GEM/research/physical-bridge/source_selected_receiver_replay/p1_unique_overlap_campaign/**'
+      - '.github/workflows/uqcf-p1-unique-overlap-campaign.yml'
 permissions:
   contents: read
 concurrency:
