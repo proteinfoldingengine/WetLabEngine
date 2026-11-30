@@ -1,0 +1,60 @@
+{
+  "campaign": "p1_unique_overlap_no_root_priority_v1",
+  "status_before_execution": "FROZEN_NOT_RUN",
+  "parent_commit": "700d58cfba9b5b99def0e5ecb0a784cc9e325e4b",
+  "stock_source_commit": "2b9988887921b38d238ca9acf7bc0753c4ff9dc3",
+  "stock_producer_git_blob": "90108c926299ca7cb66dca6acc4530bafcdb4a7e",
+  "stock_verifier_git_blob": "93fb1a7f40e304fc8fd05767a086b912cf4288a6",
+  "tree": "F",
+  "rank_profile": [2, 2, 3],
+  "palette_size": 6,
+  "precursor": [99, 163, 289, 23, 11, 513],
+  "arms": {
+    "A_delete_label_1": [99, 161, 289, 23, 11, 513],
+    "B_delete_label_0": [97, 163, 289, 23, 11, 513]
+  },
+  "source_physical_sites": [1, 2, 3, 4],
+  "receiver_physical_sites": [5, 6, 7, 8],
+  "domain": {
+    "root_child_orders": 6,
+    "label_orders": 720,
+    "receiver_leaf_orders": 6,
+    "presentation_pairs": 25920
+  },
+  "primary_contract": [
+    "both contractions are legal support-leaf P1 deletions from the common precursor",
+    "the receiver restriction is unchanged by either source contraction",
+    "the source and receiver are the unique overlapping nontrivial root pair",
+    "their overlap is the singleton remaining physical label",
+    "the singleton label is held at the first presented receiver leaf at child return",
+    "both arms reach the same indexed canonical endpoint"
+  ],
+  "diagnostic_predictions": {
+    "default_A": {"primitive_edits": 13, "receiver_return": 7, "peaks": [1, 1, 1]},
+    "default_B": {"primitive_edits": 35, "receiver_return": 11, "peaks": [1, 1, 1]},
+    "physical_first_leaf_sites": [6, 7, 8],
+    "presentations_per_physical_first_leaf": 8640
+  },
+  "rejecting_controls": [
+    "missing deletion leaves a two-label overlap",
+    "duplicated arm removes the paired contrast",
+    "wrong expected physical label fails the holding check",
+    "receiver substitution fails same-receiver provenance",
+    "deleting label 3 at source root 1 is not a support-leaf P1 move"
+  ],
+  "known_exploratory_disclosure": {
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7284925260",
+    "reported_presentations": 25920,
+    "reported_default_summaries": [[13, 7, [1, 1, 1]], [35, 11, [1, 1, 1]]],
+    "reported_sites_seen": [6, 7, 8]
+  },
+  "stopping_rule": "Any source-blob mismatch, verifier rejection, domain/count/digest mismatch, failed rejecting control, exception, or timeout is RED and no positive claim is published.",
+  "scope_exclusions": [
+    "no physical event identification",
+    "no derived pre-anchor invocation or dispatch",
+    "no native receiver-leaf address selection",
+    "no physical access or observer query",
+    "no probability law",
+    "no default-branch merge"
+  ]
+}
