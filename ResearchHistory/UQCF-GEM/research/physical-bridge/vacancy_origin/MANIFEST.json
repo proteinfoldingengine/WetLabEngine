@@ -1,0 +1,61 @@
+{
+  "dependencies": [
+    {
+      "bytes": 251,
+      "git_blob": "973244d0eb8a48bcb2464870377139cf4e9870c6",
+      "path": "v16.52-recursive-ternary-composition/coverage.py",
+      "sha256": "af32c777264d094f044727d581fafe90d37b2888f69e68e42ad9499b18244c67"
+    },
+    {
+      "bytes": 8564,
+      "git_blob": "90108c926299ca7cb66dca6acc4530bafcdb4a7e",
+      "path": "v16.52-recursive-ternary-composition/producer.py",
+      "sha256": "be2e9d565127a97a5c40b8dc90b4c7e317001e738e240edfaf994f08b2adbc17"
+    },
+    {
+      "bytes": 7498,
+      "git_blob": "93fb1a7f40e304fc8fd05767a086b912cf4288a6",
+      "path": "v16.52-recursive-ternary-composition/verifier.py",
+      "sha256": "c470ae1fc854465d088157c2ea95e81d9a5ade25fd18122ef224e61cb314b6bc"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 3051,
+      "git_blob": "6432f9f2d0ebfa80a4c9710fad630c2c160a0cf3",
+      "path": "CONTRACT.md",
+      "sha256": "af4f7b24a0a7eb7d7f97c96773cc47dbad8920888c3d3499a759ea866fbcd446"
+    },
+    {
+      "bytes": 9567,
+      "git_blob": "8a747e490da11b295829e5eb19db9edafc785931",
+      "path": "RESULT.md",
+      "sha256": "a13ef84a8a771e0b18082242560ae24724742bb11b9e9db6018d33e827325b81"
+    },
+    {
+      "bytes": 7799,
+      "git_blob": "333a8803e7ed82ddeba945bdbf7f635b48a08402",
+      "path": "independent.py",
+      "sha256": "6d351b59038f6970a2cfc8bbbb19c795fe4fab12abf60879f7eff556db8320b3"
+    },
+    {
+      "bytes": 1183,
+      "git_blob": "1443aa90b92ef5ee420afe1d1e2a4a7cccd5f956",
+      "path": "paths.json",
+      "sha256": "3eaad113cd2534c00c78bc40e18fb98a5ec583fc9fb8194d059501345065f487"
+    },
+    {
+      "bytes": 5784,
+      "git_blob": "84387ce4367533cf11ff12dac31e4749b0d25185",
+      "path": "replay.py",
+      "sha256": "8a06436677eeac7fe5885cf25ac1b3f51c56a4edb390daadeec582e8186a7edd"
+    },
+    {
+      "bytes": 444,
+      "git_blob": "a05b48b1c73522796b417de1574333da32bd975a",
+      "path": "results.json",
+      "sha256": "be797b89b55b13a9a98b8a69e706dfa1a222fd8942063a331038b18d8247045d"
+    }
+  ],
+  "parent": "e00fa4a119eb897cf5f6c6f2c16f87183e1fdf8b"
+}
