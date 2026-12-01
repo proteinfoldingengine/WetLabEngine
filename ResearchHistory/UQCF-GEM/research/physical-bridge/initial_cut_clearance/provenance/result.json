@@ -1,0 +1,29 @@
+{
+  "initial": {
+    "bare_isomorphic_to_initial": false,
+    "owner_of_initial_source_unit": 16,
+    "parent_mass": 1,
+    "source_holds": true,
+    "source_mass": 1,
+    "source_owns_initial_unit": true,
+    "units": 45
+  },
+  "late": {
+    "bare_isomorphic_to_initial": true,
+    "owner_of_initial_source_unit": 3,
+    "parent_mass": 2,
+    "source_holds": true,
+    "source_mass": 0,
+    "source_owns_initial_unit": false,
+    "units": 45
+  },
+  "omission": {
+    "bare_isomorphic_to_initial": false,
+    "owner_of_initial_source_unit": 16,
+    "parent_mass": 1,
+    "source_holds": true,
+    "source_mass": 1,
+    "source_owns_initial_unit": true,
+    "units": 45
+  }
+}
