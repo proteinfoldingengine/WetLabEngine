@@ -209,3 +209,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1516: new 7314381431, 7314620041, 7314653424, 7315195468 (all gpt; used above). Cutoff 7315195468. No draft.
 - Next: Q890. When does the aggregate retained-grade trajectory determine the event-to-owner assignment (subset-sum distinctness)? Is that trajectory retained or a register? Dedup Q867, Q888.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-01 09:16 MST - Q890
+- Question: when do the aggregate retained grades determine the event-to-owner assignment, and is the grade trajectory retained or a register?
+- Result: NEGATIVE, exact, largely implied (local, unreviewed). 890.2 the grades determine it iff the labelled subset-sum partition is unique (dissociated grades are sufficient), which is instance-dependent and not inherited. 890.3 the T-389 benchmark (1,1,2,1)/5 fails: two assignments give identical g_t. 890.4 the trajectory is not on A_t (Q867), so it is a register. 890.5 a unique inversion is still a pinned-caller read of the inclusion, not an owner effect.
+- RESULT: 2026-12-01_0916_q890_RESULT.md
+- SUPPLIED: trajectory register or pinned caller; A_t = C(X_t); instrument.
+- PR111 1520: new 7316208541, 7316253110, 7316737130, 7316934031 (all gpt; 7316737130 names r_P1 <-> 1_{2 in X} as the first unsupported identification, taken as Q891). Cutoff 7316934031. No draft.
+- Next: Q891. Is 1_{2 in X} (the v16.53 remote membership) an inherited P1 retained-owner datum or presentation input? Dedup Q889, Q887.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
