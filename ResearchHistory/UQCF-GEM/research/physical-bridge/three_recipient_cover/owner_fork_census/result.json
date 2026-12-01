@@ -1,0 +1,144 @@
+{
+  "domains": [
+    {
+      "counts": {
+        "bare_fork_classes": 1,
+        "bare_fork_runs": 1,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 9,
+        "visits": 31
+      },
+      "k": 2,
+      "m": 2
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 8,
+        "bare_fork_runs": 5,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 49,
+        "visits": 251
+      },
+      "k": 3,
+      "m": 2
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 18,
+        "bare_fork_runs": 10,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 225,
+        "visits": 1397
+      },
+      "k": 4,
+      "m": 2
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 4,
+        "bare_fork_runs": 4,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 27,
+        "visits": 130
+      },
+      "k": 2,
+      "m": 3
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 15,
+        "bare_fork_runs": 15,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 343,
+        "visits": 2446
+      },
+      "k": 3,
+      "m": 3
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 73,
+        "bare_fork_runs": 55,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 3375,
+        "visits": 30232
+      },
+      "k": 4,
+      "m": 3
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 9,
+        "bare_fork_runs": 9,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 81,
+        "visits": 485
+      },
+      "k": 2,
+      "m": 4
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 99,
+        "bare_fork_runs": 99,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 2401,
+        "visits": 22247
+      },
+      "k": 3,
+      "m": 4
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 445,
+        "bare_fork_runs": 445,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 50625,
+        "visits": 595529
+      },
+      "k": 4,
+      "m": 4
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 18,
+        "bare_fork_runs": 18,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 243,
+        "visits": 1708
+      },
+      "k": 2,
+      "m": 5
+    },
+    {
+      "counts": {
+        "bare_fork_classes": 500,
+        "bare_fork_runs": 500,
+        "owner_fork_classes": 0,
+        "owner_fork_runs": 0,
+        "runs": 16807,
+        "visits": 188942
+      },
+      "k": 3,
+      "m": 5
+    }
+  ],
+  "first": null,
+  "longest": null,
+  "totals": {
+    "bare_fork_classes": 1190,
+    "bare_fork_runs": 1161,
+    "runs": 74185,
+    "visits": 843398
+  }
+}
