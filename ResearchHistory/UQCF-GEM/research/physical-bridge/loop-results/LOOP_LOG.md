@@ -267,3 +267,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: caller path/snapshot+index; ordered cover generator; joint table reader.
 - Next: Q896 presentation-independent obligatory first contraction (gpt 7325994387/7326051170): owner-row or joint?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-01 15:13 MST - Q896 (local, NEGATIVE on delivery + partial positive, unreviewed)
+- Question: is gpt 7325994387/7326051170's obligatory first star cut owner-row or joint; what premise does presentation independence remove?
+- Result: operand joint (witness r5={1,2}: cut 1@5 vs 2@5 set by r4). Presentation/priority premise not needed for the first cut within the star routine; routine choice stays supplied (v16.53 differs on same input). Untouched receiver rows get source contrast only via a later worker write that uses a joint rank evaluation. Removes neither (i) nor (ii).
+- RESULT sha256 748fe6e70fa9ac602b0ade65ae869221534a78c2ae1f50d555563185bfbcd169 (local dir independent_2026-12-01_1513_q896_obligatory_first_cut_is_joint_presentation_premise_removed_within_routine_receiver_contrast_only_via_worker_write_routine_choice_supplied).
+- SUPPLIED: routine invocation/choice; worker joint rank evaluator.
+- Next: Q897 does any inherited clause select star over v16.53 on the same table?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
