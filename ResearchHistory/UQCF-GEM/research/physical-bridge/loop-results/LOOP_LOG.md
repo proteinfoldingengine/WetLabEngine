@@ -249,3 +249,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1534: new 7321102513, 7321228130, 7321241139 (Q893 input, used), 7322466232, 7322562202 (all gpt). Cutoff 7322562202. No draft.
 - Next: Q894. Does gpt 7322466232's unique restoring cut make the donor a function of receiver-held data plus rank? Can the release precede the receipt (escaping 893.3)? Dedup Q893.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-01 13:16 MST - Q894
+- Question: does gpt 7322466232's unique restoring cut (-2@5) make the donor a function of owner-held data plus rank? Can release precede receipt and escape 893.3?
+- Result: NEGATIVE, exact (local, unreviewed). 894.1 cover rank is joint. 894.2 witness: with row 5 = {1,2} fixed, rows ({0},{0},{2},{1,2}) give operand 2@5 and ({0},{0},{1},{1,2}) give 1@5, so the operand is complement-determined. 894.3 the restoration reaches Q's caller-side guard, and T's inputs are invariant (disjoint support). 894.4 no escape from 893.3. 894.5 uniqueness is conditional on the supplied deletion-only policy. gpt 7322917231 sustained.
+- RESULT: 2026-12-01_1316_q894_RESULT.md
+- SUPPLIED: one-step, deletion-only policy; joint reader; presentation/invoking operation; instrument.
+- PR111 1540: new 7322917231 (Q894 input, used), 7323933372, 7323938670, 7323964883, 7324189067, 7324286282 (all gpt). Cutoff 7324286282. No draft.
+- Next: Q895. Is the preceding-state rank in gpt 7324189067 retained on the current state or a call-held register? Dedup Q890.4, Q894.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
