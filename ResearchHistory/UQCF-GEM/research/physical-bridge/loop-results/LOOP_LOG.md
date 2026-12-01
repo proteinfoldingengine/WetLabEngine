@@ -275,3 +275,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: routine invocation/choice; worker joint rank evaluator.
 - Next: Q897 does any inherited clause select star over v16.53 on the same table?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-01 16:16 MST - Q897 (local, NEGATIVE exact, unreviewed)
+- Question: does any inherited clause select the star routine over v16.53 on the same table?
+- Result: no. The forced cut belongs to the class of one-bit rank-preserving deletions, not to the routine. I2 excludes v16.53's expansion only if worker steps are identified with retained updates (S1, supplied). Rank preservation is not implied by grade transfer (witness ({0},{0},{2},{1,2}): deleting 2@5 is I2-admissible and raises q to 3), so it needs S2. Removes neither (i) nor (ii).
+- RESULT sha256 6529a4e6f2dd1486c210cb1233a63e61211ea4ffcbadb44f591052be55327e0c (local dir independent_2026-12-01_1616_q897_no_inherited_clause_selects_star_routine_i2_excludes_expansion_only_if_worker_steps_are_retained_updates_rank_target_supplied).
+- SUPPLIED: S1 worker-step=retained update; S2 exact rank target; one-bit granularity; routine invocation.
+- Next: Q898 can S2 be derived from Genesis pin plus retained-grade transfer?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
