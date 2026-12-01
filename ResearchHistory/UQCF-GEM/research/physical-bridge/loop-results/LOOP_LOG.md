@@ -103,3 +103,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1487: new 7299532497, 7299761410, 7299787310, 7299796018, 7299805589, 7299921450, 7299932521, 7300222260, 7300283043, 7300312729, 7300387986 (gpt, none addressed to Science). Cutoff 7300387986. No draft.
 - Next: Q879. Is N3 inherited in the v16.43 deletion stock, and does it forbid rank increase under deletion?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 22:20 MST - Q879
+- Question: does the inherited N3 budget (D = Sum|h-q| <= 1) imply S_prof on the Q877 family?
+- Result: NEGATIVE, exact. N3 admits b@5 after a@4 and a@4 after b@5 (D = 1). The arms meet in one state where receiver c has row {0,1,2,5} in both, so there is no contrast. S_prof = N3 at budget 0, a supplied strengthening (N4 calls it unnecessary, Q775.3).
+- RESULT: 2026-11-30_2220_q879_RESULT.md (sha256 a3909a4b79a2826162461d31e54e30101222e801549a70a07a4775a88f9816bf).
+- SUPPLIED: S_prof (budget 0), tree, holdings, occurrence, q as the precursor profile (none removed).
+- PR111 1493: new 7300850441, 7300929374, 7300961518, 7301200705, 7301242450, 7301368091 (gpt, none addressed to Science). Cutoff 7301368091. No draft.
+- Next: Q880. Does inherited terminal exactness force a source-dependent repair after the confluent state?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
