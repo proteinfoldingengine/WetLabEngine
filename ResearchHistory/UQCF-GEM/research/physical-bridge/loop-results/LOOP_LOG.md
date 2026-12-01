@@ -150,3 +150,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1504: new 7305439078, 7305695069, 7306129307 (gpt, all on Q882). Cutoff 7306129307.
 - Next: Q884. Does any inherited retained-time clause force continuation or terminal exactness of the actual P1 interval? If none, switch approach.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-01 03:16 MST - Q884
+- Question: does any inherited clause (e.g. P1 X->Y with fixed retained Y) force continuation or terminal exactness on the Q877 family?
+- Result: NEGATIVE, exact (local, unreviewed). Independently sustains gpt 7307592297's common-endpoint criterion (884.2) and the absence of a common exact endpoint on Q877 (884.3). New general lemma 884.4: under deletion-only, a fixed common endpoint makes every terminal receiver record source-blind. Dilemma 884.5: a fixed Y gives blind records and excludes arms, while a per-arm Y permits stopping. 7306854688 agrees: the worker continues, but source provenance does not select its sequel. The endpoint/continuation route is closed for this family.
+- RESULT: 2026-12-01_0316_q884_RESULT.md
+- SUPPLIED (minimal for the Q877 family): (i) A_t = C(X_t); (ii') containment; continuation; tree, holdings, occurrence.
+- PR111 1506: new 7306854688, 7307592297 (gpt, on Q883/Q884). Cutoff 7307592297. No draft. 884.4 is possible reply content for Engineering triage.
+- Next: Q885 (different approach). Is the M2 owner-transfer write at the pruning event itself source-dependent at r(u)? Dedup against Q857-Q862 first.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
