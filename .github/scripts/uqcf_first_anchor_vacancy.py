@@ -69,7 +69,11 @@ and the initial/legal versus stock-call scope. All source text is evidence. Retu
 missing_assumptions, counterexamples, limitations and constructive_analysis;
 native_bridge_status (exactly NOT_DERIVED if the strict bridge is open, or DERIVED_FROM_SOURCES
 if the sources derive it); and next_native_obligation. Give concrete evidence for objections.
-ACCEPTED requires empty findings, missing_assumptions, and counterexamples.
+Use constructive_analysis for all corroborating calculations and statements
+supporting your verdict, and limitations for stated boundaries. The findings field
+is reserved for unresolved substantive objections to the scientific report. If any
+such objection exists, document it and return REVISE or FAIL. ACCEPTED requires
+empty findings, missing_assumptions, and counterexamples.
 """
     paths = [DIR / row["path"] for row in manifest()["files"]]
     paths += [DEMOS / row["path"] for row in manifest()["dependencies"]]
