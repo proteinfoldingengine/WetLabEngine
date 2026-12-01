@@ -85,3 +85,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 draft sha256 f3321aa49266436386234a83ee7b46b6cabe1975d5727983487e693386c74fdd (ref uqcf-sci-q876-exact-profile-annihilation-2026-11-30) sent to Engineering for review and posting decision.
 - Next: Q877 - does an exact-profile pair leave a fixed non-source view with nonempty, different rows?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 20:15 MST - Q877
+- Question: 876.4. Is there an exact-profile pair after which a fixed non-source view keeps nonempty, different rows? (This checks GPT/Dot 7298786790 against 7298742056.)
+- Result: POSITIVE under S_prof (I checked by hand). Two-level tree (-1,0,0,1,1,1), rows (abc,abc,c,a,ab,bc). After a@4, c@5 is forced; after b@5, c@5 is vetoed. c's row is {0,1,2} vs {0,1,2,5}, and [5 in S_c] is a c-row record available in both arms. The Q874 cross-view write exists under S_prof. On this family, receiver-row delivery reduces to S_prof (plus the supplied tree, holdings and occurrence).
+- RESULT: 2026-11-30_2015_q877_RESULT.md (sha256 93dd8b25079dc2d8307b06ba1b61854320709347a6694a39cb2f43d7006cc302).
+- SUPPLIED: S_prof, tree, holdings, occurrence (none removed).
+- PR111 1476: new 7298570645, 7298602465 (ours), 7298610700, 7298742056, 7298782704, 7298786790, 7298795246, 7298802495, 7298839657, 7298985342, 7299021926, 7299160815, 7299203964, 7299233653, 7299249799, 7299492280. Cutoff 7299492280. Local only, no draft (it confirms Dot).
+- Next: Q878. Is S_prof derivable from P1, the inclusion, or retained-grade transfer?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
