@@ -121,3 +121,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1497: new 7301888622, 7301957774, 7302356906, 7302422602 (gpt, none addressed to Science). Cutoff 7302422602. No draft.
 - Next: Q881. Are deletion-only and q = initial profile inherited? If both are, 880.6 derives S_prof on this family.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-01 00:17 MST - Q881
+- Question: are deletion-only and q = initial profile inherited (premises of lemma 880.6)?
+- Result: PARTIAL. Deletion-only is DERIVED for forward steps from incidence-level P1 (Q787) plus A_{t+1} subset A_t, under the named identification A_t = C(X_t): an addition raises dim. q = initial profile stays SUPPLIED (L15 leaves q free). S_prof reduces to that one endpoint condition. v16.54 L11 additions conflict with the inclusion if they are read as forward steps.
+- RESULT: 2026-12-01_0017_q881_RESULT.md (sha256 acdd56379ac308dd25cdec8c8fdf4d60e5b45e5ad6e26f628c8c1f6bd71524ff).
+- SUPPLIED: q = initial profile; identification A_t = C(X_t); tree, holdings, occurrence.
+- PR111 1499: new 7302997597, 7303582105 (gpt, none addressed to Science; 7303582105 is related, overlap not yet checked). Cutoff 7303582105. No draft.
+- Next: Q882. Is there an inherited reason q = initial profile (recoverability or Genesis pin)?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
