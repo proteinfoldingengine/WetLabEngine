@@ -112,3 +112,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1493: new 7300850441, 7300929374, 7300961518, 7301200705, 7301242450, 7301368091 (gpt, none addressed to Science). Cutoff 7301368091. No draft.
 - Next: Q880. Does inherited terminal exactness force a source-dependent repair after the confluent state?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 23:18 MST - Q880
+- Question: does inherited terminal exactness force a source-dependent repair after Q879's confluent D=1 state?
+- Result: NEGATIVE, exact, for v16.54. Exact endpoints are inherited (NATIVE_ADMISSIBILITY L15) and force a repair, but L11 additions give the same six-move exact repair menu in both arms, so the repair is source-blind. Delivery needs a supplied path selection. Conditional lemma 880.6 (local, unreviewed): in a deletion-only stock with exact endpoints at the initial profile, rank monotonicity implies S_prof.
+- RESULT: 2026-11-30_2318_q880_RESULT.md (sha256 4f5b926c0e94f24581c8ea2bf3dd9ea10a999f08f07b6d6066bd4675984c3799).
+- SUPPLIED: path selection, tree, holdings, occurrence, q (none removed).
+- PR111 1497: new 7301888622, 7301957774, 7302356906, 7302422602 (gpt, none addressed to Science). Cutoff 7302422602. No draft.
+- Next: Q881. Are deletion-only and q = initial profile inherited? If both are, 880.6 derives S_prof on this family.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
