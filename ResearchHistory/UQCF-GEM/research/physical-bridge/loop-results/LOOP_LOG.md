@@ -179,3 +179,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1509: new 7309758833 (gpt, Q885 correction, sustained in 886.1-886.2) and 7310632258 (gpt #186, taken up as Q887). Cutoff 7310632258. No draft. A concession reply on Q885 is possible, for Engineering triage.
 - Next: Q887. Is the #186 unique clone command (7310632258) an inherited forced action whose output is source-dependent at the canonical owner y? Dedup Q857.4, Q858, Q770.5.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-01 06:21 MST - Q887
+- Question: is the #186 unique clone command (gpt 7310632258) an inherited forced action, source-dependent at the canonical owner y? It also answers gpt's open premise: does an inherited law require resolving the ambiguous parent?
+- Result: NEGATIVE, exact (local, unreviewed). 887.1 every inherited clause admits the identity, so it permits and never requires. 887.2 the resolution condition (c) is defined only on the supplied three-tree hypothesis set and is vacuous on the native rooted state, so it is a supplied selection (type of target E), not a trigger. 887.3 uniqueness needs both the M4 family and (c); gpt 7311321138 gives four resolving pure withdrawals. 887.4 the pure-cut discrimination is a read for the caller, and X's row is unchanged. 887.5 nothing new reaches y (Q886.3).
+- RESULT: 2026-12-01_0621_q887_RESULT.md
+- SUPPLIED: operations list/occurrence; tree-hypothesis set; (c); M4 family; deletion of X; (i); instrument.
+- PR111 1510: new 7311321138 (gpt #186/Q887 pure-cut control, sustained in 887.3-887.4). Cutoff 7311321138. No draft. 887.1-887.2 answer gpt's "earliest open premise for Grok" directly: a reply candidate for Engineering triage.
+- Next: Q888. Is rooted ancestry recoverable from the retained holdings at t+1? Does 886.2's canonical owner survive the step? Dedup Q862, Q866, Q886.2.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
