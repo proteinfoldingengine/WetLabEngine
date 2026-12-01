@@ -1,0 +1,165 @@
+{
+  "counts": {
+    "calls_first_reaching_from_nonlocked_input": 864,
+    "calls_reaching_lock": 1440,
+    "first_drop_at_exact_complete_lock": 0,
+    "first_drop_at_exact_local_lock": 144,
+    "lock_visits": 1728,
+    "never_reaches_lock": 864,
+    "returns_after_an_edit": 1152,
+    "spare drop;whole=False;proper=False;stable=True": 36,
+    "spare drop;whole=False;proper=True;stable=True": 108,
+    "verified_calls": 2304
+  },
+  "digests": {
+    "cover": "f670588f01946b0d7ed8b00ada88a3f490c929128187b8ecd6f6ae712d3f8d81",
+    "coverage": "fc3b98a3ca9d2932bc08597bc200ad2aa2f0aea15da2a4f247683342f4827068",
+    "feasibility": "18c4757d7c01e610966f6f38babf1c555efd3d8b0579e655092d1eb9ad5fe015",
+    "producer": "c134d1de7b9e16495a07ab2dc1e7a1ed3b4e7bc4661776ca20961e606732d4a8",
+    "verifier": "846cf7d286d48634ed869aef9ca94631b5c1ae54d62a6e5412e07add2be4e54a"
+  },
+  "final_tip_roles_for_lock_hits": {
+    "0": 252,
+    "1": 468,
+    "2": 360,
+    "3": 360
+  },
+  "first_drop_details": {
+    "spare drop | dropped 0 | root size 2 | prior 1 | new 1": 144,
+    "spare drop | dropped 0 | root size 4 | prior 1 | new 1": 48,
+    "spare drop | dropped 1 | root size 2 | prior 0 | new 0": 36,
+    "spare drop | dropped 1 | root size 4 | prior 0 | new 0": 12,
+    "spare drop | dropped 2 | root size 4 | prior 0 | new 0": 54,
+    "spare drop | dropped 2 | root size 4 | prior 1 | new 1": 216,
+    "spare drop | dropped 3 | root size 4 | prior 0 | new 0": 54,
+    "spare drop | dropped 3 | root size 4 | prior 1 | new 1": 216,
+    "used drop | dropped 0 | root size 3 | prior 0 | new 2": 18,
+    "used drop | dropped 0 | root size 3 | prior 0 | new 3": 18,
+    "used drop | dropped 0 | root size 4 | prior 0 | new 1": 24,
+    "used drop | dropped 0 | root size 4 | prior 0 | new 2": 36,
+    "used drop | dropped 0 | root size 4 | prior 0 | new 3": 36,
+    "used drop | dropped 1 | root size 3 | prior 1 | new 2": 72,
+    "used drop | dropped 1 | root size 3 | prior 1 | new 3": 72,
+    "used drop | dropped 1 | root size 4 | prior 1 | new 0": 96,
+    "used drop | dropped 1 | root size 4 | prior 1 | new 2": 144,
+    "used drop | dropped 1 | root size 4 | prior 1 | new 3": 144
+  },
+  "first_drops": {
+    "spare drop": 780,
+    "used drop": 660
+  },
+  "same_order_receiver_and_tree_shape": {
+    "example": null,
+    "groups_with_both": 0
+  },
+  "same_table_and_tree": {
+    "example": null,
+    "groups_with_both": 0
+  },
+  "witnesses": {
+    "spare drop;whole=False;proper=False;stable=True": {
+      "after": [
+        161,
+        191,
+        225,
+        225
+      ],
+      "before": [
+        163,
+        191,
+        225,
+        225
+      ],
+      "dropped": 0,
+      "extra_b_tip": null,
+      "final": [
+        65,
+        63,
+        129,
+        1
+      ],
+      "final_tip_role": 1,
+      "first_lock": 0,
+      "layout": "RSDE",
+      "lock_table": [
+        35,
+        31,
+        65,
+        129
+      ],
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "stable_after_step": true,
+      "start_table": [
+        35,
+        31,
+        65,
+        129
+      ],
+      "step_end": 16,
+      "step_start": 15,
+      "tip_edits": [],
+      "tip_sites": [
+        2,
+        3,
+        4
+      ]
+    },
+    "spare drop;whole=False;proper=True;stable=True": {
+      "after": [
+        161,
+        191,
+        225,
+        225
+      ],
+      "before": [
+        163,
+        191,
+        225,
+        225
+      ],
+      "dropped": 0,
+      "extra_b_tip": 2,
+      "final": [
+        65,
+        63,
+        129,
+        1
+      ],
+      "final_tip_role": 1,
+      "first_lock": 5,
+      "layout": "RSDE",
+      "lock_table": [
+        35,
+        31,
+        65,
+        129
+      ],
+      "order": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "stable_after_step": true,
+      "start_table": [
+        39,
+        31,
+        65,
+        129
+      ],
+      "step_end": 15,
+      "step_start": 14,
+      "tip_edits": [],
+      "tip_sites": [
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}
