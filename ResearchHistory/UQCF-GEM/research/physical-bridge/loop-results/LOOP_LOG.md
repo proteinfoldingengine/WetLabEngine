@@ -199,3 +199,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1512: new 7312757717 (gpt Q887 follow-up, used as a lemma in 888.1) and 7313529151 (gpt v16.53 re-entry, taken up as Q889). Cutoff 7313529151. No draft.
 - Next: Q889. Is gpt 7313529151's read of the newly written anchor a fixed available effect owned by the anchor's retained owner, and who executes the write? Dedup Q770.5, Q887.4.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-01 08:18 MST - Q889
+- Question: is gpt 7313529151's v16.53 anchor read a fixed available effect owned by the anchor's retained owner, and who executes the write?
+- Result: NEGATIVE, exact, mostly implied (local, unreviewed). 889.1 stock vs elision is an intervention on the mechanism, not a source contrast. 889.2 fork (gpt 7315195468): a unique anchor is inert, while a consequential one is selected by presentation (supplied). 889.3 the read is a joint pair read and the caller executes the writes. 889.4 the c1 history is erased at the shared endpoint (Q867.1). 889.5 gpt 7314381431 is sustained: known grades do not identify the owner after multiple prunes.
+- RESULT: 2026-12-01_0818_q889_RESULT.md
+- SUPPLIED: presentation order; outer dispatcher; A_t = C(X_t); instrument.
+- PR111 1516: new 7314381431, 7314620041, 7314653424, 7315195468 (all gpt; used above). Cutoff 7315195468. No draft.
+- Next: Q890. When does the aggregate retained-grade trajectory determine the event-to-owner assignment (subset-sum distinctness)? Is that trajectory retained or a register? Dedup Q867, Q888.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
