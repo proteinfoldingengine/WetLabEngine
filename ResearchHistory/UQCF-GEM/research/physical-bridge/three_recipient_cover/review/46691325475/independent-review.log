@@ -1,0 +1,314 @@
+﻿2026-12-01T16:28:00.6911274Z Current runner version: '2.338.2'
+2026-12-01T16:28:00.6934088Z ##[group]Runner Image Provisioner
+2026-12-01T16:28:00.6934866Z Hosted Compute Agent
+2026-12-01T16:28:00.6935458Z Version: 20261111.635
+2026-12-01T16:28:00.6936041Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T16:28:00.6936680Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T16:28:00.6937284Z Worker ID: {29fc448f-eb64-4b73-b958-bfa520976727}
+2026-12-01T16:28:00.6937888Z Region: westus3
+2026-12-01T16:28:00.6938502Z Cloud: Azure
+2026-12-01T16:28:00.6938962Z ##[endgroup]
+2026-12-01T16:28:00.6940112Z ##[group]Operating System
+2026-12-01T16:28:00.6940657Z Ubuntu
+2026-12-01T16:28:00.6941110Z 24.04.5
+2026-12-01T16:28:00.6941953Z LTS
+2026-12-01T16:28:00.6942444Z ##[endgroup]
+2026-12-01T16:28:00.6942936Z ##[group]Runner Image
+2026-12-01T16:28:00.6943642Z Image: ubuntu-24.04
+2026-12-01T16:28:00.6944133Z Version: 20261122.23.1
+2026-12-01T16:28:00.6945311Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-01T16:28:00.6946601Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-12-01T16:28:00.6947409Z ##[endgroup]
+2026-12-01T16:28:00.6948384Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T16:28:00.6950075Z Contents: read
+2026-12-01T16:28:00.6950565Z Metadata: read
+2026-12-01T16:28:00.6951141Z ##[endgroup]
+2026-12-01T16:28:00.6953461Z Secret source: Actions
+2026-12-01T16:28:00.6954381Z Cache mode: write
+2026-12-01T16:28:00.6955124Z Prepare workflow directory
+2026-12-01T16:28:00.7387508Z Prepare all required actions
+2026-12-01T16:28:00.7446260Z Getting action download info
+2026-12-01T16:28:01.1785103Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-01T16:28:01.2975409Z Download action repository 'actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+2026-12-01T16:28:01.9316148Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-01T16:28:02.1810391Z Complete job name: independent-review
+2026-12-01T16:28:02.2602281Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-01T16:28:02.2603986Z with:
+2026-12-01T16:28:02.2604753Z   ref: 7702a66b241bd901296a753f48a7ed764ebaa539
+2026-12-01T16:28:02.2605763Z   fetch-depth: 8
+2026-12-01T16:28:02.2606544Z   persist-credentials: false
+2026-12-01T16:28:02.2607440Z   sparse-checkout-cone-mode: false
+2026-12-01T16:28:02.2609694Z   sparse-checkout: /.github/scripts/
+/ResearchHistory/UQCF-GEM/research/physical-bridge/three_recipient_cover/
+/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/
+
+2026-12-01T16:28:02.2612039Z   repository: proteinfoldingengine/WetLabEngine
+2026-12-01T16:28:02.2618909Z   token: ***
+2026-12-01T16:28:02.2619650Z   ssh-strict: true
+2026-12-01T16:28:02.2620405Z   ssh-user: git
+2026-12-01T16:28:02.2621136Z   clean: true
+2026-12-01T16:28:02.2621890Z   fetch-tags: false
+2026-12-01T16:28:02.2622648Z   show-progress: true
+2026-12-01T16:28:02.2623646Z   lfs: false
+2026-12-01T16:28:02.2624408Z   submodules: false
+2026-12-01T16:28:02.2625173Z   set-safe-directory: true
+2026-12-01T16:28:02.2626046Z   allow-unsafe-pr-checkout: false
+2026-12-01T16:28:02.2627185Z env:
+2026-12-01T16:28:02.2628050Z   UQCF_WORKFLOW_SHA: 7702a66b241bd901296a753f48a7ed764ebaa539
+2026-12-01T16:28:02.2629127Z ##[endgroup]
+2026-12-01T16:28:02.7092278Z Syncing repository: proteinfoldingengine/WetLabEngine
+2026-12-01T16:28:02.7095310Z ##[group]Getting Git version info
+2026-12-01T16:28:02.7096665Z Working directory is '/home/runner/work/WetLabEngine/WetLabEngine'
+2026-12-01T16:28:02.7098790Z [command]/usr/bin/git version
+2026-12-01T16:28:02.7167923Z git version 2.56.1
+2026-12-01T16:28:02.7187033Z ##[endgroup]
+2026-12-01T16:28:02.7199974Z Temporarily overriding HOME='/home/runner/work/_temp/e6e65bab-bfa5-4831-8f7b-fc15f0148860' before making global git config changes
+2026-12-01T16:28:02.7203985Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T16:28:02.7207013Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/WetLabEngine/WetLabEngine
+2026-12-01T16:28:02.7256142Z Deleting the contents of '/home/runner/work/WetLabEngine/WetLabEngine'
+2026-12-01T16:28:02.7261997Z ##[group]Initializing the repository
+2026-12-01T16:28:02.7266453Z [command]/usr/bin/git init /home/runner/work/WetLabEngine/WetLabEngine
+2026-12-01T16:28:02.7377172Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T16:28:02.7379902Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T16:28:02.7387072Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T16:28:02.7389242Z hint: call:
+2026-12-01T16:28:02.7390545Z hint:
+2026-12-01T16:28:02.7392024Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T16:28:02.7393592Z hint:
+2026-12-01T16:28:02.7394664Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T16:28:02.7396224Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T16:28:02.7397450Z hint:
+2026-12-01T16:28:02.7398177Z hint: 	git branch -m <name>
+2026-12-01T16:28:02.7398968Z hint:
+2026-12-01T16:28:02.7400012Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T16:28:02.7401700Z Initialized empty Git repository in /home/runner/work/WetLabEngine/WetLabEngine/.git/
+2026-12-01T16:28:02.7405856Z [command]/usr/bin/git remote add origin https://github.com/proteinfoldingengine/WetLabEngine
+2026-12-01T16:28:02.7467111Z ##[endgroup]
+2026-12-01T16:28:02.7468475Z ##[group]Disabling automatic garbage collection
+2026-12-01T16:28:02.7470682Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T16:28:02.7514974Z ##[endgroup]
+2026-12-01T16:28:02.7516680Z ##[group]Setting up auth
+2026-12-01T16:28:02.7518454Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T16:28:02.7561834Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T16:28:02.7904206Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T16:28:02.7942819Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T16:28:02.8166742Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T16:28:02.8212376Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T16:28:02.8449341Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T16:28:02.8499675Z ##[endgroup]
+2026-12-01T16:28:02.8501174Z ##[group]Fetching the repository
+2026-12-01T16:28:02.8511594Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=8 origin 7702a66b241bd901296a753f48a7ed764ebaa539
+2026-12-01T16:28:03.5165836Z From https://github.com/proteinfoldingengine/WetLabEngine
+2026-12-01T16:28:03.5168311Z  * branch            7702a66b241bd901296a753f48a7ed764ebaa539 -> FETCH_HEAD
+2026-12-01T16:28:03.5171768Z ##[endgroup]
+2026-12-01T16:28:03.5173481Z ##[group]Determining the checkout info
+2026-12-01T16:28:03.5175398Z ##[endgroup]
+2026-12-01T16:28:03.5176660Z ##[group]Setting up sparse checkout
+2026-12-01T16:28:03.5177983Z [command]/usr/bin/git config core.sparseCheckout true
+2026-12-01T16:28:03.5222467Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-12-01T16:28:03.5254604Z .git/info/sparse-checkout
+2026-12-01T16:28:03.5261864Z ##[endgroup]
+2026-12-01T16:28:03.5264209Z ##[group]Checking out the ref
+2026-12-01T16:28:03.5265881Z [command]/usr/bin/git checkout --progress --force 7702a66b241bd901296a753f48a7ed764ebaa539
+2026-12-01T16:28:12.0758589Z Updating files:   0% (1/744)
+2026-12-01T16:28:12.0783998Z Updating files:   1% (8/744)
+2026-12-01T16:28:12.0784816Z Updating files:   2% (15/744)
+2026-12-01T16:28:12.0785574Z Updating files:   3% (23/744)
+2026-12-01T16:28:12.0786050Z Updating files:   4% (30/744)
+2026-12-01T16:28:12.0786424Z Updating files:   5% (38/744)
+2026-12-01T16:28:12.0794680Z Updating files:   6% (45/744)
+2026-12-01T16:28:12.0795198Z Updating files:   7% (53/744)
+2026-12-01T16:28:12.0800268Z Updating files:   8% (60/744)
+2026-12-01T16:28:12.0804927Z Updating files:   9% (67/744)
+2026-12-01T16:28:12.0809155Z Updating files:  10% (75/744)
+2026-12-01T16:28:12.0813359Z Updating files:  11% (82/744)
+2026-12-01T16:28:12.0818051Z Updating files:  12% (90/744)
+2026-12-01T16:28:12.0822203Z Updating files:  13% (97/744)
+2026-12-01T16:28:12.0826380Z Updating files:  14% (105/744)
+2026-12-01T16:28:12.0830969Z Updating files:  15% (112/744)
+2026-12-01T16:28:12.0835723Z Updating files:  16% (120/744)
+2026-12-01T16:28:12.0839067Z Updating files:  17% (127/744)
+2026-12-01T16:28:12.0844125Z Updating files:  18% (134/744)
+2026-12-01T16:28:12.0849087Z Updating files:  19% (142/744)
+2026-12-01T16:28:12.0852894Z Updating files:  20% (149/744)
+2026-12-01T16:28:12.0856487Z Updating files:  21% (157/744)
+2026-12-01T16:28:12.0861497Z Updating files:  22% (164/744)
+2026-12-01T16:28:12.0864926Z Updating files:  23% (172/744)
+2026-12-01T16:28:12.0868165Z Updating files:  24% (179/744)
+2026-12-01T16:28:12.0871920Z Updating files:  25% (186/744)
+2026-12-01T16:28:12.0876140Z Updating files:  26% (194/744)
+2026-12-01T16:28:12.0879606Z Updating files:  27% (201/744)
+2026-12-01T16:28:12.0885089Z Updating files:  28% (209/744)
+2026-12-01T16:28:12.0892075Z Updating files:  29% (216/744)
+2026-12-01T16:28:12.0899737Z Updating files:  30% (224/744)
+2026-12-01T16:28:12.0904323Z Updating files:  31% (231/744)
+2026-12-01T16:28:12.0909246Z Updating files:  32% (239/744)
+2026-12-01T16:28:12.0913752Z Updating files:  33% (246/744)
+2026-12-01T16:28:12.0920087Z Updating files:  34% (253/744)
+2026-12-01T16:28:12.0923978Z Updating files:  35% (261/744)
+2026-12-01T16:28:12.0929569Z Updating files:  36% (268/744)
+2026-12-01T16:28:12.0935472Z Updating files:  37% (276/744)
+2026-12-01T16:28:12.0941704Z Updating files:  38% (283/744)
+2026-12-01T16:28:12.0946618Z Updating files:  39% (291/744)
+2026-12-01T16:28:12.0949334Z Updating files:  40% (298/744)
+2026-12-01T16:28:12.0952802Z Updating files:  41% (306/744)
+2026-12-01T16:28:12.0956343Z Updating files:  42% (313/744)
+2026-12-01T16:28:12.0959575Z Updating files:  43% (320/744)
+2026-12-01T16:28:12.0962595Z Updating files:  44% (328/744)
+2026-12-01T16:28:12.0966411Z Updating files:  45% (335/744)
+2026-12-01T16:28:12.0970036Z Updating files:  46% (343/744)
+2026-12-01T16:28:12.0975826Z Updating files:  47% (350/744)
+2026-12-01T16:28:12.0995392Z Updating files:  48% (358/744)
+2026-12-01T16:28:12.1001526Z Updating files:  49% (365/744)
+2026-12-01T16:28:12.1029834Z Updating files:  50% (372/744)
+2026-12-01T16:28:12.1033498Z Updating files:  51% (380/744)
+2026-12-01T16:28:12.1050266Z Updating files:  52% (387/744)
+2026-12-01T16:28:12.1052800Z Updating files:  53% (395/744)
+2026-12-01T16:28:12.1061143Z Updating files:  54% (402/744)
+2026-12-01T16:28:12.1067286Z Updating files:  55% (410/744)
+2026-12-01T16:28:12.1961424Z Updating files:  56% (417/744)
+2026-12-01T16:28:12.1962094Z Updating files:  57% (425/744)
+2026-12-01T16:28:12.1964686Z Updating files:  58% (432/744)
+2026-12-01T16:28:12.1969289Z Updating files:  59% (439/744)
+2026-12-01T16:28:12.1973628Z Updating files:  60% (447/744)
+2026-12-01T16:28:12.1979497Z Updating files:  61% (454/744)
+2026-12-01T16:28:12.1982372Z Updating files:  62% (462/744)
+2026-12-01T16:28:12.1985303Z Updating files:  63% (469/744)
+2026-12-01T16:28:12.1987341Z Updating files:  64% (477/744)
+2026-12-01T16:28:12.1989770Z Updating files:  65% (484/744)
+2026-12-01T16:28:12.1992096Z Updating files:  66% (492/744)
+2026-12-01T16:28:12.1994598Z Updating files:  67% (499/744)
+2026-12-01T16:28:12.2085271Z Updating files:  68% (506/744)
+2026-12-01T16:28:12.2467313Z Updating files:  69% (514/744)
+2026-12-01T16:28:12.2757234Z Updating files:  70% (521/744)
+2026-12-01T16:28:12.3629715Z Updating files:  71% (529/744)
+2026-12-01T16:28:12.4532171Z Updating files:  72% (536/744)
+2026-12-01T16:28:12.4602259Z Updating files:  73% (544/744)
+2026-12-01T16:28:12.5608991Z Updating files:  74% (551/744)
+2026-12-01T16:28:12.6126698Z Updating files:  75% (558/744)
+2026-12-01T16:28:12.7540628Z Updating files:  75% (560/744)
+2026-12-01T16:28:12.8532131Z Updating files:  76% (566/744)
+2026-12-01T16:28:12.8542241Z Updating files:  77% (573/744)
+2026-12-01T16:28:12.8544964Z Updating files:  78% (581/744)
+2026-12-01T16:28:12.8547926Z Updating files:  79% (588/744)
+2026-12-01T16:28:12.8552826Z Updating files:  80% (596/744)
+2026-12-01T16:28:12.8560118Z Updating files:  81% (603/744)
+2026-12-01T16:28:12.8562817Z Updating files:  82% (611/744)
+2026-12-01T16:28:12.8566445Z Updating files:  83% (618/744)
+2026-12-01T16:28:12.8568284Z Updating files:  84% (625/744)
+2026-12-01T16:28:12.8570276Z Updating files:  85% (633/744)
+2026-12-01T16:28:12.8572734Z Updating files:  86% (640/744)
+2026-12-01T16:28:12.8575173Z Updating files:  87% (648/744)
+2026-12-01T16:28:12.8645999Z Updating files:  88% (655/744)
+2026-12-01T16:28:12.8980839Z Updating files:  89% (663/744)
+2026-12-01T16:28:12.9252659Z Updating files:  90% (670/744)
+2026-12-01T16:28:13.0029494Z Updating files:  91% (678/744)
+2026-12-01T16:28:13.0336119Z Updating files:  92% (685/744)
+2026-12-01T16:28:13.0940205Z Updating files:  93% (692/744)
+2026-12-01T16:28:13.0942672Z Updating files:  94% (700/744)
+2026-12-01T16:28:13.0946134Z Updating files:  95% (707/744)
+2026-12-01T16:28:13.0951084Z Updating files:  96% (715/744)
+2026-12-01T16:28:13.0956291Z Updating files:  97% (722/744)
+2026-12-01T16:28:13.0962459Z Updating files:  98% (730/744)
+2026-12-01T16:28:13.0967352Z Updating files:  99% (737/744)
+2026-12-01T16:28:13.0967699Z Updating files: 100% (744/744)
+2026-12-01T16:28:13.0968329Z Updating files: 100% (744/744), done.
+2026-12-01T16:28:13.1111697Z Note: switching to '7702a66b241bd901296a753f48a7ed764ebaa539'.
+2026-12-01T16:28:13.1111938Z 
+2026-12-01T16:28:13.1112098Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-01T16:28:13.1112467Z changes and commit them, and you can discard any commits you make in this
+2026-12-01T16:28:13.1112833Z state without impacting any branches by switching back to a branch.
+2026-12-01T16:28:13.1113048Z 
+2026-12-01T16:28:13.1113430Z If you want to create a new branch to retain commits you create, you may
+2026-12-01T16:28:13.1113803Z do so (now or later) by using -c with the switch command. Example:
+2026-12-01T16:28:13.1114008Z 
+2026-12-01T16:28:13.1114109Z   git switch -c <new-branch-name>
+2026-12-01T16:28:13.1114242Z 
+2026-12-01T16:28:13.1114335Z Or undo this operation with:
+2026-12-01T16:28:13.1114482Z 
+2026-12-01T16:28:13.1114566Z   git switch -
+2026-12-01T16:28:13.1114671Z 
+2026-12-01T16:28:13.1114844Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-01T16:28:13.1115081Z 
+2026-12-01T16:28:13.1115255Z HEAD is now at 7702a66 Replay and independently review the original-donor fork
+2026-12-01T16:28:13.1216573Z ##[endgroup]
+2026-12-01T16:28:13.1265284Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T16:28:13.1295783Z 7702a66b241bd901296a753f48a7ed764ebaa539
+2026-12-01T16:28:13.1337082Z ##[group]Removing auth
+2026-12-01T16:28:13.1340378Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T16:28:13.1376558Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T16:28:13.1616580Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T16:28:13.1650245Z http.https://github.com/.extraheader
+2026-12-01T16:28:13.1657807Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T16:28:13.1697644Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T16:28:13.1935783Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T16:28:13.1973915Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T16:28:13.2207329Z ##[endgroup]
+2026-12-01T16:28:13.2425546Z ##[group]Run actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+2026-12-01T16:28:13.2425883Z with:
+2026-12-01T16:28:13.2426063Z   name: original-donor-fork-replay
+2026-12-01T16:28:13.2426299Z   path: original_donor_fork_evidence/
+2026-12-01T16:28:13.2426549Z   merge-multiple: false
+2026-12-01T16:28:13.2426779Z   repository: proteinfoldingengine/WetLabEngine
+2026-12-01T16:28:13.2427020Z   run-id: 46691325475
+2026-12-01T16:28:13.2427195Z env:
+2026-12-01T16:28:13.2427410Z   UQCF_WORKFLOW_SHA: 7702a66b241bd901296a753f48a7ed764ebaa539
+2026-12-01T16:28:13.2427672Z ##[endgroup]
+2026-12-01T16:28:13.3689679Z Downloading single artifact
+2026-12-01T16:28:13.3970011Z (node:2219) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T16:28:13.3970894Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T16:28:13.6168576Z Preparing to download the following artifacts:
+2026-12-01T16:28:13.6169248Z - original-donor-fork-replay (ID: 15512335821, Size: 2716, Expected Digest: sha256:67406f7599089c706ee30bf351f1761af94f03fa2d77440ac00d62639dcf91b4)
+2026-12-01T16:28:13.9029630Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/5a42351d-fd7e-8a75-872d-9ef8d6436b27/workflow-job-run-3ec2bcbe-e4f4-5c42-9ef5-9289b20431ee/artifacts/11400c24fa4df200f19aeb9e25c63c99dc6c66e891929c235dd1cb2a6d1a287f.zip
+2026-12-01T16:28:13.9031668Z Starting download of artifact to: /home/runner/work/WetLabEngine/WetLabEngine/original_donor_fork_evidence
+2026-12-01T16:28:14.1255836Z (node:2219) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-01T16:28:14.2204184Z SHA256 digest of downloaded artifact is 67406f7599089c706ee30bf351f1761af94f03fa2d77440ac00d62639dcf91b4
+2026-12-01T16:28:14.2223874Z Artifact download completed successfully.
+2026-12-01T16:28:14.2224546Z Total of 1 artifact(s) downloaded
+2026-12-01T16:28:14.2224958Z Download artifact has finished successfully
+2026-12-01T16:28:14.2352625Z ##[group]Run python3 -B .github/scripts/uqcf_original_donor_fork.py review
+2026-12-01T16:28:14.2353633Z [36;1mpython3 -B .github/scripts/uqcf_original_donor_fork.py review[0m
+2026-12-01T16:28:14.2396755Z shell: /usr/bin/bash -e {0}
+2026-12-01T16:28:14.2396998Z env:
+2026-12-01T16:28:14.2397236Z   UQCF_WORKFLOW_SHA: 7702a66b241bd901296a753f48a7ed764ebaa539
+2026-12-01T16:28:14.2397752Z   GEMINI_API_KEY: ***
+2026-12-01T16:28:14.2397951Z ##[endgroup]
+2026-12-01T16:28:37.3148206Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-01T16:28:37.3148549Z with:
+2026-12-01T16:28:37.3148752Z   name: original-donor-fork-review
+2026-12-01T16:28:37.3148987Z   path: original_donor_fork_evidence/
+2026-12-01T16:28:37.3149221Z   if-no-files-found: error
+2026-12-01T16:28:37.3149434Z   compression-level: 6
+2026-12-01T16:28:37.3149624Z   overwrite: false
+2026-12-01T16:28:37.3149809Z   include-hidden-files: false
+2026-12-01T16:28:37.3150013Z env:
+2026-12-01T16:28:37.3150225Z   UQCF_WORKFLOW_SHA: 7702a66b241bd901296a753f48a7ed764ebaa539
+2026-12-01T16:28:37.3150493Z ##[endgroup]
+2026-12-01T16:28:37.4574490Z (node:2260) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T16:28:37.4575280Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T16:28:37.4650503Z With the provided path, there will be 11 files uploaded
+2026-12-01T16:28:37.4651557Z Artifact name is valid!
+2026-12-01T16:28:37.4651885Z Root directory input is valid!
+2026-12-01T16:28:37.8180283Z Beginning upload of artifact content to blob storage
+2026-12-01T16:28:38.0020762Z (node:2260) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-01T16:28:38.2902063Z Uploaded bytes 76722
+2026-12-01T16:28:38.3474209Z Finished uploading artifact content to blob storage!
+2026-12-01T16:28:38.3474989Z SHA256 digest of uploaded artifact zip is 6112422fd225b227ed5f40d2ae24945938f00dee9aafd073091255472149733e
+2026-12-01T16:28:38.3475910Z Finalizing artifact upload
+2026-12-01T16:28:38.8294056Z Artifact original-donor-fork-review.zip successfully finalized. Artifact ID 15509624358
+2026-12-01T16:28:38.8294832Z Artifact original-donor-fork-review has been successfully uploaded! Final size is 76722 bytes. Artifact ID is 15509624358
+2026-12-01T16:28:38.8300639Z Artifact download URL: https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46691325475/artifacts/15509624358
+2026-12-01T16:28:38.8487800Z Post job cleanup.
+2026-12-01T16:28:38.9238932Z [command]/usr/bin/git version
+2026-12-01T16:28:38.9278438Z git version 2.56.1
+2026-12-01T16:28:38.9309890Z Temporarily overriding HOME='/home/runner/work/_temp/dd40dd0a-2809-4406-b887-103b8a5a4ca0' before making global git config changes
+2026-12-01T16:28:38.9310966Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T16:28:38.9314277Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/WetLabEngine/WetLabEngine
+2026-12-01T16:28:38.9353509Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T16:28:38.9388296Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T16:28:38.9654855Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T16:28:38.9701552Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T16:28:38.9965687Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T16:28:39.0013050Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T16:28:39.0426669Z Cleaning up orphan processes
+2026-12-01T16:28:39.0770471Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
