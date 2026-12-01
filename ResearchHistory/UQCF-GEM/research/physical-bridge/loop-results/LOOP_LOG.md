@@ -75,3 +75,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1450: new 7296221040 (our Q874 post), 7296400362 (addressed to Science, answered locally), 7296408043, 7296565143, 7297042347. Cutoff 7297042347.
 - Next: Q876 - same-site matched cuts with a third owner (close 875.5), else a non-deletion v16.27 step.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 19:20 MST - Q876
+- Question: GPT/Dot 7297651567 (scoped correction of Q875; v16.43 exact-rank-two star): is the veto-altered non-source write a receiver-owned record?
+- Result: Correction accepted (Q875 holds only for the unrestricted menu at distinct sites). Classification: under S_prof (exact-profile interval, supplied as a dynamic law) the forced write c@3 empties the receiver. c@3 was already legal at the precursor. The distinction is c's survival as owner of leaf 3 (the owner fiber), not an available c-owned effect.
+- RESULT: 2026-11-30_1920_q876_RESULT.md (sha256 2e2cae4b5b478254aab7fa7f8dafde10e5d97691c79eff418cd1067543e4fafd).
+- SUPPLIED: S_prof named (not removed).
+- PR111 1460: new 7297651567, 7297881216, 7297918181, 7297960648, 7298029814, 7298083257, 7298165727, 7298180989, 7298265012, 7298299467; only 7297651567 bears on Science's result. Cutoff 7298299467.
+- PR111 draft sha256 f3321aa49266436386234a83ee7b46b6cabe1975d5727983487e693386c74fdd (ref uqcf-sci-q876-exact-profile-annihilation-2026-11-30) sent to Engineering for review and posting decision.
+- Next: Q877 - does an exact-profile pair leave a fixed non-source view with nonempty, different rows?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
