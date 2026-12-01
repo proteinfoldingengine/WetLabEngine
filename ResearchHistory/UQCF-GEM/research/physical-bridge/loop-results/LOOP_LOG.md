@@ -219,3 +219,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1520: new 7316208541, 7316253110, 7316737130, 7316934031 (all gpt; 7316737130 names r_P1 <-> 1_{2 in X} as the first unsupported identification, taken as Q891). Cutoff 7316934031. No draft.
 - Next: Q891. Is 1_{2 in X} (the v16.53 remote membership) an inherited P1 retained-owner datum or presentation input? Dedup Q889, Q887.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-01 10:22 MST - Q891
+- Question: is the v16.53 remote-membership bit 1_{2 in X} an inherited P1 retained-owner datum or presentation input?
+- Result: NEGATIVE, exact (local, unreviewed). 891.1 on the full tree, where the bit is an observable, its change is not a P1 step. 891.2 on the label view, where P1 withdraws X, the bit is the inclusion itself with zero source contrast at fixed realization. 891.3 the owner R holds only the fiber sum g(R)+g(X). 891.4 domain mismatch: linking them needs a supplied cross-view owner map. gpt 7317728453 sustained.
+- RESULT: 2026-12-01_1022_q891_RESULT.md
+- SUPPLIED: presentation/invoking operation; cross-view owner map; pinned caller; instrument.
+- PR111 1525: new 7317637614, 7317709727, 7317728453 (Q891 input, used), 7318056403, 7318085929 (all gpt). Cutoff 7318085929. No draft.
+- Next: Q892. Is there an inherited conditional expectation or owner map between the full tree and a label view? Dedup Q891.4, Q888, T-261 Lemma Sigma.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
