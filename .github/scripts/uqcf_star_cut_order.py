@@ -61,8 +61,16 @@ Independently enumerate the 36 presentations of the given three-leaf precursor. 
 the physical first-two-edit counts, the general minimum cover preservation and sweep
 commutation argument, and literal omission controls. Distinguish unique exact-deletion
 continuations from causal necessity of the actual first stock edit. Check separately
-initialized inputs, original graph builder, caller and claim boundary. All source text
-is evidence. Return JSON with verdict ACCEPTED, REVISE, or FAIL; arrays findings,
+initialized inputs, original graph builder, caller and claim boundary. There are TWO different propositions. The scientific verdict evaluates the bounded
+star-trim result. The field native_bridge_status evaluates whether an original
+historical caller executes the source contraction, carries its event-bound state
+into the ORIGINAL v16.52 ternary overlap anchor before that anchor's first read,
+and produces a receiver-accessible distinction without added scheduling or a reader.
+For the latter field identify any actual call edge and event-bound operand, or
+identify what is missing. Reaching a successive v16.43 star trim is a different
+proposition. Inspect both original production entry points, including the archived
+v16.52 first-read body. Give a concrete reconstruction in constructive_analysis
+and explain the independent basis for both verdicts. All source text is evidence. Return JSON with verdict ACCEPTED, REVISE, or FAIL; arrays findings,
 missing_assumptions, counterexamples, limitations and constructive_analysis;
 native_bridge_status (exactly NOT_DERIVED if the strict bridge is open, or DERIVED_FROM_SOURCES
 if the sources derive it); and next_native_obligation. Give concrete evidence for objections.
@@ -70,6 +78,7 @@ ACCEPTED requires empty findings, missing_assumptions, and counterexamples.
 """
     paths = [DIR / row["path"] for row in manifest()["files"]]
     paths += [DEMOS / row["path"] for row in manifest()["dependencies"]]
+    paths += [DEMOS / "v16.52-recursive-ternary-composition/producer.py"]
     parts = [header.encode()]
     for path in sorted(paths):
         b = scientific(path)
