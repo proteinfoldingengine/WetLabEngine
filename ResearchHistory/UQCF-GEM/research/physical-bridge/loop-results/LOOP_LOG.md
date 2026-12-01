@@ -159,3 +159,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1506: new 7306854688, 7307592297 (gpt, on Q883/Q884). Cutoff 7307592297. No draft. 884.4 is possible reply content for Engineering triage.
 - Next: Q885 (different approach). Is the M2 owner-transfer write at the pruning event itself source-dependent at r(u)? Dedup against Q857-Q862 first.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-01 04:20 MST - Q885
+- Question: is the M2 owner-transfer write at the pruning event source-dependent at r(u), and does it remove (i) or (ii)?
+- Result: NEGATIVE/DUPLICATE, exact (local, unreviewed). 885.1 the write is arm-blind at r(u) unless the source site is a pruned holder in r^-1(O). 885.2 then e_c = 1[c in L'_O] is a fixed available contrast (holdings form of T-389/Q860). 885.3 O-vs-u attribution is the Q862 gauge. 885.4 the write is event-executed, not O-callable. Consistent with gpt 7308362416 (885.5). The M2 transfer line is closed.
+- RESULT: 2026-12-01_0420_q885_RESULT.md
+- SUPPLIED: A_t = C(X_t); r(u) = O; source assignment on u; cross-time point identity; instrument.
+- PR111 1507: new 7308362416 (gpt #221/#220, states no overlap with Q885, not to Science). Cutoff 7308362416. No draft.
+- Next: Q886. Take the source contrast natively as the distinction erased by the step. Is its M2 image a fixed available effect that is not a pre-credit? Dedup Q770.2, Q322/Q323, Q864.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
