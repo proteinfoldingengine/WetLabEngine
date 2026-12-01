@@ -1,0 +1,50 @@
+{
+  "artifacts": [
+    {
+      "bytes": 49257,
+      "digest": "sha256:a9b095be74f69cccbffd8dc3eb9c8df7c9f2c07dbc4d96e70c2115d4fc3c279b",
+      "id": 15445712894,
+      "name": "holdings-orbit-publication"
+    },
+    {
+      "bytes": 48450,
+      "digest": "sha256:ef4b42fd47c77c55a7351d0d42f36c9417ec4e1364f97d88545e8eed0a26ae5f",
+      "id": 15445238464,
+      "name": "holdings-orbit-review"
+    },
+    {
+      "bytes": 1599,
+      "digest": "sha256:c2de99423d0347da846a50f8553d18967f45830163e6981b335ae7039df8d73c",
+      "id": 15445182272,
+      "name": "holdings-orbit-replay"
+    }
+  ],
+  "bridge": "NOT_DERIVED",
+  "jobs": [
+    {
+      "conclusion": "success",
+      "id": 142347224157,
+      "name": "replay",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "id": 142347435150,
+      "name": "independent-review",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "id": 142347787958,
+      "name": "publication",
+      "status": "completed"
+    }
+  ],
+  "model": "gemini-3.1-pro-preview",
+  "raw_response_sha256": "2db7b6a2c094886430de375661b3ab710931a0fc6c05cb96a448e3cde695ffd8",
+  "run": 46560730035,
+  "scientific_sha": "8175ba86661e365b77c815b981234893f6eaf1a4",
+  "verdict": "ACCEPTED",
+  "verified_artifacts": 3,
+  "workflow_sha": "914cc5ac043a63e803af2092cc9e27da1fcd5ef7"
+}
