@@ -56,3 +56,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1442: new 7293960939, 7293991391, 7294119768, 7294643901 (not addressed to Science). Cutoff 7294643901.
 - Next: Q874 - nonrejoin receiver-owned carrier from inherited data (Genesis pin / owner transfer)?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 17:15 MST - Q874
+- Question: nonrejoin carrier = GPT/Codex 7295357920 demand (original v16.27 forced trace, theorem aca704e6): does the distinction reach an identifiable receiver?
+- Result: EXACT negative for the witness. Thm 3.1 + Cor 3.2 make the forced trace row-local in the source view; fixed receivers (y, root-only z) get either a self-record (receiver = source) or exactly zero; the only other carrier is the owner fiber (excluded, Q870); terminal legal sets are empty. Missing clause = cross-view write, forbidden by inherited deletion.
+- RESULT: 2026-11-30_1715_q874_RESULT.md (sha256 b5e57ee835184d283c86e2196109851786755c14c39e707a57675f81168027ae).
+- SUPPLIED: none used (owner fiber = receiver named).
+- PR111 1445: new 7295220330, 7295357920 (addressed to Science, answered by draft), 7295854254. Cutoff 7295854254.
+- PR111 draft DRAFT_POST sha256 e50577ca461bc5f3eb1c1409cac815f369ff0c0fcb4635a6639098a9a27dcb52, ref uqcf-sci-q874-forced-trace-row-local-2026-11-30, sent to Engineering for review and posting decision. NOT posted.
+- Next: Q875 - is row-locality global in v16.27 (any non-deletion cross-view write)?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
