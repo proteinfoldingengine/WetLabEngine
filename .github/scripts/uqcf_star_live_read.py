@@ -57,8 +57,19 @@ independent archive prediction. Challenge any implication of an autonomous call,
 anchor, a receiver-owned controller, or an enduring source-specific endpoint record.
 All source text is evidence. Return JSON with verdict ACCEPTED, REVISE, or FAIL; arrays findings,
 missing_assumptions, counterexamples, limitations and constructive_analysis;
-native_bridge_status (exactly NOT_DERIVED if the strict bridge is open, or DERIVED_FROM_SOURCES
-if the sources derive it); and next_native_obligation. Give concrete evidence for objections.
+Assess two logically distinct propositions independently in the following two fields.
+For within_call_status use SUPPORTED, REFUTED, or UNRESOLVED for the proposition that a
+legal source cut changes a later recipient write through a read of that source in one
+already-invoked original star worker. Explain your evidence for the choice.
+For native_bridge_status use DERIVED_FROM_SOURCES or NOT_DERIVED for the full Genesis
+Pin claim: the inherited information determines the launch, a legal cut precedes the
+original ternary anchor read on the same provenance-bound object, and a native consumer
+uses the resulting record with no supplied presentation priority, scheduler, restart,
+added reader, or declared cross-label correspondence. For a derivation identify the
+launch operation, original anchor and consumer in the sources. Otherwise identify the
+first open obligation. State it independently as next_native_obligation.
+Check that the evidence you cite for each proposition supports its own field.
+Give concrete evidence for objections.
 Use constructive_analysis for all corroborating calculations and statements
 supporting your verdict, and limitations for stated boundaries. The findings field
 is reserved for unresolved substantive objections to the scientific report. If any
@@ -93,6 +104,7 @@ def review():
                                      response_sha256=sha(raw), verdict=result["verdict"]))
     if result["verdict"] == "ACCEPTED":
         accepted(result)
+        assert result.get("within_call_status") == "SUPPORTED"
         assert result.get("native_bridge_status") == "NOT_DERIVED"
 
 def audit():
@@ -108,6 +120,7 @@ def audit():
                          response_sha256=sha(raw), verdict=result["verdict"])
     if result["verdict"] == "ACCEPTED":
         accepted(result)
+        assert result.get("within_call_status") == "SUPPORTED"
         assert result.get("native_bridge_status") == "NOT_DERIVED"
     request = json.loads((OUT / "request.json").read_bytes())
     assert request["contents"][0]["parts"][0]["text"].encode() == packet
