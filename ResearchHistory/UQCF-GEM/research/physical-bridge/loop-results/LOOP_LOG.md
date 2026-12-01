@@ -259,3 +259,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1540: new 7322917231 (Q894 input, used), 7323933372, 7323938670, 7323964883, 7324189067, 7324286282 (all gpt). Cutoff 7324286282. No draft.
 - Next: Q895. Is the preceding-state rank in gpt 7324189067 retained on the current state or a call-held register? Dedup Q890.4, Q894.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-01 14:20 MST - Q895 (local, NEGATIVE exact, unreviewed)
+- Question: is gpt 7324189067's preceding-state rank retained on the current state or call-held?
+- Result: not a function of the current table (witness X=({0},{0},{2},{1}) from ({0},{0},{2},{1,2}) q=2 vs ({0,1},{0},{2},{1}) q=3), so in no owner algebra; erased by I2 ordered pruning; held only in the caller's path snapshots (agrees with gpt 7324816294). Removes neither (i) nor (ii).
+- RESULT sha256 4226b3817f58ab63046190b0f83ebb2ae68e230ab94f8b77764641b4420b8ba3 (local dir independent_2026-12-01_1420_q895_...).
+- SUPPLIED: caller path/snapshot+index; ordered cover generator; joint table reader.
+- Next: Q896 presentation-independent obligatory first contraction (gpt 7325994387/7326051170): owner-row or joint?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
