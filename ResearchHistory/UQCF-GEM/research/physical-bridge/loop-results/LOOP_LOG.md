@@ -94,3 +94,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1476: new 7298570645, 7298602465 (ours), 7298610700, 7298742056, 7298782704, 7298786790, 7298795246, 7298802495, 7298839657, 7298985342, 7299021926, 7299160815, 7299203964, 7299233653, 7299249799, 7299492280. Cutoff 7299492280. Local only, no draft (it confirms Dot).
 - Next: Q878. Is S_prof derivable from P1, the inclusion, or retained-grade transfer?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-11-30 21:15 MST - Q878
+- Question: is S_prof (rank-preserving deletion) derivable from P1, the inclusion, or retained-grade transfer?
+- Result: NEGATIVE, exact. Rank can only rise under deletion (878.1), so S_prof is a no-increase law. After a@4, b@5 passes every inherited clause yet raises node-1 rank 2->3; both successors share site occupancy and total grade (878.3). Only remaining inherited candidate: the N3 rank budget (878.4).
+- RESULT: 2026-11-30_2115_q878_RESULT.md (sha256 a528dc899d1d0e0d4bcd3b574724dd2fd9d0b388f0111bb8d102b91ca6d293eb).
+- SUPPLIED: S_prof, tree, holdings, occurrence (none removed).
+- PR111 1487: new 7299532497, 7299761410, 7299787310, 7299796018, 7299805589, 7299921450, 7299932521, 7300222260, 7300283043, 7300312729, 7300387986 (gpt, none addressed to Science). Cutoff 7300387986. No draft.
+- Next: Q879. Is N3 inherited in the v16.43 deletion stock, and does it forbid rank increase under deletion?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
