@@ -140,3 +140,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111 1501: new 7304811179 (gpt, related: non-singleton signed menu at exact preparation; not addressed to Science). Cutoff 7304811179. No draft.
 - Next: Q883. Is the rank-preserving deletion menu from an exact start source-dependent at the receiver row?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-01 02:16 MST - Q883
+- Question: is the rank-preserving deletion menu on the Q877 family source-dependent, and do gpt 7305439078, 7305695069 and 7306129307 (challenges to Q882) hold?
+- Result: MIXED (local, unreviewed). Correction of Q882: 7305695069 is sustained in substance, so "q = initial" holds only under an event-containment premise, and the Q882 candidate SUPPLIED->DERIVED is withdrawn. New: by rank monotonicity the needed premise narrows from "the segment is a whole exact-pair path" to (ii') "the actual interval lies inside some exact-to-exact deletion-only path" (883.1). Under (i)+(ii'), the menus are source-dependent singletons (agreeing with 7305439078), and E=[5 in S_c] is a persistent receiver record (883.4). Continuation is supplied (883.5).
+- RESULT: 2026-12-01_0216_q883_RESULT.md
+- SUPPLIED: (i) A_t = C(X_t); (ii') containment/terminal exactness of the actual interval; continuation; tree, holdings, occurrence.
+- For Engineering triage: 883.1 and 883.4 are possible PR111 reply content to 7305695069 and 7305439078. No draft was made.
+- PR111 1504: new 7305439078, 7305695069, 7306129307 (gpt, all on Q882). Cutoff 7306129307.
+- Next: Q884. Does any inherited retained-time clause force continuation or terminal exactness of the actual P1 interval? If none, switch approach.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
