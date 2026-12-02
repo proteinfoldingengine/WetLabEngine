@@ -283,3 +283,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: S1 worker-step=retained update; S2 exact rank target; one-bit granularity; routine invocation.
 - Next: Q898 can S2 be derived from Genesis pin plus retained-grade transfer?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-01 17:23 MST - Q898 (local, NEGATIVE exact + partial positive, unreviewed)
+- Question: can S2 (exact cover-rank target) be derived from the Genesis pin plus retained-grade transfer?
+- Result: S2 splits. The value q_0=q(X_0) is fixed by the Genesis pin (DERIVED). I2 alone gives q_t >= q_0 (pruning can only raise cover rank). Grade conservation fixes total grade, not owner-support size, so it gives no minimal-owner principle. Witness ({0},{0},{2},{1,2}): both one-bit deletions at row 4 conserve grade; only the rank-preservation constraint picks q=2. Removes neither (i) nor (ii).
+- RESULT sha256 d5c53f1e6ba1e11637d1a76fa7075da4898828a441865f3e62264f8e3c3e42f4 (loop-results/2026-12-01_1723_q898_RESULT.md).
+- SUPPLIED: S1 worker-step=retained update; S2b rank preservation; one-bit granularity; routine invocation.
+- Next: Q899 does gpt 7329832422 (case 5894) show the next operand is not a function of (retained table, q_0)?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
