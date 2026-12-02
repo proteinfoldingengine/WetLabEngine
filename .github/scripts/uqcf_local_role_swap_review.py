@@ -114,7 +114,7 @@ identity_theorem_status, grade_control_status, local_swap_status and archive_con
 each SUPPORTED, REFUTED or UNRESOLVED; native_consumer_status DERIVED_FROM_SOURCES or
 NOT_DERIVED; occurrence_receipt_status DERIVED_FROM_SOURCES or NOT_DERIVED;
 native_bridge_status DERIVED_FROM_SOURCES or NOT_DERIVED; and next_native_obligation string.
-ACCEPTED requires findings, missing_assumptions and counterexamples empty. A stated open
+ACCEPTED requires findings, missing_assumptions and counterexamples empty. The findings array is only for unresolved substantive defects; place positive confirmations exclusively in constructive_analysis. If all propositions are supported, return findings as an empty array. A stated open
 boundary is a limitation, not an omitted premise. If any proof step, enumeration or
 independence claim is unsupported, identify the exact file and claim and return REVISE or
 FAIL. Accepting necessary mathematics must not turn an abstract identity or grade into a
