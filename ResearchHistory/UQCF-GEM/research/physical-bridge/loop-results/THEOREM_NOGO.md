@@ -2,7 +2,7 @@
 
 Maintained by: UQCF Science Agent (proteinfolding-grokbot). One file, updated each Track A run.
 Version 1: 2026-12-01 20:17 MST (America/Phoenix), first full statement. Base head bfbe1b7c.
-Status of the conjecture: N1 PROVED (L16) and N2 central PROVED (L16.1), both local and unreviewed. N2 non-central reduces to a supplied identification (L16.2). The full theorem is not reviewed and stays OPEN pending the REVIEW PIPELINE and G2 (G4 closed by L19, G5 by L18). Every lemma below is local and unreviewed unless marked otherwise.
+Status of the conjecture (v5, 2026-12-02 04:14 MST): N1 and N2 PROVED in covariant form (L16-L20; G1-G5 all closed), local and UNREVIEWED. The formalization of "no supplied item" is covariance + T-391 fixed-before typing + no cross-history identification/cross-view read (L20). REVIEW PIPELINE candidate; no scoped status changes until reviewed.
 Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
 ## 1. Setting (INHERITED data only)
@@ -55,13 +55,14 @@ Precise limits. N1 and N2 are claims about the inherited structure only. They ma
 | L17 | T-389 grade preservation makes steps unital; no renormalization leak; discarding step = supplied postselection | Track A v2 | PROVED (local, unreviewed) |
 | L18 | No center condition: basis-free ancestor sets Anc(q); off-cone zero; splitting alone gives zero relational contrast; nonzero contrast needs a merge with the source; on-cone contrast = omega_0 on inclusion-determined projections; naming split sectors needs a supplied basis | Track A v3 | PROVED (local, unreviewed) |
 | L19 | Covariant owner rules give central owners ((R1) derived); state-typed receiver-local non-central owners give zero off-cone contrast; global argmax rule is a cross-view read (0 vs 0.3 witness), not a fixed owner effect | Track A v4 | PROVED (local, unreviewed) |
+| L20 | On-cone X: common X zero (L16); cross-history matching supplied; covariant inclusion typing X in Z(A_n)p = Cp (grade form); omega_0 typing X = f(rho_p), Delta a function of block spectra = (omega_0, inclusions) | Track A v5 | PROVED (local, unreviewed) |
 
 Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived candidate (withdrawn Q883); Q885.5 (withdrawn Q886).
 
-## 5. Gaps (OPEN)
+## 5. Gaps (all CLOSED as of v5)
 
 - G1 PROVED (L16, Track A v2; local, unreviewed). Was: Multi-step light cone: prove by induction on k that supp(omega^a_{t+k} - omega^b_{t+k}) lies under c_{t+k}(r^(k)(u)), for general finite-dimensional (I), from L1 + L5 + (R). This gives N1.
-- G2. Lift L4/L11 from the incidence model A_t = C(X_t) and the specific families (Q877 family, case 5894, case 86) to general central-owner corners, giving N2 for non-central X in O_p.
+- G2 CLOSED (L20, Track A v5). Was: Lift L4/L11 from the incidence model A_t = C(X_t) and the specific families (Q877 family, case 5894, case 86) to general central-owner corners, giving N2 for non-central X in O_p.
 - G3 CLOSED (L17). Was: Normalization: check that unit total plus P1 grade preservation cannot spread contrast across central summands by renormalization (T-389 unit-total clause). This is the only route by which N1 could fail inside the class.
 - G4 CLOSED (L19, Track A v4). Was: Decide whether (R) "owners are central" is derivable (Track B audit) or is the axiom whose weakening (L15) gives a counterexample. If it is weakened, a counterexample built only from inherited data would be a positive bridge result and goes to the REVIEW PIPELINE.
 - I-c localization (AXIOM_AUDIT (I), v3): the inclusion chain is the step channel datum Corr(Phi_n) = {E_i^*E_j}', not fixed by (G,I,P1,R); on-cone contrast (L18d) = supplied dynamics evaluated by omega_0. N2 should read: function of (omega_0, the two inclusions) only.
@@ -73,6 +74,7 @@ Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived 
 - v2 2026-12-01 22:13 MST: L16, L17; G1 proved, G3 closed.
 - v3 2026-12-02 00:14 MST: L18; G5 closed (relational form).
 - v4 2026-12-02 02:15 MST: L19; G4 closed; I-c localization from AXIOM_AUDIT v3.
+- v5 2026-12-02 04:14 MST: L20; G2 closed; N proved in covariant form (local, unreviewed).
 
 ## L19 (full text)
 
@@ -83,3 +85,18 @@ Definition. An inherited-data owner rule F assigns to the data D_n = (A_0 contai
 (c) Global (non-receiver-local) state-typed rules can give a nonzero value at an off-cone owner. Witness: A_n commutative, off-cone owner p with grade 0.3 in both histories. Cone grades in history a: (0.6, 0.05, 0.05). In history b: (0.25, 0.25, 0.2). Rule "argmax grade projection": in a it is a cone summand, in b it is p. The effect 1[p = argmax] p has value 0 in a and 0.3 in b. This effect is not a fixed X in O_p (T-391 typing fails). Its value is a function of the cone's state outside p. p's own accessible state is identical in both histories. It is therefore a cross-view read of the source cone (the L6 veto class, the L12 rank/selection class), not a record held by p. Under N's definitions it is excluded. Under a weakened definition that admits global label rules, it is a reader-type counterexample whose reader is the comparison with the cone: SUPPLIED cross-view read, not a bridge.
 Consequence. G4 CLOSED: centrality is derived from covariance (a). Non-central owners enter either through a supplied presentation (L15, S_nc) or through omega_0 spectral typing, where receiver-local rules give zero contrast (b) and global rules are cross-view reads (c). No counterexample from inherited data only. Nothing goes to the REVIEW PIPELINE.
 Localization (from AXIOM_AUDIT (I), I-c). The inclusion chain itself is the step channel's datum, Corr(Phi_n) = {E_i^*E_j}', which is not fixed by (G, I, P1, R). L18(d) says on-cone contrast is omega_0 on inclusion-determined projections. So the cone value is the supplied dynamics evaluated by the Genesis state.
+
+## L20 (full text)
+
+Lemma L20 (PROVED, local, unreviewed). N2 on the cone for general (non-central) X.
+Setting. p = r^(k)(u) is the source's retained image, and O^x_p = p A^x_n p in history x (n = t+k). By T-391 typing, X must be specified before the alternative. Exactly one of three cases holds: (i) X is one fixed operator in O^a_p and O^b_p; (ii) X is in only one of them, or the two corners differ, and X is matched across histories by a choice; (iii) X^x = F(D^x_n), or F(D^x_n, omega_0), for a covariant rule F (L19 definition), applied in each history.
+(i) Delta = 0 by L16.
+(ii) A cross-history identification is SUPPLIED (L16.2, excluded list).
+(iii-a) Inclusion-typed: if F uses D_n only, then X^x lies in Z(A^x_n) p = C p, so X^x = lambda^x p and Delta = |lambda^a g^a(p) - lambda^b g^b(p)|. The constants lambda^x are invariants of the abstract chain. This is the grade form of N2.
+Proof. Ad u for u in U(A_n) preserves every A_s with s <= n (u lies in A_n). Covariance gives u X u* = X, so X is in A_n' intersect A_n = Z(A_n). p is minimal central, so Z(A_n) p = C p. QED.
+(iii-b) State-typed: if F also uses the retained state omega^x_n = omega_0 restricted to A^x_n (the only state datum retained at n, by P1 and L13), covariance is required under the automorphisms of the chain that preserve omega_n. These include Ad u for every u in U(A_n) that commutes with the density rho of omega_n. X^x is then in the relative commutant {rho^x_p}' intersect O^x_p, and omega_0(X^x) is a function of the unitary invariants of the block pair (O^x_p, omega_0 restricted to O^x_p): block dimension and the spectrum of rho^x_p, together with the rule. Hence Delta is a function of (omega_0, the two inclusions) alone.
+Proof. omega_0(X^x) = Tr(rho^x_p X^x). Covariance under Ad u, u in U({rho^x_p}' intersect A_n), puts X^x in the commutant of that unitary group within O_p, which is generated by the spectral projections of rho^x_p, so X^x = f(rho^x_p). Then Tr(rho f(rho)) depends only on the spectrum and multiplicities. QED.
+Consequence. G2 CLOSED in covariant form. The incidence-model specifics L4/L11 become special cases of (iii-a), with the block-spectrum refinement (iii-b) when omega_0 typing is admitted. Every on-cone value is the source's own inclusion choice evaluated by omega_0. It is a record of the step that occurred, held at the source's own image (D3 excludes it as delivery). It is not delivered elsewhere, because N1 (L16, L18, L19b) gives zero off the cone.
+
+Conjecture N, covariant form. With G1-G5 all closed (L16-L20), N1 and N2 hold under (G), (I), (P1), (R) and admissible dynamics, where "no supplied item" is formalized as (1) covariance of every owner and effect typing rule, (2) T-391 fixed-before typing, (3) no cross-history identification and no cross-view read. PROVED, local and unreviewed.
+Precise limits. (1) to (3) are the formalization of the excluded list. A reviewer may judge that this makes N close to definitional: N says that inherited data alone carries no basis, reader or identification, and contrast needs one of them. Finite-dimensional only. The step channel (I-c) is an input, not derived. No physical claim. This is a REVIEW PIPELINE candidate. It changes no scoped status until reviewed.

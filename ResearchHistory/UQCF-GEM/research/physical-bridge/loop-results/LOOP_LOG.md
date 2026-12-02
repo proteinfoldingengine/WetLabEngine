@@ -374,3 +374,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Next: Track A G2.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
+
+## 2026-12-02 04:14 MST - Track A v5: G2 closed (L20); N proved in covariant form (local, unreviewed)
+- Question: N2 for non-central X on the cone.
+- Result: L20 case split. (i) Common X gives 0 (L16). (ii) Matching X across histories by choice is a supplied identification. (iii-a) Covariant inclusion typing gives X in Z(A_n)p = Cp, which is the grade form. (iii-b) omega_0 typing gives X = f(rho_p), so Delta depends on block spectra, a function of (omega_0, inclusions). G1-G5 are all closed. N1+N2 are PROVED in covariant form (covariance, T-391 typing, no identification or cross-view read). Local and unreviewed. Possibly close to definitional; review needed.
+- RESULT: loop-results/2026-12-02_0414_trackA_v5_RESULT.md; THEOREM_NOGO v5.
+- SUPPLIED: identification; presentation; cross-view read; step channel.
+- Next: local freeze + mutation self-check.
+- Pending decision for Aaron (spending): whether to run the REVIEW PIPELINE (Gemini 3.1 Pro whole-argument review via Actions) on frozen THEOREM_NOGO v5. Not requested per item; for the digest.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
