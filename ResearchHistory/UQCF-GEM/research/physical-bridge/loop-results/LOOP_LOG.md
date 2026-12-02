@@ -339,3 +339,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none used.
 - Next: Track A G5 (Bratteli relation / sector splitting).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-02 00:14 MST - Track A v3: G5 closed (L18, relational labels) (local, unreviewed)
+- Question: does N hold without the center condition (sector-splitting inclusions)?
+- Result: L18 uses basis-free ancestor sets Anc(q) = {i: p_i q != 0}. Off-cone, contrast is zero; splitting alone never gives relational contrast (Q_{i} = p_i); a nonzero contrast requires a merge with the source; the on-cone contrast is omega_0 on inclusion-determined projections; naming split sectors needs a supplied basis.
+- RESULT: loop-results/2026-12-02_0014_trackA_v3_RESULT.md; THEOREM_NOGO v3.
+- SUPPLIED: basis/sector naming; cross-history identification; non-central owner.
+- Next: Track B audit of (I).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
