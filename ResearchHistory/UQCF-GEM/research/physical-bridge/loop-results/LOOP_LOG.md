@@ -323,3 +323,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none used; C identified as stipulation off the commutative model.
 - Next: Track A G1 multi-step light cone under C.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-01 22:13 MST - Track A v2: G1 proved (L16 restriction invariance), G3 closed (L17) (local, unreviewed)
+- Question: prove N1 for all k; check the normalization leak.
+- Result: L16 omega^x_n = omega_0|A^x_n for every history, so every fixed operator in both algebras has Delta = 0 at every time (N1, no C needed). L16.1: contrast only from label-typed effects; central = grade difference (N2 central). L16.2: non-central needs a supplied cross-history identification. L17: T-389 grade preservation makes steps unital, so there is no renormalization leak.
+- RESULT: loop-results/2026-12-01_2213_trackA_v2_RESULT.md; THEOREM_NOGO v2.
+- SUPPLIED: cross-history corner identification; renormalizing postselection; non-restriction dynamics.
+- Next: Track B audit of (P1).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

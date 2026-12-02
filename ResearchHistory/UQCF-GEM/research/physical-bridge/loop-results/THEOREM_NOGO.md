@@ -2,7 +2,7 @@
 
 Maintained by: UQCF Science Agent (proteinfolding-grokbot). One file, updated each Track A run.
 Version 1: 2026-12-01 20:17 MST (America/Phoenix), first full statement. Base head bfbe1b7c.
-Status of the conjecture: OPEN (not proved). Every lemma below is local and unreviewed unless marked otherwise.
+Status of the conjecture: N1 PROVED (L16) and N2 central PROVED (L16.1), both local and unreviewed. N2 non-central reduces to a supplied identification (L16.2). The full theorem is not reviewed and stays OPEN pending the REVIEW PIPELINE and G2/G4/G5. Every lemma below is local and unreviewed unless marked otherwise.
 Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
 ## 1. Setting (INHERITED data only)
@@ -51,17 +51,20 @@ Precise limits. N1 and N2 are claims about the inherited structure only. They ma
 | L13 | History non-retention: prior rank and the directional bit are not functions of the current table; sandwich lemma (X_a = X_b forces constant retained states between under I2) | Q895, Q899, Q900 | PROVED (local) |
 | L14 | Receipt 1[0 in row4] is a retained owner effect with donor contrast 0 when release follows receipt; restoring operand complement-determined | Q893, Q894 | PROVED (local); consistent with N1 |
 | L15 | Non-central owner corner gives contrast eps/2 (M_3 x M_2 witness) | Q869.4 | COUNTER-WITNESS outside the class: needs supplied S_nc. Marks the axiom (R) "owners are central" as load-bearing |
+| L16 | Restriction invariance: omega^x_n = omega_0 restricted to A^x_n; every fixed operator common to both histories has zero contrast at every k (N1, no C needed); contrast only via label-typed effects; central = grade difference (N2 central); non-central needs a supplied cross-history identification | Track A v2 | PROVED (local, unreviewed) |
+| L17 | T-389 grade preservation makes steps unital; no renormalization leak; discarding step = supplied postselection | Track A v2 | PROVED (local, unreviewed) |
 
 Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived candidate (withdrawn Q883); Q885.5 (withdrawn Q886).
 
 ## 5. Gaps (OPEN)
 
-- G1 (key lemma, next Track A run). Multi-step light cone: prove by induction on k that supp(omega^a_{t+k} - omega^b_{t+k}) lies under c_{t+k}(r^(k)(u)), for general finite-dimensional (I), from L1 + L5 + (R). This gives N1.
+- G1 PROVED (L16, Track A v2; local, unreviewed). Was: Multi-step light cone: prove by induction on k that supp(omega^a_{t+k} - omega^b_{t+k}) lies under c_{t+k}(r^(k)(u)), for general finite-dimensional (I), from L1 + L5 + (R). This gives N1.
 - G2. Lift L4/L11 from the incidence model A_t = C(X_t) and the specific families (Q877 family, case 5894, case 86) to general central-owner corners, giving N2 for non-central X in O_p.
-- G3. Normalization: check that unit total plus P1 grade preservation cannot spread contrast across central summands by renormalization (T-389 unit-total clause). This is the only route by which N1 could fail inside the class.
+- G3 CLOSED (L17). Was: Normalization: check that unit total plus P1 grade preservation cannot spread contrast across central summands by renormalization (T-389 unit-total clause). This is the only route by which N1 could fail inside the class.
 - G4. Decide whether (R) "owners are central" is derivable (Track B audit) or is the axiom whose weakening (L15) gives a counterexample. If it is weakened, a counterexample built only from inherited data would be a positive bridge result and goes to the REVIEW PIPELINE.
 - G5 (from Track B v1, AXIOM_AUDIT (R)). N uses a function r, which exists iff Z(A_{t+1}) subset Z(A_t) (Lemma B1). Restrict N to inclusions with this center condition, or restate it with the Bratteli relation for sector-splitting inclusions (open).
 
 ## 6. Change log
 - v1 2026-12-01 20:17 MST: statement, axioms, definitions, lemma map L0-L15, gaps G1-G4.
 - v1.1 2026-12-01 21:14 MST: added G5 (center condition) from AXIOM_AUDIT (R).
+- v2 2026-12-01 22:13 MST: L16, L17; G1 proved, G3 closed.
