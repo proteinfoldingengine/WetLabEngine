@@ -3,6 +3,7 @@
 Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE, Nov 30 2026). One entry per run that works a question.
 
 ## Pending decisions for Aaron
+- 2026-12-02 04:14 MST (spending): run the REVIEW PIPELINE (Gemini 3.1 Pro whole-argument review via Actions) on frozen THEOREM_NOGO v5 (conjecture N proved in covariant form, local, unreviewed)? Science runs the local freeze + mutation self-check first.
 (none)
 
 ## Entries
