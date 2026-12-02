@@ -1,0 +1,368 @@
+{
+  "counts": {
+    "accepted_calls": 1080,
+    "closed_opposite_decisions": 3,
+    "closed_opposite_pair_count": 1,
+    "closed_same_branch_decisions": 3,
+    "closed_same_branch_pair_count": 1,
+    "closed_same_role_branch_decisions": 0,
+    "closed_same_role_branch_pair_count": 0,
+    "equal_grade_decisions": 3,
+    "equal_grade_pair_count": 1,
+    "previous_difference_closed_decisions": 3,
+    "previous_difference_closed_pair_count": 1,
+    "rejected_calls": 1080,
+    "verified_pairs": 1080
+  },
+  "first_examples": {
+    "closed_opposite": {
+      "hit": {
+        "agreed_from": 29,
+        "boundaries": [
+          29,
+          37
+        ],
+        "common_parent_start": [
+          22,
+          30
+        ],
+        "last_distinctions": [
+          [
+            5,
+            2
+          ]
+        ],
+        "opposite_tips": true,
+        "original_contrast_closed": true,
+        "physical_edits": [
+          [
+            [
+              18,
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              17,
+              4,
+              1
+            ]
+          ]
+        ],
+        "query": [
+          5,
+          4
+        ],
+        "same_branch_as_last": true,
+        "same_role_and_branch_as_last": false,
+        "tips": [
+          [
+            18
+          ],
+          [
+            17
+          ]
+        ]
+      },
+      "shifts": [
+        2,
+        4
+      ],
+      "target": [
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    "closed_same_branch": {
+      "hit": {
+        "agreed_from": 29,
+        "boundaries": [
+          29,
+          37
+        ],
+        "common_parent_start": [
+          22,
+          30
+        ],
+        "last_distinctions": [
+          [
+            5,
+            2
+          ]
+        ],
+        "opposite_tips": true,
+        "original_contrast_closed": true,
+        "physical_edits": [
+          [
+            [
+              18,
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              17,
+              4,
+              1
+            ]
+          ]
+        ],
+        "query": [
+          5,
+          4
+        ],
+        "same_branch_as_last": true,
+        "same_role_and_branch_as_last": false,
+        "tips": [
+          [
+            18
+          ],
+          [
+            17
+          ]
+        ]
+      },
+      "shifts": [
+        2,
+        4
+      ],
+      "target": [
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    "equal_grade": {
+      "hit": {
+        "agreed_from": 29,
+        "boundaries": [
+          29,
+          37
+        ],
+        "common_parent_start": [
+          22,
+          30
+        ],
+        "last_distinctions": [
+          [
+            5,
+            2
+          ]
+        ],
+        "opposite_tips": true,
+        "original_contrast_closed": true,
+        "physical_edits": [
+          [
+            [
+              18,
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              17,
+              4,
+              1
+            ]
+          ]
+        ],
+        "query": [
+          5,
+          4
+        ],
+        "same_branch_as_last": true,
+        "same_role_and_branch_as_last": false,
+        "tips": [
+          [
+            18
+          ],
+          [
+            17
+          ]
+        ]
+      },
+      "shifts": [
+        2,
+        4
+      ],
+      "target": [
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    "previous_difference_closed": {
+      "hit": {
+        "agreed_from": 29,
+        "boundaries": [
+          29,
+          37
+        ],
+        "common_parent_start": [
+          22,
+          30
+        ],
+        "last_distinctions": [
+          [
+            5,
+            2
+          ]
+        ],
+        "opposite_tips": true,
+        "original_contrast_closed": true,
+        "physical_edits": [
+          [
+            [
+              18,
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              17,
+              4,
+              1
+            ]
+          ]
+        ],
+        "query": [
+          5,
+          4
+        ],
+        "same_branch_as_last": true,
+        "same_role_and_branch_as_last": false,
+        "tips": [
+          [
+            18
+          ],
+          [
+            17
+          ]
+        ]
+      },
+      "shifts": [
+        2,
+        4
+      ],
+      "target": [
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "targets": 360
+}
