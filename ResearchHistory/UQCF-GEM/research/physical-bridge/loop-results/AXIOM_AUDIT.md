@@ -99,3 +99,8 @@ Update to (R1) from THEOREM_NOGO L19(a), Track A v4: owners are central DERIVED 
 - Lemma B5, witness W1: a covariant, inclusion-typed, omega-independent global pruning rule ("prune all owners of minimum atom count") gives Delta_w = omega_0(p) > 0 at an off-cone receiver w. Mutation: a target fixed before the alternative gives 0.
 - (4) Schedule locality: off-cone step targets are fixed before the alternative, or read only off-cone data. Verdict: POSTULATE, analogue locality / no-signalling (factorized dynamics, no source-controlled operation). It is not derived from (G), (I), (P1) or (R), and not excluded by CPTP linearity (W1 is state-affine).
 - N (covariant form) is PROVED under (1)-(4). An inherited global schedule, if P1 contains one, is the dynamics-level native consumer (GPT 7344337871 point 1): OPEN.
+
+
+## (4) Schedule locality, archive check: v16.53 normalize_four (v6, 2026-12-02 07:24 MST, base head 63158a28)
+- Operand: label-incidence demo state (SUPPLIED), not P1 grade. Root plan is a function of entry root rows only (Lemma B6.1 root-row invariance by induction; B6.2), and live lift reads are same-subtree (B6.3). Consistent with (4) through its fixed-before clause; not a counterexample.
+- (4) remains POSTULATE (locality/no-signalling analogue). Whether P1 has an inherited global schedule remains OPEN. See 2026-12-02_0722_trackB_v6_RESULT.md.

@@ -401,3 +401,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: W1' rule R (illustration).
 - Next (Track B): is v16.53 normalize_four (GPT 7346603839) a P1-inherited global schedule or SUPPLIED demo code?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 07:24 MST - Track B v6: v16.53 normalize_four is consistent with (4); not a counterexample
+- Question: is v16.53 normalize_four (GPT 7346603839) a P1-inherited global schedule that violates (4)?
+- Result: operand is label-incidence demo state (SUPPLIED). Root-row invariance (B6.1, induction, independently checked; agrees with GPT 7346974053) makes the root plan a function of entry rows (B6.2). Lift reads are same-subtree (B6.3). Satisfies (4) through its fixed-before clause. (4) stays POSTULATE; inherited global schedule in P1 stays OPEN.
+- RESULT: loop-results/2026-12-02_0722_trackB_v6_RESULT.md; AXIOM_AUDIT v6; THEOREM_NOGO v6.1 (lead line).
+- SUPPLIED: v16.53 producer state/construction.
+- Next (Track A): local freeze plus mutation self-check of N under (1)-(4).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
