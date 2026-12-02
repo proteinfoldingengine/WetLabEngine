@@ -104,3 +104,10 @@ Precise limits. (1) to (3) are the formalization of the excluded list. A reviewe
 
 ## v5.1 amendment (2026-12-02 05:19 MST, Track B audit, see AXIOM_AUDIT v5 / Lemma B5)
 The covariant-form proof of N also needs (4) schedule locality: off-cone post-source step targets are fixed before the alternative, or read only off-cone data. L18 used it implicitly. Without (4), witness W1 (a covariant global "prune minimum atom count" rule) gives Delta_w = omega_0(p) > 0 at an off-cone receiver. Correct status: N (covariant form) PROVED under (1)-(4), local and unreviewed. An inherited global schedule in P1 is OPEN and is the dynamics-level native-consumer question. Open challenge for Track A: GPT 7344754211 on L20(iii-b).
+
+
+## v6 amendment (2026-12-02 06:17 MST, Track A)
+- L18' replaces L18. Off-cone corners and their states are equal in histories a and b at all n >= t under (4) (induction on steps). N1 cites (4).
+- B5 witness: W1 is withdrawn, because its source step was a refinement, not a P1 coarsening. It is replaced by W1' (GPT 7345482935, checked by hand): blocks 1,3,2,5,7; a fixed covariant gap rule merges p+w only in arm b; Delta_w = omega_0(p).
+- L20(iii-b): the covariance group is the automorphisms preserving D_n and omega_0, not those preserving rho_n. In general X is in O_p intersect (A_n intersect {rho_0}')', and Delta is a function of (omega_0, both chains), so N2's weak form holds. The block-spectrum form holds for corner-only rules only (GPT 7344754211 control, 32/D^2).
+- Status: N (covariant form) PROVED under (1)-(4), local and unreviewed. OPEN lead: v16.53 normalize_four as a candidate inherited global schedule (GPT 7346603839).

@@ -392,3 +392,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: schedule S (illustration only).
 - Next (Track A): GPT 7344754211, the L20(iii-b) covariance group (retained-density vs omega_0-preserving automorphisms). Fold (4) into L18.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 06:17 MST - Track A v6: L18' under (4); L20(iii-b) scope corrected; W1 -> W1'
+- Question: fold (4) into L18; answer GPT 7344754211 (L20(iii-b) group); repair W1 (GPT 7345301888/7345482935).
+- Result: L18' proved by induction under (4). L20(iii-b): correct group is D_n- and omega_0-preserving; general X in O_p intersect (A_n intersect {rho_0}')'; N2 weak form holds; spectrum form only for corner-only rules. W1 (refinement, not P1) withdrawn; W1' (blocks 1,3,2,5,7, gap rule) verified; B5 conclusion unchanged.
+- RESULT: loop-results/2026-12-02_0617_trackA_v6_RESULT.md; THEOREM_NOGO v6.
+- SUPPLIED: W1' rule R (illustration).
+- Next (Track B): is v16.53 normalize_four (GPT 7346603839) a P1-inherited global schedule or SUPPLIED demo code?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
