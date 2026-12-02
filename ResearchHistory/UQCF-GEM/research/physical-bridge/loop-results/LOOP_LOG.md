@@ -460,3 +460,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Next (Track A): record Q3/Q4 as corollaries in THEOREM_NOGO; then Q: derived KCBS cycle.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
+
+
+## 2026-12-02 13:18 MST - Track A v8: THEOREM_NOGO scope corollaries (Q3/Q4); statistic vs identification
+- Question: how do Q3/Q4 and GPT 7356330573/7357068184 bound N's scope?
+- Result: A8.1-A8.2 N is classical-shadow on covariant and tracial classes. A8.3-A8.5: in GPT's nontracial qutrit pair the KCBS value is marginal-only (same in both arms); the separating datum is the context identification from E_B(rho^2), which no fixed post-restriction map or pin-preserving retraction delivers. Gap = native pre-restriction delivery of a noncentral binding.
+- RESULT: loop-results/2026-12-02_1318_trackA_v8_RESULT.md; THEOREM_NOGO v8.
+- SUPPLIED: B; control embedding and pins.
+- Next (Track Q): inherited pre-restriction step channel that moves the second-moment relation into B?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

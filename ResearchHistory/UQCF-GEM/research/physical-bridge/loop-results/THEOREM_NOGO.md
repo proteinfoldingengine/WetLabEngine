@@ -118,3 +118,12 @@ The covariant-form proof of N also needs (4) schedule locality: off-cone post-so
 - A7.1: N1 holds under (G), (I), (P1), (R), (2)-(4) WITHOUT covariance (1). A7.2: N2 needs (1). The M_3 witness with supplied v gives Delta = eps/3 vs 0 at the same omega_0, inclusions and grades.
 - Status: N1 PROVED under (2)-(4); N2 PROVED under (1)-(4). Local and unreviewed; REVIEW PIPELINE candidate (frozen).
 
+
+
+## v8 amendment (2026-12-02 13:18 MST, Track A: Q-track scope corollaries)
+- A8.1 (Cor. of Q3): under (1), all inherited objects live in abelian S = G' cap A_0; N1/N2 are classical-Markov statements on spectral sectors. No quantum loophole inside the covariant class.
+- A8.2 (Cor. of Q4.1): tracial pin => interface central for any G-breaking draw; classical-shadow scope extends to tracial pins.
+- A8.3 (derived): any fixed post-restriction channel sees rho only through rho_B.
+- A8.4 (derived; checks GPT 7356330573): the KCBS value (185/sqrt5+15)/46 depends only on rho_B, so it is the same in the matched product arm; what separates the arms is the non-marginal identification of the contexts via E_B(rho^2). Product arm: diagonal-phase stabilizer => covariant effects commute => classical model.
+- A8.5 (checks GPT 7357068184, Takesaki): an omega_rho-preserving CE onto B exists iff block product form, so noncommuting pin moments exclude it; P1 delivers rho_B, not the identifying relation.
+- Scope: N holds as stated for the covariant and tracial classes. Outside (nontracial pin + SUPPLIED B) the obstruction relocates to native pre-restriction delivery of a noncentral binding (OPEN). Local, unreviewed. Full text: loop-results/2026-12-02_1318_trackA_v8_RESULT.md.
