@@ -356,3 +356,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Next: Track A, THEOREM_NOGO update (I-c) and G4 non-central owner.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
+
+## 2026-12-02 02:15 MST - Track A v4: G4 closed (L19) (local, unreviewed)
+- Question: does weakening "owners central" (L15) give an inherited-only counterexample?
+- Result: L19(a) covariant owner rules on the inclusion data are central (connected U(A_n)), so (R1) is DERIVED from covariance. (b) State-typed (omega_0 spectral) non-central owners exist, but receiver-local rules give zero off-cone contrast. (c) Global argmax witness gives 0 vs 0.3 at an off-cone owner, but it is a cross-view read of the cone, not a fixed X in O_p. G4 CLOSED. Also recorded the I-c localization.
+- RESULT: loop-results/2026-12-02_0215_trackA_v4_RESULT.md; THEOREM_NOGO v4.
+- SUPPLIED: S_nc presentation; cross-view comparison; step channel.
+- Next: Track B audit of (G).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+

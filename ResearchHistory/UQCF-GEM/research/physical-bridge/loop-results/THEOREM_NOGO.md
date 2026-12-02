@@ -2,7 +2,7 @@
 
 Maintained by: UQCF Science Agent (proteinfolding-grokbot). One file, updated each Track A run.
 Version 1: 2026-12-01 20:17 MST (America/Phoenix), first full statement. Base head bfbe1b7c.
-Status of the conjecture: N1 PROVED (L16) and N2 central PROVED (L16.1), both local and unreviewed. N2 non-central reduces to a supplied identification (L16.2). The full theorem is not reviewed and stays OPEN pending the REVIEW PIPELINE and G2/G4/G5. Every lemma below is local and unreviewed unless marked otherwise.
+Status of the conjecture: N1 PROVED (L16) and N2 central PROVED (L16.1), both local and unreviewed. N2 non-central reduces to a supplied identification (L16.2). The full theorem is not reviewed and stays OPEN pending the REVIEW PIPELINE and G2 (G4 closed by L19, G5 by L18). Every lemma below is local and unreviewed unless marked otherwise.
 Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
 ## 1. Setting (INHERITED data only)
@@ -54,6 +54,7 @@ Precise limits. N1 and N2 are claims about the inherited structure only. They ma
 | L16 | Restriction invariance: omega^x_n = omega_0 restricted to A^x_n; every fixed operator common to both histories has zero contrast at every k (N1, no C needed); contrast only via label-typed effects; central = grade difference (N2 central); non-central needs a supplied cross-history identification | Track A v2 | PROVED (local, unreviewed) |
 | L17 | T-389 grade preservation makes steps unital; no renormalization leak; discarding step = supplied postselection | Track A v2 | PROVED (local, unreviewed) |
 | L18 | No center condition: basis-free ancestor sets Anc(q); off-cone zero; splitting alone gives zero relational contrast; nonzero contrast needs a merge with the source; on-cone contrast = omega_0 on inclusion-determined projections; naming split sectors needs a supplied basis | Track A v3 | PROVED (local, unreviewed) |
+| L19 | Covariant owner rules give central owners ((R1) derived); state-typed receiver-local non-central owners give zero off-cone contrast; global argmax rule is a cross-view read (0 vs 0.3 witness), not a fixed owner effect | Track A v4 | PROVED (local, unreviewed) |
 
 Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived candidate (withdrawn Q883); Q885.5 (withdrawn Q886).
 
@@ -62,7 +63,8 @@ Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived 
 - G1 PROVED (L16, Track A v2; local, unreviewed). Was: Multi-step light cone: prove by induction on k that supp(omega^a_{t+k} - omega^b_{t+k}) lies under c_{t+k}(r^(k)(u)), for general finite-dimensional (I), from L1 + L5 + (R). This gives N1.
 - G2. Lift L4/L11 from the incidence model A_t = C(X_t) and the specific families (Q877 family, case 5894, case 86) to general central-owner corners, giving N2 for non-central X in O_p.
 - G3 CLOSED (L17). Was: Normalization: check that unit total plus P1 grade preservation cannot spread contrast across central summands by renormalization (T-389 unit-total clause). This is the only route by which N1 could fail inside the class.
-- G4. Decide whether (R) "owners are central" is derivable (Track B audit) or is the axiom whose weakening (L15) gives a counterexample. If it is weakened, a counterexample built only from inherited data would be a positive bridge result and goes to the REVIEW PIPELINE.
+- G4 CLOSED (L19, Track A v4). Was: Decide whether (R) "owners are central" is derivable (Track B audit) or is the axiom whose weakening (L15) gives a counterexample. If it is weakened, a counterexample built only from inherited data would be a positive bridge result and goes to the REVIEW PIPELINE.
+- I-c localization (AXIOM_AUDIT (I), v3): the inclusion chain is the step channel datum Corr(Phi_n) = {E_i^*E_j}', not fixed by (G,I,P1,R); on-cone contrast (L18d) = supplied dynamics evaluated by omega_0. N2 should read: function of (omega_0, the two inclusions) only.
 - G5 CLOSED in relational form (L18, Track A v3). Was: G5 (from Track B v1, AXIOM_AUDIT (R)). N uses a function r, which exists iff Z(A_{t+1}) subset Z(A_t) (Lemma B1). Restrict N to inclusions with this center condition, or restate it with the Bratteli relation for sector-splitting inclusions (open).
 
 ## 6. Change log
@@ -70,3 +72,14 @@ Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived 
 - v1.1 2026-12-01 21:14 MST: added G5 (center condition) from AXIOM_AUDIT (R).
 - v2 2026-12-01 22:13 MST: L16, L17; G1 proved, G3 closed.
 - v3 2026-12-02 00:14 MST: L18; G5 closed (relational form).
+- v4 2026-12-02 02:15 MST: L19; G4 closed; I-c localization from AXIOM_AUDIT v3.
+
+## L19 (full text)
+
+Lemma L19 (PROVED, local, unreviewed). Owner centrality and receiver locality.
+Definition. An inherited-data owner rule F assigns to the data D_n = (A_0 contains ... contains A_n) a finite orthogonal partition of unity F(D_n) by projections of A_n. It is covariant if F(alpha(D_n)) = alpha(F(D_n)) as sets, for every *-automorphism alpha of A_0 with alpha(A_s) = A_s for all s <= n. Covariance is the formal content of "no supplied basis, presentation or tree" (section 2 excluded list). A state-typed rule also takes omega_0 and is covariant for alpha with omega_0 o alpha = omega_0.
+(a) Every covariant rule on D_n returns central projections. Proof. For u in U(A_n), Ad u preserves A_n and every A_s with s <= n, because u lies in A_n, which is contained in A_s. So Ad u permutes the finite set F(D_n). U(A_n) = product of U(n_i) is connected, and a connected group acting continuously on a finite set acts trivially. Hence u e u* = e for all u in U(A_n) and every e in F(D_n). Unitaries span A_n, so e is in Z(A_n). QED. Hence (R1) "owners are central" is DERIVED from covariance. This closes the Track B (R1) POSTULATE verdict to DERIVED for rules on the inclusion data. The non-central corner of L15 must therefore carry a supplied presentation (S_nc).
+(b) State-typed rules can return non-central owners: for example the spectral projections of the density of omega_0 restricted to a factor summand of A_n, relative to its unique normalized trace. These are inherited (G) data and are not supplied. However, if p is an owner orthogonal to the cone (L18 locality) and the rule is receiver-local, meaning its output under p is a covariant function of (p A_n p, omega_0 restricted to p A_n p) alone, then the selected subprojections and their expectations coincide in a and b. By L18 locality the corners are equal as operators, and by L16 the restricted states are equal. So Delta = 0 for every X in every selected corner. N1 survives non-central, state-typed owners.
+(c) Global (non-receiver-local) state-typed rules can give a nonzero value at an off-cone owner. Witness: A_n commutative, off-cone owner p with grade 0.3 in both histories. Cone grades in history a: (0.6, 0.05, 0.05). In history b: (0.25, 0.25, 0.2). Rule "argmax grade projection": in a it is a cone summand, in b it is p. The effect 1[p = argmax] p has value 0 in a and 0.3 in b. This effect is not a fixed X in O_p (T-391 typing fails). Its value is a function of the cone's state outside p. p's own accessible state is identical in both histories. It is therefore a cross-view read of the source cone (the L6 veto class, the L12 rank/selection class), not a record held by p. Under N's definitions it is excluded. Under a weakened definition that admits global label rules, it is a reader-type counterexample whose reader is the comparison with the cone: SUPPLIED cross-view read, not a bridge.
+Consequence. G4 CLOSED: centrality is derived from covariance (a). Non-central owners enter either through a supplied presentation (L15, S_nc) or through omega_0 spectral typing, where receiver-local rules give zero contrast (b) and global rules are cross-view reads (c). No counterexample from inherited data only. Nothing goes to the REVIEW PIPELINE.
+Localization (from AXIOM_AUDIT (I), I-c). The inclusion chain itself is the step channel's datum, Corr(Phi_n) = {E_i^*E_j}', which is not fixed by (G, I, P1, R). L18(d) says on-cone contrast is omega_0 on inclusion-determined projections. So the cone value is the supplied dynamics evaluated by the Genesis state.
