@@ -299,3 +299,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: S1; S2b; S3 directional call-path bit; transfer r; one-bit granularity; routine invocation.
 - Next: Q900 can a loss-indexed policy (previous deletion, inherited from A_(t+1) subset A_t) replace S3 in case 5894?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-01 19:13 MST - Q900 (local, NEGATIVE exact + reduction, unreviewed)
+- Question: can a loss-indexed policy (previous deletion recorded by A_(t+1) subset A_t) replace S3 in case 5894?
+- Result: given the supplied pair and single-replacement structure, S3 is equivalent to the last loss at the leaf. Sandwich lemma: under I2, X_a = X_b forces every retained state between them to equal X_a. So the loss between equal-table frames 21 and 35 is in no I2 chain through both visits, and the bit stays off-chain. Removes neither (i) nor (ii).
+- RESULT sha256 a066a2a1940c6119b190dd818cd8195491fdf37562fc5ddb87d8cf5cad69a5b1 (loop-results/2026-12-01_1913_q900_RESULT.md).
+- SUPPLIED: S3 (= off-chain last-loss bit); pair and scope; single active replacement; S1; S2b; r; routine invocation.
+- Next: Q901 must a post-cut occurrence receipt sit on a retained datum finer than the table, and does any inherited clause fix that datum?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
