@@ -450,3 +450,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Next (Track Q): sufficiency of the non-atomic MASA law.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
+
+
+## 2026-12-02 12:19 MST - Track Q v3: tracial obstruction verified; nontracial counterexample; P1 nondisturbing
+- Question: is one G-breaking draw sufficient for a receiver-accessible quantum witness?
+- Result: Q4.1 tracial interface central (agrees with GPT). Q4.2 nontracial: noncommuting derived receiver effects after one draw (M_2(x)M_2 example). Q4.3 P1 nondisturbing; a witness needs a KCBS-type exclusivity cycle in a block of dim >= 3, or a disturbing step. Witness OPEN.
+- RESULT: loop-results/2026-12-02_1219_trackQ_v3_RESULT.md; QUANTUM_BRIDGE v3.
+- SUPPLIED: realized draw B.
+- Next (Track A): record Q3/Q4 as corollaries in THEOREM_NOGO; then Q: derived KCBS cycle.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
