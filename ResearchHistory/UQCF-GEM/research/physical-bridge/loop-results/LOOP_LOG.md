@@ -430,3 +430,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Next (Track Q): P-ctx derivability at t>=1.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
+
+
+## 2026-12-02 10:19 MST - Track Q v2: covariant inherited theory is one classical model on spectral sectors; quantum witness needs a G-breaking datum
+- Question: P-ctx derivability at t>=1.
+- Result: Q2.1 G' cap A_0 = S (abelian spectral algebra). Q2 persistence (with GPT 7352030339/7352803751). Q3: under any G-covariant CPTP dynamics, all states, effects and records lie in S, so the theory is classical and no witness exists in the covariant inherited class. Necessary postulate: a native stabilizer-reducing datum. Sufficiency OPEN (non-atomic MASA law, multiplicity >= 3).
+- RESULT: loop-results/2026-12-02_1019_trackQ_v2_RESULT.md; QUANTUM_BRIDGE v2.
+- SUPPLIED: A_1 (control only).
+- Next (Track B): inherited global schedule / endogenous-launch audit.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+

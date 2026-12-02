@@ -64,3 +64,26 @@ Provisional ranking: P-ctx is cheapest. Limit: a contextuality witness is a prop
 ## 5. Next Q step
 Decide whether, at t >= 1 with trivial stabilizer, inherited data (omega_0, chain) covariantly DERIVE >= 4 cyclically compatible noncommuting contexts (P-ctx derivable, so the witness would be inherited), or prove an extension of Q1.4 (P-ctx is then a genuine new postulate).
 
+
+
+## v2 (2026-12-02 10:19 MST, Track Q v2): P-ctx at t >= 1 for covariant histories; the classical model; the necessary extra postulate
+
+Inputs: QUANTUM_BRIDGE v1 Q1.4 (t = 0) and its open scope at t >= 1. GPT 7352030339 (stabilizer persistence, plus the supplied-A_1 control) and GPT 7352803751 (atomic random laws). Both are independently re-derived and extended here.
+
+Setting. A_0 = sum_i M_{d_i} with faithful density rho_0 = sum_i rho_i (relative to the trace). E_{i,lambda} are the eigenspaces of rho_i, with projections P_{i,lambda}. K = A_0 cap {rho_0}' = sum_{i,lambda} M(E_{i,lambda}). G = U(K), the unitaries of a finite-dim C*-algebra, which is a connected group. Each Ad g (g in G) preserves A_0 and omega_0.
+
+Lemma Q2.1 (G' cap A_0 = S, abelian; PROVED). The relative commutant of K in A_0 is S = span{P_{i,lambda}}, the center of K. So S is abelian, of dimension #{(i, lambda)}, and S = C*(rho_0) v Z(A_0).
+
+Theorem Q2 (persistence; agrees with GPT 7352030339, re-derived). Suppose every step (target algebra, typing rule, source alternative) is chosen by a rule covariant under omega_0-preserving automorphisms, with no other input. Then by induction each g in G fixes the input of each rule, so it fixes the output. Every algebra A_n of every arm is G-invariant, and its minimal central projections are fixed one by one (G is connected and the set is finite). So Z(A_n) lies in S for every n and every arm. The same holds for atomic (finite or countable support) covariant random rules: an atom of a G-invariant law has a finite, connected orbit, hence a singleton (GPT 7352803751, checked).
+
+Theorem Q3 (global classical model; PROVED, local, UNREVIEWED; this extends GPT's result from pairwise-commuting centers to a single abelian algebra holding all data, under any covariant channel). Under the hypotheses of Q2, with each step any G-covariant CPTP map (P1 restriction is one case):
+(a) Every state along every arm has density in S. If Phi is G-covariant and g rho g* = rho for g in G, then g Phi_*(rho) g* = Phi_*(rho), so Phi_*(rho) is in G' cap A_0 = S. By induction this holds at every step.
+(b) Every covariantly typed effect (central, f(rho_p), grade, owner, cover, owner map, provenance record) is G-fixed, so it lies in S.
+(c) Hence all source alternatives, menus of any size, receivers and times are described by ONE probability vector, omega_0|S = the weights Tr P_{i,lambda} rho_0, on the spectral sectors. Inside each sector the state is tracial. The joint data are a single classical probability space: no contextuality (a global joint distribution exists), no interference, no entanglement witness, and the records can be broadcast.
+Corollary. P-ctx is NOT derivable from inherited covariant data at any t. Noncommuting contexts need a datum that is not G-invariant.
+
+Control (GPT 7352030339; independently checked). On M_2 (x) M_2, rho = (I + aZ(x)I + bX(x)Z + cI(x)Z)/4, a = b = c = 1/4. Take the SUPPLIED A_1 = M_2 (x) I and E the trace-preserving CE. Then E(rho) is proportional to I + aZ, and E(rho^2) is proportional to (1+a^2+b^2+c^2)I + 2aZ + 2bcX. (Cross terms: ab(ZX+XZ)(x)Z = 0; 2ac Z(x)Z and 2b X(x)Z vanish under the partial trace; bc(X(x)Z)(I(x)Z) + bc(I(x)Z)(X(x)Z) = 2bc X(x)I.) [Z, X] != 0. The supplied factorization breaks G, which is the forbidden import "tensor factorization".
+
+Smallest additional quantum postulate (necessary part IDENTIFIED; sufficiency OPEN). By Q3, any genuinely quantum witness requires at least one non-G-invariant datum, i.e. a native event that reduces the Genesis spectral stabilizer G = U(A_0 cap {rho_0}'). Under covariance, P-nc, P-chan and P-coh each reduce to this. A non-central owner needs a basis. A covariant non-restriction channel stays in S by Q3(a). A coherent superposition of alternatives needs an external register. Unique cheapest form on record: a non-atomic G-covariant choice of restriction target (GPT 7352803751's axis law). Its canonical instance is the unique U(m)-invariant law over maximal abelian subalgebras of a tracial sector M(E_{i,lambda}) of multiplicity m >= 3, where a state-independent Kochen-Specker-type test could apply. Whether that yields a receiver-accessible witness (rather than a property of the counterfactual family) and whether any inherited clause produces a non-atomic outcome are OPEN. It is not assumed.
+Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
