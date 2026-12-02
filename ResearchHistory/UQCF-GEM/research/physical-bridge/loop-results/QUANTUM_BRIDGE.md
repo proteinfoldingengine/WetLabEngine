@@ -108,3 +108,10 @@ Lemma Q4.3 (noncommutativity is not yet a witness; P1 is nondisturbing; PROVED).
 Precise status: necessary condition (Q3) = covariance-group reduction. Sufficient for noncommuting receiver effects (nontracial pin, Q4.2) = one reducing draw. Sufficient for a genuine witness = OPEN; it needs a derived exclusivity cycle in a block of dimension >= 3, or a disturbing step.
 INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized draw B (any non-G-invariant tower).
 
+
+
+## v4 (2026-12-02 14:14 MST): Q5, pre-restriction delivery
+- Q5.1: any single-copy channel specified covariantly from arm-common data (B, rho_B) is invariant under I(x)U(2) on the derived hidden factor B'; Haar twirl maps rho to rho', so it is blind (extends GPT 7357875292).
+- Q5.2: GPT's two-copy controls (7357875292, 7358682662) escape Q5.1 because the U(x)U twirl of Z(x)Z is (1/3)Pi_+ - Pi_- != 0; but [rho,rho'] != 0, so by no-broadcasting no channel makes the two copies from one pin.
+- Q5.3: the obstruction is a no-broadcasting obstruction (absent for commuting arms), a quantum feature of the gap, not a receiver witness.
+- Smallest postulate (refined): a frame on B' OR >= 2 common-frame pin copies; neither inherited. Full text: loop-results/2026-12-02_1414_trackQ_v4_RESULT.md. Local, unreviewed.

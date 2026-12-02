@@ -469,3 +469,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: B; control embedding and pins.
 - Next (Track Q): inherited pre-restriction step channel that moves the second-moment relation into B?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 14:14 MST - Track Q v4: single-copy covariant delivery blind; two-copy resource barred by no-broadcasting
+- Question: does an inherited pre-restriction step channel move E_B(rho^2) into B?
+- Result: no. Q5.1 covariant single-copy maps are blind (hidden-factor twirl). Q5.2 two-copy routes work (GPT controls) but [rho,rho'] != 0 forbids making copies (no-broadcasting). Smallest postulate: a frame on B' or >= 2 common-frame pin copies.
+- RESULT: loop-results/2026-12-02_1414_trackQ_v4_RESULT.md; QUANTUM_BRIDGE v4.
+- SUPPLIED: B; control pair.
+- Next (Track B): does any inherited clause furnish a second copy or a frame on B'?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
