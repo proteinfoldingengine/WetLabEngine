@@ -1,0 +1,52 @@
+{
+  "campaign_rows": 7236,
+  "case_keys": [
+    "failure",
+    "path",
+    "spec",
+    "start",
+    "width"
+  ],
+  "certificate_equals_reproduced_document": true,
+  "common_endpoint": [
+    887,
+    171
+  ],
+  "factual_start": [
+    887,
+    171
+  ],
+  "preheld_start": [
+    887,
+    683
+  ],
+  "prepared_campaign_rejection": "width/start",
+  "prepared_verifier_local_peaks": [
+    0,
+    0,
+    0
+  ],
+  "production_calls": {
+    "Pruning.aggregate": 0,
+    "producer.normalize": 111888,
+    "producer.produce": 1,
+    "verifier.path_check": 0,
+    "verifier.verify": 0
+  },
+  "stock_verifier_row": {
+    "case": 156,
+    "peaks": [
+      0,
+      0,
+      0
+    ],
+    "steps": 2
+  },
+  "verification_calls": {
+    "Pruning.aggregate": 0,
+    "producer.normalize": 0,
+    "producer.produce": 0,
+    "verifier.path_check": 7236,
+    "verifier.verify": 1
+  }
+}

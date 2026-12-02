@@ -1,0 +1,560 @@
+{
+  "all_legal_losses": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      2,
+      16
+    ]
+  ],
+  "common": [
+    1552223,
+    2741159,
+    99079
+  ],
+  "equivariant_policies_including_abstention": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      3,
+      3
+    ]
+  ],
+  "even_without_rank_constraint": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      2,
+      16
+    ]
+  ],
+  "preparations": {
+    "common_initial_state": [
+      {
+        "after_grade": [
+          2,
+          2,
+          2
+        ],
+        "all_receiver_prior_originals": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              9
+            ]
+          ],
+          [
+            [
+              0,
+              15
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              2,
+              16
+            ]
+          ]
+        ],
+        "before_grade": [
+          1,
+          2,
+          2
+        ],
+        "orders": 6,
+        "receiver": 1,
+        "sole_fixed_source": 2,
+        "source": 2,
+        "stabilizing_permutations": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "start": [
+          1552223,
+          2741159,
+          99079
+        ]
+      },
+      {
+        "after_grade": [
+          2,
+          2,
+          2
+        ],
+        "all_receiver_prior_originals": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              0,
+              15
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              2,
+              16
+            ]
+          ]
+        ],
+        "before_grade": [
+          2,
+          1,
+          2
+        ],
+        "orders": 6,
+        "receiver": 8,
+        "sole_fixed_source": 9,
+        "source": 9,
+        "stabilizing_permutations": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "start": [
+          1552223,
+          2741159,
+          99079
+        ]
+      },
+      {
+        "after_grade": [
+          2,
+          2,
+          2
+        ],
+        "all_receiver_prior_originals": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              9
+            ]
+          ],
+          [
+            [
+              0,
+              15
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              2,
+              15
+            ]
+          ]
+        ],
+        "before_grade": [
+          2,
+          2,
+          1
+        ],
+        "orders": 6,
+        "receiver": 15,
+        "sole_fixed_source": 16,
+        "source": 16,
+        "stabilizing_permutations": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "start": [
+          1552223,
+          2741159,
+          99079
+        ]
+      }
+    ],
+    "matched_receiver_priors": [
+      {
+        "after_grade": [
+          2,
+          1,
+          1
+        ],
+        "all_receiver_prior_originals": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              0,
+              15
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              2,
+              15
+            ]
+          ]
+        ],
+        "before_grade": [
+          1,
+          1,
+          1
+        ],
+        "orders": 2,
+        "receiver": 1,
+        "sole_fixed_source": 2,
+        "source": 2,
+        "stabilizing_permutations": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "start": [
+          1552223,
+          2741159,
+          33031
+        ]
+      },
+      {
+        "after_grade": [
+          1,
+          2,
+          1
+        ],
+        "all_receiver_prior_originals": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              0,
+              15
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              2,
+              15
+            ]
+          ]
+        ],
+        "before_grade": [
+          1,
+          1,
+          1
+        ],
+        "orders": 2,
+        "receiver": 8,
+        "sole_fixed_source": 9,
+        "source": 9,
+        "stabilizing_permutations": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ]
+        ],
+        "start": [
+          1552223,
+          2741159,
+          33539
+        ]
+      },
+      {
+        "after_grade": [
+          1,
+          1,
+          2
+        ],
+        "all_receiver_prior_originals": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          [
+            [
+              0,
+              15
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              2,
+              15
+            ]
+          ]
+        ],
+        "before_grade": [
+          1,
+          1,
+          1
+        ],
+        "orders": 2,
+        "receiver": 15,
+        "sole_fixed_source": 16,
+        "source": 16,
+        "stabilizing_permutations": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "start": [
+          1552223,
+          2741159,
+          98563
+        ]
+      }
+    ]
+  },
+  "profile": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "receivers": [
+    1,
+    8,
+    15
+  ],
+  "sites": 22,
+  "sources": [
+    2,
+    9,
+    16
+  ],
+  "tree": "three ternary receiver branches, each with one ternary source and two leaf siblings"
+}
