@@ -22,9 +22,34 @@
       "bytes": 514,
       "path": "expected.json",
       "sha256": "50d39354f1d6206bc5ed17ba20b442b028f1630659fad1e594c4bd645d50c7f4"
+    },
+    {
+      "bytes": 9437,
+      "path": "FOLLOWUP.md",
+      "sha256": "cf809009e54c02fd4179d91af4ffc60028f2a68d2ed54d3d0dbb364b4a515930"
+    },
+    {
+      "bytes": 2549,
+      "path": "weak_ray.py",
+      "sha256": "03d310051ddcfd9dcfca9ac2ab33ac775c948bd8ccc03bce49b7cb3217d51197"
+    },
+    {
+      "bytes": 3925,
+      "path": "test_weak_ray.py",
+      "sha256": "799f61a8a02b701c0bdd2cc95374042524801ae4a96d853408f7ee57229e45e4"
+    },
+    {
+      "bytes": 4352,
+      "path": "verify_followup.py",
+      "sha256": "5064c3c4d33fc1742ec30602d971648dafab1fd5e590446e9f638a69cbe39dc1"
+    },
+    {
+      "bytes": 498,
+      "path": "followup_expected.json",
+      "sha256": "d19d298fc3ff13125f896dd35108f954dc1866e96f32ea8bef270a38a078d5af"
     }
   ],
   "native_bridge_status": "NOT_DERIVED",
   "scientific_breakthrough": false,
-  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED"
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_FOLLOWUP"
 }
