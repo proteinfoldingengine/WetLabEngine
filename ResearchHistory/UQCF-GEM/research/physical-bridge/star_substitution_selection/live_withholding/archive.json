@@ -1,0 +1,617 @@
+{
+  "attempts": [
+    {
+      "edit": 2,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "C",
+        [
+          2,
+          2
+        ],
+        3,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        2,
+        2
+      ],
+      "originals": [
+        2
+      ],
+      "record": 2771,
+      "returned_prefix_valid": true
+    },
+    {
+      "edit": 2,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "C",
+        [
+          3,
+          2
+        ],
+        3,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        2,
+        2
+      ],
+      "originals": [
+        2
+      ],
+      "record": 2777,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 4,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "C",
+        [
+          3,
+          2
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        2,
+        3
+      ],
+      "originals": [
+        3
+      ],
+      "record": 2783,
+      "returned_prefix_valid": true
+    },
+    {
+      "edit": 2,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "C",
+        [
+          3,
+          2
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        2
+      ],
+      "originals": [
+        2
+      ],
+      "record": 2783,
+      "returned_prefix_valid": true
+    },
+    {
+      "edit": 2,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "Z",
+        [
+          3,
+          3
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        2
+      ],
+      "originals": [
+        2
+      ],
+      "record": 2795,
+      "returned_prefix_valid": true
+    },
+    {
+      "edit": 8,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        1,
+        6
+      ],
+      "originals": [
+        6
+      ],
+      "record": 2801,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 4,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        2,
+        3
+      ],
+      "originals": [
+        3
+      ],
+      "record": 2801,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 2,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        2
+      ],
+      "originals": [
+        2
+      ],
+      "record": 2801,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 6,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        5
+      ],
+      "originals": [
+        5
+      ],
+      "record": 2801,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 8,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        4,
+        "reversal",
+        "inflated"
+      ],
+      "loss": [
+        1,
+        6
+      ],
+      "originals": [
+        6
+      ],
+      "record": 2802,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 4,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        4,
+        "reversal",
+        "inflated"
+      ],
+      "loss": [
+        2,
+        3
+      ],
+      "originals": [
+        3
+      ],
+      "record": 2802,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 2,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        4,
+        "reversal",
+        "inflated"
+      ],
+      "loss": [
+        3,
+        2
+      ],
+      "originals": [
+        2
+      ],
+      "record": 2802,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 6,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        4,
+        "reversal",
+        "inflated"
+      ],
+      "loss": [
+        3,
+        5
+      ],
+      "originals": [
+        5
+      ],
+      "record": 2802,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 4,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        5,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        3
+      ],
+      "originals": [
+        3
+      ],
+      "record": 2807,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 10,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        5,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        8
+      ],
+      "originals": [
+        8
+      ],
+      "record": 2807,
+      "returned_prefix_valid": true
+    },
+    {
+      "edit": 2,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        5,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        4,
+        2
+      ],
+      "originals": [
+        2
+      ],
+      "record": 2807,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 6,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        5,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        4,
+        5
+      ],
+      "originals": [
+        5
+      ],
+      "record": 2807,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 4,
+      "emitter": "replace_role",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        5,
+        "reversal",
+        "inflated"
+      ],
+      "loss": [
+        3,
+        8
+      ],
+      "originals": [
+        8
+      ],
+      "record": 2808,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 4,
+      "emitter": "change",
+      "error": "inexact interior lift",
+      "identity": [
+        "N",
+        "D",
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        5,
+        "cyclic",
+        "inflated"
+      ],
+      "loss": [
+        1,
+        5
+      ],
+      "originals": [
+        5
+      ],
+      "record": 2810,
+      "returned_prefix_valid": false
+    },
+    {
+      "edit": 8,
+      "emitter": "lift_root_path",
+      "error": "root step not primitive",
+      "identity": [
+        "N",
+        "G",
+        [
+          2,
+          3
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        2
+      ],
+      "originals": [
+        2
+      ],
+      "record": 2843,
+      "returned_prefix_valid": true
+    },
+    {
+      "edit": 11,
+      "emitter": "lift_root_path",
+      "error": "root step not primitive",
+      "identity": [
+        "N",
+        "G",
+        [
+          2,
+          3
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        3
+      ],
+      "originals": [
+        3
+      ],
+      "record": 2843,
+      "returned_prefix_valid": true
+    },
+    {
+      "edit": 8,
+      "emitter": "lift_root_path",
+      "error": "root step not primitive",
+      "identity": [
+        "N",
+        "G",
+        [
+          3,
+          3
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        2
+      ],
+      "originals": [
+        2
+      ],
+      "record": 2855,
+      "returned_prefix_valid": true
+    },
+    {
+      "edit": 11,
+      "emitter": "lift_root_path",
+      "error": "root step not primitive",
+      "identity": [
+        "N",
+        "G",
+        [
+          3,
+          3
+        ],
+        4,
+        "reversal",
+        "compact"
+      ],
+      "loss": [
+        3,
+        3
+      ],
+      "originals": [
+        3
+      ],
+      "record": 2855,
+      "returned_prefix_valid": true
+    }
+  ],
+  "counts": {
+    "applicable_records": 72,
+    "error_inexact interior lift": 19,
+    "error_root step not primitive": 4,
+    "positive_earlier_losses_absent_from_later_donor": 23,
+    "stopped_in_worker": 23,
+    "stopped_with_out_of_domain_prefix": 14,
+    "stopped_with_valid_returned_prefix": 9
+  },
+  "examples": []
+}

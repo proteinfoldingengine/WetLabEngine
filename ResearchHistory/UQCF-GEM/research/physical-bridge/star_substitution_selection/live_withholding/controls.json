@@ -1,0 +1,1098 @@
+{
+  "controls": {
+    "source_first": {
+      "compactness": {
+        "executed": {
+          "blocked": false,
+          "both_preparations_same_native_trace": true,
+          "clearances": [
+            [
+              7,
+              0,
+              1,
+              [
+                8,
+                9
+              ]
+            ]
+          ],
+          "endpoint": [
+            11391,
+            6019
+          ],
+          "error": null,
+          "local_expansion_reads": [
+            [
+              0,
+              true
+            ],
+            [
+              1,
+              true
+            ],
+            [
+              0,
+              true
+            ]
+          ],
+          "local_expansion_writes": [],
+          "original_first_anchor_prefix": 16,
+          "peak": 1,
+          "positive_cuts": [
+            [
+              2,
+              [
+                3
+              ]
+            ]
+          ],
+          "positive_initial_grade": 1,
+          "primitive_edits": 20,
+          "reacquired_cuts": [
+            [
+              2,
+              []
+            ]
+          ],
+          "reacquired_initial_grade": 0,
+          "receiving_label0_grade_at_entry": 1,
+          "root_guard": [
+            [
+              1,
+              2,
+              [
+                0
+              ],
+              1
+            ],
+            [
+              1,
+              5,
+              [],
+              1
+            ],
+            [
+              1,
+              6,
+              [],
+              1
+            ],
+            [
+              0,
+              7,
+              [
+                0
+              ],
+              1
+            ]
+          ],
+          "signed_edit_sequence_sha256": "a32342c60bf79a74de29a2809a0a4f40a19185427189f7f0f796ba39b418edd9"
+        },
+        "withheld": {
+          "blocked": true,
+          "both_preparations_same_native_trace": true,
+          "clearances": [],
+          "endpoint": [
+            8191,
+            9455
+          ],
+          "error": "proper union not compact",
+          "local_expansion_reads": [
+            [
+              0,
+              true
+            ],
+            [
+              1,
+              true
+            ]
+          ],
+          "local_expansion_writes": [],
+          "original_first_anchor_prefix": null,
+          "peak": 1,
+          "positive_cuts": [],
+          "positive_initial_grade": 1,
+          "primitive_edits": 7,
+          "reacquired_cuts": [],
+          "reacquired_initial_grade": 0,
+          "receiving_label0_grade_at_entry": 1,
+          "root_guard": [
+            [
+              1,
+              2,
+              [
+                0,
+                1
+              ],
+              1
+            ]
+          ],
+          "signed_edit_sequence_sha256": "f09ab8de4f574da86cbdd406b9c9e94896a1d22e3eb52ebeca7f33e3732e47bf"
+        }
+      },
+      "reentry": {
+        "executed": {
+          "blocked": false,
+          "both_preparations_same_native_trace": true,
+          "clearances": [
+            [
+              2,
+              2,
+              0,
+              [
+                3,
+                5
+              ]
+            ]
+          ],
+          "endpoint": [
+            11743,
+            5679,
+            1
+          ],
+          "error": null,
+          "local_expansion_reads": [
+            [
+              1,
+              true
+            ],
+            [
+              2,
+              true
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              true
+            ]
+          ],
+          "local_expansion_writes": [
+            0
+          ],
+          "original_first_anchor_prefix": 26,
+          "peak": 1,
+          "positive_cuts": [
+            [
+              1,
+              [
+                6
+              ]
+            ]
+          ],
+          "positive_initial_grade": 1,
+          "primitive_edits": 31,
+          "reacquired_cuts": [
+            [
+              1,
+              []
+            ]
+          ],
+          "reacquired_initial_grade": 0,
+          "receiving_label0_grade_at_entry": 0,
+          "root_guard": [
+            [
+              2,
+              2,
+              [
+                1,
+                2
+              ],
+              2
+            ],
+            [
+              1,
+              7,
+              [],
+              1
+            ],
+            [
+              2,
+              7,
+              [],
+              1
+            ],
+            [
+              1,
+              8,
+              [],
+              1
+            ],
+            [
+              2,
+              8,
+              [],
+              1
+            ],
+            [
+              0,
+              9,
+              [],
+              1
+            ],
+            [
+              2,
+              9,
+              [],
+              1
+            ]
+          ],
+          "signed_edit_sequence_sha256": "e0249ac575043566f4c84c168b44f68fa160e85889bca12e223e40a50e17122f"
+        },
+        "withheld": {
+          "blocked": true,
+          "both_preparations_same_native_trace": true,
+          "clearances": [
+            [
+              2,
+              2,
+              0,
+              [
+                3,
+                5,
+                6
+              ]
+            ]
+          ],
+          "endpoint": [
+            11743,
+            5679,
+            1
+          ],
+          "error": null,
+          "local_expansion_reads": [
+            [
+              1,
+              true
+            ],
+            [
+              2,
+              true
+            ],
+            [
+              0,
+              true
+            ],
+            [
+              1,
+              true
+            ]
+          ],
+          "local_expansion_writes": [],
+          "original_first_anchor_prefix": 26,
+          "peak": 1,
+          "positive_cuts": [
+            [
+              11,
+              [
+                6
+              ]
+            ]
+          ],
+          "positive_initial_grade": 1,
+          "primitive_edits": 31,
+          "reacquired_cuts": [
+            [
+              11,
+              []
+            ]
+          ],
+          "reacquired_initial_grade": 0,
+          "receiving_label0_grade_at_entry": 0,
+          "root_guard": [
+            [
+              2,
+              2,
+              [
+                1,
+                2
+              ],
+              2
+            ],
+            [
+              1,
+              7,
+              [],
+              1
+            ],
+            [
+              2,
+              7,
+              [],
+              1
+            ],
+            [
+              1,
+              8,
+              [],
+              1
+            ],
+            [
+              2,
+              8,
+              [],
+              1
+            ],
+            [
+              0,
+              9,
+              [],
+              1
+            ],
+            [
+              2,
+              9,
+              [],
+              1
+            ]
+          ],
+          "signed_edit_sequence_sha256": "214f791c074f292e9220c6202ac34e416b01d3991fc41afda23eb8a9c1d0bdad"
+        }
+      }
+    },
+    "ternary_first": {
+      "compactness": {
+        "executed": {
+          "blocked": false,
+          "both_preparations_same_native_trace": true,
+          "clearances": [
+            [
+              7,
+              0,
+              1,
+              [
+                8,
+                9
+              ]
+            ]
+          ],
+          "endpoint": [
+            11391,
+            6019
+          ],
+          "error": null,
+          "local_expansion_reads": [
+            [
+              0,
+              true
+            ],
+            [
+              1,
+              true
+            ],
+            [
+              0,
+              true
+            ]
+          ],
+          "local_expansion_writes": [],
+          "original_first_anchor_prefix": 0,
+          "peak": 1,
+          "positive_cuts": [
+            [
+              6,
+              [
+                3
+              ]
+            ]
+          ],
+          "positive_initial_grade": 1,
+          "primitive_edits": 20,
+          "reacquired_cuts": [
+            [
+              6,
+              []
+            ]
+          ],
+          "reacquired_initial_grade": 0,
+          "receiving_label0_grade_at_entry": 1,
+          "root_guard": [
+            [
+              1,
+              2,
+              [
+                0
+              ],
+              1
+            ],
+            [
+              1,
+              5,
+              [],
+              1
+            ],
+            [
+              1,
+              6,
+              [],
+              1
+            ],
+            [
+              0,
+              7,
+              [
+                0
+              ],
+              1
+            ]
+          ],
+          "signed_edit_sequence_sha256": "2c077d279f6c1e7a8e9fc3f94929e48dd0302edd281f0e89760b7ef5fd1c8211"
+        },
+        "withheld": {
+          "blocked": true,
+          "both_preparations_same_native_trace": true,
+          "clearances": [],
+          "endpoint": [
+            12287,
+            5359
+          ],
+          "error": "proper union not compact",
+          "local_expansion_reads": [
+            [
+              0,
+              true
+            ],
+            [
+              1,
+              true
+            ]
+          ],
+          "local_expansion_writes": [],
+          "original_first_anchor_prefix": 0,
+          "peak": 1,
+          "positive_cuts": [],
+          "positive_initial_grade": 1,
+          "primitive_edits": 11,
+          "reacquired_cuts": [],
+          "reacquired_initial_grade": 0,
+          "receiving_label0_grade_at_entry": 1,
+          "root_guard": [
+            [
+              1,
+              2,
+              [
+                0,
+                1
+              ],
+              1
+            ]
+          ],
+          "signed_edit_sequence_sha256": "6d000227981a89f886f2fdddbbb35c575131f216b490a03f659a2b948529e805"
+        }
+      },
+      "reentry": {
+        "executed": {
+          "blocked": false,
+          "both_preparations_same_native_trace": true,
+          "clearances": [
+            [
+              2,
+              2,
+              0,
+              [
+                3,
+                5
+              ]
+            ]
+          ],
+          "endpoint": [
+            11743,
+            5679,
+            1
+          ],
+          "error": null,
+          "local_expansion_reads": [
+            [
+              1,
+              true
+            ],
+            [
+              2,
+              true
+            ],
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              true
+            ]
+          ],
+          "local_expansion_writes": [
+            0
+          ],
+          "original_first_anchor_prefix": 0,
+          "peak": 1,
+          "positive_cuts": [
+            [
+              6,
+              [
+                6
+              ]
+            ]
+          ],
+          "positive_initial_grade": 1,
+          "primitive_edits": 31,
+          "reacquired_cuts": [
+            [
+              6,
+              []
+            ]
+          ],
+          "reacquired_initial_grade": 0,
+          "receiving_label0_grade_at_entry": 0,
+          "root_guard": [
+            [
+              2,
+              2,
+              [
+                1,
+                2
+              ],
+              2
+            ],
+            [
+              1,
+              7,
+              [],
+              1
+            ],
+            [
+              2,
+              7,
+              [],
+              1
+            ],
+            [
+              1,
+              8,
+              [],
+              1
+            ],
+            [
+              2,
+              8,
+              [],
+              1
+            ],
+            [
+              0,
+              9,
+              [],
+              1
+            ],
+            [
+              2,
+              9,
+              [],
+              1
+            ]
+          ],
+          "signed_edit_sequence_sha256": "af8b21a487d30c0c1838d22631b071e69ac4c16cabc3962570d36283911e69e7"
+        },
+        "withheld": {
+          "blocked": true,
+          "both_preparations_same_native_trace": true,
+          "clearances": [
+            [
+              2,
+              2,
+              0,
+              [
+                3,
+                5,
+                6
+              ]
+            ]
+          ],
+          "endpoint": [
+            11743,
+            5679,
+            1
+          ],
+          "error": null,
+          "local_expansion_reads": [
+            [
+              1,
+              true
+            ],
+            [
+              2,
+              true
+            ],
+            [
+              0,
+              true
+            ],
+            [
+              1,
+              true
+            ]
+          ],
+          "local_expansion_writes": [],
+          "original_first_anchor_prefix": 0,
+          "peak": 1,
+          "positive_cuts": [
+            [
+              16,
+              [
+                6
+              ]
+            ]
+          ],
+          "positive_initial_grade": 1,
+          "primitive_edits": 31,
+          "reacquired_cuts": [
+            [
+              16,
+              []
+            ]
+          ],
+          "reacquired_initial_grade": 0,
+          "receiving_label0_grade_at_entry": 0,
+          "root_guard": [
+            [
+              2,
+              2,
+              [
+                1,
+                2
+              ],
+              2
+            ],
+            [
+              1,
+              7,
+              [],
+              1
+            ],
+            [
+              2,
+              7,
+              [],
+              1
+            ],
+            [
+              1,
+              8,
+              [],
+              1
+            ],
+            [
+              2,
+              8,
+              [],
+              1
+            ],
+            [
+              0,
+              9,
+              [],
+              1
+            ],
+            [
+              2,
+              9,
+              [],
+              1
+            ]
+          ],
+          "signed_edit_sequence_sha256": "85b2ab21ae24f6e6178ce88c47001be992e7c441028d02a6abd47027e25a9d28"
+        }
+      }
+    }
+  },
+  "initially_absent": {
+    "anchor_prefix": 27,
+    "clearance": [
+      [
+        2,
+        2,
+        0,
+        [
+          3,
+          5
+        ]
+      ]
+    ],
+    "early_gain_and_loss": [
+      [
+        1,
+        true
+      ],
+      [
+        2,
+        false
+      ]
+    ],
+    "initial": [
+      7555,
+      9823,
+      1071
+    ],
+    "originals_moved_at_loss": 0,
+    "receiver_expansion_writes": [
+      2,
+      0
+    ]
+  },
+  "natural": [
+    {
+      "anchor_prefix": 33,
+      "clearance": [
+        [
+          2,
+          2,
+          0,
+          [
+            6
+          ]
+        ]
+      ],
+      "end": [
+        11711,
+        5703,
+        1
+      ],
+      "focal_events": [
+        [
+          4,
+          [
+            1,
+            6,
+            true
+          ]
+        ],
+        [
+          8,
+          [
+            1,
+            6,
+            false
+          ]
+        ],
+        [
+          16,
+          [
+            0,
+            6,
+            true
+          ]
+        ],
+        [
+          17,
+          [
+            2,
+            6,
+            false
+          ]
+        ],
+        [
+          28,
+          [
+            1,
+            6,
+            true
+          ]
+        ],
+        [
+          32,
+          [
+            0,
+            6,
+            false
+          ]
+        ]
+      ],
+      "initial": [
+        7555,
+        9791,
+        1095
+      ],
+      "local_label0_membership_on_reentry": [
+        true
+      ],
+      "peak": 1,
+      "q": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "source_chain": [
+        [
+          17,
+          6,
+          [
+            6
+          ]
+        ],
+        [
+          18,
+          2,
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            1,
+            2,
+            6
+          ]
+        ]
+      ],
+      "swapped": false
+    },
+    {
+      "anchor_prefix": 33,
+      "clearance": [
+        [
+          2,
+          2,
+          0,
+          [
+            3
+          ]
+        ]
+      ],
+      "end": [
+        11767,
+        5647,
+        1
+      ],
+      "focal_events": [
+        [
+          1,
+          [
+            1,
+            6,
+            true
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            6,
+            false
+          ]
+        ],
+        [
+          25,
+          [
+            0,
+            6,
+            true
+          ]
+        ],
+        [
+          29,
+          [
+            1,
+            6,
+            false
+          ]
+        ]
+      ],
+      "initial": [
+        7555,
+        9791,
+        1095
+      ],
+      "local_label0_membership_on_reentry": [
+        false
+      ],
+      "peak": 1,
+      "q": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "source_chain": [
+        [
+          5,
+          6,
+          [
+            6
+          ]
+        ],
+        [
+          18,
+          2,
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          33,
+          1,
+          [
+            1,
+            2,
+            6
+          ]
+        ]
+      ],
+      "swapped": true
+    }
+  ],
+  "palettes": [
+    {
+      "clearances": [
+        [
+          2,
+          2,
+          0,
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "first_edit": [
+        2,
+        6,
+        false
+      ],
+      "first_focal_loss": [
+        2,
+        6,
+        false
+      ],
+      "palette": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "clearances": [
+        [
+          2,
+          1,
+          0,
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "first_edit": [
+        2,
+        4,
+        true
+      ],
+      "first_focal_loss": [
+        1,
+        6,
+        false
+      ],
+      "palette": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "clearances": [
+        [
+          2,
+          2,
+          0,
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "first_edit": [
+        2,
+        6,
+        false
+      ],
+      "first_focal_loss": [
+        2,
+        6,
+        false
+      ],
+      "palette": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "clearances": [],
+      "first_edit": [
+        2,
+        6,
+        false
+      ],
+      "first_focal_loss": [
+        2,
+        6,
+        false
+      ],
+      "palette": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "clearances": [
+        [
+          2,
+          1,
+          0,
+          [
+            3,
+            5
+          ]
+        ]
+      ],
+      "first_edit": [
+        2,
+        4,
+        true
+      ],
+      "first_focal_loss": [
+        1,
+        6,
+        false
+      ],
+      "palette": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "clearances": [],
+      "first_edit": [
+        2,
+        4,
+        true
+      ],
+      "first_focal_loss": [
+        1,
+        6,
+        false
+      ],
+      "palette": [
+        2,
+        1,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "archived_numeric_caller": {
+    "coarse_solves_receiving_same_array": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "fixed_fixtures": 4,
+    "output_fields": [
+      "case_count",
+      "fine_response_coarse_map",
+      "fitted_parameters",
+      "max_projective_response_mismatch",
+      "max_source_pushforward_error",
+      "min_projective_response_mismatch",
+      "per_case_projective_mismatch",
+      "verdict"
+    ]
+  },
+  "typed_P1": [
+    {
+      "focal_stock_cuts": [
+        [
+          1,
+          1
+        ]
+      ],
+      "positive": true,
+      "withheld": false
+    },
+    {
+      "focal_stock_cuts": [
+        [
+          11,
+          1
+        ]
+      ],
+      "positive": true,
+      "withheld": true
+    },
+    {
+      "focal_stock_cuts": [
+        [
+          1,
+          0
+        ]
+      ],
+      "positive": false,
+      "withheld": false
+    },
+    {
+      "focal_stock_cuts": [
+        [
+          11,
+          0
+        ]
+      ],
+      "positive": false,
+      "withheld": true
+    }
+  ]
+}
