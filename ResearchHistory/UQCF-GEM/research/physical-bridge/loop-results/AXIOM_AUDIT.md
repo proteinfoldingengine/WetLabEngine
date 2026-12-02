@@ -109,3 +109,12 @@ Update to (R1) from THEOREM_NOGO L19(a), Track A v4: owners are central DERIVED 
 ## v7 (2026-12-02 11:21 MST, Track B): v16.54 M9 native clearance
 B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. Its clearance consumer reads only the addressed child subtree and the coalesced parent row. The opposite-tip contrast is on-cone and membership-typed, so it is consistent with (4) and N2 and is not an inherited global schedule. (4) stays POSTULATE; an inherited global schedule in P1 stays OPEN. See 2026-12-02_1121_trackB_v7_RESULT.md.
 
+
+
+## v8 (2026-12-02 15:12 MST, Track B): second copy / frame on B'
+- B8.1: B' = A_1' cap A_0 is DERIVED from (I); no frame on it is.
+- B8.2: under T-391 a delivery map fixed from arm-common data D is equivariant under K = Stab(D) cap U(B'), so it can only see T_K(rho_a - rho_b). Delivery needs T_K(Delta) != 0, which means arm-common data must break U(B'). The pin's own hidden marginal is arm data and cannot be used.
+- B8.3: no clause provides a second common-frame copy (relative-commutant pairs are factors of one copy; no-broadcasting bars generating one).
+- Classification: a frame on B' or a second copy is SUPPLIED; its standard analogue is a shared reference-frame resource (Bartlett-Rudolph-Spekkens 2007).
+- B8.4: the launch gap (GPT 7359522660 spare exchange) and the quantum-delivery gap are both instances of one equivariance (K-twirl) obstruction.
+- Full text: loop-results/2026-12-02_1512_trackB_v8_RESULT.md. Local, unreviewed.
