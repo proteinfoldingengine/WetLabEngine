@@ -115,3 +115,10 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q5.2: GPT's two-copy controls (7357875292, 7358682662) escape Q5.1 because the U(x)U twirl of Z(x)Z is (1/3)Pi_+ - Pi_- != 0; but [rho,rho'] != 0, so by no-broadcasting no channel makes the two copies from one pin.
 - Q5.3: the obstruction is a no-broadcasting obstruction (absent for commuting arms), a quantum feature of the gap, not a receiver witness.
 - Smallest postulate (refined): a frame on B' OR >= 2 common-frame pin copies; neither inherited. Full text: loop-results/2026-12-02_1414_trackQ_v4_RESULT.md. Local, unreviewed.
+
+
+## v5 (2026-12-02 16:13 MST): Q6, inherited source alternatives
+- B8.2 erratum (GPT 7360799370): delivery needs a surviving nonzero T_K(Delta) in ker E_B that a pre-restriction operation converts. The phrase "outside ker E_B" is withdrawn. A matched nested history C gives U(C') in K, and the twirl projects onto C, so it kills any contrast that is invisible on C.
+- Q6.1: under (G)+pure P1, arm states are restrictions of one omega_0, so Delta = 0 on every common algebra. The Q4/Q5 pin pairs are a supplied two-pin layer, not inherited alternatives.
+- Q6.2: receiver arm dependence factors through the classical retained-algebra/owner label, so the quantum witness of the source is RULED OUT for the inherited class.
+- Q6.3: smallest postulate, re-scoped: (i) a non-restriction state-changing step, or (ii) a coherent superposition of source alternatives. Frame/copy (Q5) comes second. Full text: loop-results/2026-12-02_1613_trackQ_v5_RESULT.md. Local, unreviewed.
