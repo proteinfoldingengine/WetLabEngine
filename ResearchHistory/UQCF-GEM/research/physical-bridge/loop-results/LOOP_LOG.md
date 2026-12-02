@@ -347,3 +347,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: basis/sector naming; cross-history identification; non-central owner.
 - Next: Track B audit of (I).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-02 01:16 MST - Track B v3: axiom (I) audit (local, unreviewed)
+- Question: is the nested inclusion (I) derivable from standard QT?
+- Result: B3 says closed finite-dimensional dynamics cannot prune. B4 says the maximal correctable algebra is {E_i^*E_j}'. B5 says CP-divisibility implies nested correctable algebras and gives exact P1 form (omega_0 restricted to A_n). A swap-back witness shows nesting fails without divisibility. Verdict: I-a DERIVED given BKK-retained plus Markov; I-b strictness POSTULATE; I-c the inclusion is SUPPLIED by the step channel. Dephasing splits sectors, so it violates (C).
+- RESULT: loop-results/2026-12-02_0116_trackB_v3_RESULT.md; AXIOM_AUDIT v3.
+- SUPPLIED: CP-divisibility; retained=correctable; step channel; strictness.
+- Next: Track A, THEOREM_NOGO update (I-c) and G4 non-central owner.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
