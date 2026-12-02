@@ -60,6 +60,8 @@ Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived 
 - G2. Lift L4/L11 from the incidence model A_t = C(X_t) and the specific families (Q877 family, case 5894, case 86) to general central-owner corners, giving N2 for non-central X in O_p.
 - G3. Normalization: check that unit total plus P1 grade preservation cannot spread contrast across central summands by renormalization (T-389 unit-total clause). This is the only route by which N1 could fail inside the class.
 - G4. Decide whether (R) "owners are central" is derivable (Track B audit) or is the axiom whose weakening (L15) gives a counterexample. If it is weakened, a counterexample built only from inherited data would be a positive bridge result and goes to the REVIEW PIPELINE.
+- G5 (from Track B v1, AXIOM_AUDIT (R)). N uses a function r, which exists iff Z(A_{t+1}) subset Z(A_t) (Lemma B1). Restrict N to inclusions with this center condition, or restate it with the Bratteli relation for sector-splitting inclusions (open).
 
 ## 6. Change log
 - v1 2026-12-01 20:17 MST: statement, axioms, definitions, lemma map L0-L15, gaps G1-G4.
+- v1.1 2026-12-01 21:14 MST: added G5 (center condition) from AXIOM_AUDIT (R).
