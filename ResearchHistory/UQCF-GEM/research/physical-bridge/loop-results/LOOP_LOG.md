@@ -420,3 +420,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Next (Track A): local freeze plus mutation self-check of N under (1)-(4).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
+
+
+## 2026-12-02 09:13 MST - Track A v7: freeze + mutation self-check; N1 does not need covariance, N2 does
+- Question: local freeze + mutation self-check of N under (1)-(4).
+- Result: frozen v6.1 (c4c87ee3). A7.0: all contrast is typing difference (L16). Each of (P1), (R), (2), (3), (4) is load-bearing (explicit witnesses). A7.1: N1 holds without (1). A7.2: N2 fails without (1) (M_3 supplied-vector witness, eps/3 vs 0). The orthogonal-cover clause is sharp (L2).
+- RESULT: loop-results/2026-12-02_0913_trackA_v7_RESULT.md; THEOREM_NOGO v7 amendment.
+- SUPPLIED: v (mutation only), W1' rule R.
+- Next (Track Q): P-ctx derivability at t>=1.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+

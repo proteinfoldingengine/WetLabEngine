@@ -111,3 +111,10 @@ The covariant-form proof of N also needs (4) schedule locality: off-cone post-so
 - B5 witness: W1 is withdrawn, because its source step was a refinement, not a P1 coarsening. It is replaced by W1' (GPT 7345482935, checked by hand): blocks 1,3,2,5,7; a fixed covariant gap rule merges p+w only in arm b; Delta_w = omega_0(p).
 - L20(iii-b): the covariance group is the automorphisms preserving D_n and omega_0, not those preserving rho_n. In general X is in O_p intersect (A_n intersect {rho_0}')', and Delta is a function of (omega_0, both chains), so N2's weak form holds. The block-spectrum form holds for corner-only rules only (GPT 7344754211 control, 32/D^2).
 - Status: N (covariant form) PROVED under (1)-(4), local and unreviewed. Lead v16.53 normalize_four (GPT 7346603839) checked in Track B v6: SUPPLIED demo operand, root plan entry-invariant, consistent with (4); not a counterexample. Inherited global schedule in P1: OPEN.
+
+
+## v7 amendment (2026-12-02 09:13 MST, Track A: local freeze + mutation self-check)
+- Frozen v6.1 sha256 c4c87ee3 at head b172c471. Mutation table in 2026-12-02_0913_trackA_v7_RESULT.md: (P1), (R), (2), (3), (4) are each load-bearing (witnesses: off-cone swap, L15, arm-dependent X, L19, W1').
+- A7.1: N1 holds under (G), (I), (P1), (R), (2)-(4) WITHOUT covariance (1). A7.2: N2 needs (1). The M_3 witness with supplied v gives Delta = eps/3 vs 0 at the same omega_0, inclusions and grades.
+- Status: N1 PROVED under (2)-(4); N2 PROVED under (1)-(4). Local and unreviewed; REVIEW PIPELINE candidate (frozen).
+
