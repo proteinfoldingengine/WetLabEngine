@@ -6,8 +6,8 @@ Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scient
 
 | Axiom | Verdict | Run |
 |---|---|---|
-| (R) retained-grade transfer, split R1/R2/R3 | R1 POSTULATE; R2 DERIVED iff Z(A_{t+1}) subset Z(A_t), otherwise STIPULATION; R3 DERIVED given R2 | v1 2026-12-01 21:14 MST |
-| (G) Genesis pin | pending | - |
+| (R) retained-grade transfer, split R1/R2/R3 | R1 POSTULATE (v1), DERIVED from owner-rule covariance (L19a, v4); R2 DERIVED iff Z(A_{t+1}) subset Z(A_t), otherwise STIPULATION; R3 DERIVED given R2 | v1 2026-12-01 21:14 MST |
+| (G) Genesis pin | G-a finite dim POSTULATE; G-b DERIVED; G-c faithfulness POSTULATE (Reeh-Schlieder/purification analogue), inert for N (B8); G-d, G-e DERIVED | v4 2026-12-02 03:13 MST |
 | (I) ordered inclusion A_{t+1} subset A_t | I-a nesting DERIVED given BKK-retained + CP-divisibility (B4,B5); I-b strictness POSTULATE; I-c inclusion SUPPLIED by step channel; closed dynamics cannot prune (B3) | v3 2026-12-02 01:16 MST |
 | (P1) ordered pruning / retraction | P1a restriction DERIVED; P1b CE DERIVED (Tomiyama/Takesaki/Accardi-Cecchini), choice inert; P1c DERIVED; P1d pure-restriction POSTULATE, reduces to (I) by Lemma B2 | v2 2026-12-01 23:14 MST |
 
@@ -75,4 +75,21 @@ Verdict on (I).
 Consequence for Track A. The no-go setting (G, P1, I) is the forgetful Markov picture of standard open-system QT. Any receiver contrast must come from the inclusion datum, i.e. from the dynamics, which is supplied. This does not add a lemma to N. It locates the residual input: N's remaining gaps (basis, cross-history identification, non-central owner) plus the step channel.
 
 Limits: finite-dimensional, discrete time, full-space (P = 1) correctability. B4 uses the BKK condition as cited. No numerics. No novelty claimed: B3-B5 are standard-type facts (data processing for recoverability).
+
+## (G) Genesis pin (v4, 2026-12-02 03:13 MST, base head d3ad1ebb)
+
+Statement audited: a fixed finite-dimensional von Neumann algebra A_0 with a faithful state omega_0 and the initial profile q_0. Both histories of a source alternative share (A_0, omega_0).
+
+G-a, finite dimension: POSTULATE. The standard analogue is a finite-dimensional truncation (lattice or cutoff models). Standard QT does not force it, and relativistic local algebras are type III_1. It matters because of B3: in finite dimensions, strict pruning cannot come from automorphisms and needs an irreversible channel (I-b). In infinite dimensions, half-sided modular inclusions (Borchers) allow automorphic self-nesting.
+G-b, single fixed state in the Heisenberg picture: DERIVED. Every QT model has an initial state, and by B2/B5.1 the retained expectations are omega_0 restricted to A_n.
+G-c, faithfulness: POSTULATE, with a named analogue. Lemma B7 (standard, cited). A vector state omega_xi on a von Neumann algebra M on H is faithful iff xi is separating for M, iff xi is cyclic for M'. Consequences. (i) On A_0 = B(H) with dim H >= 2, a faithful omega_0 has full-rank density, so it is mixed. (ii) A globally pure Genesis vector is faithful on A_0 iff the commutant A_0' acts cyclically on it. This is the Reeh-Schlieder situation (the vacuum is cyclic and separating for local algebras), or in finite dimensions a purification with Schmidt rank equal to rank(A_0-side). So faithfulness says that the Genesis algebra is a proper subsystem entangled with a complement. It is not forced by QT.
+Lemma B8 (PROVED here). Faithfulness is inert for Conjecture N. L16 (restriction invariance), L18 (ancestor sets, locality, merge requirement) and L19 (a, b, c) use omega_0 only as a positive normalized functional; their proofs do not use faithfulness. P1b inertness (any CE fixes A_{t+1}, so omega o E = omega on A_{t+1}) does not use it either. Faithfulness enters only through the existence of an omega-preserving CE (Takesaki) and the modular group, both inert by P1b. If omega_0 is not faithful, replace A_0 by the support corner s A_0 s; every contrast is unchanged, because omega_0(X) = omega_0(sXs).
+Proof. Inspection of the cited proofs (none divides by omega_0 or uses a modular object), plus the support identity omega(X) = omega(sXs) for the support projection s, which is standard. QED.
+G-d, q_0: DERIVED from (G) (Q898.1).
+G-e, shared pin across the source alternative: DERIVED as the standard counterfactual comparison of one preparation under two channels (an interventionist or process comparison). If omega_0 were allowed to depend on the alternative, that would be a supplied preparation correlation (excluded). Consequence for Track A: (G) contributes no source dependence. By L18(d) and I-c, every contrast is omega_0 evaluated on projections fixed by the supplied step channels.
+
+Verdict on (G): G-a POSTULATE (finite truncation); G-b DERIVED; G-c POSTULATE (Reeh-Schlieder/purification analogue) and inert for N (B8); G-d DERIVED; G-e DERIVED (counterfactual same-preparation comparison).
+Limits: finite-dimensional. B7 is cited (Takesaki / Bratteli-Robinson), not re-derived. No numerics. No novelty claimed.
+
+Update to (R1) from THEOREM_NOGO L19(a), Track A v4: owners are central DERIVED from covariance of the owner rule (no supplied presentation). The v1 POSTULATE verdict applied to owner choice without the covariance requirement.
 

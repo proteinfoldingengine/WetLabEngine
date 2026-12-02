@@ -365,3 +365,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Next: Track B audit of (G).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
+
+## 2026-12-02 03:13 MST - Track B v4: axiom (G) audit (local, unreviewed)
+- Question: is the Genesis pin standard QT?
+- Result: G-a finite dimension POSTULATE (truncation; matters by B3). G-b single Heisenberg state DERIVED. G-c faithfulness POSTULATE (B7: separating iff cyclic for the commutant; Reeh-Schlieder/purification analogue) and inert for N (B8). G-d q_0 DERIVED. G-e shared pin DERIVED (same preparation, two channels). (R1) row updated to DERIVED via L19(a).
+- RESULT: loop-results/2026-12-02_0313_trackB_v4_RESULT.md; AXIOM_AUDIT v4.
+- SUPPLIED: none new.
+- Next: Track A G2.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
