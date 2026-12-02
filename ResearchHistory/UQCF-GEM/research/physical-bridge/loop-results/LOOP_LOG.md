@@ -4,7 +4,6 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 
 ## Pending decisions for Aaron
 - 2026-12-02 04:14 MST (spending): run the REVIEW PIPELINE (Gemini 3.1 Pro whole-argument review via Actions) on frozen THEOREM_NOGO v5 (conjecture N proved in covariant form, local, unreviewed)? Science runs the local freeze + mutation self-check first.
-(none)
 
 ## Entries
 
@@ -385,3 +384,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Pending decision for Aaron (spending): whether to run the REVIEW PIPELINE (Gemini 3.1 Pro whole-argument review via Actions) on frozen THEOREM_NOGO v5. Not requested per item; for the digest.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
+
+## 2026-12-02 05:19 MST - Track B v5: covariance formalization audit; N needs hypothesis (4), schedule locality
+- Question: do (1)-(3) exhaust the excluded list?
+- Result: all items are covered except the dynamics-level routine choice / rank target. B5/W1: a covariant, inclusion-typed global pruning rule gives Delta_w = omega_0(p) > 0 off the cone. (4) schedule locality is a POSTULATE (locality / no-signalling analogue). N is PROVED under (1)-(4) only; this corrects the 04:14 v5 statement. Whether P1 contains an inherited global schedule is OPEN: it is the native-consumer question (GPT 7344337871 pt 1).
+- RESULT: loop-results/2026-12-02_0519_trackB_v5_RESULT.md; AXIOM_AUDIT v5; THEOREM_NOGO v5.1 (status line amended).
+- SUPPLIED: schedule S (illustration only).
+- Next (Track A): GPT 7344754211, the L20(iii-b) covariance group (retained-density vs omega_0-preserving automorphisms). Fold (4) into L18.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

@@ -93,3 +93,9 @@ Limits: finite-dimensional. B7 is cited (Takesaki / Bratteli-Robinson), not re-d
 
 Update to (R1) from THEOREM_NOGO L19(a), Track A v4: owners are central DERIVED from covariance of the owner rule (no supplied presentation). The v1 POSTULATE verdict applied to owner choice without the covariance requirement.
 
+
+## Formalization cross-check: (1)-(3) vs the excluded list; new hypothesis (4), schedule locality (v5, 2026-12-02 05:19 MST, base head 1997c5bc)
+- Every excluded item maps to (1), (2), (3) or (G), except the dynamics-level routine choice / rank target, meaning which owner the post-source steps prune.
+- Lemma B5, witness W1: a covariant, inclusion-typed, omega-independent global pruning rule ("prune all owners of minimum atom count") gives Delta_w = omega_0(p) > 0 at an off-cone receiver w. Mutation: a target fixed before the alternative gives 0.
+- (4) Schedule locality: off-cone step targets are fixed before the alternative, or read only off-cone data. Verdict: POSTULATE, analogue locality / no-signalling (factorized dynamics, no source-controlled operation). It is not derived from (G), (I), (P1) or (R), and not excluded by CPTP linearity (W1 is state-affine).
+- N (covariant form) is PROVED under (1)-(4). An inherited global schedule, if P1 contains one, is the dynamics-level native consumer (GPT 7344337871 point 1): OPEN.

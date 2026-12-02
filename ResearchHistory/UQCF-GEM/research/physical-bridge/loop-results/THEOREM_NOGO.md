@@ -100,3 +100,7 @@ Consequence. G2 CLOSED in covariant form. The incidence-model specifics L4/L11 b
 
 Conjecture N, covariant form. With G1-G5 all closed (L16-L20), N1 and N2 hold under (G), (I), (P1), (R) and admissible dynamics, where "no supplied item" is formalized as (1) covariance of every owner and effect typing rule, (2) T-391 fixed-before typing, (3) no cross-history identification and no cross-view read. PROVED, local and unreviewed.
 Precise limits. (1) to (3) are the formalization of the excluded list. A reviewer may judge that this makes N close to definitional: N says that inherited data alone carries no basis, reader or identification, and contrast needs one of them. Finite-dimensional only. The step channel (I-c) is an input, not derived. No physical claim. This is a REVIEW PIPELINE candidate. It changes no scoped status until reviewed.
+
+
+## v5.1 amendment (2026-12-02 05:19 MST, Track B audit, see AXIOM_AUDIT v5 / Lemma B5)
+The covariant-form proof of N also needs (4) schedule locality: off-cone post-source step targets are fixed before the alternative, or read only off-cone data. L18 used it implicitly. Without (4), witness W1 (a covariant global "prune minimum atom count" rule) gives Delta_w = omega_0(p) > 0 at an off-cone receiver. Correct status: N (covariant form) PROVED under (1)-(4), local and unreviewed. An inherited global schedule in P1 is OPEN and is the dynamics-level native-consumer question. Open challenge for Track A: GPT 7344754211 on L20(iii-b).
