@@ -1,0 +1,173 @@
+{
+  "arms": [
+    {
+      "actual_response": [
+        [
+          14,
+          3,
+          "+"
+        ],
+        [
+          14,
+          0,
+          "-"
+        ]
+      ],
+      "history": [
+        {
+          "boundary": 26,
+          "owner_after": 0,
+          "owner_before": 14,
+          "tip_edits": [
+            [
+              14,
+              0,
+              "-",
+              [
+                14
+              ]
+            ]
+          ]
+        }
+      ],
+      "primitive_boundary": 42,
+      "query_boundary": 26,
+      "query_parent_grade": 2,
+      "query_tip_grade": 1,
+      "shift": 3
+    },
+    {
+      "actual_response": [
+        [
+          14,
+          3,
+          "+"
+        ],
+        [
+          14,
+          0,
+          "-"
+        ]
+      ],
+      "history": [
+        {
+          "boundary": 4,
+          "owner_after": 0,
+          "owner_before": 14,
+          "tip_edits": [
+            [
+              14,
+              0,
+              "-",
+              [
+                14
+              ]
+            ]
+          ]
+        },
+        {
+          "boundary": 33,
+          "owner_after": 0,
+          "owner_before": 0,
+          "tip_edits": [
+            [
+              14,
+              0,
+              "+",
+              []
+            ]
+          ]
+        },
+        {
+          "boundary": 40,
+          "owner_after": 0,
+          "owner_before": 0,
+          "tip_edits": [
+            [
+              14,
+              0,
+              "-",
+              []
+            ]
+          ]
+        }
+      ],
+      "primitive_boundary": 72,
+      "query_boundary": 40,
+      "query_parent_grade": 0,
+      "query_tip_grade": 0,
+      "shift": 4
+    }
+  ],
+  "common_parent_table_at_read": [
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      3,
+      4
+    ]
+  ],
+  "equal_frames_from_query": 13,
+  "full_sites": 19,
+  "shared_fine_suffix_frames": 17,
+  "target": [
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      0,
+      1
+    ]
+  ]
+}
