@@ -41,6 +41,7 @@ def main() -> None:
     next_p_pqr, _ = branch_update(sigma_pqr, p, eta)
     next_p_qpr, _ = branch_update(sigma_qpr, p, eta)
 
+    # Conditional branch on half of a Bell pair remains entangled for eta < 1.
     d2 = 2
     p2 = projector(np.array([1.0, 0.0], dtype=complex))
     bell = np.array([1.0, 0.0, 0.0, 1.0], dtype=complex) / math.sqrt(2)
@@ -52,6 +53,7 @@ def main() -> None:
     pt_eigenvalues = np.linalg.eigvalsh(partial_transpose_second(filtered, d2))
     negativity = float(-pt_eigenvalues[0])
 
+    # Direct joint density equals the classical hidden-state factorization.
     source = np.diag([0.6, 0.3, 0.1]).astype(complex)
     eta_joint = 0.35
     density_first, conditioned = branch_update(source, p, eta_joint)
