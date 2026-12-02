@@ -331,3 +331,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: cross-history corner identification; renormalizing postselection; non-restriction dynamics.
 - Next: Track B audit of (P1).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-01 23:14 MST - Track B v2: axiom (P1) audit (local, unreviewed)
+- Question: is ordered pruning derived, postulate, or stipulation?
+- Result: restriction DERIVED (CPTP coarse-graining); CE DERIVED (Tomiyama; omega-CE iff Takesaki, else Accardi-Cecchini), choice inert by L16; total grade DERIVED (L17); pure-restriction dynamics POSTULATE. Lemma B2: unitary+forgetting is P1 iff the Heisenberg-retained algebras are nested, so the content moves to (I).
+- RESULT: loop-results/2026-12-01_2314_trackB_v2_RESULT.md; AXIOM_AUDIT.md (P1) section.
+- SUPPLIED: none used.
+- Next: Track A G5 (Bratteli relation / sector splitting).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
