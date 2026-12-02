@@ -104,3 +104,8 @@ Update to (R1) from THEOREM_NOGO L19(a), Track A v4: owners are central DERIVED 
 ## (4) Schedule locality, archive check: v16.53 normalize_four (v6, 2026-12-02 07:24 MST, base head 63158a28)
 - Operand: label-incidence demo state (SUPPLIED), not P1 grade. Root plan is a function of entry root rows only (Lemma B6.1 root-row invariance by induction; B6.2), and live lift reads are same-subtree (B6.3). Consistent with (4) through its fixed-before clause; not a counterexample.
 - (4) remains POSTULATE (locality/no-signalling analogue). Whether P1 has an inherited global schedule remains OPEN. See 2026-12-02_0722_trackB_v6_RESULT.md.
+
+
+## v7 (2026-12-02 11:21 MST, Track B): v16.54 M9 native clearance
+B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. Its clearance consumer reads only the addressed child subtree and the coalesced parent row. The opposite-tip contrast is on-cone and membership-typed, so it is consistent with (4) and N2 and is not an inherited global schedule. (4) stays POSTULATE; an inherited global schedule in P1 stays OPEN. See 2026-12-02_1121_trackB_v7_RESULT.md.
+

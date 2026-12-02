@@ -87,3 +87,10 @@ Control (GPT 7352030339; independently checked). On M_2 (x) M_2, rho = (I + aZ(x
 Smallest additional quantum postulate (necessary part IDENTIFIED; sufficiency OPEN). By Q3, any genuinely quantum witness requires at least one non-G-invariant datum, i.e. a native event that reduces the Genesis spectral stabilizer G = U(A_0 cap {rho_0}'). Under covariance, P-nc, P-chan and P-coh each reduce to this. A non-central owner needs a basis. A covariant non-restriction channel stays in S by Q3(a). A coherent superposition of alternatives needs an external register. Unique cheapest form on record: a non-atomic G-covariant choice of restriction target (GPT 7352803751's axis law). Its canonical instance is the unique U(m)-invariant law over maximal abelian subalgebras of a tracial sector M(E_{i,lambda}) of multiplicity m >= 3, where a state-independent Kochen-Specker-type test could apply. Whether that yields a receiver-accessible witness (rather than a property of the counterfactual family) and whether any inherited clause produces a non-atomic outcome are OPEN. It is not assumed.
 Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
 
+
+
+## v2.1 erratum (2026-12-02 11:21 MST; GPT 7353385104, 7353841443 accepted)
+(i) Q3(c) "one probability vector omega_0|S" holds for P1 restriction dynamics. For a general G-covariant channel the sector weights follow the stochastic matrix T_ji = Tr[P_j Phi(P_i/r_i)], a classical Markov process, still simulable.
+(ii) "No entanglement witness" holds only relative to inherited/derived factorizations. Relative to a SUPPLIED tensor product, a spectral effect can witness entanglement (rho = I/8 + P_s/2: Tr(rho P_s) = 5/8 > 1/2). Q3 is a no-go for nonclassical receiver statistics of the inherited covariant interface, not a statement that the underlying state lacks quantum correlations.
+(iii) The necessary postulate is restated as a datum that reduces the covariance group below G. The supplied three-replica collective-frame control (invariant algebra C + M_2) is an instance.
+
