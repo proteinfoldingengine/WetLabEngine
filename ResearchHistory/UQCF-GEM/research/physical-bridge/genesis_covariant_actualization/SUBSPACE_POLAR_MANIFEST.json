@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "parent_head": "fc87fe8ba97b336a5b66d7cfc0b496a648abfe81",
+  "files": [
+    {
+      "bytes": 12201,
+      "path": "SUBSPACE_POLAR_BRIDGE.md",
+      "sha256": "f60978e993fbe8ba7396eea79c339870a6b8db3b9a4ff345536b9872cfb53704"
+    },
+    {
+      "bytes": 6414,
+      "path": "subspace_holonomy.py",
+      "sha256": "c8424fb6a2cca2e992e781539777384fecd29ace613fbe55e05e4d5c8a04bb57"
+    },
+    {
+      "bytes": 4466,
+      "path": "test_subspace_holonomy.py",
+      "sha256": "ebbea7345ebb291def28b4074be14e5d913516e6d1875f81456038a4f60a5711"
+    },
+    {
+      "bytes": 5508,
+      "path": "verify_subspace_holonomy.py",
+      "sha256": "b46670712e3cf82ea0e50d2dd5df6041e8e35f7fa9609d70b905cbd175441692"
+    },
+    {
+      "bytes": 972,
+      "path": "subspace_holonomy_expected.json",
+      "sha256": "4c2dc3548ff0c5fbbcd3802da6e7d63bdc4778c37f974353e55a52f533e039ab"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_SUBSPACE_POLAR_BRIDGE"
+}
