@@ -159,3 +159,10 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q11.2: covariant states are tracial within sectors, so any n-cycle scores n/m. The GPT 7377468533 pentagon gives 5/3 < 2 on the inherited state. Its 13/6 (checked by hand) needs supplied preparation outcomes.
 - Q11.3: only state-independent sets (e.g. Yu–Oh) could witness on the tracial state, and they need a SUPPLIED ray-identity closure interface. Whether closures generate them is OPEN.
 - Witness ledger COMPLETE: interference, no-cloning memory, entanglement (Q10, C-Q4) and contextuality are all ruled out from inherited data. The inherited bridge is classical-shadow. Full text: loop-results/2026-12-03_0515_trackQ_v10_RESULT.md. Local, unreviewed.
+
+
+## v11 (2026-12-03 07:15 MST): Q12, GPT specimen/herald KCBS realization vs Q11.2
+- GPT 7378401113/7379225015 formulas verified by hand: s/(1+s) one-closure success, and herald effect (u/6)P.
+- Q12.1 restriction dichotomy: with two non-commuting contexts retained, the state is the tracial restriction (score n/m). Otherwise (I) has pruned the sector to commutative. P1 never yields a non-tracial witness state.
+- Q12.2: specimens (selective instrument), a repeatable source, a dual carrier, a tensor product of carriers and a context draw are each outside P1, so they are SUPPLIED.
+- Q12.3: Q11.2 stands. The smallest postulate for contextuality is a selective non-restriction instrument (Q6.3(i) class) plus actualization. Full text: loop-results/2026-12-03_0715_trackQ_v11_RESULT.md. Local, unreviewed.

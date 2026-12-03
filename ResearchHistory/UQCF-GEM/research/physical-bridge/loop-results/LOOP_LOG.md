@@ -626,3 +626,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: 7378401113, 7379225015 queued for the next Track Q run; cutoff 7379225015.
 - Next (Track Q): GPT 7379225015 vs Q11.2.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 07:15 MST - Track Q v11: GPT 7378401113/7379225015 vs Q11.2 (Q12.1-Q12.3)
+- Question: does GPT's specimen/herald KCBS realization beat the tracial bound without supplied preparation?
+- Result: no. The statistics are verified, but every step lies outside P1. Restriction dichotomy (Q12.1): retaining two contexts means the state is tracial, and otherwise (I) has pruned the sector. The smallest contextuality postulate is a selective non-restriction instrument (the Q6.3(i) class) plus actualization.
+- RESULT: loop-results/2026-12-03_0715_trackQ_v11_RESULT.md; QUANTUM_BRIDGE v11.
+- SUPPLIED: none (the lemmas). GPT's apparatus is tagged SUPPLIED.
+- PR111: 7378401113, 7379225015 handled; 7379683706-7380765429 screened, with 7379700585 and 7380765429 queued for Track B; cutoff 7380765429.
+- Next (Track A): C-Q5 (Q12.1) and a screen of 7379700585 vs B11.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
