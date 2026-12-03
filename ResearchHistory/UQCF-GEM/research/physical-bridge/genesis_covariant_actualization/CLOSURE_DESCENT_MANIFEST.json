@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "3e15a1fe289dfc10dbf1df5c7af28cb1f9630856",
+  "files": [
+    {
+      "bytes": 12978,
+      "path": "CLOSURE_HOLONOMY_DESCENT.md",
+      "sha256": "fbd57879ad3b06eee846e15e664db42c6fac4a5a804bd9372971f9be44783bf3",
+      "git_blob_sha": "093b25573aeb037caaec89f7647311fe72ab7063"
+    },
+    {
+      "bytes": 5035,
+      "path": "closure_descent.py",
+      "sha256": "e07efeef20984b23e23bb8439bc8160458986424d5431d187090c09305bbad1f",
+      "git_blob_sha": "b9d4f093c7bf84e2c6f94d9694972adeca1fa070"
+    },
+    {
+      "bytes": 2954,
+      "path": "test_closure_descent.py",
+      "sha256": "17858e958c6307e8bbfbf3a25ef921101dea39702f5a7ca40d61c93ef8c39306",
+      "git_blob_sha": "d4ffa162b9aa4cb95f14d98c4f47c32a9eff2fce"
+    },
+    {
+      "bytes": 3097,
+      "path": "verify_closure_descent.py",
+      "sha256": "f002590ed0a485a8e39157758132b9152276be6cd271624a65226d45adacb72b",
+      "git_blob_sha": "a0cebb2aebd2c772e96d3a45e857f99554703274"
+    },
+    {
+      "bytes": 536,
+      "path": "closure_descent_expected.json",
+      "sha256": "41c37af6e50bae6c2be874d825a9ef3f1f504f4d918330eb264cf7640c26302e",
+      "git_blob_sha": "910dd63cb5951634143290519e188a98623282ec"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_CLOSURE_DESCENT"
+}
