@@ -122,3 +122,7 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q6.1: under (G)+pure P1, arm states are restrictions of one omega_0, so Delta = 0 on every common algebra. The Q4/Q5 pin pairs are a supplied two-pin layer, not inherited alternatives.
 - Q6.2: receiver arm dependence factors through the classical retained-algebra/owner label, so the quantum witness of the source is RULED OUT for the inherited class.
 - Q6.3: smallest postulate, re-scoped: (i) a non-restriction state-changing step, or (ii) a coherent superposition of source alternatives. Frame/copy (Q5) comes second. Full text: loop-results/2026-12-02_1613_trackQ_v5_RESULT.md. Local, unreviewed.
+
+
+## v5.1 erratum to Q5.3 (2026-12-02 17:15 MST; GPT 7359301095, 7361803769)
+- "Absent for commuting arms" is WITHDRAWN as a statement about the product-copy resource. Commuting states can be broadcast (correlated copies), but independent rho(x)rho from one preparation is impossible classically too. Noncommutativity adds only that even broadcasting is excluded. Corrected: the two-copy resource is barred in every model, and the strictly quantum part is the no-broadcasting exclusion.

@@ -496,3 +496,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none.
 - Next (Track A): corollary C-Q in THEOREM_NOGO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 17:15 MST - Track A v9: THEOREM_NOGO corollary C-Q; Q5.3 erratum
+- Question: fold Q6 into THEOREM_NOGO; resolve the Q5.3 broadcast-vs-product correction.
+- Result: C-Q (source dependence = classical label; no source quantum witness in inherited class). Q5.3 corrected append-only (product copies barred classically too; only no-broadcasting is strictly quantum). PR225 instrument = supplied instance of Q6.3(i).
+- RESULT: loop-results/2026-12-02_1715_trackA_v9_RESULT.md; THEOREM_NOGO v9; QUANTUM_BRIDGE v5.1.
+- SUPPLIED: none (C-Q).
+- Next (Track Q): local review of PR #225 vs forbidden imports.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

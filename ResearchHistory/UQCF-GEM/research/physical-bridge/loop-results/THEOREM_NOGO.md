@@ -127,3 +127,9 @@ The covariant-form proof of N also needs (4) schedule locality: off-cone post-so
 - A8.4 (derived; checks GPT 7356330573): the KCBS value (185/sqrt5+15)/46 depends only on rho_B, so it is the same in the matched product arm; what separates the arms is the non-marginal identification of the contexts via E_B(rho^2). Product arm: diagonal-phase stabilizer => covariant effects commute => classical model.
 - A8.5 (checks GPT 7357068184, Takesaki): an omega_rho-preserving CE onto B exists iff block product form, so noncommuting pin moments exclude it; P1 delivers rho_B, not the identifying relation.
 - Scope: N holds as stated for the covariant and tracial classes. Outside (nontracial pin + SUPPLIED B) the obstruction relocates to native pre-restriction delivery of a noncentral binding (OPEN). Local, unreviewed. Full text: loop-results/2026-12-02_1318_trackA_v8_RESULT.md.
+
+
+## v9 amendment (2026-12-02 17:15 MST, Track A: corollary C-Q)
+- C-Q: under (G),(I),(P1a),(R), omega^a_s = omega^b_s = omega_0 on every common algebra, and all receiver arm-dependence factors through the classical label (A^arm_s, r^arm, g^arm). Source contrasts are classical-shadow for any tower, and no source-dependent quantum witness exists in the inherited class. N1/N2 locate the label (cone), and C-Q says the label is all there is.
+- The Q4/Q5 controls are a supplied two-pin layer, outside (G) source alternatives.
+- Full text: loop-results/2026-12-02_1715_trackA_v9_RESULT.md. Local, unreviewed.
