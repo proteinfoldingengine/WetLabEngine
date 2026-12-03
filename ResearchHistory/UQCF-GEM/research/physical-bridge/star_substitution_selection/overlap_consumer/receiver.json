@@ -1,0 +1,471 @@
+{
+  "counts": {
+    "acquired_c_read_on_G_and_H": 228,
+    "c_read_overrides_ordinary_palette_at_G": 108,
+    "different_G_original_owners_at_return": 108,
+    "different_G_original_owners_at_suffix_join": 720,
+    "paired_complete_presentations": 720
+  },
+  "nodes": [
+    [
+      1,
+      4,
+      7,
+      10
+    ],
+    [
+      2,
+      3
+    ],
+    [],
+    [],
+    [
+      5,
+      6
+    ],
+    [],
+    [],
+    [
+      8,
+      9
+    ],
+    [],
+    [],
+    [
+      11,
+      14,
+      17
+    ],
+    [
+      12,
+      13
+    ],
+    [],
+    [],
+    [
+      15,
+      16
+    ],
+    [],
+    [],
+    []
+  ],
+  "original_binary": {
+    "frames": [
+      19,
+      20,
+      21,
+      22
+    ],
+    "functions_across_both_binary_swaps": {
+      "<genexpr>": 8,
+      "cross": 2,
+      "replace": 4,
+      "replace_role": 4,
+      "vertices": 4
+    },
+    "simultaneous_tip_counts": [
+      2,
+      2,
+      2,
+      1
+    ]
+  },
+  "persistent_ownership": {
+    "at_join": [
+      [
+        11,
+        11,
+        12,
+        13
+      ],
+      [
+        10,
+        10,
+        10,
+        10
+      ]
+    ],
+    "at_return": [
+      [
+        11,
+        11,
+        12,
+        13
+      ],
+      [
+        10,
+        10,
+        10,
+        10
+      ]
+    ],
+    "joins": [
+      0,
+      22
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "original_reads": [
+      {
+        "anchor": 3,
+        "local_tip_masks": [
+          3,
+          5
+        ],
+        "ordered_child_input": [
+          3,
+          4
+        ],
+        "selected": [
+          11,
+          14
+        ],
+        "unordered_child_palette": [
+          3,
+          4
+        ]
+      },
+      {
+        "anchor": 3,
+        "local_tip_masks": [
+          3,
+          5
+        ],
+        "ordered_child_input": [
+          3,
+          4
+        ],
+        "selected": [
+          11,
+          14
+        ],
+        "unordered_child_palette": [
+          3,
+          4
+        ]
+      }
+    ],
+    "originals": [
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        13,
+        4
+      ]
+    ],
+    "peer_variant_reads": [
+      {
+        "anchor": 4,
+        "local_tip_masks": [
+          5,
+          3
+        ],
+        "ordered_child_input": [
+          4,
+          3
+        ],
+        "selected": [
+          11,
+          14
+        ],
+        "unordered_child_palette": [
+          3,
+          4
+        ]
+      },
+      {
+        "anchor": 3,
+        "local_tip_masks": [
+          3,
+          5
+        ],
+        "ordered_child_input": [
+          3,
+          4
+        ],
+        "selected": [
+          11,
+          14
+        ],
+        "unordered_child_palette": [
+          3,
+          4
+        ]
+      }
+    ],
+    "suffix_frames": 19
+  },
+  "positive": {
+    "acquisition": {
+      "first_gain": 22,
+      "first_tip": 11,
+      "parent_gain": 9,
+      "role": 2,
+      "second_gain": 24,
+      "second_tip": 14
+    },
+    "changed_control_sites": [
+      14,
+      15,
+      17
+    ],
+    "entry": 30,
+    "factual_G_edits": [
+      [
+        11,
+        5,
+        "+"
+      ],
+      [
+        13,
+        5,
+        "+"
+      ],
+      [
+        13,
+        4,
+        "-"
+      ],
+      [
+        11,
+        4,
+        "-"
+      ],
+      [
+        11,
+        4,
+        "+"
+      ],
+      [
+        12,
+        4,
+        "+"
+      ],
+      [
+        12,
+        2,
+        "-"
+      ],
+      [
+        11,
+        2,
+        "-"
+      ],
+      [
+        11,
+        2,
+        "+"
+      ],
+      [
+        13,
+        2,
+        "+"
+      ],
+      [
+        13,
+        5,
+        "-"
+      ],
+      [
+        11,
+        5,
+        "-"
+      ]
+    ],
+    "holding_at_read": {
+      "10": [
+        2,
+        4,
+        5
+      ],
+      "11": [
+        2,
+        4
+      ],
+      "12": [
+        2
+      ],
+      "13": [
+        4
+      ],
+      "14": [
+        2,
+        5
+      ],
+      "15": [
+        2
+      ],
+      "16": [
+        5
+      ],
+      "17": [
+        4
+      ]
+    },
+    "intervened_G_read": {
+      "anchor": 4,
+      "local_tip_masks": [
+        5,
+        3
+      ],
+      "ordered_child_input": [
+        4,
+        2
+      ],
+      "selected": [
+        11,
+        14
+      ],
+      "unordered_child_palette": [
+        2,
+        4
+      ]
+    },
+    "order": [
+      0,
+      1,
+      3,
+      4,
+      2,
+      5
+    ],
+    "original_reads": [
+      {
+        "anchor": 3,
+        "local_tip_masks": [
+          3,
+          5
+        ],
+        "ordered_child_input": [
+          3,
+          4
+        ],
+        "selected": [
+          11,
+          14
+        ],
+        "unordered_child_palette": [
+          3,
+          4
+        ]
+      },
+      {
+        "anchor": 2,
+        "local_tip_masks": [
+          3,
+          5
+        ],
+        "ordered_child_input": [
+          2,
+          4
+        ],
+        "selected": [
+          11,
+          14
+        ],
+        "unordered_child_palette": [
+          2,
+          4
+        ]
+      }
+    ],
+    "peer_control_G_edits": [
+      [
+        12,
+        4,
+        "+"
+      ],
+      [
+        12,
+        2,
+        "-"
+      ],
+      [
+        13,
+        2,
+        "+"
+      ],
+      [
+        13,
+        4,
+        "-"
+      ]
+    ],
+    "peer_variant_reads": [
+      {
+        "anchor": 4,
+        "local_tip_masks": [
+          5,
+          3
+        ],
+        "ordered_child_input": [
+          4,
+          3
+        ],
+        "selected": [
+          11,
+          14
+        ],
+        "unordered_child_palette": [
+          3,
+          4
+        ]
+      },
+      {
+        "anchor": 2,
+        "local_tip_masks": [
+          3,
+          5
+        ],
+        "ordered_child_input": [
+          2,
+          4
+        ],
+        "selected": [
+          11,
+          14
+        ],
+        "unordered_child_palette": [
+          2,
+          4
+        ]
+      }
+    ],
+    "unchanged_G_read": {
+      "anchor": 2,
+      "local_tip_masks": [
+        3,
+        5
+      ],
+      "ordered_child_input": [
+        2,
+        4
+      ],
+      "selected": [
+        11,
+        14
+      ],
+      "unordered_child_palette": [
+        2,
+        4
+      ]
+    }
+  }
+}
