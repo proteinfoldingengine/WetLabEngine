@@ -663,3 +663,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: 7380765429 handled. 7384954486, 7384996706 and 7385869743 screened, with 7384954486 and 7385869743 queued for Track Q (with 7384297950). Cutoff 7385869743.
 - Next (Track Q): the relative-commutant record-writer items vs C-Q4.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-03 11:17 MST - Track Q v13: record writer vs C-Q4 (Q14.1-Q14.3)
+- Question: does GPT's "latent capacity, no endogenous writer" agree with C-Q4, and what does a provenance record need?
+- Result: yes, it agrees. Kraus in A_n cannot write into A_n'∩A_0 (Q14.1). A writer needs a controlled coupling P_a⊗U_a with a supplied label-to-record map, i.e. the copy-gate class (Q14.2). The record postulate is strictly above the witness postulate Q6.3(i) (Q14.3).
+- RESULT: loop-results/2026-12-03_1117_trackQ_v13_RESULT.md; QUANTUM_BRIDGE v13.
+- SUPPLIED: none (the lemmas). GPT's instruments and pointers are tagged SUPPLIED.
+- PR111: 7384297950, 7384954486 and 7385869743 handled. 7386674419 and 7386810644 queued for Track Q. 7386964384 and 7387431180 screened. Cutoff 7387431180.
+- Next (Track A): freeze C-Q6 with a mutation self-check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
