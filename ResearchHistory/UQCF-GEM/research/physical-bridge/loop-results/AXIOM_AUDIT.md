@@ -131,3 +131,8 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 - B10.2: if the orbit is computed from the post-source stabilizer, (4) fails. Witness: C^4 under the rule "uniform over the minimal-size orbits" gives Δ = 1/3 on the off-cone event "p and q merged". Mutation (equal cone spectra): Δ = 0. This is the stochastic form of W1.
 - B10.3: the averaged step is not a conditional expectation, so P1 requires a retained classical label.
 - (4) stays POSTULATE. The endogenous-launch gap is exactly the draw.
+
+
+## v10a (2026-12-03 00:25 MST, Track B): correction of B10.1's scope (GPT 7370497071, verified)
+- B10.1's "exactly when" is withdrawn. A fixed-before orbit is a SUFFICIENT instance. The exact stochastic form is (4s): the conditional law of the next off-cone action, given any common positive-probability off-cone prefix, is independent of the source arm. Deterministic (4) is the point-mass case. Equal one-stage marginals do not suffice (witness (U, U⊕h)). Scope: an iff for recorded off-cone schedule words, not for a lossy receiver interface.
+- B10.2 and B10.3 stand. (4)/(4s) stays POSTULATE. The endogenous-launch gap is still the draw.

@@ -559,3 +559,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: the draw (actualization postulate).
 - Next (Track Q): does the retained label of B10.3 have a coherent counterpart, or are B10.3 and Q8 together enough to force the label to be classical?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 00:25 MST - Track B v10a: correction to B10.1's scope (prompted by GPT 7370497071)
+- Question: is B10.1's "exactly when the orbit is fixed before the alternative" correct?
+- Result: no. Fixed-before is sufficient, not necessary. The exact condition is (4s): the conditional off-cone action kernels agree on every common positive-probability prefix (chain rule; an iff for recorded off-cone words). Equal one-stage marginals are too weak (the (U, U⊕h) witness). B10.2, B10.3 and the launch-gap conclusion stand.
+- RESULT: loop-results/2026-12-03_0025_trackB_v10a_RESULT.md; AXIOM_AUDIT v10a.
+- SUPPLIED: the draws, schedule and reader in the controls.
+- Next (Track Q): a coherent counterpart of the retained label.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
