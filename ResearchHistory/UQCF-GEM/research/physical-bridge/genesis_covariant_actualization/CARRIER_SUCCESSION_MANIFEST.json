@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "4a60f8c3db35c8c739c5c2b237073e8f8771d9b7",
+  "files": [
+    {
+      "bytes": 4085,
+      "path": "CARRIER_SUCCESSION.md",
+      "sha256": "27a437a9b300fe64cb57af6b9512f64c240e4e853958393f035bf2897fa7710f",
+      "git_blob_sha": "92e6b3a11512848b120aeca156a7f6f33bc62615"
+    },
+    {
+      "bytes": 2572,
+      "path": "carrier_succession.py",
+      "sha256": "f7928405c64bc736c3e17aceff41e472a16e5330e8303318d3a2a2dc2f951298",
+      "git_blob_sha": "cb16883e459987cd47a10f3f36f1d896e5f70883"
+    },
+    {
+      "bytes": 1601,
+      "path": "test_carrier_succession.py",
+      "sha256": "a5b993340f467250f59d1c3bd07db16fd299e136605ca2efe8935f7d6c344c02",
+      "git_blob_sha": "05e11edfbfc2cf1e1393eeeb047d72341ca4d38e"
+    },
+    {
+      "bytes": 1164,
+      "path": "verify_carrier_succession.py",
+      "sha256": "654801b0d31479fede0b7c8ff980b7757ee6ce0d4603f5e8f1fd00bf09a5b717",
+      "git_blob_sha": "7ad76aa9cb309f3c1c6fd0cf7dee5e4cf8fcd815"
+    },
+    {
+      "bytes": 688,
+      "path": "carrier_succession_expected.json",
+      "sha256": "ab5664bd64c09072146b7845cc7b07b1915e63b60703210938de528475a3c621",
+      "git_blob_sha": "8f15c12dd87b72f67ccac293c0310ccf1c6f5ce8"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_CARRIER_SUCCESSION"
+}
