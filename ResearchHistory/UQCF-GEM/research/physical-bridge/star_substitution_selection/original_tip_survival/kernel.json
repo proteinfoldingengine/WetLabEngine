@@ -1,0 +1,202 @@
+{
+  "exact": {
+    "compact_surviving": 2,
+    "directed_transitions": 290,
+    "forks": [
+      {
+        "holdings": [
+          3,
+          3,
+          3
+        ],
+        "only_positive_word": [
+          [
+            2,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "owners": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "prior_lost": 0,
+        "viable_immediate_moves": [
+          [
+            1,
+            0,
+            "-"
+          ],
+          [
+            2,
+            0,
+            "-"
+          ]
+        ]
+      },
+      {
+        "holdings": [
+          3,
+          3,
+          3
+        ],
+        "only_positive_word": [
+          [
+            2,
+            1,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "owners": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          2
+        ],
+        "prior_lost": 1,
+        "viable_immediate_moves": [
+          [
+            1,
+            1,
+            "-"
+          ],
+          [
+            2,
+            1,
+            "-"
+          ]
+        ]
+      }
+    ],
+    "reachable_augmented_states": 115,
+    "viable": 27
+  },
+  "excursion_one": {
+    "compact_surviving": 2,
+    "directed_transitions": 386,
+    "forks": [
+      {
+        "holdings": [
+          3,
+          3,
+          3
+        ],
+        "only_positive_word": [
+          [
+            2,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "owners": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "prior_lost": 0,
+        "viable_immediate_moves": [
+          [
+            1,
+            0,
+            "-"
+          ],
+          [
+            2,
+            0,
+            "-"
+          ]
+        ]
+      },
+      {
+        "holdings": [
+          3,
+          3,
+          3
+        ],
+        "only_positive_word": [
+          [
+            2,
+            1,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "owners": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          2
+        ],
+        "prior_lost": 1,
+        "viable_immediate_moves": [
+          [
+            1,
+            1,
+            "-"
+          ],
+          [
+            2,
+            1,
+            "-"
+          ]
+        ]
+      }
+    ],
+    "reachable_augmented_states": 133,
+    "viable": 27
+  }
+}

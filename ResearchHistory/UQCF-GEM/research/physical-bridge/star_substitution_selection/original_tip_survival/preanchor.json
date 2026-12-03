@@ -1,0 +1,185 @@
+{
+  "counts": {
+    "opposite_first_positive_source_after_table_agrees": 360,
+    "same_full_state_and_remaining_physical_path": 720,
+    "same_two_positive_sources_after_table_agrees": 360
+  },
+  "examples": {
+    "0": {
+      "histories": [
+        {
+          "anchor_frames": [
+            3,
+            52
+          ],
+          "first_three": [
+            [
+              3,
+              1,
+              "+",
+              []
+            ],
+            [
+              2,
+              0,
+              "-",
+              [
+                2
+              ]
+            ],
+            [
+              3,
+              0,
+              "-",
+              [
+                3
+              ]
+            ]
+          ],
+          "original_at_each_tip_on_first_read": [
+            [
+              1
+            ],
+            []
+          ],
+          "steps": 74
+        },
+        {
+          "anchor_frames": [
+            3,
+            52
+          ],
+          "first_three": [
+            [
+              2,
+              1,
+              "+",
+              []
+            ],
+            [
+              2,
+              0,
+              "-",
+              [
+                2
+              ]
+            ],
+            [
+              3,
+              0,
+              "-",
+              [
+                3
+              ]
+            ]
+          ],
+          "original_at_each_tip_on_first_read": [
+            [],
+            [
+              1
+            ]
+          ],
+          "steps": 74
+        }
+      ],
+      "order": [
+        1,
+        0,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "1": {
+      "histories": [
+        {
+          "anchor_frames": [
+            3,
+            56
+          ],
+          "first_three": [
+            [
+              3,
+              1,
+              "+",
+              []
+            ],
+            [
+              2,
+              1,
+              "-",
+              [
+                2
+              ]
+            ],
+            [
+              3,
+              1,
+              "-",
+              []
+            ]
+          ],
+          "original_at_each_tip_on_first_read": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "steps": 78
+        },
+        {
+          "anchor_frames": [
+            3,
+            56
+          ],
+          "first_three": [
+            [
+              2,
+              1,
+              "+",
+              []
+            ],
+            [
+              2,
+              1,
+              "-",
+              []
+            ],
+            [
+              3,
+              1,
+              "-",
+              [
+                3
+              ]
+            ]
+          ],
+          "original_at_each_tip_on_first_read": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ],
+          "steps": 78
+        }
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "outer_child_order_control": {
+    "anchor_before_source": 12,
+    "source_before_anchor": 12
+  }
+}
