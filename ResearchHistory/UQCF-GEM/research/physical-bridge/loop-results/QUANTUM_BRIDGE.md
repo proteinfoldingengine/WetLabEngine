@@ -177,3 +177,8 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q15.1: branch maps fix the writer only up to (I⊗D_theta). The phase gauge lies inside C-Q6's supplied a->U_a, and phase readout needs a supplied pointer observable.
 - Q15.2: one-sided closure gives C_n <= 2rho^n/(1+rho^{2n}). Strict pruning depletes correlation, and renewal needs the C-Q6 joint (outside-A_n) writer.
 - Smallest postulate unchanged; witness ledger unchanged.
+
+## v15 amendment (2026-12-03 15:18 MST, Track Q: holonomy and defect completion, Q16.1-Q16.2)
+- Q16.1: a nonreal Bargmann invariant needs noncommuting event projectors. Inherited central data has zero holonomy, so it is a witness for supplied representatives only (noncommutativity class, already in the ledger).
+- Q16.2: a local instrument on a Bell pair gives average concurrence sum|det K_a| <= 1, with equality iff no pruning, independent of the completion gauge. Renewal needs the C-Q6 joint writer.
+- Smallest postulate unchanged.
