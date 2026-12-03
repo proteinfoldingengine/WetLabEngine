@@ -142,3 +142,6 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 - B11.1: no inherited clause is a step generator. Routine choice and rank target are SUPPLIED in §2, and the identity step is admissible (Q887/L8).
 - B11.2: the order of (I) is receiver gauge. Chains with the same terminal A_N give the same ω_N and the same grades. Example: C^4 with commuting merges {12} and {34}. Mutation: a supplied retained order label gives contrast 1.
 - B11.3: the open item is CLOSED. P1 contains no inherited global schedule (no schedule at all), so (4)/(4s) is independent of (G), (I), (P1) and (R) and stays POSTULATE. The endogenous-launch gap is the absence of a generator. Full text: loop-results/2026-12-03_0615_trackB_v11_RESULT.md. Local, unreviewed.
+
+## v12 amendment (2026-12-03 10:19 MST, Track B: safety vs liveness, B12.1-B12.3)
+- B12.1: no stutter-closed (safety) clause can force launch, since the identity step is admissible (L8/Q887). This covers GPT 7380765429 positive-only loss law, persistence laws, and (4). B12.2: any launch-forcing clause without a generator is a liveness/fairness clause, i.e. a scheduling postulate (SUPPLIED). B12.3: the launch gap closes only by a derived generator (absent, B11.1) or a supplied fairness postulate. Full text: loop-results/2026-12-03_1019_trackB_v12_RESULT.md. Local, unreviewed.
