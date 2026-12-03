@@ -505,3 +505,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none (C-Q).
 - Next (Track Q): local review of PR #225 vs forbidden imports.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 18:21 MST - Track Q v6: PR #225 local review; tower-relative freeze Q7.1
+- Question: does PR #225 hide forbidden imports, and does its state-only freeze survive with the inherited tower restored?
+- Result: Q7.1, under which deterministic K-covariant launches from a pin in the path algebra P stay in P (abelian, so classical-shadow). PR #225 Thm 3.1 is verified, with no hidden forbidden import and ledger objections O1–O3. Local; a public review needs Engineering's decision on the exact sha.
+- RESULT: loop-results/2026-12-02_1821_trackQ_v6_RESULT.md; QUANTUM_BRIDGE v6.
+- SUPPLIED: none (Q7.1). PR #225's escapes are tagged SUPPLIED.
+- Next (Track A): Q7.1 as lemma L21 in THEOREM_NOGO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

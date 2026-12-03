@@ -126,3 +126,9 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 
 ## v5.1 erratum to Q5.3 (2026-12-02 17:15 MST; GPT 7359301095, 7361803769)
 - "Absent for commuting arms" is WITHDRAWN as a statement about the product-copy resource. Commuting states can be broadcast (correlated copies), but independent rho(x)rho from one preparation is impossible classically too. Noncommutativity adds only that even broadcasting is excluded. Corrected: the two-copy resource is barred in every model, and the strictly quantum part is the no-broadcasting exclusion.
+
+
+## v6 (2026-12-02 18:21 MST): Q7, PR #225 local review and tower-relative freeze
+- Q7.1 (DERIVED, local): if F is deterministic and covariant under the inherited tower group K, then U(A_m ∩ A_{m+1}') ⊆ K for all m. The relative commutants generate B with B' = P, the abelian Bratteli path algebra. For a pin ρ ∈ P (e.g. 1/d), F(ρ) ∈ P, so every deterministic tower-covariant launch is classical-shadow. Mutation control: dropping U(R_0) from K allows a noncentral output.
+- PR #225 (a156bf92): Thm 3.1 verified. No forbidden import is presented as derived. Objections: O1, full M_d and U(d) covariance are mis-tagged as inherited; O2, the "canonical" Haar ray instrument is canonical only once the tower is forgotten; O3, d ≤ 3 rests on SUPPLIED least-pruning and no-spectator premises. The holonomy and no-broadcasting features are quantum only under SUPPLIED coherent consumption and actualization.
+- Smallest postulate sharpened: the step must be non-deterministic or non-K-covariant (Q6.3(i)). Full text: loop-results/2026-12-02_1821_trackQ_v6_RESULT.md. Local, unreviewed.
