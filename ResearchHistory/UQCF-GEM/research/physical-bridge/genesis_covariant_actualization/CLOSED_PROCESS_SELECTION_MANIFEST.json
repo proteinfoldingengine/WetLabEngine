@@ -5,27 +5,32 @@
     {
       "bytes": 12459,
       "path": "CLOSED_PROCESS_SELECTION.md",
-      "sha256": "a4e8eac0eb1beb0c2e4e37f1a183a7e0b927def231b5605d7338e7e05f405d86"
+      "sha256": "a4e8eac0eb1beb0c2e4e37f1a183a7e0b927def231b5605d7338e7e05f405d86",
+      "git_blob_sha": "14516a128eb0e2c5951761281becde3f3e1104b9"
     },
     {
       "bytes": 3420,
       "path": "closed_process_selection.py",
-      "sha256": "34b8d380366e17e481a3b6777892aa87429ea83474f4ceacc661f866a17d1882"
+      "sha256": "34b8d380366e17e481a3b6777892aa87429ea83474f4ceacc661f866a17d1882",
+      "git_blob_sha": "f2228278b43e7d174322e82135d899fe49fdd315"
     },
     {
       "bytes": 2617,
       "path": "test_closed_process_selection.py",
-      "sha256": "9964c045c4b8f4af795019170221be65cc6669aab9f949213ff97985760c2ae3"
+      "sha256": "9964c045c4b8f4af795019170221be65cc6669aab9f949213ff97985760c2ae3",
+      "git_blob_sha": "152db63c5e19233f9a91c89d1e28174f7eb5413e"
     },
     {
       "bytes": 2870,
       "path": "verify_closed_process_selection.py",
-      "sha256": "d18fda40868724805729adfa012c129e8c622a6b069ded1ac06eac015f743d7b"
+      "sha256": "d18fda40868724805729adfa012c129e8c622a6b069ded1ac06eac015f743d7b",
+      "git_blob_sha": "c9de110ecd62cc56f3837180c8fba8389f8796db"
     },
     {
       "bytes": 777,
       "path": "closed_process_selection_expected.json",
-      "sha256": "7f11ba4cf6b7070a3cb12512413c7563500dc9e13c26723adfa2c0ec81628819"
+      "sha256": "7f11ba4cf6b7070a3cb12512413c7563500dc9e13c26723adfa2c0ec81628819",
+      "git_blob_sha": "190aa78cace6e43491283613659373becebca672"
     }
   ],
   "native_bridge_status": "NOT_DERIVED",
