@@ -22,7 +22,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.github/scripts/
-            /ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution-selection/
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/
             /ResearchHistory/UQCF-GEM/foundational-closure-verification/
             /ResearchHistory/UQCF-GEM/demos/v16.2*/
             /ResearchHistory/UQCF-GEM/demos/v16.3*/
