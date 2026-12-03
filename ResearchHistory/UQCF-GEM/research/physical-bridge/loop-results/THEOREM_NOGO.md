@@ -58,6 +58,7 @@ Precise limits. N1 and N2 are claims about the inherited structure only. They ma
 | L20 | On-cone X: common X zero (L16); cross-history matching supplied; covariant inclusion typing X in Z(A_n)p = Cp (grade form); omega_0 typing X = f(rho_p), Delta a function of block spectra = (omega_0, inclusions) | Track A v5 | PROVED (local, unreviewed) |
 | L21 | Tower-relative freeze: deterministic K-covariant F has F(rho) in (K_rho)'; U(A_m cap A_{m+1}') in K gives commutant = abelian path algebra P; rho in P => F(rho) in P (classical-shadow). Fails for non-path pins only via restriction data (C-Q) | Track Q v6 / Track A v10 | PROVED (local, unreviewed) |
 | C-Q2 | Coherent extension of P1 branches over a non-singleton K-orbit is not inherited: cross terms depend on supplied carrier, coherence level and environment rep/intertwiner (Q8.1-Q8.4) | Track Q v7 / Track A v11 | PROVED (local, unreviewed) |
+| C-Q3 | Central actualization label record: under (I), P_B in Z(A_{n+1}) makes label coherence invisible to every later accessible effect; non-central record readable by nested tilted pinching, contrast sqrt(delta(1/2-delta)) | Track Q v8 / Track A v12 (GPT 7372383794) | PROVED (local, unreviewed) |
 
 Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived candidate (withdrawn Q883); Q885.5 (withdrawn Q886).
 
@@ -146,3 +147,7 @@ The covariant-form proof of N also needs (4) schedule locality: off-cone post-so
 ## v11 amendment (2026-12-02 22:20 MST, Track A: corollary C-Q2)
 - C-Q2: a coherent extension of P1 branches over a non-singleton K-orbit is not inherited. Its cross terms depend on the supplied flag carrier, the coherence level (GPT 7366645129), and the environment representation and intertwiner (Q8.1 Kraus rank ≥ 2; Q8.2; Q8.4 covariant-dilation check: trivial π_E gives U(r) freedom, multiplicity-free π_E gives phase freedom with P(+) over [0,1], and irreducible π_E fixes the value only as a function of the supplied π_E). Mutation: for rank-one instrument elements only dephasing freedom remains.
 - With C-Q, L21 and B9.2, the smallest extra postulate is actualization, and every quantum witness needs more supplied structure. Full text: loop-results/2026-12-02_2220_trackA_v11_RESULT.md. Local, unreviewed.
+
+
+## v12 amendment (2026-12-03 02:25 MST, Track A: corollary C-Q3)
+- C-Q3: under (I), if the actualization label sectors P_B are central in the record algebra A_{n+1}, then for every m ≥ n+1 and every a ∈ A_m we have a = Σ P_B a P_B, so a coherent label and a dephased label give identical statistics. No dilation, label-control or persistence premise is needed. Sharp: if P_B is non-central, a nested tilted pinching reads coherence with contrast √(δ(1/2−δ)) at label error δ (GPT 7372383794, verified). This replaces Q9.2's label-control premise. Q9.1 and Q9.3 stand. Full text: loop-results/2026-12-03_0225_trackA_v12_RESULT.md. Local, unreviewed.
