@@ -1,0 +1,77 @@
+name: UQCF fixed presentation role record review
+on:
+  push:
+    branches: [research/fixed-presentation-role-record]
+    paths:
+      - '.github/workflows/uqcf-fixed-presentation-role-record-review.yml'
+      - '.github/scripts/uqcf_fixed_presentation_role_record_review.py'
+permissions:
+  contents: read
+env:
+  UQCF_WORKFLOW_SHA: ${{ github.workflow_sha }}
+jobs:
+  integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: &checkout
+          ref: ${{ github.sha }}
+          fetch-depth: 220
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/scripts/
+            /ResearchHistory/UQCF-GEM/AGENTS.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/DIRECTION_UPDATE_2026_10_21.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/STANDING_DIRECTIVE.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/midpoint_original_custody/
+            /ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/
+      - run: python3 -B .github/scripts/uqcf_fixed_presentation_role_record_review.py integrity
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fixed-presentation-role-record-integrity
+          path: fixed_presentation_role_record_review_evidence/
+          if-no-files-found: error
+  independent-review:
+    needs: integrity
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: *checkout
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: fixed-presentation-role-record-integrity
+          path: fixed_presentation_role_record_review_evidence/
+      - name: Review the frozen remote-write theorem, chronology and access boundary
+        run: python3 -B .github/scripts/uqcf_fixed_presentation_role_record_review.py review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: fixed-presentation-role-record-review
+          path: fixed_presentation_role_record_review_evidence/
+          if-no-files-found: error
+  publication:
+    needs: independent-review
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: *checkout
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: fixed-presentation-role-record-review
+          path: fixed_presentation_role_record_review_evidence/
+      - run: python3 -B .github/scripts/uqcf_fixed_presentation_role_record_review.py audit
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: fixed-presentation-role-record-publication
+          path: fixed_presentation_role_record_review_evidence/
+          if-no-files-found: error
+      - name: Check the analytical verdict
+        run: python3 -c "import json; assert json.load(open('fixed_presentation_role_record_review_evidence/verdict.json'))['verdict'] == 'ACCEPTED'"
