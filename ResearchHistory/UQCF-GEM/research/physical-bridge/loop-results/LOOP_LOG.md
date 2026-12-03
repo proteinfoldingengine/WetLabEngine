@@ -672,3 +672,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: 7384297950, 7384954486 and 7385869743 handled. 7386674419 and 7386810644 queued for Track Q. 7386964384 and 7387431180 screened. Cutoff 7387431180.
 - Next (Track A): freeze C-Q6 with a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-03 12:18 MST - Track A v15: C-Q6 (Q14 frozen, mutation self-check)
+- Question: does Q14 hold when frozen, and which hypotheses are load-bearing?
+- Result: yes, with a correction. The converse lands in the double relative commutant (A_n'∩A_0)'∩A_0, not A_n, and needs no unitality. The product premise is load-bearing (the inherited C-Q4 correlation gives classical conditioning, not a write). Q14.2 and Q14.3 stand. N is unchanged.
+- RESULT: loop-results/2026-12-03_1218_trackA_v15_RESULT.md; THEOREM_NOGO v15 (C-Q6).
+- SUPPLIED: none (the mutation controls are SUPPLIED).
+- PR111: 7388282076, 7388614809 and 7389024394 screened. 7388420938 queued for Track Q with 7386674419 and 7386810644. Cutoff 7389024394.
+- Next (Track Q): those three vs C-Q6.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
