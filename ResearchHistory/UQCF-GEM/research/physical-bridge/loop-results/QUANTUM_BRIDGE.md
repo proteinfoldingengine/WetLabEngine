@@ -166,3 +166,6 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q12.1 restriction dichotomy: with two non-commuting contexts retained, the state is the tracial restriction (score n/m). Otherwise (I) has pruned the sector to commutative. P1 never yields a non-tracial witness state.
 - Q12.2: specimens (selective instrument), a repeatable source, a dual carrier, a tensor product of carriers and a context draw are each outside P1, so they are SUPPLIED.
 - Q12.3: Q11.2 stands. The smallest postulate for contextuality is a selective non-restriction instrument (Q6.3(i) class) plus actualization. Full text: loop-results/2026-12-03_0715_trackQ_v11_RESULT.md. Local, unreviewed.
+
+## v12 amendment (2026-12-03 09:13 MST, Track Q: GPT predictive-state and branch-weight items, Q13.1-Q13.3)
+- Q13.1: GPT predictive-state carrier = supplied Kraus instrument (Q6.3(i) class); rebit carrier admits a noncontextual model (dim 2). Q13.2: phase-aligned overlap gamma = Bhattacharyya coefficient BC(p,q), so copy readout of p_n=(4/9)^n costs Theta((9/4)^n) classically as well (quantum/classical copy ratio bounded, -> 2). Q13.3: witness ledger and smallest postulate unchanged. Full text: loop-results/2026-12-03_0913_trackQ_v12_RESULT.md. Local, unreviewed.

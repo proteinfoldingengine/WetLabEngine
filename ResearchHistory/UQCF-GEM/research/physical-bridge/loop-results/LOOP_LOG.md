@@ -645,3 +645,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: 7379700585 is consistent with B11.1/B11.3 (silent repair = no generator; case 25 = supplied obstruction). 7380765429 is still queued for Track B. 7381252685-7382491820 screened, with 7381588454 and 7382408956 queued for Track Q. Cutoff 7382491820.
 - Next (Track Q): 7381588454 / 7382408956 vs the witness ledger.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-03 09:13 MST - Track Q v12: GPT predictive-state / branch-weight vs the ledger (Q13.1-Q13.3)
+- Question: does GPT 7381588454 or 7382408956 give a quantum witness, or move the smallest postulate?
+- Result: no. The predictive state is the supplied Kraus-instrument class (rebit, noncontextual). The branch-weight cost is classical-shadow, since gamma = BC(p,q) exactly and classical sampling needs at most about twice the copies. The ledger is unchanged.
+- RESULT: loop-results/2026-12-03_0913_trackQ_v12_RESULT.md; QUANTUM_BRIDGE v12.
+- SUPPLIED: none (the lemmas). GPT's Kraus operators and copies are tagged SUPPLIED.
+- PR111: 7381588454 and 7382408956 handled. 7383302617, 7384092891 and 7384297950 screened, with 7384297950 queued for Track Q. Cutoff 7384297950.
+- Next (Track B): 7380765429 vs B11; launch-gap generator audit.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
