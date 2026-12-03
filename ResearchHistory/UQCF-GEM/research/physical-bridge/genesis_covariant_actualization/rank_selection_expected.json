@@ -1,0 +1,22 @@
+{
+  "d4_triad_spectator_lower_bound": 1,
+  "dimension": 3,
+  "invariant_rank_simplex_dimension": 1,
+  "least_pruning_rank": 2,
+  "minimum_internal_holonomy_pair": [
+    3,
+    2
+  ],
+  "qutrit_rank_two_loss_is_log_3_over_2": true,
+  "rank_one_average_state_coefficient": 0.25,
+  "rank_one_average_trace_coefficient": 0.25,
+  "rank_one_support_entropy_loss": 1.09861228867,
+  "rank_two_average_state_coefficient": 0.625,
+  "rank_two_average_trace_coefficient": 0.125,
+  "rank_two_support_entropy_loss": 0.405465108108,
+  "status": "PASS",
+  "triadic_irreducible_pair": [
+    3,
+    2
+  ]
+}
