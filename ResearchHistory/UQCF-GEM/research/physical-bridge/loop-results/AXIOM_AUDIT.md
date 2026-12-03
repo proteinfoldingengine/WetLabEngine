@@ -124,3 +124,10 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 - B9.1: a deterministic covariant P1 step picks a K_{n,ρ}-fixed target (a singleton orbit), or a K-invariant orbit-global algebra.
 - B9.2 trichotomy: (a) a fixed target is native, (4)-compatible, and classical (L21/C-Q); (b) selecting from a non-singleton orbit is a SUPPLIED target address, or a classical mixture; (c) orbit-global action is the W1 global schedule, and violates (4) iff the orbit straddles the cone. Hand checks: on M_4 ⊃ M_2⊗1 a tracial pin has no fixed masa, while σ⊗1/2 fixes σ's masa. Mutation: dropping U(A_1) from K makes every masa look native.
 - (4) stays POSTULATE. The launch gap is not exactly orbit selection: it is (b) ∪ (c), and (a) is classical. Full text: loop-results/2026-12-02_2020_trackB_v9_RESULT.md. Local, unreviewed.
+
+
+## v10 (2026-12-02 23:15 MST, Track B): uniform actualization vs (4)
+- B10.1: if the orbit O is fixed before the alternative, uniform actualization satisfies (4) and N1 survives, since off-cone contrast is affine and therefore averages to 0. The weights are derived as the unique K-invariant probability measure. The draw is SUPPLIED.
+- B10.2: if the orbit is computed from the post-source stabilizer, (4) fails. Witness: C^4 under the rule "uniform over the minimal-size orbits" gives Δ = 1/3 on the off-cone event "p and q merged". Mutation (equal cone spectra): Δ = 0. This is the stochastic form of W1.
+- B10.3: the averaged step is not a conditional expectation, so P1 requires a retained classical label.
+- (4) stays POSTULATE. The endogenous-launch gap is exactly the draw.

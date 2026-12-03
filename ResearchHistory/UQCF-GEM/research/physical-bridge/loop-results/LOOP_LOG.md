@@ -550,3 +550,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none.
 - Next (Track B): is uniform-weight actualization over a cone-straddling orbit compatible with (4)?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 23:15 MST - Track B v10: uniform actualization over a cone-straddling orbit vs (4) (B10.1-B10.3)
+- Question: is uniform-weight actualization over a cone-straddling K-orbit compatible with (4) schedule locality?
+- Result: compatible exactly when the orbit and weights are fixed before the alternative (B10.1). The weights are then derived (unique K-invariant measure), but the draw is supplied. Recomputing the orbit from the post-source state is a stochastic W1 that breaks (4): an address-free C^4 witness gives Δ = 1/3 at an off-cone event, and Δ = 0 under the mutation (B10.2). The averaged channel is not a conditional expectation (Bloch λ = 1/3; C^4 eigenvalue 2/3), so the label must be retained for P1 (B10.3).
+- RESULT: loop-results/2026-12-02_2315_trackB_v10_RESULT.md; AXIOM_AUDIT v10.
+- SUPPLIED: the draw (actualization postulate).
+- Next (Track Q): does the retained label of B10.3 have a coherent counterpart, or are B10.3 and Q8 together enough to force the label to be classical?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
