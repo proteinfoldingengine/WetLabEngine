@@ -138,3 +138,9 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q8.1: every proper P1 branch has Kraus rank ≥ 2, since a rank-one TP map is unitary and unitary steps do not prune (B5.2).
 - Q8.2: at full flag coherence, the K-covariant uniform-flag probability still depends on the Kraus implementation. Qubit control: P(+) = 1 vs (1+1/√2)/2 for the same pinching; the dephased value is 1/2. This adds to GPT 7366645129 (coherence level not fixed).
 - Q8.3: coherent selection = actualization + coherence + implementation + reader, so actualization is strictly smaller and remains the smallest extra postulate. An interference witness exists only with supplied carrier, implementation and reader; from inherited data it is RULED OUT. Full text: loop-results/2026-12-02_2120_trackQ_v7_RESULT.md. Local, unreviewed.
+
+
+## v8 (2026-12-03 01:15 MST): retained actualization label (Q9.1-Q9.3)
+- Q9.1: the system marginal equals Φ̄ regardless of label coherence. Q9.2: label-controlled (P1-preserving) dynamics commute with label dephasing, so coherence is seen only by a SUPPLIED non-commuting reader. Q9.3: the label family is commuting, hence broadcastable, so it gives no no-cloning-compatible memory witness.
+- Witness ledger: interference is ruled out from inherited data (Q8.3); no-cloning memory is ruled out for the label (Q9.3); contextuality and entanglement across the derived A2 relative commutant are OPEN.
+- Smallest extra postulate: actualization, one classical label, unchanged and now shared by the launch and the bridge.
