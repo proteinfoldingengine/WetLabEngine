@@ -132,3 +132,9 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q7.1 (DERIVED, local): if F is deterministic and covariant under the inherited tower group K, then U(A_m ∩ A_{m+1}') ⊆ K for all m. The relative commutants generate B with B' = P, the abelian Bratteli path algebra. For a pin ρ ∈ P (e.g. 1/d), F(ρ) ∈ P, so every deterministic tower-covariant launch is classical-shadow. Mutation control: dropping U(R_0) from K allows a noncentral output.
 - PR #225 (a156bf92): Thm 3.1 verified. No forbidden import is presented as derived. Objections: O1, full M_d and U(d) covariance are mis-tagged as inherited; O2, the "canonical" Haar ray instrument is canonical only once the tower is forgotten; O3, d ≤ 3 rests on SUPPLIED least-pruning and no-spectator premises. The holonomy and no-broadcasting features are quantum only under SUPPLIED coherent consumption and actualization.
 - Smallest postulate sharpened: the step must be non-deterministic or non-K-covariant (Q6.3(i)). Full text: loop-results/2026-12-02_1821_trackQ_v6_RESULT.md. Local, unreviewed.
+
+
+## v7 (2026-12-02 21:20 MST): Q8, coherent orbit selection vs actualization
+- Q8.1: every proper P1 branch has Kraus rank ≥ 2, since a rank-one TP map is unitary and unitary steps do not prune (B5.2).
+- Q8.2: at full flag coherence, the K-covariant uniform-flag probability still depends on the Kraus implementation. Qubit control: P(+) = 1 vs (1+1/√2)/2 for the same pinching; the dephased value is 1/2. This adds to GPT 7366645129 (coherence level not fixed).
+- Q8.3: coherent selection = actualization + coherence + implementation + reader, so actualization is strictly smaller and remains the smallest extra postulate. An interference witness exists only with supplied carrier, implementation and reader; from inherited data it is RULED OUT. Full text: loop-results/2026-12-02_2120_trackQ_v7_RESULT.md. Local, unreviewed.

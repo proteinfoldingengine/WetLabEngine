@@ -532,3 +532,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none.
 - Next (Track Q): is coherent orbit selection a smaller postulate than actualization, with an interference witness?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 21:20 MST - Track Q v7: coherent orbit selection strictly larger than actualization (Q8.1-Q8.3)
+- Question: is coherent (non-mixture) orbit selection a smaller postulate than actualization, and does it give an interference witness?
+- Result: no, it is strictly larger. P1 branches have Kraus rank ≥ 2, so the coherent extension depends on the supplied implementation, even at full coherence. Witness: exists only under supplied carrier, implementation and reader; ruled out from inherited data.
+- RESULT: loop-results/2026-12-02_2120_trackQ_v7_RESULT.md; QUANTUM_BRIDGE v7.
+- SUPPLIED: none (the lemmas). The coherent-selection ingredients are tagged SUPPLIED.
+- Next (Track A): corollary C-Q2 in THEOREM_NOGO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
