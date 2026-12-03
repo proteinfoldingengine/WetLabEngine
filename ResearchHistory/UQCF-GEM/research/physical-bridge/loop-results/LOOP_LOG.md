@@ -523,3 +523,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none.
 - Next (Track B): is the endogenous-launch gap exactly a K-orbit selection among equivalent pruning targets?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 20:20 MST - Track B v9: launch gap as K-orbit structure (B9.1-B9.2)
+- Question: is the endogenous-launch gap exactly a K-orbit selection among equivalent pruning targets?
+- Result: no. Trichotomy: fixed target (native, classical); orbit selection (supplied address, or a classical mixture); orbit-global action (W1 schedule, violates (4) iff the orbit straddles the cone). (4) stays POSTULATE.
+- RESULT: loop-results/2026-12-02_2020_trackB_v9_RESULT.md; AXIOM_AUDIT v9.
+- SUPPLIED: none.
+- Next (Track Q): is coherent orbit selection a smaller postulate than actualization, with an interference witness?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

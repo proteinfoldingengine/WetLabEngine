@@ -118,3 +118,9 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 - Classification: a frame on B' or a second copy is SUPPLIED; its standard analogue is a shared reference-frame resource (Bartlett-Rudolph-Spekkens 2007).
 - B8.4: the launch gap (GPT 7359522660 spare exchange) and the quantum-delivery gap are both instances of one equivariance (K-twirl) obstruction.
 - Full text: loop-results/2026-12-02_1512_trackB_v8_RESULT.md. Local, unreviewed.
+
+
+## v9 (2026-12-02 20:20 MST, Track B): the launch gap as K-orbit structure
+- B9.1: a deterministic covariant P1 step picks a K_{n,ρ}-fixed target (a singleton orbit), or a K-invariant orbit-global algebra.
+- B9.2 trichotomy: (a) a fixed target is native, (4)-compatible, and classical (L21/C-Q); (b) selecting from a non-singleton orbit is a SUPPLIED target address, or a classical mixture; (c) orbit-global action is the W1 global schedule, and violates (4) iff the orbit straddles the cone. Hand checks: on M_4 ⊃ M_2⊗1 a tracial pin has no fixed masa, while σ⊗1/2 fixes σ's masa. Mutation: dropping U(A_1) from K makes every masa look native.
+- (4) stays POSTULATE. The launch gap is not exactly orbit selection: it is (b) ∪ (c), and (a) is classical. Full text: loop-results/2026-12-02_2020_trackB_v9_RESULT.md. Local, unreviewed.
