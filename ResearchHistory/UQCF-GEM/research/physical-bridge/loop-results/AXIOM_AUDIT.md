@@ -136,3 +136,9 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 ## v10a (2026-12-03 00:25 MST, Track B): correction of B10.1's scope (GPT 7370497071, verified)
 - B10.1's "exactly when" is withdrawn. A fixed-before orbit is a SUFFICIENT instance. The exact stochastic form is (4s): the conditional law of the next off-cone action, given any common positive-probability off-cone prefix, is independent of the source arm. Deterministic (4) is the point-mass case. Equal one-stage marginals do not suffice (witness (U, U⊕h)). Scope: an iff for recorded off-cone schedule words, not for a lossy receiver interface.
 - B10.2 and B10.3 stand. (4)/(4s) stays POSTULATE. The endogenous-launch gap is still the draw.
+
+
+## v11 (2026-12-03 06:15 MST, Track B): no inherited global schedule (B11.1-B11.3)
+- B11.1: no inherited clause is a step generator. Routine choice and rank target are SUPPLIED in §2, and the identity step is admissible (Q887/L8).
+- B11.2: the order of (I) is receiver gauge. Chains with the same terminal A_N give the same ω_N and the same grades. Example: C^4 with commuting merges {12} and {34}. Mutation: a supplied retained order label gives contrast 1.
+- B11.3: the open item is CLOSED. P1 contains no inherited global schedule (no schedule at all), so (4)/(4s) is independent of (G), (I), (P1) and (R) and stays POSTULATE. The endogenous-launch gap is the absence of a generator. Full text: loop-results/2026-12-03_0615_trackB_v11_RESULT.md. Local, unreviewed.
