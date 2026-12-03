@@ -1,0 +1,213 @@
+{
+  "cases": {
+    "v16.52": {
+      "all_tips_retain_original": 1613,
+      "cases": 7236,
+      "first_ternary_read_present": 5748,
+      "has_pre_read_edits": 1782,
+      "has_pre_read_positive_transfer": 964,
+      "possible_at_same_endpoint_but_lost_during_run": 835,
+      "terminal_tip_assignment_available_initially": 2448
+    },
+    "v16.53_nested": {
+      "all_tips_retain_original": 33,
+      "cases": 96,
+      "possible_at_same_endpoint_but_lost_during_run": 0,
+      "terminal_tip_assignment_available_initially": 33
+    }
+  },
+  "examples": {
+    "different_next_move_and_first_positive": {
+      "common_full_future": false,
+      "common_state": [
+        57743,
+        91799,
+        58023,
+        60099,
+        62081
+      ],
+      "first_anchor": [
+        23,
+        23
+      ],
+      "first_positive": [
+        [
+          11,
+          3,
+          "-",
+          [
+            11
+          ]
+        ],
+        [
+          9,
+          2,
+          "-",
+          [
+            9,
+            10
+          ]
+        ]
+      ],
+      "first_positive_frames": [
+        17,
+        14
+      ],
+      "frames": [
+        15,
+        13
+      ],
+      "indices": [
+        4631,
+        4631
+      ],
+      "next_edits": [
+        [
+          11,
+          2,
+          "+",
+          []
+        ],
+        [
+          9,
+          2,
+          "-",
+          [
+            9,
+            10
+          ]
+        ]
+      ],
+      "same_initial": true,
+      "specs": [
+        {
+          "k": 5,
+          "mode": "inflated",
+          "permutation": "cyclic",
+          "q": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2
+          ],
+          "tree": "J"
+        },
+        {
+          "k": 5,
+          "mode": "inflated",
+          "permutation": "cyclic",
+          "q": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2
+          ],
+          "tree": "J"
+        }
+      ]
+    },
+    "same_initial_table_different_next_and_first_positive": {
+      "common_full_future": false,
+      "common_state": [
+        57743,
+        91799,
+        58023,
+        60099,
+        62081
+      ],
+      "first_anchor": [
+        23,
+        23
+      ],
+      "first_positive": [
+        [
+          11,
+          3,
+          "-",
+          [
+            11
+          ]
+        ],
+        [
+          9,
+          2,
+          "-",
+          [
+            9,
+            10
+          ]
+        ]
+      ],
+      "first_positive_frames": [
+        17,
+        14
+      ],
+      "frames": [
+        15,
+        13
+      ],
+      "indices": [
+        4631,
+        4631
+      ],
+      "next_edits": [
+        [
+          11,
+          2,
+          "+",
+          []
+        ],
+        [
+          9,
+          2,
+          "-",
+          [
+            9,
+            10
+          ]
+        ]
+      ],
+      "same_initial": true,
+      "specs": [
+        {
+          "k": 5,
+          "mode": "inflated",
+          "permutation": "cyclic",
+          "q": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2
+          ],
+          "tree": "J"
+        },
+        {
+          "k": 5,
+          "mode": "inflated",
+          "permutation": "cyclic",
+          "q": [
+            1,
+            2,
+            3,
+            2,
+            3,
+            2
+          ],
+          "tree": "J"
+        }
+      ]
+    }
+  },
+  "preanchor_frame_pairs": {
+    "different_first_positive_same_full_suffix": 0,
+    "different_next_move_and_first_positive": 184,
+    "different_transferred_origins_same_full_suffix": 0,
+    "same_initial_table_different_next_and_first_positive": 184
+  }
+}

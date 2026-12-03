@@ -1,0 +1,532 @@
+[
+  {
+    "affected_proper_parents": [
+      4,
+      7
+    ],
+    "deficit_only_control": {
+      "edits": 3,
+      "final_focal": [
+        3,
+        4
+      ],
+      "final_tips": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    "direct_ranks": [
+      2,
+      1
+    ],
+    "direct_total_deviation": 2,
+    "distinct_final_holdings": 1,
+    "distinct_final_original_owner_maps": 1,
+    "edit_distance_from_acquisition": 18,
+    "example": {
+      "edits": [
+        [
+          11,
+          2,
+          true
+        ],
+        [
+          11,
+          3,
+          false
+        ],
+        [
+          10,
+          3,
+          false
+        ],
+        [
+          4,
+          3,
+          true
+        ],
+        [
+          6,
+          3,
+          true
+        ],
+        [
+          6,
+          2,
+          false
+        ],
+        [
+          4,
+          2,
+          false
+        ],
+        [
+          7,
+          3,
+          true
+        ],
+        [
+          9,
+          3,
+          true
+        ],
+        [
+          9,
+          2,
+          false
+        ],
+        [
+          7,
+          2,
+          false
+        ],
+        [
+          12,
+          2,
+          true
+        ],
+        [
+          12,
+          4,
+          false
+        ],
+        [
+          10,
+          4,
+          false
+        ],
+        [
+          4,
+          4,
+          true
+        ],
+        [
+          6,
+          4,
+          true
+        ],
+        [
+          7,
+          4,
+          true
+        ],
+        [
+          9,
+          4,
+          true
+        ]
+      ],
+      "first_branches": [
+        4,
+        7
+      ],
+      "ordered_block": [
+        3,
+        4
+      ],
+      "root_rank_before_second_tip_write": 3,
+      "second_branches": [
+        4,
+        7
+      ]
+    },
+    "exchange_ranks": [
+      3,
+      1
+    ],
+    "exchange_state_errors": [],
+    "final_parent_rows": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "h": 2,
+    "incoming": 2,
+    "minimum_endpoint_check": {
+      "changed_nonfocal_parent_minimum": 2,
+      "endpoint_distances": {
+        "18": 1,
+        "20": 2,
+        "22": 1,
+        "26": 4
+      },
+      "minimum_endpoint_count": 1,
+      "parent_assignments": 2
+    },
+    "q": 3,
+    "routes": 8,
+    "routes_by_first_role": {
+      "3": 4,
+      "4": 4
+    },
+    "tip_block": [
+      3,
+      4
+    ]
+  },
+  {
+    "affected_proper_parents": [
+      4,
+      10,
+      16
+    ],
+    "deficit_only_control": {
+      "edits": 3,
+      "final_focal": [
+        4,
+        5
+      ],
+      "final_tips": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    "direct_ranks": [
+      3,
+      1
+    ],
+    "direct_total_deviation": 2,
+    "distinct_final_holdings": 1,
+    "distinct_final_original_owner_maps": 1,
+    "edit_distance_from_acquisition": 24,
+    "example": {
+      "edits": [
+        [
+          20,
+          2,
+          true
+        ],
+        [
+          20,
+          4,
+          false
+        ],
+        [
+          19,
+          4,
+          false
+        ],
+        [
+          4,
+          4,
+          true
+        ],
+        [
+          6,
+          4,
+          true
+        ],
+        [
+          6,
+          2,
+          false
+        ],
+        [
+          4,
+          2,
+          false
+        ],
+        [
+          10,
+          4,
+          true
+        ],
+        [
+          12,
+          4,
+          true
+        ],
+        [
+          12,
+          2,
+          false
+        ],
+        [
+          10,
+          2,
+          false
+        ],
+        [
+          16,
+          4,
+          true
+        ],
+        [
+          17,
+          4,
+          true
+        ],
+        [
+          17,
+          2,
+          false
+        ],
+        [
+          16,
+          2,
+          false
+        ],
+        [
+          21,
+          2,
+          true
+        ],
+        [
+          21,
+          5,
+          false
+        ],
+        [
+          19,
+          5,
+          false
+        ],
+        [
+          4,
+          5,
+          true
+        ],
+        [
+          6,
+          5,
+          true
+        ],
+        [
+          10,
+          5,
+          true
+        ],
+        [
+          12,
+          5,
+          true
+        ],
+        [
+          16,
+          5,
+          true
+        ],
+        [
+          17,
+          5,
+          true
+        ]
+      ],
+      "first_branches": [
+        4,
+        10,
+        16
+      ],
+      "ordered_block": [
+        4,
+        5
+      ],
+      "root_rank_before_second_tip_write": 4,
+      "second_branches": [
+        4,
+        10,
+        16
+      ]
+    },
+    "exchange_ranks": [
+      4,
+      1
+    ],
+    "exchange_state_errors": [],
+    "final_parent_rows": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    ],
+    "h": 2,
+    "incoming": 2,
+    "minimum_endpoint_check": {
+      "changed_nonfocal_parent_minimum": 3,
+      "endpoint_distances": {
+        "24": 1,
+        "26": 3,
+        "28": 3,
+        "30": 1,
+        "32": 12,
+        "34": 12,
+        "36": 16
+      },
+      "minimum_endpoint_count": 1,
+      "parent_assignments": 6
+    },
+    "q": 4,
+    "routes": 72,
+    "routes_by_first_role": {
+      "4": 36,
+      "5": 36
+    },
+    "tip_block": [
+      4,
+      5
+    ]
+  },
+  {
+    "affected_proper_parents": [
+      5,
+      9,
+      13
+    ],
+    "direct_ranks": [
+      2,
+      1
+    ],
+    "direct_total_deviation": 3,
+    "exchange_ranks": [
+      3,
+      1
+    ],
+    "exchange_state_errors": [
+      "global native deviation exceeds one"
+    ],
+    "h": 3,
+    "incoming": 3,
+    "q": 3,
+    "tip_block": [
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "affected_proper_parents": [
+      5,
+      13,
+      21,
+      25,
+      33,
+      37
+    ],
+    "direct_ranks": [
+      3,
+      1
+    ],
+    "direct_total_deviation": 3,
+    "exchange_ranks": [
+      4,
+      1
+    ],
+    "exchange_state_errors": [
+      "global native deviation exceeds one"
+    ],
+    "h": 3,
+    "incoming": 3,
+    "q": 4,
+    "tip_block": [
+      5,
+      6,
+      7
+    ]
+  }
+]

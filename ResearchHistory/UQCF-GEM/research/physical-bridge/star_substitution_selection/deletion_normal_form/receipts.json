@@ -1,0 +1,429 @@
+{
+  "arms": {
+    "faithful": [
+      {
+        "local_posterior": [
+          3,
+          2,
+          2
+        ],
+        "local_prior": [
+          1,
+          1,
+          1
+        ],
+        "marked_source": 2,
+        "minimum_grade_x": 1,
+        "nonzero_transfers": [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            9,
+            8,
+            1
+          ],
+          [
+            16,
+            15,
+            1
+          ]
+        ],
+        "preparation": [
+          495391,
+          2741159,
+          1155943
+        ],
+        "projections_pulled_back_to": [
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "schedules": 13,
+        "source_grades": [
+          2,
+          1,
+          1
+        ],
+        "total_grade_x": 11
+      },
+      {
+        "local_posterior": [
+          2,
+          3,
+          2
+        ],
+        "local_prior": [
+          1,
+          1,
+          1
+        ],
+        "marked_source": 9,
+        "minimum_grade_x": 1,
+        "nonzero_transfers": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            9,
+            8,
+            2
+          ],
+          [
+            16,
+            15,
+            1
+          ]
+        ],
+        "preparation": [
+          495391,
+          2741159,
+          1160007
+        ],
+        "projections_pulled_back_to": [
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "schedules": 13,
+        "source_grades": [
+          1,
+          2,
+          1
+        ],
+        "total_grade_x": 11
+      },
+      {
+        "local_posterior": [
+          2,
+          2,
+          3
+        ],
+        "local_prior": [
+          1,
+          1,
+          1
+        ],
+        "marked_source": 16,
+        "minimum_grade_x": 1,
+        "nonzero_transfers": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            9,
+            8,
+            1
+          ],
+          [
+            16,
+            15,
+            2
+          ]
+        ],
+        "preparation": [
+          495391,
+          2741159,
+          1680199
+        ],
+        "projections_pulled_back_to": [
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "schedules": 13,
+        "source_grades": [
+          1,
+          1,
+          2
+        ],
+        "total_grade_x": 11
+      }
+    ],
+    "one_original": [
+      {
+        "local_posterior": [
+          2,
+          1,
+          1
+        ],
+        "local_prior": [
+          1,
+          1,
+          1
+        ],
+        "marked_source": 2,
+        "minimum_grade_x": 0,
+        "nonzero_transfers": [
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "preparation": [
+          495391,
+          2741159,
+          1089863
+        ],
+        "projections_pulled_back_to": [
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "schedules": 13,
+        "source_grades": [
+          1,
+          0,
+          0
+        ],
+        "total_grade_x": 8
+      },
+      {
+        "local_posterior": [
+          1,
+          2,
+          1
+        ],
+        "local_prior": [
+          1,
+          1,
+          1
+        ],
+        "marked_source": 9,
+        "minimum_grade_x": 0,
+        "nonzero_transfers": [
+          [
+            9,
+            8,
+            1
+          ]
+        ],
+        "preparation": [
+          495391,
+          2741159,
+          1090371
+        ],
+        "projections_pulled_back_to": [
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "schedules": 13,
+        "source_grades": [
+          0,
+          1,
+          0
+        ],
+        "total_grade_x": 8
+      },
+      {
+        "local_posterior": [
+          1,
+          1,
+          2
+        ],
+        "local_prior": [
+          1,
+          1,
+          1
+        ],
+        "marked_source": 16,
+        "minimum_grade_x": 0,
+        "nonzero_transfers": [
+          [
+            16,
+            15,
+            1
+          ]
+        ],
+        "preparation": [
+          495391,
+          2741159,
+          1155395
+        ],
+        "projections_pulled_back_to": [
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "schedules": 13,
+        "source_grades": [
+          0,
+          0,
+          1
+        ],
+        "total_grade_x": 8
+      }
+    ]
+  },
+  "common": [
+    495391,
+    2741159,
+    1155911
+  ],
+  "normal_form": [
+    495391,
+    2741159,
+    1089859
+  ],
+  "ordered_partitions": 13,
+  "parents": [
+    1,
+    8,
+    15
+  ],
+  "q": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "signed_zero_cycles": [
+    {
+      "cycle_states": [
+        [
+          495391,
+          2741159,
+          1155911
+        ],
+        [
+          495391,
+          2741159,
+          1155943
+        ],
+        [
+          495391,
+          2741159,
+          1155911
+        ]
+      ],
+      "positive_branch": 2,
+      "uniquely_z_bearing_tip": 5
+    },
+    {
+      "cycle_states": [
+        [
+          495391,
+          2741159,
+          1155911
+        ],
+        [
+          495391,
+          2741159,
+          1160007
+        ],
+        [
+          495391,
+          2741159,
+          1155911
+        ]
+      ],
+      "positive_branch": 9,
+      "uniquely_z_bearing_tip": 12
+    },
+    {
+      "cycle_states": [
+        [
+          495391,
+          2741159,
+          1155911
+        ],
+        [
+          495391,
+          2741159,
+          1680199
+        ],
+        [
+          495391,
+          2741159,
+          1155911
+        ]
+      ],
+      "positive_branch": 16,
+      "uniquely_z_bearing_tip": 19
+    }
+  ],
+  "sites": 22,
+  "sources": [
+    2,
+    9,
+    16
+  ],
+  "structural_states": 8,
+  "unprotected_bypass": [
+    [
+      2,
+      9,
+      0
+    ],
+    [
+      2,
+      8,
+      1
+    ]
+  ]
+}

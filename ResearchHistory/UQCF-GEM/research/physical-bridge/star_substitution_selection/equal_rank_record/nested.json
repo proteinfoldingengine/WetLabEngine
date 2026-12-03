@@ -1,0 +1,101 @@
+{
+  "admissible_by_shape": {
+    "A": 16,
+    "F": 67,
+    "G": 244,
+    "H": 616,
+    "J": 1346
+  },
+  "counts": {
+    "admissible_gains": 2289,
+    "first_distinction_before_cut": 284,
+    "first_distinction_never_cut": 116,
+    "identical_other_membership_word": 1889,
+    "seeds": 603,
+    "source_cut": 1632,
+    "verified": 2289
+  },
+  "examples": {
+    "before_cut": {
+      "addition": [
+        0,
+        6
+      ],
+      "case": 62,
+      "first_cut": 9,
+      "next_edits": [
+        [
+          1,
+          6,
+          "-"
+        ],
+        [
+          0,
+          5,
+          "+"
+        ]
+      ],
+      "original_positions": [
+        4,
+        4
+      ],
+      "physical_states": [
+        [
+          71,
+          75,
+          51
+        ],
+        [
+          7,
+          75,
+          51
+        ]
+      ],
+      "rank": [
+        2,
+        3
+      ],
+      "shape": "A"
+    },
+    "never_cut": {
+      "addition": [
+        0,
+        1
+      ],
+      "case": 38,
+      "first_cut": null,
+      "next_edits": [
+        [
+          1,
+          2,
+          "-"
+        ],
+        [
+          1,
+          4,
+          "-"
+        ]
+      ],
+      "original_positions": [
+        3,
+        4
+      ],
+      "physical_states": [
+        [
+          63,
+          95
+        ],
+        [
+          63,
+          95
+        ]
+      ],
+      "rank": [
+        2,
+        1
+      ],
+      "shape": "A"
+    }
+  },
+  "failures": {}
+}

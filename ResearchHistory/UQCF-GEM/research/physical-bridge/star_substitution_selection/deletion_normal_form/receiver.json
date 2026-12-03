@@ -1,0 +1,175 @@
+{
+  "arms": [
+    {
+      "anchors_after": [
+        [
+          1,
+          2,
+          7,
+          1
+        ]
+      ],
+      "anchors_before": [
+        [
+          1,
+          2,
+          6,
+          2
+        ],
+        [
+          1,
+          2,
+          7,
+          1
+        ]
+      ],
+      "changed_of_36_presentations": 18,
+      "identical_table_after_cut": true,
+      "never_start": [
+        495391,
+        2741159,
+        1684291
+      ],
+      "parent_grades_factual_and_never": [
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ]
+      ],
+      "per_label_initial_totals": [
+        13,
+        13,
+        11
+      ],
+      "receiver": 1,
+      "source": 2
+    },
+    {
+      "anchors_after": [
+        [
+          8,
+          9,
+          14,
+          1
+        ]
+      ],
+      "anchors_before": [
+        [
+          8,
+          9,
+          13,
+          2
+        ],
+        [
+          8,
+          9,
+          14,
+          1
+        ]
+      ],
+      "changed_of_36_presentations": 18,
+      "identical_table_after_cut": true,
+      "never_start": [
+        495391,
+        2741159,
+        1679719
+      ],
+      "parent_grades_factual_and_never": [
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "per_label_initial_totals": [
+        13,
+        13,
+        11
+      ],
+      "receiver": 8,
+      "source": 9
+    },
+    {
+      "anchors_after": [
+        [
+          15,
+          16,
+          21,
+          1
+        ]
+      ],
+      "anchors_before": [
+        [
+          15,
+          16,
+          20,
+          2
+        ],
+        [
+          15,
+          16,
+          21,
+          1
+        ]
+      ],
+      "changed_of_36_presentations": 18,
+      "identical_table_after_cut": true,
+      "never_start": [
+        495391,
+        2741159,
+        1094503
+      ],
+      "parent_grades_factual_and_never": [
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          1
+        ]
+      ],
+      "per_label_initial_totals": [
+        13,
+        13,
+        11
+      ],
+      "receiver": 15,
+      "source": 16
+    }
+  ],
+  "stock_continuation": {
+    "changed_singleton_leaf_rows": 9,
+    "edits": 57,
+    "final_equals_deletion_normal_form": false,
+    "identical_physical_paths": true,
+    "receiver_widths_at_stock_return": [
+      2,
+      2,
+      2
+    ],
+    "receiver_widths_required_by_fixed_leaves": [
+      3,
+      3,
+      3
+    ],
+    "receiver_widths_required_by_stock": [
+      2,
+      2,
+      2
+    ]
+  }
+}

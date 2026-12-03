@@ -1,0 +1,166 @@
+[
+  {
+    "arms": [
+      {
+        "earlier_excursion": 1,
+        "first_original_loss": [
+          5,
+          1,
+          1
+        ],
+        "first_return_to_glue": [
+          5,
+          1,
+          1,
+          "-"
+        ]
+      },
+      {
+        "earlier_excursion": 2,
+        "first_original_loss": [
+          5,
+          1,
+          1
+        ],
+        "first_return_to_glue": [
+          10,
+          1,
+          2,
+          "-"
+        ]
+      }
+    ],
+    "role_order": [
+      0,
+      1
+    ],
+    "steps": 10,
+    "visit": [
+      1,
+      2
+    ]
+  },
+  {
+    "arms": [
+      {
+        "earlier_excursion": 1,
+        "first_original_loss": [
+          8,
+          0,
+          5
+        ],
+        "first_return_to_glue": [
+          5,
+          0,
+          1,
+          "-"
+        ]
+      },
+      {
+        "earlier_excursion": 2,
+        "first_original_loss": [
+          3,
+          0,
+          3
+        ],
+        "first_return_to_glue": [
+          10,
+          0,
+          2,
+          "-"
+        ]
+      }
+    ],
+    "role_order": [
+      1,
+      0
+    ],
+    "steps": 10,
+    "visit": [
+      1,
+      2
+    ]
+  },
+  {
+    "arms": [
+      {
+        "earlier_excursion": 1,
+        "first_original_loss": [
+          5,
+          1,
+          2
+        ],
+        "first_return_to_glue": [
+          10,
+          1,
+          1,
+          "-"
+        ]
+      },
+      {
+        "earlier_excursion": 2,
+        "first_original_loss": [
+          5,
+          1,
+          2
+        ],
+        "first_return_to_glue": [
+          5,
+          1,
+          2,
+          "-"
+        ]
+      }
+    ],
+    "role_order": [
+      0,
+      1
+    ],
+    "steps": 10,
+    "visit": [
+      2,
+      1
+    ]
+  },
+  {
+    "arms": [
+      {
+        "earlier_excursion": 1,
+        "first_original_loss": [
+          3,
+          0,
+          5
+        ],
+        "first_return_to_glue": [
+          10,
+          0,
+          1,
+          "-"
+        ]
+      },
+      {
+        "earlier_excursion": 2,
+        "first_original_loss": [
+          8,
+          0,
+          3
+        ],
+        "first_return_to_glue": [
+          5,
+          0,
+          2,
+          "-"
+        ]
+      }
+    ],
+    "role_order": [
+      1,
+      0
+    ],
+    "steps": 10,
+    "visit": [
+      2,
+      1
+    ]
+  }
+]

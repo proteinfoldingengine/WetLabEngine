@@ -1,0 +1,210 @@
+[
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent/engine.py",
+    "git_blob": "b18f52109ccff9c7dc77542d3b8f3e5d5989102a"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.24-consistency-order/engine.py",
+    "git_blob": "666617d33bf8925699d0dc440565588a5e40e57e"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.25-pruning-refinement-closure/engine.py",
+    "git_blob": "e9c576a2590c8e16812f1b3fa0436111e3648f1c"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/engine.py",
+    "git_blob": "c10ac57f988a439144e21898bd2b33ece0838a9b"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.27-increment-attribution-closure/engine.py",
+    "git_blob": "48f132d141167d9cd85ff79ec41720b5dca4f8bb"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.28-diamond-attribution-closure/producer.py",
+    "git_blob": "36c894db328c0865007df3ca273ddb059475fe4a"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.29-local-profile-closure/producer.py",
+    "git_blob": "fc4a77fc4f01fce33fdb562423eca274cfb0c648"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.30-interaction-component-closure/producer.py",
+    "git_blob": "6eb31eeb51386e7c92c64cd8ad48372eadcfa61d"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.31-global-component-factorization/producer.py",
+    "git_blob": "92535851f622fbfa106ea732610e0247c7b0e506"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.32-retained-state-reconstruction/producer.py",
+    "git_blob": "02deee583786089dcf14f5f410efe33d02166882"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.33-consistency-quotient-kernel/producer.py",
+    "git_blob": "c065c8bb6a323b561d8e779a21af9e80832e9fd4"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.34-fiber-component-invariant/producer.py",
+    "git_blob": "2de7a5016f93ca8b664921e1a7f44486396e18a5"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.35-fiber-barrier-closure/producer.py",
+    "git_blob": "0b48cf143524b45b87b410b5442d8fc01fdfb5ce"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.36-barrier-law-closure/producer.py",
+    "git_blob": "2ec192b7a01a4ade55f8d919a04475b9a57012f6"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.37-certified-closure/producer.py",
+    "git_blob": "fde9b35255109fbd747be56a829c61877029c4fb"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.39-theorem-validation/construct.py",
+    "git_blob": "284b8cc9305c14f3ff6f3693c67a2c61ea00e93e"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.40-coordinate-obstruction/producer.py",
+    "git_blob": "f9231c40b8b2bf702534be7f0ed42ca1c81a93c0"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.41-unit-barrier-dichotomy/producer.py",
+    "git_blob": "0ba44accc8f47359a8e5adfa9b6a5265dc3eb45d"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.42-overlapping-core-repair/producer.py",
+    "git_blob": "980d34ec76370c2f220d29c1650ea8e010ce75a4"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.43-star-fiber-classification/graph_producer.py",
+    "git_blob": "6c8eca570cda82b64c0d06775672f33977be430a"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.43-star-fiber-classification/producer.py",
+    "git_blob": "ffd513619d182abea2b31bd90c38e12784557bf3"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.44-two-branch-unit-barrier/graph_producer.py",
+    "git_blob": "6c8eca570cda82b64c0d06775672f33977be430a"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.44-two-branch-unit-barrier/producer.py",
+    "git_blob": "2a61afbeeb4f9ca1c9554a2a7c1d2d43bb4800a1"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.44-two-branch-unit-barrier/star_normalize.py",
+    "git_blob": "d58cc9d1168d219b2869affd2d4ede889ebe579b"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.45-binary-fork-unit-barrier/graph_producer.py",
+    "git_blob": "6c8eca570cda82b64c0d06775672f33977be430a"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.45-binary-fork-unit-barrier/producer.py",
+    "git_blob": "e73a02ee05e11f0c6b041b783ba6ff9738271073"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.45-binary-fork-unit-barrier/star_normalize.py",
+    "git_blob": "d58cc9d1168d219b2869affd2d4ede889ebe579b"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.46-nested-chain-repair/graph_producer.py",
+    "git_blob": "6c8eca570cda82b64c0d06775672f33977be430a"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.46-nested-chain-repair/nested_normalize.py",
+    "git_blob": "2a61afbeeb4f9ca1c9554a2a7c1d2d43bb4800a1"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.46-nested-chain-repair/producer.py",
+    "git_blob": "2cdfa2ffd6edfbdb0d10972b239dc1f8222c1d1d"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.46-nested-chain-repair/star_normalize.py",
+    "git_blob": "d58cc9d1168d219b2869affd2d4ede889ebe579b"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.47-saturated-chain-repair/graph_producer.py",
+    "git_blob": "6c8eca570cda82b64c0d06775672f33977be430a"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.47-saturated-chain-repair/nested_normalize.py",
+    "git_blob": "2a61afbeeb4f9ca1c9554a2a7c1d2d43bb4800a1"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.47-saturated-chain-repair/non_saturated_normalize.py",
+    "git_blob": "2cdfa2ffd6edfbdb0d10972b239dc1f8222c1d1d"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.47-saturated-chain-repair/producer.py",
+    "git_blob": "3fae318998ed78542b3580a7ee4ea27b1716fd28"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.47-saturated-chain-repair/star_normalize.py",
+    "git_blob": "d58cc9d1168d219b2869affd2d4ede889ebe579b"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.48-recursive-chain-repair/graph_producer.py",
+    "git_blob": "6c8eca570cda82b64c0d06775672f33977be430a"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.48-recursive-chain-repair/producer.py",
+    "git_blob": "7c4f65714d6b9ccda7f4bb0fc378b0daef957fff"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.48-recursive-chain-repair/star_normalize.py",
+    "git_blob": "d58cc9d1168d219b2869affd2d4ede889ebe579b"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.49-fork-chain-interface/chain_normalize.py",
+    "git_blob": "7c4f65714d6b9ccda7f4bb0fc378b0daef957fff"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.49-fork-chain-interface/graph_producer.py",
+    "git_blob": "6c8eca570cda82b64c0d06775672f33977be430a"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.49-fork-chain-interface/producer.py",
+    "git_blob": "2906b12559795cc4867faf287285650857e48bc3"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.49-fork-chain-interface/star_normalize.py",
+    "git_blob": "d58cc9d1168d219b2869affd2d4ede889ebe579b"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.50-recursive-binary-composition/producer.py",
+    "git_blob": "44eb38cc3dff9d121fc634cd38c597acfc3f04c6"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.51-ternary-interface/producer.py",
+    "git_blob": "1fe52278ce24fe01756eac666add9681e88318d5"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition/producer.py",
+    "git_blob": "90108c926299ca7cb66dca6acc4530bafcdb4a7e"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/bindings.py",
+    "git_blob": "dc882b1d80df52688c6d6ba91dd9e20200ecb76e"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/cover.py",
+    "git_blob": "7680cbacb22eac984f5377ad0b679e95b4632785"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/producer.py",
+    "git_blob": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/inherited_binding.py",
+    "git_blob": "528d40b034d670b1ace3c4d75d84d62df3cef923"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/mechanisms.py",
+    "git_blob": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f"
+  },
+  {
+    "path": "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/model.py",
+    "git_blob": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8"
+  }
+]

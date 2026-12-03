@@ -1,0 +1,783 @@
+{
+  "archived": {
+    "counts": {
+      "cases_stock_next_is_another_edit": 478,
+      "cases_stock_next_is_the_unique_positive": 254,
+      "cases_stock_next_matches_only_after_grade_test": 243,
+      "cases_unique_at_anchor_read": 244,
+      "cases_unique_only_after_grade_test": 643,
+      "cases_unique_positive": 648,
+      "exact_frame_visits": 20965,
+      "stock_next_is_another_edit": 2039,
+      "stock_next_is_the_unique_positive": 826,
+      "stock_next_matches_only_after_grade_test": 776,
+      "unique_at_anchor_read": 244,
+      "unique_only_after_grade_test": 3055,
+      "unique_positive": 3109
+    },
+    "examples": {
+      "stock_next_is_another_edit": {
+        "all_legal": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "at_anchor_read": false,
+        "case": 120,
+        "frame": 2,
+        "positive": [
+          [
+            0,
+            9
+          ]
+        ],
+        "stock_next_prefix_edit": [
+          1,
+          2,
+          true
+        ]
+      },
+      "stock_next_is_the_unique_positive": {
+        "all_legal": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "at_anchor_read": false,
+        "case": 446,
+        "frame": 7,
+        "positive": [
+          [
+            1,
+            4
+          ]
+        ],
+        "stock_next_prefix_edit": [
+          1,
+          4,
+          false
+        ]
+      },
+      "stock_next_matches_only_after_grade_test": {
+        "all_legal": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "at_anchor_read": false,
+        "case": 446,
+        "frame": 7,
+        "positive": [
+          [
+            1,
+            4
+          ]
+        ],
+        "stock_next_prefix_edit": [
+          1,
+          4,
+          false
+        ]
+      },
+      "unique_at_anchor_read": {
+        "all_legal": [
+          [
+            1,
+            9
+          ]
+        ],
+        "at_anchor_read": true,
+        "case": 122,
+        "frame": 9,
+        "positive": [
+          [
+            1,
+            9
+          ]
+        ],
+        "stock_next_prefix_edit": null
+      },
+      "unique_only_after_grade_test": {
+        "all_legal": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "at_anchor_read": false,
+        "case": 120,
+        "frame": 2,
+        "positive": [
+          [
+            0,
+            9
+          ]
+        ],
+        "stock_next_prefix_edit": [
+          1,
+          2,
+          true
+        ]
+      },
+      "unique_positive": {
+        "all_legal": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "at_anchor_read": false,
+        "case": 120,
+        "frame": 2,
+        "positive": [
+          [
+            0,
+            9
+          ]
+        ],
+        "stock_next_prefix_edit": [
+          1,
+          2,
+          true
+        ]
+      }
+    }
+  },
+  "prepared": {
+    "arms": [
+      {
+        "actual_anchor_reads": [
+          [
+            2,
+            [
+              0
+            ]
+          ],
+          [
+            3,
+            [
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              0
+            ]
+          ]
+        ],
+        "actual_first_anchor": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "actual_next_edit": [
+          1,
+          3,
+          true
+        ],
+        "all_legal_losses": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            9
+          ]
+        ],
+        "common": [
+          3823,
+          4915,
+          547
+        ],
+        "grade_on_positive_cut": [
+          1,
+          2
+        ],
+        "hypothetical_post": [
+          3823,
+          4915,
+          545
+        ],
+        "original_at": 1,
+        "parent_prior": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "start": [
+          3823,
+          4915,
+          3
+        ],
+        "unique_positive": [
+          2,
+          1
+        ]
+      },
+      {
+        "actual_anchor_reads": [
+          [
+            2,
+            [
+              0
+            ]
+          ],
+          [
+            3,
+            [
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              0
+            ]
+          ]
+        ],
+        "actual_first_anchor": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "actual_next_edit": [
+          1,
+          3,
+          true
+        ],
+        "all_legal_losses": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            9
+          ]
+        ],
+        "common": [
+          3823,
+          4915,
+          547
+        ],
+        "grade_on_positive_cut": [
+          1,
+          2
+        ],
+        "hypothetical_post": [
+          3823,
+          4915,
+          515
+        ],
+        "original_at": 5,
+        "parent_prior": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "start": [
+          3823,
+          4915,
+          33
+        ],
+        "unique_positive": [
+          2,
+          5
+        ]
+      },
+      {
+        "actual_anchor_reads": [
+          [
+            2,
+            [
+              0
+            ]
+          ],
+          [
+            3,
+            [
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              0
+            ]
+          ],
+          [
+            2,
+            [
+              0
+            ]
+          ]
+        ],
+        "actual_first_anchor": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "actual_next_edit": [
+          1,
+          3,
+          true
+        ],
+        "all_legal_losses": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            9
+          ]
+        ],
+        "common": [
+          3823,
+          4915,
+          547
+        ],
+        "grade_on_positive_cut": [
+          1,
+          2
+        ],
+        "hypothetical_post": [
+          3823,
+          4915,
+          35
+        ],
+        "original_at": 9,
+        "parent_prior": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "start": [
+          3823,
+          4915,
+          513
+        ],
+        "unique_positive": [
+          2,
+          9
+        ]
+      }
+    ],
+    "labels": {
+      "x": 2,
+      "y": 0,
+      "z": 1
+    },
+    "pairs": [
+      {
+        "expansion_steps": 2,
+        "net_root_difference": 0,
+        "original_totals": [
+          10,
+          7,
+          2
+        ],
+        "released": [
+          1,
+          5
+        ],
+        "sites": [
+          1,
+          5
+        ],
+        "terminal_owners_of_moved_unit": [
+          0,
+          0
+        ],
+        "trace_events_equal": 4,
+        "verifier_peaks": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "witness": {
+          "after": [
+            3831,
+            4907,
+            545
+          ],
+          "before": [
+            3831,
+            4907,
+            547
+          ],
+          "first_loss": 1,
+          "frame": 6,
+          "parent_before_after": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "parent_prior": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "sent": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "expansion_steps": 2,
+        "net_root_difference": 0,
+        "original_totals": [
+          10,
+          7,
+          2
+        ],
+        "released": [
+          1,
+          9
+        ],
+        "sites": [
+          1,
+          9
+        ],
+        "terminal_owners_of_moved_unit": [
+          0,
+          0
+        ],
+        "trace_events_equal": 4,
+        "verifier_peaks": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "witness": {
+          "after": [
+            3831,
+            4907,
+            545
+          ],
+          "before": [
+            3831,
+            4907,
+            547
+          ],
+          "first_loss": 1,
+          "frame": 6,
+          "parent_before_after": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "parent_prior": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "sent": [
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "expansion_steps": 2,
+        "net_root_difference": 0,
+        "original_totals": [
+          10,
+          7,
+          2
+        ],
+        "released": [
+          5,
+          9
+        ],
+        "sites": [
+          5,
+          9
+        ],
+        "terminal_owners_of_moved_unit": [
+          0,
+          0
+        ],
+        "trace_events_equal": 4,
+        "verifier_peaks": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "witness": {
+          "after": [
+            3959,
+            4779,
+            513
+          ],
+          "before": [
+            3959,
+            4779,
+            545
+          ],
+          "first_loss": 5,
+          "frame": 11,
+          "parent_before_after": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "parent_prior": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "sent": [
+            1,
+            0
+          ]
+        }
+      }
+    ],
+    "ranks": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "renamed_preparations_checked": 108,
+    "shape": "G",
+    "stock_common_suffix": [
+      [
+        3823,
+        4915,
+        547
+      ],
+      [
+        3823,
+        4923,
+        547
+      ],
+      [
+        3815,
+        4923,
+        547
+      ],
+      [
+        3831,
+        4923,
+        547
+      ],
+      [
+        3831,
+        4907,
+        547
+      ],
+      [
+        3831,
+        4907,
+        545
+      ],
+      [
+        3831,
+        5035,
+        545
+      ],
+      [
+        3703,
+        5035,
+        545
+      ],
+      [
+        3959,
+        5035,
+        545
+      ],
+      [
+        3959,
+        4779,
+        545
+      ],
+      [
+        3959,
+        4779,
+        513
+      ],
+      [
+        3959,
+        6827,
+        513
+      ],
+      [
+        1911,
+        6827,
+        513
+      ],
+      [
+        6007,
+        6827,
+        513
+      ],
+      [
+        6007,
+        2731,
+        513
+      ],
+      [
+        6007,
+        2731,
+        1
+      ]
+    ]
+  }
+}

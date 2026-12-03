@@ -1,0 +1,50 @@
+{
+  "stock": {
+    "legal_losses": 148906,
+    "positive_parent_prior": 126667,
+    "stock_runs": 7236,
+    "zero_parent_prior": 22239
+  },
+  "supplied_two_leaf_control": {
+    "1": {
+      "all_parent_grades": [
+        2,
+        1
+      ],
+      "parent_original_site_ids_by_label": [
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "sent_prior_posterior": [
+        0,
+        2,
+        2
+      ]
+    },
+    "2": {
+      "all_parent_grades": [
+        2,
+        1
+      ],
+      "parent_original_site_ids_by_label": [
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "sent_prior_posterior": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

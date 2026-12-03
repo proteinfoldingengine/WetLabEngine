@@ -1,0 +1,86 @@
+[
+  {
+    "parent": [
+      -1
+    ],
+    "covered_starts": 9,
+    "silent_feasible": 3
+  },
+  {
+    "parent": [
+      -1,
+      0
+    ],
+    "covered_starts": 72,
+    "silent_feasible": 24,
+    "loss_required": 6
+  },
+  {
+    "parent": [
+      -1,
+      0,
+      0
+    ],
+    "covered_starts": 472,
+    "silent_feasible": 142,
+    "loss_required": 52
+  },
+  {
+    "parent": [
+      -1,
+      0,
+      1
+    ],
+    "covered_starts": 280,
+    "silent_feasible": 92,
+    "loss_required": 42,
+    "gain_required": 6
+  },
+  {
+    "parent": [
+      -1,
+      0,
+      0,
+      0
+    ],
+    "covered_starts": 2715,
+    "silent_feasible": 711,
+    "loss_required": 306
+  },
+  {
+    "parent": [
+      -1,
+      0,
+      0,
+      1
+    ],
+    "covered_starts": 1595,
+    "silent_feasible": 461,
+    "loss_required": 236,
+    "gain_required": 28
+  },
+  {
+    "parent": [
+      -1,
+      0,
+      1,
+      1
+    ],
+    "covered_starts": 1295,
+    "silent_feasible": 387,
+    "loss_required": 222,
+    "gain_required": 62
+  },
+  {
+    "parent": [
+      -1,
+      0,
+      1,
+      2
+    ],
+    "covered_starts": 795,
+    "silent_feasible": 251,
+    "loss_required": 146,
+    "gain_required": 28
+  }
+]

@@ -1,0 +1,1185 @@
+{
+  "bypass_counts": {
+    "admitted_bypass": 42,
+    "admitted_immediate_pair": 32,
+    "exactly_packet_differs_at_return": 42,
+    "packet_different_at_return": 42,
+    "packet_retained_at_source_in_bypass": 42
+  },
+  "bypasses": [
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 2014,
+      "guard": 14,
+      "immediate_cancel": true,
+      "loss": 13,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 14,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 2014,
+      "guard": 18,
+      "immediate_cancel": true,
+      "loss": 17,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 18,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 2026,
+      "guard": 13,
+      "immediate_cancel": true,
+      "loss": 12,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 13,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 2026,
+      "guard": 17,
+      "immediate_cancel": true,
+      "loss": 16,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 17,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 9,
+      "case": 3550,
+      "guard": 58,
+      "immediate_cancel": true,
+      "loss": 57,
+      "native_owner": 7,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 58,
+      "restored_site": 9,
+      "terminal_leaves": [
+        11
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 9,
+      "case": 3550,
+      "guard": 62,
+      "immediate_cancel": true,
+      "loss": 61,
+      "native_owner": 7,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 62,
+      "restored_site": 9,
+      "terminal_leaves": [
+        12
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 9,
+      "case": 3982,
+      "guard": 32,
+      "immediate_cancel": true,
+      "loss": 31,
+      "native_owner": 7,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 32,
+      "restored_site": 9,
+      "terminal_leaves": [
+        11
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 9,
+      "case": 3982,
+      "guard": 36,
+      "immediate_cancel": true,
+      "loss": 35,
+      "native_owner": 7,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 36,
+      "restored_site": 9,
+      "terminal_leaves": [
+        12
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 9,
+      "case": 4198,
+      "guard": 26,
+      "immediate_cancel": true,
+      "loss": 25,
+      "native_owner": 7,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 26,
+      "restored_site": 9,
+      "terminal_leaves": [
+        11
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 9,
+      "case": 4198,
+      "guard": 30,
+      "immediate_cancel": true,
+      "loss": 29,
+      "native_owner": 7,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 30,
+      "restored_site": 9,
+      "terminal_leaves": [
+        12
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4448,
+      "guard": 22,
+      "immediate_cancel": false,
+      "loss": 15,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 22,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4450,
+      "guard": 12,
+      "immediate_cancel": true,
+      "loss": 11,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 12,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4450,
+      "guard": 16,
+      "immediate_cancel": true,
+      "loss": 15,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 16,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4472,
+      "guard": 22,
+      "immediate_cancel": false,
+      "loss": 15,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 22,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4474,
+      "guard": 12,
+      "immediate_cancel": true,
+      "loss": 11,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 12,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4474,
+      "guard": 16,
+      "immediate_cancel": true,
+      "loss": 15,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 16,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4484,
+      "guard": 21,
+      "immediate_cancel": false,
+      "loss": 14,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 21,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4486,
+      "guard": 11,
+      "immediate_cancel": true,
+      "loss": 10,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 11,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4486,
+      "guard": 15,
+      "immediate_cancel": true,
+      "loss": 14,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 15,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4496,
+      "guard": 20,
+      "immediate_cancel": false,
+      "loss": 13,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 20,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4498,
+      "guard": 10,
+      "immediate_cancel": true,
+      "loss": 9,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 10,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4498,
+      "guard": 14,
+      "immediate_cancel": true,
+      "loss": 13,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 14,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4520,
+      "guard": 20,
+      "immediate_cancel": false,
+      "loss": 13,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 20,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4522,
+      "guard": 10,
+      "immediate_cancel": true,
+      "loss": 9,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 10,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4522,
+      "guard": 14,
+      "immediate_cancel": true,
+      "loss": 13,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 14,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4556,
+      "guard": 21,
+      "immediate_cancel": false,
+      "loss": 14,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 21,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4558,
+      "guard": 11,
+      "immediate_cancel": true,
+      "loss": 10,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 11,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4558,
+      "guard": 15,
+      "immediate_cancel": true,
+      "loss": 14,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 15,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4580,
+      "guard": 21,
+      "immediate_cancel": false,
+      "loss": 14,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 21,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4582,
+      "guard": 11,
+      "immediate_cancel": true,
+      "loss": 10,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        0,
+        0,
+        0
+      ],
+      "regain": 11,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4582,
+      "guard": 15,
+      "immediate_cancel": true,
+      "loss": 14,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        0,
+        0,
+        0
+      ],
+      "regain": 15,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4592,
+      "guard": 20,
+      "immediate_cancel": false,
+      "loss": 13,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 20,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4594,
+      "guard": 10,
+      "immediate_cancel": true,
+      "loss": 9,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 10,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4594,
+      "guard": 14,
+      "immediate_cancel": true,
+      "loss": 13,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 14,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4604,
+      "guard": 19,
+      "immediate_cancel": false,
+      "loss": 12,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 19,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4606,
+      "guard": 9,
+      "immediate_cancel": true,
+      "loss": 8,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        0,
+        0,
+        0
+      ],
+      "regain": 9,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4606,
+      "guard": 13,
+      "immediate_cancel": true,
+      "loss": 12,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        0,
+        0,
+        0
+      ],
+      "regain": 13,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4628,
+      "guard": 19,
+      "immediate_cancel": false,
+      "loss": 12,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 19,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4630,
+      "guard": 9,
+      "immediate_cancel": true,
+      "loss": 8,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 9,
+      "restored_site": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 2,
+      "case": 4630,
+      "guard": 13,
+      "immediate_cancel": true,
+      "loss": 12,
+      "native_owner": 1,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 13,
+      "restored_site": 2,
+      "terminal_leaves": [
+        5
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 9,
+      "case": 4630,
+      "guard": 26,
+      "immediate_cancel": true,
+      "loss": 25,
+      "native_owner": 7,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 26,
+      "restored_site": 9,
+      "terminal_leaves": [
+        11
+      ]
+    },
+    {
+      "admitted": true,
+      "all_different_originals": 2,
+      "bypass_owner": 9,
+      "case": 4630,
+      "guard": 30,
+      "immediate_cancel": true,
+      "loss": 29,
+      "native_owner": 7,
+      "packet_size": 2,
+      "peaks": [
+        1,
+        1,
+        1
+      ],
+      "regain": 30,
+      "restored_site": 9,
+      "terminal_leaves": [
+        12
+      ]
+    }
+  ],
+  "local_matches": [
+    {
+      "focal": 4450,
+      "label": 1,
+      "loss": 11,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4449,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "focal": 4474,
+      "label": 1,
+      "loss": 11,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4473,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "focal": 4486,
+      "label": 1,
+      "loss": 10,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4485,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "focal": 4498,
+      "label": 1,
+      "loss": 9,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4497,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "focal": 4522,
+      "label": 1,
+      "loss": 9,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4521,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "focal": 4558,
+      "label": 1,
+      "loss": 10,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4557,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "focal": 4582,
+      "label": 1,
+      "loss": 10,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4581,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "focal": 4594,
+      "label": 1,
+      "loss": 9,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4593,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "focal": 4606,
+      "label": 1,
+      "loss": 8,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4605,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    },
+    {
+      "focal": 4630,
+      "label": 1,
+      "loss": 8,
+      "original_ids_at_guard": [
+        1,
+        2,
+        3
+      ],
+      "original_ids_before_loss": [
+        1
+      ],
+      "other": 4629,
+      "other_guard": 6,
+      "other_original_ids_at_guard": [
+        1
+      ],
+      "receiving_parent": 1,
+      "same_parent_physical_subtree": false,
+      "source": 2,
+      "terminal_leaves": [
+        4
+      ]
+    }
+  ],
+  "stock_examples": {
+    "same_full_subtree_table": {
+      "alternative_case": 4449,
+      "alternative_guard": 6,
+      "destination_label": 1,
+      "focal_case": 4450,
+      "focal_guard": 12,
+      "guard_scope": 2,
+      "loss": 11,
+      "permanent_leaves": [
+        4
+      ],
+      "site_never_held": 2
+    },
+    "same_helper_and_persistent_leaf": {
+      "alternative_case": 4449,
+      "alternative_guard": 6,
+      "destination_label": 1,
+      "focal_case": 4450,
+      "focal_guard": 12,
+      "guard_scope": 2,
+      "loss": 11,
+      "permanent_leaves": [
+        4
+      ],
+      "site_never_held": 2
+    }
+  },
+  "stock_prior_absence": {
+    "same_full_receiving_parent_subtree": {
+      "focal_witnesses": 0,
+      "ordered_comparisons": 0
+    },
+    "same_full_subtree_table": {
+      "focal_witnesses": 10,
+      "ordered_comparisons": 10
+    },
+    "same_global_table": {
+      "focal_witnesses": 0,
+      "ordered_comparisons": 0
+    },
+    "same_global_table_and_suffix": {
+      "focal_witnesses": 0,
+      "ordered_comparisons": 0
+    },
+    "same_helper_and_persistent_leaf": {
+      "focal_witnesses": 10,
+      "ordered_comparisons": 10
+    }
+  }
+}

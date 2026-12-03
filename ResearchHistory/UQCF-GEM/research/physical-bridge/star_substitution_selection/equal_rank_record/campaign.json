@@ -1,0 +1,309 @@
+{
+  "archive_same_leaf": [
+    {
+      "arms": [
+        5895,
+        5894
+      ],
+      "indices": [
+        38,
+        21
+      ],
+      "site": 8,
+      "source": [
+        0,
+        10
+      ]
+    },
+    {
+      "arms": [
+        5895,
+        5894
+      ],
+      "indices": [
+        24,
+        35
+      ],
+      "site": 8,
+      "source": [
+        0,
+        10
+      ]
+    },
+    {
+      "arms": [
+        5895,
+        5894
+      ],
+      "indices": [
+        34,
+        25
+      ],
+      "site": 12,
+      "source": [
+        0,
+        10
+      ]
+    },
+    {
+      "arms": [
+        5895,
+        5894
+      ],
+      "indices": [
+        28,
+        31
+      ],
+      "site": 12,
+      "source": [
+        0,
+        10
+      ]
+    }
+  ],
+  "construction_failures": {},
+  "counts": {
+    "distinct_edit_groups": 7800,
+    "inputs": 7236,
+    "stop_and_edit_groups": 679,
+    "table_groups": 187935,
+    "verified_paths": 7236,
+    "visits": 271163
+  },
+  "strict_controls": {
+    "both_edits_off_source_groups": 58,
+    "cut_vs_never_groups": 3295,
+    "one_initial_cell_groups": 64,
+    "same_initial_table_cut_vs_never_groups": 2108,
+    "same_remote_leaf_groups": 2,
+    "same_remote_site_groups": 2
+  },
+  "witnesses": {
+    "both_edits_off_source": {
+      "common": [
+        1703,
+        355,
+        2571,
+        4627
+      ],
+      "k": 4,
+      "next_edits": [
+        [
+          1,
+          1,
+          "-"
+        ],
+        [
+          1,
+          3,
+          "+"
+        ]
+      ],
+      "rank": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "source": [
+        0,
+        6
+      ],
+      "start_absent": [
+        4769,
+        359,
+        1547,
+        2579
+      ],
+      "start_plus": [
+        4833,
+        359,
+        1547,
+        2579
+      ],
+      "tree": "G",
+      "visits": [
+        [
+          1037,
+          14
+        ],
+        [
+          1036,
+          13
+        ]
+      ]
+    },
+    "one_initial_cell": {
+      "common": [
+        1703,
+        355,
+        2571,
+        4627
+      ],
+      "k": 4,
+      "next_edits": [
+        [
+          1,
+          1,
+          "-"
+        ],
+        [
+          1,
+          3,
+          "+"
+        ]
+      ],
+      "rank": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "source": [
+        0,
+        6
+      ],
+      "start_absent": [
+        4769,
+        359,
+        1547,
+        2579
+      ],
+      "start_plus": [
+        4833,
+        359,
+        1547,
+        2579
+      ],
+      "tree": "G",
+      "visits": [
+        [
+          1037,
+          14
+        ],
+        [
+          1036,
+          13
+        ]
+      ]
+    },
+    "same_remote_leaf": {
+      "common": [
+        76417,
+        40983,
+        24615,
+        6031,
+        451
+      ],
+      "k": 5,
+      "next_edits": [
+        [
+          4,
+          8,
+          "-"
+        ],
+        [
+          3,
+          8,
+          "-"
+        ]
+      ],
+      "rank": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        3
+      ],
+      "source": [
+        0,
+        10
+      ],
+      "start_absent": [
+        76417,
+        41027,
+        24615,
+        5783,
+        399
+      ],
+      "start_plus": [
+        77441,
+        41027,
+        24615,
+        5783,
+        399
+      ],
+      "tree": "J",
+      "visits": [
+        [
+          5895,
+          24
+        ],
+        [
+          5894,
+          35
+        ]
+      ]
+    },
+    "same_remote_site": {
+      "common": [
+        76417,
+        40983,
+        24615,
+        6031,
+        451
+      ],
+      "k": 5,
+      "next_edits": [
+        [
+          4,
+          8,
+          "-"
+        ],
+        [
+          3,
+          8,
+          "-"
+        ]
+      ],
+      "rank": [
+        2,
+        2,
+        3,
+        2,
+        2,
+        3
+      ],
+      "source": [
+        0,
+        10
+      ],
+      "start_absent": [
+        76417,
+        41027,
+        24615,
+        5783,
+        399
+      ],
+      "start_plus": [
+        77441,
+        41027,
+        24615,
+        5783,
+        399
+      ],
+      "tree": "J",
+      "visits": [
+        [
+          5895,
+          24
+        ],
+        [
+          5894,
+          35
+        ]
+      ]
+    }
+  }
+}
