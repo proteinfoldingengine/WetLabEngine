@@ -59,6 +59,7 @@ Precise limits. N1 and N2 are claims about the inherited structure only. They ma
 | L21 | Tower-relative freeze: deterministic K-covariant F has F(rho) in (K_rho)'; U(A_m cap A_{m+1}') in K gives commutant = abelian path algebra P; rho in P => F(rho) in P (classical-shadow). Fails for non-path pins only via restriction data (C-Q) | Track Q v6 / Track A v10 | PROVED (local, unreviewed) |
 | C-Q2 | Coherent extension of P1 branches over a non-singleton K-orbit is not inherited: cross terms depend on supplied carrier, coherence level and environment rep/intertwiner (Q8.1-Q8.4) | Track Q v7 / Track A v11 | PROVED (local, unreviewed) |
 | C-Q3 | Central actualization label record: under (I), P_B in Z(A_{n+1}) makes label coherence invisible to every later accessible effect; non-central record readable by nested tilted pinching, contrast sqrt(delta(1/2-delta)) | Track Q v8 / Track A v12 (GPT 7372383794) | PROVED (local, unreviewed) |
+| C-Q4 | Nested relative-commutant splits: under Q2 covariance and (I), for all m ≤ n, rho_m Q = X⊗1 + 1⊗Y on each sector of A_n ∨ (A_n'∩A_m) (classical-classical, zero discord), via CE bimodularity; under actualization not receiver-witnessable (Q10.3) | Track Q v9 / Track A v13 | PROVED (local, unreviewed) |
 
 Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived candidate (withdrawn Q883); Q885.5 (withdrawn Q886).
 
@@ -151,3 +152,6 @@ The covariant-form proof of N also needs (4) schedule locality: off-cone post-so
 
 ## v12 amendment (2026-12-03 02:25 MST, Track A: corollary C-Q3)
 - C-Q3: under (I), if the actualization label sectors P_B are central in the record algebra A_{n+1}, then for every m ≥ n+1 and every a ∈ A_m we have a = Σ P_B a P_B, so a coherent label and a dephased label give identical statistics. No dilation, label-control or persistence premise is needed. Sharp: if P_B is non-central, a nested tilted pinching reads coherence with contrast √(δ(1/2−δ)) at label error δ (GPT 7372383794, verified). This replaces Q9.2's label-control premise. Q9.1 and Q9.3 stand. Full text: loop-results/2026-12-03_0225_trackA_v12_RESULT.md. Local, unreviewed.
+
+## v13 amendment (2026-12-03 04:15 MST, Track A: corollary C-Q4)
+- C-Q4: Q10.1 gives rho_0 = X' + Y' with X' ∈ A_n and Y' ∈ A_n'∩A_0. The tau-preserving conditional expectation E_m is A_m-bimodular, so E_m(Y') ∈ A_n'∩A_m. Hence rho_m = X' + E_m(Y'), which is X⊗1 + 1⊗Y on each sector, for every m ≤ n. This closes Q10's open scope. Mutations: dropping covariance (Q10.2) or nesting (I) breaks the proof, while covariant non-CE steps keep it. N is unchanged. Full text: loop-results/2026-12-03_0415_trackA_v13_RESULT.md. Local, unreviewed.

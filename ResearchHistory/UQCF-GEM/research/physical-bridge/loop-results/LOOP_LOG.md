@@ -596,3 +596,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: 7373782960, 7374617925 not bearing on the theorem, axioms or bridge; cutoff 7374617925.
 - Next (Track A): pending freeze + mutation self-check of N; C-Q4 candidate from Q10.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 04:15 MST - Track A v13: corollary C-Q4 (nested relative-commutant splits)
+- Question: does Q10.1 extend to A_n vs A_n'∩A_m for m ≥ 1 (Q10's open scope)?
+- Result: yes. rho_m = E_m(rho_0) = X' + E_m(Y') with E_m(Y') ∈ A_n'∩A_m by CE bimodularity, so every nested split is classical-classical. Mutations M1-M3 recorded. The entanglement witness is ruled out at every time. N is unchanged.
+- RESULT: loop-results/2026-12-03_0415_trackA_v13_RESULT.md; THEOREM_NOGO v13 (row C-Q4).
+- SUPPLIED: none.
+- PR111: 7375154941, 7375347571, 7376127897 not bearing; cutoff 7376127897.
+- Next (Track Q): contextuality, the last open witness.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
