@@ -29,6 +29,8 @@ jobs:
             /ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/engine.py
             /ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/verify.py
             /ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent/engine.py
+      - name: Install the pinned symbolic dependency
+        run: python3 -m pip install --disable-pip-version-check sympy==1.14.0
       - run: python3 -B .github/scripts/uqcf_silent_repair_review.py integrity
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
