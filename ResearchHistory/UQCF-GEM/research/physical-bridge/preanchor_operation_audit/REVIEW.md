@@ -1,0 +1,9 @@
+# Review of the frozen original-anchor audit
+
+On November 30, 2026, GitHub Actions reproduced the three published JSON results byte-for-byte. Gemini 3.1 Pro Preview returned **ACCEPTED** for the scoped mathematical argument, with empty findings, missing-assumption and counterexample arrays. It recorded native bridge status **NOT_DERIVED**. The publication job verified the request, raw reply, model identity, verdict, and frozen inputs. A separate download verified all three artifact ZIP sizes and SHA-256 digests. [Actions run 46479632892](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46479632892) · [raw response](review/46479632892/response.json) · [verdict and limitations](review/46479632892/verdict.json) · [download readback](review/46479632892/READBACK.json)
+
+The reviewed scientific commit is `c0737c33eb97437aeba238a1bc4b64ee18fd1fb1`. The workflow commit is `92083f3d0e9f494f7d038b4eef674614ce6d2a11`. The raw response SHA-256 is `3678be773a8fd50c50c6cb8ad072baca8f1ed7c13372068e3fd8f654438a47a5`.
+
+The acceptance covers the original worker's second read, same-site reacquisition, matched one-bit control and the first-visit obstruction for the inspected callers. An inherited operation meeting the strict original-read requirement remains open. The initial state, caller invocation and ordering remain supplied. The order census was exploratory before the freeze and has no independently implemented numerical replication. No numbered stage or physical identification is certified here.
+
+The first replay passed, but the initial reviewer used an unrecognized status value. The strict gate rejected it. The corrected prompt supplied both allowed values and retained the gate and all original scientific bytes. The earlier response, rejection, job logs and artifacts are retained. [First attempt and correction](review/46479158078/RESULT.md)
