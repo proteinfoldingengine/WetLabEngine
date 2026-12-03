@@ -56,6 +56,7 @@ Precise limits. N1 and N2 are claims about the inherited structure only. They ma
 | L18 | No center condition: basis-free ancestor sets Anc(q); off-cone zero; splitting alone gives zero relational contrast; nonzero contrast needs a merge with the source; on-cone contrast = omega_0 on inclusion-determined projections; naming split sectors needs a supplied basis | Track A v3 | PROVED (local, unreviewed) |
 | L19 | Covariant owner rules give central owners ((R1) derived); state-typed receiver-local non-central owners give zero off-cone contrast; global argmax rule is a cross-view read (0 vs 0.3 witness), not a fixed owner effect | Track A v4 | PROVED (local, unreviewed) |
 | L20 | On-cone X: common X zero (L16); cross-history matching supplied; covariant inclusion typing X in Z(A_n)p = Cp (grade form); omega_0 typing X = f(rho_p), Delta a function of block spectra = (omega_0, inclusions) | Track A v5 | PROVED (local, unreviewed) |
+| L21 | Tower-relative freeze: deterministic K-covariant F has F(rho) in (K_rho)'; U(A_m cap A_{m+1}') in K gives commutant = abelian path algebra P; rho in P => F(rho) in P (classical-shadow). Fails for non-path pins only via restriction data (C-Q) | Track Q v6 / Track A v10 | PROVED (local, unreviewed) |
 
 Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived candidate (withdrawn Q883); Q885.5 (withdrawn Q886).
 
@@ -133,3 +134,9 @@ The covariant-form proof of N also needs (4) schedule locality: off-cone post-so
 - C-Q: under (G),(I),(P1a),(R), omega^a_s = omega^b_s = omega_0 on every common algebra, and all receiver arm-dependence factors through the classical label (A^arm_s, r^arm, g^arm). Source contrasts are classical-shadow for any tower, and no source-dependent quantum witness exists in the inherited class. N1/N2 locate the label (cone), and C-Q says the label is all there is.
 - The Q4/Q5 controls are a supplied two-pin layer, outside (G) source alternatives.
 - Full text: loop-results/2026-12-02_1715_trackA_v9_RESULT.md. Local, unreviewed.
+
+
+## v10 amendment (2026-12-02 19:20 MST, Track A: L21 tower-relative freeze)
+- L21 (PROVED, local, unreviewed): under deterministic K-covariance, F(ρ) ∈ (K_ρ)'. Also U(A_m ∩ A_{m+1}') ⊆ K, the commutant of these is the abelian path algebra P, and for a pin ρ ∈ P we get F(ρ) ∈ P (classical-shadow). Mutation control: drop U(R_0) and a non-central output appears.
+- Scope: this fails for ρ ∉ P. Example: with ρ = (1 + ε(X⊗X + Z⊗1))/4 on M_4 ⊃ M_2⊗1, the trace conditional expectation E_1 gives [E_1(ρ), ρ] ≠ 0. That output is P1 restriction data, covered by C-Q. A new event still needs a non-deterministic or non-K-covariant step.
+- Full text: loop-results/2026-12-02_1920_trackA_v10_RESULT.md.

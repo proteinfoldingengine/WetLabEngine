@@ -514,3 +514,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none (Q7.1). PR #225's escapes are tagged SUPPLIED.
 - Next (Track A): Q7.1 as lemma L21 in THEOREM_NOGO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 19:20 MST - Track A v10: THEOREM_NOGO L21 (tower-relative freeze) and its scope
+- Question: add Q7.1 as lemma L21, and does the freeze extend to pins outside the path algebra P?
+- Result: L21 is proved for path pins. It fails for non-path pins (explicit counterexample: a trace-CE restriction that does not commute with ρ), but that output is P1 restriction data, already covered by C-Q.
+- RESULT: loop-results/2026-12-02_1920_trackA_v10_RESULT.md; THEOREM_NOGO v10.
+- SUPPLIED: none.
+- Next (Track B): is the endogenous-launch gap exactly a K-orbit selection among equivalent pruning targets?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
