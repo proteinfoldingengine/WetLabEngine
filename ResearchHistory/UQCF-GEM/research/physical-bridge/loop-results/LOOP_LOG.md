@@ -636,3 +636,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: 7378401113, 7379225015 handled; 7379683706-7380765429 screened, with 7379700585 and 7380765429 queued for Track B; cutoff 7380765429.
 - Next (Track A): C-Q5 (Q12.1) and a screen of 7379700585 vs B11.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-03 08:21 MST - Track A v14: C-Q5 (Q12.1 frozen, mutation self-check)
+- Question: does Q12.1 hold when frozen, and which hypotheses are load-bearing?
+- Result: yes, in set form. One-sector, restriction-only and n-cycle are each load-bearing (M2 cross-sector score sqrt5 - e(3 sqrt5 - 5) > 2, M1 13/6, M3 Yu-Oh 13/3 > 4). The cross-sector case is excluded only by Q8.3/Q11.1, and the state-independent case by Q11.3. N is unchanged.
+- RESULT: loop-results/2026-12-03_0821_trackA_v14_RESULT.md; THEOREM_NOGO v14 (C-Q5).
+- SUPPLIED: none (the mutation controls are SUPPLIED).
+- PR111: 7379700585 is consistent with B11.1/B11.3 (silent repair = no generator; case 25 = supplied obstruction). 7380765429 is still queued for Track B. 7381252685-7382491820 screened, with 7381588454 and 7382408956 queued for Track Q. Cutoff 7382491820.
+- Next (Track Q): 7381588454 / 7382408956 vs the witness ledger.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

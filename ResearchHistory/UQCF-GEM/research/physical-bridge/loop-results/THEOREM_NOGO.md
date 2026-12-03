@@ -60,6 +60,7 @@ Precise limits. N1 and N2 are claims about the inherited structure only. They ma
 | C-Q2 | Coherent extension of P1 branches over a non-singleton K-orbit is not inherited: cross terms depend on supplied carrier, coherence level and environment rep/intertwiner (Q8.1-Q8.4) | Track Q v7 / Track A v11 | PROVED (local, unreviewed) |
 | C-Q3 | Central actualization label record: under (I), P_B in Z(A_{n+1}) makes label coherence invisible to every later accessible effect; non-central record readable by nested tilted pinching, contrast sqrt(delta(1/2-delta)) | Track Q v8 / Track A v12 (GPT 7372383794) | PROVED (local, unreviewed) |
 | C-Q4 | Nested relative-commutant splits: under Q2 covariance and (I), for all m ≤ n, rho_m Q = X⊗1 + 1⊗Y on each sector of A_n ∨ (A_n'∩A_m) (classical-classical, zero discord), via CE bimodularity; under actualization not receiver-witnessable (Q10.3) | Track Q v9 / Track A v13 | PROVED (local, unreviewed) |
+| C-Q5 | Restriction dichotomy: on one spectral sector E (dim m >= 3), either A_t retains two non-commuting rank-one projections of E or none later; retained ones have tracial value (1/m given label E), so odd n-cycles score n/m <= alpha. Hypotheses one-sector, restriction-only and n-cycle are load-bearing (M1-M3); cross-sector excluded via Q8.3/Q11.1, state-independent via Q11.3 | Track Q v11 / Track A v14 | PROVED (local, unreviewed) |
 
 Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived candidate (withdrawn Q883); Q885.5 (withdrawn Q886).
 
@@ -155,3 +156,6 @@ The covariant-form proof of N also needs (4) schedule locality: off-cone post-so
 
 ## v13 amendment (2026-12-03 04:15 MST, Track A: corollary C-Q4)
 - C-Q4: Q10.1 gives rho_0 = X' + Y' with X' ∈ A_n and Y' ∈ A_n'∩A_0. The tau-preserving conditional expectation E_m is A_m-bimodular, so E_m(Y') ∈ A_n'∩A_m. Hence rho_m = X' + E_m(Y'), which is X⊗1 + 1⊗Y on each sector, for every m ≤ n. This closes Q10's open scope. Mutations: dropping covariance (Q10.2) or nesting (I) breaks the proof, while covariant non-CE steps keep it. N is unchanged. Full text: loop-results/2026-12-03_0415_trackA_v13_RESULT.md. Local, unreviewed.
+
+## v14 amendment (2026-12-03 08:21 MST, Track A: corollary C-Q5, local freeze + mutation self-check)
+- C-Q5 freezes Q12.1 in set form (R_t(E), no P_E in A_t premise). Mutations: Lueders instrument gives 13/6 (M1), a cross-sector family gives sqrt5 - e(3 sqrt5 - 5) > 2 (M2), and the Yu-Oh family gives 13/3 > 4 (M3). So each hypothesis is load-bearing. The cross-sector case is excluded only by Q8.3/Q11.1, and the state-independent case by Q11.3. Q12.1 conclusion stands, N is unchanged. Full text: loop-results/2026-12-03_0821_trackA_v14_RESULT.md. Local, unreviewed.
