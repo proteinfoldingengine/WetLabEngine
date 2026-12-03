@@ -20,7 +20,7 @@ from uqcf_preparability_review import MODEL,accepted,call_model,parse_response
 def sha(b): return hashlib.sha256(b).hexdigest()
 def write_json(n,o):(OUT/n).write_text(json.dumps(o,indent=2,sort_keys=True)+"\n")
 def scientific(p):return subprocess.check_output(["git","show",f"{SCIENCE}:{p}"])
-def identity():return dict(scientific_sha=SCIENCE,workflow_sha=os.environ["UQCF_WORKFLOW_SHA"],run_id=os.environ["GITHUB_RUN_ID"],run_attempt=os.environ["GITHUB_RUN_ATTEMPT"])
+def identity():return dict(scientific_sha=SCIENCE,workflow_sha=os.environ["UQCF_WORKFLOW_SHA"],run_id=os.environ["GITHUB_RUN_ID"])
 
 def integrity():
     checked={}
