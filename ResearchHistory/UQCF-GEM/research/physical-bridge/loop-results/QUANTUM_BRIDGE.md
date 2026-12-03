@@ -152,3 +152,10 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q10.2 control: the SUPPLIED M_2 ⊗ 1 in M_4 with an isotropic rho is entangled for ε < 2/3. It breaks U(K)-invariance.
 - Q10.3 (sharpens Q1.3): under actualization the split may carry entanglement, but every receiver effect is e ⊗ 1 per sector and is reproduced by a separable state, so it gives no receiver-accessible witness.
 - Witness ledger: interference, no-cloning memory and entanglement across derived A2 are ruled out from inherited data. Contextuality is OPEN. Smallest extra postulate: actualization (unchanged). An entanglement witness would also need a SUPPLIED reader of the discarded commutant. Open scope: pairs A_n ⊂ A_m with m ≥ 1. Full text: loop-results/2026-12-03_0315_trackQ_v9_RESULT.md. Local, unreviewed.
+
+
+## v10 (2026-12-03 05:15 MST): Q11, contextuality
+- Q11.1: i.i.d. U(m)-invariant MASA draws (inherited actualization law) are almost surely ray-disjoint and mutually non-orthogonal, so a product joint model exists. Each history sees one context (C-Q3).
+- Q11.2: covariant states are tracial within sectors, so any n-cycle scores n/m. The GPT 7377468533 pentagon gives 5/3 < 2 on the inherited state. Its 13/6 (checked by hand) needs supplied preparation outcomes.
+- Q11.3: only state-independent sets (e.g. Yu–Oh) could witness on the tracial state, and they need a SUPPLIED ray-identity closure interface. Whether closures generate them is OPEN.
+- Witness ledger COMPLETE: interference, no-cloning memory, entanglement (Q10, C-Q4) and contextuality are all ruled out from inherited data. The inherited bridge is classical-shadow. Full text: loop-results/2026-12-03_0515_trackQ_v10_RESULT.md. Local, unreviewed.
