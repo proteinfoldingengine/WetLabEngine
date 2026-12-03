@@ -145,3 +145,8 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 
 ## v12 amendment (2026-12-03 10:19 MST, Track B: safety vs liveness, B12.1-B12.3)
 - B12.1: no stutter-closed (safety) clause can force launch, since the identity step is admissible (L8/Q887). This covers GPT 7380765429 positive-only loss law, persistence laws, and (4). B12.2: any launch-forcing clause without a generator is a liveness/fairness clause, i.e. a scheduling postulate (SUPPLIED). B12.3: the launch gap closes only by a derived generator (absent, B11.1) or a supplied fairness postulate. Full text: loop-results/2026-12-03_1019_trackB_v12_RESULT.md. Local, unreviewed.
+
+## v13 amendment (2026-12-03 14:17 MST, Track B: PR #227 transient consumer, B13.1-B13.3)
+- B13.1: PR #227 varies a SUPPLIED interleaving with SUPPLIED cover priority (W1 class). It does not test (4s), is not a generator, and does not launch.
+- B13.2: a persistent read of a finite-window transient is excluded by no safety clause (the stutter is admissible). It needs a bounded-fairness (deadline) postulate or a derived generator. This sharpens B12.2.
+- (4)/(4s) stays POSTULATE; the endogenous-launch gap stays OPEN (no generator). Full text: loop-results/2026-12-03_1417_trackB_v13_RESULT.md. Local, unreviewed.
