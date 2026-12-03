@@ -1,0 +1,36 @@
+{
+  "controls": [
+    {
+      "commuting_losses": [
+        [
+          "B",
+          "y"
+        ],
+        [
+          "U",
+          "t"
+        ]
+      ],
+      "false_positive_after_V_gains_y": true,
+      "local_positive_packet_unchanged": 2,
+      "parent": "B"
+    },
+    {
+      "commuting_losses": [
+        [
+          "A",
+          "y"
+        ],
+        [
+          "U",
+          "t"
+        ]
+      ],
+      "false_positive_after_V_gains_y": true,
+      "local_positive_packet_unchanged": 2,
+      "parent": "A"
+    }
+  ],
+  "directly_enumerated_candidate_trees": 6780,
+  "passing_anonymous_custody": 24
+}
