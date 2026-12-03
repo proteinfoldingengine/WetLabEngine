@@ -541,3 +541,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none (the lemmas). The coherent-selection ingredients are tagged SUPPLIED.
 - Next (Track A): corollary C-Q2 in THEOREM_NOGO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-02 22:20 MST - Track A v11: THEOREM_NOGO corollary C-Q2 and covariant-dilation self-check Q8.4
+- Question: fold Q8 into the theorem. Does a covariant Stinespring dilation remove Q8.2's freedom?
+- Result: no. The freedom becomes the environment representation and intertwiner: U(r) for trivial π_E, phases (P(+) over [0,1]) for multiplicity-free π_E, and a fixed value only for an irreducible supplied π_E. C-Q2 added. Mutation: rank-one instrument elements leave only dephasing freedom.
+- RESULT: loop-results/2026-12-02_2220_trackA_v11_RESULT.md; THEOREM_NOGO v11.
+- SUPPLIED: none.
+- Next (Track B): is uniform-weight actualization over a cone-straddling orbit compatible with (4)?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

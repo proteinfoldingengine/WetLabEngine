@@ -57,6 +57,7 @@ Precise limits. N1 and N2 are claims about the inherited structure only. They ma
 | L19 | Covariant owner rules give central owners ((R1) derived); state-typed receiver-local non-central owners give zero off-cone contrast; global argmax rule is a cross-view read (0 vs 0.3 witness), not a fixed owner effect | Track A v4 | PROVED (local, unreviewed) |
 | L20 | On-cone X: common X zero (L16); cross-history matching supplied; covariant inclusion typing X in Z(A_n)p = Cp (grade form); omega_0 typing X = f(rho_p), Delta a function of block spectra = (omega_0, inclusions) | Track A v5 | PROVED (local, unreviewed) |
 | L21 | Tower-relative freeze: deterministic K-covariant F has F(rho) in (K_rho)'; U(A_m cap A_{m+1}') in K gives commutant = abelian path algebra P; rho in P => F(rho) in P (classical-shadow). Fails for non-path pins only via restriction data (C-Q) | Track Q v6 / Track A v10 | PROVED (local, unreviewed) |
+| C-Q2 | Coherent extension of P1 branches over a non-singleton K-orbit is not inherited: cross terms depend on supplied carrier, coherence level and environment rep/intertwiner (Q8.1-Q8.4) | Track Q v7 / Track A v11 | PROVED (local, unreviewed) |
 
 Withdrawn or corrected along the way (kept for provenance): Q882 S_prof-derived candidate (withdrawn Q883); Q885.5 (withdrawn Q886).
 
@@ -140,3 +141,8 @@ The covariant-form proof of N also needs (4) schedule locality: off-cone post-so
 - L21 (PROVED, local, unreviewed): under deterministic K-covariance, F(ρ) ∈ (K_ρ)'. Also U(A_m ∩ A_{m+1}') ⊆ K, the commutant of these is the abelian path algebra P, and for a pin ρ ∈ P we get F(ρ) ∈ P (classical-shadow). Mutation control: drop U(R_0) and a non-central output appears.
 - Scope: this fails for ρ ∉ P. Example: with ρ = (1 + ε(X⊗X + Z⊗1))/4 on M_4 ⊃ M_2⊗1, the trace conditional expectation E_1 gives [E_1(ρ), ρ] ≠ 0. That output is P1 restriction data, covered by C-Q. A new event still needs a non-deterministic or non-K-covariant step.
 - Full text: loop-results/2026-12-02_1920_trackA_v10_RESULT.md.
+
+
+## v11 amendment (2026-12-02 22:20 MST, Track A: corollary C-Q2)
+- C-Q2: a coherent extension of P1 branches over a non-singleton K-orbit is not inherited. Its cross terms depend on the supplied flag carrier, the coherence level (GPT 7366645129), and the environment representation and intertwiner (Q8.1 Kraus rank ≥ 2; Q8.2; Q8.4 covariant-dilation check: trivial π_E gives U(r) freedom, multiplicity-free π_E gives phase freedom with P(+) over [0,1], and irreducible π_E fixes the value only as a function of the supplied π_E). Mutation: for rank-one instrument elements only dephasing freedom remains.
+- With C-Q, L21 and B9.2, the smallest extra postulate is actualization, and every quantum witness needs more supplied structure. Full text: loop-results/2026-12-02_2220_trackA_v11_RESULT.md. Local, unreviewed.
