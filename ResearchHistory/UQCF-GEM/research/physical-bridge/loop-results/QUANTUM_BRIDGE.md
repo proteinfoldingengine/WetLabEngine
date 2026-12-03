@@ -172,3 +172,8 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 
 ## v13 amendment (2026-12-03 11:17 MST, Track Q: record-writer postulate, Q14.1-Q14.3)
 - Q14.1: instruments with Kraus in A_n fix A_n'∩A_0 pointwise, selectively (no blank-record write). Q14.2: a writer needs Kraus outside A_n; the minimal derived-join form P_a⊗U_a needs a SUPPLIED label-to-record map (copy-gate class). Q14.3: the provenance-record postulate is strictly above the witness postulate Q6.3(i). Full text: loop-results/2026-12-03_1117_trackQ_v13_RESULT.md. Local, unreviewed.
+
+## v14 amendment (2026-12-03 13:20 MST, Track Q: phase gauge and correlation fuel, Q15.1-Q15.3)
+- Q15.1: branch maps fix the writer only up to (I⊗D_theta). The phase gauge lies inside C-Q6's supplied a->U_a, and phase readout needs a supplied pointer observable.
+- Q15.2: one-sided closure gives C_n <= 2rho^n/(1+rho^{2n}). Strict pruning depletes correlation, and renewal needs the C-Q6 joint (outside-A_n) writer.
+- Smallest postulate unchanged; witness ledger unchanged.
