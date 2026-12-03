@@ -72,9 +72,34 @@
       "bytes": 558,
       "path": "event_geometry_expected.json",
       "sha256": "d7d3b94c1b8aaa415c3d7890f157c30ff319da03fe8f061a7713b905bf245e3d"
+    },
+    {
+      "bytes": 11494,
+      "path": "PROCESS_PHASE.md",
+      "sha256": "3f003ac408f9410dd7ea835f32f878dd1474d5c4044b279c96c4292df4de01c2"
+    },
+    {
+      "bytes": 2904,
+      "path": "process_phase.py",
+      "sha256": "90842aefd24752037b27af3a3faedb1684347a5c99cbf73deff11d0837284833"
+    },
+    {
+      "bytes": 2655,
+      "path": "test_process_phase.py",
+      "sha256": "bf5756d259dde0edd4b1a8831b672900e4526c8f181e7f0a214baa4576cdca21"
+    },
+    {
+      "bytes": 3377,
+      "path": "verify_process_phase.py",
+      "sha256": "43f96530c7b724985806601efb5187d3879f0eff93f76f5cbe46c6004e7452b2"
+    },
+    {
+      "bytes": 580,
+      "path": "process_phase_expected.json",
+      "sha256": "40b4c7a472ab442c8f2350b58712d4eef4464e97790e16eb8c6e103b676ae862"
     }
   ],
   "native_bridge_status": "NOT_DERIVED",
   "scientific_breakthrough": false,
-  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_EVENT_GEOMETRY"
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_PROCESS_PHASE"
 }
