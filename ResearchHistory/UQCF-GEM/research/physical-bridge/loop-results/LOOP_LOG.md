@@ -708,3 +708,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: 7389861056, 7390574208 and 7390882231 handled. 7392934083, 7393498742 and 7393645733 (PR #227 M6->M9 consumer) queued for Track B. Cutoff 7393645733.
 - Next (Track A): freeze Q15.2/Q16.1/Q16.2 with a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-03 16:12 MST - Track A v16: C-Q7 frozen (local-instrument concurrence bound and commuting-holonomy lemma)
+- Question: does Q15.2/Q16 hold when frozen, and which hypotheses are load-bearing?
+- Result: yes. Average concurrence is sum|det K_a| <= 1 (equality iff every branch is proportional to a unitary), C_n <= 2rho^n/(1+rho^{2n}), and commuting P_i have holonomy 0. Locality, averaging, normalization, commutation and the strict spectral ratio are all load-bearing (M1-M5). N is unchanged.
+- RESULT: loop-results/2026-12-03_1612_trackA_v16_RESULT.md; THEOREM_NOGO v16 (C-Q7).
+- SUPPLIED: none (the mutation witnesses are SUPPLIED).
+- PR111: screened 7394344457, 7394836592, 7395026988 and 7395235769 and queued them for Track B (with 7392934083, 7393498742 and 7393645733). Cutoff 7395235769.
+- Next (Track B): the PR #227 cluster vs B13.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

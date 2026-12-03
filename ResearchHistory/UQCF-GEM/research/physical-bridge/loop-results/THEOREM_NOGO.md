@@ -163,3 +163,12 @@ The covariant-form proof of N also needs (4) schedule locality: off-cone post-so
 
 ## v15 amendment (2026-12-03 12:18 MST, Track A: corollary C-Q6, local freeze + mutation self-check)
 - C-Q6 freezes Q14. Correction: Q14.1's converse gives K_a in (A_n'∩A_0)'∩A_0, not A_n (control N = C1 in C⊕C); the direct identity sum [K_a,r]†[K_a,r] = 0 needs no unitality. Mutations: dropping Kraus-in-N writes (M1); dropping the product premise gives classical conditioning on the C-Q4 correlation (M2); unitality is not load-bearing, R being a *-algebra is (M3). N is unchanged. Full text: loop-results/2026-12-03_1218_trackA_v15_RESULT.md. Local, unreviewed.
+
+## v16 (2026-12-03 16:12 MST, Track A): C-Q7 frozen
+C-Q7 (frozen 2026-12-03 16:12 MST; sources Q15.2, Q16.1, Q16.2).
+(a) Let {K_a} be qubit Kraus operators with sum_a K_a^dagger K_a <= I, acting on one half of |Phi>. Then sum_a p_a C_a = sum_a |det K_a| <= 1, with equality iff sum K^dagger K = I and every K_a is proportional to a unitary. The value is invariant under K_a -> V_a K_a (V_a unitary).
+Proof: p_a = ||K_a||_F^2/2 and C_a = 2|det K_a|/||K_a||_F^2. Then |det K_a| = s1 s2 <= (s1^2+s2^2)/2 by AM-GM, and summing gives Tr(sum K^dagger K)/2 <= 1. |det V K| = |det K|.
+(b) Iterating one K = M gives C_n <= 2rho^n/(1+rho^{2n}) with rho = |lambda_min/lambda_max|. Proof: s_max(M^n) >= |lambda_max|^n and s_min = |det|/s_max <= |lambda_min|^n, and 2t/(1+t^2) is increasing on [0,1].
+(c) If the event projections P_1, P_2, P_3 commute pairwise, then Tr(P_1P_2P_3) is real and >= 0 (the product is a projection), so the holonomy is 0. Inherited event data is central (Theorem Q3, L16-L20), so its holonomy is 0.
+Corollary: renewal of correlation, and nonzero holonomy, need respectively a joint (non-local) Kraus (C-Q6 writer class) and supplied noncommuting representatives.
+- Mutation self-check (M1 locality, M2 averaging, M3 normalization, M4 commutation, M5 strict spectral ratio): all load-bearing. Scope: qubit-local; d>2 and non-normal equal-modulus M are OPEN. N, L16-L20 and C-Q6 are unchanged. Full text: loop-results/2026-12-03_1612_trackA_v16_RESULT.md. Local, unreviewed.
