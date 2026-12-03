@@ -1,7 +1,7 @@
 name: UQCF custody forced parent review
 on:
   push:
-    branches: [research/star-substitution-selection]
+    branches: [research/star_substitution_selection]
     paths:
       - '.github/workflows/uqcf-custody-forced-parent-review.yml'
       - '.github/scripts/uqcf_custody_forced_parent_review.py'
