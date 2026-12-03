@@ -586,3 +586,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: the label register and its centrality (the inherited typing via C-Q/L19 is central).
 - Next (Track Q): entanglement across the derived A2 relative commutant.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 03:15 MST - Track Q v9: entanglement across the derived A2 relative-commutant split (Q10.1-Q10.3)
+- Question: is omega_0 entangled across A_n vs A_n' ∩ A_0 (derived split), and is that receiver-witnessable?
+- Result: under covariance, G ⊆ U(A_n)U(A_n' ∩ A_0), so rho_0 Q = X ⊗ 1 + 1 ⊗ Y per sector: classical-classical, zero discord (Q10.1). Control: a SUPPLIED M_2 ⊗ 1 split with an isotropic state is entangled for ε < 2/3 (Q10.2). Under actualization, entanglement may be present but is not receiver-witnessable, because A_n effects are e ⊗ 1 and a separable state reproduces them (Q10.3). Entanglement witness RULED OUT from inherited data. Contextuality is still OPEN.
+- RESULT: loop-results/2026-12-03_0315_trackQ_v9_RESULT.md; QUANTUM_BRIDGE v9.
+- SUPPLIED: none (Q10.1, Q10.3). The control split and the actualization draw are tagged SUPPLIED.
+- PR111: 7373782960, 7374617925 not bearing on the theorem, axioms or bridge; cutoff 7374617925.
+- Next (Track A): pending freeze + mutation self-check of N; C-Q4 candidate from Q10.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

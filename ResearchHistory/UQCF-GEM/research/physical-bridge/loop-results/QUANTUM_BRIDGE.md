@@ -144,3 +144,11 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q9.1: the system marginal equals Φ̄ regardless of label coherence. Q9.2: label-controlled (P1-preserving) dynamics commute with label dephasing, so coherence is seen only by a SUPPLIED non-commuting reader. Q9.3: the label family is commuting, hence broadcastable, so it gives no no-cloning-compatible memory witness.
 - Witness ledger: interference is ruled out from inherited data (Q8.3); no-cloning memory is ruled out for the label (Q9.3); contextuality and entanglement across the derived A2 relative commutant are OPEN.
 - Smallest extra postulate: actualization, one classical label, unchanged and now shared by the launch and the bridge.
+
+
+## v9 (2026-12-03 03:15 MST): Q10, entanglement across the derived A2 relative-commutant split
+- Derived split: the sectors Q of A_n ∨ (A_n' ∩ A_0) give CQ = M_m ⊗ M_a from the inclusion matrix. No factorization is supplied.
+- Q10.1 (PROVED, local): under the Q2 covariance hypotheses, G ⊆ U(A_n)U(A_n' ∩ A_0), so rho_0 Q = X ⊗ 1 + 1 ⊗ Y. The state is diagonal in a product basis: separable, zero discord, classical correlation only.
+- Q10.2 control: the SUPPLIED M_2 ⊗ 1 in M_4 with an isotropic rho is entangled for ε < 2/3. It breaks U(K)-invariance.
+- Q10.3 (sharpens Q1.3): under actualization the split may carry entanglement, but every receiver effect is e ⊗ 1 per sector and is reproduced by a separable state, so it gives no receiver-accessible witness.
+- Witness ledger: interference, no-cloning memory and entanglement across derived A2 are ruled out from inherited data. Contextuality is OPEN. Smallest extra postulate: actualization (unchanged). An entanglement witness would also need a SUPPLIED reader of the discarded commutant. Open scope: pairs A_n ⊂ A_m with m ≥ 1. Full text: loop-results/2026-12-03_0315_trackQ_v9_RESULT.md. Local, unreviewed.
