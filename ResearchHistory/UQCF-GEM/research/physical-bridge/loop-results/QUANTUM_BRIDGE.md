@@ -205,3 +205,6 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 ## v19 (2026-12-03 22:47 MST, Track Q: Q20, Heller test for the 7400803327 defect memory)
 - WITNESS FOUND (supplied construction only). g = M D_M is elliptic with an irrational angle (x = (232848+72177 sqrt11)/125928 < 4; its conjugate is < 0). Reachable states and futures are both dense in the rebit cone, so the only invariant sandwich cone is the Lorentz cone, which is not polyhedral. The process has rank 3 and a rebit realization but no finite-state classical HMM (Heller 1965 criterion).
 - The mechanism is prior art (Dharmadhikari–Nadkarni irrational rotation). Every ingredient is supplied, so the inherited ledger is unchanged. Full text: loop-results/2026-12-03_2247_trackQ_v19_RESULT.md. Local, unreviewed.
+
+## Q v20 (2026-12-03 23:45 MST): anchored qutrit is a classical shadow; witness requires writer + supplied U
+The PR #225 qutrit carrier/consumer generates a finite-classical (phase-type) process for every tau. The Q20 memory witness needs the dimension-4 coherent writer V=[M;U D_M] and a supplied identification U that makes some word elliptic. Smallest-postulate candidate refined: coherent defect re-entry with a derived (not supplied) U. See 2026-12-03_2345_trackQ_v20_RESULT.md.

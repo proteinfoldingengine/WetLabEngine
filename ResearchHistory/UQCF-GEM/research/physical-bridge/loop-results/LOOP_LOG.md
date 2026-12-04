@@ -802,3 +802,10 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: no comments after 7401212942. Cutoff 7401212942. No draft.
 - Next (Track Q): 7401099318 vs Q20; then Track A: freeze Q20 and B16.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-03 23:45 MST - Track Q v20: GPT 7401099318 vs Q20 (Q21.1-Q21.3)
+- Question: does the anchored-qutrit carrier/consumer (PR #225) carry the Q20 memory witness?
+- Result: GPT identities PASS (35/144, det 11/36, writer dim >=4). The anchor (discard) process S^nF is finite-classical for every tau (explicit polyhedral cone; frozen: alpha=2.305, N=5). The witness lives only in the coherent writer and depends on the supplied defect-to-active identification U (a triangularizing U removes the elliptic word; classical status OPEN). IMPLIED.
+- SUPPLIED: M, P0-P2, anchor split, U, HMM class.
+- Next (Track A): freeze Q20+Q21 with mutations. PR111 cutoff 7403450082 (queued for Track B).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
