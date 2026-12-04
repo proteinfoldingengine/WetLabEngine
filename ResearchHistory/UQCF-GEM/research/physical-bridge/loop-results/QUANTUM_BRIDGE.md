@@ -232,3 +232,6 @@ With ‖M‖=1, the Lüders defect has rank 1 and the process is renewal. Its in
 
 ## Q v27 (2026-12-04 06:49 MST): the witness angle is not inheritable
 Inherited P1 words are idempotent. Inherited pairs of expectations have real spectrum (Takesaki and Jones projections). A rotation needs three or more non-nested subalgebras plus a cyclic schedule, which is forbidden. The irrational angle stays SUPPLIED. See 2026-12-04_0649_trackQ_v27_RESULT.md.
+
+## Q v28 (2026-12-04 07:39 MST): re-entry is intra-stage, not regrowth
+The witness instrument acts on stutter steps of the P1 nest. It is non-idempotent, and its fixed points are scalars only. Algebras stay acyclic, and the rotation lives in the state dynamics. Smallest postulate: an intra-stage non-idempotent instrument with an irrational elliptic word. See 2026-12-04_0739_trackQ_v28_RESULT.md.

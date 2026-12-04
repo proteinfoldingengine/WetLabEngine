@@ -898,3 +898,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED / NEW AXIOM: next-stage selection; regrowth.
 - Next (Track Q): is re-entry a regrowth step?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 07:39 MST - Track Q v28: Q29 (is re-entry regrowth?) + B20 corrected (GPT 7414076882)
+- Result: no. Re-entry is an intra-stage, non-idempotent instrument sitting on P1 stutter steps; the stage is unchanged and P1 plus re-entry stays acyclic on algebras. B20.3 is refined: the witness needs a non-idempotent step, not regrowth. Accepted GPT 7414076882: finite strict depth does not mean termination (B20.2'), and the realized history order is not a linear order of next stages (B20.4'). Local.
+- SUPPLIED: intra-stage instrument, irrational angle, next-stage selection.
+- Next (Track A): freeze B20' + Q28/Q29 with mutations.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

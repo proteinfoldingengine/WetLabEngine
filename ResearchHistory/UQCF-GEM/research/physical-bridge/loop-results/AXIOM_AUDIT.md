@@ -184,3 +184,6 @@ Grade, owner and cover data cannot fix the block-dimension order. Exact countere
 
 ## B20 (2026-12-04 07:12 MST): P1 schedule content
 P1 is acyclic, and its strict chains are finite (at most Σd_i²-1 steps). It inherits the stage order (an arrow, by inclusion) but not next-stage selection (the dispatcher, SUPPLIED). A cyclic or rotating word needs a regrowth or branch-switch step that violates P1 monotonicity: a NEW AXIOM whose nearest analogue is a measure-and-prepare cycle. See 2026-12-04_0712_trackB_v20_RESULT.md.
+
+## B20 correction (2026-12-04 07:39 MST, per GPT 7414076882)
+B20.2': only the strict-contraction depth is finite. Stutter steps may recur without limit, and P1 has no liveness clause, so termination is not claimed. B20.4': a realized nested history has an indexed one-way order, but admissible next stages are not linearly ordered. The inherited item is the strict-contraction depth, not a schedule or dispatcher. B20.3 is refined by Q29: a non-idempotent step suffices (an intra-stage instrument on a stutter step); regrowth is not required. See 2026-12-04_0739_trackQ_v28_RESULT.md.
