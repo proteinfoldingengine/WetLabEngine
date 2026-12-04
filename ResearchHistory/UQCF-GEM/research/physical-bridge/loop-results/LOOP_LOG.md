@@ -940,3 +940,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M, writer column, test unitaries.
 - Next (Track B): is algebra descent / superselection to (C I_R)+M_2 standard QT (e.g. decoherence/CE onto a commutant), or a stipulation?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 11:19 MST - Track B v22: B22 (algebra descent audit)
+- Result: Descent to (C I_R)+M_2 is STANDARD QT: the unique tracial CE (Takesaki), i.e. Lüders dephasing plus a tracial partial trace. The only stipulation is the choice of target N, which is SUPPLIED unless N is a chain stage. E o Ad(U) keeps weights 5/9 and 4/9, kills R-A coherence, and is non-idempotent. The record is a classical shadow. 10/10 PASS with 3 mutations detected. Local.
+- SUPPLIED: writer completion, σ (mutation only).
+- Next (Track Q): can N = (C I_R)+M_2 occur as an inherited chain stage A_{n+1} ⊂ A_n, and does P1 then supply the descent natively?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

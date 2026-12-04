@@ -190,3 +190,5 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-04 09:15 MST, B21: "E_n preserves ω_0"
 - STANDARD QT (Takesaki existence/uniqueness; automatic for the tracial Genesis ω_0). It is not load-bearing for Q30's negative conclusion: every word in nested CEs is idempotent (B21.2, proved). Local, unreviewed.
+
+## B22 (2026-12-04 11:19 MST): algebra descent = STANDARD QT (unique tracial CE / Lüders dephasing). The target N is SUPPLIED unless it is a chain stage. See 2026-12-04_1119_trackB_v22_RESULT.md. Local, unreviewed.
