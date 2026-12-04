@@ -211,3 +211,6 @@ The PR #225 qutrit carrier/consumer generates a finite-classical (phase-type) pr
 
 ## Q v21 (2026-12-04 00:45 MST): re-entry gauge U is not derived
 M-covariant writers disagree on the witness. The smallest postulate for the Q20 memory witness is defect re-entry plus a positive (Lüders) defect Kraus operator, √(I-MᵀM). Both are SUPPLIED. See 2026-12-04_0045_trackQ_v21_RESULT.md.
+
+## Q v22 (2026-12-04 01:45 MST): central pruning plus Lüders re-entry is classical
+Inherited (central) pruning steps commute with their Lüders defect, so the process is a classical shadow. The smallest postulate set for a memory witness is: a non-central step, plus defect re-entry, plus Lüders positivity. It is independent of the launch pruning rule. See 2026-12-04_0145_trackQ_v22_RESULT.md.

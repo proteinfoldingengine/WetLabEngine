@@ -827,3 +827,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: circle, shift, scan priority, monotone pruning rule.
 - Next (Track Q): Lüders re-entry vs pruning rule, independent or not?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 01:45 MST - Track Q v22: Lüders re-entry vs pruning rule (Q23.1-Q23.3)
+- Result: the two postulates are independent (four consistent combinations). Central pruning M=Σc_z z with the Lüders defect commutes, so the process is classical (Heller orthant). The memory witness needs a non-central step (off-block coherence), outside P1 conditional expectation. Launch and witness obligations use disjoint supplied items. NEGATIVE/IMPLIED.
+- SUPPLIED: Lüders re-entry, re-entry, pruning rule, non-central step, HMM class.
+- Next (Track A): freeze B17 and Q22/Q23 with mutations.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
