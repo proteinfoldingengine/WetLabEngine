@@ -185,3 +185,9 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 
 ## v16 amendment (2026-12-03 18:18 MST, Track Q: C-Q7(a) for all d, Q17.1-Q17.3)
 - Q17.1: sum_a p_a G(psi_a) = d|det M|^{2/d} sum_a |det K_a|^{2/d} <= G(psi), from AM-GM on singular values, for any M. Q17.2: equality iff every nonzero K_a is proportional to a unitary. The invariance is under U_a K_a V, not under Kraus remixing (this corrects the "gauge-invariant" wording). Q17.3: normalization and the exponent 2/d are load-bearing. Known monotone (Gour 2005), IMPLIED. No new witness, N unchanged. C-Q7(b) for d>2 stays OPEN.
+
+
+## v17 amendment (2026-12-03 20:14 MST, Track Q: PR #225 blank-return ladder, Q18.1-Q18.3)
+- Q18.1: unread return is 0 (Q perp X); read-and-ignore return Delta(psi) <= <psi|sum_i(E_i-E_i^2)|psi> (=1/2 in the coordinate case): an NSIT violation.
+- Q18.2: sum(E_i-E_i^2)=0 iff [Pi_i,P_X]=0 for all i, so Delta>0 witnesses flag/blank-image noncommutativity (one-way: mean Delta=0 at d>=3). The compressed E_i commute; the content is dilation disturbance.
+- Q18.3: non-invasive classical reads give Delta=0; invasive ones mimic it (Leggett-Garg caveat). IMPLIED. All ingredients SUPPLIED; ledger and smallest postulate unchanged. Full text: loop-results/2026-12-03_2012_trackQ_v17_RESULT.md.

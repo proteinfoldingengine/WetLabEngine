@@ -744,3 +744,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: screened 7398002988 and 7398069598 and queued them for Track B (with 7397421343). Cutoff 7398069598.
 - Next (Track Q): 7396880714 (PR #225 dimension ladder) vs the quantum-bridge witnesses.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 20:14 MST - Track Q v17: PR #225 dimension ladder vs witnesses (Q18.1-Q18.3)
+- Question: does the blank-return ladder (7396880714) give a genuinely quantum witness from inherited data?
+- Result: it is an NSIT violation bounded by sum(E_i-E_i^2), nonzero iff flags fail to commute with P_X; quantum only under non-invasiveness; every ingredient supplied. Ledger unchanged. IMPLIED.
+- RESULT: loop-results/2026-12-03_2012_trackQ_v17_RESULT.md; QUANTUM_BRIDGE v17.
+- SUPPLIED: U, B, coordinate-plane flags, repeated-U boundary, classical non-invasiveness premise.
+- PR111: no comments after 7398069598. Cutoff 7398069598.
+- Next (Track B): PR #227 contact forest 7397421343, 7398002988, 7398069598 vs B13/B14.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
