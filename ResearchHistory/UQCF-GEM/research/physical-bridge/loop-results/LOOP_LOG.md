@@ -952,3 +952,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: writer U, test matrices.
 - Next (Track A): freeze B22/Q32/Q33 with mutations, and add L-lemma "record-exact steps <= d/2-1" to THEOREM_NOGO as OPEN-pending-review.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 12:17 MST - Track A v25: B22/Q32/Q33 frozen; L21 step bound
+- Result: 9/9 PASS with 3 mutations detected (rank-1 writer, non-nested stage, non-exact record). L21 proved independently: a nested chain on C^d with k persistent record-exact steps and an active M_2 needs d >= 2k+2, attained at d=6. Local.
+- SUPPLIED: writer M, test matrices, d=6 example.
+- Next (Track B): does the inherited Genesis chain (the actual P1 inclusions) contain a record-exact [2,1]-type stage, or does it only have factor/abelian stages?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
