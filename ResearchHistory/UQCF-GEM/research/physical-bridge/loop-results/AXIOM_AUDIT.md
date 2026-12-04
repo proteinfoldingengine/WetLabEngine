@@ -150,3 +150,9 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 - B13.1: PR #227 varies a SUPPLIED interleaving with SUPPLIED cover priority (W1 class). It does not test (4s), is not a generator, and does not launch.
 - B13.2: a persistent read of a finite-window transient is excluded by no safety clause (the stutter is admissible). It needs a bounded-fairness (deadline) postulate or a derived generator. This sharpens B12.2.
 - (4)/(4s) stays POSTULATE; the endogenous-launch gap stays OPEN (no generator). Full text: loop-results/2026-12-03_1417_trackB_v13_RESULT.md. Local, unreviewed.
+
+## v14 amendment (2026-12-03 17:16 MST, Track B: PR #227 cluster, B14.1-B14.3)
+- B14.1: the M6->M9 reader is on-cone. Its read window is placed by the caller-preset route, which is the supplied form of the B13.2 bounded-fairness clause.
+- B14.2: erased-marker persistence is invisible to every relabeling-invariant observable (a Q829-type label-relative record).
+- B14.3: h-1 private references are necessary and sufficient for the h! assignments (supplied).
+- The launch gap stays OPEN and (4)/(4s) stays POSTULATE. Full text: loop-results/2026-12-03_1716_trackB_v14_RESULT.md. Local, unreviewed.
