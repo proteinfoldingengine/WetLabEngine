@@ -735,3 +735,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: screened 7396880714 (queued for Track Q) and 7397421343 (queued for Track B). Cutoff 7397421343.
 - Next (Track A): freeze Q17 into C-Q7 (amend the (a) scope and wording).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-03 19:18 MST - Track A v17: C-Q7(a') frozen (all d)
+- Question: does Q17 hold under C-Q7's trace-nonincreasing hypotheses, and what is load-bearing?
+- Result: yes. The bound is <= (Tr S/d) G(psi) <= G(psi), with equality iff S = I and the branches are scaled unitaries. M6-M10 behave as predicted. The (a) d>2 item is CLOSED. N is unchanged.
+- RESULT: loop-results/2026-12-03_1918_trackA_v17_RESULT.md; THEOREM_NOGO v17.
+- SUPPLIED: the bipartition unless it is the Q10 split; square K_a.
+- PR111: screened 7398002988 and 7398069598 and queued them for Track B (with 7397421343). Cutoff 7398069598.
+- Next (Track Q): 7396880714 (PR #225 dimension ladder) vs the quantum-bridge witnesses.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
