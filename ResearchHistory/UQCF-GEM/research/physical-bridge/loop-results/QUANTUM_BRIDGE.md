@@ -196,3 +196,8 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q19.1: the SF/FS gap only shows noncommuting instrument maps, which classical substochastic models also have (a 2-state example is in the RESULT). It is not a witness.
 - Q19.2: the finite power dilation is the Schaeffer / Sz.-Nagy dilation; its ordered tail is a SUPPLIED chronology.
 - Q19.3: rank 3 follows automatically from the rebit cone and is only a quasi-realization. The quantum-memory witness holds iff no polyhedral invariant cone sandwich exists (Heller 1965 criterion). This is OPEN. The ledger is unchanged. Full text: loop-results/2026-12-03_2145_trackQ_v18_RESULT.md. Local, unreviewed.
+
+## v18a (2026-12-03 22:16 MST, Track A freeze of Q19)
+- Q19.1 example corrected: the classical model is T_S = [[0,0],[1,0]], T_F = [[0,0],[0,1]], with P(SF)=1, P(FS)=0 (the v18 example was not stochastic). The conclusion is unchanged.
+- Mutations: normal M kills the gap (M1). The Heller test passes on diagonal instances (M2). The tail is necessary, since N=0 is impossible because M is not unitary (M3). Rank 3 is a rebit feature; complex instruments give 4 (M4).
+- Q19 is FROZEN and IMPLIED. The Heller test for the original M stays OPEN. Full text: loop-results/2026-12-03_2216_trackA_v18_RESULT.md.

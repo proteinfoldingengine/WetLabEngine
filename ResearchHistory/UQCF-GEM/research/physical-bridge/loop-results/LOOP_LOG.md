@@ -774,3 +774,11 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: screened 7401099318 and 7401212942. Cutoff 7401212942. No draft.
 - Next (Track A): freeze Q19 with mutation controls.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 22:16 MST - Track A v18: Q19 frozen with mutation controls
+- Result: Q19 is FROZEN and IMPLIED. The Q19.1 classical example is corrected (v18's was not stochastic); the conclusion is unchanged. Controls M1-M4 behave as predicted. The Heller test stays OPEN.
+- RESULT: loop-results/2026-12-03_2216_trackA_v18_RESULT.md; QUANTUM_BRIDGE v18a.
+- PR111: no comments after 7401212942. Cutoff 7401212942. No draft.
+- Next (Track Q): the Heller polyhedral-cone test for M, with 7401099318.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
