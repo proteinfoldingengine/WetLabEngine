@@ -764,3 +764,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: screened 7400111159, 7400451744, 7400803327, 7400849721. Cutoff 7400849721. No draft.
 - Next (Track Q): 7400803327 linear coherent defect memory vs the witness ledger.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 21:45 MST - Track Q v18: GPT 7400803327 defect memory vs witnesses (Q19.1-Q19.3)
+- Question: does linear coherent memory, exponential ancestry or rank-3 prediction give a genuinely quantum witness?
+- Result: order dependence is classical (noncommuting substochastic maps). The power dilation's tail is a supplied chronology. Rank 3 is a quasi-realization, and the witness reduces to the Heller polyhedral-cone test (OPEN). IMPLIED; the ledger is unchanged.
+- RESULT: loop-results/2026-12-03_2145_trackQ_v18_RESULT.md; QUANTUM_BRIDGE v18.
+- SUPPLIED: M, K_S/K_F instrument, ordered cyclic tail, initial rebit state, horizon N.
+- PR111: screened 7401099318 and 7401212942. Cutoff 7401212942. No draft.
+- Next (Track A): freeze Q19 with mutation controls.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

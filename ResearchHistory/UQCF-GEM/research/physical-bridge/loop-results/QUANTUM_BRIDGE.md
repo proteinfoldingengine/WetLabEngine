@@ -191,3 +191,8 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q18.1: unread return is 0 (Q perp X); read-and-ignore return Delta(psi) <= <psi|sum_i(E_i-E_i^2)|psi> (=1/2 in the coordinate case): an NSIT violation.
 - Q18.2: sum(E_i-E_i^2)=0 iff [Pi_i,P_X]=0 for all i, so Delta>0 witnesses flag/blank-image noncommutativity (one-way: mean Delta=0 at d>=3). The compressed E_i commute; the content is dilation disturbance.
 - Q18.3: non-invasive classical reads give Delta=0; invasive ones mimic it (Leggett-Garg caveat). IMPLIED. All ingredients SUPPLIED; ledger and smallest postulate unchanged. Full text: loop-results/2026-12-03_2012_trackQ_v17_RESULT.md.
+
+## v18 (2026-12-03 21:45 MST, Track Q: Q19, GPT 7400803327 defect memory)
+- Q19.1: the SF/FS gap only shows noncommuting instrument maps, which classical substochastic models also have (a 2-state example is in the RESULT). It is not a witness.
+- Q19.2: the finite power dilation is the Schaeffer / Sz.-Nagy dilation; its ordered tail is a SUPPLIED chronology.
+- Q19.3: rank 3 follows automatically from the rebit cone and is only a quasi-realization. The quantum-memory witness holds iff no polyhedral invariant cone sandwich exists (Heller 1965 criterion). This is OPEN. The ledger is unchanged. Full text: loop-results/2026-12-03_2145_trackQ_v18_RESULT.md. Local, unreviewed.
