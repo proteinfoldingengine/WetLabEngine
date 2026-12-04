@@ -250,3 +250,5 @@ If A_{n+1}=(C I_R)+M_2 ⊂ A_n=M_4, P1 equals the descent CE. The remaining post
 
 ## Q34 (2026-12-04 13:18 MST): the writer construction is on-cone only and a classical shadow
 Off-cone receiver contrast is 0 for writers supported in the source cover. The record weight is on-cone (D3). The record POVM commutes. A cross-owner writer is the closed delivery postulate. See 2026-12-04_1318_trackQ_v33_RESULT.md.
+
+## Q35 (2026-12-04 14:47 MST): whole-pipeline classical-shadow lemma. For a nested chain, all stage centers commute, so the full provenance record generates a commutative C. Record statistics = the classical law ω|C and are pinching-invariant, for every ω_0. The native consumer is P1 composition (transport only); under the relational (R) the kernel reads ω|C, with no grade-level consumer. A witness needs a non-nested stage (violates (I), SUPPLIED). See 2026-12-04_1447_trackQ_v34_RESULT.md.
