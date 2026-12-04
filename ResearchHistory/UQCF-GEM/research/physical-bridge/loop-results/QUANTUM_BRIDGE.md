@@ -247,3 +247,6 @@ Hom_N(R,A)=0, and the U(2)xU(2) stabilizer acts freely on the J-torsor, so no in
 
 ## Q33 (2026-12-04 11:42 MST): descent native if N is a chain stage; the writer stays supplied; steps bounded
 If A_{n+1}=(C I_R)+M_2 ⊂ A_n=M_4, P1 equals the descent CE. The remaining postulate is one isometric writer per step. Record-exact witness steps are at most d/2-1 on a fixed H. Whether the Genesis chain has this shape is OPEN. See 2026-12-04_1142_trackQ_v32_RESULT.md.
+
+## Q34 (2026-12-04 13:18 MST): the writer construction is on-cone only and a classical shadow
+Off-cone receiver contrast is 0 for writers supported in the source cover. The record weight is on-cone (D3). The record POVM commutes. A cross-owner writer is the closed delivery postulate. See 2026-12-04_1318_trackQ_v33_RESULT.md.

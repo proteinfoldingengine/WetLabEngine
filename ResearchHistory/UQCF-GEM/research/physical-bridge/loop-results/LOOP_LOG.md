@@ -964,3 +964,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: writer M, test states/unitaries.
 - Next (Track Q): with relational (R) and the [2,1] split, is the record weight 5/9 a source-dependent contrast at a receiver, or is it on-cone only (L18 tautology)?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 13:18 MST - Track Q v33: Q34 (record weight: receiver contrast?)
+- Result: NEGATIVE. With the writer supported in the source cover, off-cone receiver contrast is 0 (N1/L18). The record weight (change 0.2778) is on-cone only, which D3 excludes as delivery. The record POVM {M†M,N†N} commutes, so it is a classical shadow. A cross-owner writer gives contrast, but that is the closed delivery postulate (Target E). 5/5 PASS. Local.
+- SUPPLIED: writer U, the test model M_4+M_2, states.
+- Next (Track A): freeze B23/Q34 with mutations; record in THEOREM_NOGO that N1 covers non-inner writers supported in the source cover.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
