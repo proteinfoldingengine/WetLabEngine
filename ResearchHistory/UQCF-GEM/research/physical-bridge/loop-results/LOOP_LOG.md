@@ -922,3 +922,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test chain and states only.
 - Next (Track Q): does GPT 7416833630's polar successor remove the SUPPLIED re-entry gauge?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 09:39 MST - Track Q v30: Q31 (polar successor vs re-entry gauge)
+- Result: NEGATIVE. GPT's canonical completion N=V(I-|M|^2)^{1/2} relocates the gauge into a SUPPLIED record->next identification (two-sector reading) or into a SUPPLIED choice among the covariant family W=V^t, which are observably distinct (td 0.1221; single carrier). M is not inherited (non-idempotent). 8/8 PASS. Local.
+- SUPPLIED: M, test frames, t-family.
+- Next (Track A): freeze Q30/B21/Q31 with mutation controls.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

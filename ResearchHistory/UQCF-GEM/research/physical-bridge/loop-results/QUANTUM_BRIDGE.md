@@ -238,3 +238,6 @@ The witness instrument acts on stutter steps of the P1 nest. It is non-idempoten
 
 ### 2026-12-04 08:40 MST, Q30
 - Inherited intra-stage maps generate the chain band {id > E_1 > E_2 > ...}: commuting, idempotent, spectra in {0,1}. The non-idempotent witness step is irreducibly SUPPLIED; the smallest postulate is (b) an intra-stage non-CE instrument. Local, unreviewed.
+
+## Q31 (2026-12-04 09:39 MST): polar successor does not remove the re-entry gauge
+The completions of M form a U(2) torsor N=WK. The polar choice W=V is covariant only under diagonal frames, so it needs a SUPPLIED identification J: H_rec->H_next. On a single carrier, every W=V^t is covariant, and these choices are observably distinct. Smallest-postulate list unchanged. See 2026-12-04_0939_trackQ_v30_RESULT.md.
