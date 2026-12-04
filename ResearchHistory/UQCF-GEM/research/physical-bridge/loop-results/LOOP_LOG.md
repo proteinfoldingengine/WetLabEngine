@@ -988,3 +988,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test chain, Haar conjugation, states.
 - Next (Track A): freeze B24/Q35 with mutations; add Q35.1 to THEOREM_NOGO as lemma L23 (PROVED-local).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 15:12 MST - Track A v27: B24/Q35 frozen; L23
+- Result: 7/7 PASS. L23 (literal nesting => all stage centers commute) proved, including the non-unital case. Mutations detected: nesting up to unitary, and a non-central record. The witness-postulate list is narrowed to three non-inherited options. Local.
+- SUPPLIED: test chains, rotations, states.
+- Next (Track B): does any inherited clause of (I)/(G)/P1 fix literal nesting versus nesting up to unitary? That is, is literal nesting itself INHERITED or a convention (AXIOM_AUDIT)?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
