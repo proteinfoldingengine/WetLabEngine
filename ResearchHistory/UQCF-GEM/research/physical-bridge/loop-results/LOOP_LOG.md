@@ -1006,3 +1006,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test model, Kraus families, states, M2 factorization.
 - Next (Track A): freeze B25/Q36; add L24 (= Q36.1) to THEOREM_NOGO, together with the Q35 errata.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 16:45 MST - Track A v28: B25/Q36 frozen; L24
+- Result: 6/6 PASS. L24 (block-diagonal compositions, deletion steps included, leave receivers source-blind) proved. A record-dependent receiver operation across summands is equivalent to at least one Target-E step. Q35 errata recorded. Local.
+- SUPPLIED: test model, Kraus families, states.
+- Next (Track B): audit the same-summand route Q36.2(b). Does any inherited clause give a tensor factorization INSIDE one central summand of A_t, other than A_n'∩A_m (C-Q4)? AXIOM_AUDIT classification.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
