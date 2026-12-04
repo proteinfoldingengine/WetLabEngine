@@ -782,3 +782,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: no comments after 7401212942. Cutoff 7401212942. No draft.
 - Next (Track Q): the Heller polyhedral-cone test for M, with 7401099318.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 22:47 MST - Track Q v19: Heller test for the defect memory (Q20.1-Q20.4)
+- Question: does the rank-3 process from 7400803327 admit a finite classical HMM?
+- Result: NO. MD is elliptic with an irrational angle, so the reachable and future cones equal the rebit (Lorentz) cone and no polyhedral sandwich exists. This is a memory-type quantum witness for the supplied construction only. The mechanism is prior art; the inherited ledger is unchanged.
+- RESULT: loop-results/2026-12-03_2247_trackQ_v19_RESULT.md; QUANTUM_BRIDGE v19.
+- SUPPLIED: M, polar defect instrument, rebit state space, the classical-HMM comparison class.
+- PR111: no comments after 7401212942. Cutoff 7401212942. No draft.
+- Next (Track B): PR228 loss/read order vs B13-B15; then Track A: freeze Q20.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
