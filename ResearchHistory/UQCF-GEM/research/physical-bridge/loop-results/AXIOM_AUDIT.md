@@ -156,3 +156,8 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 - B14.2: erased-marker persistence is invisible to every relabeling-invariant observable (a Q829-type label-relative record).
 - B14.3: h-1 private references are necessary and sufficient for the h! assignments (supplied).
 - The launch gap stays OPEN and (4)/(4s) stays POSTULATE. Full text: loop-results/2026-12-03_1716_trackB_v14_RESULT.md. Local, unreviewed.
+
+## v15 amendment (2026-12-03 21:15 MST, Track B: PR #227 contact forest, B15.1-B15.3)
+- B15.1: the overlap graph is a forest iff the sorting is minimal (m = n - c(pi)); its components are then exactly the cycles of pi.
+- B15.2: the order-discarded forest fixes only the orbit partition. Example (12)(23) vs (23)(12) on one tree. Recovering pi needs the SUPPLIED slot order (a schedule word); the relabeling-invariant content is the cycle type only.
+- B15.3: the forest is classical-shadow and order-free, so it is not an inherited schedule. The M9 clip pair is the B13.2 transient. The launch gap stays OPEN and (4)/(4s) stays POSTULATE. Full text: loop-results/2026-12-03_2115_trackB_v15_RESULT.md. Local, unreviewed.

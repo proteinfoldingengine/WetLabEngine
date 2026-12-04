@@ -754,3 +754,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: no comments after 7398069598. Cutoff 7398069598.
 - Next (Track B): PR #227 contact forest 7397421343, 7398002988, 7398069598 vs B13/B14.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 21:15 MST - Track B v15: PR #227 contact forest vs B13/B14 (B15.1-B15.3)
+- Question: does the order-discarded contact forest (7397421343) or the M9 clip cluster (7398002988, 7398069598) carry an inherited schedule?
+- Result: forest iff minimal sorting, components = cycles; it fixes only the orbit partition, and pi needs the supplied slot order. The clip pair is the B13.2 transient. No generator; the gap stays OPEN. IMPLIED.
+- RESULT: loop-results/2026-12-03_2115_trackB_v15_RESULT.md; AXIOM_AUDIT v15.
+- SUPPLIED: site identity, stock minimal sorter, slot order, target, M6 clip gate, exterior gain toggle.
+- PR111: screened 7400111159, 7400451744, 7400803327, 7400849721. Cutoff 7400849721. No draft.
+- Next (Track Q): 7400803327 linear coherent defect memory vs the witness ledger.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
