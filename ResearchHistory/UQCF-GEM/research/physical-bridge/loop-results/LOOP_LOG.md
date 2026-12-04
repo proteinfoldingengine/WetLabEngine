@@ -862,3 +862,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: selection rule, corner prune, Kraus gauge, re-entry, Lüders positivity.
 - Next (Track Q): which side of d_z ≤ d_{z'} the minimal witness carrier lies on.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 04:39 MST - Track Q v25: Q26 (where the witness carrier sits relative to d_z ≤ d_{z'})
+- Result: the Q20 witness has a full-rank defect (det(I-MᵀM)=11/36), so it is on the equal-dimension side, where the Q25.3 orientation is silent. The orientable side needs a rank-1 defect (‖M‖=1). There every F is a reset and the process is renewal. Whether it is classical is a discrete phase-type question, still OPEN (example: R(1)diag(1,1/2) has no strictly dominant real pole). Local.
+- SUPPLIED: M, D_M, rebit, re-entry, Lüders positivity.
+- Next (Track B): does P1 grade data fix the block sizes natively?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

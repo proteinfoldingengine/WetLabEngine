@@ -223,3 +223,6 @@ Pinching (multiplicity 1) forces normal Kraus elements, so the process is classi
 
 ## Q v24 (2026-12-04 03:45 MST): re-entry is weight-neutral; lossless re-entry orients only by block dimension
 Defect re-entry is equivariant under sibling swap and removes the trace asymmetry of bare pruning, so it supplies no weight direction. Losslessness forces d_z ≤ d_{z'}, a dimension-only feasibility constraint. That constraint is active only for unequal non-abelian siblings (the non-central regime) and is silent on classical shadows. See 2026-12-04_0345_trackQ_v24_RESULT.md.
+
+## Q v25 (2026-12-04 04:39 MST): the Q20 witness sits on the equal-dimension side
+The Q20 defect has full rank, so lossless re-entry (Q25.3) gives no orientation. The rank-1 (orientable) side reduces to a renewal process; whether it is classical (discrete phase-type) is OPEN. See 2026-12-04_0439_trackQ_v25_RESULT.md.
