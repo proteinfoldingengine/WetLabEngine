@@ -187,3 +187,6 @@ P1 is acyclic, and its strict chains are finite (at most Σd_i²-1 steps). It in
 
 ## B20 correction (2026-12-04 07:39 MST, per GPT 7414076882)
 B20.2': only the strict-contraction depth is finite. Stutter steps may recur without limit, and P1 has no liveness clause, so termination is not claimed. B20.4': a realized nested history has an indexed one-way order, but admissible next stages are not linearly ordered. The inherited item is the strict-contraction depth, not a schedule or dispatcher. B20.3 is refined by Q29: a non-idempotent step suffices (an intra-stage instrument on a stutter step); regrowth is not required. See 2026-12-04_0739_trackQ_v28_RESULT.md.
+
+### 2026-12-04 09:15 MST, B21: "E_n preserves ω_0"
+- STANDARD QT (Takesaki existence/uniqueness; automatic for the tracial Genesis ω_0). It is not load-bearing for Q30's negative conclusion: every word in nested CEs is idempotent (B21.2, proved). Local, unreviewed.

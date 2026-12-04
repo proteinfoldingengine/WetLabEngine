@@ -916,3 +916,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test chain and mutation inputs only. The witness instrument stays SUPPLIED.
 - Next (Track B): is ω_0-preservation of each E_n standard QT or stipulated?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 09:15 MST - Track B v21: B21 (ω_0-preservation of E_n)
+- Result: this is STANDARD QT given the tracial Genesis ω_0 (Takesaki). In general it is modular invariance, not a stipulation. PROVED: any word in nested CEs, state-preserving or not, is an idempotent CE onto its deepest stage, so Q30's negative conclusion survives without the premise. 7/7 PASS. Local.
+- SUPPLIED: test chain and states only.
+- Next (Track Q): does GPT 7416833630's polar successor remove the SUPPLIED re-entry gauge?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
