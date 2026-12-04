@@ -792,3 +792,13 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: no comments after 7401212942. Cutoff 7401212942. No draft.
 - Next (Track B): PR228 loss/read order vs B13-B15; then Track A: freeze Q20.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+## 2026-12-03 23:11 MST - Track B v16: PR #228 loss-vs-read order vs B13-B15 (B16.1-B16.3)
+- Question: can an inherited selector fix the order of source loss and receiver read (7400849721)?
+- Result: not deterministically on one physical input. An invariant discrepancy refutes equivariance (303/311 = a supplied scan priority), and the Curie lemma forbids an equivariant sibling selection. Only a physical source distinction or a supplied (4s) law remains. The gap is OPEN. IMPLIED.
+- RESULT: loop-results/2026-12-03_2311_trackB_v16_RESULT.md; AXIOM_AUDIT v16.
+- SUPPLIED: planner, guard shift, presentation order, prepared incidence, target relabeling.
+- PR111: no comments after 7401212942. Cutoff 7401212942. No draft.
+- Next (Track Q): 7401099318 vs Q20; then Track A: freeze Q20 and B16.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

@@ -161,3 +161,8 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 - B15.1: the overlap graph is a forest iff the sorting is minimal (m = n - c(pi)); its components are then exactly the cycles of pi.
 - B15.2: the order-discarded forest fixes only the orbit partition. Example (12)(23) vs (23)(12) on one tree. Recovering pi needs the SUPPLIED slot order (a schedule word); the relabeling-invariant content is the cycle type only.
 - B15.3: the forest is classical-shadow and order-free, so it is not an inherited schedule. The M9 clip pair is the B13.2 transient. The launch gap stays OPEN and (4)/(4s) stays POSTULATE. Full text: loop-results/2026-12-03_2115_trackB_v15_RESULT.md. Local, unreviewed.
+
+## v16 amendment (2026-12-03 23:11 MST, Track B: PR #228 order cluster, B16.1-B16.3)
+- B16.1: one relabeling-invariant discrepancy on a single orbit refutes G-equivariance. 7401212942 (N_eq 303 vs 311, same physical input) shows that the stock procedure reads presentation order, a supplied scan priority.
+- B16.2 (Curie lemma): a deterministic equivariant selector's output is Stab(X)-fixed, so it cannot select between sibling-swapped outcomes on one physical input.
+- B16.3: the "inherited selector for when the source loss occurs" is impossible as a deterministic equivariant rule on identical inputs. It needs a physical source distinction (the bridge itself) or a supplied stochastic law (4s). The gap stays OPEN; (4)/(4s) stays POSTULATE. Full text: loop-results/2026-12-03_2311_trackB_v16_RESULT.md. Local, unreviewed.
