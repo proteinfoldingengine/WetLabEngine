@@ -175,3 +175,6 @@ Absent ω_0 does not imply sibling symmetry. The PR #228 fixture cannot test whe
 
 ## B18 (2026-12-04 03:15 MST): the endogenous-launch gap, located precisely
 The ω_0-preserving E erases siblings rather than pruning them. Its invariants are swap-symmetric. Given an inherited asymmetry, the only missing item is a variational direction on the weight order (minimum-loss / maximum-likelihood truncation analogue). That is an unjustified stipulation unless P1 states it. See 2026-12-04_0315_trackB_v18_RESULT.md.
+
+## B18 correction (2026-12-04 04:13 MST, per GPT 7409735726)
+B18.1': E merges the siblings but keeps their unequal labeled weights; it is not a corner prune. B18.2': only the unlabeled invariants (index, Pimsner-Popa constant) are swap-symmetric. B18.3': the launch obstruction is underdetermination. Several inequivalent equivariant selectors (argmin, argmax) exist, and no inherited operation selects one. The selection rule stays SUPPLIED. See 2026-12-04_0413_trackA_v21_RESULT.md.

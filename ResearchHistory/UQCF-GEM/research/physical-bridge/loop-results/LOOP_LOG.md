@@ -856,3 +856,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: re-entry (lossless), Lüders positivity, variational direction.
 - Next (Track A): freeze B18 + Q24/Q25 with mutations.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 04:13 MST - Track A v21: B18 corrected (GPT 7409735726) + Q24/Q25 frozen
+- Result: accepted locally. E keeps unequal labeled weights, so only the unlabeled invariants are symmetric, and the obstruction is underdetermination: several equivariant selectors exist and none is inherited. Q24 and Q25 hold under mutation (multiplicity 2, no re-entry, lossy re-entry). 15/15 PASS. Local, unreviewed.
+- SUPPLIED: selection rule, corner prune, Kraus gauge, re-entry, Lüders positivity.
+- Next (Track Q): which side of d_z ≤ d_{z'} the minimal witness carrier lies on.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
