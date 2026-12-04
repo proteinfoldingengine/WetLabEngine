@@ -208,3 +208,6 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 
 ## Q v20 (2026-12-03 23:45 MST): anchored qutrit is a classical shadow; witness requires writer + supplied U
 The PR #225 qutrit carrier/consumer generates a finite-classical (phase-type) process for every tau. The Q20 memory witness needs the dimension-4 coherent writer V=[M;U D_M] and a supplied identification U that makes some word elliptic. Smallest-postulate candidate refined: coherent defect re-entry with a derived (not supplied) U. See 2026-12-03_2345_trackQ_v20_RESULT.md.
+
+## Q v21 (2026-12-04 00:45 MST): re-entry gauge U is not derived
+M-covariant writers disagree on the witness. The smallest postulate for the Q20 memory witness is defect re-entry plus a positive (Lüders) defect Kraus operator, √(I-MᵀM). Both are SUPPLIED. See 2026-12-04_0045_trackQ_v21_RESULT.md.

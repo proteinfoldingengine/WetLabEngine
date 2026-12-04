@@ -815,3 +815,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M, D_M, P0-P2, anchor split, U, HMM class.
 - Next (Track Q): can U be derived rather than supplied? Then Track B: 7403450082.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 00:45 MST - Track Q v21: is U derived? (Q22.1-Q22.3)
+- Result: NO. Five M-covariant writers R=U√A all satisfy RᵀR=A: polar/Lüders, two Schur flags, and U_M or U_Mᵀ transport. They split: polar, U_M and U_Mᵀ have elliptic words; the Schur flags have real spectra (OPEN). Smallest postulate for the memory witness: defect re-entry plus a positive (Lüders) defect Kraus operator. SUPPLIED, NOT_DERIVED.
+- SUPPLIED: M, re-entry, Lüders positivity, HMM class.
+- Next (Track B): 7403450082 vs B16.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
