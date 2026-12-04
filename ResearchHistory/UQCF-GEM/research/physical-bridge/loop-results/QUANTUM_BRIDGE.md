@@ -214,3 +214,6 @@ M-covariant writers disagree on the witness. The smallest postulate for the Q20 
 
 ## Q v22 (2026-12-04 01:45 MST): central pruning plus Lüders re-entry is classical
 Inherited (central) pruning steps commute with their Lüders defect, so the process is a classical shadow. The smallest postulate set for a memory witness is: a non-central step, plus defect re-entry, plus Lüders positivity. It is independent of the launch pruning rule. See 2026-12-04_0145_trackQ_v22_RESULT.md.
+
+## Q23.3 correction (2026-12-04 02:15 MST)
+Under Lüders re-entry, [M,D]=0 iff M is normal. The witness needs a non-normal step; off-block coherence alone is not enough (a normal rotation is classical).

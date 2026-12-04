@@ -169,3 +169,6 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 
 ## B17 (2026-12-04 01:15 MST): pruning priority
 Under G_P1=Aut(chain, ω_0), the inherited order breaks the sibling symmetry only through ω_0-asymmetry, and even then it does not select a rule. The "prune-first" monotone is an unjustified stipulation unless derived from P1 (nearest standard analogue: a majorization or resource-monotone ordering). See 2026-12-04_0115_trackB_v17_RESULT.md.
+
+## B17.2' correction (2026-12-04 02:15 MST, after GPT 7406637605)
+Absent ω_0 does not imply sibling symmetry. The PR #228 fixture cannot test whether the swap is in G_P1. The deterministic-selector closure holds by case split. The blocker is an inherited operation turning a provenance-bound asymmetry into a pruning choice. See 2026-12-04_0215_trackA_v20_RESULT.md.

@@ -833,3 +833,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: Lüders re-entry, re-entry, pruning rule, non-central step, HMM class.
 - Next (Track A): freeze B17 and Q22/Q23 with mutations.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 02:15 MST - Track A v20: B17 + Q23 frozen with corrections
+- Result: GPT 7406637605 is right: B17.2 wrongly inferred symmetry from absent ω_0. Corrected B17.2': the closure survives by case split (symmetric gives no selector; asymmetric gives non-unique selectors). New lemma: [M,√(I-M†M)]=0 iff M is normal. Q23.3 is corrected so that the witness condition is non-normality, not off-block coherence (mutations C2 and C4). FROZEN, IMPLIED.
+- Next (Track Q): can a P1-compatible step be non-normal?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
