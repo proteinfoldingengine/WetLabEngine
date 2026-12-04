@@ -994,3 +994,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test chains, rotations, states.
 - Next (Track B): does any inherited clause of (I)/(G)/P1 fix literal nesting versus nesting up to unitary? That is, is literal nesting itself INHERITED or a convention (AXIOM_AUDIT)?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 15:41 MST - Track B v25: B25 literal nesting inherited
+- Result: 5/5 PASS. Literal nesting is INHERITED, being stated in (I) and forced by P1 restriction typing. Nesting up to unitary = an extra unitary step (POSTULATE, needs a supplied U). Local.
+- SUPPLIED: test chain, embeddings, twists, states.
+- Next (Track Q): compare L23's three witness postulates — (i) interstitial unitary step, (ii) non-central record identification, (iii) cross-owner writer — and determine the smallest one, i.e. the one that adds the least supplied data and yields a receiver-accessible quantum witness.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
