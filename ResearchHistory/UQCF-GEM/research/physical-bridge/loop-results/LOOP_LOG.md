@@ -880,3 +880,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M, Lüders defect, rebit, re-entry.
 - Next (Track A): freeze Q26/Q27 + B19 with mutations.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 06:18 MST - Track A v22: Q26/Q27/B19 frozen
+- Result: 11/11 PASS (the first script, a22, had one indexing FAIL; it is preserved and fixed in a22b). Mutation θ=π/3: an explicit nonnegative 3-cycle representation exists, so the Berstel obstruction lifts. Mutation real spectrum: there is a dominant real pole. The irrational angle is load-bearing. Local.
+- SUPPLIED: M, Lüders defect, rebit, re-entry, selection rule.
+- Next (Track Q): can inherited data fix an irrational angle?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
