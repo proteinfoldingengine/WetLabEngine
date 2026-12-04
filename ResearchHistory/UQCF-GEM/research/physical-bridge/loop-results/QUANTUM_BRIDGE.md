@@ -220,3 +220,6 @@ Under Lüders re-entry, [M,D]=0 iff M is normal. The witness needs a non-normal 
 
 ## Q v23 (2026-12-04 02:45 MST): a non-normal step is not derivable from E_{n+1}
 Pinching (multiplicity 1) forces normal Kraus elements, so the process is classical. With multiplicity, normality is a Kraus-gauge (instrument) choice, which is SUPPLIED. See 2026-12-04_0245_trackQ_v23_RESULT.md.
+
+## Q v24 (2026-12-04 03:45 MST): re-entry is weight-neutral; lossless re-entry orients only by block dimension
+Defect re-entry is equivariant under sibling swap and removes the trace asymmetry of bare pruning, so it supplies no weight direction. Losslessness forces d_z ≤ d_{z'}, a dimension-only feasibility constraint. That constraint is active only for unequal non-abelian siblings (the non-central regime) and is silent on classical shadows. See 2026-12-04_0345_trackQ_v24_RESULT.md.

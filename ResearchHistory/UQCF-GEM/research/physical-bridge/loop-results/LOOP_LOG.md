@@ -850,3 +850,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: corner pruning map, variational direction.
 - Next (Track Q): is re-entry direction-neutral?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 03:45 MST - Track Q v24: Q25 (is re-entry direction-neutral?)
+- Result: on weights, YES. Re-entry is equivariant under sibling swap, and it makes both prune choices trace-preserving, erasing the 7/10 vs 3/10 trace asymmetry. The residual -log(1-λ) vs -log λ gap still needs the B18.3 direction, which is SUPPLIED. CONDITIONAL: lossless re-entry needs d_z ≤ d_{z'}, so it orients pruning by block dimension, and only for unequal non-abelian siblings. It is silent in the abelian case. Local, unreviewed.
+- SUPPLIED: re-entry (lossless), Lüders positivity, variational direction.
+- Next (Track A): freeze B18 + Q24/Q25 with mutations.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
