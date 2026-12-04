@@ -868,3 +868,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M, D_M, rebit, re-entry, Lüders positivity.
 - Next (Track B): does P1 grade data fix the block sizes natively?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 05:11 MST - Track B v19: B19 (do grades fix block sizes?)
+- Result: no. M_2⊕C and C⊕M_2 carry identical grades, owners and covers but opposite d-orders. Block sizes are inherited algebra data in C* (Bratteli). But W1' (C^18) and the B(S)⊗1 ⊂ B(S⊗K) form have equal or trivial blocks, so the Q25.3 orientation is never active natively. The launch gap is unchanged. Local.
+- SUPPLIED: lossless re-entry, Lüders positivity, selection rule.
+- Next (Track Q): the Q26.3 discrete phase-type criterion.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

@@ -178,3 +178,6 @@ The ω_0-preserving E erases siblings rather than pruning them. Its invariants a
 
 ## B18 correction (2026-12-04 04:13 MST, per GPT 7409735726)
 B18.1': E merges the siblings but keeps their unequal labeled weights; it is not a corner prune. B18.2': only the unlabeled invariants (index, Pimsner-Popa constant) are swap-symmetric. B18.3': the launch obstruction is underdetermination. Several inequivalent equivariant selectors (argmin, argmax) exist, and no inherited operation selects one. The selection rule stays SUPPLIED. See 2026-12-04_0413_trackA_v21_RESULT.md.
+
+## B19 (2026-12-04 05:11 MST): block sizes vs grade data
+Grade, owner and cover data cannot fix the block-dimension order. Exact counterexample: M_2⊕C vs C⊕M_2 with equal central weights. Block sizes are inherited algebra (Bratteli) data in C*, but no inherited concrete construction has unequal non-abelian siblings, so the Q25.3 orientation is never active natively. See 2026-12-04_0511_trackB_v19_RESULT.md.
