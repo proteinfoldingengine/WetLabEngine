@@ -910,3 +910,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: the instrument (M, D, U), the angle, next-stage selection, and the sampled masas.
 - Next (Track Q): is a non-idempotent intra-stage step natively producible from inherited objects, or irreducibly SUPPLIED?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 08:40 MST - Track Q v29: Q30 (native non-idempotent step?)
+- Result: no. Inherited intra-stage maps form a commuting chain band of idempotents (tower property plus Takesaki uniqueness). The non-idempotent step is irreducibly SUPPLIED; the smallest postulate is still an intra-stage non-CE instrument. 7/7 PASS. Local.
+- SUPPLIED: test chain and mutation inputs only. The witness instrument stays SUPPLIED.
+- Next (Track B): is ω_0-preservation of each E_n standard QT or stipulated?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

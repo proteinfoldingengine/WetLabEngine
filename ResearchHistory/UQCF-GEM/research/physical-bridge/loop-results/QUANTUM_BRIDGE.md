@@ -235,3 +235,6 @@ Inherited P1 words are idempotent. Inherited pairs of expectations have real spe
 
 ## Q v28 (2026-12-04 07:39 MST): re-entry is intra-stage, not regrowth
 The witness instrument acts on stutter steps of the P1 nest. It is non-idempotent, and its fixed points are scalars only. Algebras stay acyclic, and the rotation lives in the state dynamics. Smallest postulate: an intra-stage non-idempotent instrument with an irrational elliptic word. See 2026-12-04_0739_trackQ_v28_RESULT.md.
+
+### 2026-12-04 08:40 MST, Q30
+- Inherited intra-stage maps generate the chain band {id > E_1 > E_2 > ...}: commuting, idempotent, spectra in {0,1}. The non-idempotent witness step is irreducibly SUPPLIED; the smallest postulate is (b) an intra-stage non-CE instrument. Local, unreviewed.
