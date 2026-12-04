@@ -1000,3 +1000,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test chain, embeddings, twists, states.
 - Next (Track Q): compare L23's three witness postulates — (i) interstitial unitary step, (ii) non-central record identification, (iii) cross-owner writer — and determine the smallest one, i.e. the one that adds the least supplied data and yields a receiver-accessible quantum witness.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 16:14 MST - Track Q v35: Q36 + Q35 errata
+- Result: 5/5 PASS. Across central summands, no source observable (central or non-central) can drive a receiver operation; the receiver sees a fixed channel. GPT's target is relocated to inside one summand with a derived factorization. The Q35 wording errata are accepted. Local.
+- SUPPLIED: test model, Kraus families, states, M2 factorization.
+- Next (Track A): freeze B25/Q36; add L24 (= Q36.1) to THEOREM_NOGO, together with the Q35 errata.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
