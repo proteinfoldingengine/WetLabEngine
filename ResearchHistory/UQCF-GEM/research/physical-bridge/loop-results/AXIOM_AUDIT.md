@@ -192,3 +192,5 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 - STANDARD QT (Takesaki existence/uniqueness; automatic for the tracial Genesis ω_0). It is not load-bearing for Q30's negative conclusion: every word in nested CEs is idempotent (B21.2, proved). Local, unreviewed.
 
 ## B22 (2026-12-04 11:19 MST): algebra descent = STANDARD QT (unique tracial CE / Lüders dephasing). The target N is SUPPLIED unless it is a chain stage. See 2026-12-04_1119_trackB_v22_RESULT.md. Local, unreviewed.
+
+## B23 (2026-12-04 12:39 MST): the record-exact chain stage is SUPPLIED (I-c). It is excluded by (R) function form (B1, sector-splitting), allowed by relational (R) (L18). A pre-existing record sector makes every inner writer's record block 0. See 2026-12-04_1239_trackB_v23_RESULT.md. Local, unreviewed.
