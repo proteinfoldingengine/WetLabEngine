@@ -928,3 +928,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M, test frames, t-family.
 - Next (Track A): freeze Q30/B21/Q31 with mutation controls.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 10:16 MST - Track A v24: Q30/B21/Q31 frozen
+- Result: 8/8 PASS; 4 mutations detected (non-nested CE pair, non-CE unital map, equal frames, positive M). Side finding: MUB pinchings compose to a rank-one idempotent, so non-nested does not imply non-idempotent. Q30/B21 claim only nested => idempotent. Local.
+- SUPPLIED: test chain, weights, angle, lambda, seed, GPT's M.
+- Next (Track Q): does any inherited datum select the record->next identification J, or is J irreducibly SUPPLIED?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

@@ -179,3 +179,5 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-04 08:17 MST, Track A v23: freeze of B20', Q28, Q29
 - 12/12 PASS (a23_freeze.py sha256 16abafb1...). Mutations localize the load-bearing premises: CE ⇒ idempotent/classical sector; regrowth ⇒ depth bound fails; a non-CE step ⇒ phase. This supports N under (1)-(4). Local and unreviewed.
+
+## Track A v24 (2026-12-04 10:16 MST): Q30/B21/Q31 frozen, 8/8 PASS with 4 mutations detected. Caveat: non-nested CEs can still compose idempotently (MUB case). The lemma is one-directional. See 2026-12-04_1016_trackA_v24_RESULT.md. Local, unreviewed.
