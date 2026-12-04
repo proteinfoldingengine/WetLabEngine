@@ -904,3 +904,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: intra-stage instrument, irrational angle, next-stage selection.
 - Next (Track A): freeze B20' + Q28/Q29 with mutations.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 08:17 MST - Track A v23: B20' + Q28/Q29 frozen with mutations
+- Result: 12/12 PASS. Mutations detected: a CE replacement collapses the witness (idempotent, fixed points = masa); regrowth breaks the well-founded depth; a non-CE unitary step gives a complex phase; dropping the defect breaks unitality. Local; no lemma status change.
+- SUPPLIED: the instrument (M, D, U), the angle, next-stage selection, and the sampled masas.
+- Next (Track Q): is a non-idempotent intra-stage step natively producible from inherited objects, or irreducibly SUPPLIED?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

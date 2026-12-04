@@ -176,3 +176,6 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ## v17 (2026-12-03 19:18 MST, Track A): C-Q7(a') frozen (all d)
 (a') For psi in C^d (x) C^d with coefficient matrix M and square {K_a} with S = sum K_a^dagger K_a <= I: sum_a p_a G(psi_a) = d|det M|^{2/d} sum_a |det K_a|^{2/d} <= (Tr S/d) G(psi) <= G(psi). For det M != 0, equality iff S = I and every nonzero K_a is proportional to a unitary. The value is invariant under V_a K_a W. At d=2, M=I/sqrt2 it reduces to (a). Proof: AM-GM on singular values plus Tr S <= d.
 - Mutation self-check M6-M10 (TP scaled down, TP overshoot, non-unitary d=3 branch, d=3 equality witness, exponent): all as predicted, so S <= I, the exponent 2/d and square K_a are load-bearing. Scope: the (a) d>2 item is CLOSED. (b) d>2/non-normal stays OPEN. Known monotone (Gour 2005), IMPLIED. N unchanged. Full text: loop-results/2026-12-03_1918_trackA_v17_RESULT.md. Local, unreviewed.
+
+### 2026-12-04 08:17 MST, Track A v23: freeze of B20', Q28, Q29
+- 12/12 PASS (a23_freeze.py sha256 16abafb1...). Mutations localize the load-bearing premises: CE ⇒ idempotent/classical sector; regrowth ⇒ depth bound fails; a non-CE step ⇒ phase. This supports N under (1)-(4). Local and unreviewed.
