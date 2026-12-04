@@ -229,3 +229,6 @@ The Q20 defect has full rank, so lossless re-entry (Q25.3) gives no orientation.
 
 ## Q v26 (2026-12-04 05:44 MST): a rank-1 reset witness (spectral/Berstel obstruction)
 With ‖M‖=1, the Lüders defect has rank 1 and the process is renewal. Its interarrival law has equal-modulus poles at an irrational angle, so it is not R+-rational and has no finite classical HMM. The witness also exists on the side of Q25.3 that lossless re-entry can orient. All ingredients are supplied. See 2026-12-04_0544_trackQ_v26_RESULT.md.
+
+## Q v27 (2026-12-04 06:49 MST): the witness angle is not inheritable
+Inherited P1 words are idempotent. Inherited pairs of expectations have real spectrum (Takesaki and Jones projections). A rotation needs three or more non-nested subalgebras plus a cyclic schedule, which is forbidden. The irrational angle stays SUPPLIED. See 2026-12-04_0649_trackQ_v27_RESULT.md.

@@ -886,3 +886,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M, Lüders defect, rebit, re-entry, selection rule.
 - Next (Track Q): can inherited data fix an irrational angle?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 06:49 MST - Track Q v27: Q28 (can inherited data fix the irrational angle?)
+- Result: no. Nested P1 words collapse to one idempotent E_k (tower property). Two modular-invariant non-nested subalgebras give only real principal angles (e_B e_C has spectrum in [0,1]). Complex spectrum needs three or more non-nested projections plus a supplied cyclic word order, which is a schedule and a forbidden import. The angle is SUPPLIED. Local.
+- SUPPLIED: elliptic step / cyclic word order (plus the witness ingredients).
+- Next (Track B): does P1 implicitly contain a cyclic word order?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
