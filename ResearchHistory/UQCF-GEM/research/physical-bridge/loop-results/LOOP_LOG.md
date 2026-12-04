@@ -892,3 +892,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: elliptic step / cyclic word order (plus the witness ingredients).
 - Next (Track B): does P1 implicitly contain a cyclic word order?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 07:12 MST - Track B v20: B20 (does P1 contain a cyclic schedule?)
+- Result: no. P1 cycles are stasis, and P1 time is a finite well-founded linear order (at most Σd_i²-1 strict steps). Visited stages are nested, so rotations are excluded (Q28.1). The schedule splits into an inherited arrow (the stage order) and a supplied dispatcher (next-stage selection, which is the launch gap). A witness additionally needs a non-monotone regrowth step, which is a NEW AXIOM outside P1. Local.
+- SUPPLIED / NEW AXIOM: next-stage selection; regrowth.
+- Next (Track Q): is re-entry a regrowth step?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

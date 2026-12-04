@@ -181,3 +181,6 @@ B18.1': E merges the siblings but keeps their unequal labeled weights; it is not
 
 ## B19 (2026-12-04 05:11 MST): block sizes vs grade data
 Grade, owner and cover data cannot fix the block-dimension order. Exact counterexample: M_2⊕C vs C⊕M_2 with equal central weights. Block sizes are inherited algebra (Bratteli) data in C*, but no inherited concrete construction has unequal non-abelian siblings, so the Q25.3 orientation is never active natively. See 2026-12-04_0511_trackB_v19_RESULT.md.
+
+## B20 (2026-12-04 07:12 MST): P1 schedule content
+P1 is acyclic, and its strict chains are finite (at most Σd_i²-1 steps). It inherits the stage order (an arrow, by inclusion) but not next-stage selection (the dispatcher, SUPPLIED). A cyclic or rotating word needs a regrowth or branch-switch step that violates P1 monotonicity: a NEW AXIOM whose nearest analogue is a measure-and-prepare cycle. See 2026-12-04_0712_trackB_v20_RESULT.md.
