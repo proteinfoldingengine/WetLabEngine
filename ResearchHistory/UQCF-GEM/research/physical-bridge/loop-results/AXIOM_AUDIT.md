@@ -166,3 +166,6 @@ B7.1-B7.3: M9's parent word, seeding, targets and min label order are SUPPLIED. 
 - B16.1: one relabeling-invariant discrepancy on a single orbit refutes G-equivariance. 7401212942 (N_eq 303 vs 311, same physical input) shows that the stock procedure reads presentation order, a supplied scan priority.
 - B16.2 (Curie lemma): a deterministic equivariant selector's output is Stab(X)-fixed, so it cannot select between sibling-swapped outcomes on one physical input.
 - B16.3: the "inherited selector for when the source loss occurs" is impossible as a deterministic equivariant rule on identical inputs. It needs a physical source distinction (the bridge itself) or a supplied stochastic law (4s). The gap stays OPEN; (4)/(4s) stays POSTULATE. Full text: loop-results/2026-12-03_2311_trackB_v16_RESULT.md. Local, unreviewed.
+
+## B17 (2026-12-04 01:15 MST): pruning priority
+Under G_P1=Aut(chain, ω_0), the inherited order breaks the sibling symmetry only through ω_0-asymmetry, and even then it does not select a rule. The "prune-first" monotone is an unjustified stipulation unless derived from P1 (nearest standard analogue: a majorization or resource-monotone ordering). See 2026-12-04_0115_trackB_v17_RESULT.md.

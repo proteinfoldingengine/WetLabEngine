@@ -821,3 +821,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M, re-entry, Lüders positivity, HMM class.
 - Next (Track B): 7403450082 vs B16.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 01:15 MST - Track B v17: GPT 7403450082 third route (B17.1-B17.3)
+- Result: G_P1 = Aut(chain, ω_0). The chain orders levels only, and the sibling swap stays in G_P1 unless ω_0 separates the siblings. The PR #228 fixture (no state) is closed from P1 premises. With asymmetry, at least two equivariant selectors exist, so a monotone pruning rule is needed (SUPPLIED). Gap OPEN. IMPLIED.
+- SUPPLIED: circle, shift, scan priority, monotone pruning rule.
+- Next (Track Q): Lüders re-entry vs pruning rule, independent or not?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
