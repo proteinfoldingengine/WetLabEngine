@@ -1,0 +1,1228 @@
+{
+  "additional_controls": {
+    "fixed_wide_only": {
+      "first_actions": [
+        [
+          "stop"
+        ],
+        [
+          0,
+          "+",
+          3
+        ]
+      ],
+      "targets": 12,
+      "targets_omitting_A3": 3
+    },
+    "loss_and_fixed_wide": {
+      "first_actions": [
+        [
+          0,
+          "+",
+          3
+        ]
+      ],
+      "targets": 7,
+      "targets_omitting_A3": 2
+    },
+    "two_exterior_losses": {
+      "first_actions": [
+        [
+          0,
+          "+",
+          3
+        ],
+        [
+          2,
+          "+",
+          3
+        ]
+      ],
+      "next_after_C_loses_2": [
+        [
+          0,
+          "+",
+          2
+        ]
+      ],
+      "targets": 3,
+      "targets_omitting_A3": 2
+    },
+    "widest_row": [
+      {
+        "first_gains_without_retention": [
+          [
+            0,
+            "+",
+            2
+          ],
+          [
+            2,
+            "+",
+            2
+          ]
+        ],
+        "idle_targets": 1,
+        "initial": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "legal_first_gains_with_detours": [
+          [
+            0,
+            "+",
+            2
+          ],
+          [
+            2,
+            "+",
+            2
+          ]
+        ],
+        "nonidentity_targets": 11,
+        "stock_first_gain": [
+          [
+            0,
+            "+",
+            2
+          ]
+        ]
+      },
+      {
+        "first_gains_without_retention": [
+          [
+            0,
+            "+",
+            3
+          ],
+          [
+            2,
+            "+",
+            3
+          ]
+        ],
+        "idle_targets": 1,
+        "initial": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "legal_first_gains_with_detours": [
+          [
+            0,
+            "+",
+            3
+          ],
+          [
+            2,
+            "+",
+            3
+          ]
+        ],
+        "nonidentity_targets": 11,
+        "stock_first_gain": [
+          [
+            0,
+            "+",
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "family": [
+    {
+      "endpoints": 3,
+      "k": 3,
+      "presentations_per_endpoint": 36,
+      "stock_records": 108
+    },
+    {
+      "endpoints": 5,
+      "k": 4,
+      "presentations_per_endpoint": 144,
+      "stock_records": 720
+    },
+    {
+      "endpoints": 7,
+      "k": 5,
+      "presentations_per_endpoint": 720,
+      "stock_records": 5040
+    },
+    {
+      "endpoints": 9,
+      "k": 6,
+      "presentations_per_endpoint": 72,
+      "stock_records": 648
+    },
+    {
+      "endpoints": 11,
+      "k": 7,
+      "presentations_per_endpoint": 84,
+      "stock_records": 924
+    },
+    {
+      "endpoints": 13,
+      "k": 8,
+      "presentations_per_endpoint": 96,
+      "stock_records": 1248
+    }
+  ],
+  "shared_mandate": [
+    {
+      "anonymous_rule_ablations": {
+        "both_hold_old_role": {
+          "first_actions": [
+            [
+              0,
+              "+",
+              1
+            ],
+            [
+              2,
+              "+",
+              1
+            ]
+          ],
+          "targets": 15
+        },
+        "one_exterior_change": {
+          "first_actions": [
+            [
+              "stop"
+            ],
+            [
+              0,
+              "+",
+              1
+            ],
+            [
+              2,
+              "+",
+              1
+            ]
+          ],
+          "targets": 12
+        }
+      },
+      "compatible": [
+        {
+          "events": [
+            {
+              "end": 2,
+              "kind": "direct_vacancy",
+              "row": 0,
+              "source": 0,
+              "start": 0,
+              "target": 1
+            },
+            {
+              "end": 4,
+              "kind": "direct_vacancy",
+              "row": 1,
+              "source": 3,
+              "start": 2,
+              "target": 0
+            }
+          ],
+          "graph": {
+            "bare_source_exit": {
+              "exit_edges": 6,
+              "pre_loss_states": 15,
+              "receiver_rows": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ]
+              ]
+            },
+            "edit_before_first_exterior_receipt": [
+              [
+                0,
+                "-",
+                0
+              ]
+            ],
+            "protected_edges": 8,
+            "protected_source_exit": {
+              "exit_edges": 1,
+              "pre_loss_states": 3,
+              "receiver_rows": [
+                [
+                  1
+                ]
+              ]
+            },
+            "protected_vertices": 9,
+            "two_edits_before_first_forbidden_loss": [
+              [
+                [
+                  0,
+                  "-",
+                  0
+                ],
+                [
+                  1,
+                  "+",
+                  0
+                ],
+                [
+                  1,
+                  "-",
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  "-",
+                  0
+                ],
+                [
+                  1,
+                  "+",
+                  0
+                ],
+                [
+                  1,
+                  "-",
+                  3
+                ]
+              ]
+            ]
+          },
+          "path": [
+            [
+              [
+                0
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ]
+          ],
+          "sha256": "b81d1bb7f713ca4e33c262b16c78671140c908d825edccb80117dce8d77cda92",
+          "target": [
+            [
+              1
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "buffer": 1,
+              "edges": [
+                [
+                  0,
+                  3,
+                  0
+                ],
+                [
+                  3,
+                  0,
+                  1
+                ]
+              ],
+              "end": 6,
+              "kind": "buffered_cycle",
+              "start": 0
+            }
+          ],
+          "graph": {
+            "bare_source_exit": {
+              "exit_edges": 6,
+              "pre_loss_states": 15,
+              "receiver_rows": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ]
+              ]
+            },
+            "edit_before_first_exterior_receipt": [
+              [
+                0,
+                "-",
+                0
+              ]
+            ],
+            "protected_edges": 8,
+            "protected_source_exit": {
+              "exit_edges": 1,
+              "pre_loss_states": 3,
+              "receiver_rows": [
+                [
+                  1
+                ]
+              ]
+            },
+            "protected_vertices": 9,
+            "two_edits_before_first_forbidden_loss": [
+              [
+                [
+                  0,
+                  "-",
+                  0
+                ],
+                [
+                  1,
+                  "+",
+                  0
+                ],
+                [
+                  1,
+                  "-",
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  "-",
+                  0
+                ],
+                [
+                  1,
+                  "+",
+                  0
+                ],
+                [
+                  1,
+                  "-",
+                  3
+                ]
+              ]
+            ]
+          },
+          "path": [
+            [
+              [
+                0
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ]
+          ],
+          "sha256": "001b774daeea7f4c58ecd3b192b30e5f4d8cc3238efde87b91784a494f25e91f",
+          "target": [
+            [
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "controls": {
+        "both": {
+          "first_actions": [
+            [
+              0,
+              "+",
+              1
+            ]
+          ],
+          "targets": 2
+        },
+        "neither": {
+          "first_actions": [
+            [
+              "stop"
+            ],
+            [
+              0,
+              "+",
+              1
+            ],
+            [
+              2,
+              "+",
+              1
+            ]
+          ],
+          "targets": 28
+        },
+        "only_B": {
+          "first_actions": [
+            [
+              0,
+              "+",
+              1
+            ],
+            [
+              2,
+              "+",
+              1
+            ]
+          ],
+          "targets": 7
+        },
+        "only_C": {
+          "first_actions": [
+            [
+              "stop"
+            ],
+            [
+              0,
+              "+",
+              1
+            ]
+          ],
+          "targets": 7
+        }
+      },
+      "initial": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "anonymous_rule_ablations": {
+        "both_hold_old_role": {
+          "first_actions": [
+            [
+              0,
+              "+",
+              3
+            ],
+            [
+              1,
+              "+",
+              3
+            ]
+          ],
+          "targets": 15
+        },
+        "one_exterior_change": {
+          "first_actions": [
+            [
+              "stop"
+            ],
+            [
+              0,
+              "+",
+              3
+            ],
+            [
+              1,
+              "+",
+              3
+            ]
+          ],
+          "targets": 12
+        }
+      },
+      "compatible": [
+        {
+          "events": [
+            {
+              "buffer": 3,
+              "edges": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ]
+              ],
+              "end": 6,
+              "kind": "buffered_cycle",
+              "start": 0
+            }
+          ],
+          "graph": {
+            "bare_source_exit": {
+              "exit_edges": 6,
+              "pre_loss_states": 15,
+              "receiver_rows": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ]
+              ]
+            },
+            "edit_before_first_exterior_receipt": [
+              [
+                0,
+                "-",
+                0
+              ]
+            ],
+            "protected_edges": 8,
+            "protected_source_exit": {
+              "exit_edges": 1,
+              "pre_loss_states": 3,
+              "receiver_rows": [
+                [
+                  3
+                ]
+              ]
+            },
+            "protected_vertices": 9,
+            "two_edits_before_first_forbidden_loss": [
+              [
+                [
+                  0,
+                  "-",
+                  0
+                ],
+                [
+                  2,
+                  "+",
+                  0
+                ],
+                [
+                  2,
+                  "-",
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  "-",
+                  0
+                ],
+                [
+                  2,
+                  "+",
+                  0
+                ],
+                [
+                  2,
+                  "-",
+                  1
+                ]
+              ]
+            ]
+          },
+          "path": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ]
+          ],
+          "sha256": "167e56c4d79c49a9675f2d7a1851f8bbe18aa78c3e907c1b9ea6db08ebc53b35",
+          "target": [
+            [
+              1
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "end": 2,
+              "kind": "direct_vacancy",
+              "row": 0,
+              "source": 0,
+              "start": 0,
+              "target": 3
+            },
+            {
+              "end": 4,
+              "kind": "direct_vacancy",
+              "row": 2,
+              "source": 1,
+              "start": 2,
+              "target": 0
+            }
+          ],
+          "graph": {
+            "bare_source_exit": {
+              "exit_edges": 6,
+              "pre_loss_states": 15,
+              "receiver_rows": [
+                [
+                  1
+                ],
+                [
+                  2
+                ],
+                [
+                  3
+                ]
+              ]
+            },
+            "edit_before_first_exterior_receipt": [
+              [
+                0,
+                "-",
+                0
+              ]
+            ],
+            "protected_edges": 8,
+            "protected_source_exit": {
+              "exit_edges": 1,
+              "pre_loss_states": 3,
+              "receiver_rows": [
+                [
+                  3
+                ]
+              ]
+            },
+            "protected_vertices": 9,
+            "two_edits_before_first_forbidden_loss": [
+              [
+                [
+                  0,
+                  "-",
+                  0
+                ],
+                [
+                  2,
+                  "+",
+                  0
+                ],
+                [
+                  2,
+                  "-",
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  "-",
+                  0
+                ],
+                [
+                  2,
+                  "+",
+                  0
+                ],
+                [
+                  2,
+                  "-",
+                  1
+                ]
+              ]
+            ]
+          },
+          "path": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                3
+              ],
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                3
+              ]
+            ]
+          ],
+          "sha256": "ee05c5696bcd6879b142f63668836cceddfdb2a8aaff53fe7a8b12cf1604dd1b",
+          "target": [
+            [
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "controls": {
+        "both": {
+          "first_actions": [
+            [
+              0,
+              "+",
+              3
+            ]
+          ],
+          "targets": 2
+        },
+        "neither": {
+          "first_actions": [
+            [
+              "stop"
+            ],
+            [
+              0,
+              "+",
+              3
+            ],
+            [
+              1,
+              "+",
+              3
+            ]
+          ],
+          "targets": 28
+        },
+        "only_B": {
+          "first_actions": [
+            [
+              "stop"
+            ],
+            [
+              0,
+              "+",
+              3
+            ]
+          ],
+          "targets": 7
+        },
+        "only_C": {
+          "first_actions": [
+            [
+              0,
+              "+",
+              3
+            ],
+            [
+              1,
+              "+",
+              3
+            ]
+          ],
+          "targets": 7
+        }
+      },
+      "initial": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  ]
+}
