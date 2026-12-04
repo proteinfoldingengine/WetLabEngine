@@ -809,3 +809,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M, P0-P2, anchor split, U, HMM class.
 - Next (Track A): freeze Q20+Q21 with mutations. PR111 cutoff 7403450082 (queued for Track B).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 00:15 MST - Track A v19: Q20+Q21 frozen
+- Result: θ/π is irrational EXACTLY ((2cosθ)² has a non-monic minimal polynomial 3022272x²-11176704x-588245). Mutations M1-M5 behaved as predicted: normal M is classical; rational angles occur in the M_t family (the witness is instance-specific); triangular U has a real spectrum (U-dependence); the c3=0 case is geometric; the α threshold is load-bearing. FROZEN, IMPLIED.
+- SUPPLIED: M, D_M, P0-P2, anchor split, U, HMM class.
+- Next (Track Q): can U be derived rather than supplied? Then Track B: 7403450082.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
