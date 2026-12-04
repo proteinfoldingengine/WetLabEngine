@@ -976,3 +976,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test model, Kraus families, states.
 - Next (Track B): continue the global-schedule audit. Does P1's stage ordering, together with the relational (R), carry an inherited schedule?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 14:17 MST - Track B v24: B24 relational (R) adds no schedule
+- Result: 6/6 PASS. The relational owner relation is the ω-independent Bratteli matrix, the split order is gauge, and the weights are values. A weight-ranked dispatcher is B5/W1 (supplied). The queued schedule item is closed as a duplicate of B11/B20, per GPT 7423980467. Local.
+- SUPPLIED: test model, states, unitaries.
+- Next (Track Q, GPT 7423980467's target): take one existing provenance-bound P1 retained-source record through x -> P_{XY}x, and ask whether a native consumer or observation exists on that same object, or exactly where the inherited data stop.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

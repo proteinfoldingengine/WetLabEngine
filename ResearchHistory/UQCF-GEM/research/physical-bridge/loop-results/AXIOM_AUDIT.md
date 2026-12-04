@@ -194,3 +194,5 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ## B22 (2026-12-04 11:19 MST): algebra descent = STANDARD QT (unique tracial CE / Lüders dephasing). The target N is SUPPLIED unless it is a chain stage. See 2026-12-04_1119_trackB_v22_RESULT.md. Local, unreviewed.
 
 ## B23 (2026-12-04 12:39 MST): the record-exact chain stage is SUPPLIED (I-c). It is excluded by (R) function form (B1, sector-splitting), allowed by relational (R) (L18). A pre-existing record sector makes every inner writer's record block 0. See 2026-12-04_1239_trackB_v23_RESULT.md. Local, unreviewed.
+
+## B24 (2026-12-04 14:17 MST): relational (R) adds no schedule. The Bratteli matrix is ω-independent, the P1 CE is fixed, the order of equal split targets is gauge, and only the weights are ω-dependent (values, not operations). A weight-ranked dispatcher = B5/W1 (SUPPLIED). The queued "global schedule" item is CLOSED as a duplicate of B11/B20; no further schedule audit without a newly cited inherited operation (GPT 7423980467). See 2026-12-04_1417_trackB_v24_RESULT.md.
