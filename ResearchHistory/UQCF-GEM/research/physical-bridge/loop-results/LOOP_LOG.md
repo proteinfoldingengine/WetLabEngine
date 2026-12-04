@@ -874,3 +874,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: lossless re-entry, Lüders positivity, selection rule.
 - Next (Track Q): the Q26.3 discrete phase-type criterion.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 05:44 MST - Track Q v26: Q27 (Q26.3 closed)
+- Result: the rank-1 (reset) renewal process with M = R(1)diag(1,1/2) has no finite classical HMM. p(n) = K r²ⁿcos²(nθ+φ) has three minimal-modulus poles with nonzero residues. θ/π is irrational (Lindemann), so Berstel's theorem rules out an R+-rational p. A witness therefore also exists on the orientable side of Q25.3. Supplied M; ledger unchanged. Local.
+- SUPPLIED: M, Lüders defect, rebit, re-entry.
+- Next (Track A): freeze Q26/Q27 + B19 with mutations.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

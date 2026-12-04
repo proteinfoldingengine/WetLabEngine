@@ -226,3 +226,6 @@ Defect re-entry is equivariant under sibling swap and removes the trace asymmetr
 
 ## Q v25 (2026-12-04 04:39 MST): the Q20 witness sits on the equal-dimension side
 The Q20 defect has full rank, so lossless re-entry (Q25.3) gives no orientation. The rank-1 (orientable) side reduces to a renewal process; whether it is classical (discrete phase-type) is OPEN. See 2026-12-04_0439_trackQ_v25_RESULT.md.
+
+## Q v26 (2026-12-04 05:44 MST): a rank-1 reset witness (spectral/Berstel obstruction)
+With ‖M‖=1, the Lüders defect has rank 1 and the process is renewal. Its interarrival law has equal-modulus poles at an irrational angle, so it is not R+-rational and has no finite classical HMM. The witness also exists on the side of Q25.3 that lossless re-entry can orient. All ingredients are supplied. See 2026-12-04_0544_trackQ_v26_RESULT.md.
