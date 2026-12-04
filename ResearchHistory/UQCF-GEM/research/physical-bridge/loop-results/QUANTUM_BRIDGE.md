@@ -217,3 +217,6 @@ Inherited (central) pruning steps commute with their Lüders defect, so the proc
 
 ## Q23.3 correction (2026-12-04 02:15 MST)
 Under Lüders re-entry, [M,D]=0 iff M is normal. The witness needs a non-normal step; off-block coherence alone is not enough (a normal rotation is classical).
+
+## Q v23 (2026-12-04 02:45 MST): a non-normal step is not derivable from E_{n+1}
+Pinching (multiplicity 1) forces normal Kraus elements, so the process is classical. With multiplicity, normality is a Kraus-gauge (instrument) choice, which is SUPPLIED. See 2026-12-04_0245_trackQ_v23_RESULT.md.

@@ -838,3 +838,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: GPT 7406637605 is right: B17.2 wrongly inferred symmetry from absent ω_0. Corrected B17.2': the closure survives by case split (symmetric gives no selector; asymmetric gives non-unique selectors). New lemma: [M,√(I-M†M)]=0 iff M is normal. Q23.3 is corrected so that the witness condition is non-normality, not off-block coherence (mutations C2 and C4). FROZEN, IMPLIED.
 - Next (Track Q): can a P1-compatible step be non-normal?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 02:45 MST - Track Q v23: P1-compatible non-normal step? (Q24.1-Q24.3)
+- Result: with multiplicity-1 (pinching) E, every Kraus element is normal, so the process is classical. With multiplicity >=2, E has both normal (Pauli) and non-normal (matrix-unit) Kraus representations; non-normality is a supplied instrument gauge. NOT derived; the postulate is renamed to an instrument fine-graining.
+- SUPPLIED: Kraus gauge, re-entry, Lüders positivity.
+- Next (Track B): can the ω_0-preserving E's own data (index/weights) supply the pruning monotone?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
