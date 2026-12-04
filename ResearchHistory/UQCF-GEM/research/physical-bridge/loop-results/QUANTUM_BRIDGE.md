@@ -241,3 +241,6 @@ The witness instrument acts on stutter steps of the P1 nest. It is non-idempoten
 
 ## Q31 (2026-12-04 09:39 MST): polar successor does not remove the re-entry gauge
 The completions of M form a U(2) torsor N=WK. The polar choice W=V is covariant only under diagonal frames, so it needs a SUPPLIED identification J: H_rec->H_next. On a single carrier, every W=V^t is covariant, and these choices are observably distinct. Smallest-postulate list unchanged. See 2026-12-04_0939_trackQ_v30_RESULT.md.
+
+## Q32 (2026-12-04 10:45 MST): J irreducibly SUPPLIED; postulates reduce to writer + descent
+Hom_N(R,A)=0, and the U(2)xU(2) stabilizer acts freely on the J-torsor, so no inherited J exists. A supplied isometric writer [M;N] fixes J = polar(N M^-1). Smallest postulate: one isometric writer with an invertible record block, plus algebra descent. See 2026-12-04_1045_trackQ_v31_RESULT.md.
