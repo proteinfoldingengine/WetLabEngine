@@ -183,3 +183,5 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ## Track A v24 (2026-12-04 10:16 MST): Q30/B21/Q31 frozen, 8/8 PASS with 4 mutations detected. Caveat: non-nested CEs can still compose idempotently (MUB case). The lemma is one-directional. See 2026-12-04_1016_trackA_v24_RESULT.md. Local, unreviewed.
 
 ## L21 (2026-12-04 12:17 MST), PROVED-local, pending review: step bound. A nested chain on C^d with k persistent record-exact witness steps (full-rank 2D writer) and a final active M_2 needs d >= 2k+2; attained. Premises: nesting, rank of the writer, exact records. Mutations detected. See 2026-12-04_1217_trackA_v25_RESULT.md.
+
+## L22 (2026-12-04 13:41 MST), PROVED-local, pending review: N1 extends to every cover-supported writer (Kraus K_i = A_i (+) c_i z_c, including non-inner and non-CE ones) and to EVERY state, coherent ones included. Φ*(X)=X on z_c A_0 z_c. A coherent source superposition gives no receiver contrast without a straddling (non-D3) effect or a leaking (Target E) writer. B23/Q34 frozen (byte-identical reruns). See 2026-12-04_1341_trackA_v26_RESULT.md.

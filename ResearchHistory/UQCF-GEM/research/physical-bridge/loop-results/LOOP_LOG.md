@@ -970,3 +970,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: writer U, the test model M_4+M_2, states.
 - Next (Track A): freeze B23/Q34 with mutations; record in THEOREM_NOGO that N1 covers non-inner writers supported in the source cover.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 13:41 MST - Track A v26: B23/Q34 frozen; L22
+- Result: 9/9 PASS. B23 and Q34 reproduce byte-identically. L22 proved: any cover-form CPTP writer leaves every receiver effect in z_c A_0 z_c fixed, for all states including coherent ones. A coherent source superposition alone is not a receiver-contrast postulate. Mutations: a leaking writer (Target E) and a straddling non-D3 effect were both detected. Local.
+- SUPPLIED: test model, Kraus families, states.
+- Next (Track B): continue the global-schedule audit. Does P1's stage ordering, together with the relational (R), carry an inherited schedule?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
