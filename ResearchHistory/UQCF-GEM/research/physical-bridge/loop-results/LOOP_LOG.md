@@ -844,3 +844,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: Kraus gauge, re-entry, Lüders positivity.
 - Next (Track B): can the ω_0-preserving E's own data (index/weights) supply the pruning monotone?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 03:15 MST - Track B v18: ω_0-preserving E as pruning monotone? (B18.1-B18.3)
+- Result: NO. E erases the sibling distinction (E(z)=λq); it does not prune, since pruning is a corner map, which is SUPPLIED. The index and Pimsner-Popa constant are swap-symmetric (λ=3/10 and 7/10 give the same 100/21 and 3/10). The missing item is a variational direction on the weight order (e.g., minimum loss -log(1-λ)), which is SUPPLIED. IMPLIED.
+- SUPPLIED: corner pruning map, variational direction.
+- Next (Track Q): is re-entry direction-neutral?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

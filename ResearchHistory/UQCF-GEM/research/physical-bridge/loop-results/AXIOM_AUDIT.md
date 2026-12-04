@@ -172,3 +172,6 @@ Under G_P1=Aut(chain, ω_0), the inherited order breaks the sibling symmetry onl
 
 ## B17.2' correction (2026-12-04 02:15 MST, after GPT 7406637605)
 Absent ω_0 does not imply sibling symmetry. The PR #228 fixture cannot test whether the swap is in G_P1. The deterministic-selector closure holds by case split. The blocker is an inherited operation turning a provenance-bound asymmetry into a pruning choice. See 2026-12-04_0215_trackA_v20_RESULT.md.
+
+## B18 (2026-12-04 03:15 MST): the endogenous-launch gap, located precisely
+The ω_0-preserving E erases siblings rather than pruning them. Its invariants are swap-symmetric. Given an inherited asymmetry, the only missing item is a variational direction on the weight order (minimum-loss / maximum-likelihood truncation analogue). That is an unjustified stipulation unless P1 states it. See 2026-12-04_0315_trackB_v18_RESULT.md.
