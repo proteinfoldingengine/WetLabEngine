@@ -726,3 +726,12 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - PR111: handled 7392934083, 7393498742, 7393645733, 7394344457, 7394836592, 7395026988 and 7395235769. Screened 7395693055 and 7396286828. Cutoff 7396286828.
 - Next (Track Q): C-Q7(a) for d>2.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-03 18:18 MST - Track Q v16: C-Q7(a) for all d (Q17.1-Q17.3)
+- Question: does the d=2 average-concurrence bound sum|det K_a| <= 1 extend to d>2?
+- Result: yes, in G-concurrence form. sum_a |det K_a|^{2/d} <= 1, with equality iff the instrument is random-unitary. Invariance is per instrument (U_a K_a V), not under Kraus remixing. This is a known monotone (Gour 2005), IMPLIED.
+- RESULT: loop-results/2026-12-03_1818_trackQ_v16_RESULT.md; QUANTUM_BRIDGE v16.
+- SUPPLIED: the bipartition unless it is the Q10 split; square Kraus operators.
+- PR111: screened 7396880714 (queued for Track Q) and 7397421343 (queued for Track B). Cutoff 7397421343.
+- Next (Track A): freeze Q17 into C-Q7 (amend the (a) scope and wording).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

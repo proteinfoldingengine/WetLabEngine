@@ -182,3 +182,6 @@ INHERITED: (G), (I), (P1), Q2, Q3. DERIVED: Q4.1-Q4.3. SUPPLIED: the realized dr
 - Q16.1: a nonreal Bargmann invariant needs noncommuting event projectors. Inherited central data has zero holonomy, so it is a witness for supplied representatives only (noncommutativity class, already in the ledger).
 - Q16.2: a local instrument on a Bell pair gives average concurrence sum|det K_a| <= 1, with equality iff no pruning, independent of the completion gauge. Renewal needs the C-Q6 joint writer.
 - Smallest postulate unchanged.
+
+## v16 amendment (2026-12-03 18:18 MST, Track Q: C-Q7(a) for all d, Q17.1-Q17.3)
+- Q17.1: sum_a p_a G(psi_a) = d|det M|^{2/d} sum_a |det K_a|^{2/d} <= G(psi), from AM-GM on singular values, for any M. Q17.2: equality iff every nonzero K_a is proportional to a unitary. The invariance is under U_a K_a V, not under Kraus remixing (this corrects the "gauge-invariant" wording). Q17.3: normalization and the exponent 2/d are load-bearing. Known monotone (Gour 2005), IMPLIED. No new witness, N unchanged. C-Q7(b) for d>2 stays OPEN.
