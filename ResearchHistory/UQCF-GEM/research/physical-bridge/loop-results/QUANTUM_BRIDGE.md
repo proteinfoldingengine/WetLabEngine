@@ -244,3 +244,6 @@ The completions of M form a U(2) torsor N=WK. The polar choice W=V is covariant 
 
 ## Q32 (2026-12-04 10:45 MST): J irreducibly SUPPLIED; postulates reduce to writer + descent
 Hom_N(R,A)=0, and the U(2)xU(2) stabilizer acts freely on the J-torsor, so no inherited J exists. A supplied isometric writer [M;N] fixes J = polar(N M^-1). Smallest postulate: one isometric writer with an invertible record block, plus algebra descent. See 2026-12-04_1045_trackQ_v31_RESULT.md.
+
+## Q33 (2026-12-04 11:42 MST): descent native if N is a chain stage; the writer stays supplied; steps bounded
+If A_{n+1}=(C I_R)+M_2 ⊂ A_n=M_4, P1 equals the descent CE. The remaining postulate is one isometric writer per step. Record-exact witness steps are at most d/2-1 on a fixed H. Whether the Genesis chain has this shape is OPEN. See 2026-12-04_1142_trackQ_v32_RESULT.md.
