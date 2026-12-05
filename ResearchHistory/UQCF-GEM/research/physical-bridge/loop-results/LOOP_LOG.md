@@ -1229,3 +1229,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: admissibility of F_Ω.
 - Next (Track Q): freeze B37 with a mutation table (multiplicity, non-faithful, larger blocks, non-B1). Since the rotation is Q, combine the freeze with the Q step: the witness test of F_Ω on the inherited dynamics (is visibility preserved by P1 retractions?).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 11:12 MST - Track Q v49: F_Ω witness under the inherited dynamics
+- Result: the Jones projection implements E canonically. A central-phase probe is invisible to every A_0 state but visible to F_Ω (V = 2√(ω_0(z)ω_0(z'))). Visibility is preserved exactly by owner-retaining steps and killed exactly by an owner merge. State-level dynamics is blind. 8/8 PASS. Local.
+- SUPPLIED: admissibility of F_Ω, with updates on the purification (B37 clause; nothing new).
+- Next (Track A): the B37/Q49 freeze table (multiplicity, non-faithful, larger blocks, non-B1, partial merge).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

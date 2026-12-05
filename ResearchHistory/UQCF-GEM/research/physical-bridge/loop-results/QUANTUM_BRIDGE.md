@@ -325,3 +325,7 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 ### 2026-12-05 09:45 MST - Track Q v48: minimal (G') is achiral
 - Achiral (G') (a swap-invariant cross-owner effect plus a block pairing) gives an interference witness (visibility 1 vs 0 for the shadow), is launch-neutral and cannot orient. The chiral reference is optional and carries the launch-selector risk (B36). The block pairing is the open derivation target. 7/7 PASS. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 11:12 MST - Q v49: F_Ω witness lifetime = owner persistence
+- Under ω_0-preserving pruning (canonical Jones implementation), the F_Ω interference witness is conserved by owner-retaining steps and erased at owner-merging steps. It is invisible to all states on A_0, so it is quantum only under the B37 supplied clause. 8/8 PASS. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
