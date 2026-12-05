@@ -1144,3 +1144,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: coherent cross-owner preparation (H2 route); leaking step (H3*).
 - Next (Track A): freeze Q44 (ledger plus mutation table: non-tracial central Gibbs, non-B1 chain).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 04:10 MST - Track A v35: C-Q44 frozen
+- Result: Q44 frozen (byte-identical) with a 5/5 mutation table. The tracial premise is load-bearing (X1). The exact condition is owner-block-diagonality (X2, which widens scope). The H3* leak arm is reproduced (X4). Local.
+- SUPPLIED: none new.
+- Next (Track B): audit whether owner-block-diagonality of every history state follows from (G)+(P1) for non-tracial faithful ω_0, i.e. whether B21's traciality is needed or whether P1 restriction already kills cross-owner coherence.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
