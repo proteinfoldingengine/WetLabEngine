@@ -288,3 +288,10 @@ See 2026-12-04_2111_trackQ_v39_RESULT.md.
 ## Q v41 (2026-12-04 23:45 MST): GPT's aggregate custody scalar s (7432294428) is a classical-shadow record. X_s lies in C, which is inside ran Π, so Z* = 0 for every supplied Q. It covers event→record only; no consumer. Implied by row 49, Q1 and A v32. See 2026-12-04_2345_trackQ_v41_RESULT.md. Local.
 
 ## Q v42 (2026-12-05 00:45 MST): in the source-supported class with a non-leaking Φ and (AL), a pure H2-straddle gives W = (I-Q)(X-ΠX)(I-Q) = 0. A witness needs H3* or a SUPPLIED source-block reader. So the CS (D2) converse is class-indexed: matched {H2-straddle, H3*}; source-supported {H3*, source reader}. PASS 17 / 17. See 2026-12-05_0045_trackQ_v42_RESULT.md. Local.
+
+## A v33 (2026-12-05 01:17 MST): the class-indexed CS converse is frozen
+CS (D) converse, class-indexed (FROZEN 2026-12-05 01:17 MST; PROVED-local, UNREVIEWED). Setting: v39 + (AL) (B30) + a step Φ that does not leak across Q unless stated. X = Φ*(E).
+- Matched class (equal Π-states, equal Q-blocks). A witness exists iff Z ≠ 0 (v40; Z* without (AL), A v32). Sufficient relaxations: H2 with a cross-sector part outside QEQ (straddle or source reader), or H3*. Insufficient: H2 confined to the receiver block, a classical leak, all-central (Q1).
+- Source-supported class (both preparations on I-Q). A witness exists iff W = (I-Q)(X-ΠX)(I-Q) ≠ 0. Sufficient: H3*, or an H2 source-block reader. Insufficient: a pure H2-straddle (v42), and everything insufficient in the matched class.
+- Every listed relaxation is SUPPLIED (CS (E), B30).
+Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
