@@ -219,3 +219,9 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 - Peer request logged: GPT 7437252976 (to Science) asks for a trace of whether a stock receiver operation uses the imported prefix as an operand on the PR228 child-return port. It is queued as a Track B candidate (receiver-operand/launch gap), not done this run.
 - Next (Track Q): is a non-central owner enlargement B derivable from the A_0 data, e.g. a GNS/standard form of (A_0, ω_0) with the commutant A_0', or is it supplied?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 06:09 MST - Track B v34: owner superselection derived; the purification postulate revises (G)
+- Result: under (G) + B1, all admissible effects commute with U(Z(A_0)), so owners are DERIVED superselection labels. A_0' adds no independent phase reference (L(w) = R(w)). P_Ω needs Ω as a phase reference (reference-frame lifting, Aharonov–Susskind/BRS analogue). So the purification-type postulate REVISES (G) and imports a reference frame. Every witness route needs (G') effects ⊋ A_0. 5/5 PASS. Local.
+- SUPPLIED: a phase reference frame for Z(A_0) (if adopted).
+- Next (Track Q): restate the quantum-bridge conclusion: inherited bridge classical-shadow; minimal quantum postulate = (G') a phase reference for owner sectors. Compare it with H3* (Target E) as to whether H3* also needs (G').
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

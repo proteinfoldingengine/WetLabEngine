@@ -1169,3 +1169,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: observability of B(L²) (unchanged).
 - Next (Track B): audit the purification-type postulate against (R)'s superselection reading. Is "owners are superselection labels" itself derived (B1 + covariance) or a stipulation? If derived, the postulate contradicts inherited data rather than merely adding to it.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 06:09 MST - Track B v34: owner superselection derived; the purification postulate revises (G)
+- Result: under (G) + B1, all admissible effects commute with U(Z(A_0)), so owners are DERIVED superselection labels. A_0' adds no independent phase reference (L(w) = R(w)). P_Ω needs Ω as a phase reference (reference-frame lifting, Aharonov–Susskind/BRS analogue). So the purification-type postulate REVISES (G) and imports a reference frame. Every witness route needs (G') effects ⊋ A_0. 5/5 PASS. Local.
+- SUPPLIED: a phase reference frame for Z(A_0) (if adopted).
+- Next (Track Q): restate the quantum-bridge conclusion: inherited bridge classical-shadow; minimal quantum postulate = (G') a phase reference for owner sectors. Compare it with H3* (Target E) as to whether H3* also needs (G').
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
