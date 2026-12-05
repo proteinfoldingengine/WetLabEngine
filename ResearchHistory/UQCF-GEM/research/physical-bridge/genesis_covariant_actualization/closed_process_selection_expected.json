@@ -1,0 +1,41 @@
+{
+  "dimension": 3,
+  "entropy_rate_bits": 1.5,
+  "initial_distribution": [
+    0.333333333333,
+    0.333333333333,
+    0.333333333333
+  ],
+  "length_4_cycle_fixed_histories": 0,
+  "length_4_entropy_bits": 6.08496250072,
+  "length_4_positive_histories": 81,
+  "max_cyclic_invariance_error": 0.0,
+  "max_marginal_consistency_error": 0.0,
+  "native_bridge_status": "NOT_DERIVED",
+  "probability_000": 0.0833333333333,
+  "probability_012": 0.0208333333333,
+  "selection_status": "NO_COVARIANT_DETERMINISTIC_HISTORY_SELECTOR",
+  "status": "PASS",
+  "transition_eigenvalues": [
+    1.0,
+    0.25,
+    0.25
+  ],
+  "transition_matrix": [
+    [
+      0.5,
+      0.25,
+      0.25
+    ],
+    [
+      0.25,
+      0.5,
+      0.25
+    ],
+    [
+      0.25,
+      0.25,
+      0.5
+    ]
+  ]
+}

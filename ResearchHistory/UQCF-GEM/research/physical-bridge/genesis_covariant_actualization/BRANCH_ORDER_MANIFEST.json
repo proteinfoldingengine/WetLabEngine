@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "parent_head": "a156bf922c029ddbbd50d643ef306650cc0baa10",
+  "files": [
+    {
+      "bytes": 12594,
+      "path": "BRANCH_ORDER_BOUNDARY.md",
+      "sha256": "78b6cf6627c4138086a944241646b3cb41376d31e6ddfa8293d5ff3d577d0ba9"
+    },
+    {
+      "bytes": 2877,
+      "path": "branch_order.py",
+      "sha256": "586447406f589d169f9d30a9d16accc0deb967dedab30bae27f65d5894eb3920"
+    },
+    {
+      "bytes": 2497,
+      "path": "test_branch_order.py",
+      "sha256": "928d589c75b09bab509b5e315683c6082f526b6891ee128b9c25d4522006b6a7"
+    },
+    {
+      "bytes": 2748,
+      "path": "verify_branch_order.py",
+      "sha256": "8eb6ad9db7aec8d59cc8b5d92c7585fdb5dcfdda897ea18340ad9ade329f2636"
+    },
+    {
+      "bytes": 503,
+      "path": "branch_order_expected.json",
+      "sha256": "2abc47571e2ac87dab3f24ceef846c260961a79bac629f978ea88f2a0e90caea"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_BRANCH_ORDER_BOUNDARY"
+}

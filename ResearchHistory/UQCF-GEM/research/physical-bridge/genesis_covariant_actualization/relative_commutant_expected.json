@@ -1,0 +1,22 @@
+{
+  "active_qutrit_algebra_dim": 9,
+  "active_qutrit_commutant_dim": 1,
+  "active_qutrit_max_commutator": 0.707106781187,
+  "blank_record_max_change": 0.0,
+  "coordinate_algebra_dim": 3,
+  "coordinate_commutant_dim": 3,
+  "coordinate_max_commutator": 0.0,
+  "multiplicity_2_commutant_dim": 4,
+  "multiplicity_3_commutant_dim": 9,
+  "qutrit_three_label_profile": {
+    "active_algebra_dim": 9,
+    "ambient_dim": 9,
+    "joint_algebra_dim": 81,
+    "orthogonal_record_labels": 3,
+    "record_algebra_dim": 9
+  },
+  "relative_commutant_fix_error": 0.0,
+  "status": "PASS",
+  "steered_record_distance_01": 0.707106781187,
+  "steered_record_overlap_01": 0.25
+}

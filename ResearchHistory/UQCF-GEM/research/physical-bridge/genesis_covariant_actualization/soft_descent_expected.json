@@ -1,0 +1,22 @@
+{
+  "angle_fixed_error": 1.60858963864e-16,
+  "archive_dimensions": {
+    "algebra": 216,
+    "center": 24,
+    "hilbert": 72
+  },
+  "centrality_after_20_steps": 9.53674316406e-07,
+  "collision_residue": 1,
+  "eta": 0.5,
+  "exact_pinching_rank": 3,
+  "histories_through_depth_23": 16777215,
+  "holonomy_order": 24,
+  "orientation_fixed_error": 2.28878339926e-16,
+  "p1_half_descent_projector_defect": 0.280380600702,
+  "p2_half_descent_projector_defect": 0.296585507001,
+  "reachable_residues_by_depth_23": 24,
+  "soft_superoperator_determinant": 0.015625,
+  "soft_superoperator_eta_eigenvalues": 6,
+  "soft_superoperator_unit_eigenvalues": 3,
+  "status": "PASS"
+}

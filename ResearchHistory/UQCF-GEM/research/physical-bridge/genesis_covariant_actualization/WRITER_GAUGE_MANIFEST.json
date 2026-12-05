@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "97315ab3caf84c897dca5980e6148e0f89e7781f",
+  "files": [
+    {
+      "bytes": 10662,
+      "path": "WRITER_PHASE_GAUGE_AND_CORRELATION_FUEL.md",
+      "sha256": "b6a51c84b6ce21af7afc5a2e918385f5e225f7bd0984ef6b5350dbfa1af09061",
+      "git_blob_sha": "eb0d7c08d9e25a7457747e2c6035d4f03ade698b"
+    },
+    {
+      "bytes": 3746,
+      "path": "writer_gauge.py",
+      "sha256": "395b581ad751865ad1aef61669527791f8d96ed8a6d4db80cb90d42cb0be6edc",
+      "git_blob_sha": "1c1e00c499c292e7aff38e2e41c748c9d9daeb7f"
+    },
+    {
+      "bytes": 3106,
+      "path": "test_writer_gauge.py",
+      "sha256": "ded85bc9bc1b0eff404d7a030684314b4fd8b1ac75f9f12fc9100240067085b7",
+      "git_blob_sha": "ba5d6fbc97821e803a80e37b82e344a80fac762c"
+    },
+    {
+      "bytes": 2008,
+      "path": "verify_writer_gauge.py",
+      "sha256": "3a82c7dce134836abb53695f60c5dc68efce571313e18e1f4c35c2c3d4a265d2",
+      "git_blob_sha": "b4f751629916f985e575fc859fdec6d00b7f74fc"
+    },
+    {
+      "bytes": 813,
+      "path": "writer_gauge_expected.json",
+      "sha256": "8fe9627ce5b6c2100f42a71ce40cadcad963be059483801795f69049ffe285a8",
+      "git_blob_sha": "f0e5db05dab9930f49e92b0f03b0b56f0909b502"
+    }
+  ],
+  "verification": {
+    "tdd_red": "PASS: test collection failed before implementation with ModuleNotFoundError",
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "6 passed",
+    "scope": "writer-gauge package only; repository-wide suite not run in this container"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_WRITER_GAUGE_AND_CORRELATION_FUEL"
+}
