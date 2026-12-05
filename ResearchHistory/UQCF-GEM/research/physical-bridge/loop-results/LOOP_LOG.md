@@ -1211,3 +1211,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none new. A chiral reference would be supplied if (G') is adopted.
 - Next (Track Q): is chirality of a (G') reference avoidable? Does the minimal (G') (achiral, θ ∈ {0, π}) still give a witness?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 09:45 MST - Track Q v48: achiral (G') suffices for the witness and is launch-neutral
+- Result: a swap-invariant F_± = |(e_1 ± e_3)/√2⟩⟨·| lies outside Z(A_0)'. It gives p = (1 ± cos φ)/2 (visibility 1) against a constant 1/2 for the twirled shadow, but cannot orient (even in φ). It is swap-fixed, so it is launch-neutral. Still SUPPLIED: the block pairing e_1 ↔ e_3 and the sign. Chirality is needed only for orientation (the B36 selector risk). 7/7 PASS. Local.
+- SUPPLIED: block pairing; sign; (G') itself.
+- Next (Track A): freeze Q48 with a mutation table (block pairing, multiplicity, sign).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

@@ -321,3 +321,7 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 ### 2026-12-05 08:16 MST - Track Q v47: C-QB (consolidated)
 - Inherited (G) + B1 + P1 + no insertion: receiver statistics are owner-twirl invariant, so the owner level is classical-shadow (within-sector noncommutativity is owner-blind). Sole quantum postulate: (G'), an owner-sector phase reference (reference-frame analogue). H3* (step) and H2 (effect) are its minimal realizations. Refines Q37. 5/5 PASS. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 09:45 MST - Track Q v48: minimal (G') is achiral
+- Achiral (G') (a swap-invariant cross-owner effect plus a block pairing) gives an interference witness (visibility 1 vs 0 for the shadow), is launch-neutral and cannot orient. The chiral reference is optional and carries the launch-selector risk (B36). The block pairing is the open derivation target. 7/7 PASS. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
