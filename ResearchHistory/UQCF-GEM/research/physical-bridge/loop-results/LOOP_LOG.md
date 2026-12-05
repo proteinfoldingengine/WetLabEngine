@@ -1175,3 +1175,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: a phase reference frame for Z(A_0) (if adopted).
 - Next (Track Q): restate the quantum-bridge conclusion: inherited bridge classical-shadow; minimal quantum postulate = (G') a phase reference for owner sectors. Compare it with H3* (Target E) as to whether H3* also needs (G').
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 06:48 MST - Track Q v46: H3* also needs (G')
+- Result: an H3* step is non-covariant under the owner phase group (Q46.1), so under (G) + composition closure it is excluded. Adopting it IS (G') at the composite-effect level. Every witness route needs the single revision (G'), a phase reference for the owner sectors (supplied). The ledger H3* < H2 < reader counts on top of (G'). 8/8 PASS. Local.
+- SUPPLIED: (G') phase reference (if adopted); composition closure as the reading of (G).
+- Next (Track A): freeze Q46 (closure reading, covariance lemma) with a mutation table.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

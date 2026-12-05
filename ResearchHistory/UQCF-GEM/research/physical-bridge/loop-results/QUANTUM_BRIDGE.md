@@ -313,3 +313,7 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 - SUPPLIED: physical observability of B(L²) (purification analogue).
 - Next (Track A): freeze Q45 with a mutation table (tracial ω_0, commutative A_0, non-cone phase).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 06:48 MST - Track Q v46: consolidated conclusion; H3* needs (G')
+- The inherited bridge is superselected (classical-shadow at the owner level) under (G) + B1 + composition closure. Every quantum-witness route (H2, H3*, reader, P_Ω) needs the single revision (G'): a phase reference for Z(A_0), supplied as an effect outside Z(A_0)' or as a non-U(C)-covariant step. Reference-frame analogue (Aharonov–Susskind; Bartlett–Rudolph–Spekkens). 8/8 PASS. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
