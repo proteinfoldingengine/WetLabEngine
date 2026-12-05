@@ -1289,3 +1289,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: F_± and pairing (K), chiral pair, record-controlled readout.
 - Next (Track A): freeze Q52 into THEOREM_NOGO/QB lemma list with a mutation table; Track B after: gpt 7446780553's request for a source-side incidence/joining rule storing an oriented predecessor.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 16:15 MST - Track A v42: Q52 frozen as Lemma QB-K (mutation table)
+- Result: K-evenness holds under H1 (real effects in the supplied pairing basis), H2 (classical record with a φ-independent law) and H3 (classical post-processing). Each hypothesis is necessary (MUT-H1, H2a, H2b, basis). A coherent K-odd record is just the B36 chiral selector stored in memory. 6/6 PASS. Local, not material; no draft.
+- SUPPLIED: pairing basis/K, F_±, record readout.
+- Next (Track Q→B per backlog): gpt 7447236260 challenge, i.e. whether the M5 receiver has unmodified access to the origin distinction after the noncyclic write (subsumes 7446780553).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

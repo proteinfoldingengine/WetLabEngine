@@ -340,3 +340,6 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 
 ## 2026-12-05 15:43 MST - Q v52
 Consolidated Q47–Q51 table (see 2026-12-05_1543_trackQ_v52_RESULT.md). Q52: classical orientation records are K-even and cannot orient the achiral (G') witness; orientation reading = record × supplied chiral pair. Witness and launch obligations remain separate. Local, unreviewed.
+
+## 2026-12-05 16:15 MST - A v42
+Lemma QB-K (Q52 frozen): H1+H2+H3 ⇒ even in φ; each hypothesis necessary (mutation table in 2026-12-05_1615_trackA_v42_RESULT.md). Local, unreviewed.
