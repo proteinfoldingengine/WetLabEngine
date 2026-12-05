@@ -18,6 +18,15 @@ def events(F):
   j,=tuple(j for j,(x,y) in enumerate(zip(a,b)) if x!=y)
   m=a[j]^b[j];assert m.bit_count()==1
   yield i,m.bit_length()-1,j,bool(b[j]&m)
+def reverse_originals(F, stop, vertex, role):
+ demand=1<<vertex
+ for a,b in reversed(list(zip(F[:stop],F[1:stop+1]))):
+  before,after=a[role],b[role]
+  demand&=~(after&~before)
+  lost=before&~after
+  for u,par in parents.items():
+   if lost>>u&1 and demand>>par&1:demand|=1<<u
+ return demand&F[0][role]
 def run(delay):
  trace=[];positions=[]
  def path(s,t,q,plan,P,tr):
@@ -49,15 +58,19 @@ def run(delay):
   if not a:g[j][parents[u]]|=g[j][u];g[j][u]=0
   if i==src:assert g[1][0]&cargo==cargo and not g[1][1]
  assert g[1][0]&cargo==cargo and cargo==16
+ assert reverse_originals(F,src-1,4,1)==16
+ assert reverse_originals(F,src,0,1)&16
+ assert reverse_originals(F,received,1,1)==0
  return dict(delayed=delay,source=src,received=received,clearance=es[candidate-1],deletion=deletion,end=F[-1],
-             pre_clearance=F[candidate-1],receiver_after_source=[m&14 for m in F[src]],prior_tags=before,n=len(F)-1,peak=score)
+             source_prefix=F[:src+1],pre_clearance=F[candidate-1],receiver_after_source=[m&14 for m in F[src]],prior_tags=before,n=len(F)-1,peak=score)
 if __name__=='__main__':
  a,b=run(False),run(True)
- for field in ('end','receiver_after_source','prior_tags','source'):
+ for field in ('end','source_prefix','receiver_after_source','prior_tags','source'):
   assert a[field]==b[field]
  assert a['clearance'][1:]==(3,1,True) and b['clearance'][1:]==(3,4,True)
  assert a['peak']==b['peak']==1
  assert [x^y for x,y in zip(a['pre_clearance'],b['pre_clearance'])]==[0,2,0,0,0,0]
  assert [a['source'],a['received'],a['deletion'],a['n']]==[13,14,17,33]
  assert [b['source'],b['received'],b['deletion'],b['n']]==[13,17,16,35]
+ for row in (a,b): del row['source_prefix']
  print(json.dumps([a,b],indent=2))
