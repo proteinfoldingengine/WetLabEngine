@@ -1205,3 +1205,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none new.
 - Next (Track B): does the endogenous-launch gap interact with Cor-QB? Is any launch-producing step necessarily non-covariant, i.e. does launch also need (G')?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 09:12 MST - Track B v36: launch needs no (G'); a chiral (G') would smuggle a selector
+- Result: launch retractions are U(Z(A_0))-covariant, so the launch gap is a sibling-permutation tie and needs no (G'). The swap reverses the chirality of a phase reference, so a chiral (G') datum gives an equivariant selector (supplied; forbidden-list orientation). This sharpens Q23.3: the obligations are disjoint as minimal requirements, but not for every supply. 6/6 PASS. Local.
+- SUPPLIED: none new. A chiral reference would be supplied if (G') is adopted.
+- Next (Track Q): is chirality of a (G') reference avoidable? Does the minimal (G') (achiral, θ ∈ {0, π}) still give a witness?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

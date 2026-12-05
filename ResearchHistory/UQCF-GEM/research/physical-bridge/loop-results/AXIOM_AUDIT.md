@@ -229,3 +229,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-05 07:42 MST - Track B v35: weak closure
 - Weak closure (composites in Z(A_0)') is DERIVED for the P1 retraction class (range in A_0). For all steps it equals the no-insertion completeness clause (WWW/BRS analogue). The leak criterion is the Heisenberg map, not Kraus location. B1 is load-bearing only for the owner superselection. 6/6 PASS. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 09:12 MST - Track B v36: launch vs (G')
+- Launch needs no (G') (retractions are covariant; the gap is a permutation tie). A chiral (G') phase reference would supply a sibling selector as a side effect, which is SUPPLIED and on the forbidden list. Any (G') adoption must declare its chirality. 6/6 PASS. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
