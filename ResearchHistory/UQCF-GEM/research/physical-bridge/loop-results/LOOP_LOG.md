@@ -1018,3 +1018,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test summands, unitaries, spectra.
 - Next (Track Q): consolidate Q34–Q36/L22–L24/B25–B26 into a QUANTUM_BRIDGE theorem statement: the inherited bridge is classical-shadow, and every receiver quantum witness needs exactly one of {interstitial unitary, non-central identification, Target E, supplied factorization}. Check whether this statement is already present before writing it.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 17:45 MST - Track Q v36: Theorem CS
+- Result: the consolidated classical-shadow theorem. Under (G), (I), H1-H4, receiver statistics are functionals of omega_0|C (C abelian); each single relaxation gives a coherence or CHSH witness. 7/7 PASS. Local.
+- SUPPLIED: test chain, unitary, Kraus, Bell state (tests only).
+- Next (Track A): freeze Theorem CS; add it to THEOREM_NOGO as L25 with its hypothesis list.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
