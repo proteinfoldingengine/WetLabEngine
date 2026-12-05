@@ -1163,3 +1163,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: physical observability of B(L²) (purification analogue).
 - Next (Track A): freeze Q45 with a mutation table (tracial ω_0, commutative A_0, non-cone phase).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 05:45 MST - Track A v36: C-Q45 frozen; Jones lead closed
+- Result: Q45 frozen (byte-identical) with a 5/5 mutation table. The cross-owner coherence of Ω also appears for commutative A_0 (X2), so it is the purification of a classical mixture, and its quantum content is entirely the SUPPLIED observability postulate. GPT 7438021493 accepted and verified generically: e_t ∈ A_t' and e_tΩ = Ω, so there is no straddle and no source contrast (2/2 PASS). Q45.4 CLOSED. Local.
+- SUPPLIED: observability of B(L²) (unchanged).
+- Next (Track B): audit the purification-type postulate against (R)'s superselection reading. Is "owners are superselection labels" itself derived (B1 + covariance) or a stipulation? If derived, the postulate contradicts inherited data rather than merely adding to it.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
