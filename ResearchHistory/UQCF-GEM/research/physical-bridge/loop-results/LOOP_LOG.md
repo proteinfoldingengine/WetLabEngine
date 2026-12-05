@@ -1096,3 +1096,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: the PR228 model, Q, the toy.
 - Next (Track B): the AXIOM_AUDIT entry for (AL), the receiver-cut alignment. Is it standard QT, a postulate, or a stipulation?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 00:17 MST - Track B v30: (AL) audit
+- Result: (AL), Q ∈ C', is DERIVED under H1 (central receiver). Beyond H1 it is a POSTULATE whose standard analogue is the WWW superselection rule. A violation implies Q is non-central (an H2 instance), so it is SUPPLIED and adds no new primitive. 19/19 PASS. Local.
+- SUPPLIED: Q.
+- Next (Track Q): is the CS (D2') same-pair witness reachable for a source-supported preparation under H2-straddle alone? Check the (I-Q)(X-ΠX)(I-Q) term for a pure straddling E.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

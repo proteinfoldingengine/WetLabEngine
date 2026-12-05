@@ -202,3 +202,5 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ## B26 (2026-12-04 17:16 MST): inherited tensor factorizations inside a summand are exactly the Bratteli multiplicity ones (A_{t+k}'∩A_t). State-typed algebras (centralizer, spectral) give direct sums, not tensor products; any other factorization is SUPPLIED. So route Q36.2(b) reduces to C-Q4/L18. See 2026-12-04_1716_trackB_v26_RESULT.md.
 
 ## B29 (2026-12-04 22:14 MST): GPT's root aggregate custody scalar (7432294428) is a swap-invariant VALUE. It decides whether a release happened, not which sibling, and needs a SUPPLIED value-to-action rule (B18.3'). It is classical. B24's reopen condition is not met, and (4)/(4s) stay POSTULATE. See 2026-12-04_2214_trackB_v29_RESULT.md. Local, unreviewed.
+
+## B30 (2026-12-05 00:17 MST): (AL), Q ∈ C', is DERIVED under H1. Beyond H1 it is a POSTULATE (analogue: the WWW superselection rule), strictly weaker than centrality. A violation implies H2 (non-central Q), which is SUPPLIED. No new primitive. See 2026-12-05_0017_trackB_v30_RESULT.md. Local, unreviewed.
