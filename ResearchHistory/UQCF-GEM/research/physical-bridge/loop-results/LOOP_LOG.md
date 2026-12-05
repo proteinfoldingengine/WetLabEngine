@@ -1241,3 +1241,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: admissibility of F_Ω (B37 clause; nothing new).
 - Next (Track B): does P1's owner-merge pattern (which pairs merge, and in what order) come from inherited data, or is it a global schedule? This is the launch gap seen through the erasure order.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 12:15 MST - Track B v38: owner-merge schedule = Huffman order of ω_0 up to one direction bit
+- Result: every pair merge is ω_0-admissible. Any symmetric, strictly increasing merge-loss rule (entropy, weight, F_Ω visibility, ...) picks the two lightest owners first, so the full schedule is the Huffman order of ω_0's central weights. Only the direction ("least loss first") is supplied; ties keep the B17 tie. A first hypothesis (that the rules disagree) failed and is preserved. 7/7 PASS. Local.
+- SUPPLIED: the monotonicity direction bit; weight genericity is assumed.
+- Next (Track Q): is the direction bit equivalent to monotone decrease of F_Ω visibility, i.e. a quantum-side reading of the bit?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

@@ -237,3 +237,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-05 10:40 MST - Track B v37: (G') content native, admissibility supplied
 - The cross-owner matrix unit v_Ω and its sign are DERIVED from ω_0 via the standard form (cone, J, modular invariance). The sole supplied clause of the achiral (G') is the admissibility of F_Ω (purification/reference-frame analogue, with Ω as its own reference). 8/8 PASS. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 12:15 MST - B v38: global-schedule content of P1 = one direction bit
+- For generic ω_0, the owner-merge schedule is fixed (Huffman order of the central weights) by any strictly increasing merge-loss rule, so the schedule axiom reduces to a single supplied bit, "least recoverability loss first" (a second-law-type postulate), plus weight genericity. It sharpens B17.3. Local, unreviewed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
