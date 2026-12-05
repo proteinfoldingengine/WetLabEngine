@@ -1072,3 +1072,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test cut, Kraus, sources (tests only).
 - Next (Track B): endogenous-launch gap. Does P1 contain an inherited global schedule? Resume from the last AXIOM_AUDIT open item (read the audit tail only).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 22:14 MST - Track B v29: aggregate custody scalar = value, not operation
+- Result: GPT 7432294428's root aggregate s separates whether a release happened, not which sibling. It is swap-invariant, and turning it into a choice needs a SUPPLIED rule (argmin/argmax underdetermination, B18.3'). It is classical (l^infty). Launch gap unchanged. 13/13 PASS. Local.
+- SUPPLIED: the PR228 model, the toy, and any value-to-action rule.
+- Next (Track Q): is s usable as the provenance-bearing record component in QUANTUM_BRIDGE (classical-shadow tag)? Read only the QB tail.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
