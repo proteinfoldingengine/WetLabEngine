@@ -1114,3 +1114,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: Q, Φ, E.
 - Next (Track B): which inherited clause, if any, would type a source-block reader? Audit it against the forbidden list (target address, observer-selected measurement).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 01:39 MST - Track B v31: source-block reader audit
+- Result: the reader is SUPPLIED. Full covariance forces central effects. The sole inherited carrier is A_n' ∩ A_0 (chain-dependent), and selecting an element is an observer-selected measurement. 4/4 PASS. Local.
+- SUPPLIED: the reader and its selection.
+- Next (Track Q): does any inherited chain in the archive have intermediate stage centers finer than Z(A_n) ∨ Z(A_0) on a source block, so that the B31.2 candidate is nonempty? Use a gh read of the chain definition only.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
