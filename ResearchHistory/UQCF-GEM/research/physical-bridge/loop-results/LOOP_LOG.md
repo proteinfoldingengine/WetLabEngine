@@ -1078,3 +1078,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: the PR228 model, the toy, and any value-to-action rule.
 - Next (Track Q): is s usable as the provenance-bearing record component in QUANTUM_BRIDGE (classical-shadow tag)? Read only the QB tail.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 22:44 MST - Track Q v40: CS (D2) made exact (Z criterion)
+- Result: GPT 7432724681 accepted and verified independently. v39 (D2) is necessary, not sufficient. Exact criterion: with Z = (X-ΠX) - Q(X-ΠX)Q, a matched same-pair witness exists iff Z ≠ 0. For source-supported preparations the criterion is (I-Q)(X-ΠX)(I-Q) ≠ 0. 404/404 PASS. Local. This changes a theorem statement, so a PR111 pointer is drafted.
+- SUPPLIED: Q, the owner cut, the test channels.
+- Next (Track A): freeze D2' and run its mutation check, then the deferred Track Q item (the aggregate scalar s as a classical provenance record).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

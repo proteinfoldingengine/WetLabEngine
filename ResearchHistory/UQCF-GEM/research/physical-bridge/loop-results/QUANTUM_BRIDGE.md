@@ -279,3 +279,6 @@ Setting. Finite-dim literally nested chain A_{n+1} ⊂ A_n ⊂ ... ⊂ A_0 with 
 Typing limit. Nothing here types the P1 grade pushforward as a CP map, or z_u|z_c as the provenance-bound objects (GPT 7431292991). On the unstructured l^infty(X) representation, P1 is classical (v28 R1).
 Verification. cs.py, e.py, t.py and c.py rerun byte-identical (4/4; v.py).
 See 2026-12-04_2111_trackQ_v39_RESULT.md.
+
+## Q v40 (2026-12-04 22:44 MST): erratum to the CS box (D2), per GPT 7432724681 (accepted)
+(D2') Let Z = (X-ΠX) - Q(X-ΠX)Q. An equal-pinched, equal-receiver witness pair exists iff Z ≠ 0. For source-supported preparations (on I-Q) the criterion is (I-Q)(X-ΠX)(I-Q) ≠ 0. The v39 (D2) conditions are necessary only (false-positive control C1). Every witness claim must name its preparation class. 404/404 PASS. See 2026-12-04_2244_trackQ_v40_RESULT.md. Local, unreviewed.
