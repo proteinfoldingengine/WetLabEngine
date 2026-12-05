@@ -286,3 +286,5 @@ See 2026-12-04_2111_trackQ_v39_RESULT.md.
 ## A v32 (2026-12-04 23:19 MST): CS (D2') frozen with hypothesis (AL): [Q, sectors] = 0. Without (AL), the exact same-pair witness is Z* = Proj_S(X) with S = ker Π ∩ ker C_Q. Blindness iff X ∈ ran Π + ran C_Q. The sharp contrast is 2·dist_op(X, ran Π + ran C_Q) (GPT 7433045409, accepted). Under (AL), Z* = Z. 11/11 PASS. See 2026-12-04_2319_trackA_v32_RESULT.md. Local, unreviewed.
 
 ## Q v41 (2026-12-04 23:45 MST): GPT's aggregate custody scalar s (7432294428) is a classical-shadow record. X_s lies in C, which is inside ran Π, so Z* = 0 for every supplied Q. It covers event→record only; no consumer. Implied by row 49, Q1 and A v32. See 2026-12-04_2345_trackQ_v41_RESULT.md. Local.
+
+## Q v42 (2026-12-05 00:45 MST): in the source-supported class with a non-leaking Φ and (AL), a pure H2-straddle gives W = (I-Q)(X-ΠX)(I-Q) = 0. A witness needs H3* or a SUPPLIED source-block reader. So the CS (D2) converse is class-indexed: matched {H2-straddle, H3*}; source-supported {H3*, source reader}. PASS 17 / 17. See 2026-12-05_0045_trackQ_v42_RESULT.md. Local.

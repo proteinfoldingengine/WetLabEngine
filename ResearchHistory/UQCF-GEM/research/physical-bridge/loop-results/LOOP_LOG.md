@@ -1102,3 +1102,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: Q.
 - Next (Track Q): is the CS (D2') same-pair witness reachable for a source-supported preparation under H2-straddle alone? Check the (I-Q)(X-ΠX)(I-Q) term for a pure straddling E.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 00:45 MST - Track Q v42: the source-supported witness needs H3* or a source reader
+- Result: with a non-leaking Φ and (AL), a pure H2-straddle gives (I-Q)(X-ΠX)(I-Q) = 0. The source-supported class needs H3* or a SUPPLIED source-block reader. H2-straddle works only in the broader matched class. PASS 17 / 17. Local, near-implied.
+- SUPPLIED: Q, Φ, E.
+- Next (Track A): freeze the class-indexed CS converse in THEOREM_NOGO and QUANTUM_BRIDGE (matched: {H2-straddle, H3*}; source-supported: {H3*, source reader}), and run the mutation check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
