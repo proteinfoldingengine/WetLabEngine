@@ -225,3 +225,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 - SUPPLIED: a phase reference frame for Z(A_0) (if adopted).
 - Next (Track Q): restate the quantum-bridge conclusion: inherited bridge classical-shadow; minimal quantum postulate = (G') a phase reference for owner sectors. Compare it with H3* (Target E) as to whether H3* also needs (G').
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 07:42 MST - Track B v35: weak closure
+- Weak closure (composites in Z(A_0)') is DERIVED for the P1 retraction class (range in A_0). For all steps it equals the no-insertion completeness clause (WWW/BRS analogue). The leak criterion is the Heisenberg map, not Kraus location. B1 is load-bearing only for the owner superselection. 6/6 PASS. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

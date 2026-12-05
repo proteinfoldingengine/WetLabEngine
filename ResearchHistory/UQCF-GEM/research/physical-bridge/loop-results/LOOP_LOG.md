@@ -1187,3 +1187,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: weak closure (as a reading of (G)).
 - Next (Track B): is weak closure inherited from P1/(R), or a stipulation?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 07:42 MST - Track B v35: weak closure derived for the P1 step class
+- Result: P1 retractions map into A_{n+1} ⊆ A_0, so composites stay in A_0 ⊆ Z(A_0)'. Weak closure is DERIVED for the inherited dynamics. Extending it to all steps is the no-insertion rule (WWW/BRS superselection analogue). The criterion is the Heisenberg map, not Kraus location (block-swap example). B1 is needed for the owner superselection, not for closure. C-Q46' loses one supplied premise. 6/6 PASS. Local.
+- SUPPLIED: none new. (G') stays supplied if adopted.
+- Next (Track Q): restate the QUANTUM_BRIDGE conclusion with the reduced premise list (G, B1, P1 + no insertion ⇒ superselected; (G') sole quantum postulate).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
