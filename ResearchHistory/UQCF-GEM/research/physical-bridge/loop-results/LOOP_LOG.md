@@ -1199,3 +1199,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: (G') if adopted.
 - Next (Track A): add C-QB to THEOREM_NOGO as a corollary candidate (status OPEN, local) with a mutation table.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 08:40 MST - Track A v38: Cor-QB registered (OPEN) and frozen
+- Result: minimal premises are (G), weak closure and B1. P1 is not load-bearing as such (a covariant non-retraction step is still invisible), and faithfulness of ω_0 is not needed. Elementary proof: Σ_z zXz = X. 6/6 PASS, byte-identical rerun. Local.
+- SUPPLIED: none new.
+- Next (Track B): does the endogenous-launch gap interact with Cor-QB? Is any launch-producing step necessarily non-covariant, i.e. does launch also need (G')?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
