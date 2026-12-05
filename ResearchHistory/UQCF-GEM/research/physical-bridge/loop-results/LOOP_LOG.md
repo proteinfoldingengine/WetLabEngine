@@ -1042,3 +1042,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test chain, split, states (tests only).
 - Next (Track Q): is there any inherited composed channel Phi whose pullback of a central receiver effect leaves C' without a leaking step (i.e. a third location)? Check against L24 first.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 19:47 MST - Track Q v38: no third location
+- Result: NEGATIVE, near-implied (L22/L24). Non-leaking pullback stays on z_c; source contrast needs H2-straddle or H3-leak. 6/6 PASS. Local.
+- SUPPLIED: test cut, Kraus, E (tests only).
+- Next (Track A): freeze Q38 together with the v27 errata in THEOREM_NOGO (CS converse now {H2, H3}).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
