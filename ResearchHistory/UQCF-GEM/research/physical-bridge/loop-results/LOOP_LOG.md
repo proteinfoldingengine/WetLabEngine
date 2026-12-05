@@ -1054,3 +1054,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test cut, Kraus, states (tests only).
 - Next (Track B): does P1 itself (an inherited step) have any off-cut Kraus part, i.e. is P1 literally non-leaking across z_u|z_c? Check the P1 definition via gh api (summary only).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 20:47 MST - Track B v28: P1-Kraus audit ill-typed; H3 -> H3*
+- Result: GPT 7431292991 accepted, so no P1-Kraus audit. Classical leaks give contrast, not a witness; the CS converse is {H2, H3* coherent leak}. 7/7 PASS. Local.
+- SUPPLIED: 4-coordinate toy map and cut (tests only).
+- Next (Track Q): consolidate the corrected CS statement ({H2, H3*}) into one clean QUANTUM_BRIDGE theorem box with every erratum applied; then the Q track is at a natural pause point pending a new typing source.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
