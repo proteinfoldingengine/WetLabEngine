@@ -1,0 +1,7 @@
+# Minimal target change that moves a uniquely admitted rank window
+
+Secondary registration after finding that a re-arranged 22-row target has one rank-three circular window and supports the early source loss. That early example and its one-incidence control use the same unique shift. Ask separately whether a target change can switch which shift is uniquely admitted by the rank condition itself.
+
+Consecutive N-windows differ by replacing one row, so their transversal ranks differ by at most one. A circular rank profile with exactly one value q−1 must have all other values strictly on one side. A single target incidence changes every affected window rank monotonically by at most one. These facts predict that one incidence cannot switch a unique rank window to a different unique rank window for r≥3. Prove it or give a counterexample. Bound is on the rank screen, not full-verifier uniqueness after other tests.
+
+Try to attain two edits by strengthening one fringe target and weakening another, preferably exchanging one role between two exterior rows. Compare the original 89-site starting table and same receiver target. Seek two distinct unique shifts, both full-record and nested verification, earlier versus delayed executed source loss, and different later output addresses with the same local command. Also check whether a reordered fixed target can create a unique window by representation alone. Publish any limited attainment or failure as such.

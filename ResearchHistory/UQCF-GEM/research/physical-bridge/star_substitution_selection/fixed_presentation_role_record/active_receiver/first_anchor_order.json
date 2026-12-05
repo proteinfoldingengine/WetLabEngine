@@ -1,0 +1,111 @@
+{
+  "distribution": [
+    {
+      "count": 144,
+      "edits_before_anchor": 5,
+      "first_child": "A",
+      "positive_cuts": 1
+    },
+    {
+      "count": 144,
+      "edits_before_anchor": 5,
+      "first_child": "A",
+      "positive_cuts": 3
+    },
+    {
+      "count": 288,
+      "edits_before_anchor": 0,
+      "first_child": "T",
+      "positive_cuts": 0
+    }
+  ],
+  "example_outcomes": [
+    {
+      "anchor_after_edits": 5,
+      "order": [
+        "A",
+        "T"
+      ],
+      "positive": [
+        [
+          "A",
+          1
+        ]
+      ],
+      "roles": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "anchor_after_edits": 5,
+      "order": [
+        "A",
+        "T"
+      ],
+      "positive": [
+        [
+          "a1",
+          0
+        ],
+        [
+          "a2",
+          0
+        ],
+        [
+          "A",
+          0
+        ]
+      ],
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "anchor_after_edits": 5,
+      "order": [
+        "A",
+        "T"
+      ],
+      "positive": [
+        [
+          "a2",
+          0
+        ],
+        [
+          "a1",
+          0
+        ],
+        [
+          "A",
+          0
+        ]
+      ],
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "anchor_after_edits": 0,
+      "order": [
+        "T",
+        "A"
+      ],
+      "positive": [],
+      "roles": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

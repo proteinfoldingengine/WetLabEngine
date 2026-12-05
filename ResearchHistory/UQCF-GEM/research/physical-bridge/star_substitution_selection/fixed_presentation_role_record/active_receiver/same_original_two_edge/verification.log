@@ -1,0 +1,9 @@
+REJECT copied extra original at an onward cut : false packet provenance
+REJECT reset the incoming provenance to relay owner : false packet provenance
+REJECT substitute same-size packet from wrong origin : false packet provenance
+REJECT replace one receiver prior by branch-local copy : false receiver prior
+REJECT erase the compensating receipt : false final custody
+REJECT use the other valid native transcript : initial provenance substitution
+REJECT duplicate a frame within the claimed active relay : duplicate or omitted primitive frame
+REJECT rebind second cut to a later edit : false event binding
+PASS: complete paired paths, rank and canonical tables, exact reverse birth custody, and eight rejecting controls
