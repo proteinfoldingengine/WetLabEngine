@@ -1,0 +1,5 @@
+# Cover-preserving and neutral controls
+
+The first 12-site M4 extension ran and passed its historical per-record verifier. In each arm the single generated write reduced three admissible trees to one. The historical minimum cover also fell from four to three. M4 labeled both safe and exact false. The two reference downstream X edit sequences agreed. These results are preserved.
+
+Prospective control: add a common unchanged site W={8,9} to each preparation. It supplies no donor or slot and cannot distinguish A from B by its holdings. It requires any cover to contain at least one command label, which is expected to preserve the cover during the same one-incidence write. Check the historical safe and exact flags, both topology enumerators, clone-without-a-tree, and downstream reference. Add a neutral source Z={9} and compare its endpoint with the two single-incidence source additions Z={9,2} and Z={9,5}. Check whether skipping or running the clone from the neutral source leaves X ambiguous. Mark these controls separately from the original construction.
