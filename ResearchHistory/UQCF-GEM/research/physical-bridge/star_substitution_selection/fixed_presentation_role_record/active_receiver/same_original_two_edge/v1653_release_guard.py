@@ -15,6 +15,7 @@ sys.path.insert(0,str(v53))
 import producer as p,verifier as v,json
 orig=json.loads('[[[3631,5633,25089,327783,111,183,259,500225],[2,2,2,2,2,2,2,1]],[[3631,5633,25089,458791,111,183,259,500225],[2,2,2,2,2,2,2,1]]]')
 tree=((((),()),((),()),()),(((),()),((),())),((),()),())
+assert orig==[[r['frames'][0],r['ranks']] for r in json.loads((here/'result.json').read_bytes())]
 P=(0,5,6,1,2,3,4,7)
 names="Q R A AX AY B BX BY C T U UX UY V VX VY S SX SY D".split()
 children,parents,_=v.topology(tree)
@@ -48,6 +49,7 @@ def emit(pre):
  q=v.profile_check(tree,8,raw)
  baseline=p.normalize(raw,tree,8,q)
  blame=[]
+ mismatches=[]
  def hook(f,e,arg):
   if f.f_code is p.lift_root_path.__code__ and e=='line' and f.f_lineno==line:
    z=f.f_locals
@@ -56,6 +58,8 @@ def emit(pre):
     assert not (z['current'][z['x']]&2)
     z['current'][z['x']]|=2
     blame.append(z['path'][-1][:])
+  if f.f_code is p.lift_root_path.__code__ and e=='exception' and str(arg[1])=='root step not primitive':
+   mismatches.extend((names[children[0][i]], P[j], add) for i,j,add in f.f_locals['edits'])
   return hook
  sys.settrace(hook)
  try:
@@ -70,6 +74,7 @@ def emit(pre):
  assert baseline[idx-1]==blame[0]
  assert fault[:-1]==baseline[:idx] and fault[-1]==fault[-2] and len(fault)==idx+1
  assert err=='root step not primitive',err
+ assert mismatches==[('R',1,False),('R',2,False)],mismatches
  a,b=baseline[idx:idx+2]
  (j,)=tuple(k for k,(u,v) in enumerate(zip(a,b)) if u!=v)
  changed=(a[j]^b[j]).bit_length()-1
@@ -82,16 +87,19 @@ def emit(pre):
   for u,par in parents.items():
    if loss>>u&1 and demand>>par&1:demand|=1<<u
  packet=[n for i,n in enumerate(names) if (raw[3]&demand)>>i&1]
- return dict(steps=len(baseline)-1,cut=idx,next=[names[changed],P[j],addition],failed=err,packet=packet)
+ return dict(steps=len(baseline)-1,cut=idx,next=[names[changed],P[j],addition],failed=err,mismatches=mismatches,packet=packet)
 if __name__=='__main__':
  forward=[run(x,0) for x in orig]
  outcomes=[emit(x) for x in orig]
  for stock,outcome in zip(forward,outcomes):
-  assert stock['verdict']==1
+  assert stock['verdict']==1 and stock['q']==[2,2,2,2,2,2,2,1]
   assert len(stock['ats'])==2 and set(stock['ats'][-1][2])==set(outcome['packet'])
  assert forward[0]['ats'][0][-1]==forward[1]['ats'][0][-1]
  assert forward[0]['ats'][1][-1]==forward[1]['ats'][1][-1]
  assert [len(s['ats'][0][2]) for s in forward]==[2,1]
  assert [len(x['packet']) for x in outcomes]==[4,3]
+ assert [(o['steps'],o['cut'],o['next']) for o in outcomes]==[(82,48,['B',6,True]),(80,46,['B',6,True])]
+ assert [[b for _,_,b,_ in s['ats']] for s in forward]==[
+  [['B','BX'],['R','B','BX','A']], [['B'],['R','B','A']]]
  print(json.dumps(outcomes,indent=2))
 
