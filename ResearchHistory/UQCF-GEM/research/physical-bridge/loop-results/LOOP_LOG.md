@@ -1235,3 +1235,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: admissibility of F_Ω, with updates on the purification (B37 clause; nothing new).
 - Next (Track A): the B37/Q49 freeze table (multiplicity, non-faithful, larger blocks, non-B1, partial merge).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 11:42 MST - Track A v40: B37/Q49 frozen
+- Result: the F_Ω witness survives mutations F1 to F7 (larger blocks, sign, partial merge, retained-vs-merged pair, non-central probe, non-faithful, modular flow). After an ω_0-preserving step, visibility = coherence factor |E(u_φ)| per surviving owner pair: 1 if retained, in (0,1) under a partial merge, 0 under a full merge. 7/7 PASS. Local.
+- SUPPLIED: admissibility of F_Ω (B37 clause; nothing new).
+- Next (Track B): does P1's owner-merge pattern (which pairs merge, and in what order) come from inherited data, or is it a global schedule? This is the launch gap seen through the erasure order.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

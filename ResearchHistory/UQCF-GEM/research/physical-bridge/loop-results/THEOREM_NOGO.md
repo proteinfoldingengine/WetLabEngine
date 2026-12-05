@@ -217,3 +217,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ### 2026-12-05 10:17 MST - C-Q48' frozen (local)
 - The achiral (G') witness needs exactly one cross-owner matrix unit v (a gauge orbit under U(A_0), not A_0 data). The sign is not a selector, and visibility = λ. Mutation table 7/7 PASS (Track A v39). No lemma status change.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 11:42 MST - v40: B37/Q49 freeze (F_Ω witness), 7/7
+- Frozen locally. Visibility = |E(u_φ)| coherence factor per surviving owner pair; graded erasure under partial merge. A non-central probe is state-visible (control). Non-B1 mutation not run. Local, unreviewed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
