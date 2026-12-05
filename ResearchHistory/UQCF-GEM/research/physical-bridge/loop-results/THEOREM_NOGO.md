@@ -221,3 +221,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ### 2026-12-05 11:42 MST - v40: B37/Q49 freeze (F_Ω witness), 7/7
 - Frozen locally. Visibility = |E(u_φ)| coherence factor per surviving owner pair; graded erasure under partial merge. A non-central probe is state-visible (control). Non-B1 mutation not run. Local, unreviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 13:15 MST - Lemma S (owner-merge schedule), OPEN/local, 7/7
+- (i) Total losses telescope. (ii) A greedy, strictly increasing score gives the unique Huffman schedule iff there are no block-weight ties. (iii) Supplied: greedy locality, strictness, direction, pair merges (each load-bearing). This is the schedule-level form of the launch gap in N. Credit: gpt PR111 7444060057. Local, unreviewed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

@@ -1253,3 +1253,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: step-local greedy least-coherence-loss postulate; no ties among block sums.
 - Next (Track A): add the B38/Q50 corrected statement to THEOREM_NOGO as a schedule lemma with its mutation table.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 13:15 MST - Track A v41: Lemma S frozen
+- Result: total coherence/entropy loss is schedule-independent. A greedy, strictly increasing symmetric score gives the unique Huffman schedule iff the schedule meets no block-weight ties. Greedy locality, strictness, direction and pair-only merges are each load-bearing (MS1-MS4). 7/7 PASS. Local.
+- SUPPLIED: greedy step-locality, strict monotonicity, its direction, pair-only merges.
+- Next (Track Q): does F_Ω (or any admissible receiver effect) make the greedy rule observable, i.e. can a receiver distinguish the Huffman schedule from a reversed one from step statistics alone?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
