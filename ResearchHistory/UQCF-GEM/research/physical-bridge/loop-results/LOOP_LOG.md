@@ -1048,3 +1048,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test cut, Kraus, E (tests only).
 - Next (Track A): freeze Q38 together with the v27 errata in THEOREM_NOGO (CS converse now {H2, H3}).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 20:10 MST - Track A v30: Q38 + v27 frozen; L26
+- Result: 5/5 PASS. L26: source contrast <= ||Delta||_1 ||off-cut pullback||. Local.
+- SUPPLIED: test cut, Kraus, states (tests only).
+- Next (Track B): does P1 itself (an inherited step) have any off-cut Kraus part, i.e. is P1 literally non-leaking across z_u|z_c? Check the P1 definition via gh api (summary only).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
