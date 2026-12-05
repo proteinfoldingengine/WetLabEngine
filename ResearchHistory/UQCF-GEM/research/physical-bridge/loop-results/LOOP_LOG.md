@@ -1181,3 +1181,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: (G') phase reference (if adopted); composition closure as the reading of (G).
 - Next (Track A): freeze Q46 (closure reading, covariance lemma) with a mutation table.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 07:10 MST - Track A v37: C-Q46 frozen; weak closure suffices
+- Result: the mutation table shows that B1, a sector-separating phase group (the discrete flip suffices) and closure are load-bearing. Full closure into A_0 is too strong: it excludes covariant classical transfer steps (X4). The correct reading is weak closure into Z(A_0)', the B34 superselection extended to composites. 6/6 PASS, byte-identical rerun. Two failed versions are preserved. Local.
+- SUPPLIED: weak closure (as a reading of (G)).
+- Next (Track B): is weak closure inherited from P1/(R), or a stipulation?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
