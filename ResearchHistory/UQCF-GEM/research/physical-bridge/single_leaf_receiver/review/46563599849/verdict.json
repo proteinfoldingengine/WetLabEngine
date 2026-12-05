@@ -1,0 +1,26 @@
+{
+  "constructive_analysis": [
+    "The prefix lemma is mathematically verified: the palette allocation function assigns the prefix of length w to the first child across all rank conditions (rank 1, maximal rank, and middle rank cyclic assignment starting at offset 0).",
+    "Compact role coverage is confirmed: every compact role reaches at least one leaf, and presenting a leaf first at every fork guarantees it receives the first role of the source block.",
+    "The distinction between canonical endpoint mathematics and successful execution is rigorously maintained: the combinatorial conclusions about endpoints hold independently of dynamical assumptions, provided the execution reaches the canonical endpoint.",
+    "The width-one boundary is correctly identified: a compact subtree of width one has rank one at each internal node, meaning a surviving source role reaches every leaf, providing a collective destination rather than an exclusive single receiver.",
+    "The last-slot relocation argument is sound: moving a label to the last position of its outer block, while keeping other relative orders fixed, ensures it is missed by the leaf presented first, without altering the outer width, start row, or trim.",
+    "Admissibility assumptions are explicitly stated and respected: failed or inadmissible comparisons are excluded and not treated as counterexamples.",
+    "The 288 cancellation histories are independently verified: all 288 positive presentations admit alternate histories with the exact same start, endpoint, peak triple (1,1,1), and identical complete observations outside the source.",
+    "The physical prefix through edit 34 is confirmed: in the 13-site stock comparison, every physical membership edit agrees exactly through edit 34, sharing the same local vacancy, anchor, and source cut.",
+    "The common guard state and two actual donor footprints are verified: starting from the common physical table at frame 33, the original replacement helper reproduces the exact stock segments using differing donor footprints [2, 3, 4, 9] and [2, 4, 10].",
+    "The full domain of eight unordered rooted shapes of arity 2/3 with at most four leaves was exhaustively checked, covering 38 ranked shapes, 311 physical child presentations, and 2,857 role-leaf comparisons, confirming all stock compact outputs and leaf-first prefixes."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The strict bridge remains open: no endogenous donor choice or history-specific receiver access has been identified.",
+    "The results do not extend to transient reads or other callers.",
+    "Width-one sources provide a collective destination and supply no exclusive single receiver.",
+    "The proof does not assert that a single pair of disjoint leaf sets always exists for all presentations."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Identify or construct a native priority-free first-anchor handoff that provides receiver access to a contraction-specific distinction.",
+  "verdict": "ACCEPTED"
+}
