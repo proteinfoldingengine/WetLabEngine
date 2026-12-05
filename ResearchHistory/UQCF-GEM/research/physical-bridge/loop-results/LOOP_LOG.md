@@ -1036,3 +1036,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test chain, split, Kraus, states (tests only).
 - Next (Track B): audit whether any inherited clause types {rho}' or any non-central element as owner/receiver (i.e. could H2 be derived?).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 19:13 MST - Track B v27: Q37/CS errata
+- Result: GPT 7430010874 accepted. H4 alone is inert; the receiver-relevant relaxations are {H2, H3}, incomparable; the Q37.3 ranking is withdrawn (heuristic, not a milestone). 4/4 PASS. No broad {rho}' audit (no typing source).
+- SUPPLIED: test chain, split, states (tests only).
+- Next (Track Q): is there any inherited composed channel Phi whose pullback of a central receiver effect leaves C' without a leaking step (i.e. a third location)? Check against L24 first.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
