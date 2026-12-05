@@ -337,3 +337,6 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 ### 2026-12-05 13:41 MST - Q v51: schedule = classical shadow; F_Ω redundant for it
 - The schedule is invisible on ω_0 (ω_0∘E = ω_0). A commuting weight probe and F_Ω^± recover the same block partitions. Correction to the v40 wording: a merge kills the relative phase; visibility is 0 only when the merged pair exhausts the owners. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 15:43 MST - Q v52
+Consolidated Q47–Q51 table (see 2026-12-05_1543_trackQ_v52_RESULT.md). Q52: classical orientation records are K-even and cannot orient the achiral (G') witness; orientation reading = record × supplied chiral pair. Witness and launch obligations remain separate. Local, unreviewed.

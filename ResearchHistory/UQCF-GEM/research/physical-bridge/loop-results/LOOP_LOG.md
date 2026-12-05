@@ -1283,3 +1283,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: roll orientation, pairing order, invocation, selector sign convention.
 - Next (Track Q): consolidated Q47–Q51 table plus the v40 wording correction.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 15:43 MST - Track Q v52: consolidated Q47–Q51 table; a classical orientation record cannot orient the achiral witness
+- Result: Q47–Q51 tabulated, with the Q51.4 v40 scope correction. NEW Q52: under conjugation K, achiral (G') plus any classical record and post-processing gives statistics even in φ. A quantum orientation reading = classical record × supplied chiral pair. The M5 record (gpt 7446974755) does not merge the witness and launch obligations. 6/6 PASS. Not material (no lemma changed); no draft.
+- SUPPLIED: F_± and pairing (K), chiral pair, record-controlled readout.
+- Next (Track A): freeze Q52 into THEOREM_NOGO/QB lemma list with a mutation table; Track B after: gpt 7446780553's request for a source-side incidence/joining rule storing an oriented predecessor.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
