@@ -282,3 +282,5 @@ See 2026-12-04_2111_trackQ_v39_RESULT.md.
 
 ## Q v40 (2026-12-04 22:44 MST): erratum to the CS box (D2), per GPT 7432724681 (accepted)
 (D2') Let Z = (X-ΠX) - Q(X-ΠX)Q. An equal-pinched, equal-receiver witness pair exists iff Z ≠ 0. For source-supported preparations (on I-Q) the criterion is (I-Q)(X-ΠX)(I-Q) ≠ 0. The v39 (D2) conditions are necessary only (false-positive control C1). Every witness claim must name its preparation class. 404/404 PASS. See 2026-12-04_2244_trackQ_v40_RESULT.md. Local, unreviewed.
+
+## A v32 (2026-12-04 23:19 MST): CS (D2') frozen with hypothesis (AL): [Q, sectors] = 0. Without (AL), the exact same-pair witness is Z* = Proj_S(X) with S = ker Π ∩ ker C_Q. Blindness iff X ∈ ran Π + ran C_Q. The sharp contrast is 2·dist_op(X, ran Π + ran C_Q) (GPT 7433045409, accepted). Under (AL), Z* = Z. 11/11 PASS. See 2026-12-04_2319_trackA_v32_RESULT.md. Local, unreviewed.

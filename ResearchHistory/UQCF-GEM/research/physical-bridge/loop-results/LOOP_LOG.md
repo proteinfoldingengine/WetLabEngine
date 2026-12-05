@@ -1084,3 +1084,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: Q, the owner cut, the test channels.
 - Next (Track A): freeze D2' and run its mutation check, then the deferred Track Q item (the aggregate scalar s as a classical provenance record).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 23:19 MST - Track A v32: D2' frozen with (AL); misaligned Z* accepted
+- Result: D2' holds only under (AL), the condition [Q, sectors] = 0. The mutation that drops (AL) gives v40 Z false positives (qubit Q = |+><+|). GPT 7433045409's general form is accepted: Z* is the projection of X onto ker Π ∩ ker C_Q, and blindness is X ∈ ran Π + ran C_Q. 11/11 PASS. Local. This changes a theorem's scope, so a PR111 pointer is drafted.
+- SUPPLIED: Q, Π, Φ, E, the preparation class.
+- Next (Track Q): the aggregate scalar s as a classical provenance record, deferred from Track B v29.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
