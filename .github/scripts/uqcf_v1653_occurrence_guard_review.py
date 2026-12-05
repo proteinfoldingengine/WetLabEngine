@@ -3,7 +3,7 @@ import hashlib, json, os, subprocess, sys
 from pathlib import Path
 from uqcf_preparability_review import MODEL, call_model, parse_response
 
-SCIENCE="c080685f163885c81147bd5a40c00714a536abc7"
+SCIENCE="f1515d7cf6cbe839cb640eacf2d0c6d3ba4c6ec7"
 D=Path("ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/same_original_two_edge")
 OUT=Path("uqcf_v1653_guard_evidence")
 BASE=Path("ResearchHistory/UQCF-GEM/demos")
