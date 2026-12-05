@@ -1,0 +1,40 @@
+{
+  "exterior_assignments": 3375,
+  "admitted": 138,
+  "frames": 2434,
+  "distinct_tables": 554,
+  "interior_frames": 2158,
+  "distinct_interior_tables": 417,
+  "ambiguous_interior_table": [
+    79,
+    117,
+    97,
+    101
+  ],
+  "ambiguous_tables_including_start_and_stop": [
+    [
+      15,
+      53,
+      65,
+      1
+    ],
+    [
+      15,
+      53,
+      65,
+      65
+    ],
+    [
+      79,
+      117,
+      97,
+      101
+    ]
+  ],
+  "first_visit_next_actions": {
+    "gain_role_2": 51,
+    "lose_role_3": 87
+  },
+  "runs_with_original_preserving_return": 51,
+  "ambiguous_table_and_bit_pairs": 0
+}
