@@ -43,6 +43,7 @@ def run(pre,role):
 import inspect,sys
 source,offset=inspect.getsourcelines(p.lift_root_path)
 line=offset+next(i for i,l in enumerate(source) if l.strip()=='path.append(current[:])')
+fail_line=offset+next(i for i,l in enumerate(source) if "raise ValueError('root step not primitive')" in l)
 def emit(pre):
  raw=pre[0][:]
  raw[0]|=1<<19
@@ -58,7 +59,7 @@ def emit(pre):
     assert not (z['current'][z['x']]&2)
     z['current'][z['x']]|=2
     blame.append(z['path'][-1][:])
-  if f.f_code is p.lift_root_path.__code__ and e=='exception' and str(arg[1])=='root step not primitive':
+  if f.f_code is p.lift_root_path.__code__ and e=='exception' and f.f_lineno==fail_line and str(arg[1])=='root step not primitive':
    mismatches.extend((names[children[0][i]], P[j], add) for i,j,add in f.f_locals['edits'])
   return hook
  sys.settrace(hook)
