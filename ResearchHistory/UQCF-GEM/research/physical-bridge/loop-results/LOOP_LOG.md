@@ -1259,3 +1259,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: greedy step-locality, strict monotonicity, its direction, pair-only merges.
 - Next (Track Q): does F_Ω (or any admissible receiver effect) make the greedy rule observable, i.e. can a receiver distinguish the Huffman schedule from a reversed one from step statistics alone?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 13:41 MST - Track Q v51: the merge schedule is a classical-shadow datum
+- Result: ω_0∘E = ω_0, so the schedule is invisible on ω_0. A commuting weight probe recovers each step's block partition, and F_Ω^± recovers the same partition, so F_Ω is redundant for testing the schedule. Scope correction to v40 (local): a merge erases the relative phase; visibility is 0 only when the merged pair exhausts the owners. 6/6 PASS (v1 4/6 preserved). Local.
+- SUPPLIED: the probes (classical weight perturbation; central phase read through F_Ω^±).
+- Next (Track B): does any inherited clause tie the greedy rule to the recoverability (Petz) structure of the chain, e.g. least-loss-first equal to maximal Petz-recoverability per step? Check A1 closure first.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

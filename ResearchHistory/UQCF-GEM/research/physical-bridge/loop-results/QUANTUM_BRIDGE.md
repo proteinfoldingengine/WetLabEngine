@@ -333,3 +333,7 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 ### 2026-12-05 12:43 MST - Q v50: schedule postulate = greedy least-coherence-loss (corrects B38)
 - The B38 "direction bit" is, read quantumly, a step-local greedy dissipation of Ω's cross-owner coherence (Huffman order). Monotone decoherence and global totals (which telescope) select nothing. Corrected genericity: no ties among the block sums met. Credit: gpt PR111 7444060057. Local, unreviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 13:41 MST - Q v51: schedule = classical shadow; F_Ω redundant for it
+- The schedule is invisible on ω_0 (ω_0∘E = ω_0). A commuting weight probe and F_Ω^± recover the same block partitions. Correction to the v40 wording: a merge kills the relative phase; visibility is 0 only when the merged pair exhausts the owners. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
