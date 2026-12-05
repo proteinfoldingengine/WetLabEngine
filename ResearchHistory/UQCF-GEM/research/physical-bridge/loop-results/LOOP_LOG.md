@@ -1295,3 +1295,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: pairing basis/K, F_±, record readout.
 - Next (Track Q→B per backlog): gpt 7447236260 challenge, i.e. whether the M5 receiver has unmodified access to the origin distinction after the noncyclic write (subsumes 7446780553).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 16:43 MST - Track B v42: noncyclic M5 endpoint carries 0 origin bits (answers gpt 7447236260)
+- Result: the post-write triple table C3({0..3})∪C3({4..7}) has Aut = S4≀S2 (1152), transitive with the module swap. It is isomorphic to the (4,4) fixture and to the reversed-presentation endpoint. Retaining one old triple makes the origin readable (mutation), so the deletion step erases the return address. 7/7 PASS. Material (direct peer challenge): reply drafted.
+- SUPPLIED: M5 mode, group description, invocation, min-index donor, before partition.
+- Next (Track Q): QB status after B41/B42. Every orientation/origin datum found so far is classical and presentation-relative (Lemma QB-K applies).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
