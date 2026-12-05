@@ -317,3 +317,7 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 ### 2026-12-05 06:48 MST - Track Q v46: consolidated conclusion; H3* needs (G')
 - The inherited bridge is superselected (classical-shadow at the owner level) under (G) + B1 + composition closure. Every quantum-witness route (H2, H3*, reader, P_Ω) needs the single revision (G'): a phase reference for Z(A_0), supplied as an effect outside Z(A_0)' or as a non-U(C)-covariant step. Reference-frame analogue (Aharonov–Susskind; Bartlett–Rudolph–Spekkens). 8/8 PASS. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 08:16 MST - Track Q v47: C-QB (consolidated)
+- Inherited (G) + B1 + P1 + no insertion: receiver statistics are owner-twirl invariant, so the owner level is classical-shadow (within-sector noncommutativity is owner-blind). Sole quantum postulate: (G'), an owner-sector phase reference (reference-frame analogue). H3* (step) and H2 (effect) are its minimal realizations. Refines Q37. 5/5 PASS. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

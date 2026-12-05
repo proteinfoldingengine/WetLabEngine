@@ -1193,3 +1193,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none new. (G') stays supplied if adopted.
 - Next (Track Q): restate the QUANTUM_BRIDGE conclusion with the reduced premise list (G, B1, P1 + no insertion ⇒ superselected; (G') sole quantum postulate).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 08:16 MST - Track Q v47: consolidated bridge statement C-QB
+- Result: under (G), B1 and P1 (all inherited) plus no insertion, every receiver statistic is invariant under the owner twirl of ω_0. The owner and provenance level is classical-shadow; within-sector noncommutativity exists but is owner-blind. The sole quantum postulate is (G'), an owner-sector phase reference; H3* and H2 are its minimal realizations. This refines the Q37 milestone ("H2"). 5/5 PASS. Local. MATERIAL (refines a notified Track Q milestone): PR111 pointer drafted.
+- SUPPLIED: (G') if adopted.
+- Next (Track A): add C-QB to THEOREM_NOGO as a corollary candidate (status OPEN, local) with a mutation table.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
