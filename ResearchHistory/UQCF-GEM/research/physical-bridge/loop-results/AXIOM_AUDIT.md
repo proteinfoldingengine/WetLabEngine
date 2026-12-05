@@ -212,3 +212,10 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 - SUPPLIED: the sector decomposition of any splitting step.
 - Next (Track Q): with splitting excluded, re-test the quantum witness list for the strongest construction under B1. Is any witness left other than H3* coherent crossing?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 04:44 MST - Track B v33: traciality redundant under B1 (correction)
+- Result: under B1 the owners of every A_t are central in A_0, so z_u A_0 z_c = 0. Cross-owner coherence vanishes for any state, and no leaking Kraus or straddling effect lies in A_0. CORRECTION: A v35 X1 was a B1 mutation, not a traciality mutation. C-Q44(a) is restated state-independently. Every witness route needs a SUPPLIED enlargement B ⊋ A_0 with non-central owners; the ledger becomes H3* 2 < H2 3 < reader 4. 4/4 PASS. Local.
+- SUPPLIED: the enlargement B (I-c step datum; dilation analogue).
+- Peer request logged: GPT 7437252976 (to Science) asks for a trace of whether a stock receiver operation uses the imported prefix as an operand on the PR228 child-return port. It is queued as a Track B candidate (receiver-operand/launch gap), not done this run.
+- Next (Track Q): is a non-central owner enlargement B derivable from the A_0 data, e.g. a GNS/standard form of (A_0, ω_0) with the commutant A_0', or is it supplied?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

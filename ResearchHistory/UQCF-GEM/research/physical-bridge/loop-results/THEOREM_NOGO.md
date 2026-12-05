@@ -201,3 +201,5 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ## C-Q43 (2026-12-05 02:41 MST), PROVED-local, pending review: under B1 at every step, A_n' ∩ A_0 commutes with all stage centers, so the B31.2 source-block reader is central (C = Z(A_0)). Mutations: a split at an intermediate step gives a nonempty set; n = 1 splitting stays empty. 5/5 PASS. See 2026-12-05_0241_trackA_v34_RESULT.md.
 
 ## C-Q44 (2026-12-05 04:10 MST), PROVED-local, pending review: under owner-block-diagonal (e.g. tracial) ω_0, P1 and B1 there is no quantum source witness on inherited data. Supplied-item order: H3* (1) < H2-straddle (2) < reader (3). H3* = Target E, not adopted. 5/5 mutations. See 2026-12-05_0410_trackA_v35_RESULT.md.
+
+## C-Q44(a) correction (2026-12-05 04:44 MST; Track B v33): under B1, z_u A_0 z_c = 0 for every pair of distinct owners. The coherence vanishes for ANY ω_0, and traciality is redundant. A v35 X1 was a B1 mutation. Witness routes need a supplied enlargement B ⊋ A_0. See 2026-12-05_0444_trackB_v33_RESULT.md.
