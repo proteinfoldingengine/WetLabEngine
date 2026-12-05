@@ -1217,3 +1217,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: block pairing; sign; (G') itself.
 - Next (Track A): freeze Q48 with a mutation table (block pairing, multiplicity, sign).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 10:17 MST - Track A v39: Q48 frozen; the supplied item is one cross-owner matrix unit
+- Result: the pairing is load-bearing (X1) and a gauge orbit under U(A_0), so it is not A_0 data (X2). Sign: a binary label, not a selector (X3). Visibility equals the coherence fraction λ (X4). An intra-sector pairing gives nothing (X5). Unequal dims: witness, no swap (X6). 7/7 PASS, byte-identical rerun. Local.
+- SUPPLIED: cross-owner matrix unit v (achiral (G')).
+- Next (Track B): does the standard-form Ω (Q45) fix v natively (polar decomposition of z Ω-supports), or is v still supplied?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

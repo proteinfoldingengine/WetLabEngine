@@ -213,3 +213,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ### 2026-12-05 08:40 MST - Cor-QB (corollary candidate, OPEN, local)
 - Under (G) + weak closure (composites in Z(A_0)', DERIVED for P1, B35.1) + B1: ω(X) = (Σ_z z ω z)(X) for every state and every admissible composite. The owner level is classical-shadow. Load-bearing: (G), weak closure, B1. Not load-bearing: P1 as such, faithfulness. Mutation table 6/6 PASS (Track A v38). Not reviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 10:17 MST - C-Q48' frozen (local)
+- The achiral (G') witness needs exactly one cross-owner matrix unit v (a gauge orbit under U(A_0), not A_0 data). The sign is not a selector, and visibility = λ. Mutation table 7/7 PASS (Track A v39). No lemma status change.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
