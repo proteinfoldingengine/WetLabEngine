@@ -1030,3 +1030,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test chain, unitaries, states (tests only).
 - Next (Track Q): of {H2, H3, H4}, which is the weakest? Compare the resources each needs (does H4 imply H2 for the receiver?).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 18:42 MST - Track Q v37: Q37 weakest postulate
+- Result: witness iff Phi*(E) is not in C'. H4 implies H2. H2 and H3 are incomparable postulates that are equivalent after pullback. Smallest extra postulate: H2 (one non-central receiver identification), SUPPLIED. 6/6 PASS. Local.
+- SUPPLIED: test chain, split, Kraus, states (tests only).
+- Next (Track B): audit whether any inherited clause types {rho}' or any non-central element as owner/receiver (i.e. could H2 be derived?).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
