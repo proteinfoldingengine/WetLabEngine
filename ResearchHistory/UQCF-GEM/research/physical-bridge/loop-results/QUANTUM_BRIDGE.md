@@ -329,3 +329,7 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 ### 2026-12-05 11:12 MST - Q v49: F_Ω witness lifetime = owner persistence
 - Under ω_0-preserving pruning (canonical Jones implementation), the F_Ω interference witness is conserved by owner-retaining steps and erased at owner-merging steps. It is invisible to all states on A_0, so it is quantum only under the B37 supplied clause. 8/8 PASS. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 12:43 MST - Q v50: schedule postulate = greedy least-coherence-loss (corrects B38)
+- The B38 "direction bit" is, read quantumly, a step-local greedy dissipation of Ω's cross-owner coherence (Huffman order). Monotone decoherence and global totals (which telescope) select nothing. Corrected genericity: no ties among the block sums met. Credit: gpt PR111 7444060057. Local, unreviewed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

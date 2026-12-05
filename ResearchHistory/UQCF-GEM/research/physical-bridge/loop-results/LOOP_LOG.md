@@ -1247,3 +1247,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: the monotonicity direction bit; weight genericity is assumed.
 - Next (Track Q): is the direction bit equivalent to monotone decrease of F_Ω visibility, i.e. a quantum-side reading of the bit?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 12:43 MST - Track Q v50: the direction bit read quantumly, and a B38 correction
+- Result: Σ pair F_Ω visibilities = l1 coherence (Σ√p)²−1, and the relative-entropy coherence is H(p). Every merge dephases, and coherence is monotone in both directions, so monotonicity fixes nothing. Greedy least-coherence-loss-first = Huffman. CORRECTION to B38 (gpt 7444060057, verified): the total loss telescopes, so only a greedy rule orders the merges; genericity = no ties among the block sums met. 9/9 PASS. Material (correction): pointer drafted.
+- SUPPLIED: step-local greedy least-coherence-loss postulate; no ties among block sums.
+- Next (Track A): add the B38/Q50 corrected statement to THEOREM_NOGO as a schedule lemma with its mutation table.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
