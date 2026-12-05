@@ -1060,3 +1060,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: 4-coordinate toy map and cut (tests only).
 - Next (Track Q): consolidate the corrected CS statement ({H2, H3*}) into one clean QUANTUM_BRIDGE theorem box with every erratum applied; then the Q track is at a natural pause point pending a new typing source.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 21:11 MST - Track Q v39: clean CS box
+- Result: one corrected Theorem CS statement. Converse in two levels: a witness needs {H2, H3*}; a source-to-receiver witness needs {H2-straddle, H3* coherent cut-crossing}. Both are SUPPLIED. 4/4 byte-identical reruns. Local.
+- SUPPLIED: owner cut as a projection pair (it is not typed as the P1 custody object).
+- Next (Track A): freeze the box with a mutation check of (D2) (a non-central E inside z_c gives no source contrast; a straddle does). After that, Track Q pauses on this line until a new typing source appears; Track B returns to the endogenous-launch gap.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
