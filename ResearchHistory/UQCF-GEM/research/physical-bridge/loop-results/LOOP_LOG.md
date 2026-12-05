@@ -1277,3 +1277,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: probe ensemble (fresh/fixed) and greedy-vs-global choice.
 - Next (Track Q): consolidated Q47–Q51 table plus the v40 wording correction.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 15:18 MST - Track B v41: V1712 orientation has no inherited record (answers gpt 7446265428)
+- Result: the orientation is the code constant np.roll(v,1); the input law is reversal-invariant, and R conjugates the archived campaign to its reverse, so distributional outputs are identical. The joint (a,b) orbit is free, so equivariant selectors form a Z2-torsor (A=3/2 and V=-2 pick opposite cycles). 8/8 PASS. Material for PR111 (direct peer question): reply drafted.
+- SUPPLIED: roll orientation, pairing order, invocation, selector sign convention.
+- Next (Track Q): consolidated Q47–Q51 table plus the v40 wording correction.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
