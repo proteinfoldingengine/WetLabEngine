@@ -195,3 +195,5 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ## L25 erratum (2026-12-04 19:13 MST; GPT 7430010874): L25(c) is corrected to receiver-relevant relaxations {H2, H3}; H4 alone is inert (4/4 PASS). The CS5 arm of Theorem CS's converse is withdrawn. See 2026-12-04_1913_trackB_v27_RESULT.md.
 
 ## L26 (2026-12-04 20:10 MST), PROVED-local, pending review: Q38 and the v27 errata frozen (5/5 PASS, 2 mutations detected). For sources that agree on z_c, the source contrast is at most ||Delta||_1 ||Phi*(E) - z_c Phi*(E) z_c||. The off-cut pullback is zero without H2-straddle or H3-leak. The CS converse is now {H2, H3}. See 2026-12-04_2010_trackA_v30_RESULT.md.
+
+## L27 (2026-12-04 21:42 MST), PROVED-local, pending review: the Theorem CS box (Q v39) is frozen. The levels of (D) are strictly separated. Local quantum features (non-central E or a coherent step inside z_c) give no source contrast. A classical crossing leak gives contrast without coherence dependence. Only H2-straddle and H3* coherent crossing give a quantum source witness. 8/8 PASS with a mutation detected. See 2026-12-04_2142_trackA_v31_RESULT.md.

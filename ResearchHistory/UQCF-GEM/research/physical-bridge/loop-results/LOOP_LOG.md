@@ -1066,3 +1066,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: owner cut as a projection pair (it is not typed as the P1 custody object).
 - Next (Track A): freeze the box with a mutation check of (D2) (a non-central E inside z_c gives no source contrast; a straddle does). After that, Track Q pauses on this line until a new typing source appears; Track B returns to the endogenous-launch gap.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 21:42 MST - Track A v31: CS box frozen; L27
+- Result: 8/8 PASS. The five cases are separated; only H2-straddle and H3*-crossing give a quantum source witness (both SUPPLIED). The CS line is complete pending a new typing source. Local.
+- SUPPLIED: test cut, Kraus, sources (tests only).
+- Next (Track B): endogenous-launch gap. Does P1 contain an inherited global schedule? Resume from the last AXIOM_AUDIT open item (read the audit tail only).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
