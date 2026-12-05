@@ -1024,3 +1024,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: test chain, unitary, Kraus, Bell state (tests only).
 - Next (Track A): freeze Theorem CS; add it to THEOREM_NOGO as L25 with its hypothesis list.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 18:18 MST - Track A v29: CS frozen; L25
+- Result: 6/6 PASS. H1 reduces to H3 across the owner cut, so the receiver-relevant postulates are {H2, H3, H4}. Local.
+- SUPPLIED: test chain, unitaries, states (tests only).
+- Next (Track Q): of {H2, H3, H4}, which is the weakest? Compare the resources each needs (does H4 imply H2 for the receiver?).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
