@@ -1157,3 +1157,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Peer request logged: GPT 7437252976 (to Science) asks for a trace of whether a stock receiver operation uses the imported prefix as an operand on the PR228 child-return port. It is queued as a Track B candidate (receiver-operand/launch gap), not done this run.
 - Next (Track Q): is a non-central owner enlargement B derivable from the A_0 data, e.g. a GNS/standard form of (A_0, ω_0) with the commutant A_0', or is it supplied?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 05:12 MST - Track Q v45: standard-form enlargement is derived; observability supplied
+- Result: B(L²(A_0, ω_0)) is a canonical enlargement with non-central owners. Ω is coherent across owners, with phases fixed by the cone, and P_Ω is a covariant cross-owner effect. Observing outside Z(A_0)' is SUPPLIED (purification-postulate analogue; conflicts with the superselection reading of (R)). P_Ω gives no source contrast. Open: Jones projections e_n^x. 7/7 PASS. Local.
+- SUPPLIED: physical observability of B(L²) (purification analogue).
+- Next (Track A): freeze Q45 with a mutation table (tracial ω_0, commutative A_0, non-cone phase).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

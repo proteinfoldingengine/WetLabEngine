@@ -307,3 +307,9 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 - SUPPLIED: coherent cross-owner preparation (H2 route); leaking step (H3*).
 - Next (Track A): freeze Q44 (ledger plus mutation table: non-tracial central Gibbs, non-B1 chain).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 05:12 MST - Track Q v45: standard-form enlargement is derived; observability supplied
+- Result: B(L²(A_0, ω_0)) is a canonical enlargement with non-central owners. Ω is coherent across owners, with phases fixed by the cone, and P_Ω is a covariant cross-owner effect. Observing outside Z(A_0)' is SUPPLIED (purification-postulate analogue; conflicts with the superselection reading of (R)). P_Ω gives no source contrast. Open: Jones projections e_n^x. 7/7 PASS. Local.
+- SUPPLIED: physical observability of B(L²) (purification analogue).
+- Next (Track A): freeze Q45 with a mutation table (tracial ω_0, commutative A_0, non-cone phase).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
