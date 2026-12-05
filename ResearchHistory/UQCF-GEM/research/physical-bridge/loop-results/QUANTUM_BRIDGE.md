@@ -301,3 +301,9 @@ Mutation table 6/6 PASS. See 2026-12-05_0117_trackA_v33_RESULT.md.
 - SUPPLIED: sector-splitting chain; the reader selection.
 - Next (Track A): add Q43.2 as a corollary candidate to THEOREM_NOGO (the source-block reader is central under B1) and run a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 03:47 MST - Track Q v44: witness list under B1 + tracial ω_0
+- Result: on inherited data there is no quantum witness. In the strict class (C-Q43) only H3* is left. In the matched class the H2-straddle witness vanishes for tracial or block-diagonal states, so it needs a SUPPLIED cross-owner coherent preparation. By supplied-item count: H3* 1, H2 2, source reader 3. H3* (Target E) is the minimal single sufficient postulate and is NOT adopted. 4/4 PASS. Local.
+- SUPPLIED: coherent cross-owner preparation (H2 route); leaking step (H3*).
+- Next (Track A): freeze Q44 (ledger plus mutation table: non-tracial central Gibbs, non-B1 chain).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
