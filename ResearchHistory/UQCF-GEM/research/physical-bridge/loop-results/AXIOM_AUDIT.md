@@ -241,3 +241,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-05 12:15 MST - B v38: global-schedule content of P1 = one direction bit
 - For generic ω_0, the owner-merge schedule is fixed (Huffman order of the central weights) by any strictly increasing merge-loss rule, so the schedule axiom reduces to a single supplied bit, "least recoverability loss first" (a second-law-type postulate), plus weight genericity. It sharpens B17.3. Local, unreviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 14:11 MST - B v39: Petz recoverability is not the greedy rule
+- It ties on ω_0 and under the uniform ensemble, and its totals telescope. It orders merges only with a supplied ensemble and prior plus greedy locality. Lemma S(iii) is unchanged. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

@@ -1265,3 +1265,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: the probes (classical weight perturbation; central phase read through F_Ω^±).
 - Next (Track B): does any inherited clause tie the greedy rule to the recoverability (Petz) structure of the chain, e.g. least-loss-first equal to maximal Petz-recoverability per step? Check A1 closure first.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 14:11 MST - Track B v39: Petz recoverability does not supply the greedy rule
+- Result: Petz recovers ω_0 perfectly for every merge, so there is a tie. With a uniform owner-pure ensemble the loss is the same for all pairs (another tie). With the ω_0-prior ensemble the loss is 2p_ip_j/(p_i+p_j), and greedy use gives Huffman. Totals telescope to Σp_k(1−p_k). The supplied list of Lemma S(iii) is unchanged (consistent with Q470). 5/5 PASS. Local.
+- SUPPLIED: probe ensemble and prior; greedy locality (unchanged).
+- Next (Track Q): update QUANTUM_BRIDGE.md with a consolidated status table for today's Q47–Q51 (witness, its lifetime, its classical-shadow schedule) as the next pointer candidate, including the v40 wording correction.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
