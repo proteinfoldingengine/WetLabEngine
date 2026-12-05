@@ -1,0 +1,136 @@
+{
+  "sender_after_role_zero": [
+    [
+      1,
+      2
+    ],
+    [
+      1
+    ]
+  ],
+  "stock": [
+    {
+      "replacement": 1,
+      "first_leaf_write": 12,
+      "sender_loss": 10,
+      "receiver_gain": 11,
+      "length": 32,
+      "peak": 1
+    },
+    {
+      "replacement": 3,
+      "first_leaf_write": 13,
+      "sender_loss": 17,
+      "receiver_gain": 18,
+      "length": 37,
+      "peak": 1
+    }
+  ],
+  "late_controls": [
+    {
+      "displaced": 2,
+      "destination_slot": 0,
+      "stock": true,
+      "replacement": 3,
+      "first_leaf_write": 13,
+      "sender_loss": 17,
+      "receiver_gain": 18,
+      "length": 37,
+      "peak": 1
+    },
+    {
+      "displaced": 2,
+      "destination_slot": 1,
+      "stock": false,
+      "replacement": 1,
+      "first_leaf_write": 19,
+      "sender_loss": 17,
+      "receiver_gain": 18,
+      "length": 37,
+      "peak": 1
+    },
+    {
+      "displaced": 2,
+      "destination_slot": 3,
+      "stock": false,
+      "replacement": 1,
+      "first_leaf_write": 17,
+      "sender_loss": 15,
+      "receiver_gain": 16,
+      "length": 37,
+      "peak": 1
+    },
+    {
+      "displaced": 3,
+      "destination_slot": 0,
+      "stock": false,
+      "replacement": 1,
+      "first_leaf_write": 17,
+      "sender_loss": 15,
+      "receiver_gain": 16,
+      "length": 35,
+      "peak": 1
+    },
+    {
+      "displaced": 3,
+      "destination_slot": 1,
+      "stock": false,
+      "replacement": 1,
+      "first_leaf_write": 19,
+      "sender_loss": 17,
+      "receiver_gain": 18,
+      "length": 41,
+      "peak": 1
+    },
+    {
+      "displaced": 3,
+      "destination_slot": 3,
+      "stock": false,
+      "replacement": 1,
+      "first_leaf_write": 17,
+      "sender_loss": 15,
+      "receiver_gain": 16,
+      "length": 37,
+      "peak": 1
+    },
+    {
+      "displaced": 4,
+      "destination_slot": 0,
+      "stock": false,
+      "replacement": 1,
+      "first_leaf_write": 17,
+      "sender_loss": 15,
+      "receiver_gain": 16,
+      "length": 35,
+      "peak": 1
+    },
+    {
+      "displaced": 4,
+      "destination_slot": 1,
+      "stock": false,
+      "replacement": 1,
+      "first_leaf_write": 17,
+      "sender_loss": 15,
+      "receiver_gain": 16,
+      "length": 37,
+      "peak": 1
+    },
+    {
+      "displaced": 4,
+      "destination_slot": 3,
+      "stock": false,
+      "replacement": 1,
+      "first_leaf_write": 17,
+      "sender_loss": 15,
+      "receiver_gain": 16,
+      "length": 37,
+      "peak": 1
+    }
+  ],
+  "shared_local_scan": {
+    "(1, 3)": 20,
+    "(1, 4)": 20,
+    "(3, 3)": 40,
+    "(4, 4)": 40
+  }
+}
