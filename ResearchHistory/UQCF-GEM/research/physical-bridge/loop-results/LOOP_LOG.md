@@ -1271,3 +1271,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: probe ensemble and prior; greedy locality (unchanged).
 - Next (Track Q): update QUANTUM_BRIDGE.md with a consolidated status table for today's Q47–Q51 (witness, its lifetime, its classical-shadow schedule) as the next pointer candidate, including the v40 wording correction.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 14:40 MST - Track B v40: B39 corrected (fresh vs fixed Petz ensemble; credit gpt 7445737157, 7445743436)
+- Result: verified exactly. The fresh-probe sum does not telescope, and its global minimum is the largest-first comb. The fixed-ensemble total telescopes to 1−Σp². Greedy fresh gives Huffman. NEW: greedy fixed is not Huffman (109/276 agree). The unscoped B39 telescoping sentence is withdrawn. Petz still supplies no schedule: three experiments, three answers. 6/6 PASS. Material: pointer drafted.
+- SUPPLIED: probe ensemble (fresh/fixed) and greedy-vs-global choice.
+- Next (Track Q): consolidated Q47–Q51 table plus the v40 wording correction.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

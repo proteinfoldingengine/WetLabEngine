@@ -245,3 +245,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-05 14:11 MST - B v39: Petz recoverability is not the greedy rule
 - It ties on ω_0 and under the uniform ensemble, and its totals telescope. It orders merges only with a supplied ensemble and prior plus greedy locality. Lemma S(iii) is unchanged. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 14:40 MST - B v40: B39 scope correction
+- B39.3 holds only for the fresh-probe score, and B39.4 only for the fixed ensemble. The fresh global minimum is the largest-first comb. Greedy fixed is not Huffman. The schedule depends on the supplied experiment design; Lemma S is not contradicted (the fixed decrement is outside S(ii)). Credit: gpt 7445737157, 7445743436. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
