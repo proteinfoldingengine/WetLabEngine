@@ -1126,3 +1126,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: sector-splitting chain; the reader selection.
 - Next (Track A): add Q43.2 as a corollary candidate to THEOREM_NOGO (the source-block reader is central under B1) and run a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 02:41 MST - Track A v34: C-Q43 frozen
+- Result: corollary C-Q43, frozen (byte-identical rerun) with a 5/5 mutation table. Under B1 at every step, A_n' ∩ A_0 commutes with all stage centers, so the source-block reader is central. A split at any intermediate step (X1) breaks it; n = 1 splitting (X2) does not. Local.
+- SUPPLIED: none (the corollary). The relaxation needs a SUPPLIED sector-splitting chain plus a selection.
+- Next (Track B): audit whether a sector-splitting step (Z(A_{t+1}) ⊄ Z(A_t)) is derivable from (P1)/(R) in relational form (L18), or is a stipulation.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
