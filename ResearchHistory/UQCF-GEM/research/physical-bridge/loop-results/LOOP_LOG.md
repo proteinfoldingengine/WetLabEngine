@@ -1223,3 +1223,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: cross-owner matrix unit v (achiral (G')).
 - Next (Track B): does the standard-form Ω (Q45) fix v natively (polar decomposition of z Ω-supports), or is v still supplied?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 10:40 MST - Track B v37: Ω fixes the cross-owner matrix unit; (G') reduces to observability of F_Ω
+- Result: v_Ω = |Ω_{z'}⟩⟨Ω_z|/norms is a partial isometry fixed by ω_0 (J-invariant, modular-invariant). The cone fixes the sign (+), so the pairing and the sign are DERIVED. The achiral (G') reduces to one SUPPLIED clause: F_Ω is an admissible effect. 8/8 PASS. Local. Pointer candidate after the Track A freeze.
+- SUPPLIED: admissibility of F_Ω.
+- Next (Track Q): freeze B37 with a mutation table (multiplicity, non-faithful, larger blocks, non-B1). Since the rotation is Q, combine the freeze with the Q step: the witness test of F_Ω on the inherited dynamics (is visibility preserved by P1 retractions?).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

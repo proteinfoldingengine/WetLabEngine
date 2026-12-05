@@ -233,3 +233,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-05 09:12 MST - Track B v36: launch vs (G')
 - Launch needs no (G') (retractions are covariant; the gap is a permutation tie). A chiral (G') phase reference would supply a sibling selector as a side effect, which is SUPPLIED and on the forbidden list. Any (G') adoption must declare its chirality. 6/6 PASS. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-05 10:40 MST - Track B v37: (G') content native, admissibility supplied
+- The cross-owner matrix unit v_Ω and its sign are DERIVED from ω_0 via the standard form (cone, J, modular invariance). The sole supplied clause of the achiral (G') is the admissibility of F_Ω (purification/reference-frame analogue, with Ω as its own reference). 8/8 PASS. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
