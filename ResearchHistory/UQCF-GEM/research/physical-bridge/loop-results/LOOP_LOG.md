@@ -1132,3 +1132,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: none (the corollary). The relaxation needs a SUPPLIED sector-splitting chain plus a selection.
 - Next (Track B): audit whether a sector-splitting step (Z(A_{t+1}) ⊄ Z(A_t)) is derivable from (P1)/(R) in relational form (L18), or is a stipulation.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 03:15 MST - Track B v32: sector-splitting step is a stipulation
+- Result: (I)/(P1) allow a split but do not force one. Literal (R) excludes it (B1), and relational (R) only admits it. Lemma: a U(A_t)-covariant step never splits, so every split breaks the chain's own symmetry (a pointer/superselection choice, einselection analogue). 6/6 PASS. Local.
+- SUPPLIED: the sector decomposition of any splitting step.
+- Next (Track Q): with splitting excluded, re-test the quantum witness list for the strongest construction under B1. Is any witness left other than H3* coherent crossing?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

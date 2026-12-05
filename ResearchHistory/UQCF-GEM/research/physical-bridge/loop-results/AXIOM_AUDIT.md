@@ -206,3 +206,9 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ## B30 (2026-12-05 00:17 MST): (AL), Q ∈ C', is DERIVED under H1. Beyond H1 it is a POSTULATE (analogue: the WWW superselection rule), strictly weaker than centrality. A violation implies H2 (non-central Q), which is SUPPLIED. No new primitive. See 2026-12-05_0017_trackB_v30_RESULT.md. Local, unreviewed.
 
 ## B31 (2026-12-05 01:39 MST): the source-block reader is SUPPLIED. Inn U(A_0) covariance forces it into Z(A_0) ⊂ C (no reader). Its only inherited carrier is the relative commutant A_n' ∩ A_0 under stage-preserving covariance, and that is chain-dependent. Naming one element is an observer-selected measurement (forbidden) unless fixed by inherited data, and none is known. 4/4 PASS. See 2026-12-05_0139_trackB_v31_RESULT.md. Local.
+
+### 2026-12-05 03:15 MST - Track B v32: sector-splitting step is a stipulation
+- Result: (I)/(P1) allow a split but do not force one. Literal (R) excludes it (B1), and relational (R) only admits it. Lemma: a U(A_t)-covariant step never splits, so every split breaks the chain's own symmetry (a pointer/superselection choice, einselection analogue). 6/6 PASS. Local.
+- SUPPLIED: the sector decomposition of any splitting step.
+- Next (Track Q): with splitting excluded, re-test the quantum witness list for the strongest construction under B1. Is any witness left other than H3* coherent crossing?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
