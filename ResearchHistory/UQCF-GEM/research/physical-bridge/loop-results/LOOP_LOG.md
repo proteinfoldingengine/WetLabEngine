@@ -1090,3 +1090,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: Q, Π, Φ, E, the preparation class.
 - Next (Track Q): the aggregate scalar s as a classical provenance record, deferred from Track B v29.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-04 23:45 MST - Track Q v41: the aggregate scalar s is a classical-shadow record (Z* = 0)
+- Result: s(g) lies in C, which is inside ran Π, so Z* = 0 for every supplied Q. As a provenance record it is classical (event→record only), and the consumer step is still missing. Implied. 21/21 PASS. Local.
+- SUPPLIED: the PR228 model, Q, the toy.
+- Next (Track B): the AXIOM_AUDIT entry for (AL), the receiver-cut alignment. Is it standard QT, a postulate, or a stipulation?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
