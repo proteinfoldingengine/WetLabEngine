@@ -1,6 +1,6 @@
 # What is and is not derived by an unlabeled primitive edit: support correspondence versus source-grade continuity
 
-**Date:** 2026-12-06 America/Phoenix. Preregistered [UNLABELED_CHART_EDIT_CONTRACT.md](UNLABELED_CHART_EDIT_CONTRACT.md) before authoring [unlabeled_chart_edit_verify.py](unlabeled_chart_edit_verify.py). **Status:** author-side general mathematical proof with new original-code test submitted; consult exact Actions and logs before claiming finite replay PASS. Independent mathematical review PENDING. Draft PR #230 remains UNMERGED. `native_bridge=NOT_DERIVED`.
+**Date:** 2026-12-06 America/Phoenix. Preregistered [UNLABELED_CHART_EDIT_CONTRACT.md](UNLABELED_CHART_EDIT_CONTRACT.md) before authoring [unlabeled_chart_edit_verify.py](unlabeled_chart_edit_verify.py). **Status:** author-side general mathematical proof with exact original-code tests now **PASSED** in [GitHub Actions run 47679620684](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47679620684), including all 89 original q3 primitive edits and 576 index-free A18→19 presentations; original ZIP artifact independently read back and SHA256-matched in [UNLABELED_CHART_EDIT_CI_READBACK.md](UNLABELED_CHART_EDIT_CI_READBACK.md). Independent mathematical review PENDING. Draft PR #230 remains UNMERGED. `native_bridge=NOT_DERIVED`.
 
 ## 1. The precise issue
 
@@ -64,4 +64,4 @@ This analysis factors an earlier conflated assumption into two separate obligati
 
 If a future first-principles axiom or inherited operation really establishes P1 grade restriction for the detected support morphism, the q3 A18→19 source-leaf amounts would be preserved and Grok's Qv67 conditional continuity argument would apply. This does not install a source-grade reader, produce a grade-bearing stock q3 action or derive the occurrence of the underlying primitive event.
 
-**Scientific status:** mathematical theorem conditional on a given primitive edit, finite old-code controls pending adjudication; independent AI review/human peer review and physical Genesis Pin bridge not established. `native_bridge=NOT_DERIVED`, `scientific_breakthrough=false`.
+**Scientific status:** mathematical theorem conditional on a given primitive edit, original-code/grade-checker FINITE CI PASS and artifact audit PASS. Independent whole-argument scientific review pending; human peer review and physical Genesis Pin bridge not established. `native_bridge=NOT_DERIVED`, `scientific_breakthrough=false`.
