@@ -98,13 +98,6 @@ def main():
     assert len(pending["injected"]) == 1
     assert len(pending["worker"]) == len(factual["worker"]) + 1
     assert pending["worker"] != factual["worker"]
-    print("DIAGNOSTIC_BEFORE_ASSERT", json.dumps({
-        "factual_valid": factual["valid"], "factual_errors": factual["errors"],
-        "reverse_endpoint_equal": factual["completed"] == reverse["completed"],
-        "reverse_errors": reverse["errors"], "pending_errors": pending["errors"],
-        "factual_final": [sorted(x) for x in factual["completed"]],
-        "reverse_final": [sorted(x) for x in reverse["completed"]]
-    }, sort_keys=True), flush=True)
     assert factual["valid"] and factual["completed"] != reverse["completed"]
     assert not reverse["valid"]
     assert pending["completed"] == factual["completed"]
