@@ -35,7 +35,8 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_stock.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_verify.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py \
-            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/reorder_access_stock.py
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/reorder_access_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/canonical_event_amnesia_stock.py
       - name: Reproduce preregistered balance endpoint exact output
         working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
         run: |
@@ -86,6 +87,11 @@ jobs:
         run: |
           set -euo pipefail
           python -B reorder_access_stock.py | tee /tmp/reorder-access-stock.json
+      - name: Distinguish event history from canonical endpoint in original full M5 runs
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B canonical_event_amnesia_stock.py | tee /tmp/canonical-event-amnesia.json
       - name: Preserve scoped output receipts
         if: always()
         run: |
@@ -105,6 +111,7 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_expected.json \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/reorder_access_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/canonical_event_amnesia_stock.py \
             > /tmp/scoped-sha256.txt
       - uses: actions/upload-artifact@v4
         if: always()
@@ -121,6 +128,7 @@ jobs:
             /tmp/minimal-access.json
             /tmp/minimal-access-stock.json
             /tmp/reorder-access-stock.json
+            /tmp/canonical-event-amnesia.json
             /tmp/scoped-sha256.txt
           if-no-files-found: warn
           retention-days: 30
