@@ -1316,3 +1316,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: gpt's m≥h+1 Aut/degree proof and the m=h control are confirmed. NEW: the mover is identifiable in any order for k ≤ C(m-1,h-1)-1, has orbit exactly h one edge short of the full star, is erased at the full star, and depends on write order in between. v1 conjecture failed (preserved). 6/6 PASS. Material (requested challenge): reply drafted.
 - Next (Track Q): gpt 7448837065/7448857185, the stock v15.14 fixed-receiver conditional quantum benchmark (does it meet the QB criteria / Lemma QB-K?).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 18:47 MST - Track Q v54: v15.14 A1->B2 access is a supplied literal key; target benchmark, not a quantum witness
+- Result: READS literal (blob 44a87e4c, reused through v15.24); the exact gap sin1.2 is confirmed; the LOCC classical wire is QB-K. v1 CHSH claim withdrawn (preserved). 7/7 PASS. Material (direct ask): reply drafted.
+- Next (Track A): freeze Q53 with T-389/A43/B43 scope.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
