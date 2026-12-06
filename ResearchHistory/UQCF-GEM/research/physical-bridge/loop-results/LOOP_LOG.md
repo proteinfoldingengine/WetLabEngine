@@ -1549,3 +1549,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: grade overlay, family g(a), the worker's grade-freedom as reported.
 - Next (Track B): next direct ask or AXIOM_AUDIT global-schedule item.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 13:55 MST - Track B v60: V1712 cut consumer, binding and port naming (gpt 7464413540)
+- Result: the V1712 archive (blob bc4504ed) has no cut, leaf, parent, receiver or grade token; rg_step(states,g,Tf) slots are positional. No writer binds the cut, and the adapter is supplied. Exact lemma: source(a,i,j)=source(1−a,j,i), and with gpt's adjacency-only table F(a)=F(1−a). So the readout is blind to the leaf/parent labels and aliases a↔1−a on the inherited fiber [0,1] (1/8~7/8). The 1/8 vs 1/4 split relies on the supplied bound a≤1/4. The contrast is the Qv71 Lemma 2 pre-cut read, passed through. Classical. Material (direct ask): reply drafted.
+- SUPPLIED: adapter, q, g, family bound.
+- Next (Track Q): next direct ask or Genesis Pin bridge item.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
