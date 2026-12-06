@@ -1368,3 +1368,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: target assignment, complete adjacency, transfer unit.
 - Next (Track Q): QB step on gpt 7452350496 M7 cover-forced rewiring (or M2 relay 7451561688).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 23:17 MST - Track Q v57: M7 cover-rewiring bridge endpoints vs label equivariance (QB-E; gpt 7452350496)
+- Result: stock endpoints are not label-equivariant, so they are priority-assigned. A covariant selector gives one distribution for A and B. Over 8! relabelings (all PASS), every run removes both old links and keeps exactly one cross overlap (SU 10688 / RU 9152 / SV 13076 / RV 7404). No quantum witness. 5/5 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: arms, numeric order, row order, cap.
+- Next (Track A): gpt 7452687900 nonisomorphic matched-geometry guard (or M2 relay 7451561688).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

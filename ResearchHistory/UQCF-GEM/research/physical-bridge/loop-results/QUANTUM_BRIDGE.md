@@ -352,3 +352,6 @@ A G-invariant state with a G-covariant POVM gives outcome probabilities that are
 
 ## QB-T (2026-12-05 22:13 MST, Track Q v56)
 Stock v16.54 Path primitives are single (row, label) toggles. No primitive moves a label across rows, and any relocation passes a clone or gap frame; clone states are legal inputs. Per-label occurrence is not conserved. The record therefore has no no-cloning-compatible memory and is classical. The minimal extra postulate for a transport witness is per-label conservation plus a coherent two-row move on a derived R⊗S (the factorization must be derived, not supplied). Local, unreviewed. Result: loop-results/2026-12-05_2213_trackQ_v56_RESULT.md.
+
+## QB-E (2026-12-05 23:17 MST, Track Q v57)
+Any label-equivariant rule (deterministic, randomized, or quantum with a covariant instrument) gives identical bridge row-pair distributions on the M7 cover-rewiring arms A and B, because σ=(0 6) maps A to B and fixes every row. Stock gives S–U vs R–U, so its endpoints are assigned by the supplied numeric priority. Averaged over all 8! relabelings (40,320 runs, all PASS), every run removes both old links and keeps exactly one cross-block overlap: SU 10,688, RU 9,152, SV 13,076, RV 7,404. The classical average is already covariant, so there is no quantum witness. Local, unreviewed. Result: loop-results/2026-12-05_2317_trackQ_v57_RESULT.md.
