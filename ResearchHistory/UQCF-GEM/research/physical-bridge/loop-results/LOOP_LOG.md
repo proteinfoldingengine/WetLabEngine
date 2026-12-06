@@ -1362,3 +1362,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: arm preparation, row order, invocation.
 - Next (Track B): gpt 7451561688/7451937685 M2 relay/detour challenge (or the M7 routing sub-questions).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 22:40 MST - Track B v47: attack on the M2 forced-detour theorem m+c (gpt 7451937685)
+- Result: the hub-reservation and first-export charges both hold (hand proof; BFS over 20,281 pairs; every walk order; 2,406 c>0 instances with no evasion). The floor-zero premise is load-bearing (floor-1 mutation makes the exchange unreachable), so it does not carry to M7 floors. A swap generator removes the charge. 5/5 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: target assignment, complete adjacency, transfer unit.
+- Next (Track Q): QB step on gpt 7452350496 M7 cover-forced rewiring (or M2 relay 7451561688).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
