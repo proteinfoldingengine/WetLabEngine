@@ -1561,3 +1561,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: overlay, family, capture register, slot placement.
 - Next (Track A): next direct ask or THEOREM_NOGO freeze item.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 14:50 MST - Track A v60: V1713 two-level custody challenge (gpt 7465328006)
+- Result: V1713 line 65 forwards the returned list, as claimed. But rg_step (lines 43–48) merges the whole list synchronously, so level 1 needs b(x) and b(y) together. Custody spans levels, not the cut-4 to cut-11 interval, and the Qv72 persistence register is not removed. Block order is read (the merge is non-symmetric) but cannot identify provenance: (values, π) and (values∘σ, π∘σ) give the same list. The minimal supplied π is the unique order-preserving event-to-block transport. List index has no event meaning (the generator is rng.normal). Classical. Material (direct ask): reply drafted.
+- SUPPLIED: overlay, encoding, references, π, persistence.
+- Next (Track Q): next direct ask or Genesis Pin bridge item.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
