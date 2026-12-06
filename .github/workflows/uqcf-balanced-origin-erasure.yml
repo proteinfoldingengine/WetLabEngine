@@ -28,7 +28,8 @@ jobs:
           python -m py_compile \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/verify.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_verify.py \
-            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/historical_compare.py
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/historical_compare.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/native_consumer_fault.py
       - name: Reproduce preregistered balance endpoint exact output
         working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
         run: |
@@ -44,6 +45,11 @@ jobs:
         run: |
           set -euo pipefail
           python -B historical_compare.py | tee /tmp/historical-compare.json
+      - name: Compare source-witness erasure with pending-row sensitivity in original M5
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B native_consumer_fault.py | tee /tmp/native-consumer-fault.json
       - name: Preserve scoped output receipts
         if: always()
         run: |
@@ -53,6 +59,7 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_verify.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_expected.json \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/historical_compare.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/native_consumer_fault.py \
             > /tmp/scoped-sha256.txt
       - uses: actions/upload-artifact@v4
         if: always()
@@ -62,6 +69,7 @@ jobs:
             /tmp/balance-endpoint.json
             /tmp/transient-orbits.json
             /tmp/historical-compare.json
+            /tmp/native-consumer-fault.json
             /tmp/scoped-sha256.txt
           if-no-files-found: warn
           retention-days: 30
