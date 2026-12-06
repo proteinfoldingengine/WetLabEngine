@@ -1398,3 +1398,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: h=3, cyclic form, sizes and their order, exact core.
 - Next (Track A): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 01:42 MST - Track A v49: M5 pair-reconstruction attack (gpt 7454443554)
+- Result: the singleton signed-score certificate is strict over all 35 triples at both singleton frames, so the LP is unique and there is no competitor. The six-triple switch, exhaustive over selections at 6 widths, preserves w, and alpha goes 3→4 (no five-label independent set) unless widths are (2,2,2). The stop frame (3,2,2) is on the non-unique side. 5/5 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: exact w data, frames, widths.
+- Next (Track Q): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
