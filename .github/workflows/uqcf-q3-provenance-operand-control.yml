@@ -31,6 +31,7 @@ jobs:
           python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_graded_receipt_verify.py
           python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_grade_fiber_verify.py
           python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/grade_information_rank_verify.py
+          python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/unlabeled_chart_edit_verify.py
       - name: Original stock q3 matched cut with two provenance-only decorations
         working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
         run: |
@@ -61,10 +62,15 @@ jobs:
         run: |
           set -euo pipefail
           python -B grade_information_rank_verify.py | tee /tmp/q3-grade-information-rank.json
+      - name: Recover original q3 edited chart type without role index and expose independent grade gap
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
+        run: |
+          set -euo pipefail
+          python -B unlabeled_chart_edit_verify.py | tee /tmp/q3-unlabeled-chart-edit.json
       - name: Preserve registration, source bytes, and output
         if: always()
         run: |
-          sha256sum ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/COPY_GRADE_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/copy_grade_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/HANDOFF_AMBIGUITY_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/handoff_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/LIVE_GRADED_RECEIPT_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_graded_receipt_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/LIVE_GRADE_FIBER_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_grade_fiber_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/GRADE_INFORMATION_RANK_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/grade_information_rank_verify.py > /tmp/source-manifest.sha256
+          sha256sum ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/COPY_GRADE_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/copy_grade_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/HANDOFF_AMBIGUITY_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/handoff_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/LIVE_GRADED_RECEIPT_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_graded_receipt_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/LIVE_GRADE_FIBER_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_grade_fiber_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/GRADE_INFORMATION_RANK_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/grade_information_rank_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/UNLABELED_CHART_EDIT_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/unlabeled_chart_edit_verify.py > /tmp/source-manifest.sha256
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -76,6 +82,7 @@ jobs:
             /tmp/q3-live-graded-receipt.json
             /tmp/q3-live-grade-fiber.json
             /tmp/q3-grade-information-rank.json
+            /tmp/q3-unlabeled-chart-edit.json
             /tmp/source-manifest.sha256
           retention-days: 30
           if-no-files-found: warn
