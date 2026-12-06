@@ -81,7 +81,7 @@ def replay():
     assert hand["actual_signed_edits"]==[[1,6,True],[1,8,True],[3,8,False],[3,6,False]]
     assert [x["quarter_grid_feasible_conservative_allocations_at_overlap"] for x in hand["cases"]]==[5,8,9,8,5]
     assert hand["every_case_has_at_least_two_conserved_handoff_ledgers"]
-    assert copy["naive_incidence_copy_temporarily_doubles_grade"]
+    assert hand["naive_incidence_copy_temporarily_doubles_grade"]
     assert hand["site_grade_amounts_are_external_diagnostics"]
     store("replay.json",dict(**identity(),sources={str(p):sha(frozen(p)) for p in PATHS},receipts=receipts))
 
