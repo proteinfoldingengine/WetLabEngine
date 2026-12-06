@@ -32,7 +32,9 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/native_consumer_fault.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_local_verify.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_verify.py \
-            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_stock.py
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py
       - name: Reproduce preregistered balance endpoint exact output
         working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
         run: |
@@ -68,6 +70,16 @@ jobs:
         run: |
           set -euo pipefail
           python -B receiver_redundancy_stock.py | tee /tmp/receiver-redundancy-stock.json
+      - name: Verify minimal unmarked receiver witness with exhaustive permutation census
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B minimal_access_verify.py | tee /tmp/minimal-access.json | cmp - minimal_access_expected.json
+      - name: Check exact historical M5 witness slots and reject width-floor-violating delete-first route
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B minimal_access_stock.py | tee /tmp/minimal-access-stock.json
       - name: Preserve scoped output receipts
         if: always()
         run: |
@@ -83,6 +95,9 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_verify.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_expected.json \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py \
             > /tmp/scoped-sha256.txt
       - uses: actions/upload-artifact@v4
         if: always()
@@ -96,6 +111,8 @@ jobs:
             /tmp/receiver-local.json
             /tmp/receiver-redundancy.json
             /tmp/receiver-redundancy-stock.json
+            /tmp/minimal-access.json
+            /tmp/minimal-access-stock.json
             /tmp/scoped-sha256.txt
           if-no-files-found: warn
           retention-days: 30
