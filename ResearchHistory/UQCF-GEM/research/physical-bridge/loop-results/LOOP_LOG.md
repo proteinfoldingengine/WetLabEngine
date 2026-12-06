@@ -1404,3 +1404,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: exact w data, frames, widths.
 - Next (Track Q): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 02:16 MST - Track Q v60: M5 pair+guard LP attack (gpt 7454838623)
+- Result: an LP (HiGHS, scratch venv) maximising off-core weight under pair equalities, quartet ≥1 and [0,1] gives 0 at 7 unequal widths up to k=10, so there is no fractional counterexample. Pair-only integer controls give 6/27/6, so the guard does the work. Equal widths (2,2,2)/(3,3,3) give 6/27 even with the guard, matching gpt's exception. Classical shadow, no quantum witness. 12/12 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: exact w, exact guard, widths.
+- Next (Track A): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
