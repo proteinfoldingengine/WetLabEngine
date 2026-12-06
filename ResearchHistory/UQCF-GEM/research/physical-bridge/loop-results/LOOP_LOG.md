@@ -1512,3 +1512,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: trees, k, tables, orders, sources, grade attachment, external reader.
 - Next (Track A): next direct gpt ask, or the THEOREM_NOGO freeze item.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 10:45 MST - Track A v58: continuous holder across stock exact-return segments (gpt 7461704714)
+- Result: a continuous holder need not survive. There is one stock example, (T3,L,L) q=(2,1) h=[95,47], a 10-edit relay 0→1→0 at site 4, but W1/W2 custody holds through overlap relay. Conversely, continuous holders with W1 gaps (sole holder edited) appear in 62/180 random and 29/330 rank-three segments. Rank-three cover runs (1,881, all with reconfigure) show 0 orphans. The load-bearing premise is step-wise co-holder or W3. Classical. Material (direct ask): reply drafted.
+- SUPPLIED: trees, q, k, starts, orders; W1/W2/W3 hypotheses.
+- Next (Track Q): gpt 7461720060 (exterior-membership pivot challenge) or the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
