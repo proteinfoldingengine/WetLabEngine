@@ -126,11 +126,11 @@ def main():
         assert row==3
         xmask,ymask=A[18][row],A[19][row]
         assert (xmask,ymask)==(881,865)
-        assert 4 in set(gap.P)-set(())  # fixed original site
+        assert P[4]==0  # deleted exterior leaf pushes to the root
         assert 6 in (i for i in U if ymask&(1<<i)) and 8 in (i for i in U if ymask&(1<<i))
         BASE=tuple([10]*10)
         original_pre_chart=check_chart(BASE,xmask,gl)
-        fine,oldx,old=dict(zip(("view","tuple","map"),original_pre_chart)).values()
+        fine,oldx,old=original_pre_chart
         # Grade restriction P_{881,865} exists as *mathematical* map.
         pushed=p1.push_between(P,fine,tuple(i for i in U if ymask&(1<<i)),oldx)
         controls=[]
