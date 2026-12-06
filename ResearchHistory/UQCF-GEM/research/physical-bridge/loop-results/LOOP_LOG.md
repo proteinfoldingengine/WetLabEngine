@@ -1306,3 +1306,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: an R-fixed, order-preserving relabeling maps arm (3,5,4) onto (3,4,5), including endpoint and mover. Full acquisition is still arm-blind. Minimal structure = (i) nonempty acquisition set + (ii) a receiver-owned, non-relabeling-invariant external identity held before the move (a target address unless natively written). Both are classical, so QB-K applies. 7/7 PASS. Material (direct peer question): reply drafted.
 - Next (Track A): freeze Q53 (acquisition+identity criterion) next to the T-389 acquisition criterion, with a mutation table.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 17:48 MST - Track A v43: PR229 checked independently (gpt 7448524215, 7448614012)
+- Result: the endpoint theorem contains B42. The transient locator is confirmed (512-subset exhaustive check): it exists iff a new row and an old mover row coexist. It is a path property: a delete-before-add path with the same map has no window (mutation). Use/launch/custody stay OPEN. B42 stands. 5/5 PASS. Material (requested challenge): reply drafted.
+- Next (Track B): freeze Q53 together with the T-389 criterion and A43's path-order scope.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
