@@ -1537,3 +1537,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: fixture, sources, failure model, timing, schedules.
 - Next (Track A): next direct ask or THEOREM_NOGO freeze item.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 12:41 MST - Track A v59: continuous-holder lower reconstruction (gpt 7463468287)
+- Result: hand-proved and exactly checked. Under faithful P1 loss plus zero gain, g_r = proj_{K_r}(src). The subtree sum is the original iff the site is continuously held, else 0; K is ancestor-closed; max-reconstruction = proj_K (needs nonnegativity); and on a fixed history, two sources are identical iff proj_K agrees. Checks: relay 210 sources x 14 frames with 0 violations and 0 converse mismatches (K drops leaf 4 at frame 4); 434 random stock runs with 0 violations. Boundaries: signed sources break the max step; grade-conditioned invocation (7463501159) makes the history source-dependent (not tested). Classical. Material (direct ask): reply drafted.
+- SUPPLIED: dynamics, nonnegative sources, fixtures.
+- Next (Track Q): next direct ask, e.g. 7463501159 last-witness cut challenge.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
