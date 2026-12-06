@@ -36,7 +36,8 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_verify.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/reorder_access_stock.py \
-            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/canonical_event_amnesia_stock.py
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/canonical_event_amnesia_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/ordered_collision_family_stock.py
       - name: Reproduce preregistered balance endpoint exact output
         working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
         run: |
@@ -92,6 +93,11 @@ jobs:
         run: |
           set -euo pipefail
           python -B canonical_event_amnesia_stock.py | tee /tmp/canonical-event-amnesia.json
+      - name: Verify three full original M5 event versus no-event ordered endpoint collisions
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B ordered_collision_family_stock.py | tee /tmp/ordered-collision-family.json
       - name: Preserve scoped output receipts
         if: always()
         run: |
@@ -112,6 +118,7 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/reorder_access_stock.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/canonical_event_amnesia_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/ordered_collision_family_stock.py \
             > /tmp/scoped-sha256.txt
       - uses: actions/upload-artifact@v4
         if: always()
@@ -129,6 +136,7 @@ jobs:
             /tmp/minimal-access-stock.json
             /tmp/reorder-access-stock.json
             /tmp/canonical-event-amnesia.json
+            /tmp/ordered-collision-family.json
             /tmp/scoped-sha256.txt
           if-no-files-found: warn
           retention-days: 30
