@@ -30,7 +30,9 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_verify.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/historical_compare.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/native_consumer_fault.py \
-            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_local_verify.py
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_local_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_stock.py
       - name: Reproduce preregistered balance endpoint exact output
         working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
         run: |
@@ -56,6 +58,16 @@ jobs:
         run: |
           set -euo pipefail
           python -B native_consumer_fault.py | tee /tmp/native-consumer-fault.json | cmp - native_consumer_expected.json
+      - name: Reproduce redundant receiver intrinsic-source local orbit and adverse minimal controls
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B receiver_redundancy_verify.py | tee /tmp/receiver-redundancy.json | cmp - receiver_redundancy_expected.json
+      - name: Test original M5 larger receiving module with independent original verifier
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B receiver_redundancy_stock.py | tee /tmp/receiver-redundancy-stock.json
       - name: Preserve scoped output receipts
         if: always()
         run: |
@@ -68,6 +80,9 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/native_consumer_fault.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/native_consumer_expected.json \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_local_expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_stock.py \
             > /tmp/scoped-sha256.txt
       - uses: actions/upload-artifact@v4
         if: always()
@@ -79,6 +94,8 @@ jobs:
             /tmp/historical-compare.json
             /tmp/native-consumer-fault.json
             /tmp/receiver-local.json
+            /tmp/receiver-redundancy.json
+            /tmp/receiver-redundancy-stock.json
             /tmp/scoped-sha256.txt
           if-no-files-found: warn
           retention-days: 30
