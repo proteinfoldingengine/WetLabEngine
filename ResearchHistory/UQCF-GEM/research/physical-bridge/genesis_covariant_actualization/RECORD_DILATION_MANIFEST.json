@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "aa55947d02330f58e2d96953295e7e32bd5650a3",
+  "files": [
+    {
+      "bytes": 10550,
+      "path": "MINIMAL_RECORD_DILATION.md",
+      "sha256": "544d22265edc64cc78f5b8861bbe75a08181a24b076ee7e19803df819dc3f1ec",
+      "git_blob_sha": "3d96f1354282121ed3fc76d57bff4f926bcb339f"
+    },
+    {
+      "bytes": 3326,
+      "path": "record_dilation.py",
+      "sha256": "de926a541e06dc097a76198cfe672df14530cbc9dfe65e36807b60f8976d47c5",
+      "git_blob_sha": "2b722dc944b0c36361265fcdc6e37bc2d841067b"
+    },
+    {
+      "bytes": 3474,
+      "path": "test_record_dilation.py",
+      "sha256": "6f3fed0056f69b593c5d908437b257323abaf11b685c64e2c94066ef0f3976dd",
+      "git_blob_sha": "64b653e18db587b5970b8c3506aba561bc9df1fb"
+    },
+    {
+      "bytes": 1831,
+      "path": "verify_record_dilation.py",
+      "sha256": "9e591edb3e5af2bea9f0c93e9329ee0a5580a538420dcb813ec4d1cc0d838730",
+      "git_blob_sha": "5f4a84a7ec9ea9be98ce194fb13be51e335b6c93"
+    },
+    {
+      "bytes": 752,
+      "path": "record_dilation_expected.json",
+      "sha256": "035df034df34301572a8d1e7915aac38e628aacc1c54d962393128e772020556",
+      "git_blob_sha": "3e5b0ede4f4aaa8583aed21fc09a5475960e8c9d"
+    }
+  ],
+  "verification": {
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "7 passed",
+    "scope": "record-dilation package only; repository-wide suite not run in this container"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_MINIMAL_RECORD_DILATION"
+}

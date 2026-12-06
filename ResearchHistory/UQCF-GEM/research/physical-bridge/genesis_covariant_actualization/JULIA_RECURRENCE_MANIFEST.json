@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "94071a8e8697e82a81648d230f99917fd1d79017",
+  "files": [
+    {
+      "bytes": 11551,
+      "path": "JULIA_DILATION_RECURRENCE_BOUNDARY.md",
+      "sha256": "3cb813ada53ae7cffa730df3d0bd7a516539569c305b8197c79ca11328b3659c",
+      "git_blob_sha": "b30057c407b33429d16444f922d7bb60a4d30393"
+    },
+    {
+      "bytes": 5056,
+      "path": "julia_recurrence.py",
+      "sha256": "12e1a35212a39e6a07433aa9fbde4c10848ff34324d5151efee96f062ac9e419",
+      "git_blob_sha": "77aad0be9d03cfa8e6284a7ded3904852e60922d"
+    },
+    {
+      "bytes": 3706,
+      "path": "test_julia_recurrence.py",
+      "sha256": "a4e3533cc9173b6d7577bd98d3c4821cb8e5597a3cc4891ad0499ec9c0ce1108",
+      "git_blob_sha": "11680608902bcfdf7dcfec2fad6e4a786150a02f"
+    },
+    {
+      "bytes": 295,
+      "path": "verify_julia_recurrence.py",
+      "sha256": "044863d64a98ec5e468657183de6cdd5e54ad9104728082990d8cc4c4471e76a",
+      "git_blob_sha": "a612a0bb9208ae755a76456221c8c099a0be71db"
+    },
+    {
+      "bytes": 597,
+      "path": "julia_recurrence_expected.json",
+      "sha256": "c80b626a99d6e6db353394c5272d93efa4daee77b3f87ab77d65e56212d3a264",
+      "git_blob_sha": "4968dc94e82469c85c10e8ddd595f1acb31fd2bd"
+    }
+  ],
+  "verification": {
+    "tdd_red": "PASS: test collection failed before implementation with ModuleNotFoundError",
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "7 passed",
+    "scope": "Julia-recurrence package only; repository-wide suite not run in this container"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_JULIA_RECURRENCE_BOUNDARY"
+}

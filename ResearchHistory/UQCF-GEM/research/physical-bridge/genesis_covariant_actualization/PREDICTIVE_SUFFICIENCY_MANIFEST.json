@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "2d335ecf4680884f6043a13179345a942e9a1e87",
+  "files": [
+    {
+      "path": "PREDICTIVE_SUFFICIENCY_CHATGPT_LINEAGE.md",
+      "git_blob_sha": "f7dcd4ee488ce10a0ae0666773c8396e7caaf6f9"
+    },
+    {
+      "bytes": 4428,
+      "path": "predictive_sufficiency.py",
+      "sha256": "63e82aef86e1b6b42b9acdb32b56e92e85c921b762ca6855ebcc0fc4a6c6ac5e",
+      "git_blob_sha": "7a37e1185b7a29445724cf9a6cdec3d9d83b0903"
+    },
+    {
+      "bytes": 2205,
+      "path": "test_predictive_sufficiency.py",
+      "sha256": "7a42ae44778628df2f68c069b53c50865c3490a4a94ef3fd1844b7c7aac7eac6",
+      "git_blob_sha": "a9577482654737ad6617a7d2a5d4768de214e882"
+    },
+    {
+      "bytes": 970,
+      "path": "verify_predictive_sufficiency.py",
+      "sha256": "68400106943b76a051249f50df40af984ba4e3b567f4ba98a8944304aeda1b2a",
+      "git_blob_sha": "bb0b71bfc65abd480288498923abb1e381935721"
+    },
+    {
+      "bytes": 497,
+      "path": "predictive_sufficiency_expected.json",
+      "sha256": "f6e05aaed989c182c48eda6996605b24f6e42f73e2b7c4c99a5bb512ea142996",
+      "git_blob_sha": "09eb5c34fbf90ebf9be5e0b62f835c0c4d0b4565"
+    }
+  ],
+  "verification": {
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "6 passed"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_PREDICTIVE_SUFFICIENCY_AND_CHATGPT_LINEAGE"
+}

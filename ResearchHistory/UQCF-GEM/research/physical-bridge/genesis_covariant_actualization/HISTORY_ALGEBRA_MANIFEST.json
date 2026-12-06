@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-02",
+  "parent_head": "bfc5c7824733aa53d95e95e46fa39102919cc387",
+  "files": [
+    {
+      "bytes": 13528,
+      "path": "HISTORY_ALGEBRA.md",
+      "sha256": "802d32236d533b0bb47e6464d5ef50602fe9c5f679a8a2c8223c1c71194bd3a2",
+      "git_blob_sha": "eb7d07616f10e52c3b5f81d063435301e11ed33b"
+    },
+    {
+      "bytes": 5545,
+      "path": "history_algebra.py",
+      "sha256": "176feab6e5b6865043636de7802848b7159ace42aee866bbc063c3ff19aaf1fe",
+      "git_blob_sha": "44dfe458bfb620ca219c2351f4d4c5fc1d133613"
+    },
+    {
+      "bytes": 3298,
+      "path": "test_history_algebra.py",
+      "sha256": "3678c558df4387571ab5e9d674c9550f5158b6eea5f002fb87f89dab3aab592b",
+      "git_blob_sha": "b3d5fde3f1d1bb1c99307dbd9e035e9629a01899"
+    },
+    {
+      "bytes": 3984,
+      "path": "verify_history_algebra.py",
+      "sha256": "ff40115f8af30b2fad2925c49d9aaf077fde59c68ce60382e7ad5df7758bf883",
+      "git_blob_sha": "5c93cb52c33549731c640c1f7dfc4659dbeb3501"
+    },
+    {
+      "bytes": 892,
+      "path": "history_algebra_expected.json",
+      "sha256": "abff4c56ae13fe2fedbea3abaadb69ddb96f2912b5df615e07509d6648288322",
+      "git_blob_sha": "b1ad0c2963845e68212609cab79a7b87b97090d4"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_HISTORY_ALGEBRA"
+}

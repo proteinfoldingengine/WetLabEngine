@@ -1,0 +1,34 @@
+{
+  "algebra_ranks": [
+    2,
+    4,
+    4,
+    4
+  ],
+  "bargmann_phase_minus": -0.785398163397,
+  "bargmann_phase_plus": 0.785398163397,
+  "branch_cp_map_error": 2.46519032882e-32,
+  "branch_probability": 0.125,
+  "bright_port_probability": 0.25,
+  "dark_port_norm": 2.77555756156e-17,
+  "edge_overlaps_minus": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "edge_overlaps_plus": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "loop_amplitude_minus": [
+    0.25,
+    0.25
+  ],
+  "loop_amplitude_plus": [
+    0.25,
+    -0.25
+  ],
+  "same_actualized_state_error": 2.46519032882e-32,
+  "status": "PASS"
+}

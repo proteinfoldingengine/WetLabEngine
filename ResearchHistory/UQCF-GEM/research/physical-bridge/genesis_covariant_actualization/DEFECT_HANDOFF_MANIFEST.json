@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "parent_head": "9a0cdcb56e2a5bb999d4b3936e208f82fe571549",
+  "files": [
+    {
+      "bytes": 13696,
+      "path": "DEFECT_HANDOFF_MULTIPLICITY_BOUNDARY.md",
+      "sha256": "53b49e8c86a3e0b2896a6962d00ad56815211a2e69e7455ea3649c8578fcbfd0",
+      "git_blob_sha": "1db72c554e7d25ce784832648a0192a491264802"
+    },
+    {
+      "bytes": 8769,
+      "path": "defect_handoff.py",
+      "sha256": "995844f80812c85deb7537dea874f83ce3f7747858c6ad2c546066671e519c05",
+      "git_blob_sha": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad"
+    },
+    {
+      "bytes": 3971,
+      "path": "test_defect_handoff.py",
+      "sha256": "200bc2d15940275f7c0a1936992ddadd78ade75f30fddcaf018ead46ffb4d360",
+      "git_blob_sha": "d82319b3280d41dcc6473f5a41847947db9ebd10"
+    },
+    {
+      "bytes": 295,
+      "path": "verify_defect_handoff.py",
+      "sha256": "044863d64a98ec5e468657183de6cdd5e54ad9104728082990d8cc4c4471e76a",
+      "git_blob_sha": "7a6a29d56a6a01b0da38948ce0ef4169d8cb564f"
+    },
+    {
+      "bytes": 791,
+      "path": "defect_handoff_expected.json",
+      "sha256": "7874fae0489fd08b5f26ce11aada6e5bcbc2590c9ac3a6357496632f1547e847",
+      "git_blob_sha": "bf5161344bb1eca47c77e04e84c8840dd9c050f4"
+    }
+  ],
+  "verification": {
+    "tdd_red": "PASS: test collection failed before implementation with ModuleNotFoundError; later result-packet extension failed import before implementation",
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "8 passed",
+    "scope": "defect-handoff package only; repository-wide suite not run in this container"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_DEFECT_HANDOFF_MULTIPLICITY_BOUNDARY"
+}
