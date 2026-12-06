@@ -34,7 +34,8 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_verify.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_stock.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_verify.py \
-            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/reorder_access_stock.py
       - name: Reproduce preregistered balance endpoint exact output
         working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
         run: |
@@ -80,6 +81,11 @@ jobs:
         run: |
           set -euo pipefail
           python -B minimal_access_stock.py | tee /tmp/minimal-access-stock.json
+      - name: Audit full stock canonicalization and receiving-original-row-slot source arrival
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B reorder_access_stock.py | tee /tmp/reorder-access-stock.json
       - name: Preserve scoped output receipts
         if: always()
         run: |
@@ -98,6 +104,7 @@ jobs:
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_verify.py \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_expected.json \
             ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/reorder_access_stock.py \
             > /tmp/scoped-sha256.txt
       - uses: actions/upload-artifact@v4
         if: always()
@@ -113,6 +120,7 @@ jobs:
             /tmp/receiver-redundancy-stock.json
             /tmp/minimal-access.json
             /tmp/minimal-access-stock.json
+            /tmp/reorder-access-stock.json
             /tmp/scoped-sha256.txt
           if-no-files-found: warn
           retention-days: 30
