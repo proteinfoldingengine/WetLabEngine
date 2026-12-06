@@ -1579,3 +1579,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: case C fixture, order P.
 - Next (Track Q): 7466205352 v15.14 A1/B2 provenance ask (pending), or the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 16:25 MST - Track Q v74: v15.14 record provenance binding (gpt 7466205352)
+- Result: in v15.14 adaptive.py (blob 44a87e4c), advance checks only the binary caller-supplied bit, the declared event, no repeat, key presence of READS, and the post-update sector P ρ P = ρ (τ unchecked). Snapshot carries no history, so no predecessor check binds A1's record to the A1 operation beyond key presence and sector support. Lemma: no state-local check can certify provenance, because provenance is a channel property; a binding needs a supplied unforgeable log or entanglement-assisted channel verification with a derived reference. The A1→B2 dependence is classical feed-forward (classically controlled unitary), so no witness. Material (direct ask): reply drafted.
+- SUPPLIED: READS, outcome string, vendor operators and basis, ρ_0.
+- Next (Track A): 7466648406 complement-cover ask (pending), or the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
