@@ -1,0 +1,94 @@
+{
+  "single": {
+    "sites": 29,
+    "edits": 171,
+    "peak": 0,
+    "probe": 69,
+    "earlier_equal_frames": [
+      21,
+      37
+    ],
+    "structural_candidates": 23,
+    "admitted_by_unit_excursion": 23,
+    "exact_rank_candidates": 21,
+    "unique_repairs_by_source_subtree": {
+      "6": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    "actual_next_edit": [
+      6,
+      2,
+      false
+    ]
+  },
+  "paired": {
+    "sites": 18,
+    "edits": 93,
+    "peak": 0,
+    "probe": 30,
+    "earlier_equal_frames": [
+      0,
+      4,
+      26
+    ],
+    "structural_candidates": 26,
+    "admitted_by_unit_excursion": 26,
+    "exact_rank_candidates": 24,
+    "unique_repairs_by_source_subtree": {
+      "6": [
+        6,
+        7,
+        8
+      ],
+      "9": [
+        9,
+        10,
+        11
+      ]
+    },
+    "actual_next_edit": [
+      6,
+      2,
+      false
+    ],
+    "role2_identical_window": [
+      10,
+      30
+    ],
+    "only_different_role": 0,
+    "two_positive_subtrees_minimum_edits": 2,
+    "successful_two_deletion_orders": 2
+  },
+  "fixed_receiver_from_entry": {
+    "stock_edits": 95,
+    "complete_receiver_window": [
+      0,
+      32
+    ],
+    "probe": 32,
+    "equal_earlier_frames": [
+      2,
+      6,
+      28
+    ],
+    "initial_membership_restored_after_pair": true,
+    "only_different_role_each_frame": 0
+  }
+}
