@@ -1,0 +1,132 @@
+{
+  "original_18_site": {
+    "stock_edits": 95,
+    "complete_receiver_window": [
+      0,
+      32
+    ],
+    "probe": 32,
+    "equal_earlier_frames": [
+      2,
+      6,
+      28
+    ],
+    "initial_membership_restored_after_pair": true,
+    "only_different_role_each_frame": 0
+  },
+  "structural_trigger_positive_control": true,
+  "presentations": [
+    {
+      "first_branch": "binary",
+      "probe": 34,
+      "primitive_edits": 103,
+      "terminal_frame": 103,
+      "cross_calls_between_worker_and_grade_reader": 0,
+      "structural_triggers_on_legal_losses": [
+        [
+          1,
+          3,
+          false
+        ],
+        [
+          6,
+          2,
+          false
+        ],
+        [
+          9,
+          2,
+          false
+        ]
+      ],
+      "arms": {
+        "root": {
+          "reader_accepts_at_probe": true,
+          "actual_first_cut": "binary",
+          "edits_to_compatible": null,
+          "terminal_reader_accepts": true
+        },
+        "parent": {
+          "reader_accepts_at_probe": true,
+          "actual_first_cut": "binary",
+          "edits_to_compatible": null,
+          "terminal_reader_accepts": false
+        },
+        "binary": {
+          "reader_accepts_at_probe": false,
+          "actual_first_cut": "binary",
+          "edits_to_compatible": 1,
+          "terminal_reader_accepts": false
+        },
+        "ternary": {
+          "reader_accepts_at_probe": false,
+          "actual_first_cut": "binary",
+          "edits_to_compatible": 8,
+          "terminal_reader_accepts": false
+        },
+        "both": {
+          "reader_accepts_at_probe": false,
+          "actual_first_cut": "binary",
+          "edits_to_compatible": 8,
+          "terminal_reader_accepts": false
+        }
+      }
+    },
+    {
+      "first_branch": "ternary",
+      "probe": 36,
+      "primitive_edits": 103,
+      "terminal_frame": 103,
+      "cross_calls_between_worker_and_grade_reader": 0,
+      "structural_triggers_on_legal_losses": [
+        [
+          1,
+          3,
+          false
+        ],
+        [
+          6,
+          2,
+          false
+        ],
+        [
+          10,
+          2,
+          false
+        ]
+      ],
+      "arms": {
+        "root": {
+          "reader_accepts_at_probe": true,
+          "actual_first_cut": "ternary",
+          "edits_to_compatible": null,
+          "terminal_reader_accepts": true
+        },
+        "parent": {
+          "reader_accepts_at_probe": true,
+          "actual_first_cut": "ternary",
+          "edits_to_compatible": null,
+          "terminal_reader_accepts": false
+        },
+        "binary": {
+          "reader_accepts_at_probe": false,
+          "actual_first_cut": "ternary",
+          "edits_to_compatible": 6,
+          "terminal_reader_accepts": false
+        },
+        "ternary": {
+          "reader_accepts_at_probe": false,
+          "actual_first_cut": "ternary",
+          "edits_to_compatible": 1,
+          "terminal_reader_accepts": false
+        },
+        "both": {
+          "reader_accepts_at_probe": false,
+          "actual_first_cut": "ternary",
+          "edits_to_compatible": 6,
+          "terminal_reader_accepts": false
+        }
+      }
+    }
+  ]
+}
