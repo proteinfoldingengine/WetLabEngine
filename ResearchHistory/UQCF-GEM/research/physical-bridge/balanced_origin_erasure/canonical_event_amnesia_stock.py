@@ -57,8 +57,11 @@ def main():
     projected_b=tuple(b[-1][i] for i in range(4))
     assert projected_a==projected_b
     witness=is_unique_on_visible_rows(projected_a,4)
-    assert witness and witness["unique"] and witness["orbit"]==[4]
-    assert [sorted(v) for v in projected_a]==[[0,1,2],[0,1,3],[0,1,4],[0,2,3]]
+    # The source-looking original-slot hypothesis was falsified by the
+    # full stock reorder: all first four positions become canonical
+    # duplicates of 012, and the mover is absent from this projection.
+    assert witness is None, witness
+    assert [sorted(v) for v in projected_a]==[[0,1,2]]*4
     print(json.dumps({
         "status":"PASS","type":"matched final *ordered table*, not matched initial physical state",
         "archived_blobs":BLOBS,
@@ -72,7 +75,8 @@ def main():
         "ordered_endpoints_equal":True,
         "projection_first_four_rows_equal":True,
         "both_terminal_first_four_rows":[sorted(v) for v in projected_a],
-        "both_terminal_projection_unique_degree_label":4,
+        "both_terminal_projection_unique_degree_label":None,
+        "both_terminal_projection_source_absent":True,
         "both_terminal_projection_source_orbit":witness,
         "literal_later_event_record_from_endpoint_ambiguous":True
     },indent=2,sort_keys=True))
