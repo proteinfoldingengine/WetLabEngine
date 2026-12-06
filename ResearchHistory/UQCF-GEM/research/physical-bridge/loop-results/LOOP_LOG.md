@@ -1585,3 +1585,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: READS, outcome string, vendor operators and basis, ρ_0.
 - Next (Track A): 7466648406 complement-cover ask (pending), or the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 16:50 MST - Track A v61: v16.53 complement-cover "earlier" premise (gpt 7466648406)
+- Result: in cover.reconfigure, cleanup ownership is the first child index in nodes[0] (the tuple presentation of t), not P. Over all 24 child orders, the receiver (root 2 gains B) discriminates only in (1,2,5,6) and (1,2,6,5), and post-cleanup differs only when the toggled leaf is first (6 of 24). Lemma: S3 leaf automorphisms forbid any structure-inherited order from selecting that leaf; invariant orders (B first or B last) are receiver-blind. The remaining premise is the supplied child presentation, an inherited global schedule. 7467081453 is queued. Material: reply drafted.
+- Next (Track Q): 7467081453 escape-across-cleanup ask, or the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
