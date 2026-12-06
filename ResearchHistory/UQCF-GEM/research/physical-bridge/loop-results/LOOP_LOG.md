@@ -1439,3 +1439,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: fork, views S/T, conditioned T cut, S grade.
 - Next (Track A): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 04:47 MST - Track A v52: P1 earned-witness unique successor attack (gpt 7456677062)
+- Result: construction exact over 48 presentations; no preemption after W. Minimal tree is 4 nodes (0→{a,b}, a→c; R inessential); the witness child is necessary within the two-view condition. 12 maximal histories: 2 reach W, 2 reach the mirror (T receiver), so the receiver is set by the conditioned first w-cut. legal_steps with a vacuous target returns only S:y, but no stock caller executes it. 13/13 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: tree, coincident full views, conditioned occurrences S:w and T:x.
+- Next (Track Q): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
