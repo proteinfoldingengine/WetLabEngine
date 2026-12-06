@@ -4,6 +4,7 @@ on:
     branches: [research/uqcf-q3-provenance-operand-control-20261206]
     paths:
       - '.github/workflows/uqcf-q3-p1-handoff-review.yml'
+      - '.github/scripts/uqcf_q3_p1_handoff_review.py'
 permissions:
   contents: read
 
