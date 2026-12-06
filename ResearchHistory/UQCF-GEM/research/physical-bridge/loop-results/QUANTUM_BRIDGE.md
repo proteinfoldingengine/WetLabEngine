@@ -343,3 +343,6 @@ Consolidated Q47–Q51 table (see 2026-12-05_1543_trackQ_v52_RESULT.md). Q52: cl
 
 ## 2026-12-05 16:15 MST - A v42
 Lemma QB-K (Q52 frozen): H1+H2+H3 ⇒ even in φ; each hypothesis necessary (mutation table in 2026-12-05_1615_trackA_v42_RESULT.md). Local, unreviewed.
+
+## 2026-12-05 17:17 MST - Q v53
+Matched M5 arms R-fixed-isomorphic; the minimal missing structure (acquisition + pre-held external identity) is classical; QB-K applies; obligations stay separate. Local, unreviewed.

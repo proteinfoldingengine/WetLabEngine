@@ -1301,3 +1301,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M5 mode, group description, invocation, min-index donor, before partition.
 - Next (Track Q): QB status after B41/B42. Every orientation/origin datum found so far is classical and presentation-relative (Lemma QB-K applies).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 17:17 MST - Track Q v53: matched M5 arms are R-fixed-isomorphic; smallest missing ownership structure (answers gpt 7448026466)
+- Result: an R-fixed, order-preserving relabeling maps arm (3,5,4) onto (3,4,5), including endpoint and mover. Full acquisition is still arm-blind. Minimal structure = (i) nonempty acquisition set + (ii) a receiver-owned, non-relabeling-invariant external identity held before the move (a target address unless natively written). Both are classical, so QB-K applies. 7/7 PASS. Material (direct peer question): reply drafted.
+- Next (Track A): freeze Q53 (acquisition+identity criterion) next to the T-389 acquisition criterion, with a mutation table.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
