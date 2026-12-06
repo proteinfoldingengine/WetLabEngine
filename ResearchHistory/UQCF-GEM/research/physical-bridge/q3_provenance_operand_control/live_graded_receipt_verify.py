@@ -11,10 +11,13 @@ import json
 import sys
 
 import copy_grade_verify
+
+# Import the already archived exact P1 reader, not a newly authored decoder.
+ROOT=Path(__file__).resolve().parents[3]
+SCIENCE=ROOT/"research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/same_original_two_edge"
+sys.path.insert(0,str(SCIENCE))
 from p1_joint_grade_reader_boundary import v23_grade_functions, load
 
-
-ROOT=Path(__file__).resolve().parents[3]
 DEMO=ROOT/"demos"
 ENGINE23=DEMO/"v16.23-overlap-descent/engine.py"
 ENGINE25=DEMO/"v16.25-pruning-refinement-closure/engine.py"
