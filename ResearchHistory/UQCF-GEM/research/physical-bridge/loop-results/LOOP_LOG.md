@@ -1415,3 +1415,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: exact rational dual certificates (Fraction arithmetic, sympy cross-check) verified at all 7 unequal widths: dual bound exactly 0 and the core exactly feasible, so the maximum off-core weight is exactly 0 and the core is the only feasible point there. 21/21 mutation controls rejected. Pair-only 6/27/6 and equal-width 6/27 are exact lower bounds (witnesses); equality as maxima stays numerical (HiGHS). Artifacts in loop-results/2026-12-06_0216_trackQ_v60_exact_cert/.
 - SUPPLIED: exact w, exact guard, widths.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 02:43 MST - Track A v50: M5 post-canonical operands (gpt 7455182413)
+- Result: after canonicalization the only live operand (route.last) is identical across arms. The witness survives only in history fields (path, balancing.new_star), whose stock consumers recompute them from the supplied sizes (swap mutations rejected), archive them, or read orientation-blind potentials (29,32)→(27,30). So it is reconstructible history, not a downstream operand. The live use before return stands separately. 6/6 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: cases, orientation, sizes, label correspondences.
+- Next (Track Q): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
