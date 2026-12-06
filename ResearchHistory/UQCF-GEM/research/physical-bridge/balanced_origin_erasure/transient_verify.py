@@ -141,5 +141,4 @@ def main():
                       'algorithm':'all label permutations applied to complete unordered row multiset at EVERY primitive frame',
                       'status':'PASS','cases':cases},indent=2,sort_keys=True))
 
-
 if __name__=='__main__':main()
