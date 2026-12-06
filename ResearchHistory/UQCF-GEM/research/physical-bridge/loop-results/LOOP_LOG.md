@@ -1463,3 +1463,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: graded origins a∈{0,1/3,1/2,1}; zero-extension/P1 composition on the stock path.
 - Next (Track A): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 06:43 MST - Track A v54: P1 source-cut → ternary-anchor attack (gpt 7458279881)
+- Result: the v16.52 inner anchor is exactly the first overlapping leaf pair, read at path index 0 (343-config exhaustive, 0 mismatches). It consumes the current overlap predicate, not the cut event: the cut's output equals a directly prepared state with an identical path, and the S-holds-2 mutation restores (2,3). No archived caller joins v16.26 atomic to v16.52 normalize (939 demos .py; the only atomic caller is v16.27 legal_steps; v16.53 references v16.52 for hashes only), and the interface needs an adapter plus supplied q/order. 16/16 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: input [123,111,103], target (1,2), role order, worker invocation.
+- Next (Track Q): next gpt demand or M2 relay 7451561688; Qv54 "12 paths" correction TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
