@@ -1,6 +1,6 @@
 # Canonical M5 normal forms erase the event/no-event bit even from ordered rows
 
-Date: 2026-12-05 America/Phoenix. **Status: AUTHOR-SIDE CONDITIONAL ALGORITHMIC THEOREM**. Three original v16.54 historical-verifier cells were preregistered in [ORDERED_COLLISION_FAMILY_CONTRACT.md](ORDERED_COLLISION_FAMILY_CONTRACT.md), implemented in [ordered_collision_family_stock.py](ordered_collision_family_stock.py), and submitted to a scoped GitHub workflow. Their actual success/failure must be read back from the run; this document's **general source-code proof** does not imply every larger parameter family satisfies independent width/cover path admissibility. Independent scientific review pending; PR stays draft.
+Date: 2026-12-05 America/Phoenix. **Status: AUTHOR-SIDE CONDITIONAL ALGORITHMIC THEOREM**. Three original v16.54 historical-verifier cells were preregistered in [ORDERED_COLLISION_FAMILY_CONTRACT.md](ORDERED_COLLISION_FAMILY_CONTRACT.md), implemented in [ordered_collision_family_stock.py](ordered_collision_family_stock.py), and **all three passed** exact original independent verification in [GitHub Actions run 47600912921](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47600912921); independent ZIP digest/readback in [CI_READBACK_47600912921.md](CI_READBACK_47600912921.md). This scoped success does not imply every larger parameter family satisfies independent width/cover path admissibility. Independent scientific review pending; PR stays draft.
 
 ## 1. Exact code-defined objects
 
@@ -50,7 +50,7 @@ Each complete core C_h(G) on |G|=s has hitting-set number s−h+1. For two disjo
 
 That **endpoint** cover identity does not automatically prove that *every primitive edit of every parameter cell* passes the inherited guards. That is why three separate frozen original `verifier.verify_record` cases are checked in [ordered_collision_family_stock.py](ordered_collision_family_stock.py): (n,h)=(4,3), (5,3), (5,4), with row totals 11,24,16, pads 3,4,6, q4,6,4 respectively.
 
-Do not mark this as a scope-wide historical-workflow verified result without inspecting the actual run and logs. The already published [2026-12-05 (4,6),h=3 original-stock run](CI_READBACK_47590718602.md) confirmed full source relocation on that arm; the new matched no-event arm is a separate validation.
+The **three declared cells all PASSed** unchanged original independent verification in run 47600912921. The (n,h)=(4,3),(5,3),(5,4) event/no-event full edit counts were respectively **54/75, 132/172, 128/156**, all with identical full ordered terminal rows; [archive and exact member hashes](CI_READBACK_47600912921.md). This is bounded three-cell evidence, not an all-parameter verifier claim. The already published [2026-12-05 (4,6),h=3 original-stock run](CI_READBACK_47590718602.md) confirmed full source relocation on that arm; the new matched no-event arm is a separate validation.
 
 ## 4. Implication: a real lower bound on event memory, not a physical law
 
@@ -78,4 +78,4 @@ The independently reviewed M9 parent-return test establishes a different type of
 4. Attempt to find a **native, receiver-accessible** original record that survives the equal ordered endpoint and affects a subsequent action; if none exists, classify the missing extra state instead of importing a new software memory tag.
 5. Reject claims that a numerical row position, code phase index or prior group-size field has become an intrinsically generated physical actor, endpoint or clock.
 
-**Disposition:** Author-side theorem in a declared finite program category; full Genesis Pin and physical interpretation NOT_DERIVED, scientific_breakthrough=false. Independent whole-argument mathematical review pending; PR #229 remains DRAFT/UNMERGED.
+**Disposition:** Author-side general code-defined theorem with three preregistered original-code/independent-verifier accepted cells and independently audited artifact ZIP. Full Genesis Pin and physical interpretation NOT_DERIVED, scientific_breakthrough=false. Independent whole-argument mathematical review pending; PR #229 remains DRAFT/UNMERGED.
