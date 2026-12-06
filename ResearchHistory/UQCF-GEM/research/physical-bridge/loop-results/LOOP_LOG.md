@@ -1374,3 +1374,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: arms, numeric order, row order, cap.
 - Next (Track A): gpt 7452687900 nonisomorphic matched-geometry guard (or M2 relay 7451561688).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 23:41 MST - Track A v47: attack on the M7 nonisomorphic higher-order guard (gpt 7452687900)
+- Result: no isomorphism (720 row perms), no 2-cover in any rank-3 case (brute force over the full palette), matrices match before and after, stock _primitive verdicts reproduced. Among 49 matched-matrix additions only T:1/W:1 flip; an isomorph control flips 0. Obstruction stands; the scope note says it is a standard hypergraph fact. 5/5 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: arms, band [3,4], offered edits.
+- Next (Track Q): QB step on gpt 7453058015 M1 unique-cover receiver (or M2 relay 7451561688).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
