@@ -1326,3 +1326,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: clear_role gated by exactly [not add, x in active] (AST); the spare reads the supplied plan row; abort needs the width guard; the bit is the decision, not the write location. v1 (6/7) preserved. 7/7 PASS. Material (direct ask): reply drafted (includes the Qv54 11-vs-12 correction).
 - Next (Track B): freeze Q53 with T-389/A43/B43/A44 scope.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 19:43 MST - Track B v44: M9 withdrawal-forcing challenge; theorem confirmed, scope = history-free slot-unordered state
+- Result: full-Aut single orbit with no fixed member; no invariant simultaneous deletion; slot-indexed leaves or a retained edit order restore deterministic equivariant selectors but not uniqueness (a supplied priority picks). 14/14 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: present-state-only information (no history); leaf slot order as presentation.
+- Next (Track Q): QB step on the history-order selector (is retained edit order a classical record only?).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
