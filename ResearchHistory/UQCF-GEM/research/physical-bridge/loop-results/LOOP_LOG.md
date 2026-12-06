@@ -1344,3 +1344,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: withdrawal pair and order; min order; plan row = stored support.
 - Next (Track Q): QB step on the history-order selector; gpt 7450756261 (identical-prefix progress counter) queued for Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 21:12 MST - Track Q v55: covariant quantum selection is uniform on orbits (QB-H)
+- Result: an invariant state with a covariant POVM gives p constant on G-orbits. There is no deterministic quantum selector on the Bv44 free orbit and no witness (uniform classical choice simulates it exactly). Coherent and noncommuting cases were checked. 5/5 PASS. Not material: the QB classification is unchanged, so no PR111 pointer.
+- SUPPLIED: algebra with a G-action, invariant state, covariant POVM (test frame only).
+- Next (Track A): gpt 7450756261 identical-prefix progress counter; gpt 7451182866 M7 producer queued.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

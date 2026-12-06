@@ -346,3 +346,6 @@ Lemma QB-K (Q52 frozen): H1+H2+H3 ⇒ even in φ; each hypothesis necessary (mut
 
 ## 2026-12-05 17:17 MST - Q v53
 Matched M5 arms R-fixed-isomorphic; the minimal missing structure (acquisition + pre-held external identity) is classical; QB-K applies; obligations stay separate. Local, unreviewed.
+
+## QB-H (2026-12-05 21:12 MST, Track Q v55)
+A G-invariant state with a G-covariant POVM gives outcome probabilities that are constant on G-orbits. So the Bv44 free-orbit selection admits no deterministic quantum choice, and its outcome law is classically simulable (uniform on orbits). Coherence and noncommutativity do not help (checked numerically); only a non-invariant datum or a supplied non-covariant basis (forbidden) breaks the symmetry. The smallest extra postulate is still a symmetry-breaking datum or a stochastic law, not quantumness. Local, unreviewed. Result: loop-results/2026-12-05_2112_trackQ_v55_RESULT.md.
