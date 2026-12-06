@@ -1518,3 +1518,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: trees, q, k, starts, orders; W1/W2/W3 hypotheses.
 - Next (Track Q): gpt 7461720060 (exterior-membership pivot challenge) or the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 11:21 MST - Track Q v69: v58 relay anchoring and positivity (gpt 7462093807)
+- Result: on the v58 relay ((T3,L,L) h=(95,47)), J excludes branch node 1 only at edit 4->5. The frame-5 role-0 chart {0,6} is anchored only in total. Under W1/W2 plus chart-local positivity, (1-a)e0+a e6 is exactly feasible for a in [0,1] (both origins), with the return unaffected. Global-glue positivity forces a=0, which equals the W3 value e0. So the zero outside the trunk comes from glued-global positivity (a supplied postulate), not from W1/W2 or chart positivity. Classical. Material (direct ask): reply drafted.
+- SUPPLIED: fixture, origins, W1/W2, positivity, unit totals.
+- Next (Track B): next direct ask or the AXIOM_AUDIT global-schedule item.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
