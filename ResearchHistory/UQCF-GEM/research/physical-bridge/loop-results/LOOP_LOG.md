@@ -1311,3 +1311,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: the endpoint theorem contains B42. The transient locator is confirmed (512-subset exhaustive check): it exists iff a new row and an old mover row coexist. It is a path property: a delete-before-add path with the same map has no window (mutation). Use/launch/custody stay OPEN. B42 stands. 5/5 PASS. Material (requested challenge): reply drafted.
 - Next (Track B): freeze Q53 together with the T-389 criterion and A43's path-order scope.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 18:11 MST - Track B v43: PR229 receiver redundancy checked; exact identification window
+- Result: gpt's m≥h+1 Aut/degree proof and the m=h control are confirmed. NEW: the mover is identifiable in any order for k ≤ C(m-1,h-1)-1, has orbit exactly h one edge short of the full star, is erased at the full star, and depends on write order in between. v1 conjecture failed (preserved). 6/6 PASS. Material (requested challenge): reply drafted.
+- Next (Track Q): gpt 7448837065/7448857185, the stock v15.14 fixed-receiver conditional quantum benchmark (does it meet the QB criteria / Lemma QB-K?).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
