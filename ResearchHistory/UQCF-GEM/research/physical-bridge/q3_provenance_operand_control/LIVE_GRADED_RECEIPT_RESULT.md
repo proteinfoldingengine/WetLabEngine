@@ -1,6 +1,6 @@
 # The q3 receiver has a unique P1-compatible grade at the actual first live support copies—but the worker never reads it
 
-**Date:** 2026-12-06 America/Phoenix. **Status:** Scoped author mathematical derivation prospectively registered in [LIVE_GRADED_RECEIPT_CONTRACT.md](LIVE_GRADED_RECEIPT_CONTRACT.md). Exact original-code replay and original v16.23 grade reader test in [live_graded_receipt_verify.py](live_graded_receipt_verify.py); **look up its GitHub Actions result before asserting a PASS**. Independent whole-argument scientific review is separate and pending. Draft PR #230; `native_bridge=NOT_DERIVED`, no physical/quantum/geometry claim.
+**Date:** 2026-12-06 America/Phoenix. **Status:** Scoped author mathematical derivation prospectively registered in [LIVE_GRADED_RECEIPT_CONTRACT.md](LIVE_GRADED_RECEIPT_CONTRACT.md). Exact original-code replay and original v16.23 grade reader test in [live_graded_receipt_verify.py](live_graded_receipt_verify.py) **PASSED** in [run 47671739801](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47671739801) and was independently reproduced as part of full [run 47672019942](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47672019942), with exact downloaded evidence in [CI_READBACK_47672019942.md](CI_READBACK_47672019942.md). Independent whole-argument scientific review is separate and pending. Draft PR #230; `native_bridge=NOT_DERIVED`, no physical/quantum/geometry claim.
 
 ## 1. Why this is not a repeat of the previous handoff result
 
@@ -79,7 +79,7 @@ Thus an operation that checks compatibility **only after** the donor has relinqu
 
 ## 5. Reproducibility and falsifiers
 
-The [preregistered test](LIVE_GRADED_RECEIPT_CONTRACT.md) performs:
+The [preregistered test](LIVE_GRADED_RECEIPT_CONTRACT.md) performed and PASSED:
 - Original pinned v16.53 q3 A/B replay plus unchanged independent verifier, exact original signed edit list and prefix-closed role views;
 - Original pinned v16.23 `push/glue_many` and v16.25 `push_between`, without inventing a new grading rule;
 - Five exact fractional original sources a=0,1/4,1/2,3/4,1 and **all** receiver grade candidates b in that grid at frame20;
