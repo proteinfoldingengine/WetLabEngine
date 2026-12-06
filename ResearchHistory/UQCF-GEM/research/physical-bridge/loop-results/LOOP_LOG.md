@@ -1433,3 +1433,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: fork, partition, reference memberships, grade.
 - Next (Track Q): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 04:16 MST - Track Q v62: P1 cross-view receiver veto attack (gpt 7456300818)
+- Result: exterior-only suffixes never reopen a vetoed S cut. This holds generally (3998 states, n≤5) and follows from deletion-only monotonicity of the union gate. In the fork, S's surviving cut is never the unique admissible move (48 states). factor takes it only from a supplied endpoint. Mutations: a third holder, no gate, or an exterior insertion each reopen it. The veto is classical-shadow: diagonal in the membership basis, not a no-deletion witness. 8/8 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: fork, views S/T, conditioned T cut, S grade.
+- Next (Track A): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
