@@ -1,0 +1,263 @@
+{
+  "fixtures": [
+    {
+      "sites": 19,
+      "forks": [
+        3
+      ],
+      "stock_edits": 103,
+      "stock_peak": 0,
+      "source": 6,
+      "site2_last_continuous_role2_loss": 58,
+      "pre_loss_faithful_control_edits": 15,
+      "post_loss_fork_lower_bound": 1,
+      "terminal_min_edits_for_faithful_donor": 5,
+      "terminal_min_peak_for_faithful_donor": 1,
+      "point_sources": {
+        "already_faithful": 4,
+        "recoverable_at_peak_k": 14,
+        "lost_last_holder": 1
+      },
+      "supplied_reordered_calls": [
+        126,
+        126
+      ],
+      "final_joint_source_after_reordered_calls": 0
+    },
+    {
+      "sites": 23,
+      "forks": [
+        4,
+        7
+      ],
+      "stock_edits": 109,
+      "stock_peak": 0,
+      "source": 10,
+      "site2_last_continuous_role2_loss": 64,
+      "pre_loss_faithful_control_edits": 21,
+      "post_loss_fork_lower_bound": 2,
+      "terminal_min_edits_for_faithful_donor": 9,
+      "terminal_min_peak_for_faithful_donor": 2,
+      "point_sources": {
+        "already_faithful": 4,
+        "recoverable_at_peak_k": 17,
+        "lost_last_holder": 2
+      },
+      "supplied_reordered_calls": [
+        142,
+        142
+      ],
+      "final_joint_source_after_reordered_calls": 0
+    },
+    {
+      "sites": 31,
+      "forks": [
+        5,
+        8,
+        12,
+        15
+      ],
+      "stock_edits": 121,
+      "stock_peak": 0,
+      "source": 18,
+      "site2_last_continuous_role2_loss": 76,
+      "pre_loss_faithful_control_edits": 33,
+      "post_loss_fork_lower_bound": 4,
+      "terminal_min_edits_for_faithful_donor": 17,
+      "terminal_min_peak_for_faithful_donor": 4,
+      "point_sources": {
+        "already_faithful": 4,
+        "recoverable_at_peak_k": 23,
+        "lost_last_holder": 4
+      },
+      "supplied_reordered_calls": [
+        174,
+        174
+      ],
+      "final_joint_source_after_reordered_calls": 0
+    },
+    {
+      "sites": 47,
+      "forks": [
+        6,
+        9,
+        13,
+        16,
+        21,
+        24,
+        28,
+        31
+      ],
+      "stock_edits": 145,
+      "stock_peak": 0,
+      "source": 34,
+      "site2_last_continuous_role2_loss": 100,
+      "pre_loss_faithful_control_edits": 57,
+      "post_loss_fork_lower_bound": 8,
+      "terminal_min_edits_for_faithful_donor": 33,
+      "terminal_min_peak_for_faithful_donor": 8,
+      "point_sources": {
+        "already_faithful": 4,
+        "recoverable_at_peak_k": 35,
+        "lost_last_holder": 8
+      },
+      "supplied_reordered_calls": [
+        238,
+        238
+      ],
+      "final_joint_source_after_reordered_calls": 0
+    }
+  ],
+  "role_order_control_23_sites": {
+    "faithful": [
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ]
+    ],
+    "returned_parent": [
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "refused": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        3
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        2,
+        3,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        0,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        0,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ]
+  }
+}
