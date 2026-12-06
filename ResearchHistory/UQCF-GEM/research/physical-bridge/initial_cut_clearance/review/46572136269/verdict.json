@@ -1,0 +1,21 @@
+{
+  "constructive_analysis": [
+    "The 165,888-presentation classification of the 18-site object is correctly derived from 24 H orders, 24 U orders, 2 B orders, 2 S orders, 2 V orders, 6 T orders, and 6 palettes. The formula correctly predicts the 4,608, 13,824, 36,864, and 110,592 counts based on the H singletons' positions and the palette priorities, which is corroborated by the exhaustive independent enumeration in `independent.py`.",
+    "The 27-site preparation successfully isolates the first edit as a genuine source cut (removal of 2 at S). The omission control (suppressing this single deletion) results in a path of 61 edits compared to the factual 63 edits, verifying the causal comparison.",
+    "At the native guard (frame 60), the factual and held-bit paths agree at 26 of 27 sites, differing only at leaf 18 (holding {3} vs {2}). This single-tip difference determines whether the worker writes the physical 2 there, proving the receiver's dependence on the earlier cut without relying on cross-label correspondence.",
+    "The supplemental V preparation (using permutation f) creates an exact isomorphism between the initial 27-site holdings and the factual holdings at frame 108. The exact one-step menus map bijectively (10 additions, 1 deletion).",
+    "The first edit is the removal of 2 at S, while the edit at frame 108 is the addition of 2 at leaf 18. Since the unordered ranked holding structure is isomorphic, a single-valued, relabeling-equivariant next-edit rule cannot deterministically produce both choices. This proves that the ordered program inputs, call phase, and retained fields are strictly necessary for the worker's behavior.",
+    "The preregistration sequence (ACTIVATION_CONTRACT.md and CONTRACT.md) accurately predicts the outcomes tested and verified in RESULT.md and the accompanying scripts, confirming the integrity of the research process."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The obstruction to equivariant deterministic next edits applies specifically to the unordered ranked holding structure and exact one-step menus. It does not preclude deterministic behavior when the full ordered program inputs, call phase, and additional retained fields are included.",
+    "The findings are specific to the v16.53 worker and the constructed 18-site and 27-site topologies.",
+    "The isomorphism requires a specific vertex permutation exchanging the second and third leaves of each K star, along with the label permutation f, and is external proof evidence not used by the factual worker."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Formalize the exact ordered state, retained fields, and call phase required to deterministically break the unordered isomorphism and uniquely specify the next edit.",
+  "verdict": "ACCEPTED"
+}
