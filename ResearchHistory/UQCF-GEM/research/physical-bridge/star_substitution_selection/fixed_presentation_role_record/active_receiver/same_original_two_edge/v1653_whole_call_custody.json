@@ -1,0 +1,116 @@
+{
+  "initial": [
+    [
+      8159,
+      1,
+      111,
+      3
+    ],
+    [
+      8159,
+      1,
+      47,
+      3
+    ]
+  ],
+  "return_offsets": [
+    [
+      0,
+      16
+    ],
+    [
+      1,
+      17
+    ]
+  ],
+  "edits": [
+    54,
+    55
+  ],
+  "peak_excursion": 0,
+  "common_membership_frames": 55,
+  "trace_equal": true,
+  "inner_full_offsets": [
+    8
+  ],
+  "outer_full_offsets": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "original_route": [
+    {
+      "offset_with_original": 0,
+      "offset_without_original": 1,
+      "owner": 6,
+      "masks": [
+        64,
+        0
+      ]
+    },
+    {
+      "offset_with_original": 1,
+      "offset_without_original": 2,
+      "owner": 2,
+      "masks": [
+        68,
+        4
+      ]
+    },
+    {
+      "offset_with_original": 16,
+      "offset_without_original": 17,
+      "owner": 2,
+      "masks": [
+        68,
+        4
+      ]
+    },
+    {
+      "offset_with_original": 32,
+      "offset_without_original": 33,
+      "owner": 2,
+      "masks": [
+        108,
+        44
+      ]
+    },
+    {
+      "offset_with_original": 33,
+      "offset_without_original": 34,
+      "owner": 1,
+      "masks": [
+        110,
+        46
+      ]
+    },
+    {
+      "offset_with_original": 34,
+      "offset_without_original": 35,
+      "owner": 0,
+      "masks": [
+        111,
+        47
+      ]
+    },
+    {
+      "offset_with_original": 54,
+      "offset_without_original": 55,
+      "owner": 0,
+      "masks": [
+        111,
+        47
+      ]
+    }
+  ],
+  "final_membership": [
+    8159,
+    47,
+    1,
+    1
+  ]
+}

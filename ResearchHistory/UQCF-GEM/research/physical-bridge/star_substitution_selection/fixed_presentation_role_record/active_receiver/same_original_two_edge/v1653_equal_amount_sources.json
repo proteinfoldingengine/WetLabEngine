@@ -1,0 +1,128 @@
+[
+  {
+    "eligible_depths": 2,
+    "selected": 1,
+    "distinct_origin_packets": 2,
+    "common_membership_suffix_from": 2,
+    "common_all_site_grade_suffix_from": 6,
+    "first_release_edit": 7,
+    "return_offset": 30,
+    "receiver_release_edit": 47,
+    "parent_release_edit": 48,
+    "common_frames": 79,
+    "complete_edits": 84,
+    "transfer_sizes": [
+      3,
+      6,
+      7
+    ]
+  },
+  {
+    "eligible_depths": 3,
+    "selected": 1,
+    "distinct_origin_packets": 3,
+    "common_membership_suffix_from": 4,
+    "common_all_site_grade_suffix_from": 9,
+    "first_release_edit": 10,
+    "return_offset": 37,
+    "receiver_release_edit": 54,
+    "parent_release_edit": 55,
+    "common_frames": 91,
+    "complete_edits": 99,
+    "transfer_sizes": [
+      4,
+      7,
+      8
+    ]
+  },
+  {
+    "eligible_depths": 4,
+    "selected": 2,
+    "distinct_origin_packets": 6,
+    "common_membership_suffix_from": 5,
+    "common_all_site_grade_suffix_from": 11,
+    "first_release_edit": 12,
+    "return_offset": 43,
+    "receiver_release_edit": 60,
+    "parent_release_edit": 61,
+    "common_frames": 103,
+    "complete_edits": 113,
+    "transfer_sizes": [
+      6,
+      9,
+      10
+    ]
+  },
+  {
+    "eligible_depths": 5,
+    "selected": 2,
+    "distinct_origin_packets": 10,
+    "common_membership_suffix_from": 7,
+    "common_all_site_grade_suffix_from": 14,
+    "first_release_edit": 15,
+    "return_offset": 50,
+    "receiver_release_edit": 67,
+    "parent_release_edit": 68,
+    "common_frames": 115,
+    "complete_edits": 128,
+    "transfer_sizes": [
+      7,
+      10,
+      11
+    ]
+  },
+  {
+    "eligible_depths": 6,
+    "selected": 3,
+    "distinct_origin_packets": 20,
+    "common_membership_suffix_from": 8,
+    "common_all_site_grade_suffix_from": 16,
+    "first_release_edit": 17,
+    "return_offset": 56,
+    "receiver_release_edit": 73,
+    "parent_release_edit": 74,
+    "common_frames": 127,
+    "complete_edits": 142,
+    "transfer_sizes": [
+      9,
+      12,
+      13
+    ]
+  },
+  {
+    "eligible_depths": 7,
+    "selected": 3,
+    "distinct_origin_packets": 35,
+    "common_membership_suffix_from": 10,
+    "common_all_site_grade_suffix_from": 19,
+    "first_release_edit": 20,
+    "return_offset": 63,
+    "receiver_release_edit": 80,
+    "parent_release_edit": 81,
+    "common_frames": 139,
+    "complete_edits": 157,
+    "transfer_sizes": [
+      10,
+      13,
+      14
+    ]
+  },
+  {
+    "eligible_depths": 8,
+    "selected": 4,
+    "distinct_origin_packets": 70,
+    "common_membership_suffix_from": 11,
+    "common_all_site_grade_suffix_from": 21,
+    "first_release_edit": 22,
+    "return_offset": 69,
+    "receiver_release_edit": 86,
+    "parent_release_edit": 87,
+    "common_frames": 151,
+    "complete_edits": 171,
+    "transfer_sizes": [
+      12,
+      15,
+      16
+    ]
+  }
+]

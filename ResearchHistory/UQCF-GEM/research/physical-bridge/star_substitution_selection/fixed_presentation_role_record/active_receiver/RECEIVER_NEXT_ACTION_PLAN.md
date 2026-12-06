@@ -1,0 +1,13 @@
+# Fixed receiver before delivery and its first subsequent action
+
+This registration follows the forced-source result at f847464b535c7347db7df87d1cc1d3db494aae7f and the source review of the missing v16.52 to v15.56 grade handoff. Use only the unchanged recursive worker and its archived verifier. The tests below have not yet run.
+
+## Upward delivery of original units
+
+Pair the existing A-only, extra-left and extra-right examples within each of the 576 presentations. Compare the first A-to-root loss of role 1 carrying originals. Match the root's initial complete role and origin state, its whole tagged custody immediately before the loss, the topology, ranks, palette convention and source edge. Also test equality of the whole native membership table immediately before and after the loss. Predict different packet size or identity, but equal first subsequent immediate-child edit and equal whole projected suffix. Separately compare the very next global edit and entire global suffix, treating termination as an outcome. Retain any mismatches or unequal preconditions. Those stronger equality checks are hypotheses. Use the archived exact P1 push and do not pass its output back into the worker.
+
+## Existing parent-to-child call as a directional control
+
+Use root children A, B, C. A has two leaves and holds roles 0,1,2. B is a leaf holding 0 in one arm and 1 in the other. C holds 3. A's two leaves initially hold only 2. In each paired presentation supply identical ranks derived from the input and the same invocation. The only shared pair at the root should be A/B, with common role switching 0 to 1. The root's existing call to A should put that role first. Predict that the first actual edit inside A adds that role to its first presented leaf in both arms. Verify the same complete receiver subtree and original-state preparation, the actual recursive arguments in physical labels, all terminal checks, and the absence of any direct prior edit to A. Vary all child and role orders. Switch B back for a restoration control. The communicated order is part of the archived call. It is a distinct input from the upward P1 packet.
+
+Repeat with a fixed asymmetric receiver whose second physical leaf also holds 0. It distinguishes the two role names intrinsically. Report the results separately by which physical leaf is visited first, and by whether that leaf already holds 0. Do not require unanimity. For any divergent next actions, check if changing only the ordered role assignment to the otherwise identical archived child call reproduces the first physical write. This isolated argument check is a diagnostic. Credit actual delivery only to complete outer calls.

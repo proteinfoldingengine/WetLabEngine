@@ -1,0 +1,7 @@
+# Follow the receiver's original units to the terminal table
+
+This terminal prediction was written after the single-pass anchor census and before executing the registered gain/release example. Extend its P1 observation all the way through the same outer v16.52 invocation. Track the common b originals born in A's subtree. Match the tree, palette, presentation, ranks, and full verified terminal membership tables across the release and retain arms.
+
+P has width one. In release, P is normalized with a first, so the subsequent outer trim of b at P should send every original b from A's subtree to R. Gains cannot move an original back down. In retain, b is leading at P and its whole subtree keeps its b originals until the outer rank-two transport. If the canonical outer target for P is b, those originals should remain at their birth sites through return. If the target for P differs, its one-slot b-to-target substitution should send them all to R. Therefore exactly the presentations targeting b at P should retain a terminal original-owner difference, despite identical complete terminal membership tables. With equally represented global role permutations, predict one third at each shape. This is a custody outcome in the specified P1 lift, not a later decision based on custody.
+
+Use a three-site binary receiver, a seven-site balanced binary receiver and a nine-site depth-four binary comb. Exhaust every sibling order within each fixed shape and all permutations of the three palette roles. Compare all actual custody owners against the prediction at return.

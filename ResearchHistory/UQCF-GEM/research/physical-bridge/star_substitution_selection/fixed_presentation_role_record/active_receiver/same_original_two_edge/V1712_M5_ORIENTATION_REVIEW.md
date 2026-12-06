@@ -1,0 +1,11 @@
+# M5 orientation record: independent review and publication audit
+
+**ACCEPTED** for the archive, exact triple and pair-count arguments, and tested stock entry behavior. Not a native direction generator, stock V1712 bridge, or physical finding.
+
+- [Science snapshot](https://github.com/proteinfoldingengine/WetLabEngine/blob/1eae76c227e7f8e90241077724b3548ea7f99a7d/ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/same_original_two_edge/V1712_M5_ORIENTATION_RECORD.md) `1eae76c227e7f8e90241077724b3548ea7f99a7d`.
+- Workflow `2560fcc12a5bcdc97cf31f349408ed9c6615f97e`, [run 47578099968 attempt 1](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47578099968/attempts/1), Gemini 3.1 Pro Preview job 145856035803, separate publication audit job 145856292234.
+- [m5-orientation-record-review](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47578099968/artifacts/15957167725): `sha256:876231c0d583a1bfb47906124349a9e088371419cdd70676caac0697d2c942ce`
+- [m5-orientation-record-publication](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47578099968/artifacts/15956972764): `sha256:515a51be0757c215307c785ab6915b50e36b6f0121441d54a04aaafff133699e`
+- Downloaded raw ZIPs; verified both archive digests, exact nine-member set and each member via separate publication manifest, science/workflow/run/model identity, and exact request prompt and response SHA-256. Prompt `ebdecbeb761a7fdde2104cfc01ce4aa603a9bf02f48783eda991b0e5cab58a4f`; response `46c47d5f51c577899e5352162a4458b08fdf4361697de9e82345b4b23b65be1f`.
+
+The reviewer independently recovered the label-transposition witness, equal-size pair counts, and exact read-before-first-write failure. Matching input still gives the same 38-edit stock relocation. The triple decoder is strictly external to M5. The review's shorthand about requiring the “oriented core” is scoped: normalization looks for all expected core rows; directly invoked relocation only looks for the expected old **star of its moved label**, not a whole-table certification. Neither entry discovers orientation merely by receiving an orientation-free table. Failed lookups are Python exceptions, not native events.

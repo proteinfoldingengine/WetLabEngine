@@ -1,0 +1,591 @@
+{
+  "downward": {
+    "asymmetric": {
+      "counts": {
+        "X": {
+          "both_source_triggers_false": 144,
+          "first_overlap_changed": 144,
+          "first_write_changed": 144,
+          "pairs": 144
+        },
+        "Y": {
+          "both_source_triggers_false": 144,
+          "first_overlap_changed": 0,
+          "first_write_changed": 0,
+          "pairs": 144
+        }
+      },
+      "examples": {
+        "X": {
+          "arguments": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "cuts": [
+            {
+              "born": "B",
+              "lost": 1,
+              "receiver": "R",
+              "source": "B",
+              "trigger": false
+            },
+            {
+              "born": "B",
+              "lost": 0,
+              "receiver": "R",
+              "source": "B",
+              "trigger": false
+            }
+          ],
+          "first_write": [
+            [
+              "X",
+              "+",
+              0
+            ],
+            [
+              "X",
+              "+",
+              1
+            ]
+          ],
+          "leaf_overlap_along_child_call": [
+            [
+              1,
+              2,
+              2,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2,
+              3,
+              2,
+              1,
+              1,
+              1
+            ]
+          ],
+          "leaves": [
+            "X",
+            "Y"
+          ],
+          "order": [
+            "A",
+            "B",
+            "C"
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "receiver": {
+            "A": [
+              0,
+              1,
+              2
+            ],
+            "X": [
+              2
+            ],
+            "Y": [
+              0,
+              2
+            ]
+          },
+          "roles": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "Y": {
+          "arguments": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "cuts": [
+            {
+              "born": "B",
+              "lost": 1,
+              "receiver": "R",
+              "source": "B",
+              "trigger": false
+            },
+            {
+              "born": "B",
+              "lost": 0,
+              "receiver": "R",
+              "source": "B",
+              "trigger": false
+            }
+          ],
+          "first_write": [
+            [
+              "Y",
+              "+",
+              1
+            ],
+            [
+              "Y",
+              "+",
+              1
+            ]
+          ],
+          "leaf_overlap_along_child_call": [
+            [
+              1,
+              1,
+              2,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2,
+              3,
+              2,
+              1,
+              1,
+              1
+            ]
+          ],
+          "leaves": [
+            "Y",
+            "X"
+          ],
+          "order": [
+            "A",
+            "B",
+            "C"
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "receiver": {
+            "A": [
+              0,
+              1,
+              2
+            ],
+            "X": [
+              2
+            ],
+            "Y": [
+              0,
+              2
+            ]
+          },
+          "roles": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "unequal_overlap_prefix": {
+        "X": {
+          "1": 144
+        },
+        "Y": {
+          "0": 144
+        }
+      }
+    },
+    "symmetric": {
+      "counts": {
+        "X": {
+          "both_source_triggers_false": 144,
+          "first_overlap_changed": 0,
+          "first_write_changed": 144,
+          "pairs": 144
+        },
+        "Y": {
+          "both_source_triggers_false": 144,
+          "first_overlap_changed": 0,
+          "first_write_changed": 144,
+          "pairs": 144
+        }
+      },
+      "examples": {
+        "X": {
+          "arguments": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "cuts": [
+            {
+              "born": "B",
+              "lost": 1,
+              "receiver": "R",
+              "source": "B",
+              "trigger": false
+            },
+            {
+              "born": "B",
+              "lost": 0,
+              "receiver": "R",
+              "source": "B",
+              "trigger": false
+            }
+          ],
+          "first_write": [
+            [
+              "X",
+              "+",
+              0
+            ],
+            [
+              "X",
+              "+",
+              1
+            ]
+          ],
+          "leaf_overlap_along_child_call": [
+            [
+              1,
+              1,
+              1,
+              2,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              2,
+              3,
+              2,
+              1,
+              1,
+              1
+            ]
+          ],
+          "leaves": [
+            "X",
+            "Y"
+          ],
+          "order": [
+            "A",
+            "B",
+            "C"
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "receiver": {
+            "A": [
+              0,
+              1,
+              2
+            ],
+            "X": [
+              2
+            ],
+            "Y": [
+              2
+            ]
+          },
+          "roles": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "Y": {
+          "arguments": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "cuts": [
+            {
+              "born": "B",
+              "lost": 1,
+              "receiver": "R",
+              "source": "B",
+              "trigger": false
+            },
+            {
+              "born": "B",
+              "lost": 0,
+              "receiver": "R",
+              "source": "B",
+              "trigger": false
+            }
+          ],
+          "first_write": [
+            [
+              "Y",
+              "+",
+              0
+            ],
+            [
+              "Y",
+              "+",
+              1
+            ]
+          ],
+          "leaf_overlap_along_child_call": [
+            [
+              1,
+              1,
+              1,
+              2,
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              2,
+              3,
+              2,
+              1,
+              1,
+              1
+            ]
+          ],
+          "leaves": [
+            "Y",
+            "X"
+          ],
+          "order": [
+            "A",
+            "B",
+            "C"
+          ],
+          "ranks": [
+            2,
+            1
+          ],
+          "receiver": {
+            "A": [
+              0,
+              1,
+              2
+            ],
+            "X": [
+              2
+            ],
+            "Y": [
+              2
+            ]
+          },
+          "roles": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "unequal_overlap_prefix": {
+        "X": {
+          "0": 144
+        },
+        "Y": {
+          "0": 144
+        }
+      }
+    }
+  },
+  "upward": {
+    "comparisons": {
+      "A_only/left_birth": {
+        "local_equal": 576,
+        "matched": 576,
+        "next_global_equal": 576,
+        "next_root_action_equal": 576,
+        "post_equal": 576,
+        "pre_equal": 576,
+        "suffix_equal": 576
+      },
+      "A_only/right_birth": {
+        "local_equal": 576,
+        "matched": 576,
+        "next_global_equal": 576,
+        "next_root_action_equal": 576,
+        "post_equal": 576,
+        "pre_equal": 576,
+        "suffix_equal": 576
+      },
+      "left_birth/right_birth": {
+        "local_equal": 576,
+        "matched": 576,
+        "next_global_equal": 576,
+        "next_root_action_equal": 576,
+        "post_equal": 576,
+        "pre_equal": 576,
+        "suffix_equal": 576
+      }
+    },
+    "example": {
+      "next_global": [
+        "B",
+        "+",
+        1
+      ],
+      "next_root_action": [
+        "B",
+        "+",
+        1
+      ],
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "packets": {
+        "A_only": [
+          "A"
+        ],
+        "left_birth": [
+          "A",
+          "A1"
+        ],
+        "right_birth": [
+          "A",
+          "A2"
+        ]
+      },
+      "post": [
+        63,
+        1,
+        81,
+        129
+      ],
+      "pre": [
+        63,
+        3,
+        81,
+        129
+      ],
+      "roles": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "root_action_counts": [
+      {
+        "action": [
+          "A",
+          "+",
+          1
+        ],
+        "count": 56
+      },
+      {
+        "action": [
+          "A",
+          "+",
+          2
+        ],
+        "count": 56
+      },
+      {
+        "action": [
+          "A",
+          "+",
+          3
+        ],
+        "count": 48
+      },
+      {
+        "action": [
+          "B",
+          "+",
+          1
+        ],
+        "count": 96
+      },
+      {
+        "action": [
+          "B",
+          "+",
+          3
+        ],
+        "count": 136
+      },
+      {
+        "action": [
+          "C",
+          "+",
+          0
+        ],
+        "count": 56
+      },
+      {
+        "action": [
+          "C",
+          "+",
+          1
+        ],
+        "count": 56
+      },
+      {
+        "action": [
+          "C",
+          "+",
+          2
+        ],
+        "count": 72
+      }
+    ]
+  }
+}
