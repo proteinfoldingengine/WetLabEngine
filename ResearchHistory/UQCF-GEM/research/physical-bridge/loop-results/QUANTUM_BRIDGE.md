@@ -349,3 +349,6 @@ Matched M5 arms R-fixed-isomorphic; the minimal missing structure (acquisition +
 
 ## QB-H (2026-12-05 21:12 MST, Track Q v55)
 A G-invariant state with a G-covariant POVM gives outcome probabilities that are constant on G-orbits. So the Bv44 free-orbit selection admits no deterministic quantum choice, and its outcome law is classically simulable (uniform on orbits). Coherence and noncommutativity do not help (checked numerically); only a non-invariant datum or a supplied non-covariant basis (forbidden) breaks the symmetry. The smallest extra postulate is still a symmetry-breaking datum or a stochastic law, not quantumness. Local, unreviewed. Result: loop-results/2026-12-05_2112_trackQ_v55_RESULT.md.
+
+## QB-T (2026-12-05 22:13 MST, Track Q v56)
+Stock v16.54 Path primitives are single (row, label) toggles. No primitive moves a label across rows, and any relocation passes a clone or gap frame; clone states are legal inputs. Per-label occurrence is not conserved. The record therefore has no no-cloning-compatible memory and is classical. The minimal extra postulate for a transport witness is per-label conservation plus a coherent two-row move on a derived R⊗S (the factorization must be derived, not supplied). Local, unreviewed. Result: loop-results/2026-12-05_2213_trackQ_v56_RESULT.md.
