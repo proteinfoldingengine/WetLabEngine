@@ -1421,3 +1421,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: cases, orientation, sizes, label correspondences.
 - Next (Track Q): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 03:16 MST - Track Q v61: P1 forced-relay weakest premise (gpt 7455553416)
+- Result: no reference-view move ever (the T witness is private); the early-R refusal is S's own non-leaf check. Legal words are prefix-closed: every nonmaximal stop is legal and leaves the unit at depth d−k. The only stock callers (factor, which takes an endpoint and accepts every prefix; produce, single steps) supply no progress. Exhaustion is the supplied weakest premise. The no-witness control gives 2 endpoints. 14/14 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: shapes, S/T, private witnesses, unit preparations, the maximal-stop premise.
+- Next (Track A): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
