@@ -1,6 +1,6 @@
 # The q3 A18→19 original-grade gap has exactly two missing additive leaf coordinates
 
-**Date:** 2026-12-06 America/Phoenix. **Status:** prospective author mathematical theorem, source-pinned original-code verification underway. [LEAF_CUSTODY_RANK_CONTRACT.md](LEAF_CUSTODY_RANK_CONTRACT.md) was committed BEFORE [leaf_custody_rank_verify.py](leaf_custody_rank_verify.py). Do **not** label the numeric original-code test PASS until its GitHub CI and evidence are inspected, and do not label this independently science-reviewed until an actual separate adversarial verdict is checked. PR #230 DRAFT/UNMERGED; native grade bridge NOT_DERIVED.
+**Date:** 2026-12-06 America/Phoenix. **Status:** scoped author mathematical theorem, original stock-worker/source-pinned CI **PASSED** in [run 47688789315](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47688789315). The downloaded original output ZIP and exact JSON source/test receipts were independently SHA-256 checked in [LEAF_CUSTODY_RANK_CI_READBACK.md](LEAF_CUSTODY_RANK_CI_READBACK.md). [LEAF_CUSTODY_RANK_CONTRACT.md](LEAF_CUSTODY_RANK_CONTRACT.md) was committed BEFORE [leaf_custody_rank_verify.py](leaf_custody_rank_verify.py). The numeric original-code verdict is PASS. An independent whole-argument scientific review is still pending; do not label the theorem independent-accepted until its own audited verdict is checked. PR #230 DRAFT/UNMERGED; native grade bridge NOT_DERIVED.
 
 ## Exact scientific question
 
@@ -62,7 +62,7 @@ These are three independent linear conditions on the five retained post-edit gra
 3. For **24** nonzero small integral coefficients (u,v), explicitly exhibits the nontrivial strictly positive W1/W2-supported null vector (v,-u).
 4. Checks exact shared-total/subtree/leaf coordinate equations and that C6+C8 close the full edited-chart restriction in this fixture.
 
-If any path, graph, strict-positive grade, original overlap calculation, kernel claim or original independent verifier fails, preserve the failed log and correct the theorem rather than representing a partial run as PASS.
+All the named original source path, equality graph, strict-positive grade, original overlap, rank-one kernel and independent verifier assertions **PASSED** in run 47688789315. Any later counterexample must be addressed without treating source-verified numerical checks as a physical proof.
 
 ## Crucial remaining limitation
 
