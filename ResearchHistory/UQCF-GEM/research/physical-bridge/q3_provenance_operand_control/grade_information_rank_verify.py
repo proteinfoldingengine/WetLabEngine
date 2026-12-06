@@ -96,7 +96,6 @@ def joint_or_refuse(grade,p,donor_view,donor_grade,receiver_view,receiver_grade)
 def star_controls(grade):
     outcome=[]
     total_calls=0
-    negative_cases=0
     for m in (2,3,4):
         parents=(-1,)+(0,)*m
         U=tuple(range(m+1))
@@ -104,8 +103,8 @@ def star_controls(grade):
         candidate_counts=list(compositions(Q,m+1))  # root and all children
         assert len(sources)==comb(Q+m-1,m-1)
         assert len(candidate_counts)==comb(Q+m,m)
-        histogram=[]
         positive_cases=0
+        negative_cases=0
         per_source=[]
         for source in sources:
             g=(F(0),)+tuple(F(x,Q) for x in source)
