@@ -1,0 +1,142 @@
+name: UQCF Balanced Origin Erasure — Scoped Reproduction
+
+on:
+  push:
+    branches:
+      - research/uqcf-balanced-origin-erasure-20261205
+    paths:
+      - 'ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/**'
+      - '.github/workflows/uqcf-balanced-origin-erasure.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-scoped-reproduction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile all scoped source files
+        run: |
+          python -m py_compile \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/historical_compare.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/native_consumer_fault.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_local_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/reorder_access_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/canonical_event_amnesia_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/ordered_collision_family_stock.py
+      - name: Reproduce preregistered balance endpoint exact output
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B verify.py | tee /tmp/balance-endpoint.json | cmp - expected.json
+      - name: Reproduce all primitive transient orbits exact output
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B transient_verify.py | tee /tmp/transient-orbits.json | cmp - transient_expected.json
+      - name: Compare every primitive frame with pinned unchanged historical M5
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B historical_compare.py | tee /tmp/historical-compare.json
+      - name: Reproduce receiver-local full-permutation orbit and marked-edge controls
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B receiver_local_verify.py | tee /tmp/receiver-local.json | cmp - receiver_local_expected.json
+      - name: Compare source-witness erasure with pending-row sensitivity in original M5
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B native_consumer_fault.py | tee /tmp/native-consumer-fault.json | cmp - native_consumer_expected.json
+      - name: Reproduce redundant receiver intrinsic-source local orbit and adverse minimal controls
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B receiver_redundancy_verify.py | tee /tmp/receiver-redundancy.json | cmp - receiver_redundancy_expected.json
+      - name: Test original M5 larger receiving module with independent original verifier
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B receiver_redundancy_stock.py | tee /tmp/receiver-redundancy-stock.json
+      - name: Verify minimal unmarked receiver witness with exhaustive permutation census
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B minimal_access_verify.py | tee /tmp/minimal-access.json | cmp - minimal_access_expected.json
+      - name: Check exact historical M5 witness slots and reject width-floor-violating delete-first route
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B minimal_access_stock.py | tee /tmp/minimal-access-stock.json
+      - name: Audit full stock canonicalization and receiving-original-row-slot source arrival
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B reorder_access_stock.py | tee /tmp/reorder-access-stock.json
+      - name: Distinguish event history from canonical endpoint in original full M5 runs
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B canonical_event_amnesia_stock.py | tee /tmp/canonical-event-amnesia.json
+      - name: Verify three full original M5 event versus no-event ordered endpoint collisions
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B ordered_collision_family_stock.py | tee /tmp/ordered-collision-family.json
+      - name: Preserve scoped output receipts
+        if: always()
+        run: |
+          sha256sum \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/historical_compare.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/native_consumer_fault.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/native_consumer_expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_local_expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/receiver_redundancy_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/minimal_access_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/reorder_access_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/canonical_event_amnesia_stock.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/ordered_collision_family_stock.py \
+            > /tmp/scoped-sha256.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: uqcf-balanced-origin-erasure-evidence
+          path: |
+            /tmp/balance-endpoint.json
+            /tmp/transient-orbits.json
+            /tmp/historical-compare.json
+            /tmp/native-consumer-fault.json
+            /tmp/receiver-local.json
+            /tmp/receiver-redundancy.json
+            /tmp/receiver-redundancy-stock.json
+            /tmp/minimal-access.json
+            /tmp/minimal-access-stock.json
+            /tmp/reorder-access-stock.json
+            /tmp/canonical-event-amnesia.json
+            /tmp/ordered-collision-family.json
+            /tmp/scoped-sha256.txt
+          if-no-files-found: warn
+          retention-days: 30

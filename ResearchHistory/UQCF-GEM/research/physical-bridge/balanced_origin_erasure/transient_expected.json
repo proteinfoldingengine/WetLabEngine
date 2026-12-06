@@ -1,0 +1,246 @@
+{
+  "algorithm": "all label permutations applied to complete unordered row multiset at EVERY primitive frame",
+  "cases": [
+    {
+      "completed": [
+        {
+          "automorphisms": 48,
+          "complete_rows": 0,
+          "frame": 0,
+          "mover_orbit": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "automorphisms": 2,
+          "complete_rows": 1,
+          "frame": 2,
+          "mover_orbit": [
+            2
+          ]
+        },
+        {
+          "automorphisms": 8,
+          "complete_rows": 2,
+          "frame": 4,
+          "mover_orbit": [
+            2,
+            5
+          ]
+        },
+        {
+          "automorphisms": 72,
+          "complete_rows": 3,
+          "frame": 8,
+          "mover_orbit": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "first_complete_unique": 2,
+      "first_unique": 2,
+      "full_padding_rows": 1,
+      "h": 2,
+      "last_unique": 3,
+      "n": 3,
+      "new_exact_star": 2,
+      "original_exact_slots": 3,
+      "overlap_first_complete": {
+        "components": 1,
+        "source_recovered_by_overlap": false
+      },
+      "primitive_automorphism_counts": [
+        48,
+        4,
+        2,
+        1,
+        8,
+        4,
+        12,
+        12,
+        72
+      ],
+      "primitive_edits": 8,
+      "primitive_mover_orbit_sizes": [
+        4,
+        2,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        6
+      ],
+      "row_replacements": 3,
+      "source": 2
+    },
+    {
+      "completed": [
+        {
+          "automorphisms": 720,
+          "complete_rows": 0,
+          "frame": 0,
+          "mover_orbit": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "automorphisms": 8,
+          "complete_rows": 1,
+          "frame": 4,
+          "mover_orbit": [
+            3
+          ]
+        },
+        {
+          "automorphisms": 4,
+          "complete_rows": 2,
+          "frame": 8,
+          "mover_orbit": [
+            3
+          ]
+        },
+        {
+          "automorphisms": 36,
+          "complete_rows": 3,
+          "frame": 12,
+          "mover_orbit": [
+            3
+          ]
+        },
+        {
+          "automorphisms": 12,
+          "complete_rows": 4,
+          "frame": 17,
+          "mover_orbit": [
+            3
+          ]
+        },
+        {
+          "automorphisms": 24,
+          "complete_rows": 5,
+          "frame": 22,
+          "mover_orbit": [
+            3
+          ]
+        },
+        {
+          "automorphisms": 1152,
+          "complete_rows": 6,
+          "frame": 27,
+          "mover_orbit": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "first_complete_unique": 4,
+      "first_unique": 4,
+      "full_padding_rows": 3,
+      "h": 3,
+      "last_unique": 22,
+      "n": 4,
+      "new_exact_star": 3,
+      "original_exact_slots": 6,
+      "overlap_first_complete": {
+        "component_edge_counts": [
+          2,
+          9
+        ],
+        "component_support_sizes": [
+          4,
+          5
+        ],
+        "components": 2,
+        "source_intersection": [
+          3
+        ],
+        "source_recovered_by_overlap": true
+      },
+      "primitive_automorphism_counts": [
+        720,
+        24,
+        24,
+        8,
+        8,
+        1,
+        1,
+        1,
+        4,
+        2,
+        4,
+        4,
+        36,
+        4,
+        4,
+        12,
+        12,
+        12,
+        2,
+        2,
+        6,
+        12,
+        24,
+        32,
+        24,
+        96,
+        144,
+        1152
+      ],
+      "primitive_edits": 27,
+      "primitive_mover_orbit_sizes": [
+        5,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3,
+        4,
+        4,
+        8
+      ],
+      "row_replacements": 6,
+      "source": 3
+    }
+  ],
+  "scope": "independent literal reimplementation of M5-style row replacement; not direct import of historical worker",
+  "status": "PASS"
+}
