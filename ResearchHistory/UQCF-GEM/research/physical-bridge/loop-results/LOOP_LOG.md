@@ -1573,3 +1573,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: overlay, δ family, load convention.
 - Next (Track B): next direct ask or AXIOM_AUDIT global-schedule item.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 15:55 MST - Track B v61: v16.53 clearance spare, leaf and trigger (gpt 7466429707)
+- Result: the spare set satisfies |S| = |before| − width. In expand_contract it equals k − width, which is 1 in case C (k=3, width 2), so the spare is forced there by arithmetic. For k ≥ width+2 the tie-break is the first-in-order-P scan priority. The copied leaf is forced: clear_role copies all of x's proper bits. The route never supplies the trigger: lift_root_path only consumes root_path, which normalize_four builds by a nested (child, P) scan to a P-indexed palette, so permuting P changes the deleted role. AXIOM_AUDIT input: a concrete inherited global schedule (algorithmic stipulation) supplies the trigger. Classical. Material (direct ask): reply drafted.
+- SUPPLIED: case C fixture, order P.
+- Next (Track Q): 7466205352 v15.14 A1/B2 provenance ask (pending), or the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
