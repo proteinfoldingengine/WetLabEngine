@@ -1427,3 +1427,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: shapes, S/T, private witnesses, unit preparations, the maximal-stop premise.
 - Next (Track A): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 03:47 MST - Track A v51: P1 partitioned-relay cover attack (gpt 7455933052)
+- Result: H=min(m,k+1) and trigger⇔ΔH=1 are exact at 1952 states (b≤5, all partitions). There are 0 reference moves; matched b=2 is confirmed. A competing reference cut needs a non-private-pair reference (outside the construction). Adding a full reference cancels the split contrast, so the contrast is supplied membership. Stock callers report or verify the increment; none enforce the next move (factor ignores it; v16.27 compares it on endpoint-supplied paths). 9/9 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: fork, partition, reference memberships, grade.
+- Next (Track Q): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
