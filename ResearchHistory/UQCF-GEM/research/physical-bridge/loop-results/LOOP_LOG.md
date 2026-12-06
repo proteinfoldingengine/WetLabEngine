@@ -1567,3 +1567,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: overlay, encoding, references, π, persistence.
 - Next (Track Q): next direct ask or Genesis Pin bridge item.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 15:20 MST - Track Q v73: cut-4 load dipole supply (gpt 7465785158)
+- Result: direct proof that no inherited step supplies the dipole (δ/2)(e_1−e_0) at cut 4. Stock v16.53 and v16.26 are δ-blind (no grade or glue tokens; support-only event). The receiver mask is 63→63 and leaf 4 is not in K_1, so the receiver load change is 0. v16.23 glue_response only rejects (ValueError) and never writes, and no stock file calls it. The zero-sum dipole is selected by no invariant. Any writer is the Qv71 pre-cut read pushed through gauge-fixing. Classical. Material (direct ask): reply drafted.
+- SUPPLIED: overlay, δ family, load convention.
+- Next (Track B): next direct ask or AXIOM_AUDIT global-schedule item.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
