@@ -69,7 +69,7 @@ This bound does not mean a receiver must receive m−1 named independent real re
 - Checks covariance under a nontrivial sibling exchange, independent exact stars-and-bars predictions, all source compositions, and the positive-versus-signed reader control (a negative-grade dipole must be refused under `positive=True`).
 - All grades and new two-view star preparations are **analytical controls**; only the first 25 queries concern an actual q3 physical-row mask state. No new worker or receiver-grade read was installed, no source/origin grade is passed to the actual stock q3 `normalize`.
 
-**Do not report numeric SUCCESS until the exact GitHub workflow and artifact are verified.** If any mismatch appears, retain the failed run, identify whether it arises from false mathematical model, false source typing or an experiment harness, and revise transparently.
+**All prospective exact checks PASSED** in GitHub Actions run 47674716806. The original artifact and embedded JSON were read back and hashed independently in [GRADE_INFORMATION_RANK_CI_READBACK.md](GRADE_INFORMATION_RANK_CI_READBACK.md). Any future challenge must address the named observation grammar and star-family assumptions, not infer a physical transfer from its successful classical mathematics.
 
 ## 5. Relevance to Genesis Pin
 
@@ -77,4 +77,4 @@ The new target is now more precise than a bare "source-to-receiver handoff". To 
 
 The classical mathematical results are not a quantum no-cloning theorem, evidence of entanglement, or a physical law of pre-time geometry. The parent-star and deletion order in the generalization are deliberately supplied; no self-launching information event, endogenous source/destination or emergence of space is inferred.
 
-**Disposition:** author mathematical conditional theorem; independent scientific review and CI adjudication pending. Draft PR #230, `native_bridge=NOT_DERIVED`.
+**Disposition:** author mathematical conditional theorem; original-source and general finite CI PASSED with exact artifact audit. Independent whole-argument scientific review **PENDING**. Draft PR #230, `native_bridge=NOT_DERIVED`.
