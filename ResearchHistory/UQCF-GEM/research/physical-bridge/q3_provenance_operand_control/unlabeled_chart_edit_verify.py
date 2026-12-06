@@ -150,8 +150,11 @@ def run():
         # the strictly positive grade jump at the unique disputed step.
         ambient=[base]*19+[after]*(len(A)-19)
         checked=gap.check(A,ambient)
-        assert checked[18][3]==tuple(int(x) for x in before_grade)
-        assert checked[19][3]==tuple(int(x) for x in mutated)
+        # PR228's W1/W2 checker returns an ambient 10-site grade vector,
+        # whereas the archived v16.25 push returns one entry per retained
+        # chart site. Compare on the SAME retained coordinates.
+        assert tuple(checked[18][3][v] for v in fine)==before_grade
+        assert tuple(checked[19][3][v] for v in coarse)==mutated
         for t in (18,19):
             src=base if t==18 else after
             views,grades=witness_grades(gl,src,A[t])
@@ -159,8 +162,8 @@ def run():
         # Non-jumping true P1 ambient assignment also satisfies full
         # W1/W2 with W3 on this same support edit.
         stable=gap.check(A,[base]*len(A))
-        assert stable[18][3]==tuple(int(x) for x in before_grade)
-        assert stable[19][3]==tuple(int(x) for x in restricted)
+        assert tuple(stable[18][3][v] for v in fine)==before_grade
+        assert tuple(stable[19][3][v] for v in coarse)==restricted
 
         # W2 ensures identical retained support types have identical grades
         # on a compatible same-time cover. A positive incompatible changed
