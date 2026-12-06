@@ -1,9 +1,0 @@
-# Source-cut and role-renaming controls for the first receiver edit
-
-The first paired runs at the registered plan reproduced 576 equal upward suffixes per comparison, 288 downward switches in the symmetric receiver and 144 in the asymmetric receiver. This follow-up was formulated after those observations and before executing the controls below.
-
-Start both downward arms from the same complete tree and holdings with B holding both 0 and 1, and identical original units at every occupied site. Use the historical v16.26 atomic operation on B to leave role 0 or role 1, and its actual returned holdings as the input to v16.52. Check equal hitting ranks before and after, identify the original delivered to the root by the historical P1 push, and observe the first root anchor and first receiver write. The choice of which source loss occurs and the call from one archive to the other are supplied. The parent-to-child interaction inside v16.52 is executed by the original caller.
-
-Immediately after the first receiver edit measure the number of common roles of its two leaves. Predict that the symmetric preparations differ only in role identity at that instant. In the asymmetric receiver, if X comes first, adding 0 at X yields two common roles and adding 1 leaves one. If Y comes first, the first edit and the counts should agree. This local statistic is invariant under role renaming and exchanging the leaves. Record its duration and whether the final local receiver states coincide in each pair. These endpoint and duration observations are exploratory.
-
-Also compare the original v16.26 trigger flag for the two source cuts. Report separately whether any change of the role-specific packet alone at a fixed physical cut can be credited with the subsequent choice. Compare all orderings of the palette and children and include a source-restoration control.

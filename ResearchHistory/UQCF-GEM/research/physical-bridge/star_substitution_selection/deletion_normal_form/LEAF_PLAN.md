@@ -1,5 +1,0 @@
-# Terminal leaf as an occurrence record
-
-The exact-terminal calculation and archived trace found that each of the 42 earlier vacancy-dependent helpers writes a same-label leaf that remains occupied through return. Test the stronger occurrence claim separately. First remove the selected physical loss and its first reacquisition at the same site from the primitive path, carrying that one holding across the intervening edits, without changing other moves or the final table. Verify nesting, unit excursion and exact stock endpoint and replay identical original units to their actual owners. Such a path is an admissibility countermodel only, since an unchanged vacancy guard can reject it.
-
-Independently search genuine stock helper calls for an alternative with the same full preguard holdings, tree, target ranks, helper source and destination, physical scope and writes, in which the focal site never held the destination before that call. Check both persistent terminal leaf and the entire remaining physical suffix. Also report weaker local row comparisons separately and never equate them with a full-table match. Treat a failed search as a finite null.

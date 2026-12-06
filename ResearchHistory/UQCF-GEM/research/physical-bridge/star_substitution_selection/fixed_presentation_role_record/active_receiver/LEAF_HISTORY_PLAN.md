@@ -1,5 +1,0 @@
-# Compare the matched initial and returned states without leaf names
-
-Secondary analysis registered after seeing that only two siblings differ at return in the 22-row common-target pair. The endpoint trees are isomorphic by exchanging those siblings. That exchange also interchanges leaves that held different roles at entry. Test whether any one common relabeling of the tree and roles can identify the two *pairs* (initial, return). This analysis adds no native history reader.
-
-At every leaf, count the ordered pair (initial singleton role, final singleton role). A permutation of sites cancels on summation; a common permutation of roles conjugates the eight-by-eight matrix. Test the multiset of the 64 entries, then the diagonal, row and column sums, then all 8! simultaneous role permutations if necessary. Test whether an invariant can be stated without selecting a receiver, leaf or role. Report failure when this necessary invariant agrees. Keep this two-snapshot observation separate from an anonymously distinguishable terminal state or a native reader of two snapshots.
