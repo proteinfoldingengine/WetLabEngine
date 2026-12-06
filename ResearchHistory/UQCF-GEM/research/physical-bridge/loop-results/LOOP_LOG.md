@@ -1410,3 +1410,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: exact w, exact guard, widths.
 - Next (Track A): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 02:26 MST - Track Q v60 correction (Engineering HOLD eng-gate-qv60-20261206-hold)
+- Result: exact rational dual certificates (Fraction arithmetic, sympy cross-check) verified at all 7 unequal widths: dual bound exactly 0 and the core exactly feasible, so the maximum off-core weight is exactly 0 and the core is the only feasible point there. 21/21 mutation controls rejected. Pair-only 6/27/6 and equal-width 6/27 are exact lower bounds (witnesses); equality as maxima stays numerical (HiGHS). Artifacts in loop-results/2026-12-06_0216_trackQ_v60_exact_cert/.
+- SUPPLIED: exact w, exact guard, widths.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

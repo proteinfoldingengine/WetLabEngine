@@ -1,0 +1,8 @@
+(3, 2, 2) dual_feasible True bound 0 core_primal_feasible True -> True
+(3, 3, 1) dual_feasible True bound 0 core_primal_feasible True -> True
+(3, 3, 2) dual_feasible True bound 0 core_primal_feasible True -> True
+(4, 2, 1) dual_feasible True bound 0 core_primal_feasible True -> True
+(4, 3, 2) dual_feasible True bound 0 core_primal_feasible True -> True
+(4, 3, 3) dual_feasible True bound 0 core_primal_feasible True -> True
+(5, 3, 2) dual_feasible True bound 0 core_primal_feasible True -> True
+SYMPY CROSSCHECK ALL OK: True

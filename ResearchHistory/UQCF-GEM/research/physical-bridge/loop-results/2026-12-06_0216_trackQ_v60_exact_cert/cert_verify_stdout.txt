@@ -1,0 +1,17 @@
+(3, 2, 2) bound 0 core_feasible True -> CERTIFIED max=0 exactly
+(3, 3, 1) bound 0 core_feasible True -> CERTIFIED max=0 exactly
+(3, 3, 2) bound 0 core_feasible True -> CERTIFIED max=0 exactly
+(4, 2, 1) bound 0 core_feasible True -> CERTIFIED max=0 exactly
+(4, 3, 2) bound 0 core_feasible True -> CERTIFIED max=0 exactly
+(4, 3, 3) bound 0 core_feasible True -> CERTIFIED max=0 exactly
+(5, 3, 2) bound 0 core_feasible True -> CERTIFIED max=0 exactly
+(3, 2, 2) mutations rejected: True True True
+(3, 3, 1) mutations rejected: True True True
+(3, 3, 2) mutations rejected: True True True
+(4, 2, 1) mutations rejected: True True True
+(4, 3, 2) mutations rejected: True True True
+(4, 3, 3) mutations rejected: True True True
+(5, 3, 2) mutations rejected: True True True
+equal-width exact witness (2, 2, 2) {'pair_counts_exact': True, 'guard_ok': True, 'offcore_weight': 6}
+equal-width exact witness (3, 3, 3) {'pair_counts_exact': True, 'guard_ok': True, 'offcore_weight': 27}
+ALL 7 CERTIFIED: True ALL MUTATIONS REJECTED: True
