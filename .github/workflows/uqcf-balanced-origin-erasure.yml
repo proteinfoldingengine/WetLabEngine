@@ -1,0 +1,67 @@
+name: UQCF Balanced Origin Erasure — Scoped Reproduction
+
+on:
+  push:
+    branches:
+      - research/uqcf-balanced-origin-erasure-20261205
+    paths:
+      - 'ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/**'
+      - '.github/workflows/uqcf-balanced-origin-erasure.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-scoped-reproduction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile all scoped source files
+        run: |
+          python -m py_compile \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/historical_compare.py
+      - name: Reproduce preregistered balance endpoint exact output
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B verify.py | tee /tmp/balance-endpoint.json | cmp - expected.json
+      - name: Reproduce all primitive transient orbits exact output
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B transient_verify.py | tee /tmp/transient-orbits.json | cmp - transient_expected.json
+      - name: Compare every primitive frame with pinned unchanged historical M5
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure
+        run: |
+          set -euo pipefail
+          python -B historical_compare.py | tee /tmp/historical-compare.json
+      - name: Preserve scoped output receipts
+        if: always()
+        run: |
+          sha256sum \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_verify.py \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/transient_expected.json \
+            ResearchHistory/UQCF-GEM/research/physical-bridge/balanced_origin_erasure/historical_compare.py \
+            > /tmp/scoped-sha256.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: uqcf-balanced-origin-erasure-evidence
+          path: |
+            /tmp/balance-endpoint.json
+            /tmp/transient-orbits.json
+            /tmp/historical-compare.json
+            /tmp/scoped-sha256.txt
+          if-no-files-found: warn
+          retention-days: 30
