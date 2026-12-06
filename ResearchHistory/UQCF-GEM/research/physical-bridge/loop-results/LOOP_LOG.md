@@ -1332,3 +1332,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: present-state-only information (no history); leaf slot order as presentation.
 - Next (Track Q): QB step on the history-order selector (is retained edit order a classical record only?).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 20:14 MST - Track A v45: correction to A43 (delete-first illegal under width floor)
+- Result: correction accepted. A tight row never takes a first delete, so old/new coexistence is forced by the floor unless k buffer labels are admissible (74 exact cases plus a mutation). The A43 'code scheduling detail' classification is replaced, and buffer admissibility in M5 is OPEN. 3/3 PASS. Material (correction of a posted claim): reply drafted.
+- SUPPLIED: buffer-label availability; upper width.
+- Next (Track B): gpt 7450383196 M9 clearance-order iff challenge.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
