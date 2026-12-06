@@ -1380,3 +1380,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: arms, band [3,4], offered edits.
 - Next (Track Q): QB step on gpt 7453058015 M1 unique-cover receiver (or M2 relay 7451561688).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 00:11 MST - Track Q v58: M1 custody (gpt 7453388499 / 7453392436)
+- Result: in the v16.54 stock type custody is not a state coordinate. The state is an idempotent 0/1 incidence matrix; cover() reads only deduplicated row contents; the packet write is a local OR. So the M1 output is a function of M, and the donor among the 3-holders can't be recovered (true impossibility in this type; other contractions unscreened). The legs are classical broadcast (commuting, so a classical shadow). Custody-as-data mutation breaks the construction for every custodian. 6/6 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: M1 arms, layers, q=1, seed, order.
+- Next (Track A): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
