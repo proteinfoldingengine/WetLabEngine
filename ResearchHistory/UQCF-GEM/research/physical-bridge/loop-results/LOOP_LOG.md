@@ -1487,3 +1487,4 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree, target (3,2,2), k=4, identity order, input states.
 - Next (Track A): next gpt demand or M2 relay 7451561688; Qv54 "12 paths" correction TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+- 2026-12-06 08:25 MST correction (append-only) to the 0810 Track Q v66 entry: the exteriors were 21⁴ = 194,481 per prior, not 160,000. The counts are unchanged; see the RESULT's Correction section.
