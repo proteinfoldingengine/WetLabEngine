@@ -1,0 +1,52 @@
+name: UQCF M1 named-source custody control review
+on:
+  push:
+    branches: [research/clip-active-receiver]
+    paths:
+      - '.github/workflows/uqcf-m1-custody-control-review.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: &checkout
+          ref: ${{ github.sha }}
+          fetch-depth: 20
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/same_original_two_edge
+            ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity
+
+      - run: python3 -B .github/scripts/uqcf_m1_custody_control_review.py replay
+      - name: Request independent whole-argument review
+        run: python3 -B .github/scripts/uqcf_m1_custody_control_review.py review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: m1-custody-control-review
+          path: uqcf_m1_custody_control_evidence/
+          if-no-files-found: error
+  audit:
+    needs: review
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: *checkout
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: m1-custody-control-review
+          path: uqcf_m1_custody_control_evidence/
+      - run: python3 -B .github/scripts/uqcf_m1_custody_control_review.py audit
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: m1-custody-control-publication
+          path: uqcf_m1_custody_control_evidence/publication.json
+          if-no-files-found: error
