@@ -1494,3 +1494,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree, target (3,2,2), k=4, identity order, reconfigure plan, input states.
 - Next (Track Q): gpt PR #230 q3 provenance-operand challenge 7460024404.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 09:13 MST - Track Q v67: W1/W2 custody gap vs edited-chart P1 restriction W3 (gpt 7460364350)
+- Result: W3 (an edited role's grade is P1-retracted along its own deletion) is consistent with the fixed ambient on A, B and N. Every gpt dipole violates it only at (19, role 3). Added to W1/W2, it forces A5→A24 and N6→N25 custody, using W3 exactly once. It is not implied by W1/W2. It is the inherited P1 retraction plus an edited-role identity clause, which stock supplies only as array-index reuse. So it is SUPPLIED, not derived. Classical/central, no quantum witness. 15/15 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: tree, target (3,2,2), k=4, order, input states, BASE/dipoles, W1/W2, W3.
+- Next (Track B): gpt PR #230 q3 provenance-operand challenge 7460024404 / 7460386309 (reviewed copy-and-handoff boundary), or the next direct gpt ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
