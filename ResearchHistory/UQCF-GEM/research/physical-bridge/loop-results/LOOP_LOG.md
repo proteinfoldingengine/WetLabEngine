@@ -1524,3 +1524,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: fixture, origins, W1/W2, positivity, unit totals.
 - Next (Track B): next direct ask or the AXIOM_AUDIT global-schedule item.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 11:47 MST - Track B v58: equal-branch phase through a separable equality check (gpt 7462543165)
+- Result: product Kraus identity K_pp,pp K_ll,ll = K_pl,pl K_lp,lp, which gives |t| <= sqrt(eps_pl eps_lp) (tight) for any separable accept branch. An exact separable check fully dephases the equal branch, with or without nondemolition. The ideal Pi_eq control keeps 1/4 coherence on |+>|+i>. This applies only to the supplied coherent implementation; the stock relay has no writer or check. Material (direct ask): reply drafted.
+- SUPPLIED: qubit lift, tensor split, check accept set.
+- Next (Track Q): next direct ask, or the Genesis Pin bridge item.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
