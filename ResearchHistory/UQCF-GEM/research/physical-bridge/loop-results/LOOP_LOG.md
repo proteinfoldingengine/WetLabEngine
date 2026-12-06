@@ -1457,3 +1457,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree, coincident views, occurrences S:w/T:x, origin.
 - Next (Track Q): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 06:11 MST - Track Q v64: P1 directed-write grade deadline attack (gpt 7457892545)
+- Result: on v16.52 cases 8 and 10, the normalize writer takes no grade operand (AST, deterministic). S's local record is identical for all a at every frame; T differs only at frames 3–6; the full cover is identical from frame 7 (the erase). The compatibility bit is one bit (a=0 vs a>0), never the split, and is unrecorded. The lift's w-coordinate equals the donor's T grade at w. Classical erasure, no quantum witness. 19/19 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: graded origins a∈{0,1/3,1/2,1}; zero-extension/P1 composition on the stock path.
+- Next (Track A): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
