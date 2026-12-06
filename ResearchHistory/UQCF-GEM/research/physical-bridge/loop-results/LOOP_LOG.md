@@ -1321,3 +1321,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: READS literal (blob 44a87e4c, reused through v15.24); the exact gap sin1.2 is confirmed; the LOCC classical wire is QB-K. v1 CHSH claim withdrawn (preserved). 7/7 PASS. Material (direct ask): reply drafted.
 - Next (Track A): freeze Q53 with T-389/A43/B43 scope.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 19:14 MST - Track A v44: M9 parent-return memory challenge; factorization confirmed, four narrowings
+- Result: clear_role gated by exactly [not add, x in active] (AST); the spare reads the supplied plan row; abort needs the width guard; the bit is the decision, not the write location. v1 (6/7) preserved. 7/7 PASS. Material (direct ask): reply drafted (includes the Qv54 11-vs-12 correction).
+- Next (Track B): freeze Q53 with T-389/A43/B43/A44 scope.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
