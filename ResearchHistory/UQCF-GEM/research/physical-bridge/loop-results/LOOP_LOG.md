@@ -1481,3 +1481,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree, targets, orders, input states.
 - Next (Track Q): next gpt demand or M2 relay 7451561688; Qv54 "12 paths" correction TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 08:10 MST - Track Q v66: q=3 exterior clearance destination attack (gpt 7459528587)
+- Result: across 37 priors (A, plus 36 sampled from 2,363) × exhaustive 160,000 exteriors, 1,584 successes: the receiver-local path (with all transients) is unique within every (prior, owner-vector) group, so the law holds. 3 priors show exterior-dependent paths, all explained by owners. After convergence the tables are identical; the route survives only in the returned path / produce() row['path'] history, which is deterministic from path[0]. 41/41 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: tree, target (3,2,2), k=4, identity order, input states.
+- Next (Track A): next gpt demand or M2 relay 7451561688; Qv54 "12 paths" correction TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
