@@ -1,0 +1,530 @@
+{
+  "registered_pairs": [
+    {
+      "sites": 23,
+      "spacers": 0,
+      "cut_after_global_edits": [
+        71,
+        63
+      ],
+      "first_history_difference": 2,
+      "first_initial_difference": 2,
+      "first_precut_difference": 2,
+      "results": [
+        {
+          "radius": 0,
+          "sites": 1,
+          "local_state_counts": [
+            4,
+            4
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 1,
+          "sites": 5,
+          "local_state_counts": [
+            15,
+            15
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 2,
+          "sites": 16,
+          "local_state_counts": [
+            53,
+            51
+          ],
+          "whole_history_equal": false,
+          "initial_equal": false,
+          "precut_equal": false,
+          "first_difference_index": 0,
+          "first_difference": [
+            {
+              "site": 7,
+              "difference": {
+                "memberships": [
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    1,
+                    0
+                  ]
+                ],
+                "live_rank": [
+                  1,
+                  2
+                ],
+                "target_rank": [
+                  1,
+                  2
+                ],
+                "width": [
+                  1,
+                  2
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sites": 27,
+      "spacers": 2,
+      "cut_after_global_edits": [
+        83,
+        75
+      ],
+      "first_history_difference": 4,
+      "first_initial_difference": 4,
+      "first_precut_difference": 4,
+      "results": [
+        {
+          "radius": 0,
+          "sites": 1,
+          "local_state_counts": [
+            4,
+            4
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 1,
+          "sites": 5,
+          "local_state_counts": [
+            15,
+            15
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 2,
+          "sites": 16,
+          "local_state_counts": [
+            53,
+            53
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 3,
+          "sites": 21,
+          "local_state_counts": [
+            68,
+            68
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 4,
+          "sites": 23,
+          "local_state_counts": [
+            74,
+            72
+          ],
+          "whole_history_equal": false,
+          "initial_equal": false,
+          "precut_equal": false,
+          "first_difference_index": 0,
+          "first_difference": [
+            {
+              "site": 9,
+              "difference": {
+                "memberships": [
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    1,
+                    0
+                  ]
+                ],
+                "live_rank": [
+                  1,
+                  2
+                ],
+                "target_rank": [
+                  1,
+                  2
+                ],
+                "width": [
+                  1,
+                  2
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sites": 39,
+      "spacers": 8,
+      "cut_after_global_edits": [
+        119,
+        111
+      ],
+      "first_history_difference": 10,
+      "first_initial_difference": 10,
+      "first_precut_difference": 10,
+      "results": [
+        {
+          "radius": 0,
+          "sites": 1,
+          "local_state_counts": [
+            4,
+            4
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 1,
+          "sites": 5,
+          "local_state_counts": [
+            15,
+            15
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 2,
+          "sites": 16,
+          "local_state_counts": [
+            53,
+            53
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 3,
+          "sites": 21,
+          "local_state_counts": [
+            68,
+            68
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 4,
+          "sites": 23,
+          "local_state_counts": [
+            74,
+            74
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 5,
+          "sites": 25,
+          "local_state_counts": [
+            80,
+            80
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 6,
+          "sites": 27,
+          "local_state_counts": [
+            86,
+            86
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 7,
+          "sites": 29,
+          "local_state_counts": [
+            92,
+            92
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 8,
+          "sites": 31,
+          "local_state_counts": [
+            98,
+            98
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 9,
+          "sites": 33,
+          "local_state_counts": [
+            104,
+            104
+          ],
+          "whole_history_equal": true,
+          "initial_equal": true,
+          "precut_equal": true,
+          "first_difference_index": null,
+          "first_difference": []
+        },
+        {
+          "radius": 10,
+          "sites": 35,
+          "local_state_counts": [
+            110,
+            108
+          ],
+          "whole_history_equal": false,
+          "initial_equal": false,
+          "precut_equal": false,
+          "first_difference_index": 0,
+          "first_difference": [
+            {
+              "site": 15,
+              "difference": {
+                "memberships": [
+                  [
+                    1,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    1,
+                    0
+                  ]
+                ],
+                "live_rank": [
+                  1,
+                  2
+                ],
+                "target_rank": [
+                  1,
+                  2
+                ],
+                "width": [
+                  1,
+                  2
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "equal_duration_control": {
+    "cut_after_global_edits": 119,
+    "sites": 39,
+    "witnesses": [
+      {
+        "forks": 1,
+        "initial_masks": [
+          549755797503,
+          1,
+          24575,
+          3
+        ],
+        "stock_peak": 0,
+        "recovery_frame_on_control": 223,
+        "witness_peak": 1,
+        "recovery_control_starts": "after cut"
+      },
+      {
+        "forks": 2,
+        "initial_masks": [
+          549755740159,
+          1,
+          114687,
+          3
+        ],
+        "stock_peak": 1,
+        "recovery_frame_on_control": 156,
+        "witness_peak": 1,
+        "recovery_control_starts": "before cut"
+      }
+    ],
+    "observations": [
+      {
+        "radius": 0,
+        "local_states": [
+          4,
+          4
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 37,
+        "unequal_global_frames": 8
+      },
+      {
+        "radius": 1,
+        "local_states": [
+          15,
+          15
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 29,
+        "unequal_global_frames": 24
+      },
+      {
+        "radius": 2,
+        "local_states": [
+          53,
+          53
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 24,
+        "unequal_global_frames": 53
+      },
+      {
+        "radius": 3,
+        "local_states": [
+          68,
+          68
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 23,
+        "unequal_global_frames": 63
+      },
+      {
+        "radius": 4,
+        "local_states": [
+          74,
+          74
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 22,
+        "unequal_global_frames": 67
+      },
+      {
+        "radius": 5,
+        "local_states": [
+          80,
+          80
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 21,
+        "unequal_global_frames": 71
+      },
+      {
+        "radius": 6,
+        "local_states": [
+          86,
+          86
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 20,
+        "unequal_global_frames": 75
+      },
+      {
+        "radius": 7,
+        "local_states": [
+          92,
+          92
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 19,
+        "unequal_global_frames": 79
+      },
+      {
+        "radius": 8,
+        "local_states": [
+          98,
+          98
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 18,
+        "unequal_global_frames": 83
+      },
+      {
+        "radius": 9,
+        "local_states": [
+          104,
+          104
+        ],
+        "whole_change_history_equal": true,
+        "first_unequal_global_frame": 17,
+        "unequal_global_frames": 87
+      },
+      {
+        "radius": 10,
+        "local_states": [
+          110,
+          112
+        ],
+        "whole_change_history_equal": false,
+        "first_unequal_global_frame": 0,
+        "unequal_global_frames": 120
+      }
+    ]
+  }
+}
