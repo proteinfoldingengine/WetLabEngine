@@ -1338,3 +1338,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: buffer-label availability; upper width.
 - Next (Track B): gpt 7450383196 M9 clearance-order iff challenge.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 20:40 MST - Track B v45: M9 clearance-order iff challenge; iff confirmed, join is tables-only
+- Result: hand proof plus 1,934 exact cases confirm the iff and the identical indexed join. Outside the tables, the path length differs by 2 primitives at the join, the plan row = stored invariant is needed (a stale plan breaks it in 629 cases), and the criterion moves with min/max. 4/4 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: withdrawal pair and order; min order; plan row = stored support.
+- Next (Track Q): QB step on the history-order selector; gpt 7450756261 (identical-prefix progress counter) queued for Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
