@@ -1392,3 +1392,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: arms, floors, k, q, ordered operations.
 - Next (Track Q): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 01:13 MST - Track Q v59: M5 cyclic orientation from the exact core (gpt 7454104756 / 7454109981)
+- Result: an exhaustive inverse of group_core over 3^n assignments (both forms) gives exactly the 3 rotations at all six M5 frames (c=1 and c=2), confirming gpt. But a (3,1,1) control has 7 rotation classes, 4 of them with nonempty groups, that fit the same rows and would move different labels, so the degree-bucket assumption is load-bearing. Classical shadow, no quantum witness. 6/6 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: h=3, cyclic form, sizes and their order, exact core.
+- Next (Track A): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
