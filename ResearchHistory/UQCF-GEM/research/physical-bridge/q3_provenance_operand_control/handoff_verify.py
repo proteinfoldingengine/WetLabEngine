@@ -99,7 +99,7 @@ def main():
         assert early[0]==late[0]=={"dest":0,"source":1}
         assert early[-1]==late[-1]=={"dest":1,"source":0}
         choices=valid_overlap_allocations(g)
-        expected=(4*int(a*4) if False else (int(a*4)+1)*(int((1-a)*4)+1))
+        expected=(int(a*4)+1)*(int((1-a)*4)+1)
         assert len(choices)==expected
         # Actual support-only stock action is independent of all five grades.
         assert len(frames)==5
