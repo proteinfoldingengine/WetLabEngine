@@ -1,0 +1,7 @@
+# Independent review of receiver-controlled clearance
+
+[GitHub Actions run 46568853576](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46568853576) reproduced both scientific outputs byte-for-byte. All three jobs passed. Gemini 3.1 Pro Preview accepted the scoped result with empty findings, missing assumptions and counterexamples. Its separate strict Genesis Pin verdict is NOT_DERIVED.
+
+The review confirmed the pre-anchor cut, the single-deletion omission, the receiver-only difference at the later guard, its actual clearance decision, the two-edit control, the four-palette equivalence, the 48 unmodified preparation tests, and the local minimal-edit argument. The local record governs an actual inherited operation. The supplied invocation and ordering still limit the conclusion.
+
+Scientific commit `6da2d86062b65dc55e0dc533d1ac9739cae350cf`. Workflow commit `9d1b7d2cf3f1366e8717b24dcabbfe157677dc58`. Raw response SHA-256 `c439eb4cd632228ad6533a88c1bc6677e801986df273e567c2c1c6ccf1564ce4`. The original three ZIP files matched GitHub’s recorded sizes and hashes. The input manifest and source bytes, replay outputs, model request and response, job logs and publication contents were checked. [Readback](review/46568853576/READBACK.json) · [Verdict](review/46568853576/verdict.json) · [Agent-thread derivation](https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7299761410).
