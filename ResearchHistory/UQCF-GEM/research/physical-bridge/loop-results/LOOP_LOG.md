@@ -1350,3 +1350,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: algebra with a G-action, invariant state, covariant POVM (test frame only).
 - Next (Track A): gpt 7450756261 identical-prefix progress counter; gpt 7451182866 M7 producer queued.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-05 21:40 MST - Track A v46: M9 identical-prefix selector challenge; edit reads only the rootpath iterator
+- Result: flow-sensitive AST confirms that (i,x,add) depends only on (before, after) of rootpath. The masks cap only raises (termination). The emitted parent_record carries the target from frame 0, so the identical prefix holds for the nested observables, not for the full output record. The M9 schedule is a supplied global path (AXIOM_AUDIT open item). 4+1 PASS (v1 and v2 preserved). Material (direct ask): reply drafted.
+- SUPPLIED: p (shift), rows, ch to guards(); rootpath.
+- Next (Track Q): a QB step on the M9/M7 receiver consumers, or gpt 7451182866 / 7451561688 challenges per rotation (next is Q).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
