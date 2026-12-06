@@ -1,6 +1,6 @@
 # The source-grade compatibility window closes one donor leaf at a time
 
-**Date:** 2026-12-06 America/Phoenix. **Scientific status:** Author-side theorem prospectively registered in [LIVE_GRADE_FIBER_CONTRACT.md](LIVE_GRADE_FIBER_CONTRACT.md), with exact archived v16.23 candidate-grid script [live_grade_fiber_verify.py](live_grade_fiber_verify.py). The original source-pinned first-live-receipt test was already VERIFIED in [run 47671739801](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47671739801). **The new fiber script's own run must be checked separately** before marking its enumerations passed. Independent whole-argument review pending. No original-grade native coupling or physical Genesis Pin signal is established.
+**Date:** 2026-12-06 America/Phoenix. **Scientific status:** Author-side theorem prospectively registered in [LIVE_GRADE_FIBER_CONTRACT.md](LIVE_GRADE_FIBER_CONTRACT.md), with exact archived v16.23 candidate-grid script [live_grade_fiber_verify.py](live_grade_fiber_verify.py). The original source-pinned first-live-receipt test was VERIFIED in [run 47671739801](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47671739801). The new fiber script **also PASSED** in [run 47672019942](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47672019942), all 225 exact archived P1 gluing calls, with downloaded evidence independently SHA-256 read back in [CI_READBACK_47672019942.md](CI_READBACK_47672019942.md). Independent whole-argument review pending. No original-grade native coupling or physical Genesis Pin signal is established.
 
 ## 1. Actual q3 membership event and source-grade typing
 
@@ -45,7 +45,7 @@ Using quarter fractions b,c∈{0,1/4,1/2,3/4,1} with b+c<=1 (15 receiver candida
 | 3/4 | 1 | 2 | 15 |
 | 1 | 1 | 1 | 15 |
 
-The zero-extension candidate `R(0,0)=e5` is refused at frame21 for every unit g_a, accepted at frame22 iff a=0, and accepted at frame23 for all a—even though its reconstructed source e5 differs from the pure original e6/e8 sources. The new script asserts **each accepted pair and the full reconstructed grade**, not merely these numerical counts. A failure must be retained and explained.
+The zero-extension candidate `R(0,0)=e5` is refused at frame21 for every unit g_a, accepted at frame22 iff a=0, and accepted at frame23 for all a—even though its reconstructed source e5 differs from the pure original e6/e8 sources. The new script **PASSED** assertions for each accepted pair and the full reconstructed grade, not merely these numerical counts. The earlier unrelated initial import-path failures and their correction are preserved in the CI readback.
 
 ## 4. The nonrecovery claim is now exact and conditional
 
@@ -57,4 +57,4 @@ This is mathematically more precise than a generic "information transfer needs a
 
 A Genesis Pin-level contribution would derive, from independently justified state/operation axioms, an **intrinsically accessible donor-to-receiver grade relation during the overlap** and a native consumer whose subsequent action depends on the source-constrained grade, without a supplied reader invocation, actor, recipient, numerical priority or clock. This theorem neither establishes quantum state conservation nor derives emergent spacetime.
 
-**Disposition:** conditional exact finite mathematics; no new physical law. Native grade handoff, graded source-trigger and geometry NOT_DERIVED. Independent review and artifact closeout pending.
+**Disposition:** conditional exact finite mathematics, original-code CI and artifact SHA review COMPLETE; no new physical law. Native grade handoff, graded source-trigger and geometry NOT_DERIVED. Independent whole-argument reviewer still PENDING.
