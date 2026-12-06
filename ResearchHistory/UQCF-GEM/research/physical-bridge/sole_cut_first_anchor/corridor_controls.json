@@ -1,0 +1,60 @@
+{
+  "original_boundary": {
+    "candidates": [
+      [
+        "a",
+        2
+      ]
+    ],
+    "ranks": [
+      1,
+      2
+    ]
+  },
+  "scope": "explicit proof controls; no production dispatcher or frequency claim",
+  "unique_anchor_multiple_sources": {
+    "candidates": [
+      [
+        "a",
+        2
+      ],
+      [
+        "b",
+        0
+      ],
+      [
+        "b",
+        1
+      ]
+    ],
+    "orders_by_trigger": {
+      "a@2": 4,
+      "b@0": 1,
+      "b@1": 1
+    }
+  },
+  "unique_source_multiple_anchors": {
+    "candidates": [
+      [
+        "a",
+        2
+      ]
+    ],
+    "final_overlaps": [
+      [
+        "a",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "b",
+        [
+          0,
+          2
+        ]
+      ]
+    ]
+  }
+}
