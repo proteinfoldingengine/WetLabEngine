@@ -1,0 +1,59 @@
+{
+  "counts": {
+    "edits_different_transfer": 242,
+    "pairs": 787,
+    "pairs_different_transfer": 110,
+    "unequal_custody_at_alignment": 594
+  },
+  "examples": {
+    "different_transfer": {
+      "base_cut_at": 71,
+      "case": 5067,
+      "common_suffix_from": 57,
+      "control_indices": [
+        57,
+        57
+      ],
+      "label": 2,
+      "originals_sent": [
+        0,
+        2
+      ],
+      "posterior": [
+        3,
+        3
+      ],
+      "prior": [
+        3,
+        1
+      ],
+      "receiver": 7,
+      "source": 9,
+      "swaps": [
+        {
+          "hi": 39,
+          "lo": 21,
+          "parent": 7,
+          "root": 9,
+          "x": 4,
+          "y": 1
+        },
+        {
+          "hi": 57,
+          "lo": 39,
+          "parent": 7,
+          "root": 9,
+          "x": 4,
+          "y": 2
+        }
+      ],
+      "table": [
+        495,
+        26263,
+        41601,
+        76417,
+        4737
+      ]
+    }
+  }
+}

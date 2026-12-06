@@ -1,0 +1,202 @@
+{
+  "counts": {
+    "cut_before_write_X_first": 2160,
+    "cut_before_write_Y_first": 2160,
+    "presentations": 8640,
+    "pretrimmed_matches": 17280,
+    "reordered_matches": 8640,
+    "verified_calls": 34560,
+    "write_before_cut_X_first": 2160,
+    "write_before_cut_Y_first": 2160
+  },
+  "examples": {
+    "cut_before_write_X_first": {
+      "arms": [
+        {
+          "anchor_after_edits": 0,
+          "cut_edit": 1,
+          "move": [
+            "X",
+            0,
+            true
+          ],
+          "overlap": 2,
+          "write_edit": 2
+        },
+        {
+          "anchor_after_edits": 0,
+          "cut_edit": 1,
+          "move": [
+            "X",
+            1,
+            true
+          ],
+          "overlap": 1,
+          "write_edit": 2
+        }
+      ],
+      "inner": [
+        "B",
+        "A",
+        "D"
+      ],
+      "leaves": [
+        "X",
+        "Y"
+      ],
+      "outer": [
+        "P",
+        "S",
+        "C"
+      ],
+      "roles": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "cut_before_write_Y_first": {
+      "arms": [
+        {
+          "anchor_after_edits": 0,
+          "cut_edit": 1,
+          "move": [
+            "Y",
+            1,
+            true
+          ],
+          "overlap": 1,
+          "write_edit": 2
+        },
+        {
+          "anchor_after_edits": 0,
+          "cut_edit": 1,
+          "move": [
+            "Y",
+            1,
+            true
+          ],
+          "overlap": 1,
+          "write_edit": 2
+        }
+      ],
+      "inner": [
+        "B",
+        "A",
+        "D"
+      ],
+      "leaves": [
+        "Y",
+        "X"
+      ],
+      "outer": [
+        "P",
+        "S",
+        "C"
+      ],
+      "roles": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "write_before_cut_X_first": {
+      "arms": [
+        {
+          "anchor_after_edits": 0,
+          "cut_edit": 10,
+          "move": [
+            "X",
+            0,
+            true
+          ],
+          "overlap": 2,
+          "write_edit": 1
+        },
+        {
+          "anchor_after_edits": 0,
+          "cut_edit": 10,
+          "move": [
+            "X",
+            1,
+            true
+          ],
+          "overlap": 1,
+          "write_edit": 1
+        }
+      ],
+      "inner": [
+        "A",
+        "B",
+        "D"
+      ],
+      "leaves": [
+        "X",
+        "Y"
+      ],
+      "outer": [
+        "P",
+        "S",
+        "C"
+      ],
+      "roles": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "write_before_cut_Y_first": {
+      "arms": [
+        {
+          "anchor_after_edits": 0,
+          "cut_edit": 10,
+          "move": [
+            "Y",
+            1,
+            true
+          ],
+          "overlap": 1,
+          "write_edit": 1
+        },
+        {
+          "anchor_after_edits": 0,
+          "cut_edit": 10,
+          "move": [
+            "Y",
+            1,
+            true
+          ],
+          "overlap": 1,
+          "write_edit": 1
+        }
+      ],
+      "inner": [
+        "A",
+        "B",
+        "D"
+      ],
+      "leaves": [
+        "Y",
+        "X"
+      ],
+      "outer": [
+        "P",
+        "S",
+        "C"
+      ],
+      "roles": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}

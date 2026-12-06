@@ -1,0 +1,9 @@
+# March Harper coherence audit protocol
+
+Retrospective, unnumbered claim audit. Scientific parent 7abbb1b85dc71110498c4a2998b8536c70770891. Local execution. No workflow or stage certification claimed.
+
+Known before this run: the two March formulas differ by a factor of 100 in their fractional lifetime corrections. Dephasing can be varied independently of a closed-system Hamiltonian. The replay tests these known propositions; it is not a blind prediction.
+
+1. Reconstruct part 4's 100-site periodic ring, 500 equally spaced flux ratios from zero to one, phase zero and the posted negative hopping. Check the whole spectrum against trace and second moment, flux reflection and the analytic zero-flux ring. Reproduce both fractional corrections as decimals, including the part 2 decay and entropy arithmetic. Keep the unrounded parameters.
+2. At the grid point closest to 0.618, hold the full Hamiltonian, initial superposition of its lowest and highest eigenstates, time scale and readout fixed. Use a supplied energy-diagonal Markovian dephasing family with rates 0, 5000, 10000 and 20000 per second. Define coherence as twice the magnitude of the off-diagonal density-matrix entry. Compare numerical Lindblad integration with the exponential envelope at 0, 25, 50, 100 and 200 microseconds, requiring agreement within 1e-8. A discrepancy fails the replay. A rate-dependent lifetime at identical H rejects unique determination from this spectrum.
+3. Review the pinned archive for an independently fixed map from the spectrum or informational rule to a physical rate, with units, encoding and observable. Report the search scope and candidate premises. Distinguish an absent match in the inspected sources from a general impossibility result. No coefficient fitting or experimental validation in this audit.

@@ -1,0 +1,23 @@
+# M9 deletion forcing: cover constraints do not select the initiating withdrawal
+
+## Exact legality bound
+
+Remove label x from a parent row S in a table whose minimum hitting-set size is τ∈[q−1,q]. Assume |S|>h, where h is the row width floor. Removing a label cannot lower τ, and the width floor remains true. The deletion is invalid exactly when every size-at-most-q cover of the old table meets S in exactly {x}. Proof: a cover of the new table exists exactly when some old cover also hits S minus {x}. In particular:
+
+1. At most one x in S can be blocked: choosing any old cover proves that only its sole intersection with S, if any, might be blocked. Therefore there are at least |S|−1 legal withdrawals from each slack row, at least two when h≥2.
+2. If τ=q−1, all labels in S are deletable: if a q−1 cover loses its only hit, adjoin any remaining label of S.
+3. In the M9 boundary state with h distinct singleton leaves, each permitted parent deletion has a valid nested lift. Removing an unused label leaves the leaves unchanged. If x is active, |S|>h provides an unused spare; the inherited clearance adds the spare to the unique leaf holding x, removes x from that leaf, then the parent can remove x. The h leaf sets remain nonempty and pairwise disjoint (during the clearance one has two elements), so their cover number remains h. The outside children do not change. This is legality under width, bounded hitting number, primitive transitions, and nested checks, **not** acceptance as a complete M6 prescribed schedule.
+
+## Same complete stock checkpoint: write or no write
+
+Take the original v16.54 generator case h=2,q=3,r=6,reversal=1,shift=1 from the published M9 memory result, parent frame 33 (nested 61). The complete original run passes `verify_record`. Child 13 holds {0,1,2,3,4}; its two leaves hold {2},{4}. The full state is fixed. Both stock `_primitive` and `verify_nested` validators accept each of the five one-withdrawal choices at this child, and the borrowed unmodified v16.53 clearance produces the conditional rewrite where needed. `−2` rewrites the first leaf to 0, exactly matching the stock suffix. `−4` likewise rewrites the second leaf to 0. `−0,−1,−3` do not rewrite either leaf. All five have parent cover number 2 afterward. There are 15 legal one-withdrawal choices across the whole state, six with nested writes, nine without. The alternate single-step lifts are counterfactuals, not stock continuations of this prescribed M6 plan.
+
+## A symmetric boundary with no equivariant deterministic mandatory withdrawal
+
+For any h≥2 and q≥2, take q disjoint tight h-element parent rows P₁,…,P_q. Choose y∈P₁. Add one slack receiving row S=U∪{y}, where U has h labels and is disjoint from all P_j. Give each parent exactly h singleton leaves on its own row, except that S uses exactly U, not y. Use the complete palette as fixed root. The parent cover number is q (one label from each P_j, choosing y from P₁); each child's cover number is h.
+
+The only legal parent withdrawals are the h choices from U. Tight peers cannot lose a label, and removing y requires an extra cover element (the receiving row becomes disjoint from all P_j). Every x∈U can be cleared to the sole spare y. The information state has an S_h symmetry permuting U and the corresponding leaves simultaneously while fixing all other rows and labels. The legal withdrawal set has one orbit and no fixed member. Any deterministic equivariant selector required to output one withdrawal would have to select a fixed member: impossible. Even an equivariant nonempty *simultaneous deletion set* in this original state would have to include all of U, violating the h-width floor. This says nothing against a stochastic law, a symmetry-breaking datum, choosing to wait or add, or a rule that supplies a target / orientation. It does not use the stock numeric label ordering as physical data. The family is constructed at the constraint level, not claimed to occur among the stock generator cases. The harness checks 9 finite instances with inherited validators and exact clearance but does not substitute for the general proof.
+
+## What this changes
+
+The previous replay proves retained information controls the **response given a withdrawal**. Here the width, cover and receiver state still do not determine **which withdrawal gets delivered**, even if we demand progress by a withdrawal in the symmetric example. A first-principles proposal must add and justify a source event, a distinguishing relation, or a rule for nondeterministic outcomes. This is an obstruction only to deriving a unique next withdrawal from these constraints and uncolored information state; no physical impossibility, origin read, or complete Genesis Pin no-go is claimed.

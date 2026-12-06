@@ -1,0 +1,17 @@
+# M5 cyclic triples are a direction record, not a direction generator
+
+**Status:** archived direction encoding, exact author-side replay; independent review pending. This gives the [V1712 historical orientation search](V1712_RUNG1_ORIENTATION.md) a concrete positive control for what a record of direction can look like, without a coordinate-frame convention. No adapter is inserted into either stock program.
+
+### What the unordered M5 holdings determine
+
+Take the exact h=3 cyclic core produced by the pinned archive `3558f52ae88e62f24e2a32aebb40c1b58a303a21`, with all three group sizes at least two. It contains triples internal to one block and triples with two labels from a block and one from its directed successor. In the unordered **set** of exact triples, two labels are in the same block iff swapping them preserves the set. Within-block swaps plainly preserve it. For a cross-block pair in A and B with A→B, choose two labels from C. They form a triple with the label from A (C→A) but not the label from B, so that swap fails. Once the blocks are recovered, a two-from-A and one-from-B triple determines A→B. The recovered cycle is equivariant under renaming and needs no start block. It requires the actual core (not an arbitrary intermediate/padded table).
+
+For equal block sizes s, reversing direction leaves the *entire labeled pair co-occurrence count map* unchanged with the same partition: a within-block pair occurs 2s−2 times and a cross-block pair occurs s−1 times in either orientation. Triple support distinguishes the orientations. Pairwise insufficiency is a matched equal-size claim, not asserted for all sizes. Exact diagnostic recovered both orientations, in reversed row presentation, for all 125 ordered size choices 2–6, including (2,4,3).
+
+### Read-before-write control with unmodified workers
+
+With a fixed archived forward group list for (2,4,3), tested stock `normalize_extras` and `relocate` on: the forward core, the reversed core over identical blocks, and the common table of purely internal triples. The correct core normalizes with no edit and the invoked relocation 1→2 produces 38 primitive edits and a terminal core encoding the same rotation on the updated partition. Both other inputs stop at the missing expected exact triple **before any write or mutation of the group list**, in both workers. Normalization raises `StopIteration`; relocation's generator wraps it as `RuntimeError`. These are in-process controls on the actual entry path, not a claim about legal routes inside the neutral table or any native launch. The fixed group list makes the expected successor `(i+1)%3`; relocation validates its old star before mutation. It consumes evidence consistent with an already selected cycle, not a direction discovered by the receiver from a direction-free prior.
+
+A diagnostic bridge to V1712 could identify three physical coordinates with the three M5 blocks and use the recovered predecessor, but that cross-version identification and the adapter are both supplied. M5 stores a direction without ordered row presentation; neither archive creates or transmits that direction from an undirected start in this test.
+
+Replay: `python -B v1712_m5_orientation_record.py '<v16.54-parent-support-connectivity directory>'`. Original source `mechanisms.py` blob ab3541cba29d5e1ebd4fe6c56128daf020c1a81f and Path `model.py` blob a4a6407990c36084ab3b6e8e7da9022a4f9d63a8 are hash-locked. New code implements a diagnostic, never used as an input to the stock transition.

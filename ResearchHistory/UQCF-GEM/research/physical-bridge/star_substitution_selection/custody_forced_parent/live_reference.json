@@ -1,0 +1,552 @@
+{
+  "reference_at_B": {
+    "presentations": 12,
+    "twin_switches": 0,
+    "example_BCA_reverse": {
+      "present": {
+        "reads": {
+          "outer": [
+            "BA",
+            "y"
+          ],
+          "inner": [
+            "UV",
+            "y"
+          ]
+        },
+        "first": {
+          "B": {
+            "step": 1,
+            "role": "s",
+            "sign": "-",
+            "originals": [
+              "B"
+            ],
+            "parent": "R"
+          },
+          "U": {
+            "step": 3,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "U"
+            ],
+            "parent": "A"
+          },
+          "V": {
+            "step": 4,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "V"
+            ],
+            "parent": "A"
+          }
+        },
+        "path_hash": "f30fe5a52a5a3b6acdb2cc04272b79483cf2aa665345b25546a05633228f5984"
+      },
+      "absent": {
+        "reads": {
+          "outer": [
+            "BA",
+            "y"
+          ],
+          "inner": [
+            "UV",
+            "y"
+          ]
+        },
+        "first": {
+          "B": {
+            "step": 1,
+            "role": "x",
+            "sign": "-",
+            "originals": [],
+            "parent": "R"
+          },
+          "U": {
+            "step": 2,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "U"
+            ],
+            "parent": "A"
+          },
+          "V": {
+            "step": 3,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "V"
+            ],
+            "parent": "A"
+          }
+        },
+        "path_hash": "84e0f08d4e2775f31222768243379bb4b3fcc5658a5620d5894dec1acdef92e3"
+      },
+      "empty": {
+        "reads": {
+          "outer": [
+            "BA",
+            "y"
+          ],
+          "inner": [
+            "UV",
+            "y"
+          ]
+        },
+        "first": {
+          "B": {
+            "step": 1,
+            "role": "s",
+            "sign": "-",
+            "originals": [],
+            "parent": "R"
+          },
+          "U": {
+            "step": 3,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "U"
+            ],
+            "parent": "A"
+          },
+          "V": {
+            "step": 4,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "V"
+            ],
+            "parent": "A"
+          }
+        },
+        "path_hash": "f30fe5a52a5a3b6acdb2cc04272b79483cf2aa665345b25546a05633228f5984"
+      }
+    },
+    "outcomes": [
+      {
+        "order": "ABC",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "y",
+          "y"
+        ]
+      },
+      {
+        "order": "ABC",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "x",
+          "x"
+        ],
+        "absent_empty_first_B_roles": [
+          "x",
+          "s"
+        ]
+      },
+      {
+        "order": "ACB",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "y",
+          "y"
+        ]
+      },
+      {
+        "order": "ACB",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "x",
+          "x"
+        ],
+        "absent_empty_first_B_roles": [
+          "x",
+          "s"
+        ]
+      },
+      {
+        "order": "BAC",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "y",
+          "y"
+        ]
+      },
+      {
+        "order": "BAC",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "x",
+          "x"
+        ],
+        "absent_empty_first_B_roles": [
+          "x",
+          "s"
+        ]
+      },
+      {
+        "order": "BCA",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "y",
+          "y"
+        ]
+      },
+      {
+        "order": "BCA",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "x",
+          "x"
+        ],
+        "absent_empty_first_B_roles": [
+          "x",
+          "s"
+        ]
+      },
+      {
+        "order": "CAB",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "y",
+          "y"
+        ]
+      },
+      {
+        "order": "CAB",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "x",
+          "x"
+        ],
+        "absent_empty_first_B_roles": [
+          "x",
+          "s"
+        ]
+      },
+      {
+        "order": "CBA",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "y",
+          "y"
+        ]
+      },
+      {
+        "order": "CBA",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "x",
+          "x"
+        ],
+        "absent_empty_first_B_roles": [
+          "x",
+          "s"
+        ]
+      }
+    ]
+  },
+  "shared_with_C": {
+    "presentations": 12,
+    "twin_switches": 3,
+    "example_BCA_reverse": {
+      "present": {
+        "reads": {
+          "outer": [
+            "BC",
+            "s"
+          ],
+          "inner": [
+            "UV",
+            "y"
+          ]
+        },
+        "first": {
+          "B": {
+            "step": 1,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "B"
+            ],
+            "parent": "R"
+          },
+          "U": {
+            "step": 3,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "U"
+            ],
+            "parent": "A"
+          },
+          "V": {
+            "step": 4,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "V"
+            ],
+            "parent": "A"
+          }
+        },
+        "path_hash": "630a818836a694cf92fbc092d811c592462440e8d2feafbde68d5f879468b35a"
+      },
+      "absent": {
+        "reads": {
+          "outer": [
+            "BA",
+            "x"
+          ],
+          "inner": [
+            "UV",
+            "x"
+          ]
+        },
+        "first": {
+          "U": {
+            "step": 2,
+            "role": "y",
+            "sign": "-",
+            "originals": [
+              "U"
+            ],
+            "parent": "A"
+          },
+          "V": {
+            "step": 3,
+            "role": "y",
+            "sign": "-",
+            "originals": [
+              "V"
+            ],
+            "parent": "A"
+          },
+          "B": {
+            "step": 9,
+            "role": "s",
+            "sign": "+",
+            "originals": [],
+            "parent": "R"
+          }
+        },
+        "path_hash": "4353c4d4cb21954f42edb16eaddeff5437c2e359449c6758bbbefa431845b3ab"
+      },
+      "empty": {
+        "reads": {
+          "outer": [
+            "BC",
+            "s"
+          ],
+          "inner": [
+            "UV",
+            "y"
+          ]
+        },
+        "first": {
+          "B": {
+            "step": 1,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "B"
+            ],
+            "parent": "R"
+          },
+          "U": {
+            "step": 3,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "U"
+            ],
+            "parent": "A"
+          },
+          "V": {
+            "step": 4,
+            "role": "x",
+            "sign": "-",
+            "originals": [
+              "V"
+            ],
+            "parent": "A"
+          }
+        },
+        "path_hash": "630a818836a694cf92fbc092d811c592462440e8d2feafbde68d5f879468b35a"
+      }
+    },
+    "outcomes": [
+      {
+        "order": "ABC",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          null,
+          "s"
+        ]
+      },
+      {
+        "order": "ABC",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "s",
+          "s"
+        ]
+      },
+      {
+        "order": "ACB",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "y",
+          "s"
+        ]
+      },
+      {
+        "order": "ACB",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "w",
+          "s"
+        ]
+      },
+      {
+        "order": "BAC",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          null,
+          "s"
+        ]
+      },
+      {
+        "order": "BAC",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "s",
+          "s"
+        ]
+      },
+      {
+        "order": "BCA",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          null,
+          "x"
+        ]
+      },
+      {
+        "order": "BCA",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "y",
+          "x"
+        ],
+        "absent_empty_first_B_roles": [
+          "s",
+          "x"
+        ]
+      },
+      {
+        "order": "CAB",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "y",
+          "x"
+        ]
+      },
+      {
+        "order": "CAB",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "y",
+          "x"
+        ],
+        "absent_empty_first_B_roles": [
+          "w",
+          "x"
+        ]
+      },
+      {
+        "order": "CBA",
+        "palette": "xyzws",
+        "absent_empty_tip_cuts": [
+          "y",
+          "y"
+        ],
+        "absent_empty_first_B_roles": [
+          "y",
+          "x"
+        ]
+      },
+      {
+        "order": "CBA",
+        "palette": "swzyx",
+        "absent_empty_tip_cuts": [
+          "y",
+          "x"
+        ],
+        "absent_empty_first_B_roles": [
+          "w",
+          "x"
+        ]
+      }
+    ]
+  }
+}

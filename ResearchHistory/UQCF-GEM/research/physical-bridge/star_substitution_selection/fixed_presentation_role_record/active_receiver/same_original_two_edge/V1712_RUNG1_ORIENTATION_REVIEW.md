@@ -1,0 +1,11 @@
+# Independent review of the V1712 / Rung 1 chart orientation boundary
+
+**ACCEPTED**, scoped to the historical form and permutation chart changes. No independent directed predecessor, general orthogonal chart compatibility, or physical geometry is derived.
+
+- [Pinned science](https://github.com/proteinfoldingengine/WetLabEngine/blob/3c7d33bdedebc093f5023fecb7ab4913ef1c6137/ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/same_original_two_edge/V1712_RUNG1_ORIENTATION.md): `3c7d33bdedebc093f5023fecb7ab4913ef1c6137`.
+- Workflow `c0efcfec7ea797091901054afbe9885ed102745c`: [run 47577237214, attempt 1](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47577237214/attempts/1), Gemini 3.1 Pro Preview review job 145853269914 and separate publication audit job 145853557291, both complete.
+- [v1712-chart-orientation-review](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47577237214/artifacts/15956393953) `sha256:7671d3aabc01dbfbf2d98b9d08a74a187508920f683a5faaecc2e698264633d7`
+- [v1712-chart-orientation-publication](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47577237214/artifacts/15956766754) `sha256:5f025437b26b874ae4e9c07dc09c56ac0906e109a2c8203cd0f717b79d87fcc6`
+- Audited both archive digests from downloaded raw ZIP bytes, exact nine-member set, each member via separate publication manifest, run/attempt/science/workflow identity and exact request prompt and raw response hashes. Prompt `7c0edfa5b2efc189a92ae568b52f90cec319b470fd8572a2cc3e6ffef7b8388b`; response `921aebdafbc78eea6a733df2b1e6d77dd0f87aaf76e035a673626a365bd18f7c`.
+
+The reviewer reproduced the diagonal criterion and its exact scope (a distinct-entry reference, nonzero coupling, permutation chart changes), plus the reflection residual and frame-convention control. In the actual archived worker that constructs the form, the predecessor is read from a fixed cyclic shift. The shared ambient matrix and the downstream metric cannot stand as independent evidence for that shift. This is a bounded archive result, not a blanket impossibility of obtaining direction through another existing mechanism. See the [Grok handoff](https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7446780553).

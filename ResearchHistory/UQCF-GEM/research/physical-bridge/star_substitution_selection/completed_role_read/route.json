@@ -1,0 +1,124 @@
+{
+  "by_shape": {
+    "A": 61,
+    "F": 315,
+    "G": 1312,
+    "H": 3187,
+    "J": 8831
+  },
+  "case86": {
+    "choices": {
+      "5": {
+        "canonical": false,
+        "final": [
+          23,
+          11,
+          65,
+          33
+        ],
+        "outer_target_restored": true,
+        "peaks": [
+          1,
+          1,
+          1
+        ],
+        "rank_at_shared": [
+          2,
+          2
+        ]
+      },
+      "6": {
+        "canonical": true,
+        "final": [
+          23,
+          11,
+          33,
+          65
+        ],
+        "outer_target_restored": true,
+        "peaks": [
+          1,
+          1,
+          1
+        ],
+        "rank_at_shared": [
+          2,
+          2
+        ]
+      }
+    },
+    "ever_surviving": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "holdings": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "original_support_at_leaves": [
+      [],
+      []
+    ],
+    "state": [
+      23,
+      11,
+      97,
+      1
+    ]
+  },
+  "counts": {
+    "candidates": 13706,
+    "cases": 7236,
+    "complete_peer_edit_set": 13706,
+    "exact_next_gain": 13706,
+    "exact_ordered_word": 13706,
+    "missed_crosses": 0,
+    "multi_site_peer": 6789,
+    "native_crosses": 13706,
+    "physical_edits": 263927,
+    "physical_losses": 148906,
+    "same_invocation_table_opposite_routes": 295,
+    "terminal_candidates": 0,
+    "unmatched_predicates": 0
+  },
+  "examples": {
+    "opposite_routes": {
+      "case": 3494,
+      "indices": [
+        34,
+        46
+      ],
+      "peers": [
+        9,
+        8
+      ],
+      "previous_losses": [
+        [
+          2,
+          8,
+          false
+        ],
+        [
+          2,
+          9,
+          false
+        ]
+      ],
+      "state": [
+        14335,
+        10881,
+        123009
+      ]
+    }
+  }
+}

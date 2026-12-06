@@ -1,0 +1,7 @@
+# Four-child source-to-clearance test
+
+Freeze before execution. Starting evidence is the reviewed receiver-access study at 501190723aeb4075b603364c9428de22a9433e4b and the four-child planner correction in thread comment 7346974053. Use unchanged v16.53 worker and verifier from 63158a28652bb8fae326b203a294e736d7a37e6b.
+
+1. Compare the entire physical state immediately after the first four recursive calls with an independently reconstructed set of canonical child outputs. Check whether the later physical root lift, its local clearance decisions and the second recursive pass can depend on initial proper-descendant differences when all four boundary rows, ordered tree, ranks and palette agree.
+2. Trace actual cuts in the initial child calls into an actual later loss of the same label at the child's own root in the original lift. Track every initial incidence as an original. Compare two admitted initial preparations, preferentially with matching totals, matching receiver prior and identical downstream occupancy paths. Record which original reaches which receiver, what the later helper reads, and whether the receiver retains the distinction through return. Include controls for mere repeated holdings and a change to a true input operand.
+3. Check the pre-anchor and initial-call requirements separately. Report exact search domain, original versus prepared runs, presentation dependence and limitations. Do not infer an autonomous trigger or a grade read from an occupancy action.

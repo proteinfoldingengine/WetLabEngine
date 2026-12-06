@@ -1,0 +1,5 @@
+# Repetition after a tree-free clone write
+
+Freeze before execution. Reproduce both guarded PR 186 active arms with the original v16.54 clone worker. Reissue the very same command and test other ordered label pairs whose opposing exclusive supports are each a singleton, so there is no row or demand tie-break. Record whether an active successor is forced or newly enabled, and distinguish the structural admissibility screen from the actual dispatcher.
+
+Check the candidate scale change intrinsic to a successful singleton clone: the two exclusive rows are interchanged by simultaneously exchanging the two labels and the two sites. Identify these respective pairs in the incidence relation and test whether the fine forced parents descend, and whether the original bounded-arity completion rule recovers them from the coarse data. Check both marker arms, and enumerate other such symmetric pairs rather than choosing one silently. Treat taking a quotient and deciding to run again as hypotheses unless an original caller enacts them. Report what this implies for repetition and scale invariance in this finite sector.

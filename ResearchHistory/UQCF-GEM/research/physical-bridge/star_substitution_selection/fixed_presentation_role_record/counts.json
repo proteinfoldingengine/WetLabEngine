@@ -1,0 +1,143 @@
+{
+  "census": {
+    "cases_with_opposite_loss_class": 16,
+    "final_edits": 848,
+    "fresh_gain_then_other_fresh_loss": 358,
+    "opposite_loss_classes_within_case": 179,
+    "verified_calls": 24
+  },
+  "classes_with_competing_binding": 0,
+  "control": {
+    "altered_path_primitive_rank_endpoint_checks_pass": true,
+    "altered_physical_loss": [
+      0,
+      3,
+      "-"
+    ],
+    "bindings": [
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "compact": [
+      [
+        4,
+        5
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "factual_losses": [
+      [
+        0,
+        4,
+        "-"
+      ],
+      [
+        0,
+        3,
+        "-"
+      ]
+    ],
+    "fixed_logical_loss": [
+      0,
+      4,
+      "-"
+    ],
+    "identity": [
+      "M8",
+      {
+        "a": [
+          1,
+          1,
+          1
+        ],
+        "k": 12,
+        "kind": "support",
+        "q": 3
+      },
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      {
+        "label": 0,
+        "length": 5
+      }
+    ],
+    "last_gains": [
+      [
+        0,
+        3,
+        "+"
+      ],
+      [
+        0,
+        4,
+        "+"
+      ]
+    ],
+    "mapped": [
+      [
+        3,
+        4
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "midpoints": [
+      5,
+      15
+    ],
+    "verifier_rejections": {
+      "diagnostic_swap": [
+        "reserve assignment/release mismatch"
+      ],
+      "live_binding_swap": [
+        "reserve assignment/release mismatch",
+        "noninjective support simulation",
+        "reserve assignment/release mismatch",
+        "reserve assignment/release mismatch",
+        "noninjective support simulation",
+        "reserve assignment/release mismatch",
+        "reserve assignment/release mismatch",
+        "noninjective support simulation",
+        "reserve assignment/release mismatch",
+        "reserve assignment/release mismatch",
+        "noninjective support simulation",
+        "reserve assignment/release mismatch",
+        "reserve assignment/release mismatch",
+        "noninjective support simulation",
+        "reserve assignment/release mismatch",
+        "reserve assignment/release mismatch",
+        "noninjective support simulation",
+        "reserve assignment/release mismatch",
+        "reserve assignment/release mismatch",
+        "noninjective support simulation",
+        "reserve assignment/release mismatch",
+        "noninjective support simulation"
+      ]
+    }
+  },
+  "fresh_loss_observation_classes": 199
+}

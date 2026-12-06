@@ -1,0 +1,21 @@
+{
+  "constructive_analysis": [
+    "Verified the singleton criterion: for 4 nonempty rows and 3 labels, exact rank 3 requires each label to have a singleton row, which correctly caps the maximum rank and forces the presence of singletons.",
+    "Verified deletion-only assignment equivalence: reaching rank 3 by deletions only requires forming 3 singletons, which corresponds exactly to assigning each label to a distinct row.",
+    "Verified the unrestricted signed-preservation proof: from any rank-two table, any occupied incidence can be preserved by trimming its row to that singleton, and assigning the other two labels to two other rows, ensuring no label becomes universal and rank remains at least two.",
+    "Confirmed the scoped domain counts from restoring_cut.json: 1,548 rank-two tables, 162 with no monotone completion, 612 with some monotone forced, and 10,140 of 10,140 occupied incidences can be preserved via signed paths.",
+    "Reconstructed the factual and alternate signed paths: the factual path cuts label 2 at site 5 (edit 32), while the alternate path adds 1 at site 4, cuts 2 at site 4, and cuts 1 at site 5 (edits 1d, 30, 1e), preserving label 2 at site 5 and reaching exact rank 3.",
+    "Distinguished the historical guard's use of Q rank: the exact-parent guard only checks the scalar rank of the resulting table and does not select the cut or access the donor's history.",
+    "Checked the immediate deferral witness: at frame 3, the rows are ({0,2},{0},{1},{0,1,2}), and the unique restoring cut is 0 at site 2, but the stock worker defers this and adds 1 at site 3 instead."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The restored constraint can identify a named change and the original worker can execute it, but this does not yet derive a launch or a native consumer that can distinguish the source history from every other way to recover exact rank.",
+    "The call, the target rank, the ordered cover plan, and the placing of Q before the anchor remain part of the prepared execution and are not endogenously derived."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Derive a launch or a native consumer that can distinguish the source history from every other way to recover exact rank, without relying on supplied structure.",
+  "verdict": "ACCEPTED"
+}

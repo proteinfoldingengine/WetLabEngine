@@ -1,0 +1,87 @@
+{
+  "paired_presentations": 864,
+  "complete_stock_paths": 1728,
+  "roles": "xyzw",
+  "outer_orders": 6,
+  "inner_orders": 6,
+  "role_orders": 24,
+  "changed_tip_losses_at_both_tips": 864,
+  "three_compatible_source_tables": true,
+  "both_oriented_substitutions_verified": true,
+  "digest": "b0b728ed68ccf940275265da942983f3278b949eaaa1ead7c320915117e39b68",
+  "example": {
+    "x": {
+      "reads": {
+        "outer": [
+          "AB",
+          "x"
+        ],
+        "inner": [
+          "UV",
+          "x"
+        ]
+      },
+      "first": {
+        "U": {
+          "step": 1,
+          "role": "y",
+          "sign": "-",
+          "originals": [
+            "U"
+          ],
+          "parent": "A"
+        },
+        "V": {
+          "step": 2,
+          "role": "y",
+          "sign": "-",
+          "originals": [
+            "V"
+          ],
+          "parent": "A"
+        }
+      },
+      "path_hash": "4d600c46cb601d7b782d42a2d1ba04c9687e04bd2243a69f349d339efeb2e2e8"
+    },
+    "y": {
+      "reads": {
+        "outer": [
+          "AB",
+          "y"
+        ],
+        "inner": [
+          "UV",
+          "y"
+        ]
+      },
+      "first": {
+        "U": {
+          "step": 1,
+          "role": "x",
+          "sign": "-",
+          "originals": [
+            "U"
+          ],
+          "parent": "A"
+        },
+        "V": {
+          "step": 2,
+          "role": "x",
+          "sign": "-",
+          "originals": [
+            "V"
+          ],
+          "parent": "A"
+        },
+        "B": {
+          "step": 22,
+          "role": "x",
+          "sign": "+",
+          "originals": [],
+          "parent": "R"
+        }
+      },
+      "path_hash": "00af15b5c2724e35d8c2cbd91932cbaf97521015a7e09c18f219bd51d13d32b9"
+    }
+  }
+}

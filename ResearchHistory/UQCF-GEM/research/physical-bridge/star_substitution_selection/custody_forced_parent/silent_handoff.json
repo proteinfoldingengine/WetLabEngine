@@ -1,0 +1,382 @@
+[
+  {
+    "distance": 1,
+    "sites": 5,
+    "tip": 2,
+    "tip_holder": 0,
+    "minimum_silent_gains": 1,
+    "minimum_silent_losses": 3,
+    "stock": [
+      {
+        "first_role": 0,
+        "gains": [
+          [
+            1,
+            2
+          ]
+        ],
+        "packets": [
+          [
+            1,
+            1,
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        ],
+        "steps": 5
+      },
+      {
+        "first_role": 1,
+        "gains": [
+          [
+            1,
+            2
+          ]
+        ],
+        "packets": [],
+        "steps": 5
+      }
+    ]
+  },
+  {
+    "distance": 1,
+    "sites": 5,
+    "tip": 2,
+    "tip_holder": 1,
+    "minimum_silent_gains": 0,
+    "minimum_silent_losses": 2,
+    "stock": [
+      {
+        "first_role": 0,
+        "gains": [
+          [
+            0,
+            2
+          ]
+        ],
+        "packets": [
+          [
+            1,
+            1,
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        ],
+        "steps": 5
+      },
+      {
+        "first_role": 1,
+        "gains": [
+          [
+            0,
+            2
+          ]
+        ],
+        "packets": [],
+        "steps": 5
+      }
+    ]
+  },
+  {
+    "distance": 2,
+    "sites": 7,
+    "tip": 3,
+    "tip_holder": 0,
+    "minimum_silent_gains": 1,
+    "minimum_silent_losses": 5,
+    "stock": [
+      {
+        "first_role": 0,
+        "gains": [
+          [
+            1,
+            3
+          ]
+        ],
+        "packets": [
+          [
+            1,
+            1,
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ]
+        ],
+        "steps": 7
+      },
+      {
+        "first_role": 1,
+        "gains": [
+          [
+            1,
+            3
+          ]
+        ],
+        "packets": [],
+        "steps": 7
+      }
+    ]
+  },
+  {
+    "distance": 2,
+    "sites": 7,
+    "tip": 3,
+    "tip_holder": 1,
+    "minimum_silent_gains": 0,
+    "minimum_silent_losses": 4,
+    "stock": [
+      {
+        "first_role": 0,
+        "gains": [
+          [
+            0,
+            3
+          ]
+        ],
+        "packets": [
+          [
+            1,
+            1,
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ]
+        ],
+        "steps": 7
+      },
+      {
+        "first_role": 1,
+        "gains": [
+          [
+            0,
+            3
+          ]
+        ],
+        "packets": [],
+        "steps": 7
+      }
+    ]
+  },
+  {
+    "distance": 4,
+    "sites": 11,
+    "tip": 5,
+    "tip_holder": 0,
+    "minimum_silent_gains": 1,
+    "minimum_silent_losses": 9,
+    "stock": [
+      {
+        "first_role": 0,
+        "gains": [
+          [
+            1,
+            5
+          ]
+        ],
+        "packets": [
+          [
+            1,
+            1,
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          ]
+        ],
+        "steps": 11
+      },
+      {
+        "first_role": 1,
+        "gains": [
+          [
+            1,
+            5
+          ]
+        ],
+        "packets": [],
+        "steps": 11
+      }
+    ]
+  },
+  {
+    "distance": 4,
+    "sites": 11,
+    "tip": 5,
+    "tip_holder": 1,
+    "minimum_silent_gains": 0,
+    "minimum_silent_losses": 8,
+    "stock": [
+      {
+        "first_role": 0,
+        "gains": [
+          [
+            0,
+            5
+          ]
+        ],
+        "packets": [
+          [
+            1,
+            1,
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          ]
+        ],
+        "steps": 11
+      },
+      {
+        "first_role": 1,
+        "gains": [
+          [
+            0,
+            5
+          ]
+        ],
+        "packets": [],
+        "steps": 11
+      }
+    ]
+  },
+  {
+    "distance": 8,
+    "sites": 19,
+    "tip": 9,
+    "tip_holder": 0,
+    "minimum_silent_gains": 1,
+    "minimum_silent_losses": 17,
+    "stock": [
+      {
+        "first_role": 0,
+        "gains": [
+          [
+            1,
+            9
+          ]
+        ],
+        "packets": [
+          [
+            1,
+            1,
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          ]
+        ],
+        "steps": 19
+      },
+      {
+        "first_role": 1,
+        "gains": [
+          [
+            1,
+            9
+          ]
+        ],
+        "packets": [],
+        "steps": 19
+      }
+    ]
+  },
+  {
+    "distance": 8,
+    "sites": 19,
+    "tip": 9,
+    "tip_holder": 1,
+    "minimum_silent_gains": 0,
+    "minimum_silent_losses": 16,
+    "stock": [
+      {
+        "first_role": 0,
+        "gains": [
+          [
+            0,
+            9
+          ]
+        ],
+        "packets": [
+          [
+            1,
+            1,
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          ]
+        ],
+        "steps": 19
+      },
+      {
+        "first_role": 1,
+        "gains": [
+          [
+            0,
+            9
+          ]
+        ],
+        "packets": [],
+        "steps": 19
+      }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "rows": 56,
+  "boundary_edits": [
+    0,
+    125,
+    256,
+    348
+  ],
+  "different_rows": [
+    25,
+    10,
+    0,
+    0
+  ],
+  "onward_lookup_slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "new_triples": 6,
+  "full_rows": 4,
+  "first_different_edit": 282,
+  "different_forwarding_frames": 60,
+  "identical_local_projection": true,
+  "fixed_presentation_identical_suffix": true
+}

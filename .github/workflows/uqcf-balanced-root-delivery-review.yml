@@ -1,0 +1,76 @@
+name: UQCF balanced root delivery review
+on:
+  push:
+    branches: [research/star-substitution-selection]
+    paths:
+      - '.github/workflows/uqcf-balanced-root-delivery-review.yml'
+      - '.github/scripts/uqcf_balanced_root_delivery_review.py'
+permissions:
+  contents: read
+env:
+  UQCF_WORKFLOW_SHA: ${{ github.workflow_sha }}
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: &checkout
+          ref: ${{ github.sha }}
+          fetch-depth: 56
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/scripts/
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/retained_grade_transport/RESPONSE_TRACE.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/native_record_writer_trace/ASSESSMENT.md
+            /ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition/
+            /ResearchHistory/UQCF-GEM/foundational-closure-verification/
+      - run: python3 -B .github/scripts/uqcf_balanced_root_delivery_review.py replay
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: balanced-root-delivery-replay
+          path: balanced_root_delivery_review_evidence/
+          if-no-files-found: error
+  independent-review:
+    needs: replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: *checkout
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: balanced-root-delivery-replay
+          path: balanced_root_delivery_review_evidence/
+      - name: Review the complete frozen argument using the repository integration
+        run: python3 -B .github/scripts/uqcf_balanced_root_delivery_review.py review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: balanced-root-delivery-review
+          path: balanced_root_delivery_review_evidence/
+          if-no-files-found: error
+  publication:
+    needs: independent-review
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: *checkout
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: balanced-root-delivery-review
+          path: balanced_root_delivery_review_evidence/
+      - run: python3 -B .github/scripts/uqcf_balanced_root_delivery_review.py audit
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: balanced-root-delivery-publication
+          path: balanced_root_delivery_review_evidence/
+          if-no-files-found: error
+      - name: Check the analytical verdict
+        run: python3 -c "import json; assert json.load(open('balanced_root_delivery_review_evidence/verdict.json'))['verdict'] == 'ACCEPTED'"

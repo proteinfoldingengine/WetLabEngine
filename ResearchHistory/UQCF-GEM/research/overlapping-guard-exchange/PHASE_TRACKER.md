@@ -1,0 +1,462 @@
+# Post-v16.54: Distributed Repair
+
+Latest X33: ACTUAL shared grade counts derive guards occupying at most half of EVERY original floor grade simultaneously. Complete equal-floor token alignment makes endpoint guards disjoint and renews protection before old roots change. ALL target-four carriers with originalfloors k-4/k-3,k>=13 now have complete native3/4 repair without parity/excess restrictions, restoring full labelled/noncompact destinations. Fresh whole-argument acceptance. See A11_X33_CLOSEOUT.md. The separate v16.55 bounded execution protocol is APPROVAL_PENDING; numbered certification remains OPEN.
+
+Earlier X32: deterministic ACTUAL witness counts select patch slots leaving one old witness outside ALL patches for every pair. Legal same-original-floor FULL token placement, renewed background-plus-patch protection and saved permutation reversal complete native3/4 repair with exact labelled/noncompact restoration. The sufficient count C(k,2)*(p/ell)^rho<1 removes X31's rho>p requirement and gives an infinite feasible family outside X31's bound. Fresh whole-argument review and closeout: A11_X32_CLOSEOUT.md. v16.55 remains OPEN.
+
+Earlier X31: derived ACTUAL source witness redundancy protects installation of all existing destination patches across MULTIPLE shared slots. HIGH-plus-patches completes renewed protection and full native3/4 endpoint restoration under epsilon+5delta<k-3. Infinite multi-excess profiles are constructed symbolically. Fresh whole-argument acceptance; v16.55 and original directed universality remain OPEN. See A11_X31_CLOSEOUT.md.
+
+Earlier X30: one excess triple localizes incomplete HIGH protection. A destination root avoiding that triple is installed without destroying old LOW pair witnesses, then the installed HIGH-plus-patch guard protects complete repair. Exact minimum-cover compaction/reversal restores FULL original noncompact endpoints. Fresh whole-argument acceptance; v16.55 and original directed universality remain OPEN. See A11_X30_CLOSEOUT.md.
+
+Earlier X29: shared pair excess epsilon<k-3 relaxes X28's exact grade balance while retaining both actual original-grade guards and full direct exact endpoint repair. Infinitely many feasible positive-excess carriers are constructed algebraically. Fresh whole-argument acceptance; v16.55 and original directed universality remain OPEN. See A11_X29_CLOSEOUT.md.
+
+Earlier X28: ODD-palette exact saturation/balance forces actual protection in BOTH original k-4/k-3 grades, providing complete DIRECT endpoint repair without hub/permutation/outside-room hypotheses. The algebraic k9 ell18/f12 floors5/6 constructor supplies exact feasibility and H. Fresh whole-argument acceptance applies only to its stated conditional carrier class; v16.55 and original A11 directed universality stay OPEN. See A11_X28_CLOSEOUT.md.
+
+Earlier X27: shared near-saturated triple-witness parity forces actual low guards, enabling disjoint replacement installation at tight ell7 profiles. A new eight-small-token fourteen-root exact hub completes ell8. EVERY feasible seven-label mixed3/4 carrier with ell<=8 now has full native3/4 endpoint repair. Fresh whole-argument review accepts the exact candidate; v16.55 certification and original A11 directed universality remain OPEN. See A11_X27_CLOSEOUT.md.
+
+Current phase: OPEN original A11 destination-directed analytical research and v16.55 closure attempt. Earlier X26 derives HIGH-grade guard access and weighted exact completion: all feasible seven-label mixed3/4 profiles with ell<=6 have complete repair, with feasibility iff r>=35-3ell; ell7,r>=16 also has complete access. X25 and all earlier results remain accepted. X24's structural slack result and every earlier closure remain accepted. X23 capable-slot access and all earlier results remain accepted; arbitrary original high floors are covered when graded base conditions hold. All original labelled/noncompact destinations are restored. Uniform X15/X20 and mixed X22 closures remain accepted. Unrestricted remaining mixed/higher-target/directed/nested repair and numbered v16.55 execution/reproduction/post-merge gates stay OPEN. Last completed primary checkpoint remains A10. No scientific numerical run exists.
+
+## Closed baseline
+
+v16.54's bounded M1-M9 implementation and native integration are CLOSED/CERTIFIED at integrated closeout 466aa8a6d55a9b21cbf6bfe8a34dd8e6f5c6946f. The present research is on the separate branch research/uqcf-overlapping-guard-exchange. Its analytical results are published and reviewed, but are not new certified implementations or merged additions to that integrated closeout.
+
+## Track A: mathematical research
+
+Purpose: determine when distributed relational changes admit a renewing protection certificate and a finite repair sequence with total excursion at most one. Fixed palette, labelled roots, positive floors and one-incidence moves remain mandatory. Native lifting retains its accepted child-interface conditions.
+
+| ID | Deliverable | Status | Evidence |
+| --- | --- | --- | --- |
+| A1 | One-overlap guard handover | COMPLETE, analytical acceptance | GUARD_HANDOVER.md; INDEPENDENT_REVIEW.md |
+| A2 | Sequential handover and exact ordering criterion | COMPLETE, analytical acceptance | SEQUENTIAL_HANDOVER.md; INDEPENDENT_SEQUENTIAL_REVIEW.md |
+| A3 | Existing-root cycle buffer criterion | COMPLETE, analytical acceptance | CYCLE_BUFFER.md; INDEPENDENT_BUFFER_REVIEW.md |
+| A4 | Adaptive buffer renewal interface | COMPLETE, conditional analytical acceptance | ADAPTIVE_BUFFER_RENEWAL.md; INDEPENDENT_RENEWAL_REVIEW.md |
+| A5 | Universal bounded-participation method test | COMPLETE, NEGATIVE result | UNBOUNDED_REPAIR_PARTICIPATION.md; INDEPENDENT_PARTICIPATION_REVIEW.md |
+| A6 | Distributed two-label exchange and exact renewal test | COMPLETE, analytical acceptance | TWO_LABEL_DISTRIBUTED_EXCHANGE.md; INDEPENDENT_TWO_LABEL_REVIEW.md |
+| A7 | Global accessibility by renewing distributed exchanges | COMPLETE, NEGATIVE FOR THE SPECIFIED METHOD | A7_FANO_EXCHANGE_OBSTRUCTION.md; INDEPENDENT_A7_REVIEW.md |
+| A8 | Completed two-label exchange plus compatible root swaps | COMPLETE, NEGATIVE with explicit source dependency D25 | A8_SCOPE.md; A8_COMBINED_EXCHANGE_OBSTRUCTION.md; INDEPENDENT_A8_REVIEW.md |
+| A9 | Exact renewal at one-unit-defective boundaries | COMPLETE, bounded analytical interface and diagnostics | A9_SCOPE.md; A9_DEFECT_BOUNDARY_RENEWAL.md; INDEPENDENT_A9_REVIEW.md |
+| A10 | Recovery completeness and primitive move expressiveness | COMPLETE: negative recovery for M; exact local completeness for W | A10_SCOPE.md; A10_RECOVERY_TRAP_AND_MOVE_COMPLETENESS.md; INDEPENDENT_A10_REVIEW.md |
+| A11 | Global destination-directed incidence scheduling at q=4 | OPEN: reduction, prefix obstruction, residual-three and pair-anchor classes accepted; universal directed feasibility unproved | A11_SCOPE.md; A11_GLOBAL_SCHEDULE_REDUCTION.md; A11_SAFE_PREFIX_NONEXTENSION.md; A11_PROGRESS.md |
+
+A4 remains a correct sufficient interface. A5 disproves its universal completeness, not A4's theorem and not the general one-unit law. A6 supplies a correct distributed mechanism. A7 disproves its global completeness on the declared labelled completed-state graph, while constructing a primitive one-unit path for the same endpoints. Universal primitive higher-floor connectivity remains OPEN.
+
+### A7 milestones and completion gate
+
+| ID | Required result | Current state |
+| --- | --- | --- |
+| A7.1 | Fixed mathematical question and admissibility | DEFINED in RESEARCH_BRIEF.md |
+| A7.2 | General accessibility proof OR rigorous obstruction to the specified exchange class | COMPLETE: tight seven-root method obstruction |
+| A7.3 | Independent review of the exact candidate and claim limits | COMPLETE: see INDEPENDENT_A7_REVIEW.md |
+| A7.4 | Publish accepted proof/obstruction and scoped decision; update tracker | COMPLETE in this publication |
+
+A7 is now complete negatively for its specified method; this is not universal primitive closure. A8 states that enlarged relation explicitly and disproves its universal completeness between different unlabelled incidence structures. Its concrete starting design uses primary-source dependency D25; D25 has not been locally recertified. Both A7 and A8 endpoints nevertheless admit primitive one-unit repair. NEXT_OBLIGATION.md records the still-open broader renewal obligation.
+
+A new local lemma can complete a checkpoint without completing a general accessibility question. A7 is complete only when A7.2-A7.4 are satisfied, or the user explicitly agrees to a revised scope. A failed construction, an unresolved proof attempt, or another passing example does not count as closure. No percentage completion is assigned to the open theorem.
+
+### A8 completion and source boundary
+
+| ID | Required result | Current state |
+| --- | --- | --- |
+| A8.1 | Fixed enlarged relation and completion gate | COMPLETE: A8_SCOPE.md |
+| A8.2 | General proof or rigorous method obstruction | COMPLETE NEGATIVE: tight triple-design cycle-switch invariant; explicit 25-label endpoints |
+| A8.3 | Independent exact-candidate and primary-source review | COMPLETE: INDEPENDENT_A8_REVIEW.md |
+| A8.4 | Publication and exact byte verification | COMPLETE in this publication |
+
+D25 is the established perfection property of the displayed translated STS(25), checked against its primary source, not a new local enumeration or certificate. The native obstruction and explicit nonperfect destination are analytical derivations. Primitive connectivity for the same endpoints uses the accepted maximum-layer-removal dependency. Universal primitive/nested connectivity and the q=4/floor-three diagnostic remain OPEN. No numbered version or implementation certification is assigned.
+
+### A9 checkpoint and remaining general obligation
+
+A9 proves the common two-label saturation route from tau>=q-1 is safe exactly when its inactive roots have transversal at least q-2. This allows a supplied finite chain to carry defect across macro boundaries, and the residual lower tests then follow automatically from inactive-family containment. Every admissible tuple within that certified fiber is lower-safe; changing fiber requires a fresh inactive-family certificate. At the critical inactive level q-3, saturation reaches q-2, exact q is impossible within that fiber, and lower renewal needs both pure-role witnesses for every minimum inactive cover. A four-root example proves fiber disconnection but provides a full-carrier one-unit escape; a five-root example proves saturation failure can coexist with a legal fiber path.
+
+A9 is a bounded completed checkpoint, NOT general sequence-existence closure. It supplies no guarantee that the next eligible exchange exists or makes global progress. Target-three arbitrary-arity connectivity was already proved in v16.54 and is not new A9 work. No new external design property is used; A8's D25 remains confined to A8. General q>=4 primitive/nested connectivity and q=4/floor-three diagnostics remain OPEN. Native lifting is conditional on its accepted child interfaces.
+
+### A10 completion and global frontier
+
+The certified saturation/root-swap recovery method M fails from a legal defect state: a 35-root, seven-label, floor-four, q=4 repeated-triple configuration is primitive-reachable from exact four but every label pair has inactive transversal one. Its entire M-component consists of root reorderings at level three. A self-contained finite primitive route recovers exact four. This is method-recovery incompleteness, not a primitive barrier or exact-endpoint-only connectivity counterexample.
+
+The separately defined critical-witness single-incidence relation W covers ALL and ONLY legal lower primitive edges: retain a companion label at the edited root to obtain its two-label certificate. This settles local expressiveness but does not choose improving moves. General progress must now be proved at the complementary-pair-cover level, rather than inferred from more local safety certificates. A10 uses no new external design dependency; A8's D25 remains A8-specific. Universal q>=4 primitive/nested connectivity and the q=4/floor-three diagnostic remain OPEN.
+
+### A11 partial progress and unchanged completion gate
+
+A11.1 supplies an exact necessary-and-sufficient schedule criterion: every original root floor holds at every event prefix, and for every label pair the intervals of missed-root protection cover every prefix. Partially repaired roots may provide transient protection even when they hit the pair at both endpoints. A feasible permutation has finite descent in its unperformed events; this is conditional termination, not schedule existence.
+
+| ID | Required result | Current state |
+| --- | --- | --- |
+| A11.1 | Exact global schedule reduction and independent review | COMPLETE, bounded analytical acceptance |
+| A11.2 | Universal feasible schedule theorem OR rigorous obstruction to every schedule in the declared class | OPEN, neither obtained |
+| A11.3 | Independent review of A11.2 and scoped primary decision | NOT REACHED |
+| A11.4 | Publish primary decision and close A11 | NOT REACHED |
+
+A11 itself remains OPEN. Exact-four endpoint redundancy supplies boundary protection, not a jointly feasible ordering of all events. A failed order is not a class obstruction; a class obstruction would not imply full primitive disconnection. Accepted maximum-layer removal converts any supplied lower path to the one-unit band but need not preserve destination-directed monotonicity. No numerical campaign, implementation or certification is claimed.
+
+### A11.X1: completed bounded safe-prefix obstruction
+
+A legal 12010-addition prefix between declared exact-four endpoints reaches a tau=3 tuple D. Every addition has an explicit private pair whose last missed root it destroys. Thirteen roots are at their original floors; the two remaining roots already equal their destinations. Therefore no remaining destination-directed event is legal. Universal safe-prefix extension is FALSE, even for a prefix staying in {3,4}.
+
+The same endpoints have a proved complete destination-directed lower path: retain two singleton constraints while handing protection for their forced label pair from an old root to a completed new root, and expand the singleton roots only after all other repairs are done. Any native exit from D must first delete a destination incidence at one of the completed roots. This proves necessary revisitation at D, not necessary revisitation along every path between the endpoints.
+
+A11.X1 is COMPLETE as a bounded negative extension result with a constructive alternative. It does not complete A11.2 or A11: SOME schedule exists for this example, and the universal existence question stays OPEN. Carrier: 15 roots, 12870 labels, two floors one and thirteen floors 6006. This is distinct from the original uniform-floor-three diagnostic. Evidence: A11_EXTENSION_SCOPE.md; A11_SAFE_PREFIX_NONEXTENSION.md; INDEPENDENT_A11_PREFIX_REVIEW.md; A11_EXTENSION_CLOSEOUT.md. All reasoning is analytical; no new external design property or numerical campaign is used.
+
+### A11.X2: completed renewable-anchor native connectivity class
+
+For every q>=4, at least q-2 ORIGINAL floor-one slots suffice for native one-unit connectivity of ALL admissible exact-q endpoint pairs, with arbitrary positive floors elsewhere. For q=4, only two such slots are required. This improves the accepted sufficient condition of q floor-one slots for arbitrary other floors; all historical baseline sources remain unchanged.
+
+The construction makes the selected anchors distinct, obtains two actual avoiding roots from endpoint redundancy, and expands them to the complement of the anchor label set. A six-primitive exchange protects the old and new forced sets and restores BOTH guard roots after every anchor change. A finite ordered-label schedule then reaches the destination anchor values; a destination avoiding root protects all final repairs. Accepted maximum-layer removal supplies the final one-unit band.
+
+A11.X2 is COMPLETE as a sufficient native connectivity theorem, including explicit renewal, eligible next operations, finite global progress and labelled endpoint restoration. Temporary incidences and repeated toggles are allowed. It does NOT close A11's destination-directed existence question or invalidate A11.X1's stranded-prefix result. Evidence: A11_RENEWABLE_ANCHOR_SCOPE.md; A11_RENEWABLE_SINGLETON_ANCHORS.md; INDEPENDENT_A11_ANCHOR_REVIEW.md; A11_RENEWABLE_ANCHOR_CLOSEOUT.md.
+
+Fewer than q-2 floor-one slots remain outside this theorem unless another accepted result applies. The condition is sufficient, not proved necessary or minimal. In particular, uniform floor three at target four has no such slots and remains OPEN. General unrestricted root/nested universality is not claimed; native lifting retains accepted child interfaces. No numerical campaign or implementation certification is assigned.
+
+### A11.X3: completed target-three anchor lifting
+
+For every q>=4, at least q-3 ORIGINAL floor-one slots now suffice for native one-unit connectivity of ALL admissible exact-q endpoint pairs, with arbitrary positive floors elsewhere. For q=4, ONE such slot suffices. This strengthens X2's sufficient count q-2 using the ALREADY accepted arbitrary-floor target-three theorem.
+
+Distinct anchors are aligned by inherited primitive symmetry paths. Roots whose floors fit the complement of the anchor label set form a SAME labelled residual carrier at both endpoints; inactive flexible roots are safely moved to the full residual palette, while higher-floor roots necessarily meet an anchor and become redundant full-palette roots. Exact additivity holds at every residual primitive. Legal expansions from higher residual levels produce exact-three endpoints before the accepted theorem D is invoked.
+
+X3 supplies finite stage progress and exact labelled restoration, followed by accepted upper-excursion removal. Its conditional anchor-lift principle has an explicit lower-target universal-connectivity premise; no such premise is assumed at target four or higher. Dependencies D, L and A are inherited and not recertified.
+
+A11.X3 is COMPLETE as a sufficient native class. It does NOT close A11's universal directed-schedule question, establish minimality, or close target-four ZERO-singleton-floor carriers. The original uniform-floor-three diagnostic remains OPEN outside applicable accepted classes; general root/nested universality is unchanged. Evidence: A11_RESIDUAL_THREE_SCOPE.md; A11_RESIDUAL_THREE_ANCHOR_LIFT.md; INDEPENDENT_A11_RESIDUAL_REVIEW.md; A11_RESIDUAL_THREE_CLOSEOUT.md. No numerical campaign, implementation or new certification is assigned.
+
+## A11.X4: completed pair-anchor native connectivity
+
+For target four, ONE ORIGINAL floor-two slot suffices for native one-unit connectivity of ALL exact-four endpoint pairs, with arbitrary positive floors elsewhere. Together with X3, every carrier containing an original floor one OR two is covered. Any hypothetical remaining native exact-four counterexample must have ALL floors at least three; none is claimed.
+
+Compact and align the pair root T. Actual roots avoiding both pair labels have residual transversal two or three, and their complements cover every outside label. Exact-four endpoint triple coverage forces strict total residual capacity greater than the outside palette size. The inherited element-cover owner construction then transfers protection in a common labelled residual carrier. A separate upper-bound argument proves every residual primitive stays in {2,3}, so the main theorem lifts DIRECTLY to {3,4}, with finite progress and exact labelled restoration.
+
+For q>=4, q-4 original floor-one slots PLUS a distinct original floor-two slot also suffice. This corollary preserves a specific residual floor profile before invoking X4; it assumes no universal target-four theorem. Main dependencies C/L and corollary A/X3 are inherited and domain-checked, not recertified.
+
+A fixed triple anchor does not inherit this one-family preparation: the all-twenty-triples example would prepare to level two, but is itself already covered by the accepted uniform-slot theorem AC. This is a method failure, not disconnection. Renewal of THREE overlapping pair-indexed protection systems with shared capacities remains unresolved. Exclude other accepted classes before identifying an unresolved all-floor-at-least-three domain.
+
+Evidence: A11_PAIR_ANCHOR_SCOPE.md; A11_PAIR_ANCHOR_CONNECTIVITY.md; INDEPENDENT_A11_PAIR_REVIEW.md; A11_PAIR_ANCHOR_CLOSEOUT.md. Candidate 6525e708393c345b01e2004163fcc738f1e4d486, independently ACCEPTED without corrections. Temporaries/repeated toggles are permitted; universal A11 destination-directed scheduling and general root/nested universality remain OPEN. Native lifting retains accepted child interfaces. No numerical campaign, implementation or new certification is assigned.
+
+## A11.X5: conditional triple-anchor renewal without residual slack
+
+At target four, a SAME ORIGINAL floor-three slot suffices for native {3,4} connectivity under an explicit endpoint condition: each endpoint supplies a compact triple inside that root meeting a minimum four-cover, and the other actual roots avoiding that triple have residual transversal at least TWO. This condition is not asserted universally.
+
+Both endpoints prepare to the same labelled residual floor carrier, with actual residual transversal two or three. If residual capacity is strictly larger than the residual palette, inherited element-cover owner transfers apply with their upper band separately checked. If capacity is exactly saturated, exact-four triple coverage forces THREE existing ORIGINAL floor-n slots, n the residual palette size. Temporary attachments of two anchor labels let those roots jointly protect two temporarily ownerless outside labels. A four-incidence owner swap is followed by restoration of all three reserves, so the next swap remains available. The misplaced-owner count strictly decreases; every primitive stays DIRECTLY in {3,4} and every labelled destination support is restored.
+
+This proves renewing protection at saturated residual capacity without creating a slot or label. The actual avoiding-root guard condition remains essential to this theorem's input, not a proved necessary condition for connectivity. Endpoints lacking a supplied qualifying compact triple remain outside X5 unless another accepted class applies. The twenty-triples example fails this guard condition but is already solved by AC, so is not a new unresolved domain.
+
+Evidence: A11_TRIPLE_ANCHOR_SCOPE.md; A11_TRIPLE_ANCHOR_RENEWAL.md; INDEPENDENT_A11_TRIPLE_REVIEW.md; A11_TRIPLE_ANCHOR_CLOSEOUT.md. Candidate 3857dfcc33eccb2c01456a1273426ab9dd94bade. Inherited C/L and X4's residual band argument are domain-checked, not recertified; no universal floor-two theorem is misapplied to the residual carrier. X3/X4's universal target-four class with an original floor one or two remains accepted. A11 universal destination-directed scheduling, remaining floor-three cases outside accepted classes and general root/nested universality remain OPEN. Temporary incidences/repeated toggles are allowed; child-interface conditions govern native lifting. No numerical campaign or implementation certification is assigned.
+
+## Track B: execution efficiency
+
+This track is independent of A7 and is not a dependency of v16.54 certification.
+
+| ID | Deliverable | Status / authorization |
+| --- | --- | --- |
+| B1 | Source-backed timing baseline from existing runs, attempts, logs and job dependencies | COMPLETED; source-backed read-only baseline independently reviewed on isolated engineering branch |
+| B2 | Bounded orchestration design and tiny end-to-end validation proposal | COMPLETED; bounded proposal and tiny validation DESIGN independently reviewed; execution unstarted |
+| B3 | Written implementation/execution scope, independent design review and user approval | Candidate design independently reviewed; implementation/execution scope remains to be frozen before new tests or implementation |
+| B4 | Approved implementation and focused equivalence/performance validation | NOT AUTHORIZED by current analytical scope |
+
+Start with automated mechanical transitions and justified dependency parallelism. Consider preparation/chunking only after measurements and accepted design justify it. Preserve independent verification, exact scientific bytes or approved correspondence, inherited checks, resource limits, rejecting controls, reproduction and audit. No speedup percentage is claimed without measurements.
+
+## Reporting and ownership
+
+The primary executor maintains this tracker, RESEARCH_BRIEF.md and STATUS.json. Independent reviewers assess frozen candidates; their acceptance scope and hashes are recorded separately. Future updates must say which track and milestone changed.
+
+Use this reporting template:
+
+- Phase/version: Post-v16.54 Distributed Repair; unnumbered.
+- Completed checkpoint: ID, result, exact reviewed source and publication link.
+- Current objective: ID and remaining proof or engineering obligation.
+- Execution: actual active run ID and attempt, or NONE. Do not use RUNNING for merely planned research.
+- Claim boundary: accepted theorem, method obstruction, unresolved proposition, or certified implementation.
+- Next authorized action and any genuine approval gate.
+
+STATUS.json distinguishes checkpoint completion from the overall OPEN research objective. A completed checkpoint must never be reported as unfinished v16.54 or as universal closure. Version designation can be agreed separately; no prior exploratory result will be retrospectively called preregistered.
+
+## A11.X6: sharp X5 target-existence boundary
+
+On the seven-label uniform-floor-three carrier, the X5-qualified exact-four class G_s is nonempty at any chosen labelled slot if and only if r>=13. Exact compaction retains the supplied minimum four-cover and guard; four residual triples plus coupled mixed-triple witness counting force thirteen slots. An explicit thirteen-slot state attains the bound. Therefore ALL G_s are empty at r<=12, allowing every floor-permitted support size. A cyclic (3,2,2) core supplies a feasible exact-four twelve-slot control, already connected within accepted AA. This is an empty-target obstruction to Route A, NOT native disconnection. For six labels exact four requires at least twenty slots; G_s is empty for any r, and the all-twenty-triples control is already solved by AC.
+
+No arbitrary accessibility or new universal repair theorem is proved. At seven labels/r>=13, existence is distinct from reachability; at seven labels/r=12 a replacement mechanism must avoid reliance on X5's all-triple-avoiding family. Other accepted classes remain valid. Larger palettes, A11 destination-directed scheduling and unrestricted native/nested universality remain OPEN. No scientific run or implementation is initiated.
+
+Evidence: A11_X6_SCOPE.md, A11_X6_GUARD_ACCESSIBILITY.md, INDEPENDENT_A11_X6_REVIEW.md and A11_X6_CLOSEOUT.md. Candidate 442fb7b839425a96b2ae248616b944f56f1229a0. This is analytical source freezing and review, not numerical preregistration.
+
+## A11.X7: incidence-derived replacement guards and complete repair
+
+For uniform original floor h on k labels and r labelled slots, exact-q endpoints (q>=3) compact exactly while retaining a supplied minimum cover. A maximum-incidence label belongs to at least ceil(hr/k) compact roots. The ACTUAL family avoiding that single label requires at least q-1 hitting labels; otherwise its smaller cover plus the omitted label would cover the exact-q tuple. Thus every compact endpoint has a guard on at most N=floor(r*(k-h)/k) existing slots.
+
+If 2N<=r, the guards from two endpoints fit on disjoint existing indices after the inherited safe endpoint root permutation. Inherited AB installs the destination guard while preserving the source, then uses the installed guard to finish every other root. Actual next primitives exist and symmetric difference decreases. The preliminary lower path is converted by accepted upper-layer removal to {q-1,q}; reversing endpoint permutation and exact compaction restores the ORIGINAL labelled noncompact destination.
+
+This closes ALL exact-four endpoint pairs at k=7,r=12,h=3, without a cyclic or X5 hypothesis. X6 remains correct: every X5 target is empty there. The replacement is a single-label-avoiding guard of at most six roots, not an all-triple-avoiding guard. The general sufficient criterion also holds whenever 2h>=k. These are analytical theorems, not new implementation certification. AB/M/A remain inherited and domain-checked, not recertified.
+
+Evidence: A11_X7_SCOPE.md, A11_X7_INCIDENCE_GUARD_REPAIR.md, INDEPENDENT_A11_X7_REVIEW.md and A11_X7_CLOSEOUT.md. Candidate 4e0eee45107e54d6059d00b846a666fd0cd6c00d. No numerical campaign, run, workflow, tests or numbered version. A11 original destination-directed scheduling and general native/nested universality remain OPEN; failure of the sufficient slot inequality is not disconnection.
+
+## A11.X8: one-overlap incidence guards complete repair
+
+The accepted incidence-derived actual guard bound N=floor(r*(k-h)/k) now composes with accepted one-shared-slot O1: uniform-original-floor exact-q endpoints (q>=3) have complete native {q-1,q} repair whenever r>=2N-1. Endpoint-sensitive maximum compact degrees d_A+d_C>=r-1 also suffice.
+
+Place the destination guard on existing slots with at most one source overlap by an accepted safe EXACT-endpoint root permutation. Actual guard obligations force every small cover of the exclusive roots to miss BOTH supports at the shared root, protecting their union and every subset visited during the primitive handover. Once the destination guard is fully installed, it protects all remaining root repairs. Each middle primitive has an eligible next edit and decreases symmetric difference. Accepted upper-layer removal and reversed endpoint preparation restore the exact original labelled noncompact destination.
+
+All seven-label/uniform-floor-three exact-four endpoint pairs are therefore connected at r=13,15,17 without X5 or cyclic assumptions. X7's r=12 result remains valid. At seven labels, any remaining universal carrier obligation is among r=14,16,18, before excluding accepted subclasses and endpoint-sensitive degree conditions; old accepted O1 closes every r>=19. No feasibility claim is made for every smaller r.
+
+This is incremental analytical composition, not recertification of X7G/O1/M/A or a new multiple-overlap theorem. Original A11 destination-directed scheduling and general native/nested universality remain OPEN. Failure of a sufficient inequality is inconclusive.
+
+Evidence: A11_X8_SCOPE.md, A11_X8_ONE_OVERLAP_INCIDENCE_REPAIR.md, INDEPENDENT_A11_X8_REVIEW.md and A11_X8_CLOSEOUT.md. Candidate 6c5b2159080486b83fd005d42e0bbd719561f9f2. No numerical campaign, run, tests, workflows, implementation or numbered version.
+
+## A11.X9 — strictly smaller guards derived from exact endpoints
+
+Fresh whole-argument analytical review accepts X9G and the complete repair composition. For uniform original floor h>=2, exact-q endpoints q>=3 have an actual (q-1)-guard of size at most B-1 after exact minimum-cover-retaining compaction, where B=binomial(h+q-2,h). A smallest guard attaining B would be the classical complete equality core; exactness supplies an ACTUAL external root. Replacing two core selections by that existing root yields a smaller guard with explicit witnesses against every forbidden cover.
+
+Combine with X7G using G=min(floor(r*(k-h)/k),B-1). If r>=2G-1, safe full exact endpoint permutation places guards with at most one shared slot. O1 protects every primitive of handover; installed destination protection supports all remaining repairs with eligible strictly decreasing symmetric difference. The supplied lower path can exceed q; accepted A converts it before reversed permutation/compaction restore the original labelled noncompact destination.
+
+Palette-independent r>=2B-3 follows. Uniform floor-three target-four repair is complete for ALL feasible palettes at r>=17, improving the prior nineteen threshold. Seven-label remaining universal carrier obligations are confined to r14,16 before accepted subclass exclusions. No isolated campaign, sharpness, multiple-overlap universality, mixed-floor or original directed/nested closure.
+
+New external dependency is the CLASSICAL uniform Bollobas equality case, explicitly sourced in the proof; no originality claim. Frozen prior sources/certificates unchanged. Scope7664ed65aac533f16f39740483dc5019055f217f, candidate31566452722b73d833250f1132a154883a73d60f. Proof A11_X9_STRICT_GUARD_REPAIR.md, consolidation A11_REPAIR_CONSOLIDATION.md, fresh INDEPENDENT_A11_X9_WHOLE_REVIEW.md, closeout A11_X9_CLOSEOUT.md.
+
+Separately promised evidence-based efficiency baseline / bounded orchestration proposal / tiny end-to-end validation DESIGN are completed on the isolated engineering branch; runner implementation, execution and measured speedup remain NOT STARTED. No numerical jobs, workflows, new version or certified integration merge.
+
+## A11.X10 — localized protection, complete-core compression and exact-hub repair
+
+Accepted revised candidate: 4bc023027488c023bbe4c79983f45c92decbafeb. Initial candidate ead7a528d11cf5f54531986a45ac18d124731ba6 was REVISE for the newly derived universal hub consequence; it is preserved in INDEPENDENT_A11_X10_INITIAL_REVIEW.md. Final fresh whole-argument receipt: INDEPENDENT_A11_X10_WHOLE_REVIEW.md. Proof: A11_X10_PROTECTION_LOCALIZATION.md; closeout: A11_X10_CLOSEOUT.md.
+
+General X10L: when all covers of size at most t-1 exposed by removing selected guard roots have union size at most t=q-1, exact q supplies an ACTUAL root missing that union. Repeated eligible reductions strictly decrease selected cardinality; a terminal pair-local obstruction is only a limitation of that selection rule, not minimum guard size or native disconnection.
+
+X10C: an exact endpoint containing every actual h-subset of a core of size h+t-1 has a t-guard on B-t+1 slots, B=binomial(h+t-1,h). The actual missing-cover root replaces all t core supports containing one (h-1)-set. Every forbidden small cover has a retained-core or replacement-root witness. Under r>=m_A+m_C-1, exact compaction, full uniform endpoint permutation, O1 handover, eligible finite lower progress, A upper conversion and reversed preparation reach the full original labelled/noncompact destination.
+
+A single exact core hub connects every endpoint under the one-sided budget r>=2B-t-1. At h=3,q=4, an explicit fifteen-root seven-label core hub plus one duplicate exists on every feasible sixteen-slot carrier: k<=5 cannot realize exact four, k=6 requires twenty distinct actual triples, and every k>=7 permits embedding. Hub guard<=8 plus arbitrary endpoint guard<=9 therefore gives UNIVERSAL full repair at r>=16 across ALL feasible palettes (r>=17 remains inherited X9). This improves the prior sufficient threshold seventeen; universal r15 is not proved. At seven labels the remaining universal carrier candidate is r14 before accepted subclass exclusions.
+
+This is a stronger derived-guard mechanism and exact-hub composition, not an isolated numerical campaign. Same-slot X5 qualification is unnecessary; arbitrary input endpoints need not contain a core. Universal localization below the budget, necessary multiple-overlap renewal, original directed scheduling, mixed-floor placement and unconditional nested repair remain open. Frozen baseline and X9 sources, certified v16.54 and completed read-only efficiency baseline/design remain unchanged. No runs, tests, workflows, numbered version or integration merge.
+
+## A11.X11 — grouped minimum-cover completion and economical exact hubs
+
+Reviewed final candidate: f51ac417fe18772e1b91b2558ee89635b6a5c765; proof A11_X11_MINIMUM_COVER_HUB.md, SHA256 104a162dd7359137e44351a5df4346bffa0ed4643aa8bc556e6aa46e1c0cc6d7. Fresh whole-argument receipt INDEPENDENT_A11_X11_WHOLE_REVIEW.md; closeout A11_X11_CLOSEOUT.md. Actual initial ACCEPT (fifteen-slot theorem) and strengthened-candidate REVISE (two stale scope statements) remain in INDEPENDENT_A11_X11_INITIAL_REVIEW.md and INDEPENDENT_A11_X11_REVISION_REVIEW.md. No failed scientific run is implied.
+
+X11H manufactures an exact-(t+1) hub by complementing ALL minimum t-covers of a specified tau=t guard. X11P groups those obligations into fewer reserve roots: each group's allowed pool must fit the original floor AND meet a supplied (t+1)-cover of the guard. Those conditions are necessary and sufficient within the fixed-guard/fixed-cover extension class. Constructor slots and native access budget remain separate.
+
+The explicit six triples145,167,246,257,347,356 have tau3 and exactly eleven minimum three-covers. Seven reserves456,236,234,135,134,126,127 exclude them all;1234 is a supplied four-cover. This constructs a thirteen-root exact-four hub with an ACTUAL six-root guard on seven existing labels. Extra labels can remain unused; duplicate a guard root to fit more existing slots. No external design/classification or inserted geometry is used.
+
+Arbitrary exact endpoints receive actual guards<=9 from X9. Six plus nine needs fourteen slots under accepted O1 placement. Exact minimum-cover compaction, full uniform exact-endpoint permutation, actual pair witnesses, eligible finite primitive progress, upper conversion, original hub restoration and exact two-leg composition give UNIVERSAL floor-three target-four repair at r>=14 across EVERY feasible palette. Every original labelled/noncompact destination support is restored. k<=5 is infeasible; k6 requires twenty actual complement triples and r>=20 remains inheritedX9.
+
+The former seven-label fourteen-slot obligation is closed; there is no remaining prior seven-label carrier obligation. Residual coarse bounds can use4<=r<=13,8<=k<=3r-1 before accepted subclass exclusions; not every tuple is feasible. These are consequences of a general exact-cover packing/hub mechanism, not an enumeration checklist. Universalr13 on larger palettes, sharpness, smaller guards/hubs, necessary multiple-overlap renewal, original directed schedules, mixed-floor placement and unconditional nested repair remain open.
+
+Certified v16.54 and all frozen inherited sources are unchanged. Read-only efficiency baseline/design remains complete; runner execution and measured speedup remain unstarted. No scientific enumeration, tests, workflows, numerical campaign, numbered version or integration merge.
+
+## A11.X12 — incidence-selected protection and minimal-guard module access
+
+Reviewed candidate: adaa8f50fa75c90da19f720c4074535f877125fa; proof A11_X12_MODULE_HUB_ACCESS.md, SHA256 c70dce453d84447b7b0021412df1a70130fb13b3d57fb930692ac4f0da4aba12. Fresh whole-argument receipt: INDEPENDENT_A11_X12_WHOLE_REVIEW.md; closeout: A11_X12_CLOSEOUT.md.
+
+An exact compact endpoint has hr incidences. A maximum-degree label of degree d supplies an ACTUAL three-guard on r-d avoiding-root slots. An exact hub with actual m-root guard has complete native access when d>=m-1: uniform full exact-endpoint permutation places its guard with at most one overlap, and O1/M/A plus eligible finite primitive progress restores the entire original labelled/noncompact endpoint. Exact full hub return makes two-leg composition reusable.
+
+General uniform h>=2,target4: a complete h-uniform core on h+1 labels plus two private h-blocks makes an exact-four hub on h+3 slots/3h+1 labels with the MINIMUM three-root guard. Thus ALL endpoints are connected at r>=h+3,k>=3h+1: k<hr forces degree>=2 and actual guard access; k>=hr is accepted palette-room AE. Two disjoint complete h+1 cores yield another exact-four hub on2h+2 slots/labels with m=h+2 guard and derived universal access when ceil(hr/k)>=h+1.
+
+At floor three, these mechanisms plus checked inherited domains give UNIVERSAL full repair at r>=10 across EVERY feasible palette, improving fourteen. ALL feasible k>=10 carriers are covered at EVERY r; k8/r>=9 and k9/r>=10 are covered. Small palettes use actual guards and explicit hub branches rather than X9 equality: k7 incidence/O1 and X11's explicit constructor, k6 actualtwentytriples/ten-root guards, k<=5 infeasible. r4 protectedJ and r5F extend wide-palette closure at small arity.
+
+Remaining possible carriers before accepted subclass exclusions have ONLY eight or nine labels and small r (r>=6, r<=9; at eight labels r<=8). This is the consequence of general guard/module/density mechanisms, not an isolated campaign checklist. A failed degree budget is not disconnection. Sharper actual protection, lower-cost access or genuinely reusable necessary multiple-overlap handovers remain the mathematical obligation.
+
+No new external classification/equality/design dependency; X9's bound is NOT needed in the new proof. Original directed scheduling, mixed-floor placement, unrestricted nested universality and efficiency remain open. Frozen proofs/v16.54 certificate remain unchanged. Read-only efficiency baseline/design stays complete with runner execution unstarted. No runs, tests, workflow, numbered version or integration merge.
+
+## A11.X13 — exhausted-palette protection and exact six-root feasibility
+
+Reviewed candidate: 81cc1d59fb7ae79328cdcb0129f216a57c9a31bf; proof A11_X13_NARROW_PALETTE_PROTECTION.md, SHA256 bbb17c815f8bbce1cb27982452cceb87052f553739ca36f0af2433cbad6bbf84. Fresh whole-argument receipt: INDEPENDENT_A11_X13_WHOLE_REVIEW.md; closeout: A11_X13_CLOSEOUT.md.
+
+X13B: when t disjoint actual h-root supports exhaust the palette, each additional floor-safe root misses at most (1-1/t)^t of the colourful t-covers. Exact transversal at least t+1 therefore requires b>=ceil((t/(t-1))^t) additional roots. At t3, three additional roots cannot complete the actual disjoint guard to exact four. This is a necessary exact-entry construction bound, not disconnection or a sufficient completion theorem. Shared incidences of each actual root are counted together.
+
+At k<3h any actual three-guard needs at least four roots, so exact-four label degree is at most r-4 and compact incidences satisfy hr<=k(r-4). At six floor-three roots, k<=8 is infeasible by this bound. At k9, degree3 would expose three disjoint avoiding triples exhausting the palette; X13B rules out their completion by the other three roots. Thus every label has degree2 and the six compact roots form a loopless cubic multigraph on six vertices. The elementary proved perfect matching supplies a forbidden three-label cover. Hence exact-four endpoints on six floor-three slots exist IF AND ONLY IF k>=10.
+
+Every feasible six-slot exact-four pair therefore has full native {3,4} repair by X12W: explicit exact hub, actual degree-derived source guard, O1 handover, eligible finite edits, upper conversion, full original labelled/noncompact hub return and exact two-leg restoration. The positive construction is inherited X12; no new multiple-overlap availability is claimed.
+
+Remaining possible floor-three exact-four carriers before accepted subclass exclusions have k8,r7..8 or k9,r7..9. These bounds follow from structural protection/completion/feasibility arguments, not isolated campaigns. The empty six-slot/nine-label exact entry class is NOT an unreachable existing target or native endpoint disconnection. Continue sharper actual protection or reusable necessary multiple overlaps with full next-move and restoration obligations.
+
+Fresh whole-argument review accepts the exact source. No external theorem/classification, numerical execution, test, workflow, run ID, implementation, numbered v16.55 certification or integration merge. Certified v16.54 and inherited sources stay frozen. Original directed scheduling, mixed-floor and unrestricted nested questions remain open. Separate accepted efficiency baseline/design remains complete; runner implementation and measured speedup remain unstarted.
+
+## A11.X14 — guard palette requirements and renewable saturated incidence cycles
+
+Reviewed candidate:9abe657a82bff30c05d6a943d379b7c5a2e4663a; proof A11_X14_SATURATED_INCIDENCE_RENEWAL.md, SHA256 107c6b9d8f814def5b8702fba6c7ecfbf0e0ab68ee41194607ab92a7d63dd3b2. Fresh whole-argument receipt INDEPENDENT_A11_X14_WHOLE_REVIEW.md; closeout A11_X14_CLOSEOUT.md.
+
+X14G proves that a four-root three-guard at floor h needs at least ceil(5h/2) actual labels. Two disjoint intersecting root pairs would give a two-cover, so the root intersection graph is a star or triangle. The star requires three disjoint leaves; the triangle requires an isolated root and a three-root union with label multiplicity at most two. Actual avoiding-label guards live on P minus that label. Thus k-1<ceil(5h/2) forces at least five avoiding roots, degree<=r-5 and compact hr<=k(r-5).
+
+X14C gives COMPLETE repair for exact-q endpoints q>=3 with arbitrary positive original floors, when both admit exact compactions of maximum label degree D and r>=(q-2)D+2. Pending row surplus/deficit transfers either have a destination below D or an eligible directed cycle. Rotate a cycle through one temporarily overfull label D+1 and a travelling underfull label, restoring all row sizes/column degrees at completion. It needs NO spare label, column capacity or root. Every forbidden at-most-(q-2)-cover meets at most (q-2)D+1<r actual roots, supplying a missed-root witness. Every primitive reduces destination symmetric difference, next cycles exist by actual flow balance, and the lower structure renews even at level q-1. Inherited upper removal and reversed exact compaction restore every original labelled/noncompact destination support. No permutations or universal mixed-floor claim.
+
+At k8,h3,q4, actual avoiding families need five roots. No exact-four endpoint exists at r<=7. At r8 compact incidences force every label degree exactly3, so X14C's renewable SATURATED cycles connect every pair. Two complete triple cores on disjoint four-label palettes supply an exact-four feasibility control. X12D covers every r>=9. Hence ALL feasible eight-label floor-three exact-four carriers have complete {3,4} repair. This is a general structural guard/renewal mechanism, not an isolated campaign.
+
+Remaining possible original-floor-three target-four carriers before accepted exclusions have ONLY nine labels and r7..9; feasibility of every tuple is not asserted. Original destination-directed universality, necessary arbitrary-guard multiple overlaps and unrestricted nested generality remain open. Failure of the incidence inequality is not disconnection. Temporary larger supports and repeated incidences remain native.
+
+Fresh whole-argument analytical acceptance; no new external graph/design theorem, scientific enumeration, tests, workflow/run, implementation, numbered v16.55 certification or integration merge. Certified v16.54/inherited sources and separate accepted efficiency design remain unchanged; runner implementation and measured speedup remain unstarted.
+
+## A11.X15 — universal floor-three target-four ROOT repair by renewed actual protection
+
+Reviewed candidate:fdfcc64ae0f828d9dcedc2cc41d2bc2a63868e5d; proof A11_X15_UNIVERSAL_FLOOR_THREE_REPAIR.md, SHA256 6907acf000829479ec99fefb43392a36ca7d396665f94e3655493bfd858a22f1; reviewed consolidation A11_REPAIR_CONSOLIDATION.md, SHA256 2fd3615ef1d644a6779c9210595aaa1ea81fa85a93995ca2f68abfe2077fa542. Fresh whole-argument receipt INDEPENDENT_A11_X15_WHOLE_REVIEW.md; closeout A11_X15_CLOSEOUT.md.
+
+X15S proves arbitrary-degree-capacity incidence repair under strict total slack S<Dk. Pending deficits supply a greedy transfer or a full-column directed cycle. A spare label absent from a cycle row buffers that row's source; if it occurs in EVERY cycle row, an ACTUAL incident row of a full cycle column missing the spare label exists OUTSIDE the cycle colours. Borrow that row's incidence, rotate the cycle, restore it. All degrees stay <=D; repeated colours/floors/absent additions/present removals and all buffer restoration are checked. Every completed macro strictly decreases pending differences and renews the next-move conditions. No spare column need miss a cycle row.
+
+X15L levels max degree M to D when S<=Dk and r>=D+(q-3)M+1. Every above-D donor has a below-D recipient and an actual row containing the former but missing the latter. After adding the recipient, every forbidden set containing it still misses a root by D+(q-3)M<r; other sets retain actual old witnesses. Deletion cannot weaken protection. Excess degree decreases at every completed transfer. The arrival can remain at q-1; exact entry is not assumed.
+
+X15N composes those lower paths with strict-slack X15S or saturated X14 LOWER cycles (the latter requires r>=(q-2)D+2), then reverses saved destination leveling. Apply maximum-layer A ONLY to the complete path between original exact-q endpoints, followed by full original labelled/noncompact restoration. Arbitrary positive floors are valid in this explicit sufficient class because original slots are never permuted; no universal mixed-floor theorem follows.
+
+At k9,floor3,target4 every exact endpoint label avoids at least four roots, giving M=r-4. D3 and S3r supply ALL remaining r7,8,9 via M3,4,5: strict slack at r7/r8, saturated renewal at r9. Together with checked accepted X12/X13/X14 branches, EVERY exact-four endpoint pair on EVERY feasible finite carrier with original UNIFORM FLOOR THREE has COMPLETE native repair with3<=tau<=4 and the exact original labelled destination restored. The unit is an upper bound, not a claim every pair requires a positive defect.
+
+This removes X5's conditional guard requirement for the universal native root-repair conclusion by a replacement construction; universal X5 qualification itself is NOT proved. There is no remaining uniform-floor-three target-four root-connectivity carrier obligation. Original A11 stricter destination-directed universality, arbitrary mixed-floor/higher-target universality and unrestricted nested universality remain OPEN. Conditional child lifting retains certified interfaces. No physical/originality/fundamental-time claim.
+
+Fresh whole-argument analytical ACCEPT covers the new proof, renewed structures, all carrier branches and consolidated explanation. Earlier failures and frozen sources remain unchanged. No numerical enumeration, test/workflow/run ID, implementation, benchmark, numbered v16.55 certification or integration merge. Certified v16.54 and accepted separate efficiency design remain unchanged; runner implementation and measured speedup remain unstarted.
+
+## A11.X16 — palette-aware actual guard requirements and mixed-floor repair budgets
+
+Reviewed candidate:fb1625a62c617bc818eac7725131e2ee38b895f4; proof A11_X16_PALETTE_GUARD_BOUNDS.md, SHA256 b5d1eb74b0b7475bd8ba0570d87a091bf60a8c54e5fef25df2f8fad4965cbe81. Fresh whole-argument review INDEPENDENT_A11_X16_WHOLE_REVIEW.md; closeout A11_X16_CLOSEOUT.md.
+
+X16C derives the elementary recursive actual-cover requirement L(v,b,0)=1 and L(v,b,t)=ceil(v/b*L(v-1,b-1,t-1)). Labelwise incidence counting uses the SAME actual blocks across shared obligations; it proves a necessary minimum block count, not existence at equality. Exact-four roots of minimum floor h require r>=L(k,k-h,3). Actual label-avoiding three-guards on k-1 labels require g_C=L(k-1,k-1-h,2), strengthened where applicable by X14's guard palette bounds. This furnishes endpoint degree<=r-g, not a count-only buffer.
+
+X16R supplies COMPLETE mixed-floor {3,4} repair with every original labelled/noncompact support restored when any certified actual avoiding-guard lower bound g gives: (A)r<=2g-2; (B)r=2g-1 and sum floors<(g-1)k; or (C)r>=2g and sum floors<=(g-1)k. It checks X14/X15 domains, actual pair witnesses, eligible leveling/repair moves, renewed capacities, macro progress and full-path upper conversion. Floors remain in original slots; no arbitrary mixed-floor permutation.
+
+At floor4/k9, covering density strengthens the avoiding-guard minimum to6 and exact endpoint count to at least11. Uniform floor4/r11 has strict capacity44<45 and complete repair CONDITIONAL on exact endpoints existing; feasibility is NOT asserted. At floor4/k10, actual g5 excludes r<=8, supplies complete repair at r9 and saturation at r10; X12D covers r>=11. Thus ALL feasible ten-label original-uniform-floor-four exact-four pairs connect. Two disjoint complete4-uniform five-label cores prove feasibility for r>=10; feasibility at r9 stays undecided.
+
+At k9/r8 every original floor profile with minimum3 and sum floors<=27 has complete repair. The actual tuple2349,134,124,123,678,578,568,567 proves a feasible mixed profile(4,3,3,3,3,3,3,3) with supplied minimum cover1256. This is a transparent corollary of accepted renewal plus actual input bounds, not a new independent handover or isolated campaign.
+
+X15's UNIVERSAL original-floor-three target-four ROOT theorem remains accepted/unchanged. Universal mixed-floor/higher-floor/higher-target and unrestricted nested questions remain open outside proved classes, as does original destination-directed scheduling. Covering lower bounds and failed sufficient criteria are not existence/disconnection certificates. No originality/physical/fundamental-time claim.
+
+Fresh analytical ACCEPT; no numerical enumeration, test/workflow/run ID, implementation, benchmark, numbered v16.55 certification or integration merge. Frozen inherited sources, certified v16.54 and separate accepted efficiency design unchanged; runner implementation and measured speedup unstarted.
+
+## A11.X17 — cover-automatic roots and universal mixed-profile lifting
+
+Reviewed candidate:d03c06ab2cf2a9f7f2f56642aee5ae11a9d9090d; proof A11_X17_COVER_AUTOMATIC_LIFT.md, SHA256 5aa26e0847b3eff7efbd7d9ec3503181eed6c27c9e4ca77a053f2c7af4dc2c54. Fresh whole-argument receipt INDEPENDENT_A11_X17_WHOLE_REVIEW.md; closeout A11_X17_CLOSEOUT.md.
+
+X17L: at exact target q>=2, slots of original floor>=k-q+2 meet EVERY(q-1)-label set. Their complement family at original exact endpoints is forced EXACT q by extending any smaller cover to q-1 labels. A supplied complete retained{q-1,q} path lifts in the SAME original slots while the large supports stay fixed, with FULL hitting number equal to the retained value at every primitive. Retained actual roots witness every forbidden small cover. Once the retained destination is exact q, restore each large root via its own union with the original destination; every intermediate full tuple stays EXACT q. Missing/excess incidences supply next edits and decreasing symmetric difference, restoring every original labelled/noncompact support. No native slot is deleted or floor weakened.
+
+X17F gives complete target-four repair on EVERY feasible finite carrier whose original floors each satisfy a_i<=3 OR a_i>=k-2, with arbitrarily many high-floor coordinates and NO whole-carrier incidence-budget assumption. The retained class uses accepted X3 if an original floor1 remains, X4 for floor2, otherwise X15's universal original-floor3 theorem. Their exact endpoint hypotheses are proved before invocation.
+
+Consequently ALL positive-floor target-four profiles on palettes of at most SIX labels have complete repair whenever exact endpoints exist. Connectivity is not feasibility of every profile. On k9, eight floor3 roots plus ANY number of original floor7 roots are universally connected; a supplied two-core control with at least two such high roots violates ANY whole-carrier X15N degree/capacity parameter choice but is covered by this lift.
+
+The lift is SUFFICIENT, not an equivalence of unrestricted band graphs. An actual safe-prefix control on a feasible exact-four carrier projects from full level3 to retained level2; therefore retained negative obstructions cannot be promoted to full native disconnection. This distinction preserves paths that use ambient roots for protection outside the supplied retained band.
+
+X15 universal floor3 ROOT closure and X16 bounds/classes stay accepted. Original destination-directed scheduling, unrestricted mixed-floor/higher-target and nested generality remain open outside proved classes. No arbitrary mixed-floor permutation, original-floor weakening, new primitive, physical/fundamental-time or originality claim. No enumeration/tests/workflow/run ID, implementation, benchmark, numbered v16.55 certification or integration merge. Certified v16.54/frozen sources and separate accepted efficiency design remain unchanged.
+
+## A11.X18 — actual shared-incidence protection and unequal-capacity renewal
+
+Reviewed candidate 186dd170cbc8d9141ce40022a48109f281d3513d; proof A11_X18_SHARED_INCIDENCE_RENEWAL.md, Git blob 90b612a703405122d2ff1c233fd7290a56b4de46, SHA256 9b16dcd78c2975055ccc70f8b831562952a6e68ec91208458b646e8d5b6f4f72. Actual fresh whole-argument receipt INDEPENDENT_A11_X18_WHOLE_REVIEW.md; closeout A11_X18_CLOSEOUT.md.
+
+X18R supplies a reusable coupled-renewal and COMPLETE original exact endpoint repair lemma for arbitrary positive original floors at q>=3. Supplied exact floor compactions B,Z have individual capacities D_x bounding both endpoint degrees. Fixed common incidences F_i give b_F(K)=sum_i max(|F_i intersect K|-1,0). Every forbidden(q-2)-set must satisfy sum_(x in K)D_x+1-b_F(K)<r OR have an ACTUAL row whose B_i union Z_i misses K. At q4 the count is D_x+D_y-c_F(x,y)<=r-2. Every actual shared hit is counted in the SAME root system, with no independent capacities.
+
+Surplus/deficit balance supplies an eligible greedy transfer or a full simple cycle at EVERY unfinished boundary, even with unequal/zero capacities. One temporary overfull column and the travelling hole preserve each label's OWN allowance; completed cycles restore all degrees and row sizes. Every primitive resolves a destination deficit/surplus and decreases symmetric difference; fixed incidences and endpoint unions retain the witnesses. Finite progress and saved exact compactions restore every original labelled/noncompact endpoint. The preliminary lower path and maximum-layer converted band path remain distinct.
+
+This removes uniform maximum-degree/no-overlap counting from the sufficient renewal certificate, NOT the actual native rules. It is a reusable lemma with remaining obligation to DERIVE its certificate in further genuinely unresolved classes. No new universal carrier closure is claimed. The valid six-root symbolic control exceeds ANY whole-carrier X14/X15 degree-budget application but is ALREADY connected by the accepted general multiple-overlap union bridge; it is disclosed as a certificate comparison, not newly resolved coverage. A rejected exploratory exact-four control has an actual three-cover and is correctly retained as invalid input, not a counterexample to repair.
+
+X15 universal floor-three ROOT closure, X16/X17 classes, failed-method classifications, frozen certified baseline and accepted separate efficiency design remain unchanged. Original directed/unrestricted mixed-floor/higher-target/nested questions remain open. No enumeration/test/workflow/run ID, implementation, benchmark, numbered v16.55 certification or integration merge.
+
+Initial review REVISE at d6953eb4ccf10c9ceb216665b117d9a1940f3443 correctly rejected a control degree count that omitted the fixed U row. Corrected immutable candidate 186dd170cbc8d9141ce40022a48109f281d3513d includes all actual incidences and checks affected pairs by the supplied actual union witness. The initial rejection is retained in the review receipt, not relabelled accepted.
+
+## A11.X19 — shared-core exact protection and complete narrow-palette access
+
+Reviewed candidate 42c9b820d065cf2a1ad9dce36a3c4ca836a38407; proof A11_X19_SHARED_CORE_ACCESS.md, Git blob e531e634e945dd64859e99c13ef904eb44abfb2d, SHA256 e567e2212693df2c2ca36c2e57985d0009ed4cf9cfed472c34306dbe79e16010. Fresh whole-argument receipt INDEPENDENT_A11_X19_WHOLE_REVIEW.md; closeout A11_X19_CLOSEOUT.md.
+
+Two complete h-uniform cores on(h+1)-label sets share ONE existing label x, using only2h+1 palette labels. Their three-covers are exactly{x,u,v}. A coupled actual partition family blocks EVERY such cover while retaining a supplied minimum four-cover. Four added supports suffice for even h; six for odd h. The complete first core plus the other core's private h-set gives an ACTUAL three-guard on h+2 slots.
+
+X19A supplies complete native{3,4} repair for EVERY exact endpoint pair on uniform-original-floor-h carriers with k=2h+1 and r>=2h+6(even) or r>=2h+8(odd). Exact compact input incidence forces degree>=h+1; its actual avoiding-label guard leaves the placement budget. Uniform FULL exact endpoint permutation, actual O1 lower handover, maximum-layer conversion and reversed preparations reach the SAME labelled exact hub and restore every original labelled/noncompact destination. No same-slot X5 entry is assumed; exact hub existence and arbitrary accessibility are separately proved.
+
+Counting each added actual support's jointly avoided triples gives a lower bound ceil(h^2/floor(h^2/4)). Four/even is optimal for THIS constructor; odd needs at least five and the supplied six are not claimed optimal. This is not a native barrier, universal minimum root count or obstruction to another preparation.
+
+X19F closes ALL feasible original-floor-four/nine-label target-four carriers, combining the fourteen-slot exact hub/access with inherited small-r incidence/O1 and X16 branches. Below eleven roots exact four is infeasible; existence at r11..13 stays UNDECIDED; the new hub and duplicate padding construct existence at EVERY r>=14. All endpoint connectivity at those counts is guaranteed rather than sampled. Floor-four ten-label closure remains accepted.
+
+h2/h3 instances are already solved by X4/X15 (X11 has a smaller h3 hub). Larger-palette degree domain is already covered by smaller X12D. Only the genuine narrow-palette gain is claimed. X15 uniform-floor-three universal ROOT closure and X16/X17/X18/failed-method classifications remain accepted. Original directed/unrestricted mixed-floor/higher-target/nested and remaining allfloor4 questions stay open. No numerical enumeration/tests/workflows/run IDs, implementation, benchmark, numbered v16.55 certification or integration merge; frozen certified baseline and accepted efficiency design stay unchanged.
+
+## A11.X20 — universal floor-four target-four native ROOT repair
+
+Reviewed candidate 7f20fcb70a6ba6aecdb92caa06da8585e73ff59e; proof A11_X20_UNIVERSAL_FLOOR_FOUR_REPAIR.md, Git blob 3b24877b380cd5b90082268d287ffcb2bb4825ca, SHA256 04164763e32615e61ec633bd156bf5503c18705a986a5261a19d5220319c0ea3. Fresh independent whole-argument ACCEPT without mathematical revisions: INDEPENDENT_A11_X20_WHOLE_REVIEW.md; closeout A11_X20_CLOSEOUT.md.
+
+X20U: EVERY exact-four endpoint pair on EVERY feasible finite ordered palette and labelled-root carrier with original UNIFORM FLOOR FOUR has a finite native single-incidence path with 3<=tau<=4, restoring every original labelled/noncompact destination support. This is a defect upper bound of one, not a positive minimum for every pair or a feasibility classification.
+
+The explicit seven-root complement module has transversal three and an actual three-root subfamily of transversal two. A disjoint private root raises the hub to exact four and makes those four actual slots a three-guard. X20H uses only existing palette labels/slots and proves arbitrary endpoint access when h>=2, r>=8, k>=7ceil(h/4)+h and ceil(hr/k)>=3. Supplied minimum-cover-retaining compaction remains EXACT FOUR. Actual source avoiding-label guards, uniform full exact endpoint permutations, O1 handover and saved reverses reach the SAME full labelled hub.
+
+X20S proves complete six-slot uniform-positive-floor target-four repair for all feasible palettes: degree-three protection needs three disjoint avoiding roots, forcing k>=3h+1; k<3h is infeasible. For k>=3h, X15N with M3,D2,S6h,r6 supplies strict or saturated reusable repair. At floor4 with k11/12 and r7, actual avoiding guards force maximum degree3, and X15N has strict capacity28<3k. Together with accepted X7H, X19F, X16, J, F and X12W these structural lemmas exhaust EVERY floor-four carrier.
+
+Every forbidden pair has an actual missed-root witness; each unfinished construction has an eligible primitive or renewed cycle, a finite decreasing measure and original floor legality. Preliminary lower paths are distinguished from maximum-layer conversion. Full original endpoint preparation reversals restore exact labelled destinations. X5 qualification and an input special guard/core are replaced, not universally manufactured.
+
+X20L extends complete repair to original floor profiles whose entries are FOUR OR AT LEAST k-2 via X17: retained endpoints are proved exact four; repair lifts in existing slots; large supports are restored at full exact four. Arbitrary floor-three/four mixtures are not inferred.
+
+X15 universal floor-three ROOT closure remains accepted. There is NO remaining uniform-floor-three OR uniform-floor-four target-four root-connectivity carrier obligation. Original A11 destination-directed scheduling, arbitrary mixed floors/higher targets, uniform floors>=5 outside accepted classes and unrestricted nested repair remain open. Conditional child lifting retains inherited interfaces/clearance. No numerical execution, tests/workflows/run IDs, implementation, benchmark, numbered v16.55 certification or integration merge. Certified v16.54 and separate accepted efficiency baseline/design remain unchanged; runner implementation and measured speedup remain unstarted.
+
+## A11.X21 — floor-compatible protection transplantation and mixed-profile completion
+
+Reviewed candidate 6f5a2ba5c21aebfed00307645cf7dc5a5cf39f20; proof A11_X21_FLOOR_COMPATIBLE_GUARD_ACCESS.md, Git blob 9e625cfa56866437f562f31600263ce0eebbea00, SHA256 74dd7ac08473ccc4a88d05d7ccd00cb62c595d1145f653ea5d82cec3f1a86bee. Scope 92a0a2eda05bb6e0cbf61bedbbe52d37736fe622. Independent whole-argument receipt INDEPENDENT_A11_X21_WHOLE_REVIEW.md; closeout A11_X21_CLOSEOUT.md.
+
+X21A proves access to a SAME FULL labelled exact-four hub on MIXED original floors when every full hub support fits the maximum original floor and actual compact source maximum degree d>=m-1 for its m-slot actual three-guard. Source compaction retains a minimum cover and has S=sum ORIGINAL floors incidences. FULL hub tokens are aligned before any compaction can destroy compatibility. Baseline M implements the legal exact endpoint permutation; actual O1 renews protection; maximum-layer A converts the complete lower path; saved reverses restore the original full hub and every original labelled/noncompact destination.
+
+X21W supplies COMPLETE arbitrary-positive-mixed-floor target-four repair when b=max original floor>=2, r>=b+3 and k>=3b+1. A full size-b core/private hub has the minimum three-slot guard. If k<S, actual incidence forces d>=2; if k>=S, accepted mixed-floor palette-room AE supplies complete repair. Uniform original floors and a whole-carrier degree/capacity budget are NOT required.
+
+X21H supplies a smaller-palette sufficient class: t=ceil(b/4), r>=8, k>=7t+b and ceil(S/k)>=3. The accepted explicit complement module plus private support has an actual four-slot three-guard; full support sizes4t,b fit all original floors and are not prematurely compacted.
+
+X21M closes EVERY original floor-three/floor-four profile at k>=13 and ANY feasible root count, and at k11/12,r>=8. Small arities use actual endpoint degree<=3 with mixed-floor X15N at r6,S<=24<2k,D2,M3; protected J at r4; complete F at r5. Module access covers the middle palettes, with k12,r8 uniform-three exception inherited X15. X21L extends k>=13 to each original floor<=4 OR>=k-2 by exact retained-family X17 lifting, with no whole-carrier floor budget.
+
+All palette pairs have actual witnesses. Eligible next primitives, original floor legality, decreasing progress, renewed guard installation and exact full restoration are separate proved obligations. The control k13,r7,floors(4,4,4,4,4,4,3),S27,M4 defeats ALL X15N parameter choices and X14/X16R budgets yet lies in the new guaranteed mixed class. This is a certificate comparison, not failure of every older pair-specific union bridge.
+
+X15/X20 universal uniform-floor-three/four ROOT closures remain accepted. General mixed-three/four on the omitted smaller domains, arbitrary mixed floors/higher targets, destination-directed universality and unrestricted nested repair remain open. Conditional child lifting retains inherited interfaces/clearance. No scientific enumeration/tests/workflows/run IDs, implementation, benchmark, numbered v16.55 certification or integration merge. Certified v16.54 and separately accepted efficiency design remain unchanged; runner implementation/execution/measured speedup stay unstarted.
+
+## A11.X22 — coupled mixed-slot protection and weighted completion
+
+Reviewed candidate 286ac748bcb0197eecab73f5026c9cc48a74a9e2; proof A11_X22_COUPLED_MIXED_GUARD_COMPLETION.md, Git blob aa9db136b29b75302249139b476623adafd57319, SHA256 3def3abd78d91600c877e79334e20e23be892ced9cce0a62dd8fd354e295bb14. Scope d518fbda367f7a2a12ba6737221734d98b239919; fresh whole-argument receipt INDEPENDENT_A11_X22_WHOLE_REVIEW.md; closeout A11_X22_CLOSEOUT.md.
+
+X22U closes EVERY original mixed-floor-three/four target-four carrier at k>=11 and ANY feasible root count. Every exact endpoint pair has finite native{3,4} repair with every original labelled/noncompact destination restored. X21's omitted eleven/twelve-label small arities are now covered; connectivity is not feasibility classification or a positive defect minimum for every pair.
+
+X22B extends the disclosed X13 completion count to unequal actual disjoint blocks, individual original floors and an OUTSIDE palette budget. All colourful t-sets must be missed by the SAME actual additional roots; their jointly constrained missed-set counts supply a necessary inequality, not independent capacities or existence at equality. X22S derives S<=2k for EVERY six-slot mixed3/4 exact endpoint. Its critical cube case has27 choices but only24 possible missed choices. Actual exact degree<=3 then supplies X15N M3,D2, including saturated r6>=6; protected leveling, restored slack buffers or saturated cycles and final upper removal give complete repair.
+
+X22P places TWO small guard tokens jointly at original floor-three slots. An actual label shared by a low-floor root and another root leaves enough compatible outside slots, with at most ONE protected overlap. Full final compatibility licenses M, actual O1 witnesses all palette pairs and installs reusable protection, and saved reverse returns the SAME full exact hub.
+
+If no such label exists, all low-floor roots are isolated actual private triples. At seven slots/k11 or12, the genuine mixed profile then has exactly TWO such roots and an exact-two high family. Full label normalization and native high-family union repair give fulltau3/4 directly and restore the SAME hub. A sole low slot uses its fixed-slot compatible guard at k12 or a weighted avoiding-root degree cap and strict renewal at k11. Both routes supply next edit, progress, floor legality and exact restoration.
+
+X22L adds k>=11 profiles whose original floors each satisfy<=4 OR>=k-2, without whole-carrier budget, using exact retained projection and the accepted positive X17 lift. Uniform X15/X20 and all prior results remain accepted. Original directed scheduling, mixed3/4 at k7..10 outside inherited classes, other mixed/higher-floor/higher-target and unrestricted nested questions remain OPEN. k<=6 is already solved by X17; six-slot mixed3/4 is solved at every palette.
+
+The user corrected the requested loop target to v16.55. This is an accepted ANALYTICAL loop toward that goal, not numbered CLOSED/CERTIFIED. There is no new numerical process/run ID, implementation, scientific test/workflow, benchmark or certified integration merge. Prospective execution scope, independent production/reconstruction, substantive rejection evidence, complete inherited GitHub replay, durable reproduced evidence, exact merge-head review and actual post-merge audit remain unsatisfied numbered-stage gates. Certified v16.54 and separately accepted efficiency design stay unchanged; runner implementation/execution/measured speedup stay unstarted.
+
+## A11.X23 — graded protection access and exact eight-label module
+
+Reviewed candidate 024321372981671c5907526d92dba0caa1aaa447; proof A11_X23_GRADED_GUARD_ACCESS.md, Git blob e586cf85a450cffb220d5ecd157ebd36df618a70, SHA256 d9466217eb6f39bb8f6226ce5b4642d6e2c6cd519fb7698a4822fdc6df243435. Scope 9e1d1e4797e1cf7155b1e1866c0e71039516f7c6; independent whole-argument receipt INDEPENDENT_A11_X23_WHOLE_REVIEW.md; closeout A11_X23_CLOSEOUT.md.
+
+X23A derives compatible placement from ORIGINAL incidence restricted to capable slots L_h={i:a_i<=h}. A full exact hub has n designated h-tokens including its m-token actual three-guard; other tokens fit maximum original floor b. If ell_h>=n and an input label occurs in at least m-1 capable slots, those actual slots lie outside its ALL-root avoiding guard. Full legal M assignment/O1/A and saved reverses give complete same labelled full-hub return and exact original destination restoration. ceil(S_h/k)>=m-1 guarantees this for every input. Counting ignores no native roots and creates no independent capacities.
+
+X23G pads a uniform exact base with large supports CONTAINING an actual base root, preserving exact four while meeting ARBITRARY original high floors. The six-token triple wide base gives k>=10,ell>=6,3ell>k; the eight-token two-core base gives k>=8,ell>k. No whole-carrier incidence budget or automatic-high-floor hypothesis is needed. The k10 profile(six floor3,one floor5) has S23,M4 and fails every X15N parameter choice, yet EVERY exact pair is connected by this new class.
+
+X23F displays FOURTEEN size4 supports on EIGHT labels, pairing the seven complement-module roots R_j with L_j union{8}. Every three-label set misses an actual root and H1248 supplies exact four; the seven R_j form an actual three-guard. Existing t-label blocks preserve this fixed module's hitting numbers, not general cloning paths. Mixed access follows when r>=14,k>=8t,b<=4t,ceil(S/k)>=6, using ORIGINAL source S.
+
+X23M supplies EVERY mixed3/4 exact pair at k>=8,r>=14. Graded reserves add k10 ell>=6, k8 ell>=9, k9 ell>=10. At k7 retaining three full X11 allowed pools gives a thirteen-token exact hub with TEN triple tokens, three four-tokens and six-token guard; r>=13,ell>=10 guarantees access. The full thirty-five-four-support hub also supplies k7,r>=35. These are structural sufficient domains, not feasibility assertions or numerical campaigns.
+
+Every construction supplies actual all-pair witnesses, floor-safe next edits, finite progress, renewed guard installation and full original labelled/noncompact destination restoration. Preliminary lower paths and upper conversion remain distinct, and every exact endpoint theorem receives actual exact inputs. Uniform X15/X20, X22 allk>=11/allr6 and all earlier classes remain unchanged.
+
+Remaining mixed3/4 questions lie outside ALL accepted classes on k7..10; arbitrary mixed/higher-target/directed/nested universality and numbered v16.55 execution/reproduction/merge audit remain open. No numerical scientific execution/tests/workflows/run IDs, implementation, benchmark or certified integration merge. Certified v16.54 and separately accepted efficiency design remain unchanged; runner implementation/execution/measured speedup remain unstarted.
+
+## A11.X24 — weighted guard consistency forces structural slack
+
+Scope 7ed53d30e502f627f77e7d0f607e288843025b1d; reviewed candidate 01fa889df758c89e00bc1f9649041dd686e3a431; proof A11_X24_WEIGHTED_GUARD_CONSISTENCY.md, Git blob c6e465670e912df941b127488aba057565e21dc4, SHA256 dcddbd5ed70379f4ab8f9d393ec9128fc5673cbfff693d1725f8734091df4f8a. Independent whole-argument receipt INDEPENDENT_A11_X24_WHOLE_REVIEW.md; closeout A11_X24_CLOSEOUT.md.
+
+X24W retains individual original-floor capacities in actual triple and label-avoiding pair-cover inequalities. Equality requires a genuine pair partition: distinct labelled blocks intersect in at most one label, and every vertex satisfies sum(|B|-1)=v-1 over its actual incident blocks. These are necessary conditions, not cover existence or independent witness capacities. Summing actual per-label pair counts merely recovers three times the triple count; the new strengthening uses impossible equality.
+
+X24G proves that any FIVE-root actual three-guard on at most seven labels, with supports at least size three, has at most TWO actual supports of size at least four. Three high supports would force three complement triples and two complement four-blocks partitioning all twenty-one pairs. At a vertex in exactly one four-block, 3+2n=6 has no integer solution. Larger native supports only tighten the contradiction.
+
+X24E consequently proves full native mixed3/4 repair on EIGHT labels at EVERY feasible root count r<=9. Below eight roots exact four is impossible. At r8 only original uniform floor3 is feasible. At r9 exact compaction and triple capacity allow f<=5 high slots; f5 would force all eight label degrees four. X24G would then require at least three high incidences per label, twenty-four total, contradicting five floor-four supports' twenty incidences. Thus f<=4 and S<=31<32 automatically.
+
+The new structural bound removes the SEPARATE strict-incidence hypothesis in this carrier. It does not claim newly connected feasible pairs violating X16/X15: every feasible pair is now proved to satisfy their accepted repair budgets. X15 strict-slack buffers supply actual all-pair witnesses, eligible repeated cycles, renewed incidence structure, finite termination and full labelled/noncompact destination restoration. Upper removal is applied only to the complete lower path between actual original exact-four ends.
+
+No sufficient feasibility classification of every f<=4 profile, no native disconnection, no directed/unrestricted mixed/higher-target/nested universality or numbered v16.55 certification. Remaining mixed carriers stay outside ALL accepted classes; k8 can now exclude r<=9. Certified v16.54 and efficiency design unchanged; no new numerical job/run ID, implementation, benchmark or measured speedup.
+
+## A11.X25 — minimal five-triple protection and full grouped access
+
+Scope 6163f3aa0e6d4db75eca3d3a38c07e0fc2940b2c; reviewed candidate 5dc8d03796183dba82f162143542596d8dbf918d; proof A11_X25_FIVE_ROOT_GUARD_COMPLETION.md, Git blob 3445a347ff9f4a227d7150850bef46f73185617a, SHA256 162b5bd025b8871543f4ce5086b000317ffeb23e8dbc7e5daf9bca006a50a8bb. Fresh whole-argument receipt INDEPENDENT_A11_X25_WHOLE_REVIEW.md; closeout A11_X25_CLOSEOUT.md.
+
+X25G proves G=(123,145,246,257,367) is an actual three-guard on seven labels, with EXACTLY fifteen minimum three-covers supplied by complete symbolic classification. Five is the minimum guard cardinality for supports of size at least three on seven labels by inherited X14G; no optimal hub count is claimed.
+
+X25Q supplies Q15 with five guard triples, three triple reserves and seven four-reserves (EIGHT designated small tokens), and Q14 with five guards, four triple reserves and five four-reserves (NINE small tokens). Grouped cover unions have actual complementary reserves; all fifteen covers are missed. H1234 hits all guards/reserves, proving exact FOUR.
+
+X25R connects EVERY arbitrary exact-four pair on seven labels with original floors3/4 when r>=15,ell>=8 OR r>=14,ell>=9. Exact original-floor compaction supplies capable incidence3ell and an actual capable label degree>=4. Its ALL-root avoiding family is the source guard; four of the five destination guard tokens fit capable OUTSIDE slots and the last uses at most one overlap. Every other triple token fits a remaining capable slot and every four-token fits any original slot. Full compatible M/O1/A and saved reverses return BOTH inputs to the SAME exact labelled full hub, restore every original destination support and renew actual protection before old roots change.
+
+The feasible profiles(r15,ell8), S52 and(r14,ell9), S47 fail EVERY X15N whole-carrier parameter choice by M>=ceil(S/7) and D<=r-M-1, and fail X14's cap inequality. They lie outside X23's prior seven-label ell>=10/r>=13 or r>=35 guarantees. Conditional older bridges may still cover individual pairs; no blanket failure/disconnection claim is made.
+
+This is a smaller actual protecting family plus COMPLETE exact completion and guaranteed compatible access, not a count of passing examples or a supplied safe sequence without next-move availability. No feasibility classification of every other profile, optimal total hub/root threshold, directed/unrestricted mixed/higher-target/nested universality or numbered v16.55 certification. All previous closures remain accepted.
+
+No numerical scientific enumeration/tests/workflows/run IDs, implementation, benchmark or integration merge. Certified v16.54 and separately accepted efficiency design remain unchanged; runner execution and measured speedup remain unstarted. Numbered prospective execution/reproduction/rejecting-control/inherited-stack/review/merge-audit gates stay open.
+
+## A11.X26 — high-grade protection and weighted exact completion
+
+Scope 185a6d902a7da8b935f81b429de5e7064ecf4e6d; reviewed candidate d7bbe4c21c7e4aa23b584e26142633245d220381; proof A11_X26_HIGH_GRADE_GUARD_ACCESS.md, Git blob b578e0d914c514b002ae0ff5cf8d1d3ceb9b5d07, SHA256 7679f4c14347b61637c9b8bee3d3c119b65bfb910915703d585d19299006de3a. Fresh whole-argument receipt INDEPENDENT_A11_X26_WHOLE_REVIEW.md; closeout A11_X26_CLOSEOUT.md.
+
+X26A supplies a two-grade compatible access lemma: a full exact-four hub has n small h-tokens and all other tokens size b, with an actual m-root guard among HIGH b-tokens. Original high incidence b*f identifies m-1 capable outside high slots; another high slot carries at most one overlap. Small tokens occupy untouched original low slots, all remaining tokens fit every slot. Full legal M/O1/A and saved reverses restore the SAME exact labelled full hub and every original labelled/noncompact destination.
+
+X26Q keeps the seven actual four-support complement guard R_j on seven labels. Its disjoint groups of four nonline triples B_j each permit replacement of FOUR complementary four-support completion roots by the ONE actual triple L_j. Q_t has t small tokens and35-4t high tokens, total35-3t. EVERY triple has an actual missed guard/reserve; H1234 supplies exact FOUR. No independent capacities or simultaneous primitive is inferred from the completed specification.
+
+X26R gives complete seven-label mixed3/4 repair when f>=9 and r>=35-3min(ell,7). X26E strengthens this to EVERY feasible profile with ell<=6: weighted actual triple capacity forces r+3ell>=35, hence f>=35-4ell>=11, automatically supplying both completion room and HIGH-grade incidence. Q_ell with high padding proves exact feasibility IFF r>=35-3ell, and EVERY arbitrary exact endpoint pair has full native3/4 restoration. Uniform ell0 overlaps X20; genuine mixtures ell1..6 are new classes. For ell7 the same construction proves repair at r>=16, without deciding access at smaller feasible counts.
+
+The feasible ell6/r17 control has S62 and any compact M>=9. X15N would force D<=7 and62<=49; X14 also fails for every cap. Prior low-grade X23/X25 classes do not cover it. The new mechanism protects with the HIGH grade while reserving small supports for exactness, removing the prior low-grade outside-incidence requirement and whole-carrier degree budget.
+
+All pair witnesses, actual original floors, supplied next edits, installed renewable guard, finite termination, exact upper conversion inputs and full noncompact destination restoration are proved. Remaining mixed/directed/higher-target/unrestricted nested and physical interpretation stay open; no general optimal hub or native disconnection claim.
+
+No numerical scientific enumeration/tests/workflows/run IDs, implementation, benchmark or certified integration merge. v16.55 prospective execution/reconstruction/rejecting-controls/inherited replay/reproduction/durable evidence/exact review/post-merge gates remain open. Certified v16.54 and separately accepted efficiency design unchanged; runner execution and measured speedup unstarted.

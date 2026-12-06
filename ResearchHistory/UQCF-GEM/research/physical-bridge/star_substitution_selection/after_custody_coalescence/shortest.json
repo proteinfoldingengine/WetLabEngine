@@ -1,0 +1,83 @@
+{
+  "admissible_shortest_orders": 201600,
+  "native_clearance_lifts": [
+    {
+      "focal_clearance": [
+        [
+          4,
+          3,
+          [
+            18
+          ]
+        ]
+      ],
+      "primitive_edits": 20
+    },
+    {
+      "focal_clearance": [
+        [
+          4,
+          3,
+          [
+            17
+          ]
+        ]
+      ],
+      "primitive_edits": 20
+    }
+  ],
+  "one_parent_word": [
+    [
+      3,
+      2,
+      "+"
+    ],
+    [
+      3,
+      0,
+      "-"
+    ],
+    [
+      3,
+      4,
+      "+"
+    ],
+    [
+      3,
+      1,
+      "-"
+    ],
+    [
+      4,
+      0,
+      "+"
+    ],
+    [
+      4,
+      1,
+      "+"
+    ],
+    [
+      4,
+      2,
+      "-"
+    ],
+    [
+      4,
+      3,
+      "-"
+    ],
+    [
+      5,
+      3,
+      "+"
+    ],
+    [
+      5,
+      4,
+      "-"
+    ]
+  ],
+  "shortest_parent_edits": 10,
+  "stock_remaining_parent_edits": 16
+}

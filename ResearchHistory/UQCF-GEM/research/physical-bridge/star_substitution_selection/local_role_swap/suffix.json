@@ -1,0 +1,59 @@
+{
+  "counts": {
+    "all_unequal_transfer_edits": 387,
+    "coalesced_by_endpoint": 235,
+    "controls_with_unequal_transferred_grade": 260,
+    "eligible_custody_contrasts": 823,
+    "rerun_single_swap_controls": 1123
+  },
+  "examples": {
+    "unequal_transfer": {
+      "case": 429,
+      "helper": {
+        "dst": 6,
+        "end": 56,
+        "overlap": 54,
+        "parent": 0,
+        "prior_source": 3,
+        "prior_write": 48,
+        "root": 1,
+        "slot": 0,
+        "src": 0,
+        "start": 52,
+        "used": [
+          1,
+          2
+        ]
+      },
+      "label": 0,
+      "local_index": 34,
+      "parent": 1,
+      "parent_after": [
+        0,
+        2
+      ],
+      "parent_before": [
+        0,
+        1
+      ],
+      "source": 2,
+      "source_grade": [
+        0,
+        1
+      ],
+      "stock_index": 54,
+      "swap_end": 48,
+      "swap_start": 24,
+      "table": [
+        167,
+        11,
+        19,
+        97,
+        289,
+        513,
+        7,
+        1
+      ]
+    }
+  }
+}

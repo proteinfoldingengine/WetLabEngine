@@ -4,6 +4,7 @@ on:
     branches: [research/clip-active-receiver]
     paths:
       - '.github/workflows/uqcf-m1-unique-cover-receiver-review.yml'
+# Retain the complete scientific parent tree; first reviewer request.
 permissions:
   contents: read
 jobs:

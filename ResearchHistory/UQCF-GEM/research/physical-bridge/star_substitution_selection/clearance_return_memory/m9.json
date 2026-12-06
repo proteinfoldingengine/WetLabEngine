@@ -1,0 +1,204 @@
+[
+  {
+    "first_examples": {
+      "local": {
+        "actual_edited_tips": [
+          0
+        ],
+        "earlier": 0,
+        "earlier_owners": [],
+        "earlier_tips": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "later": 33,
+        "later_tips": [
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "nested_start": 61,
+        "nested_stop": 64,
+        "parent_row": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "removed": 2,
+        "slot": 4
+      }
+    },
+    "h": 2,
+    "matched_later_decisions": {
+      "local": 1
+    },
+    "native_clearances": 16,
+    "parent_steps": 36,
+    "q": 3
+  },
+  {
+    "first_examples": {
+      "local": {
+        "actual_edited_tips": [
+          0
+        ],
+        "earlier": 0,
+        "earlier_owners": [],
+        "earlier_tips": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "later": 90,
+        "later_tips": [
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "nested_start": 160,
+        "nested_stop": 163,
+        "parent_row": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "removed": 2,
+        "slot": 7
+      }
+    },
+    "h": 2,
+    "matched_later_decisions": {
+      "local": 1
+    },
+    "native_clearances": 37,
+    "parent_steps": 94,
+    "q": 4
+  },
+  {
+    "first_examples": {
+      "local": {
+        "actual_edited_tips": [
+          0
+        ],
+        "earlier": 0,
+        "earlier_owners": [],
+        "earlier_tips": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "later": 60,
+        "later_tips": [
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ]
+        ],
+        "nested_start": 114,
+        "nested_stop": 117,
+        "parent_row": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "removed": 3,
+        "slot": 5
+      }
+    },
+    "h": 3,
+    "matched_later_decisions": {
+      "local": 1
+    },
+    "native_clearances": 30,
+    "parent_steps": 64,
+    "q": 3
+  },
+  {
+    "first_examples": {
+      "local": {
+        "actual_edited_tips": [
+          0
+        ],
+        "earlier": 0,
+        "earlier_owners": [],
+        "earlier_tips": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "later": 193,
+        "later_tips": [
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ]
+        ],
+        "nested_start": 359,
+        "nested_stop": 362,
+        "parent_row": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "removed": 3,
+        "slot": 11
+      }
+    },
+    "h": 3,
+    "matched_later_decisions": {
+      "local": 1
+    },
+    "native_clearances": 86,
+    "parent_steps": 198,
+    "q": 4
+  }
+]

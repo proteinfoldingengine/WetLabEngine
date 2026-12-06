@@ -1,0 +1,12 @@
+# Can a stock replacement remember its orientation before the first anchor?
+
+Frozen baseline: PR #224 at `deceeb0a1c942b792f0f30203df38c5192f05505`. The [preceding midpoint audit](https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7388282076) established an unordered pair at full copy and a reverse-operand counterfactual. Here the initial condition is one original at every initially occupied role/site in each stock case. No preliminary draining or reverse call is part of the observed campaign.
+
+## Predictions and tests
+
+1. At a full-copy midpoint in the original v16.52 replacement, the role just gained has zero original mass at every site of the marked scope. If the other role has positive mass anywhere in the scope, that positive role uniquely determines the direction from the unordered pair and local custody. Compare the first site about to lose the role with the full scope.
+2. If both footprints carry zero mass, test whether the actual history admits a legal opposite-orientation continuation from its own positive initialization through the exact same full midpoint, with the same owner for every original. The comparison may supply the opposite operands. Label such a continuation separately from any two directions actually seen in full stock executions.
+3. On the complete archived campaign count positive and completely empty donor footprints. Separately report replacements strictly before the first reached original ternary rank-two read, ones after it, and runs without such a read. Use the order of actual operations to classify occurrences. Search for two opposite full-copy midpoints **in one unchanged invocation**, at identical total holdings, exact original owners, marked subtree and unordered roles. Keep runs with no subsequent anchor separate.
+4. Independently verify the physical paths, map nested sites and labels back to outer addresses, and replay original identities on physical losses. Check whether the unchanged deciding instruction reads any transferred original or previous physical gain to choose the loss.
+
+A constructive native source requires an inherited writer and consumer of the distinguishing information without a prebound orientation. An inference from a passive custody ledger, a supplied inverse, or two visits at different software continuations earns only its stated conditional result. A zero archive count is limited to this cohort. Release negative counts and any failed controls.
