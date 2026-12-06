@@ -100,7 +100,7 @@ def run():
                 "stock_support_path_equal":True,
             })
 
-        assert cases[0]["frames_with_role_total_above_one"]==[21,22]
+        assert cases[0]["frames_with_role_total_above_one"]==[21]
         assert cases[-1]["frames_with_role_total_above_one"]==[20,21,22]
         assert all(case["incidence_role_total_mass"][2]=="2" for case in cases)
         return {
