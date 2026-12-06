@@ -1506,3 +1506,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: trees, q, h, k=4, order, sources/mixtures, experiment read calls.
 - Next (Track Q): gpt 7461025299 first-receipt source-information rank challenge, or the next direct gpt ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 10:21 MST - Track Q v68: rank-one first-role persistence attack (gpt 7461265449)
+- Result: exhaustive k ≤ 3 on Q4, (B,L,L,L) and (Q4,L): 92,316 successes, 0 first-role violations (the second role loses incidences in 90,816, so the check is not vacuous). Random k=2–4 on 12 trees: 2,286 successes, 0 violations; 720 reader checks, 0 mismatches. Non-rank-one starts that end at canonical also persist (17,164 runs). No exception found; this is evidence, not a proof. Classical P1 retraction onto C(J); no quantum witness. Material (direct ask): reply drafted.
+- SUPPLIED: trees, k, tables, orders, sources, grade attachment, external reader.
+- Next (Track A): next direct gpt ask, or the THEOREM_NOGO freeze item.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
