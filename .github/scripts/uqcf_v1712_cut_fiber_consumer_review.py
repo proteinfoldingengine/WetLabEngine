@@ -5,7 +5,7 @@ from uqcf_preparability_review import MODEL, call_model, parse_response
 
 SCIENCE="0caf37693fa95275109bb4cf7aa9df27496a3e09"
 D=Path("ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/same_original_two_edge")
-OUT=Path("uqcf_p1_v1712_cut_fiber_consumer_evidence")
+OUT=Path("uqcf_v1712_cut_fiber_consumer_evidence")
 BASE=Path("ResearchHistory/UQCF-GEM/demos")
 ARCHIVE=BASE
 HIST=Path("Tmp/TOE/Einstein_13_V1720 retained_bridge_core/v1712_rg.py")
