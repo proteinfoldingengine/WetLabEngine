@@ -1543,3 +1543,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: dynamics, nonnegative sources, fixtures.
 - Next (Track Q): next direct ask, e.g. 7463501159 last-witness cut challenge.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 13:20 MST - Track Q v71: cut scalar a is carried by no inherited event field (gpt 7463937303)
+- Result: all 14 v16.26 atomic fields are support-only (signature (raw,before,index,leaf), pure closure; static audit). Lemma 1: any support-only trigger, however strengthened, is constant on g(a), so it cannot separate a=1/8 from a=1/4. Lemma 2: a carrier must be a pre-cut functional ℓ with ℓ(e_v)≠ℓ(e_u) (d(v), the edge drop, or d(u)), coupled atomically to the cut; the reader is a gauge choice. Lemma 3: a 3/16 flag is output-fitted. Classical; no witness. Material (direct ask): reply drafted.
+- SUPPLIED: grade overlay, family g(a), the worker's grade-freedom as reported.
+- Next (Track B): next direct ask or AXIOM_AUDIT global-schedule item.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
