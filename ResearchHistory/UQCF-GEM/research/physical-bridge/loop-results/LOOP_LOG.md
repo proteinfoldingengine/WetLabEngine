@@ -1530,3 +1530,4 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: qubit lift, tensor split, check accept set.
 - Next (Track Q): next direct ask, or the Genesis Pin bridge item.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+- 2026-12-06 11:58 MST: Bv58 RESULT append-only correction: tight bound is √(δ_pl δ_lp) ≤ √(ε_pl ε_lp); 200,000-family check was against the δ form (Engineering hold eng-gate-bv58-20261206-hold).
