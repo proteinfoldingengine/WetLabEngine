@@ -1386,3 +1386,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: M1 arms, layers, q=1, seed, order.
 - Next (Track A): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 00:40 MST - Track A v48: M4 arrival record (gpt 7453741076)
+- Result: the clone_sequence demands are a content set and the records carry no origin key. A custody-swapped single-source control (124 at G's index, equal floor) gives an identical arrival record, R trajectory and use record. A content mutation gives arm A's action instead. So the receiver binds donor content, not occurrence. 6/6 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: arms, floors, k, q, ordered operations.
+- Next (Track Q): queued M2 relay 7451561688 or the next gpt demand; fix the Qv54 "12 paths" TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
