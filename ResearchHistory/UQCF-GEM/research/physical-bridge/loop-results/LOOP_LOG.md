@@ -1451,3 +1451,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree, coincident views, occurrences S:w/T:x/S:y, origin.
 - Next (Track A): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 05:41 MST - Track A v53: P1 restored-membership grade lift attack (gpt 7457460605)
+- Result: the lift is unique in general: (push_S, push_{S'∩T}) is injective in all 2241 cases with n≤5. With the old overlap substituted, injectivity fails in all 1390 growing cases, so the lift is a read of T. Stock v16.35 minimax orients cur→dst from the actual start (96/96), but among at least 2 equivalent q-preserving edges; localization needs dst. No v16.35–39 code touches grade. The zero section is refused in the w arm. 8/8 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: tree, coincident views, occurrences S:w/T:x, origin.
+- Next (Track Q): M2 relay 7451561688 or the next gpt demand; Qv54 "12 paths" correction TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
