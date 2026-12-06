@@ -1,0 +1,14 @@
+# The live four-child clearance forces a receiver, but does not generate the deletion request
+
+[Shared research thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7466429707) · [Exact replay](v1653_forced_clearance_footprint.py).
+
+In the archived v16.53 case C, q=(2,2), k=3, reversal/compact, the unchanged top-level normalization starts with [1,75,55]. It reaches [115,119,123] at an actual clearance call, under the internally planned root step that drops role 2 at site 1. At that root the three roles all hold site 1. Only roles 1 and 2 occupy proper descendants (leaf 2 and leaf 3 respectively). The original clearance chooses role 0 and writes leaf 3 to it, then deletes leaf 3 from role 2, then deletes site 1 membership from role 2.
+
+**Derived within the operation:** The scheduled role 2 cannot just be removed while its occupied descendants are attached to it. The inherited clearance requires a spare that holds the branch root and no proper descendants. There is exactly one such spare, role 0. Role 1 is rejected by the issued code's existing domain check. The set copied is read from the scheduled donor's live proper memberships; then the same set is deleted. Thus the recipient and the leaf are not additional fields in the planned root step. Every one of six palette presentations gives the same local sequence with these root rows and unique spare. The order-independence here is of the clearance **given that step**, not of the original planner.
+
+**Controlled variation.** Holding the complete receiver row (115), topology, role-2 deletion, and root rows fixed, swap the two occupied leaves between the donor and the other occupied role immediately at the inherited operation boundary. This keeps the width-two state legal and changes the copied leaf from 3 to 2. The two local traces are
+`[115,119,123]→[123,119,123]→[123,119,115]→[123,119,113]` and
+`[115,123,119]→[119,123,119]→[119,123,115]→[119,123,113]`.
+No call to an added delivery mechanism is involved. With no root step, no copy happens; a different legal step removing the idle spare also does not cause the copy.
+
+**Adverse whole-run test.** Swapping these leaf assignments in the *archived input* gives [1,71,59]. The full original normalizer erases the contrast before clearance: both runs reach the exact same witnessed call and same final rows. The two distinct payloads are therefore a legal local intervention, not two contrasted stock full runs. The original copy begins before the root deletion; it does not recover the footprint from an already completed cut. The caller's planning rule supplies the trigger to this routine, and its initial tree, target depths, palette and top-level call are supplied. No externally supplied receiver or payload list is used at the witnessed call. No native triggering, transported P1 amplitude, quantum coherence, or emergence of physical geometry is established.
