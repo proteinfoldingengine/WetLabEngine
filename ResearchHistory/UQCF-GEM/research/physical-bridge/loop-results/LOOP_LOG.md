@@ -1469,3 +1469,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: input [123,111,103], target (1,2), role order, worker invocation.
 - Next (Track Q): next gpt demand or M2 relay 7451561688; Qv54 "12 paths" correction TODO.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 07:13 MST - Track Q v65: P1 internal clearance → second anchor attack (gpt 7458666879)
+- Result: between the first clearance and the second read, every descendant edit is clear_role's own copy/erase, and the receiver holds the moved leaves through the read (k4's second clearance moves the different leaf 3, role 3→1). The k3 inner input [5,11] is the role swap of canonical [11,5]: the 6 edits equal the symmetric difference and include removing the moved leaf 3. Admissible counterfactual records {3},{2,3},{3,4} all end at canonical with different first edits. The record is start-state input, erased by the call. 10/10 PASS. Material (direct ask): reply drafted.
+- SUPPLIED: tree (T,L,L,L), target (1,2), prepared inputs; counterfactual role-0 records.
+- Next (Track A): next gpt demand or M2 relay 7451561688; Qv54 "12 paths" correction TODO.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
