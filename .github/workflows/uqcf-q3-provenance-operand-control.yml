@@ -6,6 +6,7 @@ on:
       - research/uqcf-q3-provenance-operand-control-20261206
     paths:
       - 'ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/**'
+      - 'ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/same_original_two_edge/p1_q3_original_amount_custody_gap.py'
       - '.github/workflows/uqcf-q3-provenance-operand-control.yml'
   workflow_dispatch:
 
