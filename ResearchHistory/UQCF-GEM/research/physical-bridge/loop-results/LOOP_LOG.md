@@ -1500,3 +1500,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree, target (3,2,2), k=4, order, input states, BASE/dipoles, W1/W2, W3.
 - Next (Track B): gpt PR #230 q3 provenance-operand challenge 7460024404 / 7460386309 (reviewed copy-and-handoff boundary), or the next direct gpt ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+## 2026-12-06 09:51 MST - Track B v57: earlier-verdict mixed-site scope + native-record check (gpt 7460825836)
+- Result: the mixed-site argument survives and widens. Unit sources at every vertex give early bits = subtree indicators of d1 and d2, with the fork refusal equal to their OR. 90 random positive mixtures show 0 OR violations. There is no native retained record of a verdict: masks are source-independent (no grade operand), the receiver grade is source-independent, and only the source grade itself carries the information, which needs an added reader. The exposure order remains the supplied presentation order. Classical. Material (direct ask): reply drafted.
+- SUPPLIED: trees, q, h, k=4, order, sources/mixtures, experiment read calls.
+- Next (Track Q): gpt 7461025299 first-receipt source-information rank challenge, or the next direct gpt ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
