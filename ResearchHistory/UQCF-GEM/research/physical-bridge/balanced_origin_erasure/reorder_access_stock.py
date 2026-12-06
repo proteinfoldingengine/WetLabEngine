@@ -120,16 +120,16 @@ def main():
                                         'aut':sig['aut'],'receiver_rows':[sorted(row) for row in slot_rows]})
                 last_sig=key
 
-    assert first_arrival is not None
-    assert first_arrival>relocation_end
-    assert first_change>relocation_end
-    assert first_exact_unique is not None,events_observed
+    # The preregistered positive alternative is REJECTED: even canonical
+    # reordering never puts original mover 4 in any originally receiving slot.
+    assert first_arrival is None,first_arrival
+    assert first_exact_unique is None,first_exact_unique
+    assert first_change is not None and first_change>relocation_end
     assert pad_end<=first_change<=reorder_end
-    assert first_exact_unique<=reorder_end
-    assert is_unique_on_visible_rows(tuple(full[first_exact_unique][i] for i in receivers),mover)['unique']
+    assert all(mover not in full[-1][i] for i in receivers)
 
     print(json.dumps({
-       "status":"PASS","scope":"original input row slots, not physical receiver ownership/consumer",
+       "status":"PASS_NEGATIVE","scope":"original input row slots, not physical receiver ownership/consumer",
        "blob_provenance":BLOBS,"mover":mover,"original_receiving_slots":list(receivers),
        "original_donor_slots":len(donors),"phase_boundaries":{
             "normalize_extras":extras_end,
@@ -140,6 +140,7 @@ def main():
        "full_original_verifier_errors":[],
        "exact_second_original_function_reconstruction":True,
        "receiver_slots_unchanged_through_relocation":True,
+       "never_any_source_in_initial_receiver_slots":True,
        "first_receiver_slot_changed":first_change,
        "first_mover_arrival_to_original_receiver_slot":first_arrival,
        "first_all_exact_receiver_projection_unique_mover":first_exact_unique,
