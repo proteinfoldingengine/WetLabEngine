@@ -1,0 +1,47 @@
+{
+  "artifacts": [
+    {
+      "bytes": 96478,
+      "digest": "sha256:39f776164dfed7f56c49a51f1eff1452f51311c780776b6541f7990ae12b306f",
+      "id": 15543285089,
+      "name": "star-consumer-publication"
+    },
+    {
+      "bytes": 1364,
+      "digest": "sha256:ee256ecc6a6a72c1c219305dfab4bd83a717474afcb4092846a9a198a8f2eb79",
+      "id": 15541613347,
+      "name": "star-consumer-replay"
+    },
+    {
+      "bytes": 95707,
+      "digest": "sha256:89c138596d2dcd3e82dc9a349fca5d8e321cbc8554746db6962302711ad6f49d",
+      "id": 15541433485,
+      "name": "star-consumer-review"
+    }
+  ],
+  "bridge": "NOT_DERIVED",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "conclusion": "success",
+      "id": 143010498832,
+      "name": "replay"
+    },
+    {
+      "conclusion": "success",
+      "id": 143010706826,
+      "name": "independent-review"
+    },
+    {
+      "conclusion": "success",
+      "id": 143011203955,
+      "name": "publication"
+    }
+  ],
+  "model": "gemini-3.1-pro-preview",
+  "raw_response_sha256": "0b44b6464427c86e4c8fc52d34f60779b13805d9ccd2b6cee8aee9cfb598e377",
+  "run": 46750097267,
+  "scientific_sha": "265e2cfee9b40300531eb58a52676da28a555a46",
+  "verdict": "ACCEPTED",
+  "workflow_sha": "85636c3fe134f62ecea00d16b68220ccf892491d"
+}
