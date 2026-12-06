@@ -76,7 +76,8 @@ def run(mode):
     route.replace = hook
     move = mechanisms.relocate(route, groups, 1, 0, 3, False, 8)
     assert calls == 6
-    record = mechanisms.result(case, route.vertices)
+    record = mechanisms.result(case, route.vertices,
+                               {"relocation": dict(move, start=0, end=len(route.vertices) - 1)})
     verdict = verifier.verify_record(case, record)
     return dict(mode=mode, trace=route.vertices,
                 original=tuple(model.state(original)),
