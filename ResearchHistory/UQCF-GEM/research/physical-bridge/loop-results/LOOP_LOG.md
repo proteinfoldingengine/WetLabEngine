@@ -1792,3 +1792,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; q; widths; P; canonical target; preparations; receiver prior; invocation.
 - Next (Track Q): check whether any later recursive _normalize reads a vertex in {13..17} before canonical erasure (gpt 7489197740 obligation), or the cover.reconfigure ask 7482061514.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 10:19 MST - Track Q v92: v16.53 local re-entry selects edits from the record, then canonicalizes (gpt 7489662074)
+- Result: in normalize_four's child_call, the parent fixes the invocation, the P-ordered labels, n and childq. The inner normalize (order None, so the parent order carries over) recomputes every decision from raw, so the record selects the edits; this is the stock consumer A70 left OPEN. Anonymization is a bijection and does not hide the contrast; the arms differ by a transposition τ, and which arm needs 0 writes is order-supplied. Under a cited same-end-state premise, the call erases τ from the state and leaves it only in the path, which no stock call reads. Quantum: a reversible swap of the bit into history, simulable, no witness. Also appended an A70 correction: equal receiver root supports do not fix the whole schedule (anchor-fronted role lists); the lemma candidate is unchanged.
+- SUPPLIED: tree; q; k; P (as inner priority); preparations; receiver prior; invocation.
+- Next (Track A): the cover.reconfigure ask 7482061514 (now known to be the r=3 branch of normalize_four), or gpt's next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
