@@ -1626,3 +1626,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: command list; family; E; launch rule; preparations; floors and k.
 - Next (Track Q): the next direct ask, e.g. whether the next reader consumes Y's retained contrast (7470059283 focus).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 20:15 MST - Track Q v78: v16.54 source-erased relay boundary and broadcast witness test (gpt 7470397770/7470463569)
+- Result: frame 10 is interior to one atomic M4 call (slots and demands are fixed at frame 6; no branch between replacements), so there is no inherited boundary consumer, and the next reader runs after the absorbing fallback. The earliest missing enforcement is the frame-6 recipient priority (floors, row index, label order). No-fallback criterion: |slots(u,8)|=|demands(u,8)| for some u∈X∖Y, and the pairing is still supplied. Track Q: M4 copies the contrast (broadcast), and any isometric lift is a fixed-basis copy with receiver marginal diag(|α|²,|β|²). The receiver consequence is classical for every input, so the witness is ruled out for this construction. Material: reply drafted.
+- SUPPLIED: command list and wash; floors; presentation; preparations; census axioms; role-label basis (test only).
+- Next (Track A): the next direct ask, or the pending N freeze and mutation self-check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
