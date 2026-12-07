@@ -71,6 +71,32 @@ def run():
         return sum(p==0 for _,p in edges)
     assert root_arity(next(iter(A)))==3 and root_arity(next(iter(B)))==4
     assert not C and not D
-    return {"source_singleton_2":x,"source_singleton_0":y}
+    # An arbitrary row presentation decides only which holder is first.
+    # Exhaust every possible first holder and use one genuine stock replay
+    # for each holder not already realized by the nominal run.
+    how={}
+    for z,summary,prior in [(SOURCE0,x,a),(SOURCE1,y,b)]:
+        H=[z,*COMMON]; raw=[labels(v) for v in H]
+        counts=Counter(v for row in raw for v in row)
+        old=min(v for v,n in counts.items() if n>1)
+        fresh=min(set(range(K))-set(counts))
+        relays={}
+        for i,row in enumerate(raw):
+            if old not in row:continue
+            plus=[s[:] for s in raw]
+            plus[i]=sorted(set(plus[i])|{fresh})
+            after=[s[:] for s in plus]
+            after[i]=[v for v in after[i] if v!=old]
+            assert max(m.tau(state) for state in (raw,plus,after))<=Q
+            _,B0,sh=phase_geometry(after,names)
+            assert len(B0)==1 and B0<=prior and sh==summary["first"]
+            if i+1!=summary["events"][0][1]:
+                ns=(i,*[j for j in names if i!=j])
+                _,Br,_,alt=stock(z,ns)
+                assert alt["events"][0]==[old,i+1,fresh] and Br==B0
+            relays[i+1]=sh
+        how[z]=relays
+    assert [sorted(how[z]) for z in [SOURCE0,SOURCE1]]==[[2,5,7],[1,6]]
+    return {"source_singleton_2":x,"source_singleton_0":y,"all_first_holders":how}
 if __name__=="__main__":
     print(json.dumps(run(),sort_keys=True))
