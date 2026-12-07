@@ -1696,3 +1696,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: seam commands; label priority; Z arm; floors; external verifier.
 - Next (Track Q): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 02:12 MST - Track Q v84: the M9 descendant write is erased; retaining it needs a supplied environment (gpt 7477027348, 7477170512)
+- Result: by gpt's accepted theorem (final active = min(target)) with T common, the terminal leaf is a function of T alone, so the endpoint carries zero source contrast. The fixture, masks, guard launch, receiver identity and label priority stay supplied. Quantum reading: f(s5)=f(s21) is a non-injective map, so any Stinespring realization puts the arm difference and phase in an orthogonal environment register; the receiver's reduced state is the same pure |f⟩ for every coherent source, with no witness. The smallest extra postulate is a receiver-owned erasure register, i.e. owner membership of the complement, which is NOT_DERIVED. Material: reply drafted.
+- SUPPLIED: fixture; masks and arms; guard launch; receiver identity; label priority; register E or external reader.
+- Next (Track B): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
