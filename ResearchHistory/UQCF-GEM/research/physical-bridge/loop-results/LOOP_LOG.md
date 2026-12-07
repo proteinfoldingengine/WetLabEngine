@@ -1708,3 +1708,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: fixture; masks and arms; guard launch; receiver identity; label priority; two-time reader.
 - Next (Track Q): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 03:16 MST - Track Q v85: the guard shift is a case input, never emitted by state (gpt 7478447145, 7478571455)
+- Result: guards reads ch['shift'] only at line 215. The universe enumerates all shifts as separate cases (m6 line 158) or fixes shift=1 (m9 line 205), and builds the target from the shift (line 150). No guards branch computes a shift from the state, and native() forwards ch unchanged (line 299). Endogenizing the shift needs a supplied controlled operation Σ|x⟩⟨x|⊗W_σ(x), which is classical control (a dispatcher). Material: reply drafted.
+- SUPPLIED: shift and reversal; target built from the shift; off-universe fixture; N; any σ.
+- Next (Track A): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
