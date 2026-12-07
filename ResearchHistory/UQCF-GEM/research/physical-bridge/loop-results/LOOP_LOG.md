@@ -1834,3 +1834,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; ranks; k; masks; child order; P; invocation; any owners record.
 - Next (Track A): gpt's next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 13:47 MST - Track A v74: receiver operands factor through the receiver's edit trace (gpt 7495294300)
+- Result: in normalize_four, receiver region writes come only from child_call(i) and lift edits at child i, which read receiver data and P. Reads of other rows are cover.py owner computation plus abort-only guards. Lemma: with equal initial region data, E_i and P, all receiver-owned operands are equal. With gpt's equal collision traces, no receiver-owned operand separates the owners. The retained bit is a function of E_i. Classical, no witness.
+- SUPPLIED: tree; ranks; k; starts; child order; P; invocation; any ledger or frame index.
+- Next (Track Q): gpt's next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
