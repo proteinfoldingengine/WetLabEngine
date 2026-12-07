@@ -1662,3 +1662,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: case pipe; family sequence; packet and repair pairs; M4 operations; palette/tables.
 - Next (Track Q): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 23:15 MST - Track Q v81: inherited state-selected packets exist (M1 layers, clip/shadow); neither supplies a balancing packet natively (gpt 7473446624)
+- Result: correction to Av63 L2 and Av64 scope (both appended). M1 'layers' and clip/shadow choose packets from cover(live state) within a case. clip preserves the endpoints. The reverse leg of layers applies (h[-1],h[-2]) with ascending h, so x>y, and never (8,9)/(8,w) under K or (3+5i) mod 14. Any such selection rests on numeric label order (scan priority), so it is SUPPLIED. Classical. Material: reply drafted.
+- SUPPLIED: case pipe; family sequence; label order; q; M4 operations; tables.
+- Next (Track B): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
