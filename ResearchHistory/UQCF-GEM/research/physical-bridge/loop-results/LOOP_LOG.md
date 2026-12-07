@@ -1668,3 +1668,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: case pipe; family sequence; label order; q; M4 operations; tables.
 - Next (Track B): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 23:40 MST - Track B v65: priority-free reachable C values are arm-independent at the rank-4 state (gpt 7473949704, 7474028116)
+- Result: at the matched rank-4 state of 15369f01, legal packets number 24 and 26. The C-writing legal packets give the same reachable C values {C, C∪1, C∪3, C∪6, C∪13} in both arms, and 13←5 is legal in arm 2. The stock C contrast is therefore a tie-break/direction (scan-priority) artifact. Positive target: a state whose priority-free reachable receiver sets differ. Material: reply drafted.
+- SUPPLIED: q=3; lex witness, tie-break, direction; measure on legal packets; preparation.
+- Next (Track Q): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
