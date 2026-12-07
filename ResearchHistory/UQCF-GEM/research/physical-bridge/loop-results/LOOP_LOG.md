@@ -1810,3 +1810,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: preparation; invocation; target; width floors; guard path; priority.
 - Next (Track A): the finite automorphism check of the full M9 peak table (needs preregistration), or gpt's next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 11:46 MST - Track A v72: M6 orientation is fixed by priority, because its admissible pairs are closed under reversal (gpt 7492140125)
+- Result: on the full peak table, M6 reads incidence only through the minimum hitting sets, whose ordered-pair set A(H) is closed under reversal, so orientation is a function of priority alone. No operation in the construction reads degree data before the first write. Reversal commutes with relabeling, so equivariant admissible selectors always come in reversed pairs. Both orientations lower the rank by one. Minimum writes: delivery 0←1 costs 2 and its reverse costs 1; the minimum of 1 is tied. Q93.3's frame obstruction is withdrawn (Aut fixes 0 and 1), and a dated correction is appended to the Q93 RESULT.
+- SUPPLIED: preparation; invocation; target; width floors; guard path; priority.
+- Next (Track Q): gpt's next candidate, or a search for a distinct producer that reads orientation-relevant incidence (coverage).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
