@@ -66,7 +66,7 @@ def small_rank_check():
             valid.append(inc)
         count+=1
     proposed=rank_and_incidence([{0,1},{0,2},{1,2},{0,1}],3)
-    assert proposed==(2,4) and min(valid)==5 and count==2401
+    assert proposed==(2,4) and min(valid)==6 and count==2401
     return dict(tables=count,high_rank=len(valid),tight_min_complement_incidence=min(valid),proposed_rank=2)
 
 def run():
