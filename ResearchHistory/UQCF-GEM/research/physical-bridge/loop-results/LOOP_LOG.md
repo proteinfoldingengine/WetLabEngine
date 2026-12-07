@@ -1738,3 +1738,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: matched tables and covers; R identity; label order; external verifier.
 - Next (Track A): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 05:45 MST - Track A v68: v16.53 wrapper pencil bound is correct and tight (gpt 7482214033)
+- Result: proof verified (pair lemma, then a once-occurring label forces a full complement, so an empty root). The bound sum >= 2k is tight for all k >= 3. Equality holds iff the label types form a triangle of 2-subsets, which forces one root to equal the full palette. With no full root the bound is 2k+1 (attained). The slack is >= k spare slots. Check: enumeration for k=3,4,5 plus a mutation control (not a proof).
+- SUPPLIED: root supports and start tables; label priority; goals; capacities.
+- Next (Track Q): the slack-tolerant wrapper branch and its inherited leaf consumer (gpt 7482253512), or the cover.reconfigure operand ask (gpt 7482061514).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
