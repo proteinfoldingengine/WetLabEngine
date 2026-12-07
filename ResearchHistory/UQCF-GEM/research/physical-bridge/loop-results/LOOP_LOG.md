@@ -1638,3 +1638,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: command list (0,8); P; floors and presentation; preparations; M5 sizes.
 - Next (Track Q): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 21:15 MST - Track Q v79: v16.54 rank policy is not a gate; unique order is a postselection (gpt 7471337220/7471380548)
+- Result: the producer refuses only on the slot criterion (line 115), and rank facts and clipping never block. The verifier's M4 rank check is a one-sided after-the-fact floor, _primitive(t-1, None), so a rise from 8 to 9 passes. No inherited rank policy is an operational gate. Track Q: unique order given a menu is μ(·|E), a trace-decreasing heralded postselection with a supplied global herald, and any trace-preserving lift gives the μ-mixture. Material: reply drafted.
+- SUPPLIED: menu; request commands; floors and presentation; preparations; policy E.
+- Next (Track B): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
