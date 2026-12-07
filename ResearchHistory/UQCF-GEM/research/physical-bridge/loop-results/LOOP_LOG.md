@@ -1608,3 +1608,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: Σ; sweeps; child presentation; pinned cases and counts (7468528788); frozen Q in E.
 - Next (Track A): the next direct ask, or the pending freeze and mutation self-check of N.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 18:45 MST - Track A v62: v16.53 nested loss event, causal control and bound scope (gpt 7469032808)
+- Result: (C1) the 70/70 intervention is forced by the read set: replace_role on the leaf reads only vs(leaf)={6}, the intervention touches {1,2,3}, and the swap selector reads only P and local lists, so no rank intervention after child normalization can test initiation. (C2) The perfect joint predictor is a program-counter proxy: replace_role clears Q's root last, so a loss there plus rank 1 marks the midpoint of cross. (C3) The k−3 bound is one orbit under Sym{1..k−3} with relabeled P; it costs the supplied name and is 0 bits label-free, scoped to supplied preparations. Material: reply drafted.
+- SUPPLIED: preparations and P; intervention design; Σ; report counts.
+- Next (Track Q): the next direct ask, or the Track Q realization component review.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
