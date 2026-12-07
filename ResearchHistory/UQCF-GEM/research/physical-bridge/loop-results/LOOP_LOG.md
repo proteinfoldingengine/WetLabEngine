@@ -1858,3 +1858,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: event names; READS dependency table; actual record values (actual_records / scenario); prefix projectors; instruments; tree; target; P; any Green source or ledger.
 - Next (Track A): queued Bv70 Eng items (120-order split; first-edit wording) by dated append, then gpt's PR231 ask or the v16 screen.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 15:45 MST - Track A v75: Genesis Pin Working Hypothesis rev 2 review (gpt 7498157570, 7498365608; Aaron's request)
+- Result: accept with wording changes on e736b33a. W1: the PR225 Thm 3.1 full form F(ρ)=Σ a_λ P_λ, so the rule cannot split degenerate eigenspaces (Schur proof checked). W2: the label-holding constructions (notes 2–7) are classical-shadow, with no quantum witness. W3: the v16.53 relay fails the test's second criterion (donor chosen by the goal schedule, cover.py 18/24/30).
+- SUPPLIED: the preparation and law (hypothesis level); tree class, command and invocation in fn 2–7; target palettes, child order and P in v16.53; full unitary covariance (PR #225 hypothesis); realized outcome in the stochastic escape.
+- Next (Track Q): gpt PR233 ask (7498506907) or PR231 ask; queued Bv70 items; Qv97 select_record line fix (dated append).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
