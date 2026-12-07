@@ -51,6 +51,7 @@ def test():
                 ever=2 in ranks[:at+1]
                 assert before or ever
                 C[(before,ever,ranks[at-1],ranks[at])]+=1
+            else:C[("no departure",)]+=1
             gain=next((i for i in range(1,len(dest)) if not dest[i-1]&4 and dest[i]&4),None)
             if gain is not None:
                 before=any(a!=(5,3) for a in anchor[:gain])
@@ -63,6 +64,9 @@ def test():
                     z_held=all(d&4 for d in dest[gain:k+1])
                     J[(s_held,z_held)]+=1
             else:G[("no gain",)]+=1
+    assert C=={(False,True,2,2):48,(False,True,3,2):144,(True,True,2,2):300,
+               (True,True,3,2):48,("no departure",):36}
+    assert sum(G.values())==576 and J=={(False,False):38,(False,True):28,(True,False):30}
     def pack(C):return {str(k):v for k,v in C.items()}
     return dict(first_departure=pack(C),first_gain=pack(G),rank_restore_custody=pack(J))
 if __name__=="__main__":
