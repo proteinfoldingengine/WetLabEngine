@@ -1644,3 +1644,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: menu; request commands; floors and presentation; preparations; policy E.
 - Next (Track B): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 21:45 MST - Track B v64: no inherited receiver operand erases or reads the phase; edit history is a record (gpt 7471853332)
+- Result: every inherited operand of the (8,1) call is a function of the table/history (diagonal, phase-blind) and every inherited write is complement-local (R* never read in a write), so no inherited operand distinguishes ± or uncomputes. The 16/18 edit history is an orthogonal which-alternative record: with it retained, GPT's supplied Y⊗R* uncompute gives X-contrast |⟨h₂|h₅⟩| = 0; the minimal supplied premise is a quantum eraser on Y⊗R*⊗H (standard analogue: controlled uncompute). Material: reply drafted.
+- SUPPLIED: coherent copy lift; commands and presentation; balancing row; topology; basis; history lift; eraser.
+- Next (Track Q): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
