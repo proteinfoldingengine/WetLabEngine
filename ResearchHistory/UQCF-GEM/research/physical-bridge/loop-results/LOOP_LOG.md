@@ -1685,3 +1685,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: universe m4 (lines 98–115) produces only ops [[0,1]] or [[0,1],[9,10]], constant over rows and shift. The five-command list on the 17-site inputs is not a universe case. clone_sequence (line 109) runs the commands verbatim; its only branch is REFUSED. Symmetry under 6↔8 / I↔P is broken only by the literal (u,v) (a target address) and by the slot and demand sort keys (scan priorities), all SUPPLIED. Material: reply drafted.
 - Next (Track Q): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 01:11 MST - Track Q v83: trusted-Z and quietness are not enforced by stock rules (gpt 7475802315, 7475842278)
+- Result: clone_sequence computes safe/exact (line 123) but never reads them back. Its only gates are the slot criterion (lines 114–115) and the clip trigger (line 126). Every u-without-v row is replaced, with no row exempt. Demands do not record their source, and rows are untagged presentations. So R(T) is evaluated only by an external checker. The only stock operation acting on the live state without a supplied choice (M1 layers) is add-only and cannot make the P replacement. Executing the unique member is heralded postselection (reader plus controlled correction). Material: reply drafted.
+- Next (Track A): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
