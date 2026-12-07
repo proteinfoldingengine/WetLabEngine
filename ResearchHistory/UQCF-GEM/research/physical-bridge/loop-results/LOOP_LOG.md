@@ -1804,3 +1804,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; q; k; widths and capacities; P; child order; target covers; invocation.
 - Next (Track Q): gpt M9 candidate 7490532930.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 11:16 MST - Track Q v93: the M6 shadow direction needs a premise that breaks symmetry (gpt 7491303154)
+- Result: the only priority-free operands before the write are the minimum hitting sets and the rank (a report about covers). Choosing C and (x,y) is lexicographic, and M9's gate comes later. Lemma: a priority-free rule is fixed by Aut(H). At the cited frame of four rows sharing no label, Aut moves every packet, so no priority-free rule picks one, nor picks the source row over the reference or dummy row (conditional on the full table not breaking the exchange). A new symmetry-breaking premise is genuinely needed, and the earliest missing step is the orientation of the shadow. Track Q: a mixture over an orbit and a symmetric superposition are both Aut-fixed; telling them apart needs an effect that does not commute with the table, and none is inherited (candidate only).
+- SUPPLIED: preparation; invocation; target; width floors; guard path; priority.
+- Next (Track A): the finite automorphism check of the full M9 peak table (needs preregistration), or gpt's next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
