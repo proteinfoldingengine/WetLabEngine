@@ -1720,3 +1720,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: row-index order; fixture and Z; q; external verifier.
 - Next (Track Q): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 04:16 MST - Track Q v86: M7 canonical midpoint; second half re-reads the source (gpt 7479930325, 7480034044, 7480141906)
+- Result: splitting_route ends at canonical = group_parts(a) (lines 244–246), and splitting asserts left[-1]==right[-1] (line 257), so every M7 path passes through a source-independent midpoint that erases the first-half arity difference. The right half is computed from target = mirror(case rows) (line 255), not from state, so second-half differences are re-derived from the input, not retained. No M7 reader sits between the split and the mirror. Quantum: the midpoint is a reset, and restoring the source needs a second copy (classical fan-out); no-cloning forbids this for non-orthogonal sources, so the construction is classical by construction. Material: reply drafted.
+- SUPPLIED: fixture; floors; mirror target from the input; input read twice; external verifier.
+- Next (Track B): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
