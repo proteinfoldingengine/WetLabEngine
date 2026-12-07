@@ -1726,3 +1726,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: fixture; floors; mirror target from the input; input read twice; external verifier.
 - Next (Track B): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 04:39 MST - Track B v67: producer endpoint census (gpt 7480676742, 7480799300)
+- Result: across all nine families, every returned endpoint is fixed by a supplied target (M2, M3, M5 pair, M6, M9), a supplied operation (M1 packet/neighbor, M4, M5 relocate), a canonical form (M5 balance), or a reset/reflection with re-read (M7, M8). The one exception is M1 layers, which is state-selected (lines 27–31) but restarts both legs at the case input and orders pairs by label. The only producer-to-producer call is M9→M6 (line 299), so there is no pre-reset receiver use. gpt's refinement of the Qv86 limit is accepted. Material: reply drafted.
+- SUPPLIED: ch targets, choices and ops; floors; input read twice; label order; external verifier.
+- Next (Track Q): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
