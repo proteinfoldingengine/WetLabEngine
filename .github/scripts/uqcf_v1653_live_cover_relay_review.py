@@ -3,7 +3,7 @@ import hashlib, json, os, subprocess, sys
 from pathlib import Path
 from uqcf_preparability_review import MODEL, call_model, parse_response
 
-SCIENCE="d02792d2ef6f4364f88a6832b3babcb023b85387"
+SCIENCE="914151aa10cd50767b3eb98d6c76b8ea8eb1c181"
 D=Path("ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_forced_neighborhood")
 OUT=Path("uqcf_v1653_live_cover_relay_evidence")
 ARCHIVE=Path("ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary")
@@ -33,7 +33,7 @@ def replay():
          reproduced=ret))
 
 def packet():
-    h="""Adversarially reconstruct the paired stock v16.53 cover-worker fixtures under fixed numeric priority. Distinguish the global ownership selection in panel A from the outgoing label actually read in the receiving bin in B. Check exact copy-before-loss and priority scope, common supplied goals, two-bin source change and the distinction between complement relaying and actual root/leaf acquisition. Try to refute the exact one-vacancy nonempty-root rank>=3 capacity obstruction by a concrete counterexample, being careful about the wrapper's start and after-canonical-ownership phases. Do not infer a universal root relay no-go. Return exactly one JSON OBJECT only with verdict ACCEPTED, REVISE or FAIL and arrays findings, missing_assumptions, counterexamples, limitations, constructive_analysis.
+    h="""Independently verify the exact statements, not the verdict of another reviewer. First explicitly compute minimum hitting set sizes, by definition of intersections with individual root rows, for the supplied and any new proposed counterexample configurations. Derive or falsify the incidence bound for proper complement bins; distinguish rank, union and capacity. Reconstruct the live receiver use in both unchanged cover-worker panels, distinguish bins versus owner cache, and scope conclusions to supplied goals and complement holdings. Return exactly one JSON OBJECT with verdict ACCEPTED, REVISE, or FAIL and arrays findings, missing_assumptions, counterexamples, limitations, constructive_analysis. If any main mathematical claim is false give REVISE or FAIL, not ACCEPTED.
 """
     parts=[h.encode()]
     for p in PATHS:
