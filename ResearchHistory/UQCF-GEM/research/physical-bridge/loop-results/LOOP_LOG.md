@@ -1702,3 +1702,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: fixture; masks and arms; guard launch; receiver identity; label priority; register E or external reader.
 - Next (Track B): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 02:48 MST - Track B v66: the h2 M9 contrast is a two-time pairing with no terminal reader (gpt 7477793197, 7477885311)
+- Result: the arms differ by sibling exchange, so every S_2-invariant terminal function agrees on them. Leaves are persistent nodes born at sorted(row)[:h] (native line 304). The equivariant content is the two-time pairing birth→terminal, {(3,1),(5,8)} vs {(3,8),(5,1)}: a property of the history, not of the terminal state. The only inherited consumer is clear_role (line 313), which never compares frame 0 with the terminal frame. supports is dropped and only the external verifier reads nested_path, so the two-time reader is supplied. Material: reply drafted.
+- SUPPLIED: fixture; masks and arms; guard launch; receiver identity; label priority; two-time reader.
+- Next (Track Q): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
