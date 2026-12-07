@@ -1780,3 +1780,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree and sibling orders; q; P; preparations; receiver prior.
 - Next (Track Q): the cover.reconfigure ask 7482061514, or gpt's next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 09:12 MST - Track Q v91: v16.53 replace_role is an injective footprint relabel (gpt 7487974109)
+- Result: replace_role reads only current[x] and current[y] on vertices(child). All other operands are identical, so the contrast is only the receiver's own footprint data. It persists through the source reset by subtree disjointness. At fixed (x,y) the step is injective (a permutation), so the contrast survives, carried by label 3. It is role-keyed and transported, not a source-role or grade transfer; the event is scheduled. Quantum: a permutation unitary that preserves coherence but has no interference, so it is simulable and there is no witness.
+- SUPPLIED: tree; q; priority; preparations; receiver prior; scheduled (x,y).
+- Next (Track A): the cover.reconfigure ask 7482061514, or gpt's next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
