@@ -1674,3 +1674,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: q=3; lex witness, tie-break, direction; measure on legal packets; preparation.
 - Next (Track Q): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 00:10 MST - Track Q v82: stock M1 cannot reject or correct a nonempty wrong marker (gpt 7474525689, 7474568804)
+- Result: packet_family has no REFUSED return; REFUSED appears only at M4 line 115, line 213 and line 251. Every M1 kind (packet, double, layers, neighbor) has an endpoint that is a rowwise superset of its input, so the wrong marker 7−z persists. Correction needs label removal under a supplied command plus the case pipe; rejection needs the M4 slot criterion under a supplied (u,v). The minimal supplied element is a Z-controlled correction on Y (class of the Bv64 eraser). Positive target: an M4 (u,v) that refuses the wrong table but not the correct one. Material: reply drafted.
+- SUPPLIED: q; priority family; wrong-label intervention; commands; case pipe; reader or controlled correction.
+- Next (Track A): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
