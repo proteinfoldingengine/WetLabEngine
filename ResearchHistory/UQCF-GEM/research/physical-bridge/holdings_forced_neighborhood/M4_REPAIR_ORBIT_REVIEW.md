@@ -1,0 +1,7 @@
+# Independent review: live repair symmetry and the two-record closure
+Gemini 3.1 Pro **ACCEPTED** the exact automorphism, deterministic equivariance obstruction with trusted Z, complete unordered quiet relation and both realized orderings of the donor-preserving closure. The symmetric remedy also changes I and hence does not identify or recover a history-bound receiver alone. Both terminal arms remain geometric null. This is relative to the specified live table, not physical time or phase.
+
+[Frozen proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/3c6f7d37cb93c7bac5b5062e00c0a6249b0b949f/ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_forced_neighborhood/M4_REPAIR_ORBIT.md) • [Review and audit](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47776855464). Science `3c6f7d37cb93c7bac5b5062e00c0a6249b0b949f`, workflow `74e6e82eb3433a6845b1fbfbb1eee5db5b119e75`, attempt 1.
+- m4-repair-orbit-review ZIP 16040821904: `sha256:de7082848abec3d30810aad1d0ed35bd6c9fd5db83ce7380ce798ec2e49a617f`.
+- m4-repair-orbit-publication ZIP 16040203563: `sha256:008e6abfcdf9554197711c8ffcccca22e4ff6be1887404451859d1846f0f34f3`.
+- Prompt `a8f5de1ec86597689ae91f2fc4187d568f0448ef57686f99fc2c01d79d31469e`; raw response `b104c12fb48309d59bc8ec30e9bad2c7c23cae3a6ceab64034efb7859fa29baf`. Downloaded ZIPs, every member, frozen source and replay bytes, reconstructed prompt and raw request matched the separate audit manifest.
