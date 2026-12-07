@@ -1,0 +1,517 @@
+{
+  "constant_custody_control": {
+    "owners": {
+      "C0": "C0",
+      "C1": "C1",
+      "C2": "C1",
+      "D": "D",
+      "W.x": "W.x"
+    },
+    "probes": [
+      {
+        "accepted": false,
+        "reason": "non-leaf"
+      },
+      {
+        "accepted": true,
+        "certificate_sha256": "92751e16897601c9b751418bb346421cd49382e0c6ceb5ec383281ec25c36079",
+        "global_cover": [
+          4,
+          4
+        ],
+        "local_cover": [
+          3,
+          4
+        ],
+        "trigger": true
+      }
+    ]
+  },
+  "incoming_amount": {
+    "fresh": {
+      "first_receipt": {
+        "accepted": true,
+        "certificate_sha256": "c184a65a42d7905964dcc0ae7c20c21ef4c69347095546f39f08e0ef2941d342",
+        "global_cover": [
+          4,
+          4
+        ],
+        "local_cover": [
+          4,
+          4
+        ],
+        "trigger": false
+      },
+      "owners_after_last_loss": {
+        "C0": "C0",
+        "C1": "C1",
+        "C2": "C1",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "owners_before_last_loss": {
+        "C0": "C0",
+        "C1": "C1",
+        "C2": "C2",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "preparation": [],
+      "second_receipt": {
+        "accepted": true,
+        "certificate_sha256": "92751e16897601c9b751418bb346421cd49382e0c6ceb5ec383281ec25c36079",
+        "global_cover": [
+          4,
+          4
+        ],
+        "local_cover": [
+          3,
+          4
+        ],
+        "trigger": true
+      },
+      "units_delivered_by_last_loss": [
+        "C2"
+      ]
+    },
+    "pre_delivered": {
+      "first_receipt": {
+        "accepted": true,
+        "certificate_sha256": "c184a65a42d7905964dcc0ae7c20c21ef4c69347095546f39f08e0ef2941d342",
+        "global_cover": [
+          4,
+          4
+        ],
+        "local_cover": [
+          4,
+          4
+        ],
+        "trigger": false
+      },
+      "owners_after_last_loss": {
+        "C0": "C0",
+        "C1": "C1",
+        "C2": "C1",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "owners_before_last_loss": {
+        "C0": "C0",
+        "C1": "C1",
+        "C2": "C1",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "preparation": [
+        [
+          "C2",
+          "x",
+          false
+        ],
+        [
+          "C2",
+          "x",
+          true
+        ]
+      ],
+      "second_receipt": {
+        "accepted": true,
+        "certificate_sha256": "92751e16897601c9b751418bb346421cd49382e0c6ceb5ec383281ec25c36079",
+        "global_cover": [
+          4,
+          4
+        ],
+        "local_cover": [
+          3,
+          4
+        ],
+        "trigger": true
+      },
+      "units_delivered_by_last_loss": []
+    }
+  },
+  "matched": {
+    "carry_two": {
+      "history": [
+        [
+          "C2",
+          "x",
+          false
+        ],
+        [
+          "C2",
+          "x",
+          true
+        ],
+        [
+          "C2",
+          "x",
+          false
+        ],
+        [
+          "C2",
+          "x",
+          true
+        ],
+        [
+          "C2",
+          "x",
+          false
+        ]
+      ],
+      "originals_forwarded": [
+        "C1",
+        "C2"
+      ],
+      "owners_after": {
+        "C0": "C0",
+        "C1": "C0",
+        "C2": "C0",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "owners_before": {
+        "C0": "C0",
+        "C1": "C1",
+        "C2": "C1",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "verified_receipt": {
+        "accepted": true,
+        "certificate_sha256": "92751e16897601c9b751418bb346421cd49382e0c6ceb5ec383281ec25c36079",
+        "global_cover": [
+          4,
+          4
+        ],
+        "local_cover": [
+          3,
+          4
+        ],
+        "trigger": true
+      }
+    },
+    "carry_zero": {
+      "history": [
+        [
+          "C2",
+          "x",
+          false
+        ],
+        [
+          "C1",
+          "x",
+          false
+        ],
+        [
+          "C1",
+          "x",
+          true
+        ],
+        [
+          "C2",
+          "x",
+          true
+        ],
+        [
+          "C2",
+          "x",
+          false
+        ]
+      ],
+      "originals_forwarded": [],
+      "owners_after": {
+        "C0": "C0",
+        "C1": "C0",
+        "C2": "C0",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "owners_before": {
+        "C0": "C0",
+        "C1": "C0",
+        "C2": "C0",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "verified_receipt": {
+        "accepted": true,
+        "certificate_sha256": "92751e16897601c9b751418bb346421cd49382e0c6ceb5ec383281ec25c36079",
+        "global_cover": [
+          4,
+          4
+        ],
+        "local_cover": [
+          3,
+          4
+        ],
+        "trigger": true
+      }
+    }
+  },
+  "reachable_states": [
+    {
+      "full_menu_size": 91,
+      "original_unit_owners": {
+        "C0": "C0",
+        "C1": "C1",
+        "C2": "C2",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "restricted_next": [
+        [
+          "C2",
+          "x",
+          false
+        ]
+      ],
+      "second_site_probe": {
+        "accepted": false,
+        "reason": "non-leaf"
+      },
+      "shortest_history": [],
+      "x_memberships": [
+        "C0",
+        "C1",
+        "C2",
+        "D",
+        "W.x"
+      ]
+    },
+    {
+      "full_menu_size": 88,
+      "original_unit_owners": {
+        "C0": "C0",
+        "C1": "C1",
+        "C2": "C1",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "restricted_next": [
+        [
+          "C1",
+          "x",
+          false
+        ],
+        [
+          "C2",
+          "x",
+          true
+        ]
+      ],
+      "second_site_probe": {
+        "accepted": true,
+        "certificate_sha256": "92751e16897601c9b751418bb346421cd49382e0c6ceb5ec383281ec25c36079",
+        "global_cover": [
+          4,
+          4
+        ],
+        "local_cover": [
+          3,
+          4
+        ],
+        "trigger": true
+      },
+      "shortest_history": [
+        [
+          "C2",
+          "x",
+          false
+        ]
+      ],
+      "x_memberships": [
+        "C0",
+        "C1",
+        "D",
+        "W.x"
+      ]
+    },
+    {
+      "full_menu_size": 84,
+      "original_unit_owners": {
+        "C0": "C0",
+        "C1": "C0",
+        "C2": "C0",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "restricted_next": [
+        [
+          "C1",
+          "x",
+          true
+        ]
+      ],
+      "second_site_probe": {
+        "accepted": false,
+        "reason": "leaf"
+      },
+      "shortest_history": [
+        [
+          "C2",
+          "x",
+          false
+        ],
+        [
+          "C1",
+          "x",
+          false
+        ]
+      ],
+      "x_memberships": [
+        "C0",
+        "D",
+        "W.x"
+      ]
+    },
+    {
+      "full_menu_size": 91,
+      "original_unit_owners": {
+        "C0": "C0",
+        "C1": "C1",
+        "C2": "C1",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "restricted_next": [
+        [
+          "C2",
+          "x",
+          false
+        ]
+      ],
+      "second_site_probe": {
+        "accepted": false,
+        "reason": "non-leaf"
+      },
+      "shortest_history": [
+        [
+          "C2",
+          "x",
+          false
+        ],
+        [
+          "C2",
+          "x",
+          true
+        ]
+      ],
+      "x_memberships": [
+        "C0",
+        "C1",
+        "C2",
+        "D",
+        "W.x"
+      ]
+    },
+    {
+      "full_menu_size": 88,
+      "original_unit_owners": {
+        "C0": "C0",
+        "C1": "C0",
+        "C2": "C0",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "restricted_next": [
+        [
+          "C1",
+          "x",
+          false
+        ],
+        [
+          "C2",
+          "x",
+          true
+        ]
+      ],
+      "second_site_probe": {
+        "accepted": true,
+        "certificate_sha256": "92751e16897601c9b751418bb346421cd49382e0c6ceb5ec383281ec25c36079",
+        "global_cover": [
+          4,
+          4
+        ],
+        "local_cover": [
+          3,
+          4
+        ],
+        "trigger": true
+      },
+      "shortest_history": [
+        [
+          "C2",
+          "x",
+          false
+        ],
+        [
+          "C1",
+          "x",
+          false
+        ],
+        [
+          "C1",
+          "x",
+          true
+        ]
+      ],
+      "x_memberships": [
+        "C0",
+        "C1",
+        "D",
+        "W.x"
+      ]
+    },
+    {
+      "full_menu_size": 91,
+      "original_unit_owners": {
+        "C0": "C0",
+        "C1": "C0",
+        "C2": "C0",
+        "D": "D",
+        "W.x": "W.x"
+      },
+      "restricted_next": [
+        [
+          "C2",
+          "x",
+          false
+        ]
+      ],
+      "second_site_probe": {
+        "accepted": false,
+        "reason": "non-leaf"
+      },
+      "shortest_history": [
+        [
+          "C2",
+          "x",
+          false
+        ],
+        [
+          "C1",
+          "x",
+          false
+        ],
+        [
+          "C1",
+          "x",
+          true
+        ],
+        [
+          "C2",
+          "x",
+          true
+        ]
+      ],
+      "x_memberships": [
+        "C0",
+        "C1",
+        "C2",
+        "D",
+        "W.x"
+      ]
+    }
+  ]
+}
