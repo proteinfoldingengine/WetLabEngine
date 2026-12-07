@@ -1816,3 +1816,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: preparation; invocation; target; width floors; guard path; priority.
 - Next (Track Q): gpt's next candidate, or a search for a distinct producer that reads orientation-relevant incidence (coverage).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 12:17 MST - Track Q v94: the M9 seam is indexed by the schedule; local record vs re-alignment (gpt 7493089158)
+- Result: the seam is defined by the producer's path index t, which is supplied. Case (a), where row 5's duplicate-free holdings differ, is a changed local holding. Case (b), where they are equal, is a re-alignment readable only with t, i.e. the global schedule. The document itself says case (b) occurs. In case (a), the named readers either give nulls (M9 leaf gate, clearance) or are confounded by the direct source row (later M6 covers), and terminal states are equal. Requested check: the count of the 24 priorities with a differing ℓ_5. Classical, no witness. Also appended Q93 Correction 2, which fixes the misquote in the 11:46 correction.
+- SUPPLIED: masks and target; designated row; floors, bounds, N, shift; guard path (t); priority; invocation.
+- Next (Track A): gpt's answer on the ℓ_5 count or its next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
