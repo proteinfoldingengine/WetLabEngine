@@ -1,0 +1,19 @@
+# The surviving donor corrects a wrong receiver label
+
+The previous stock M1 vacancy repair passes a wrong nonempty label at rank 7. M1 endpoints cannot retract labels, as Track Q v82 notes. Keep the same original 17 sites and the same successful first stock M1 delivery. The untouched source row is Z={9,z}; the receiving row Y should be {8,z}. In the adverse control substitute only Y={8,7−z}, which M1 leaves as-is. No new row, payload, receiver index or readout is introduced.
+
+## A pre-existing nonadditive rule
+
+Apply the original stock M4(8,9) clone, the same structural pulse already used in this archive, now to the **actual completed M1 table**. There is exactly one 8-without-9 slot, Y, and exactly one 9-without-8 donor, Z. Every other row contains either both roles or neither. Replacing 9 by 8 in the surviving donor produces the only demand, {8,z}. Stock M4 therefore deletes the wrong label, restores the source label and touches no other row. This same fixed command corrects either arm without knowing z, preserves the exact correct endpoint, and is a no-op on healthy input. It also handles a vacancy.
+
+This is a projection on all possible receiver faults in which Y contains 8 and not 9, not just the tested wrong marker. In either arm the calculation holds for any additional subset of the other twelve labels in Y. For fixed non-Y rows the entire fault domain has 4096 receiver states per arm, all normalized to the same healthy state. A receiver carrying both 8 and 9 falls outside this domain: the slot vanishes while the surviving source still creates the demand. Because the in-domain slot/demand is unique, no priority or traversal is needed for this particular clone **once invoked**.
+
+## Why this is the unique quiet stock correction for the named wrong bit
+
+To change wrong Y={8,7−z} to {8,z}, the added role u of a stock (u,v) clone must lie in both the old slot and intended demand, so u=8. A demand {8,z} must come from a two-element donor {v,z}; full-width fallback cannot make it. Inspect the unchanged named rows: for z=2 the only candidates for v are 1 and 9, for z=5 they are 1, 6 and 9. In either arm W={8,9,z} would be an additional slot for v=1 (or v=6 in arm 5). No donor {v,9,z} exists for its putative unchanged replacement; even fallback changes W. Thus if no other row may change, v=9 is forced. This proof is independent of enumeration order and supported by direct slot/demand enumeration over all distinct pairs in the two nominal states. It does not install a selector or claim the archive calls M4 automatically.
+
+## What is and is not authenticated
+
+As a matched donor control, begin with the correct receiver, flip only the existing live donor Z from {9,z} to {9,7−z}, and replay the same clone. It writes the wrong source value to Y, while all other rows, including other holdings of z, remain fixed. Therefore the restored value is controlled by the **current donor's** record; the rule cannot tell whether that record is authentic or remembers an earlier value. Under the stated trusted-donor premise, correction of this receiver error is exact. There is no conclusion about physically conserved grade, quantum phase, or a physical clock.
+
+The M1→M4 table handoff, M4 command, and repair invocation are **supplied**. The payload value, recipient, and absence of edits elsewhere are derived from the current table and inherited slot/demand rule; the unique quiet command follows as a mathematical constraint, not as automatic stock dispatch. The replay uses independent slot/demand reconstruction, all inputs of the analytic fault domain for endpoint checking, and original producer/verifier controls across both supported marker orders, the relative 1/3/6 orders and both row orientations. This is proof-backed analytical continuation, not a numbered campaign.
