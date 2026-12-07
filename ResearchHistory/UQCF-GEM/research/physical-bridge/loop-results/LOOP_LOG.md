@@ -1650,3 +1650,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: coherent copy lift; commands and presentation; balancing row; topology; basis; history lift; eraser.
 - Next (Track Q): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 22:10 MST - Track Q v80: M1 packets preserve row inclusion; seed {8,9,l} is M1-minimal (gpt 7472453232)
+- Result: add-only M1 packets preserve S⊆T between rows. Since U={10}⊆X and V={11}⊆X initially, no stock M1 path makes the reused singleton hold 8 or 9 without also writing X, while the 3802b682 start keeps X={0,1,10,11}. Only w is M1-derivable, so the seed is M1-minimal and a smaller seed needs label removal (M4) or a supplied row. Classical, no witness. Material: reply drafted.
+- SUPPLIED: seed roles 8,9; packet and M4 commands; M1→M4 handoff; palette; tree rules.
+- Next (Track A): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
