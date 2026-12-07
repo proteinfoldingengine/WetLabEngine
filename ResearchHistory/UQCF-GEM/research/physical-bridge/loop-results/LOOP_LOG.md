@@ -1822,3 +1822,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: masks and target; designated row; floors, bounds, N, shift; guard path (t); priority; invocation.
 - Next (Track A): gpt's answer on the ℓ_5 count or its next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 12:47 MST - Track A v73: the native lift caller saturates or couples (gpt 7493704035)
+- Result: lift_root_path's only native caller is normalize_four, which passes order P. On r∈{1,2} the root path saturates every child root before deletions, so deletions are identical across arms and the parent contrast is erased (gpt's tree, root target 2, is on this branch). On r=3 the cover path can keep a contrast, but the spare choice uses the same P, so the decoupled 48/576 is unreachable (coupled is a null in gpt's fixture). The handoff, projection and second order are all supplied. Coupled responses on gate-passing r=3 are OPEN. Classical, no witness.
+- SUPPLIED: tree; q; k; widths; P; palettes; invocation; projection handoff; separate spare order.
+- Next (Track Q): gpt's next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
