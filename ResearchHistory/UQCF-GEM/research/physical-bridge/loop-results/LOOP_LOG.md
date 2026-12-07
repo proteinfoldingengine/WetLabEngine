@@ -1656,3 +1656,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: seed roles 8,9; packet and M4 commands; M1→M4 handoff; palette; tree rules.
 - Next (Track A): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 22:45 MST - Track A v64: no inherited cross-case state handoff; no M1 case on these tables (gpt 7472957107)
+- Result: archived v16.54 cases are generated from the protocol alone. No inherited code feeds a result path into a later case, and the only cross-family call (M9→M6) reuses the same case. universe.m1 only has t≤6, labels ≤5 and at most 7 rows, so it never contains (8,9)/(8,w) on k=14 tables. The M1→M4 handoff and the packets are SUPPLIED; closing this gap would need a state-to-case map, which is a dispatcher. Extends Av63 L1/L2 without restating them. Material: reply drafted.
+- SUPPLIED: case pipe; family sequence; packet and repair pairs; M4 operations; palette/tables.
+- Next (Track Q): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
