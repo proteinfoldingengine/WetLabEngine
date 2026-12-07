@@ -1,5 +1,5 @@
 """Trace original v16.53 cover transfers and verify copy-before-loss independently."""
-from itertools import permutations
+from itertools import combinations, permutations, product
 import hashlib,importlib.util,json,sys
 from pathlib import Path
 ROOT=next(p for p in Path(__file__).resolve().parents if (p/"ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary").is_dir())
@@ -51,6 +51,24 @@ def pair(local,y,sites):
         for name in ("before","after"):a[name]=[a[name][sites.index(i)] for i in range(4)]
     return actions
 
+def rank_and_incidence(roots,k):
+    P=set(range(k))
+    rank=next(s for s in range(1,k+1) if any(all(set(H)&root for root in roots) for H in combinations(P,s)))
+    return rank,sum(k-len(root) for root in roots)
+
+def small_rank_check():
+    domain=[set(s) for n in range(1,4) for s in combinations(range(3),n)]
+    count=0;valid=[]
+    for roots in product(domain,repeat=4):
+        rank,inc=rank_and_incidence(roots,3)
+        if rank>=3:
+            assert inc>=5
+            valid.append(inc)
+        count+=1
+    proposed=rank_and_incidence([{0,1},{0,2},{1,2},{0,1}],3)
+    assert proposed==(2,4) and min(valid)==5 and count==2401
+    return dict(tables=count,high_rank=len(valid),tight_min_complement_incidence=min(valid),proposed_rank=2)
+
 def run():
     nominal={};count=0
     for sites in permutations(range(4)):
@@ -71,5 +89,5 @@ def run():
             assert arm0[-1]["after"]==arm1[-1]["after"]
             count+=2
             if sites==(0,1,2,3):nominal["local" if local else "selected"]=[arm0,arm1]
-    return dict(nominal=nominal,arm_replays=count,all_bin_orders=True,labels_fixed=True)
+    return dict(nominal=nominal,arm_replays=count,all_bin_orders=True,labels_fixed=True,small_rank_check=small_rank_check())
 if __name__=="__main__":print(json.dumps(run(),sort_keys=True))
