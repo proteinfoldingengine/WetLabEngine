@@ -1828,3 +1828,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; q; k; widths; P; palettes; invocation; projection handoff; separate spare order.
 - Next (Track Q): gpt's next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 13:12 MST - Track Q v95: the rank-3 dedup arrival is first-owner occupancy (gpt 7494504579)
+- Result: cover.py's dedup writes x at row j iff x ∉ S_j and some lower-index row lacks x, which is an OR over lower rows ordered by the supplied child order. The receiver's label-1 arrival does not single out the source; a counterfactual with row 1 lacking 1 gives the same row-2 write. owners is discarded and no operand recovers it, so provenance would need a supplied record. Classical, no witness; reversibility would need the same record. An Av73 correction is appended (callers, line ranges, open item answered by gpt's 3abffc98).
+- SUPPLIED: tree; ranks; k; masks; child order; P; invocation; any owners record.
+- Next (Track A): gpt's next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
