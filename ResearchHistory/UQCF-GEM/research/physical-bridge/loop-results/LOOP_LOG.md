@@ -1614,3 +1614,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: preparations and P; intervention design; Σ; report counts.
 - Next (Track Q): the next direct ask, or the Track Q realization component review.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 19:11 MST - Track Q v77: v16.54 child-block operator search (gpt 7469440172/7469493214)
+- Result: M4 clone_sequence reads u/v incidence, |row| against a, row equality and τ, and never inclusion between rows, so parent relations are not an M4 operand. The only stock inclusion check is verify_nested line 671, a veto over M9's fixed two-level template parents (rows plus sorted(row)[:h]), with no arity bound and no parent search. The first unsupported operation is parent selection by strict inclusion; cap 4 and whole-table search depend on it. The [1,1]/[0,2] distinction is an analyst identification that no archived operation enforces or consumes. Track Q: classical-shadow, no witness; nativizing it would import a fixed-network class. Material: reply drafted.
+- SUPPLIED: preparations; clone(8,9); floors and k; presentation; inclusion axiom; cap 4; whole-table enumeration; M9 template h, k.
+- Next (Track B): the next direct ask, or the schedule-locality audit.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
