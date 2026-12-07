@@ -1,6 +1,6 @@
 # One archived membership write distinguishes two unlabeled rooted shapes
 
-[PR #186](RESULT.md) recovered a different **named** parent for site X after one M4 write. Its two final 13-site trees are isomorphic as bare rooted trees. This extension asks whether a corresponding difference survives removal of **every** site and role name. It does, in one finite prepared example under the inherited topology class. The write is from the original [v16.54 M4](../../../demos/v16.54-parent-support-connectivity/mechanisms.py); the tree is inferred after the write, not passed to that operation.
+[PR #186](https://github.com/proteinfoldingengine/WetLabEngine/blob/f0ed374287abb3bc34b173ec108a37dd5862eab4/ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_forced_neighborhood/RESULT.md) recovered a different **named** parent for site X after one M4 write. Its two final 13-site trees are isomorphic as bare rooted trees. This extension asks whether a corresponding difference survives removal of **every** site and role name. It does, in one finite prepared example under the inherited topology class. The write is from the original [v16.54 M4](../../../demos/v16.54-parent-support-connectivity/mechanisms.py); the tree is inferred after the write, not passed to that operation.
 
 ## Construction
 
@@ -8,7 +8,7 @@ Start with the 13-site cover-preserving rows of PR #186. Add four sites with sin
 
 Run the same supplied `clone(8,9)` command in each arm, with floors one and the initial measured cover number as in PR #186. This operation takes the holdings, not a tree, parent array, or externally chosen target site. The unique slot is Y, the unique demand is from Z, and the original M4 record is checked by the original independent verifier. The active arms each perform exactly one primitive addition at Y (2 or 5); the neutral arm does nothing. Both active covers remain 8; neutral remains 9. The 56 presentations per arm combine all cyclic and reflected presentations of the fourteen roles with original and reversed row orders; the supplied command is relabeled along with those roles.
 
-## Undirected names discarded, root retained
+## Shape without site or role names
 
 For each table, infer the exhaustive compatible rooted trees using strict support inclusion along child-to-parent edges, distinct supports, and allowed outdegrees {0,2,3,4}. All trees with these properties are enumerated, not just selected examples. A rooted canonical encoding recursively sorts the children's encodings before enclosing them in parentheses. It contains no site or role names or child ordering.
 
