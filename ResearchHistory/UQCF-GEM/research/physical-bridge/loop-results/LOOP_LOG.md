@@ -1774,3 +1774,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; q; order; preparations; cover root path.
 - Next (Track B): the middle-branch overlap reader lead, or the cover.reconfigure ask 7482061514.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 08:53 MST - Track B v69: v16.53 ternary anchor is an inner-priority permutation (gpt 7487013312, 7487066783, 7487330189)
+- Result: the anchor is used only at line 155, which puts it first in the receiver's label list. The inner normalize runs without an order argument, so the source enters only as a row permutation π. The anchor relation (shallow vs deep holder) is invariant. The rank-dip polarity is a function of π and the supplied deep sibling order, so it is ordering-imposed. The retained shallow singleton is a function of π and the shallow prior. The branch is source-selected by the parent, the receiver does not initiate anything, and no provenance is retained (back-map, then the canonical end). It agrees with (4), so it is not an N counterexample. Classical, no witness.
+- SUPPLIED: tree and sibling orders; q; P; preparations; receiver prior.
+- Next (Track Q): the cover.reconfigure ask 7482061514, or gpt's next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
