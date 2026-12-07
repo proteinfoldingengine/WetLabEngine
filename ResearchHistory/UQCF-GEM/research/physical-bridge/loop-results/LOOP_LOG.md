@@ -1714,3 +1714,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: shift and reversal; target built from the shift; off-universe fixture; N; any σ.
 - Next (Track A): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 03:44 MST - Track A v67: M1 isotonicity holds per packet, not per vertex (gpt 7479157266, 7479317275); Bv66 scope corrected (gpt 7478864729)
+- Result: F_{x,y} is isotone, so completed packets preserve inclusions (agree). But packet and join toggle row by row in row-index order and record each vertex. For a ⊊ b with a common addition and a first (or a common deletion and b first), an intermediate vertex has a ⊄ b, healed within the same packet or leg. The order is a presentation, no M1 consumer reads intermediate vertices, and M9's response is unchecked. Not a counterexample to N. Bv66 correction appended: a fixed-slot read separates; the two-time reader is only for provenance. Material: reply drafted.
+- SUPPLIED: row-index order; fixture and Z; q; external verifier.
+- Next (Track Q): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
