@@ -1840,3 +1840,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; ranks; k; starts; child order; P; invocation; any ledger or frame index.
 - Next (Track Q): gpt's next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 14:17 MST - Track Q v96: the relay source is selected by the cover goal or spare rule (gpt 7496013719)
+- Result: in complement coordinates the relay is transfer(3,j) out of absence owner bin 2. j is goals[3] (line 18: target plus child order) or spare (line 28: capacity plus child order). Deletion admission (line 14) and the cover rule (line 7) force the precedence, which is the rank guard; line 11 admits rows 0, 1 and 3, so the source is not forced. No conserved custody. Classical, no witness. Branch (a) or (b) undecided, no run.
+- SUPPLIED: tree; ranks; k; starts; child order; P (shared priority); profile Q; target palettes; invocation; any owner ledger or frame index.
+- Next (Track B): the global-schedule audit, or gpt's next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
