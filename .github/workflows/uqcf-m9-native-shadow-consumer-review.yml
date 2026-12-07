@@ -30,8 +30,17 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
           sparse-checkout: ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary
-      - name: Import the pinned clearance parent for local git-show verification
-        run: git fetch --no-tags --update-shallow --depth=1 "$GITHUB_WORKSPACE/.uqcf-clearance-history" f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8
+      - name: Verify pinned clearance blobs from the historical sparse Git checkout
+        run: |
+          set -euo pipefail
+          alternates="$(git rev-parse --git-path objects/info/alternates)"
+          mkdir -p "$(dirname "$alternates")"
+          test -d "$GITHUB_WORKSPACE/.uqcf-clearance-history/.git/objects"
+          printf '%s\n' "$GITHUB_WORKSPACE/.uqcf-clearance-history/.git/objects" >> "$alternates"
+          for name in producer.py feasibility.py; do
+            path="ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/$name"
+            git show "f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8:$path" | cmp - "$path"
+          done
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: "3.11"
@@ -65,8 +74,17 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
           sparse-checkout: ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary
-      - name: Import the pinned clearance parent for local git-show verification
-        run: git fetch --no-tags --update-shallow --depth=1 "$GITHUB_WORKSPACE/.uqcf-clearance-history" f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8
+      - name: Verify pinned clearance blobs from the historical sparse Git checkout
+        run: |
+          set -euo pipefail
+          alternates="$(git rev-parse --git-path objects/info/alternates)"
+          mkdir -p "$(dirname "$alternates")"
+          test -d "$GITHUB_WORKSPACE/.uqcf-clearance-history/.git/objects"
+          printf '%s\n' "$GITHUB_WORKSPACE/.uqcf-clearance-history/.git/objects" >> "$alternates"
+          for name in producer.py feasibility.py; do
+            path="ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/$name"
+            git show "f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8:$path" | cmp - "$path"
+          done
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: "3.11"
