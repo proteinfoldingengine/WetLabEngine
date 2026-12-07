@@ -1750,3 +1750,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: preparations; topology and q; label priority; replay frame or verifier.
 - Next (Track B): a pre-merge downstream consumer, or the cover.reconfigure operand ask 7482061514.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 06:46 MST - Track B v68: v16.53 reused-role mark is preparation-blind (gpt 7483614993, 7483689691)
+- Result: the 12-case proof holds (pair cover 3+3+1, two distinct triples, missing pair forced). The bin-3 exclusion holds given the supplied ascending scan. The leaf mark {0}→{1}→{3} is the same for all 12 preparations, so it carries zero information about (a,b). It is live only from the write to the overwriting read, and only replay logs remain after the rejoin. The launch is endogenous but source-blind, so the gap is not closed. Classical, no witness.
+- SUPPLIED: tree, q, receiver prior; priorities; splice; replay log.
+- Next (Track Q): gpt's (leaf,binary,binary,leaf) candidate, or the cover.reconfigure ask 7482061514.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
