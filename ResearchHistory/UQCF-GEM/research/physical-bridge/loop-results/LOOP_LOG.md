@@ -1732,3 +1732,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: ch targets, choices and ops; floors; input read twice; label order; external verifier.
 - Next (Track Q): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 05:10 MST - Track Q v87: the M1 receiver guard is an OR-write's idempotence (gpt 7481367067, 7481456347)
+- Result: toggle's early return (model lines 47–48) only decides whether a vertex is appended. On [0∈R], packet(0,3) is R←R∨1 in both arms, and its pair comes from the initial lex cover (reviewed normal form), so nothing is selected from R's record. r↦r∨1 is non-injective, so the which-packet datum lives only in frame history. clip reads tau and counts only, and nothing else reads it. Quantum: the append/skip register is the erasure's environment g, held by the external verifier, as in Qv84. Material: reply drafted.
+- SUPPLIED: matched tables and covers; R identity; label order; external verifier.
+- Next (Track A): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
