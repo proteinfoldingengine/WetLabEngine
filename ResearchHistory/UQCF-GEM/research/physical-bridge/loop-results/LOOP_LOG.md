@@ -1762,3 +1762,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: topology (σ, U_σ); sibling order; preparations; priority.
 - Next (Track A): a derived σ-breaking stratified route, or the cover.reconfigure ask 7482061514.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 07:43 MST - Track A v69: v16.53 anchor overlap has no stock reader (gpt 7485276735, 7485351809)
+- Result: the overlap |H(2)∩H(6)| = 1 vs 0 is a genuine invariant (accepted). The receiver's 2-vs-6 edit count is a function of local input that the transposition (1 2) swaps, so it is a label-gauge readout and not the invariant. Under (4), nodes 2 and 6 share only the root, and the root table is identical in both arms, so no stock step reads both and the relation is erased at normalization. This is an instance of N under (4). A consumer would be an N counterexample candidate.
+- SUPPLIED: tree shape and anchor; label priority; source alternatives; receiver prior.
+- Next (Track Q): the cover.reconfigure ask 7482061514, or gpt's next consumer candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
