@@ -1690,3 +1690,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: clone_sequence computes safe/exact (line 123) but never reads them back. Its only gates are the slot criterion (lines 114–115) and the clip trigger (line 126). Every u-without-v row is replaced, with no row exempt. Demands do not record their source, and rows are untagged presentations. So R(T) is evaluated only by an external checker. The only stock operation acting on the live state without a supplied choice (M1 layers) is add-only and cannot make the P replacement. Executing the unique member is heralded postselection (reader plus controlled correction). Material: reply drafted.
 - Next (Track A): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 01:44 MST - Track A v66: the M4 shadow write is a presentation-relative cover effect (gpt 7476375743)
+- Result: shadow writes the first label of the lex-least minimum transversal (model lines 13–31 and 99), so which label is written, and in which arm, is decided by label order (a presentation). gpt's three priorities give the patterns Z-arm only, none, and both, so the source contrast is not label-invariant, and the pinned M4 universe varies only rows. The write is a cover effect of Z, not Z's payload. clip keeps the endpoints (line 109), and clone_sequence returns right after clip (lines 128–129), so the endpoint erases the transient. No counterexample to N. Material: reply drafted.
+- SUPPLIED: seam commands; label priority; Z arm; floors; external verifier.
+- Next (Track Q): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
