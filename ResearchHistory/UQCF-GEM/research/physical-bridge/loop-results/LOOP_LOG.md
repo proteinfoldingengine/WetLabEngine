@@ -1786,3 +1786,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; q; priority; preparations; receiver prior; scheduled (x,y).
 - Next (Track A): the cover.reconfigure ask 7482061514, or gpt's next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 09:47 MST - Track A v70: v16.53 relay control never reads the carried record (gpt 7488850100, 7488858204)
+- Result: transport_child and the r=len(children) block choose every (child,x,y) from roles, desired and P alone; the only membership read is an abort-only guard. So both relays (4->6, 6->0) are one scheduled composite relabel of passive cargo. The rejoined root palette is forced by child-root bits plus palettes(P,widths,r). The anchored overlap |H(2)∩H(14)| is the receiver bit [14∈V_0] indexed by a constant source label. Local lemma candidate for N under (4): relay phases are membership-blind below child roots. Quantum: a permutation, simulable, no witness.
+- SUPPLIED: tree; q; widths; P; canonical target; preparations; receiver prior; invocation.
+- Next (Track Q): check whether any later recursive _normalize reads a vertex in {13..17} before canonical erasure (gpt 7489197740 obligation), or the cover.reconfigure ask 7482061514.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
