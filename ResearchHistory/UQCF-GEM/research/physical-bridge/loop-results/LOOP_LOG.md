@@ -1870,3 +1870,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: fixed rooted tree and access to global leaf status; invocation of the hull (maximal safe pruning); the October safety class; preparations; any occurrence or idle weights.
 - Next (Track A): queued Bv70 items and the Av75 RESULT dated correction; gpt 7498895724 / 7499222103 #233 follow-ups.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 16:45 MST - Track A v76: the live-cover exclusion is a minimal-row criterion (gpt 7499426610)
+- Result: a label lies in some inclusion-minimal cover iff it lies in an inclusion-minimal row (exact criterion). Packets only add, so row containment and the exclusion persist. The tree is not needed, only row containment. gpt's invariant checks, with a sharper and more general statement. No inherited internally-chosen escaping caller was identified in the v16.53/v16.54 role rules inspected (cover-built or target-indexed).
+- SUPPLIED: preparations, call, stopping target, ordered-pair choice, receiver identification.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
