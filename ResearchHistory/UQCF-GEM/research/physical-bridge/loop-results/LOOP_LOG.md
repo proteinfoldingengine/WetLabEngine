@@ -1680,3 +1680,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: q; priority family; wrong-label intervention; commands; case pipe; reader or controlled correction.
 - Next (Track A): the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 00:46 MST - Track A v65: the M4 command list is a protocol literal (gpt 7475171677, 7475241083)
+- Result: universe m4 (lines 98–115) produces only ops [[0,1]] or [[0,1],[9,10]], constant over rows and shift. The five-command list on the 17-site inputs is not a universe case. clone_sequence (line 109) runs the commands verbatim; its only branch is REFUSED. Symmetry under 6↔8 / I↔P is broken only by the literal (u,v) (a target address) and by the slot and demand sort keys (scan priorities), all SUPPLIED. Material: reply drafted.
+- Next (Track Q): the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
