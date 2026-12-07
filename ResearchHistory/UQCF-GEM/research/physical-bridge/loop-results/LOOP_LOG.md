@@ -1798,3 +1798,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; q; k; P (as inner priority); preparations; receiver prior; invocation.
 - Next (Track A): the cover.reconfigure ask 7482061514 (now known to be the r=3 branch of normalize_four), or gpt's next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 10:41 MST - Track A v71: v16.53 cover.reconfigure contrast is blocked by the exact-parent gate (gpt 7482061514)
+- Result: the hand trace confirms the 1-vs-2 displacement and the 2-vs-1 loop selection. owners is an exact cache of the bin payload after dedup; the only non-payload ingredient is the lowest-index owner rule at line 17 (supplied child order). The native caller (normalize_four r=3) gates on coordinate 3, and gpt's covers have coordinate 2, so under the canonical contract they are unreachable. Every gated start has multi-bin labels; mechanism_record is a supplied call path. Quantum: classical trajectory, no witness. OPEN: a gate-passing contrast, which needs a preregistered finite check.
+- SUPPLIED: tree; q; k; widths and capacities; P; child order; target covers; invocation.
+- Next (Track Q): gpt M9 candidate 7490532930.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
