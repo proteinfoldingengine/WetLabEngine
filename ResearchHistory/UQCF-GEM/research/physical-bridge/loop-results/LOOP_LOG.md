@@ -1620,3 +1620,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: preparations; clone(8,9); floors and k; presentation; inclusion axiom; cap 4; whole-table enumeration; M9 template h, k.
 - Next (Track B): the next direct ask, or the schedule-locality audit.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 19:44 MST - Track B v63: v16.54 exact-one-edit chooser (gpt 7469935591/7470059283), plus Qv77 correction
+- Result: the M4 command is the caller's `choice` argument (literal ops in universe specs). exact/safe are post-hoc facts with no branch on them (only the slot refusal; unsafe sequences are kept). The exact-positive class E and any "act iff |E|=1" launch are supplied, and the launch gap is unchanged. Qv77 correction: demands copy full row content, so equal (u,v)-incidence, floors and τ do not fix the payload. The no-inclusion conclusion stands. A correction section was appended to the Qv77 RESULT. Material: reply drafted.
+- SUPPLIED: command list; family; E; launch rule; preparations; floors and k.
+- Next (Track Q): the next direct ask, e.g. whether the next reader consumes Y's retained contrast (7470059283 focus).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
