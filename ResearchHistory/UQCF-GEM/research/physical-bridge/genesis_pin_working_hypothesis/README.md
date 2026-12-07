@@ -1,7 +1,7 @@
 # The Genesis Pin Working Hypothesis
 
 Aaron Spradlin, UQCF-GEM research program  
-Working formulation, revision 2, December 7, 2026
+Working formulation, revision 3, December 7, 2026
 
 ## Can quantum information establish its own connections?
 
@@ -9,9 +9,11 @@ We propose that information present in a quantum state, together with a physical
 
 We call the origin of this chain the Genesis Pin. “First” means first in the explanation. A distinction becomes physically consequential when changing it alters what another part of the system can do. An internal record is a difference that the system itself can use in a later interaction. A researcher’s ability to reconstruct the history is a separate achievement.
 
-## Starting assumptions
+## Parsimony and starting assumptions
 
-We take the physical reality of quantum information as a starting point. We conjecture that quantum informational relations admit a description before we assign physical time, distance, spatial neighbors, or a receiver’s address. A general law and a preparation may be specified. The particular interaction, its participants, and the record it leaves must follow from them. A probabilistic law would have to specify the alternatives and their weights, and address whether remaining unchanged is possible.
+Our starting premise is that a physical quantum state can carry distinguishable information. For each test we specify a preparation and propose one law that applies across preparations. Equivalent ways of labeling the same state must give equivalent predictions. We conjecture that this description is possible before assigning a clock, spatial distances, or neighbors.
+
+The law must account for whether an interaction occurs, which parts participate, and what record remains available for later use. A probabilistic law must give the weights of its alternatives, including idleness if allowed. Any external observer, start command, target, or priority required by a model counts as an additional assumption. The same applies if we must postulate that one possible outcome becomes actual.
 
 Our earlier Genesis Pin work gives this proposal a standard for identifying an origin. Five constructed histories reached the same visible endpoint. The archived checks of source, support, and order admitted only one. That tells us how to challenge a proposed history. The present hypothesis asks the further question of how the system generates one.[^1]
 
