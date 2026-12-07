@@ -1846,3 +1846,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; ranks; k; starts; child order; P (shared priority); profile Q; target palettes; invocation; any owner ledger or frame index.
 - Next (Track B): the global-schedule audit, or gpt's next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 14:45 MST - Track B v70: the stock phase predicate is goal agreement from the target (gpt 7496804318)
+- Result: the stock later 3-cut at row 1 or 3 is a final-fill edit (line 33). The first predicate the reorders break is j = goals[x] (line 30) under the line 24 gate: goal agreement before final fill. It reads the target, child order and P only; reconfigure gets no descendant data. The lift (the only descendant reader) passes the reorders and would favor them (zero clearance). So the relay order is a supplied global schedule (endogenous-launch gap). Classical, no witness. Qv96 correction appended (branch a).
+- SUPPLIED: tree; ranks; k; starts; child order; P (shared priority); profile Q; target palettes; widths W; invocation; any owner ledger or frame index.
+- Next (Track Q): gpt's next candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
