@@ -1,13 +1,13 @@
-"""Review the clock-count-blind paired receiver control."""
+"""Review the blind topology identification by original M4."""
 import hashlib, json, os, subprocess, sys
 from pathlib import Path
 from uqcf_preparability_review import MODEL, call_model, parse_response
 
-SCIENCE="f6b1fa6778fb13f3940bfe20c49cc56950845b08"
+SCIENCE="e300dad985f69c31de02f2d3b5efccff3157639c"
 D=Path("ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_forced_neighborhood")
 OUT=Path("uqcf_m4_unlabeled_topology_evidence")
 ARCHIVE=Path("ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity")
-PATHS=[D/"M4_UNLABELED_TOPOLOGY.md",D/"m4_unlabeled_topology.py",D/"RESULT.md",*[ARCHIVE/f for f in ("mechanisms.py","model.py","universe.py","verifier.py")]]
+PATHS=[D/"M4_UNLABELED_TOPOLOGY.md",D/"m4_unlabeled_topology.py",*[ARCHIVE/f for f in ("mechanisms.py","model.py","universe.py","verifier.py")]]
 
 def gitshow(p):
     return subprocess.check_output(["git","show",f"{SCIENCE}:{p}"])
