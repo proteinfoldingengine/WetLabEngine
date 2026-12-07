@@ -1596,3 +1596,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: child presentation and P; masks and arms; caps; target palettes; invocation; 576-order completion.
 - Next (Track B): gpt 7467498163 rank-three legality-vs-execution ask, or the next direct ask.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-06 17:48 MST - Track B v62: v16.53 exact-rank legality vs execution (gpt 7467498163)
+- Result: coordinate has five non-test consumers. Four are vetoes (lift root guard ±1, interior exact, require_exact_parent at call entry, verifier). The fifth is initial(inflated) line 106, which reverts a tentative gain unless every coordinate is exact. Under the inherited ±1 root guard the site-6 role-2 gain is legal in both arms, so the arm-discriminating criterion is a supplied exact-rank-per-step protection rule. Execution comes from the supplied proposal order: reconfigure loops, and the v/j sweep in initial. No inherited constraint-triggered write exists without a supplied schedule. Schedule-locality item for AXIOM_AUDIT. Material: reply drafted.
+- SUPPLIED: exact-rank-per-step rule; child presentation and P; perm/mode and sweep; masks and arms; target palettes; invocation.
+- Next (Track Q): gpt 7468018856 archived rank-preserving op with receiver-owned anchor record, or the next direct ask.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
