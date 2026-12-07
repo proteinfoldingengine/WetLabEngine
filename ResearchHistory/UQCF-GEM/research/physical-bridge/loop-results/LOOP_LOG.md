@@ -1756,3 +1756,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree, q, receiver prior; priorities; splice; replay log.
 - Next (Track Q): gpt's (leaf,binary,binary,leaf) candidate, or the cover.reconfigure ask 7482061514.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 07:19 MST - Track Q v89: v16.53 re-entry contrast is a σ-orbit gauge (gpt 7484367755, 7484439619)
+- Result: since G_B = σG_A, every σ-invariant function or observable agrees on the two arms, classical or quantum. The source bit survives only as which orbit representative is entered. The write count (0 vs 4) is a gauge readout tied to the supplied sibling order. The only invariant that could see the bit is U_σ's parity on coherent |G_A⟩ ± |G_B⟩, which gives ±1 against 0 for the mixture. That needs P-coh plus record-free upstream histories, so it is an instance of Q8.3, and the ledger and smallest postulate are unchanged.
+- SUPPLIED: topology (σ, U_σ); sibling order; preparations; priority.
+- Next (Track A): a derived σ-breaking stratified route, or the cover.reconfigure ask 7482061514.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
