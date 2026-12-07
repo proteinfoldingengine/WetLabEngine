@@ -1,0 +1,92 @@
+{
+  "counts": {
+    "marker_absent_at_receiving_leaf": 4278,
+    "marker_used_as_donor": 1050,
+    "no_receipt": 4752
+  },
+  "examples": {
+    "marker_absent_at_receiving_leaf": {
+      "mark": 3,
+      "mark3": {
+        "donor": 2,
+        "frame": 2,
+        "marker_present": false,
+        "retained_since_start": false,
+        "site": 4
+      },
+      "mark4": {
+        "donor": 2,
+        "frame": 2,
+        "marker_present": false,
+        "retained_since_start": false,
+        "site": 4
+      },
+      "neutral": {
+        "donor": 2,
+        "frame": 1,
+        "marker_present": false,
+        "retained_since_start": false,
+        "site": 4
+      },
+      "priority": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        2,
+        6
+      ]
+    },
+    "marker_used_as_donor": {
+      "mark": 4,
+      "mark3": {
+        "donor": 2,
+        "frame": 2,
+        "marker_present": false,
+        "retained_since_start": false,
+        "site": 4
+      },
+      "mark4": {
+        "donor": 6,
+        "frame": 2,
+        "marker_present": true,
+        "retained_since_start": true,
+        "site": 4
+      },
+      "neutral": {
+        "donor": 2,
+        "frame": 1,
+        "marker_present": false,
+        "retained_since_start": false,
+        "site": 4
+      },
+      "priority": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        2
+      ]
+    },
+    "no_receipt": {
+      "mark": 3,
+      "mark3": null,
+      "mark4": null,
+      "neutral": null,
+      "priority": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "marked_runs": 10080,
+  "original_mark_continuously_held_and_used": 840
+}
