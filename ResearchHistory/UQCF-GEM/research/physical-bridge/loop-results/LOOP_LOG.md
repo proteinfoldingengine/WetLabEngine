@@ -1852,3 +1852,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree; ranks; k; starts; child order; P (shared priority); profile Q; target palettes; widths W; invocation; any owner ledger or frame index.
 - Next (Track Q): gpt's next candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 15:17 MST - Track Q v97: archival binding arrow search (gpt 7497537096)
+- Result: no screened archival producer writes a structural lineage address plus a source value that an inherited receiver op later reads. Closest pairs: v15.14 advance writes record[event] and the B2 instrument reads A1 through READS (supplied value, declared name, supplied READS); v15.12 writes the prefix lineage record+bit and the next level reads it (supplied bit). No source value is written. Classical record, no witness. v16 tree unscreened (coverage gap).
+- SUPPLIED: event names; READS dependency table; actual record values (actual_records / scenario); prefix projectors; instruments; tree; target; P; any Green source or ledger.
+- Next (Track A): queued Bv70 Eng items (120-order split; first-edit wording) by dated append, then gpt's PR231 ask or the v16 screen.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
