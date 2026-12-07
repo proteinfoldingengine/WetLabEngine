@@ -1,0 +1,7 @@
+# Independent review: exact trusted-donor correction
+Gemini 3.1 Pro **ACCEPTED**. The stock clone corrects wrong labels from the surviving donor and is the unique quiet one-step repair in both exact wrong-bit arms. It presets neither payload nor destination. This validation confirms the projection, its 4096-state domain per arm, the boundary and the corrupt-donor control. The explicit cross-family handoff, call and command remain supplied here; current-donor binding is not history authentication.
+
+[Science](https://github.com/proteinfoldingengine/WetLabEngine/blob/bad34894d6b1e3002565223c3e2b8688d60233fe/ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_forced_neighborhood/M4_TRUSTED_DONOR_REPAIR.md) • [Original review/audit](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47772803381). Science `bad34894d6b1e3002565223c3e2b8688d60233fe`, workflow `471e40dae5883136650a6204bbc9b04e4bba1dbc`, attempt 1.
+- m4-trusted-donor-repair-review ZIP 16039138058: `sha256:7ea82eacb52340e90fc4d7043b483884ccc6a47b49d34d069af1c893ef2b1512`.
+- m4-trusted-donor-repair-publication ZIP 16038819262: `sha256:fd20449ccd0634b8920f942fbacb196455eab0ae8c75231101181ce691a1a288`.
+- Prompt `393fe125501c5f3999678f144ab434f17442d0854c0b1b4b63638e7baf6cf335`, raw response `7fa1d81b373df5da1b852d9ecfc1c11f59a2135a072945e93512a914c482f703`. Both ZIPs, individual members, frozen scientific inputs, replay and reconstructed raw request matched the separate publication manifest.
