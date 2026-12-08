@@ -415,3 +415,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 11:44 MST - Track Q v118: qutrit MUB commuting-square fragments are NC
 - Commuting square with trivial intersection is equivalent to MUB in any d (Q118.1). In d=3 a nonnegative Gross–Wigner model covers reads, CE steps and preparations, so the fragment is a classical shadow. A witness needs a SUPPLIED non-stabilizer element. OPEN: nontrivial intersections, even d, d=6. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 12:41 MST - Track Q v119: qutrit shared-projection commuting squares
+- A shared-projection square is C ⊕ (qubit MUB pair). Star families are NC. The triangle with a common MUB partner is impossible. A witness needs a SUPPLIED out-of-closure element. OPEN: mixed families, even d, d=6. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
