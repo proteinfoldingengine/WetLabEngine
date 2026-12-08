@@ -1,7 +1,7 @@
 # The Genesis Pin Working Hypothesis
 
 Aaron Spradlin, UQCF-GEM research program  
-Working formulation, revision 11, December 8, 2026
+Working formulation, revision 12, December 8, 2026
 
 ## Can quantum information establish its own connections?
 
@@ -15,7 +15,15 @@ Our starting premise is that a physical quantum state can carry distinguishable 
 
 The law must account for whether an interaction occurs, which parts participate, and what record remains available for later use. A probabilistic law must give the weights of its alternatives, including idleness if allowed. Here “later” refers to a dependency the law would have to generate. It assigns no clock duration. Any external observer, start command, target, priority, or traversal order required by a model counts as an additional assumption. The same applies if we must postulate that one possible outcome becomes actual. When several legal sequences reach the same receiving state, we ask which assumptions are needed for that state and which are needed only to specify the sequence.
 
-Our earlier Genesis Pin work gives this proposal a standard for identifying an origin. Five constructed histories reached the same visible endpoint. The archived checks of source, support, and order admitted only one. That tells us how to challenge a proposed history. The present hypothesis asks the further question of how the system generates one.[^1]
+The earlier Genesis Pin audit illustrates what it means to certify an origin. Five constructed histories reached the same visible endpoint. Only one traced back to the specified root, maintained an unbroken chain, and met the witness requirement at every step. The audit supplied the witness lists and the registry against which they were checked. It showed how to recognize an admissible history once given one.[^1]
+
+## What could the first record tell us about the starting state?
+
+We propose that a distinction already present in the relationships within a quantum state can help determine whether an interaction occurs and which parts participate. The interaction would leave a trace that changes what a participant can do in a subsequent interaction. In this account, the Genesis Pin is the first such event, identified by the usable record it leaves. We start with no earlier pin against which the first event must be compared.
+
+Consider two preparations of a specified pair of qubits. In one, 00 and 11 occur with equal probability when both qubits are read in a chosen basis. In the other, 01 and 10 occur with equal probability. Either qubit on its own gives an even split in both preparations. The joint reading reveals agreement in one case and disagreement in the other. Classical mixtures suffice for this example. We supplied the pair, the basis, and the comparison. Reversing the names of the two outcomes on one side swaps the words “agree” and “disagree.” A physical law must give equivalent predictions under that change of description.
+
+The witness analogy suggests a question about the state. What relationship could give two parts the capacity to register a difference in one another? A candidate law would have to identify the participants from the structure it is given and say when their relationship permits idleness or gives rise to an interaction. A correlation by itself specifies joint statistics. A further claim is that the same law can turn that distinction into a record the system uses, and can use an existing record in a later interaction. This would give the first event and the later witnesses a common explanation.
 
 ## Why call it a working hypothesis?
 
