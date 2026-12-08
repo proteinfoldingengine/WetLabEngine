@@ -253,3 +253,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-08 03:18 MST - B v73: schedule bit is a supplied path functional
 - Cumulative recoverability loss telescopes (chain rule), so it is order-blind; greedy least-first and minimax/convex smoothing pick different schedules at p=(1/2,1/4,1/4). The B v38 bit is a SUPPLIED choice among inequivalent path principles. Local, unreviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-08 05:47 MST - B v74: path independence lifts to noncommutative chains
+- For τ-preserving CEs, loss S(E_Cρ‖E_Bρ) = S(E_Bρ) − S(E_Cρ) telescopes along any subalgebra chain, so non-central pruning gives no cumulative-loss schedule. The schedule path functional stays SUPPLIED. Scope: CE steps only. Local, unreviewed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

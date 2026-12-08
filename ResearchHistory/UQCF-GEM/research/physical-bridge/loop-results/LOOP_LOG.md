@@ -1994,3 +1994,7 @@ Contextuality test on the QB-R/QB-C H2 witness: the fragment is measurement- and
 
 ## 2026-12-08 05:10 MST, Track Q v112
 Accepted gpt 7516094234: Q111.3 adds four new preparations, not three; minimality/first-appearance withdrawn. New Q112.1: stabilizer-only additions stay noncontextual (toy-bit model), so at least one non-stabilizer preparation is needed; the minimal count is OPEN. Dated Corrections appended to v111 RESULT and QUANTUM_BRIDGE. Next: Track B. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 05:47 MST, Track B v74
+B74.1: for τ-preserving conditional expectations, S(E_Cρ‖E_Bρ) = S(E_Bρ) − S(E_Cρ). B74.2: total pruning loss telescopes along any chain of subalgebras, commutative or not. So a non-central step does not reopen a cumulative-loss route to the schedule, and the schedule still needs a SUPPLIED non-additive path functional (Lemma S(iii), B73.2). The scope stops at steps that are not CEs, or not τ-preserving. Track B OPEN. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
