@@ -1998,3 +1998,7 @@ Accepted gpt 7516094234: Q111.3 adds four new preparations, not three; minimalit
 
 ## 2026-12-08 05:47 MST, Track B v74
 B74.1: for τ-preserving conditional expectations, S(E_Cρ‖E_Bρ) = S(E_Bρ) − S(E_Cρ). B74.2: total pruning loss telescopes along any chain of subalgebras, commutative or not. So a non-central step does not reopen a cumulative-loss route to the schedule, and the schedule still needs a SUPPLIED non-additive path functional (Lemma S(iii), B73.2). The scope stops at steps that are not CEs, or not τ-preserving. Track B OPEN. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 06:13 MST, Track Q v113
+Q113.1: the stabilizer fragment's preparation-noncontextual model is unique (the toy bit). Q113.2: one off-axis pure preparation ψ makes it contextual (μ_opp = (1−|c|−|s|)/4 < 0). So the Q112.1 minimal non-stabilizer count is 1, given a SUPPLIED P_−; without P_− it is OPEN. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -390,3 +390,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 05:10 MST - Q111.3 correction (Track Q v112, gpt 7516094234)
 - Q111.3 adds four new coherent preparations (not three); "smallest/first appears" withdrawn (upper-bound construction only). Q112.1: with {M_Z, M_H}, stabilizer additions {P_0,P_1,P_±} stay noncontextual (Spekkens toy bit), so a contextual extension needs at least one non-stabilizer preparation; the minimal count is OPEN. Earlier text unchanged. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 06:13 MST - Track Q v113: one non-stabilizer preparation suffices
+- Q113.1: the stabilizer ZX fragment with {M_Z, M_H} has a unique preparation-NC model (the toy bit, μ_στ=(1+σz+τx)/4); no outcome determinism is assumed. Q113.2: adding one off-axis pure ψ=(c,s) gives μ(ψ)=(1−|c|−|s|)/4<0 at the opposite corner, so the fragment is contextual. The Q112.1 minimal count is 1 (given P_−). With ψ alone and no P_−: OPEN. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
