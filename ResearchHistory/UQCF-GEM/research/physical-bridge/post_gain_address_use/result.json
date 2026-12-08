@@ -1,0 +1,446 @@
+{
+  "coordinates": [
+    1,
+    1,
+    2,
+    1
+  ],
+  "frames": [
+    {
+      "choices": {
+        "0": [
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            4
+          ]
+        ]
+      },
+      "counts": {
+        "0": 1,
+        "3": 0,
+        "4": 0
+      },
+      "winners": [
+        0
+      ]
+    },
+    {
+      "choices": {
+        "0": [
+          [
+            10,
+            4
+          ]
+        ]
+      },
+      "counts": {
+        "0": 2,
+        "3": 0,
+        "4": 1
+      },
+      "winners": [
+        0
+      ]
+    },
+    {
+      "choices": {
+        "0": [
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "counts": {
+        "0": 2,
+        "3": 0,
+        "4": 0
+      },
+      "winners": [
+        0
+      ]
+    },
+    {
+      "choices": {
+        "0": []
+      },
+      "counts": {
+        "0": 3,
+        "3": 0,
+        "4": 1
+      },
+      "winners": [
+        0
+      ]
+    }
+  ],
+  "initial_run": {
+    "legal": [
+      [
+        6,
+        1
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    "path_sha256": "a33eb8728c2e3011800e7b37fbba2fcce1e51125cf528b1901fb29decf2eb047",
+    "raw": [
+      [
+        6,
+        1
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    "write_trace": [
+      {
+        "branch": 7,
+        "children": [
+          6,
+          10
+        ],
+        "coordinate": 1,
+        "edit": [
+          6,
+          1
+        ],
+        "line": 150,
+        "palette": [
+          1,
+          2,
+          4,
+          8
+        ]
+      },
+      {
+        "branch": 7,
+        "children": [
+          6,
+          10
+        ],
+        "coordinate": 1,
+        "edit": [
+          10,
+          4
+        ],
+        "line": 150,
+        "palette": [
+          1,
+          2,
+          4,
+          8
+        ]
+      }
+    ]
+  },
+  "post6_restart": {
+    "legal": [
+      [
+        10,
+        4
+      ]
+    ],
+    "path_sha256": "a4dcc55122ffa4d8e31bc90431ecd289c6588866411cc10e79f2c7d5dc5c09b6",
+    "raw": [
+      [
+        10,
+        4
+      ]
+    ],
+    "write_trace": [
+      {
+        "branch": 7,
+        "children": [
+          6,
+          10
+        ],
+        "coordinate": 1,
+        "edit": [
+          10,
+          4
+        ],
+        "line": 150,
+        "palette": [
+          1,
+          2,
+          4,
+          8
+        ]
+      }
+    ]
+  },
+  "post6_restart_coordinates": [
+    1,
+    1,
+    2,
+    1
+  ],
+  "prepared_loss_worker": [
+    [
+      2,
+      -2
+    ],
+    [
+      1,
+      -2
+    ]
+  ],
+  "summary": {
+    "legal_pair": 4,
+    "legal_pair_without_diagnostic_selecting_second": 2,
+    "legal_pair_without_site0_among_post_gain_winners": 1,
+    "raw_pair": 4,
+    "variants": 4
+  },
+  "tree": {
+    "0": 6,
+    "1": 8,
+    "2": 8,
+    "3": 11,
+    "4": 6,
+    "5": 8,
+    "6": 7,
+    "7": 11,
+    "8": 11,
+    "9": 11,
+    "10": 7
+  },
+  "variants": [
+    {
+      "after6": {
+        "choices": {
+          "0": [],
+          "4": [
+            [
+              5,
+              2
+            ]
+          ]
+        },
+        "counts": {
+          "0": 1,
+          "3": 0,
+          "4": 1
+        },
+        "winners": [
+          0,
+          4
+        ]
+      },
+      "initial": {
+        "choices": {},
+        "counts": {
+          "0": 0,
+          "3": 0,
+          "4": 0
+        },
+        "winners": []
+      },
+      "legal": [
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "mask": 2,
+      "raw": [
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "site": 0
+    },
+    {
+      "after6": {
+        "choices": {
+          "4": [
+            [
+              5,
+              2
+            ]
+          ]
+        },
+        "counts": {
+          "3": 0,
+          "4": 1
+        },
+        "winners": [
+          4
+        ]
+      },
+      "initial": {
+        "choices": {},
+        "counts": {
+          "3": 0,
+          "4": 0
+        },
+        "winners": []
+      },
+      "legal": [
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "mask": 10,
+      "raw": [
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "site": 0
+    },
+    {
+      "after6": {
+        "choices": {
+          "0": [
+            [
+              10,
+              4
+            ]
+          ]
+        },
+        "counts": {
+          "0": 2,
+          "3": 0,
+          "4": 1
+        },
+        "winners": [
+          0
+        ]
+      },
+      "initial": {
+        "choices": {
+          "0": [
+            [
+              6,
+              1
+            ],
+            [
+              10,
+              4
+            ]
+          ]
+        },
+        "counts": {
+          "0": 1,
+          "3": 0,
+          "4": 0
+        },
+        "winners": [
+          0
+        ]
+      },
+      "legal": [
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "mask": 2,
+      "raw": [
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "site": 4
+    },
+    {
+      "after6": {
+        "choices": {
+          "0": [
+            [
+              10,
+              4
+            ]
+          ]
+        },
+        "counts": {
+          "0": 2,
+          "3": 0
+        },
+        "winners": [
+          0
+        ]
+      },
+      "initial": {
+        "choices": {
+          "0": [
+            [
+              6,
+              1
+            ],
+            [
+              10,
+              4
+            ]
+          ]
+        },
+        "counts": {
+          "0": 1,
+          "3": 0
+        },
+        "winners": [
+          0
+        ]
+      },
+      "legal": [
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "mask": 6,
+      "raw": [
+        [
+          6,
+          1
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "site": 4
+    }
+  ]
+}
