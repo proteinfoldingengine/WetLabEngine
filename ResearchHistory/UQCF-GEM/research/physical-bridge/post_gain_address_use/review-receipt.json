@@ -1,0 +1,28 @@
+{
+  "attempt": "1",
+  "head": "7025a792646e01dbb37a09a93fd8f0ed9ec0c3a7",
+  "prompt_sha256": "880a494e89b26751a3efe8bae654fad5d2aed1f1518d38d6885000dae1750d97",
+  "registration": "224bbe094d27c1b52efb9e2dca19e97fedb4a7d3",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "8197850305894198407e6705bdc9349912961699b38669358674bf699551f64e",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48153791542",
+  "science": "23aa7f5179995fff3194936fa5e009ab87b976d4",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The maximum-count singleton diagnostic correctly identifies site 0 on the original frame and naturally stops after both gains.",
+      "The original write instruction is traced to line 150 in producer.py during the root-expansion loop for site 7, examining children 6 and 10.",
+      "A fresh invocation at the post-site-6 state correctly issues the site-10 gain, matching the continued run.",
+      "Tracing transparency is verified by matching whole-path SHA-256 digests with and without the trace profile active.",
+      "Four one-row interventions at sites 0 and 4 preserve the tree, parent compatibility, and starting coordinates.",
+      "The site-0 mask-10 variant demonstrates divergent control: the native normalizer still issues the site-10 gain, but the diagnostic selects site 4, which does not admit the site-10 gain.",
+      "The results explicitly distinguish the memory-free reconstruction (diagnostic) from actual native use (normalizer loop), bounding conclusions to this specific tree and starting frame."
+    ],
+    "limitations": [
+      "The findings are strictly bound to the specific witness tree, palette, and starting coordinate vector of #258, and do not establish general internal selection mechanisms."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
