@@ -1,0 +1,31 @@
+{
+  "attempt": "1",
+  "head": "39c4d5372645581bde3b4143bf6b33ce72c8ab89",
+  "prompt_sha256": "35ddca750578c6c164a71f90a1c49ce89507f73b9aa819c4ca48e2992bc175c1",
+  "registration": "84a990755abfb3e888d220eb973315baf7bf2045",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "5492748eb22db2e877da5c066d6a3c4b00a2b753d55077183c94184f21d703db",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48109465413",
+  "science": "c5eae8cebca48ab225fae7fd0155041319c816ef",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The prospective source-bit switch successfully toggles the compulsory nature of the release. Toggling the source bit 'x' alters the global menu while leaving the receiver's initial guard (its upper and lower inclusion bounds) strictly identical.",
+      "Exhaustive menu generation is robust. By checking every candidate bit-flip against all existing pairwise inclusions (obligations), the code correctly identifies all legal single-edit moves.",
+      "The equality lock is mathematically sound under single-edit dynamics. When the protector and receiver rows become equal, they mutually enforce inclusion. Neither can lose a bit without breaking the inclusion obligation with the other, permanently forbidding release.",
+      "Control restoration is verified: the source can regain 'x' in the control state, exactly restoring the initial forced preparation.",
+      "The existential conditional-on-progress claim holds. Exhaustive checking confirms that in the forced preparation, the menu contains exactly one legal event at each step until the release occurs, meaning no competing events can divert the path if progress is made.",
+      "The maximal-row theorem's proof is logically sound. A uniquely maximal nonroot row has no strict supersets other than the full root. Gaining a missing label preserves all subset obligations (the row only grows) and cannot violate any superset obligations (none exist besides the root, which contains all labels).",
+      "The counts for the maximal-row theorem (e.g., 216 states, 192 eligible, 306 occurrences for 3-label spaces) are independently reproducible and correct."
+    ],
+    "limitations": [
+      "The forced state is a deliberately engineered preparation. The exhibits do not demonstrate that this specific configuration, or the required duplicated maximal rows, can arise spontaneously from a natural initialization (e.g., a single root).",
+      "The maximal-row theorem establishes only a necessary condition (duplicated maximal rows) for a compulsory loss before the boundary. It does not prove that this condition is sufficient to force a loss.",
+      "The boundary convention halts analysis at the first full nonroot row. The theorem makes no predictions about dynamics, possible exits, or forced losses after this boundary is reached.",
+      "The equality lock relies strictly on asynchronous, single-edit dynamics. If simultaneous multi-site edits were permitted, the lock could theoretically be bypassed."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
