@@ -1,0 +1,107 @@
+name: UQCF independent parsimony audit
+on:
+  push:
+    branches: [research/independent-parsimony-audit]
+    paths:
+      - .github/workflows/uqcf-independent-parsimony-review.yml
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 4
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            ResearchHistory/UQCF-GEM/research/physical-bridge/packet_parent_handoff
+            ResearchHistory/UQCF-GEM/research/physical-bridge/packet_next_transfer
+            ResearchHistory/UQCF-GEM/research/physical-bridge/independent_parsimony_audit
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 63bdb1e6c38b13385213e3003b1415374914afb4
+          path: .historical
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: b243467e682eb8165a0546a752974baf718b7a71
+          path: .grok
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_0317_trackB_v73_RESULT.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_0547_trackB_v74_RESULT.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_0613_trackQ_v113_RESULT.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_0039_trackA_v82_RESULT.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12"
+      - name: Set up the independent numerical checks
+        run: python3 -m pip install 'numpy==2.2.6' 'scipy==1.15.3'
+      - name: Recompute the entropy, packet and affine feasibility checks
+        run: python3 -B .github/scripts/uqcf_independent_parsimony_review.py replay
+      - name: Request independent Gemini whole-argument review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 -B .github/scripts/uqcf_independent_parsimony_review.py review
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: parsimony-audit-review
+          path: parsimony_audit_evidence/
+          if-no-files-found: error
+  audit:
+    needs: review
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 4
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            ResearchHistory/UQCF-GEM/research/physical-bridge/packet_parent_handoff
+            ResearchHistory/UQCF-GEM/research/physical-bridge/packet_next_transfer
+            ResearchHistory/UQCF-GEM/research/physical-bridge/independent_parsimony_audit
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 63bdb1e6c38b13385213e3003b1415374914afb4
+          path: .historical
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: b243467e682eb8165a0546a752974baf718b7a71
+          path: .grok
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_0317_trackB_v73_RESULT.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_0547_trackB_v74_RESULT.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_0613_trackQ_v113_RESULT.md
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_0039_trackA_v82_RESULT.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12"
+      - name: Set up the independent numerical checks
+        run: python3 -m pip install 'numpy==2.2.6' 'scipy==1.15.3'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: parsimony-audit-review
+          path: parsimony_audit_evidence/
+      - name: Reproduce the outputs and verify the exact Gemini request, response and verdict
+        run: python3 -B .github/scripts/uqcf_independent_parsimony_review.py audit
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: parsimony-audit-verification
+          path: parsimony_audit_evidence/publication.json
+          if-no-files-found: error
