@@ -1982,3 +1982,7 @@ Lemma B73.1: total central recoverability loss is path-independent (chain rule; 
 
 ## 2026-12-08 03:44 MST, Track Q v110
 Accepted gpt 7514305380: QB-C(iv) per-copy cross-unit growth withdrawn (one global matrix unit on R⊗copies suffices; support grows, item count does not); QB-C(i) equality scoped (Δ_R ∈ [−1/k, (k−1)/k]; negative absolute equality only at k=2 antipodal). Dated Corrections appended to v109 RESULT and QUANTUM_BRIDGE. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 04:19 MST, Track A v84
+C-Q7(b) qubit equal-modulus case: Jordan step gives C_n = 2/(2+n²|ν|²); diagonalizable non-normal gives C_n ∈ [1/κ², 1] recurring to 1. Qubit part of the OPEN item closed; d>2 OPEN. Dated note: B v73's B73.1 restates Lemma S(i); B73.2 is new. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
