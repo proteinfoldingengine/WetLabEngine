@@ -1,0 +1,23 @@
+{
+  "head": "40b9189bcfea40df456711c38a7c9829b2790532",
+  "model": "gemini-3.1-pro-preview",
+  "prompt_sha256": "fd9ad36abb3facd7258127619e86d9bfaf67d67c9a13ce4972e454fcd7e3b04e",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "259d0a07a4336e1a0dd68cacff2a3d0dc8e205d66e9c8a8db24a05a28950e4ea",
+  "run": "48162093671",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The sole-blocker equivalence is logically proven in RESULT.md and correctly implemented in study.py's `released_by` function, which properly handles equal rows via subset/superset checks.",
+      "The domain for the exhaustive checks correctly iterates over non-empty proper holdings (1 to full-1) and explicitly excludes transitions that create a second full root.",
+      "The three-label panel correctly yields 0 newly permitted remote gains and losses, confirming the vacuous case.",
+      "The four-label extension correctly yields 28,800 newly permitted remote gains and 28,800 newly permitted remote losses, with 0 false positives and 0 false negatives.",
+      "The 18 legal one-edit predecessors of the site-7 working frame were correctly reconstructed. The results confirm that neither target gain is newly permitted by any arrival, and the unique-loss loop from these predecessors never reaches the working frame or writes the target gains.",
+      "The fresh controls (active/idle unique-loss loop and the gain-positive control) were correctly implemented and their observed behavior exactly matches the registered predictions.",
+      "The scope of activation correctly identifies that the gain writer resides in the recursive `_normalize` function in `producer.py` (lines 147-151), which is not invoked by the tested loss loop or the one-edit advance, leaving the mechanism for starting a gain-capable operation open."
+    ],
+    "limitations": [],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
