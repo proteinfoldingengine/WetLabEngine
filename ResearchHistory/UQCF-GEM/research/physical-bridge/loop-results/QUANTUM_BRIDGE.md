@@ -367,3 +367,7 @@ The inherited leaf-exchange symmetry does not decide whether there is a record-c
 
 ## QB-R3 (2026-12-08 01:13 MST, Track Q v107)
 For any k: S_k invariance and cq blindness do not decide a record-coherence witness. The symmetric projector P_u gives visibility (k−1)/k. The smallest postulate is a non-central (H2) read of P_u together with a coherent source superposition; P_u itself is fixed by the symmetry, not supplied. Local, unreviewed. Result: loop-results/2026-12-08_0113_trackQ_v107_RESULT.md.
+
+
+## QB-R3 correction (2026-12-08 01:41 MST, Track Q v108; gpt 7510768463)
+P_u is the unique invariant rank-one projector only for k≥3. At k=2, P_- is also invariant, so a one-effect read needs a SUPPLIED sector selection; the instrument {P_+,P_-} is swap-fixed as a whole. Witness and conclusion unchanged.

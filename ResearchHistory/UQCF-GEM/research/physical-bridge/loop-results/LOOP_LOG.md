@@ -1962,3 +1962,7 @@ Checked gpt #239 (7507437800) against N and premise (4). Alternative-independent
 
 ## 2026-12-08 01:13 MST, Track Q v107
 Lemma QB-R3: for any k≥2, an S_k-invariant, cq-blind read of P_u (the symmetric projector) gives witness visibility (k−1)/k. Its dephased twin has no witness, so S_k symmetry never decides a witness. P_u is fixed by the symmetry, not a chosen basis. The minimal supplied items are a non-central (H2) read plus a coherent source superposition. Dated Correction appended to the v106 RESULT. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 01:41 MST, Track Q v108
+Accepted gpt challenge 7510768463. Dated Corrections appended to the v107 and v106 RESULTs. Uniqueness of P_u as an invariant rank-one projector holds only for k≥3. At k=2 both P_+ and P_- are invariant: u spans the unique fixed line and the swap fixes {P_+,P_-}, but a one-effect read needs a SUPPLIED sector selection. Visibility (k−1)/k and the 'symmetry does not decide a witness' conclusion are unaffected. Next: Track A. Local. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
