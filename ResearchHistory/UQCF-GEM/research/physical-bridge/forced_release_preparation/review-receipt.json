@@ -1,0 +1,30 @@
+{
+  "attempt": "1",
+  "head": "9784f1d8ba279f5f5a3a5cd8b8f281aa0071a6c5",
+  "prompt_sha256": "faae47734de2d0fd06741d8a92fbf98d71def7a5b581f5eb9d234439340b336b",
+  "registration": "abb8a5fee397c0efec9f46dc1afc88cdb80b6016",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "654f7f4a4a3dfda74e1fd521f5fc2878e46f2b89168950c51f2d6970efbcc6e3",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48112967200",
+  "science": "7b86c8e2045e7533649da911948e058f3a80f488",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The registered deletion minimum is correctly identified as 11 nonroot sites out of 512 tested subsets, with exactly two 11-site subsets passing the full phenotype.",
+      "The legality of preparation from all-distinct matched origins is verified. The four proposed gain-a moves on sites 8, 6, 4, and 0 successfully yield the two 11-site targets from the matched starts.",
+      "The receiver guards for the matched origins (source masks 10 and 8, with identical remaining rows) are confirmed to be identical.",
+      "Out of the 24 possible orderings of the four gains, exactly 5 are successful on each side, and these 5 orderings are common to both sides.",
+      "Both matched starts admit an interior two-step cycle and an interior path to a quiet state that retains receiver x, bypassing their respective targets.",
+      "The limitations regarding the internally forced construction are explicitly and accurately stated in the results."
+    ],
+    "limitations": [
+      "The preparation is optional, as the full initial menu offers 11 moves on either side, leaving alternatives to the forced-release preparation.",
+      "The construction derives equal holdings along specified legal paths but does not identify a rule for choosing among the available paths.",
+      "The model does not derive site creation or establish physical dynamics.",
+      "The minimum found is specific to the given memberships, labels, and roles, and does not represent a global lower bound."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
