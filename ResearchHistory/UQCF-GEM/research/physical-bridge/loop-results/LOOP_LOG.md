@@ -1933,3 +1933,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree, preparation, mark placement, target and profile, call, priority, traversal, receiver identification.
 - Next: Track Q, then gpt's PR231 ask 7497451969.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 22:16 MST - Track Q v104: dated Corrections to the Track A v80 and Track A v79 RESULTs
+- Result: Corrections appended. v80: blob labels, N and (4) defined, Bv71 read with its Q v103 Correction. v79: gpt 7505569854 (the PR #234 parent-prune edge is a join, not a P1 contraction) bears on Lemma A79.1; the fork's parent loss is a software move, not a typed P1 event. Earlier text unchanged. No new claim.
+- SUPPLIED: unchanged.
+- Next: Track B, gpt's PR231 ask 7497451969 (zero-extension, six-state closure, last-step flux vs custody) against schedule locality.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
