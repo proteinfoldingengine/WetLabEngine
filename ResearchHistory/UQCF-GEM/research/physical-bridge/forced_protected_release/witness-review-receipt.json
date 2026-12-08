@@ -1,0 +1,34 @@
+{
+  "attempt": "1",
+  "head": "c4184de324a8724984792e1fa2d0165edf735e07",
+  "prompt_sha256": "2295cb9cefd1d24efb0a426d36b64c3b2fc83da4a40890651812196d9b415af1",
+  "registration": "84a990755abfb3e888d220eb973315baf7bf2045",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "e2f8092b7297d9476ef0625644d5888a72664db7f37e6d21369d9808c6a035e1",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48109169270",
+  "science": "65da443921e91992f75ec8099e96947404992f41",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The prospective source-bit switch is correctly implemented. Toggling bit X (2) on the source row (index 0) shifts the state from a forced path (menu size 1) to a control state with multiple options (menu size 4).",
+      "The two initial receiver guards are identical. The source row (11 or 9) and the receiver row (7) are incomparable in both the initial and control states, meaning the source's toggle does not alter the receiver's subset or superset relations.",
+      "Exhaustive menus are rigorously verified. The `checked_menu` function independently tests all 5 bits across all 12 rows against all pairwise inclusions and the full root, confirming the optimized `menu` function's output. The forced path strictly yields menu sizes of 1, 1, and 0.",
+      "Proper boundary and quiet handling are demonstrated. The `quiet_control` trace shows that after the lock is established, the source can lose bit Z, leading to a naturally quiet state (empty menu) where the receiver successfully retains bit X.",
+      "The equality lock is mathematically sound. In the locked state, the protector and receiver rows are identical (both equal to 7). Under strict single-edit rules, neither can change independently without breaking their mutual inclusion, permanently forbidding release.",
+      "Control restoration is successfully verified. The `restoration` trace proves that from the control state, the source can regain bit X, exactly restoring the initial forced preparation.",
+      "The existential conditional-on-progress claim cannot be disproved. Because the forced path's menus are strictly size 1, any progress must take the single available step. No external ordering or site choice is required or even possible.",
+      "The exhibits clearly distinguish between a prepared state and spontaneous construction, explicitly acknowledging that the 12-row state is deliberately engineered and not shown to arise natively.",
+      "Necessity is clearly distinguished from possibility. The forced path demonstrates necessity (conditional on progress, the release must happen), while the control path demonstrates possibility (release is one of several valid trajectories, alongside locking)."
+    ],
+    "limitations": [
+      "The preparation is highly engineered and relies on preassigned duplicate pairs; it is not demonstrated that such a state can natively evolve from a minimal or spontaneous initialization.",
+      "The model makes no predictions regarding the elapsed time, physical initiation, or frequency of such states occurring in a broader system."
+    ],
+    "missing_assumptions": [
+      "The proof of necessity assumes that progress will occur (i.e., the system does not spontaneously halt when a valid move is available).",
+      "The equality lock assumes strict adherence to the single-edit rule; simultaneous multi-site edits are not considered."
+    ],
+    "verdict": "ACCEPTED"
+  }
+}
