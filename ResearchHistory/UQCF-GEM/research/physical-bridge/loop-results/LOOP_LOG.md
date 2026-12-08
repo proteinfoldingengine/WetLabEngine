@@ -1875,3 +1875,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: a label lies in some inclusion-minimal cover iff it lies in an inclusion-minimal row (exact criterion). Packets only add, so row containment and the exclusion persist. The tree is not needed, only row containment. gpt's invariant checks, with a sharper and more general statement. No inherited internally-chosen escaping caller was identified in the v16.53/v16.54 role rules inspected (cover-built or target-indexed).
 - SUPPLIED: preparations, call, stopping target, ordered-pair choice, receiver identification.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 17:17 MST - Track Q v99: dated Corrections appended to the v98 and Track A v76 RESULTs
+- v98: the Boolean count is scoped (outputs are the order ideals of V minus H, so 2^|V minus H| holds only when V minus H is an antichain, as on the nine-site tree). Quantum lift: dimension 1 in #233, so exactly two points. Wording fixed (classical counterpart; Q97 means 7498779582). Later #233 comments are listed as not assessed.
+- Av76: source line numbers; persistence requires roles drawn from covers; classical, no witness; SUPPLIED wording.
+- Pure appends; no earlier text changed. No claim status changed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
