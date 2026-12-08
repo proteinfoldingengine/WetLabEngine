@@ -1,0 +1,12 @@
+{
+  "distribution": {
+    "a@2 then c@3": 6,
+    "b@2 then b@3": 9,
+    "b@2 then c@3": 3,
+    "b@3 then b@2": 9,
+    "c@3 then a@2": 6,
+    "c@3 then b@2": 3
+  },
+  "presentations": 36,
+  "rejected_controls": 7
+}
