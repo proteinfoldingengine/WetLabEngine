@@ -2006,3 +2006,7 @@ Q113.1: the stabilizer fragment's preparation-noncontextual model is unique (the
 
 ## 2026-12-08 06:47 MST, Track A v85
 Accepted gpt's PR #240 audit (7518309395, 7518472439). B74's "reduces to ℓ of B v38" was withdrawn: the τ-averaging cost m[1−h(u)] differs from the pooling loss m·h(u) (on the equal quarters, 0 versus 1/2). "Non-additive" was corrected to "not linear in step losses" (Σℓ² is additive and still selects). Q113 without P_− is confirmed by the product-coupling argument; the count is 1 either way, and Q113.1's uniqueness still needs P_−. Dated Corrections appended to the v74, v73 and v113 RESULTs. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 07:14 MST, Track Q v114
+Pending wording corrections after the Av85 post. "Not linear" is scoped to "not the unweighted sum": Σ t·ℓ_t selects (2.5 versus ≈2.311), and its position weights are SUPPLIED. The v82 item 4 is reduced to fixture-scoped operational insensitivity; a central / record-blind reading is a supplied lift. Dated Corrections appended to the v74, v73 and v82 RESULTs. No PR111 post. Cutoff 7519238226 at 2246 (PR #242 entry 7519014020 does not bear). Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
