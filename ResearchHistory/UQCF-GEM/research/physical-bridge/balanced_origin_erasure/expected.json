@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "after_aut_count": 72,
+      "after_hyperedges": 6,
+      "after_label_orbit_size": 6,
+      "before_aut_count": 48,
+      "before_sizes": [
+        2,
+        4
+      ],
+      "end_sizes": [
+        3,
+        3
+      ],
+      "h": 2,
+      "initial_hyperedges": 7,
+      "marked_aut_count": 8,
+      "marked_mover_orbit_size": 2,
+      "matched_mover_with_before": true,
+      "n": 3,
+      "old_edge_absent_from_abstract_endpoint": true,
+      "predecessor_count": 6
+    },
+    {
+      "after_aut_count": 1152,
+      "after_hyperedges": 8,
+      "after_label_orbit_size": 8,
+      "before_aut_count": 720,
+      "before_sizes": [
+        3,
+        5
+      ],
+      "end_sizes": [
+        4,
+        4
+      ],
+      "h": 3,
+      "initial_hyperedges": 11,
+      "marked_aut_count": 24,
+      "marked_mover_orbit_size": 1,
+      "matched_mover_with_before": true,
+      "n": 4,
+      "old_edge_absent_from_abstract_endpoint": true,
+      "predecessor_count": 8
+    }
+  ],
+  "scope": "abstract complete h-core balance, not a physical or full stock M5 rerun",
+  "verification": "bounded independent enumeration PASS"
+}
