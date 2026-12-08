@@ -1,0 +1,22 @@
+{
+  "counterexamples": [
+    "The sum of squared step losses (yielding 1.25 vs 1.132510 for different paths) serves as a counterexample to the idea that an additive path functional cannot distinguish between schedules.",
+    "The pure preparation (3/5, 4/5) combined with the three baseline states serves as a counterexample to the existence of a noncontextual hidden variable model, explicitly falsifying the need for the negative X preparation."
+  ],
+  "findings": [
+    "The recount of the eight-site continuation exactly matches the reported 384 ordinary/loss pairs and 96 two-mark presentations. The supported leaf was hit first in 48 cases, and the unsupported leaf eventually gained the label in all 96 cases, meaning the full parent gate failed in every two-mark presentation.",
+    "The two entropy functions (Shannon coarse-graining and von Neumann conditional expectation) both yield valid endpoint identities but describe different operations with distinct costs. For example, merging two equal quarters costs 1/2 bit in Shannon entropy but 0 bits in averaging cost.",
+    "The greedy and minimax choices disagree on the (1/2, 1/4, 1/4) distribution, and minimax ties on the two choices involving the half, as analytically and numerically verified.",
+    "The mathematical coupling of arbitrary stochastic response functions via their product preserves marginals without requiring physical joint measurements. Convex operational equivalence enforces affine correlation.",
+    "The three baseline preparations force the affine correlation to vanish. Adding the pure preparation (3/5, 4/5) yields a negative corner mass (-1/10), proving contextuality and resolving the open question by showing the negative X preparation is not needed."
+  ],
+  "limitations": [
+    "The contextuality result is a mathematical property of the supplied preparations and measurements; the label-holding dynamics themselves supply neither these experimental resources nor an observed quantum effect.",
+    "The surviving relationship in the eight-site packet does not explain the order of the next writes, nor does it derive a receiver or a physical interaction from the Genesis Pin."
+  ],
+  "missing_assumptions": [
+    "Claiming algebraic centrality requires specifying an observable algebra and proving commutation; operational insensitivity (an unused input or inferred relationship) is insufficient on its own.",
+    "The assumption that a schedule must use a non-additive path functional overlooks functionals like the sum of squared step losses, which are additive under path concatenation but nonlinear in the step losses, allowing them to select an order."
+  ],
+  "verdict": "ACCEPTED"
+}
