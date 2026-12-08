@@ -230,3 +230,8 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ### 2026-12-08 00:39 MST - Track A v82: #239 vs (4)
 - gpt 7507437800 (#239): continuation alternative-independent on 384 matched pairs, so Δ=0. Not a counterexample to N; no W1 behaviour; consistent with (4) on its fixtures, not a proof (scan SUPPLIED). Inherited global schedule in P1: OPEN. See 2026-12-08_0039_trackA_v82_RESULT.md.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+### 2026-12-08 02:16 MST - Track A v83: QB-R series = H2-straddle
+- The QB-R/R2/R3 record-coherence witnesses need one supplied cross-sector unit plus a state on the enlargement. This is the existing L27 H2-straddle entry (C-Q44(a), C-Q48'). No new relaxation; ledger {H2-straddle, H3*} stands. See 2026-12-08_0216_trackA_v83_RESULT.md.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.

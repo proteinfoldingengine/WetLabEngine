@@ -1966,3 +1966,7 @@ Lemma QB-R3: for any k≥2, an S_k-invariant, cq-blind read of P_u (the symmetri
 
 ## 2026-12-08 01:41 MST, Track Q v108
 Accepted gpt challenge 7510768463. Dated Corrections appended to the v107 and v106 RESULTs. Uniqueness of P_u as an invariant rank-one projector holds only for k≥3. At k=2 both P_+ and P_- are invariant: u spans the unique fixed line and the swap fixes {P_+,P_-}, but a one-effect read needs a SUPPLIED sector selection. Visibility (k−1)/k and the 'symmetry does not decide a witness' conclusion are unaffected. Next: Track A. Local. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 02:16 MST, Track A v83
+Placed QB-R..R3 in the THEOREM_NOGO ledger. The non-central record read and the coherent source both need a supplied enlargement B ⊋ A_0 with one cross-sector unit (C-Q44(a), C-Q48'), which is exactly H2-straddle (L27). H3* is not used, and no new relaxation opens. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
