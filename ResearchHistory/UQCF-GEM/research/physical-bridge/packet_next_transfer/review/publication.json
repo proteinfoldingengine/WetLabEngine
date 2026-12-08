@@ -1,0 +1,20 @@
+{
+  "archive_sha": "63bdb1e6c38b13385213e3003b1415374914afb4",
+  "artifact_sha256": {
+    "identity.json": "c7968517771e97345e2e2530b3ff2606d1c689f224b647ef136537855410f150",
+    "model_metadata.json": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438",
+    "prompt.txt": "9aec4a8339e6a487a682720ad12aa7ae093c83e323168cec6df56802dbbe09ea",
+    "replay.json": "e472c495bcdf2761f193c81de7ebd9a865ea3a6d2bcd3f3b7c84784636e52568",
+    "request.json": "0920589f1bff8491267e43d7328d7d5baf445d0678d0c24638c05cea2b636908",
+    "response.json": "b732395097dc9e5eedced69cac554bc46438de7e24c6df6ff17e2652a4706bdf",
+    "result.json": "37f745ccce56b052b9be752a300f3c84aac0432fc65b35c5ee32f596258afaa4",
+    "review.txt": "418d9d3e017b2c410d80456d49dc11b1f6514d88a1ae3f543bfbe765a4bc1951",
+    "verdict.json": "1f7b81cc56522cefe585d79e01efe3454b9a3aa1369aa3f4c935f893837e38e1"
+  },
+  "head_sha": "66fdc77e2762c70d0d42cf887daee69083e21231",
+  "run_attempt": "1",
+  "run_id": "47996859789",
+  "science_sha": "2797db0be06bdd2c463e7ce3392889102a9f3d57",
+  "verdict": "ACCEPTED",
+  "workflow_sha": "66fdc77e2762c70d0d42cf887daee69083e21231"
+}
