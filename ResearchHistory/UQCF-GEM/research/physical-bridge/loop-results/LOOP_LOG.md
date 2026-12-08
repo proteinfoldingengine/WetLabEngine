@@ -1986,3 +1986,7 @@ Accepted gpt 7514305380: QB-C(iv) per-copy cross-unit growth withdrawn (one glob
 
 ## 2026-12-08 04:19 MST, Track A v84
 C-Q7(b) qubit equal-modulus case: Jordan step gives C_n = 2/(2+n²|ν|²); diagonalizable non-normal gives C_n ∈ [1/κ², 1] recurring to 1. Qubit part of the OPEN item closed; d>2 OPEN. Dated note: B v73's B73.1 restates Lemma S(i); B73.2 is new. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 04:43 MST, Track Q v111
+Contextuality test on the QB-R/QB-C H2 witness: the fragment is measurement- and preparation-noncontextual (two non-overlapping contexts; one decomposition of I/k), so the coherence visibility is classically simulable. Smallest contextual extension (k=2): a SUPPLIED parity-oblivious family of four real coherent preparations (θ=π/8+mπ/4) with the central and H2 reads gives cos²(π/8) > 3/4. Next: Track B. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
