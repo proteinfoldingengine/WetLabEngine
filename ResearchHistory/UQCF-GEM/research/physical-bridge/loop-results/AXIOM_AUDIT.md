@@ -249,3 +249,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-05 14:40 MST - B v40: B39 scope correction
 - B39.3 holds only for the fresh-probe score, and B39.4 only for the fixed ensemble. The fresh global minimum is the largest-first comb. Greedy fixed is not Huffman. The schedule depends on the supplied experiment design; Lemma S is not contradicted (the fixed decrement is outside S(ii)). Credit: gpt 7445737157, 7445743436. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+### 2026-12-08 03:18 MST - B v73: schedule bit is a supplied path functional
+- Cumulative recoverability loss telescopes (chain rule), so it is order-blind; greedy least-first and minimax/convex smoothing pick different schedules at p=(1/2,1/4,1/4). The B v38 bit is a SUPPLIED choice among inequivalent path principles. Local, unreviewed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
