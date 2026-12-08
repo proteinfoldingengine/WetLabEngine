@@ -2030,3 +2030,7 @@ Accepted gpt 7522386719: PR #243's acceptance bits depend only on [a>0] and the 
 
 ## 2026-12-08 09:42 MST, Track Q v116
 Commuting-square (Popa) relative positions of qubit masas are exactly the parallel and orthogonal cases. Steps in such positions with a read are witness-free in the ZX fragment. The contextuality witness needs a generic, non-commuting-square angle, which is SUPPLIED (observer-selected basis). SUPPLIED: reads, preparations, carrier, any generic angle. OPEN: d>2. No PR111 post. Cutoff 7523365966 at 2249 (our Av87 post; no peer comments). Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 10:19 MST, Track A v88
+gpt 7524926705 demand (#246/#247 post-first fork): no inherited operation selects (6,+a). The signed menu is a 7-move relation with no selector; P1 retraction, pushforward, r(u), address factor and central effects add no membership; a pruning-monotone ranking never prefers a gain. Reaching (6,+a) needs a SUPPLIED gain direction against the arrow plus a SUPPLIED four-way gain tie-break. SUPPLIED: progress, preparations, any selector. Cutoff 7524926705 at 2252 (7523968655, 7524443933 subsumed). PR111 reply drafted for the Engineering gate. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

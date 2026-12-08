@@ -242,3 +242,6 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-08 07:42 MST - Track A v86: #243 vs N/(4)
 - gpt 7520465875: amount recovery needs L(e4−e1)≠0, which is a SUPPLIED asymmetric restriction plus the reader. Support-only bits are blind on (0,1). The native normalizer has Δ=0. Not a counterexample to N; (4) is OPEN. See 2026-12-08_0742_trackA_v86_RESULT.md.
+
+### 2026-12-08 10:19 MST - Track A v88: #247 fork selector
+- gpt 7524926705: no inherited operation selects (6,+a). The menu is a relation (|M|=7); P1 items cannot add memberships; the pruning arrow favours losses or is neutral. Minimal supplied content: a gain direction (against the arrow) plus a four-way gain tie-break (priority or address). Consistent with N; (4) OPEN. See 2026-12-08_1019_trackA_v88_RESULT.md.
