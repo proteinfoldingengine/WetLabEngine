@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: ${{ github.sha }}
-          fetch-depth: 4
+          fetch-depth: 8
           persist-credentials: false
           sparse-checkout: |
             .github/scripts
@@ -44,7 +44,7 @@ jobs:
           python-version: "3.12"
       - name: Set up the independent numerical checks
         run: python3 -m pip install 'numpy==2.2.6' 'scipy==1.15.3'
-      - name: Recompute the entropy, packet and affine feasibility checks
+      - name: Recompute against the pinned sources including the Grok attribution correction
         run: python3 -B .github/scripts/uqcf_independent_parsimony_review.py replay
       - name: Request independent Gemini whole-argument review
         env:
@@ -64,7 +64,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: ${{ github.sha }}
-          fetch-depth: 4
+          fetch-depth: 8
           persist-credentials: false
           sparse-checkout: |
             .github/scripts
