@@ -1,0 +1,28 @@
+{
+  "attempt": "1",
+  "head": "c03be157a47e357e8e65249b07e48e6e732e93f4",
+  "prompt_sha256": "b898940a34a0f3e6745abc00837e4ad018bf508c0a7f025775158b91885cc676",
+  "registration": "139727c064688dde0c537836580d9c0c36c178dc",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "8b6292df4b736a8595950cc0f24cb32c3eaea02984983655c33f19bfd12bf945",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48155850010",
+  "science": "05a59dcaafaace3a09613b6ea787a5df589ac8b8",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The single-bit exclusive-upper-cover equivalence is correctly verified by the 4,776 small cases across 1,296 states and the 13 working frame cases.",
+      "Exhaustive counts of compatible trees match the reported statistics: 7,313 total trees, 149 child group options, 704 exclusive group cases, 264 all-cover cases, and 98 leaf cases.",
+      "Replay phases confirm that the exclusive group star yields legal edits in all 48 permutations, whereas the all-cover group star attempts globally forbidden edits in all 144 permutations.",
+      "Tracing of both historic edit orders, the alternate control, and the 18-predecessor controls confirms that no native launch of the expansion occurs; only the 'advance' function is called without invoking 'normalize'.",
+      "Structural eligibility changes, such as site 7 becoming the unique singly represented maximal candidate, do not trigger a native launch in the audited paths.",
+      "The simultaneous construction correctly maps to the two-gain endpoint without requiring a traversal choice, matching the endpoint of the exclusive replay."
+    ],
+    "limitations": [
+      "The negative finding regarding the native launch is scoped strictly to the audited paths and the specific bounded/unbounded workers tested.",
+      "The simultaneous assignment is an evaluated map and does not inherently prove that the worker would autonomously execute it without the test-initiated invocation."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
