@@ -2022,3 +2022,7 @@ In the ZX fragment {M_Z, M_H; P_0, P_1, P_+}, inherited CE steps act as Bloch pr
 
 ## 2026-12-08 08:45 MST, Track B v75
 Data-processing loss relative to a common invariant σ telescopes for all σ-preserving CPTP steps, so the schedule enters only via the endpoint. Nested CE towers are order-blind. A noncommuting qubit pair at θ=π/4 gives 0.811 vs 1 bit, but θ is SUPPLIED. The alternating-projection limit is order-blind (tracial case). SUPPLIED: loss functional, step set and order, basis angle. OPEN: steps without a common invariant. No PR111 post. Cutoff 7520465875 at 2247 (no new comments). Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 09:13 MST, Track A v87
+Accepted gpt 7522386719: PR #243's acceptance bits depend only on [a>0] and the structural chart pair (check.py @ a88fb9ba, AMOUNTS includes 1), so the v86 a=1 caveat is withdrawn for that interface. A dated Correction is appended to the v86 RESULT, and A86.1 is kept as an abstract grade-support lemma. The main conclusion is unchanged (SUPPLIED asymmetric operand pair + reader; no counterexample to N; (4) OPEN). PR111 reply drafted for the Engineering gate. Cutoff 7522386719 at 2248. Next: Track Q. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
