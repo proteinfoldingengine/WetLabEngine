@@ -1,0 +1,532 @@
+{
+  "m1": {
+    "counts": {
+      "eligible_windows": 1164,
+      "marker_child_additions": 1164,
+      "marker_live_marker_before_child": 0,
+      "marker_normalizer_calls": 0,
+      "marker_parent_supported_before_child": 1164,
+      "post_prune_identical_to_fresh_input": 720,
+      "presentations": 840,
+      "prune_child_additions": 1164,
+      "prune_live_marker_before_child": 1164,
+      "prune_normalizer_calls": 0,
+      "prune_orphan_at_packet_return": 1164,
+      "prune_parent_supported_before_child": 0,
+      "same_input_different_return": 720,
+      "sham_child_additions": 1164,
+      "sham_live_marker_before_child": 1164,
+      "sham_normalizer_calls": 0,
+      "sham_parent_supported_before_child": 1164
+    },
+    "stock_function_names": [
+      "__init__",
+      "last",
+      "packet",
+      "packet_family",
+      "plain",
+      "produce",
+      "result",
+      "state",
+      "toggle"
+    ],
+    "witnesses": {
+      "marker": {
+        "path": [
+          [
+            15,
+            10,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            8,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            9,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            9,
+            3,
+            1,
+            4
+          ]
+        ],
+        "reads_before_child": {
+          "live_marker": false,
+          "new_addition": true,
+          "parent_support": true,
+          "snapshot_marker": true
+        },
+        "stock_calls": {
+          "__init__": 1,
+          "last": 5,
+          "packet": 1,
+          "packet_family": 1,
+          "plain": 5,
+          "produce": 1,
+          "result": 1,
+          "state": 2,
+          "toggle": 5
+        }
+      },
+      "prune": {
+        "path": [
+          [
+            15,
+            10,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            7,
+            8,
+            11,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            7,
+            8,
+            11,
+            3,
+            1,
+            4
+          ]
+        ],
+        "reads_before_child": {
+          "live_marker": true,
+          "new_addition": true,
+          "parent_support": false,
+          "snapshot_marker": true
+        },
+        "stock_calls": {
+          "__init__": 1,
+          "last": 5,
+          "packet": 1,
+          "packet_family": 1,
+          "plain": 5,
+          "produce": 1,
+          "result": 1,
+          "state": 2,
+          "toggle": 5
+        }
+      },
+      "sham": {
+        "path": [
+          [
+            15,
+            10,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            11,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            11,
+            3,
+            1,
+            4
+          ]
+        ],
+        "reads_before_child": {
+          "live_marker": true,
+          "new_addition": true,
+          "parent_support": true,
+          "snapshot_marker": true
+        },
+        "stock_calls": {
+          "__init__": 1,
+          "last": 5,
+          "packet": 1,
+          "packet_family": 1,
+          "plain": 4,
+          "produce": 1,
+          "result": 1,
+          "state": 2,
+          "toggle": 5
+        }
+      }
+    }
+  },
+  "v1652": {
+    "counts": {
+      "first_restoration_in_root_expansion": 2304,
+      "intact_arm_later_loss_restore_child_gain": 0,
+      "missing_arm_actual_child_gain": 2304,
+      "missing_arm_parent_restored_before_child_gain": 2304,
+      "paired_paths_differ_only_by_restoration_edit": 2304,
+      "paired_presentations": 2304,
+      "verified_pairs": 2304
+    },
+    "failures": {},
+    "profiles_by_physical_parent": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        3
+      ]
+    ],
+    "witnesses": {
+      "comparison": {
+        "first_child_gain_one_based": 7,
+        "intact_start": [
+          15,
+          11,
+          7,
+          8,
+          10,
+          2,
+          1,
+          4
+        ],
+        "intact_steps": [
+          [
+            1,
+            2,
+            true
+          ],
+          [
+            2,
+            3,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            1,
+            true
+          ],
+          [
+            3,
+            2,
+            true
+          ],
+          [
+            4,
+            0,
+            true
+          ],
+          [
+            4,
+            2,
+            true
+          ],
+          [
+            3,
+            1,
+            false
+          ],
+          [
+            3,
+            2,
+            false
+          ],
+          [
+            3,
+            3,
+            false
+          ],
+          [
+            4,
+            1,
+            false
+          ],
+          [
+            4,
+            2,
+            false
+          ],
+          [
+            4,
+            3,
+            false
+          ],
+          [
+            1,
+            1,
+            false
+          ],
+          [
+            1,
+            2,
+            false
+          ],
+          [
+            1,
+            3,
+            false
+          ],
+          [
+            5,
+            0,
+            true
+          ],
+          [
+            5,
+            1,
+            false
+          ],
+          [
+            6,
+            1,
+            true
+          ],
+          [
+            6,
+            0,
+            false
+          ],
+          [
+            2,
+            3,
+            false
+          ]
+        ],
+        "marked_child": 4,
+        "missing_start": [
+          15,
+          10,
+          7,
+          8,
+          10,
+          2,
+          1,
+          4
+        ],
+        "missing_steps": [
+          [
+            1,
+            0,
+            true
+          ],
+          [
+            1,
+            2,
+            true
+          ],
+          [
+            2,
+            3,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            3,
+            1,
+            true
+          ],
+          [
+            3,
+            2,
+            true
+          ],
+          [
+            4,
+            0,
+            true
+          ],
+          [
+            4,
+            2,
+            true
+          ],
+          [
+            3,
+            1,
+            false
+          ],
+          [
+            3,
+            2,
+            false
+          ],
+          [
+            3,
+            3,
+            false
+          ],
+          [
+            4,
+            1,
+            false
+          ],
+          [
+            4,
+            2,
+            false
+          ],
+          [
+            4,
+            3,
+            false
+          ],
+          [
+            1,
+            1,
+            false
+          ],
+          [
+            1,
+            2,
+            false
+          ],
+          [
+            1,
+            3,
+            false
+          ],
+          [
+            5,
+            0,
+            true
+          ],
+          [
+            5,
+            1,
+            false
+          ],
+          [
+            6,
+            1,
+            true
+          ],
+          [
+            6,
+            0,
+            false
+          ],
+          [
+            2,
+            3,
+            false
+          ]
+        ],
+        "offsite_written": false,
+        "physical": [
+          0,
+          1,
+          3,
+          4,
+          2,
+          5,
+          6,
+          7
+        ],
+        "priority": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "restoration_edit_one_based": 1,
+        "root_expansion_end": 3,
+        "target": [
+          1,
+          1,
+          3
+        ]
+      }
+    }
+  }
+}

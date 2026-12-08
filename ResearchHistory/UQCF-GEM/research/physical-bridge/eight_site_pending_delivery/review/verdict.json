@@ -1,0 +1,15 @@
+{
+  "concrete_corrections": [],
+  "counterexamples": [],
+  "findings": [
+    "The code correctly implements the live delivery test using `sys.setprofile` to inject edits exactly at the described eligible windows.",
+    "The counts of eligible windows (1,164) and paired presentations (2,304) match the report exactly, confirming the exhaustive sweep over ancestor-first numberings, mirrors, and normalizer configurations.",
+    "The normalizer successfully restores the parent's support before the child write in all missing-parent arms, as evidenced by `missing_arm_parent_restored_before_child_gain` being 2,304.",
+    "The alignment of the paired trajectories is rigorously checked: omitting the single restoration edit makes the paths and full tables identical (`paired_paths_differ_only_by_restoration_edit` is 2,304).",
+    "The exploratory comparison correctly identifies 720 windows where the table returns to its exact initial state, and proves that the running packet yields a different endpoint than a fresh packet starting from that same state, demonstrating the role of the loop cursor.",
+    "The report accurately bounds the claims, explicitly noting that the M1 packet does not launch the normalizer, that dispatch is not derived, and that the test relies on an external diagnostic intervention."
+  ],
+  "limitations": [],
+  "missing_assumptions": [],
+  "verdict": "ACCEPTED"
+}
