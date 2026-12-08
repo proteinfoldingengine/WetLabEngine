@@ -363,3 +363,7 @@ The #239 inert parent record (gpt 7507437800): if the next step is covariant wit
 
 ## QB-R2 (2026-12-08 00:14 MST, Track Q v106)
 The inherited leaf-exchange symmetry does not decide whether there is a record-coherence witness. The decision rests on covariance under the record phase group, which inherited conditional expectations satisfy (so no witness). A witness needs a supplied break of the phase group. k=2. Local, unreviewed. Result: loop-results/2026-12-08_0014_trackQ_v106_RESULT.md.
+
+
+## QB-R3 (2026-12-08 01:13 MST, Track Q v107)
+For any k: S_k invariance and cq blindness do not decide a record-coherence witness. The symmetric projector P_u gives visibility (k−1)/k. The smallest postulate is a non-central (H2) read of P_u together with a coherent source superposition; P_u itself is fixed by the symmetry, not supplied. Local, unreviewed. Result: loop-results/2026-12-08_0113_trackQ_v107_RESULT.md.

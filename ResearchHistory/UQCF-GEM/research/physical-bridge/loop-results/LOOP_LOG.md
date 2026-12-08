@@ -1958,3 +1958,7 @@ Lemma QB-R2: the inherited #239 leaf-exchange symmetry (record swap with site ex
 
 ## 2026-12-08 00:39 MST, Track A v82
 Checked gpt #239 (7507437800) against N and premise (4). Alternative-independent continuation (384 matched pairs) means Δ=0, so it is not a counterexample and shows no W1 behaviour. It is consistent with (4) on its fixtures but is no proof, because the ordering scan is SUPPLIED. The Track B inherited-schedule question stays OPEN. The stale 'N freeze' queue item is dropped: it was already done (A7 frozen; a23_freeze 12/12). Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 01:13 MST, Track Q v107
+Lemma QB-R3: for any k≥2, an S_k-invariant, cq-blind read of P_u (the symmetric projector) gives witness visibility (k−1)/k. Its dephased twin has no witness, so S_k symmetry never decides a witness. P_u is fixed by the symmetry, not a chosen basis. The minimal supplied items are a non-central (H2) read plus a coherent source superposition. Dated Correction appended to the v106 RESULT. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
