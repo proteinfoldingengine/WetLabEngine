@@ -267,3 +267,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-08 11:09 MST - B v76: the state-local menu is Markov (#249)
 - M(s) depends only on the current rows, so futures from identical states coincide. History acts only via intermediate states (not a schedule) or via a SUPPLIED path reader (e.g. #249's tree-compatibility timing, which nothing reads). The menu relation itself is schedule-local; for P1 as a whole (4) stays OPEN. Next-target criterion: |M|=1 at the blocked-source frame. Local, unreviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 13:17 MST - Track B v77: site-0 address carry
+- Site 0 can be identified from memberships at s_0 but is unused by inherited rules. Past site 6's gain the choice is a SUPPLIED order or a SUPPLIED path memory. Not a global schedule; (4) OPEN. See 2026-12-08_1317_trackB_v77_RESULT.md.
