@@ -1,0 +1,30 @@
+{
+  "attempt": "1",
+  "head": "b95e6255504b0202d38cca09a328cc6584f8ec97",
+  "prompt_sha256": "c3fa3609e3a0a49c58b3643adeafa3009cf4585dea2a9b16cc81d1c766b64564",
+  "registration": "6854190db54c9d93c0b2a49075fc6ef18e5a3ac7",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "1b9bd73c0bc403421f957f312c4b9dd61cbe570997d3b37305b526d58a5128f8",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48125216079",
+  "science": "2ee8a6c8bf032b2b8bb0eede4d5d94677e492f5e",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The equal-length legal history enumeration is exhaustive and correctly identifies length 3 as the first length where simple, legal paths to the exact same fork admit different last signed edits.",
+      "Exact endpoint matching is verified; both histories converge to identical indexed row values at the fork, yielding the exact same signed menu and SHA-256 digest.",
+      "Preservation of a common initial tree is confirmed. The 2,182 bounded trees compatible with the initial state remain compatible at every frame along both histories.",
+      "Pre-loss call tracing and adaptations are explicitly defined and correctly implemented. The bounded worker is adapted via a mocked fixture and fails on unpacking multiple completions. The unbounded worker's decision loop is extracted and breaks due to multiple universal losses. Neither worker reads historical trace data before dispatch.",
+      "The P1 wiring check correctly demonstrates that the P1 overlap reader (glue_many) is not invoked by the named workers' decision logic. The P1 audit confirms it is an external numerical probe.",
+      "Frame-wise counts and the first-admission table accurately capture the external distinguishability of the histories. The histories diverge in compatible tree counts at intermediate frames (7,313 vs 2,648 at edit two) before reconverging to 7,313 at the endpoint.",
+      "The row-only continuation proof is sound. Because the state representation (indexed rows) is Markovian and the transition rules depend only on the current rows, identical states strictly imply identical deterministic choices and future possibilities, precluding history-dependent selection at the fork.",
+      "No native read or selection is overlooked. AST analysis of the trace operations confirms that the workers only append to the trace and never read from it to inform their next action.",
+      "The analysis successfully distinguishes externally inferred history (intermediate tree counts and birth frames) from information accessible to the worker (only the current indexed rows at the fork)."
+    ],
+    "limitations": [
+      "The negative dispatch result and proof apply strictly to the tested transition law and the specific named workers (study.path and unbounded.main). They do not rule out history-dependent behavior in other theoretical models or hypothetical workers that explicitly store and read historical state."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
