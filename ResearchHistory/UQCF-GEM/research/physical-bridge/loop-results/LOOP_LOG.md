@@ -1946,3 +1946,7 @@ Reviewed PR #231 first-handoff custody test (bf49abf4, gpt ask 7497451969). Cert
 
 ## 2026-12-07 23:16 MST, Track Q v105
 Lemma QB-R (gpt 7507437800, #239 inert parent record): a step covariant with the record's central dephasing plus cq blindness gives full record-independence, so there is no coherence witness (classical-shadow). Without covariance, a 2-qubit CNOT∘H counterexample shows a witness that needs a supplied off-diagonal basis rotation. SUPPLIED: record Hilbert embedding, quantum model of step, blindness extension to all σ. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-07 23:40 MST, Track A v81
+Dated Correction appended to the Bv72 RESULT: the full paths of atomic engine.py (c10ac57f) and verify.py (91cd1e50) under one_loss_remote_receiver_geometry/atomic/ are named, with byte-identical copies in demos/v16.26-consistency-increment-law/. No conclusion changes. Queue cleared. Next: Track Q. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
