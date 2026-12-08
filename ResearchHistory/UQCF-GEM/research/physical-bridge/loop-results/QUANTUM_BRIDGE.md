@@ -375,3 +375,8 @@ P_u is the unique invariant rank-one projector only for k≥3. At k=2, P_- is al
 
 ## QB-C (2026-12-08 02:46 MST, Track Q v109)
 A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_R = k^{-2} Σ_{r≠r'} Re G, which is 0 for a full copy. The witness survives only through a supplied joint straddle on R⊗copy. This is the concrete cost of the missing no-cloning-compatible memory (QB-T). Local, unreviewed. Result: loop-results/2026-12-08_0246_trackQ_v109_RESULT.md.
+
+
+### 2026-12-08 03:44 MST - QB-C correction (Track Q v110, gpt 7514305380)
+- QB-C(iv) per-copy cross-unit growth withdrawn: one global unit W_{rr'} on R⊗copies recovers the witness (2/k vs 1/k); copying grows the effect's support, not the item count (iv'). QB-C(i): positive max iff all a_r equal; Δ_R ≥ −1/k (iff Σ a_r = 0), so negative absolute equality only at k=2, a_2=−a_1. Earlier text unchanged. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -1978,3 +1978,7 @@ Lemma QB-C: a label-basis copy V|r>=|r>|a_r> of the record scales the coherence 
 
 ## 2026-12-08 03:18 MST, Track B v73
 Lemma B73.1: total central recoverability loss is path-independent (chain rule; Σℓ_t = H(p) for every merge order), so no cumulative principle supplies the schedule. Lemma B73.2: at p=(1/2,1/4,1/4), greedy least-first merges (2,3) first, while minimax and any strictly convex Σf merge (1,2) first. The B v38 bit is a SUPPLIED choice of path functional, not inherited. No inherited global schedule exhibited; Track B OPEN. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 03:44 MST, Track Q v110
+Accepted gpt 7514305380: QB-C(iv) per-copy cross-unit growth withdrawn (one global matrix unit on R⊗copies suffices; support grows, item count does not); QB-C(i) equality scoped (Δ_R ∈ [−1/k, (k−1)/k]; negative absolute equality only at k=2 antipodal). Dated Corrections appended to v109 RESULT and QUANTUM_BRIDGE. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
