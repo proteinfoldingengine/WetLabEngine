@@ -425,3 +425,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 13:44 MST - Track Q v120: qutrit commuting-square families classified
 - Every family is MUB-type or star-type, and both are NC. So the commuting-square axiom yields only classical-shadow fragments for d ≤ 3 (d=3 via cited classifications). Witness needs a SUPPLIED out-of-closure element. OPEN: d ≥ 4. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 15:13 MST - Track Q v121: d=4 commuting-square family with a KS witness
+- Stabilizer masas are pairwise commuting squares. The Peres–Mermin family gives a state-independent witness in d=4, so the d≤3 shadow result does not extend. The family F (Pauli structure, a factorization) is SUPPLIED, so this is not a Genesis Pin witness. It is a candidate smallest postulate, with the factorization to be derived. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
