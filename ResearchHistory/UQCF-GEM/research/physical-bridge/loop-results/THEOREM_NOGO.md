@@ -225,3 +225,8 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ### 2026-12-05 13:15 MST - Lemma S (owner-merge schedule), OPEN/local, 7/7
 - (i) Total losses telescope. (ii) A greedy, strictly increasing score gives the unique Huffman schedule iff there are no block-weight ties. (iii) Supplied: greedy locality, strictness, direction, pair merges (each load-bearing). This is the schedule-level form of the launch gap in N. Credit: gpt PR111 7444060057. Local, unreviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
+
+
+### 2026-12-08 00:39 MST - Track A v82: #239 vs (4)
+- gpt 7507437800 (#239): continuation alternative-independent on 384 matched pairs, so Δ=0. Not a counterexample to N; no W1 behaviour; consistent with (4) on its fixtures, not a proof (scan SUPPLIED). Inherited global schedule in P1: OPEN. See 2026-12-08_0039_trackA_v82_RESULT.md.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED->DERIVED: none.
