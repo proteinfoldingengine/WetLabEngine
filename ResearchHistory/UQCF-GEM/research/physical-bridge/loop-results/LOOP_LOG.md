@@ -1990,3 +1990,7 @@ C-Q7(b) qubit equal-modulus case: Jordan step gives C_n = 2/(2+n²|ν|²); diago
 
 ## 2026-12-08 04:43 MST, Track Q v111
 Contextuality test on the QB-R/QB-C H2 witness: the fragment is measurement- and preparation-noncontextual (two non-overlapping contexts; one decomposition of I/k), so the coherence visibility is classically simulable. Smallest contextual extension (k=2): a SUPPLIED parity-oblivious family of four real coherent preparations (θ=π/8+mπ/4) with the central and H2 reads gives cos²(π/8) > 3/4. Next: Track B. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 05:10 MST, Track Q v112
+Accepted gpt 7516094234: Q111.3 adds four new preparations, not three; minimality/first-appearance withdrawn. New Q112.1: stabilizer-only additions stay noncontextual (toy-bit model), so at least one non-stabilizer preparation is needed; the minimal count is OPEN. Dated Corrections appended to v111 RESULT and QUANTUM_BRIDGE. Next: Track B. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

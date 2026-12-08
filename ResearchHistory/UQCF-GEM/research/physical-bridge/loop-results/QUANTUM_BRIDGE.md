@@ -385,3 +385,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 04:43 MST - Track Q v111: H2 witness is noncontextual
 - Q111.1/2: the QB-R/QB-C fragment ({P_r}, {P_u, I−P_u}, preparations u, I/k, P_r) admits a measurement- and preparation-noncontextual model; visibility (k−1)/k is classically simulable there. Q111.3 (k=2): adding a SUPPLIED parity-oblivious family of four real coherent preparations at θ=π/8+mπ/4, with no new measurement, gives success cos²(π/8) > 3/4 (PO-RAC), i.e. preparation contextuality. Real form of (G′). Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 05:10 MST - Q111.3 correction (Track Q v112, gpt 7516094234)
+- Q111.3 adds four new coherent preparations (not three); "smallest/first appears" withdrawn (upper-bound construction only). Q112.1: with {M_Z, M_H}, stabilizer additions {P_0,P_1,P_±} stay noncontextual (Spekkens toy bit), so a contextual extension needs at least one non-stabilizer preparation; the minimal count is OPEN. Earlier text unchanged. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
