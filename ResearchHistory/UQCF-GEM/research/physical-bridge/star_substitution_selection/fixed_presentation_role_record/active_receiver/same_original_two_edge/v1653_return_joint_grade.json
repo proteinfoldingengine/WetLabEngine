@@ -1,0 +1,42 @@
+{
+  "repeated_stock_cut": {
+    "precut_offsets": [
+      21,
+      69
+    ],
+    "stock_edits": 171,
+    "sites": 29,
+    "peak": 0,
+    "second_visit_points": {
+      "accepted": 12,
+      "refused": 17
+    },
+    "mixed_site": 6,
+    "changed_grade_role": 2,
+    "ordered_subcovers": 64
+  },
+  "q3": {
+    "precut": [
+      19,
+      18
+    ],
+    "convergence": [
+      23,
+      18
+    ],
+    "common_frames": 9,
+    "point_sources": 10
+  },
+  "prepared_loop": {
+    "return_offsets": [
+      0,
+      2,
+      4
+    ],
+    "joint_answers": [
+      "leaf 1",
+      "refused",
+      "root"
+    ]
+  }
+}

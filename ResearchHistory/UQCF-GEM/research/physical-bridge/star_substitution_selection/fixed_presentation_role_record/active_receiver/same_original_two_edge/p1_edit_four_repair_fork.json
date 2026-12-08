@@ -1,0 +1,430 @@
+{
+  "faithful_canonical_endpoint_by_prefix": [
+    {
+      "possible": 210
+    },
+    {
+      "possible": 210
+    },
+    {
+      "impossible": 84,
+      "possible": 126
+    },
+    {
+      "impossible": 140,
+      "possible": 70
+    },
+    {
+      "impossible": 175,
+      "possible": 35
+    }
+  ],
+  "frames": [
+    {
+      "cuts": [
+        {
+          "cover_trigger": false,
+          "next_masks": [
+            91,
+            63
+          ],
+          "outcomes": {
+            "clean_preserved": 126,
+            "still_incompatible": 84
+          },
+          "rank_excursion": 0,
+          "role": 0,
+          "site": 2
+        },
+        {
+          "cover_trigger": false,
+          "next_masks": [
+            87,
+            63
+          ],
+          "outcomes": {
+            "clean_preserved": 126,
+            "still_incompatible": 84
+          },
+          "rank_excursion": 0,
+          "role": 0,
+          "site": 3
+        },
+        {
+          "cover_trigger": false,
+          "next_masks": [
+            79,
+            63
+          ],
+          "outcomes": {
+            "accepted_erased": 84,
+            "clean_preserved": 126
+          },
+          "rank_excursion": 0,
+          "role": 0,
+          "site": 4
+        },
+        {
+          "cover_trigger": false,
+          "next_masks": [
+            95,
+            59
+          ],
+          "outcomes": {
+            "clean_preserved": 126,
+            "still_incompatible": 84
+          },
+          "rank_excursion": 0,
+          "role": 1,
+          "site": 2
+        },
+        {
+          "cover_trigger": false,
+          "next_masks": [
+            95,
+            55
+          ],
+          "outcomes": {
+            "clean_preserved": 126,
+            "still_incompatible": 84
+          },
+          "rank_excursion": 0,
+          "role": 1,
+          "site": 3
+        },
+        {
+          "cover_trigger": false,
+          "next_masks": [
+            95,
+            47
+          ],
+          "outcomes": {
+            "accepted_original": 84,
+            "clean_preserved": 126
+          },
+          "rank_excursion": 0,
+          "role": 1,
+          "site": 4
+        }
+      ],
+      "external_grade_check": {
+        "clean": 126,
+        "positive_repairs": 84
+      },
+      "frame": 1,
+      "stock_next": [
+        2,
+        0,
+        false
+      ],
+      "structural_search": [
+        {
+          "allowed_rank_excursion": 0,
+          "canonical_endpoint_point_locations": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "number_of_shortest_paths": 1,
+          "one_shortest_path_role_site_operation": [
+            [
+              1,
+              4,
+              "-"
+            ]
+          ],
+          "positive_grade_at_receiver_leaf_reachable": false,
+          "reachable_states": 163,
+          "shortest_faithful_agreement": 1
+        },
+        {
+          "allowed_rank_excursion": 1,
+          "canonical_endpoint_point_locations": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "number_of_shortest_paths": 1,
+          "one_shortest_path_role_site_operation": [
+            [
+              1,
+              4,
+              "-"
+            ]
+          ],
+          "positive_grade_at_receiver_leaf_reachable": false,
+          "reachable_states": 907,
+          "shortest_faithful_agreement": 1
+        }
+      ]
+    },
+    {
+      "cuts": [
+        {
+          "cover_trigger": false,
+          "next_masks": [
+            83,
+            63
+          ],
+          "outcomes": {
+            "clean_preserved": 126,
+            "still_incompatible": 84
+          },
+          "rank_excursion": 0,
+          "role": 0,
+          "site": 3
+        },
+        {
+          "cover_trigger": false,
+          "next_masks": [
+            75,
+            63
+          ],
+          "outcomes": {
+            "accepted_erased": 84,
+            "clean_preserved": 126
+          },
+          "rank_excursion": 0,
+          "role": 0,
+          "site": 4
+        },
+        {
+          "cover_trigger": true,
+          "next_masks": [
+            91,
+            55
+          ],
+          "outcomes": {
+            "clean_preserved": 126,
+            "still_incompatible": 84
+          },
+          "rank_excursion": 1,
+          "role": 1,
+          "site": 3
+        },
+        {
+          "cover_trigger": true,
+          "next_masks": [
+            91,
+            47
+          ],
+          "outcomes": {
+            "accepted_original": 84,
+            "clean_preserved": 126
+          },
+          "rank_excursion": 1,
+          "role": 1,
+          "site": 4
+        }
+      ],
+      "external_grade_check": {
+        "clean": 126,
+        "positive_repairs": 84
+      },
+      "frame": 2,
+      "stock_next": [
+        3,
+        0,
+        false
+      ],
+      "structural_search": [
+        {
+          "allowed_rank_excursion": 0,
+          "canonical_endpoint_point_locations": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "number_of_shortest_paths": 1,
+          "one_shortest_path_role_site_operation": [
+            [
+              0,
+              2,
+              "+"
+            ],
+            [
+              1,
+              4,
+              "-"
+            ]
+          ],
+          "positive_grade_at_receiver_leaf_reachable": false,
+          "reachable_states": 163,
+          "shortest_faithful_agreement": 2
+        },
+        {
+          "allowed_rank_excursion": 1,
+          "canonical_endpoint_point_locations": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "number_of_shortest_paths": 1,
+          "one_shortest_path_role_site_operation": [
+            [
+              1,
+              4,
+              "-"
+            ]
+          ],
+          "positive_grade_at_receiver_leaf_reachable": false,
+          "reachable_states": 907,
+          "shortest_faithful_agreement": 1
+        }
+      ]
+    },
+    {
+      "cuts": [
+        {
+          "cover_trigger": false,
+          "next_masks": [
+            67,
+            63
+          ],
+          "outcomes": {
+            "accepted_erased": 84,
+            "clean_preserved": 126
+          },
+          "rank_excursion": 0,
+          "role": 0,
+          "site": 4
+        },
+        {
+          "cover_trigger": true,
+          "next_masks": [
+            83,
+            47
+          ],
+          "outcomes": {
+            "accepted_original": 84,
+            "clean_preserved": 126
+          },
+          "rank_excursion": 1,
+          "role": 1,
+          "site": 4
+        }
+      ],
+      "external_grade_check": {
+        "clean": 126,
+        "positive_repairs": 84
+      },
+      "frame": 3,
+      "stock_next": [
+        4,
+        0,
+        false
+      ],
+      "structural_search": [
+        {
+          "allowed_rank_excursion": 0,
+          "canonical_endpoint_point_locations": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "number_of_shortest_paths": 2,
+          "one_shortest_path_role_site_operation": [
+            [
+              0,
+              2,
+              "+"
+            ],
+            [
+              0,
+              3,
+              "+"
+            ],
+            [
+              1,
+              4,
+              "-"
+            ]
+          ],
+          "positive_grade_at_receiver_leaf_reachable": false,
+          "reachable_states": 163,
+          "shortest_faithful_agreement": 3
+        },
+        {
+          "allowed_rank_excursion": 1,
+          "canonical_endpoint_point_locations": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "number_of_shortest_paths": 1,
+          "one_shortest_path_role_site_operation": [
+            [
+              1,
+              4,
+              "-"
+            ]
+          ],
+          "positive_grade_at_receiver_leaf_reachable": false,
+          "reachable_states": 907,
+          "shortest_faithful_agreement": 1
+        }
+      ]
+    }
+  ],
+  "grade_reader_calls_from_worker": 0,
+  "stock_edits": 13,
+  "structural_certificate_calls_from_worker": 0,
+  "without_grade_write_at_frame_four": {
+    "source_mass_erased": 84,
+    "unchanged_grade": 126
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "relay": {
+    "stock_edits": 13,
+    "whole_table_return": 10,
+    "gain_edits": [
+      1,
+      6,
+      7,
+      8,
+      9
+    ],
+    "point_sources_required": {
+      "0": [],
+      "1": [
+        6
+      ],
+      "2": [
+        6,
+        7
+      ],
+      "3": [
+        6,
+        8
+      ],
+      "4": [
+        1,
+        6,
+        9
+      ],
+      "5": [],
+      "6": []
+    },
+    "quarter_grid_sources": 210,
+    "schedules_per_source": 32,
+    "first_unfaithful_edit": {
+      "0": 1675,
+      "1": 1344,
+      "6": 2448,
+      "7": 560,
+      "8": 462,
+      "9": 231
+    },
+    "first_equal_array_when_first_write_missed": 4,
+    "matched_first_gain": [
+      {
+        "leaf_amount": "0",
+        "refused": false,
+        "whole_parent_on_refusal_faithful": true
+      },
+      {
+        "leaf_amount": "1/4",
+        "refused": true,
+        "whole_parent_on_refusal_faithful": false
+      },
+      {
+        "leaf_amount": "1/2",
+        "refused": true,
+        "whole_parent_on_refusal_faithful": false
+      },
+      {
+        "leaf_amount": "3/4",
+        "refused": true,
+        "whole_parent_on_refusal_faithful": false
+      },
+      {
+        "leaf_amount": "1",
+        "refused": true,
+        "whole_parent_on_refusal_faithful": true
+      }
+    ],
+    "frame_four_current_dispute": null,
+    "frame_four_reconstructed_site": 1,
+    "current_cover_test": {
+      "clean_gain": 519,
+      "loss": 1050,
+      "repaired_empty_gain": 531
+    },
+    "grade_calls_in_observed_stock_normalizer": 0
+  },
+  "donor_control": {
+    "raw_at_site": [
+      "5/8",
+      "3/8"
+    ],
+    "common_subtree_amount": "7/8",
+    "receiver_after": [
+      "1/8",
+      "7/8"
+    ]
+  }
+}

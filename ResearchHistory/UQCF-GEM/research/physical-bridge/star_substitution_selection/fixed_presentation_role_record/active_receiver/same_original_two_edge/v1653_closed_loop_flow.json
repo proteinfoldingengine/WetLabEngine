@@ -1,0 +1,54 @@
+{
+  "controls": [
+    {
+      "unlabeled_flow_shapes": 3,
+      "matched_root_prefix_edits": 0,
+      "matched_framewise_root_patterns": 1,
+      "matched_framewise_unlabeled_shapes": 1,
+      "depth": 1,
+      "sites": 3,
+      "withdrawals": 2,
+      "distinct_flows": 4,
+      "common_two_positive_root_receipts": 1,
+      "distinct_root_transcripts": 4,
+      "ordered_loop_pairs_checked": 16
+    },
+    {
+      "unlabeled_flow_shapes": 10,
+      "matched_root_prefix_edits": 4,
+      "matched_framewise_root_patterns": 6,
+      "matched_framewise_unlabeled_shapes": 2,
+      "depth": 2,
+      "sites": 7,
+      "withdrawals": 6,
+      "distinct_flows": 25,
+      "common_two_positive_root_receipts": 16,
+      "distinct_root_transcripts": 4,
+      "ordered_loop_pairs_checked": 625
+    },
+    {
+      "unlabeled_flow_shapes": 66,
+      "matched_root_prefix_edits": 10,
+      "matched_framewise_root_patterns": 116,
+      "matched_framewise_unlabeled_shapes": 7,
+      "depth": 3,
+      "sites": 15,
+      "withdrawals": 14,
+      "distinct_flows": 676,
+      "common_two_positive_root_receipts": 625,
+      "distinct_root_transcripts": 4,
+      "ordered_loop_pairs_checked": 0
+    }
+  ],
+  "stock": {
+    "whole_call": true,
+    "precut_offsets": [
+      21,
+      69
+    ],
+    "donor_amounts": [
+      12,
+      0
+    ]
+  }
+}

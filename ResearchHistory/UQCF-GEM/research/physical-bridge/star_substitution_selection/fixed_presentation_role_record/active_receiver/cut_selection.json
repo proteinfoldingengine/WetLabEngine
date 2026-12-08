@@ -1,0 +1,112 @@
+{
+  "choices": {
+    "all_legal": {
+      "0": {
+        "empty_loss": 0,
+        "gain": 32357,
+        "positive_loss": 0,
+        "stop": 7236
+      },
+      "1": {
+        "empty_loss": 10833,
+        "gain": 38404,
+        "positive_loss": 23589,
+        "stop": 0
+      },
+      "many": {
+        "empty_loss": 35773,
+        "gain": 44260,
+        "positive_loss": 78711,
+        "stop": 0
+      }
+    },
+    "all_positive": {
+      "0": {
+        "empty_loss": 36126,
+        "gain": 79877,
+        "positive_loss": 0,
+        "stop": 7236
+      },
+      "1": {
+        "empty_loss": 5458,
+        "gain": 17495,
+        "positive_loss": 49922,
+        "stop": 0
+      },
+      "many": {
+        "empty_loss": 5022,
+        "gain": 17649,
+        "positive_loss": 52378,
+        "stop": 0
+      }
+    },
+    "at_executed_loss_parent": {
+      "0": {
+        "empty_loss": 38680,
+        "gain": 0,
+        "positive_loss": 0,
+        "stop": 0
+      },
+      "1": {
+        "empty_loss": 5129,
+        "gain": 0,
+        "positive_loss": 65266,
+        "stop": 0
+      },
+      "many": {
+        "empty_loss": 2797,
+        "gain": 0,
+        "positive_loss": 37034,
+        "stop": 0
+      }
+    },
+    "entry_legal": {
+      "0": {
+        "empty_loss": 0,
+        "gain": 3193,
+        "positive_loss": 0,
+        "stop": 608
+      },
+      "1": {
+        "empty_loss": 0,
+        "gain": 0,
+        "positive_loss": 0,
+        "stop": 0
+      },
+      "many": {
+        "empty_loss": 0,
+        "gain": 300,
+        "positive_loss": 3135,
+        "stop": 0
+      }
+    },
+    "entry_positive": {
+      "0": {
+        "empty_loss": 0,
+        "gain": 3193,
+        "positive_loss": 0,
+        "stop": 608
+      },
+      "1": {
+        "empty_loss": 0,
+        "gain": 0,
+        "positive_loss": 0,
+        "stop": 0
+      },
+      "many": {
+        "empty_loss": 0,
+        "gain": 300,
+        "positive_loss": 3135,
+        "stop": 0
+      }
+    }
+  },
+  "stats": {
+    "calls": 7236,
+    "empty_loss": 46606,
+    "observations": 271163,
+    "positive_loss": 102300,
+    "shallow_keys": 1424,
+    "shallow_keys_with_different_deep_inputs": 1120
+  }
+}

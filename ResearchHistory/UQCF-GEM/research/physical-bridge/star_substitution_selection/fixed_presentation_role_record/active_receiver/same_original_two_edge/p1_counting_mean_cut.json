@@ -1,0 +1,56 @@
+{
+  "original_driver": {
+    "cases": 4,
+    "actual_ray_inputs": [
+      "pa",
+      "pc",
+      "pa",
+      "pc",
+      "pa",
+      "pc",
+      "pa",
+      "pc"
+    ],
+    "returned_keys": [
+      "case_count",
+      "fine_response_coarse_map",
+      "fitted_parameters",
+      "max_projective_response_mismatch",
+      "max_source_pushforward_error",
+      "min_projective_response_mismatch",
+      "per_case_projective_mismatch",
+      "verdict"
+    ]
+  },
+  "relay": {
+    "stock_cut_ranks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cut_four_distinct_bare_states": 1,
+    "distinct_restricted_fields": 1,
+    "distinct_normalized_means": 65,
+    "cosine_squared": "(20*t + 23)**2/(28*(16*t**2 + 32*t + 19))",
+    "mismatch_alias": [
+      "1/8",
+      "37/92"
+    ],
+    "shared_mismatch": 0.033947102122,
+    "zero_mismatch_at": "1/4",
+    "balanced_equation_controls": 40
+  },
+  "blocks": {
+    "leaf_subset_rank_counts": {
+      "1": 11,
+      "2": 20
+    },
+    "all_retained_parents_hit_control_rank": 1,
+    "coarse_singleton_rank": 0
+  }
+}

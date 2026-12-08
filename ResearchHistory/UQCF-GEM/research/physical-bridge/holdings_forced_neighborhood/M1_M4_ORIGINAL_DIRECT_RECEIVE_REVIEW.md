@@ -1,0 +1,10 @@
+# Independent review: original-holdings direct receiver routes
+
+**ACCEPTED**, Gemini 3.1 Pro Preview. [Reviewed science](https://github.com/proteinfoldingengine/WetLabEngine/commit/8bdea4771c32fbbd581d2ab997ecf2f12063f8e7) · [Workflow](https://github.com/proteinfoldingengine/WetLabEngine/commit/125741624abc21e3fe484be8f03cbe0cfcebc510) · [Run 47757770510, attempt 1](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47757770510).
+
+Both stock no-seed routes reach a unique completed tree at the final live Y-dependent M4 write without any post-receive repair. In the 224 matched panels (448 stock runs), the named recipient is the same across 176 panels and differs across 48. The terminal bare shape is determined even when pairing changes. Omitting the balancing packet reaches the same rank seven but leaves extra full rows and fails topology. Setup and packet stay at rank eight; the final clone drops to seven with false safe/exact flags. No claim of validity at every intermediate, a fixed named recipient in every presentation, native selection or firing, physical geometry, or receiver phase.
+
+- [m1-m4-original-direct-receive-review 16033366706](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47757770510/artifacts/16033366706): `sha256:8e3652519b4196d62e3a2c251933832b380cc966a3b09ab7ff6dafb2a0c48365`
+- [m1-m4-original-direct-receive-publication 16033068513](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47757770510/artifacts/16033068513): `sha256:9bae5e59d03d0c635d7a50813e7baf9b4b474361a6c9cd75e124e99bb757bb8a`
+
+Both ZIP digests and every member in the publication manifest were verified; local replay, frozen sources, rebuilt prompt and request/response bytes match. Prompt SHA-256 `d81f23890745273007e9a18f239d0f61b41c2d03474f0913664127a7392f1fe9`; raw response SHA-256 `8a3f6ed7b03394c1e65b94ffa0b94d0e2abade9320a0f4bdb37d3e73f091fd66`.

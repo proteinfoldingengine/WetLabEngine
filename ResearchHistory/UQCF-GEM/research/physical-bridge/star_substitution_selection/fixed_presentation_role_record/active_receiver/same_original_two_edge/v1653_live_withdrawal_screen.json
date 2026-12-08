@@ -1,0 +1,87 @@
+{
+  "census": {
+    "checkpoint": 63,
+    "structural_moves": 33,
+    "point_sources": 23,
+    "irrecoverable_at_probe": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "viable_source_move_pairs": 528,
+    "irreversible_pairs": 11,
+    "witnessed_recoverable_pairs": 517,
+    "donor_source": 10,
+    "donor_irreversible_moves": [
+      [
+        2,
+        2,
+        false
+      ]
+    ],
+    "distinct_veto_subsets": 16
+  },
+  "local_tests": [
+    {
+      "sites": 23,
+      "spacers": 0,
+      "matching_radius": 1,
+      "first_different_distance": 2,
+      "source": 10,
+      "two_runs": [
+        {
+          "forks": 1,
+          "precut": 71,
+          "complete_stock_edits": 129
+        },
+        {
+          "forks": 2,
+          "precut": 63,
+          "complete_stock_edits": 109
+        }
+      ]
+    },
+    {
+      "sites": 27,
+      "spacers": 2,
+      "matching_radius": 3,
+      "first_different_distance": 4,
+      "source": 14,
+      "two_runs": [
+        {
+          "forks": 1,
+          "precut": 83,
+          "complete_stock_edits": 149
+        },
+        {
+          "forks": 2,
+          "precut": 75,
+          "complete_stock_edits": 129
+        }
+      ]
+    },
+    {
+      "sites": 39,
+      "spacers": 8,
+      "matching_radius": 9,
+      "first_different_distance": 10,
+      "source": 26,
+      "two_runs": [
+        {
+          "forks": 1,
+          "precut": 119,
+          "complete_stock_edits": 209
+        },
+        {
+          "forks": 2,
+          "precut": 111,
+          "complete_stock_edits": 189
+        }
+      ]
+    }
+  ]
+}

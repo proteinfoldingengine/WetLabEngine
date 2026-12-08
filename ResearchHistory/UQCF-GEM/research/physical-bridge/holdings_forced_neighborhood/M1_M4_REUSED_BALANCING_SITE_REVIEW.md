@@ -1,0 +1,10 @@
+# Independent review of the reused balancing site
+
+**ACCEPTED**, Gemini 3.1 Pro Preview. [Reviewed science](https://github.com/proteinfoldingengine/WetLabEngine/commit/3802b6829560d9a749bd05216b7c11b7aa5049e9) · [Workflow](https://github.com/proteinfoldingengine/WetLabEngine/commit/95132c6531ea307021fd066b7e96785bd8ffc491) · [Run 47754008839, attempt 1](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47754008839).
+
+Verified the no-destination supplied stock packet, its actual endpoint as input to the M4 path, rank seven throughout, the 17-site result, the single surviving receiver row, and both distinct final shapes. The omission controls preserve rank yet fail the relay and leave three copies of the full support. The original refusal-contract flags are preserved. The result derives one membership, not the whole seed or the handoff. The review response uses “physical bridge” for the packet-to-worker composition; the evidence supports only a software/combinatorial composition. No measured or derived physical interaction, time, or phase readout follows.
+
+- [m1-m4-reused-balancing-site-review 16031626042](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47754008839/artifacts/16031626042): `sha256:5bec2df4d7ca93188fa949aa111d71bd35e82a5f05404c5cdad048d9bea37a54`
+- [m1-m4-reused-balancing-site-publication 16030918425](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47754008839/artifacts/16030918425): `sha256:75fd7a135dff0ae27dd31379151ba810419d032883ca55630c4953ede16f12f7`
+
+Both archive digests, every publication manifest member, exact local replay, pinned source, rebuilt prompt and archived raw request/response verified. Prompt SHA-256 `4821b7f8378f3ce97a248831bf25eb97e64babb3fb1a24e6ffc441a05d72ff9f`; raw response SHA-256 `c391cb2d5db54ec4a8033b02755e166199e06c99f0eba92d32a78c4122b6dabf`.

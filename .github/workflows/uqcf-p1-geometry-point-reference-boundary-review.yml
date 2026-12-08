@@ -1,0 +1,63 @@
+name: UQCF P1 geometry point-reference boundary review
+on:
+  push:
+    branches: [research/clip-active-receiver]
+    paths:
+      - '.github/workflows/uqcf-p1-geometry-point-reference-boundary-review.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: &checkout
+          ref: ${{ github.sha }}
+          fetch-depth: 20
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/same_original_two_edge
+            ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent
+            ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary
+            ResearchHistory/UQCF-GEM/demos/v16.22-response-selection-closure
+            ResearchHistory/UQCF-GEM/demos/v15.40-global-balance-geometry-specificity
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.11"
+      - run: python -m pip install sympy==1.13.3 mpmath==1.3.0
+      - run: python3 -B .github/scripts/uqcf_p1_geometry_point_reference_boundary_review.py replay
+      - name: Request independent whole-argument review
+        run: python3 -B .github/scripts/uqcf_p1_geometry_point_reference_boundary_review.py review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: p1-geometry-point-reference-boundary-review
+          path: uqcf_p1_geometry_point_reference_boundary_evidence/
+          if-no-files-found: error
+  audit:
+    needs: review
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with: *checkout
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: p1-geometry-point-reference-boundary-review
+          path: uqcf_p1_geometry_point_reference_boundary_evidence/
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.11"
+      - run: python -m pip install sympy==1.13.3 mpmath==1.3.0
+      - run: python3 -B .github/scripts/uqcf_p1_geometry_point_reference_boundary_review.py audit
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: p1-geometry-point-reference-boundary-publication
+          path: uqcf_p1_geometry_point_reference_boundary_evidence/publication.json
+          if-no-files-found: error

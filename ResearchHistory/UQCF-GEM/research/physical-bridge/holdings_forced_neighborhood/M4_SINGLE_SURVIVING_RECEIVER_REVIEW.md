@@ -1,0 +1,10 @@
+# Independent review: one surviving receiver record
+
+**ACCEPTED** by Gemini 3.1 Pro Preview. [Science 3d479152](https://github.com/proteinfoldingengine/WetLabEngine/commit/3d479152bbd9fb21bf1a4f3434f60cebb0709f50) · [Workflow 9b2cacb2](https://github.com/proteinfoldingengine/WetLabEngine/commit/9b2cacb212c44dbdf4eb101ab9259d0379b3dadb) · [Run 47750029465, attempt 1](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47750029465).
+
+The original worker and verifier confirm 48 paired runs: fourth request resets the former holder and balancing row to common records; only the recipient of the earlier transfer still distinguishes the arms. Each completed case has one named compatible tree, retaining its earlier distinct bare shape. The reviewer validates the two phase-lift controls, with the important limit that the classical read set does not select a local versus joint quantum lift. The response's 16/18 counts are total path lengths (fourth call contributes four/six), not lengths of the fourth call alone. No phase, native triggering or physical edge formation has been established.
+
+- [m4-single-surviving-receiver-review 16029688099](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47750029465/artifacts/16029688099): `sha256:e85df4cd1e6462c3f29acd714bde754041ead51915a6ac6d2298666cdb92217c`
+- [m4-single-surviving-receiver-publication 16029248762](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47750029465/artifacts/16029248762): `sha256:de372b1456de531ae4768b6f766e2da7446e80d0eeeac8ba43a0b079117470ae`
+
+Both ZIP digests and every publication manifest member were verified after download. Pinned source, independent exact local replay, rebuilt prompt, archived request, and raw response all match. Prompt SHA-256 `44f0cc809cba34257afadb7e05c871f9f1bc2e8c4d5037e87deb1d6d79da5fec`; response SHA-256 `38641fffecae42770212cbfcfdd75f3eaa4ad9c8867b06684304a01dc694f15f`.
