@@ -1,0 +1,9 @@
+# Necessary condition for a compulsory loss before the boundary
+
+Let the fixed root hold a finite alphabet. Every other row is a nonempty proper subset. A maximal nonroot row is one that has no strictly larger nonroot row containing it. If even one maximal row occurs at only one site, there is a legal path to the boundary that never deletes a label anywhere.
+
+Proof. Call the unique maximal row M. Its only strict superset among all sites is the root, and it has no equal peer. Adding any missing label to M preserves every previous inclusion: M still contains every former lower row, and the root still contains its extension. No peer can contain the enlarged row because it would already have contained M. Thus each proper extension is again uniquely maximal. Induction gives a path of exactly the number of missing labels, ending when this site first equals the full root. All moves are gains, including the boundary edge.
+
+Consequently if a designated loss must occur before any possible exit under the archived rule, each initial maximal nonroot holding must occur at least twice. All-distinct finite preparations always have an avoiding route to the boundary. The boundary has no archived continuation. This result says nothing about what happens thereafter or whether some other histories from such starts form equal pairs. The condition is necessary only. The forced and control preparations above both satisfy it and differ on compulsory release.
+
+The prospective finite check examined every 3-label state at 3 and 4 nonroot sites (1,512 ordered states), including 2,130 uniquely maximal row occurrences. Every one of their 2,535 possible immediate gains was legal. All 810 proper extensions preserved unique maximality; the other 1,725 reached the boundary. The general statement follows from the inclusion proof. The next parsimony question is how much additional structure beyond the necessary paired maxima the two-step release actually requires.
