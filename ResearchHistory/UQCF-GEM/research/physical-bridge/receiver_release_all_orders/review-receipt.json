@@ -1,0 +1,32 @@
+{
+  "attempt": "1",
+  "head": "98d7527ff5096d08c2da9f4338c1b9ce3c212774",
+  "prompt_sha256": "e67008399153e10899929169570f83872538f92a8bba8be4ab87be399a15b348",
+  "registration": "5983d6bca51b8272c05fb91a11b4528c408f9ea6",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "ef8a7435c734781fdf5e37bf8cd4cf31908510f7ef6fa47c3a3a6a76fc06cd5c",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48104392135",
+  "science": "7c3a6b7309c07943db6abb8901465ad6a9871672",
+  "verdict": {
+    "counterexamples": [
+      "The 4-site cycle is provided as a directly checkable avoiding behavior, demonstrating that the source can legally lose and regain a label forever without the receiver or protector changing."
+    ],
+    "findings": [
+      "The finite graph enumeration correctly implements the matching and maximality conventions without a step cutoff, evaluating all paths.",
+      "Boundary handling correctly distinguishes unresolved boundary exits from in-domain avoiding paths, treating exits before release as unresolved rather than successes or intrinsic failures.",
+      "Rank verification is successfully implemented via a least-fixed-point inevitability computation (independent induction) that matches the infinite-horizon algorithm.",
+      "The 84 reachability contrasts are successfully identified and reported, demonstrating that changing one source bit can enable or disable in-domain release.",
+      "The 552 avoiding starts are correctly grouped and analyzed, confirming that for each start, release is attainable, but there are also infinite avoiding paths and paths to genuinely quiet states.",
+      "The shortest path and frozen duplicate proof are clearly explained, showing how equal rows freeze each other and prevent the receiver from losing the protected label.",
+      "The distinction between reachability, intrinsic partner selection, fairness, and physical launch is well-articulated, emphasizing that the model provides alternatives without dictating physical choices or probabilities."
+    ],
+    "limitations": [
+      "The finite graph covers arbitrary execution lengths but is restricted to the four registered model sizes.",
+      "Boundary exits before release remain unresolved, meaning the outcome in a larger domain is not determined by this test.",
+      "The analysis does not supply an internally selected physical launch, leaving the actual physical event selection conditional on progress open."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}

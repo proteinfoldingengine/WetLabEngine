@@ -1,0 +1,177 @@
+{
+  "four_site_cycle": {
+    "cycle": [
+      [
+        7,
+        13,
+        1
+      ],
+      [
+        3,
+        13,
+        1
+      ],
+      [
+        7,
+        13,
+        1
+      ]
+    ],
+    "edits": [
+      [
+        0,
+        -4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "target": [
+      1,
+      -1
+    ]
+  },
+  "profile_bits": [
+    "reachable",
+    "avoiding_infinite",
+    "avoiding_quiet",
+    "avoiding_exit",
+    "inevitable"
+  ],
+  "sizes": [
+    {
+      "blocked_side_profiles": {},
+      "counts": {
+        "matched_pairs": 72,
+        "only_one_can_release_in_domain": 0,
+        "only_one_guaranteed": 0,
+        "pair_label_comparisons": 30,
+        "pairs_with_one_sided_guarantee": 0
+      },
+      "examples": {},
+      "labels": 3,
+      "nonroot_sites": 3,
+      "profiles": {
+        "all_comparison_sides": {
+          "00110": 6,
+          "01110": 54
+        },
+        "one_sided_release_starts": {}
+      }
+    },
+    {
+      "blocked_side_profiles": {},
+      "counts": {
+        "matched_pairs": 252,
+        "only_one_can_release_in_domain": 0,
+        "only_one_guaranteed": 0,
+        "pair_label_comparisons": 168,
+        "pairs_with_one_sided_guarantee": 0
+      },
+      "examples": {},
+      "labels": 3,
+      "nonroot_sites": 4,
+      "profiles": {
+        "all_comparison_sides": {
+          "00100": 36,
+          "00110": 150,
+          "01110": 150
+        },
+        "one_sided_release_starts": {}
+      }
+    },
+    {
+      "blocked_side_profiles": {},
+      "counts": {
+        "matched_pairs": 2016,
+        "only_one_can_release_in_domain": 0,
+        "only_one_guaranteed": 0,
+        "pair_label_comparisons": 756,
+        "pairs_with_one_sided_guarantee": 0
+      },
+      "examples": {},
+      "labels": 4,
+      "nonroot_sites": 3,
+      "profiles": {
+        "all_comparison_sides": {
+          "01110": 576,
+          "11110": 936
+        },
+        "one_sided_release_starts": {
+          "11110": 60
+        }
+      }
+    },
+    {
+      "blocked_side_profiles": {
+        "01110": 84
+      },
+      "counts": {
+        "matched_pairs": 15120,
+        "only_one_can_release_in_domain": 84,
+        "only_one_guaranteed": 0,
+        "pair_label_comparisons": 9792,
+        "pairs_with_one_sided_guarantee": 0
+      },
+      "examples": {
+        "reachability_contrast_boundary_True": {
+          "blocked": [
+            3,
+            6,
+            2,
+            3
+          ],
+          "blocked_closure": {
+            "exit_edges": 5,
+            "states": 10
+          },
+          "enabled": [
+            1,
+            6,
+            2,
+            3
+          ],
+          "enabled_trace": {
+            "path": [
+              [
+                1,
+                8
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                -2
+              ],
+              [
+                1,
+                -2
+              ]
+            ]
+          },
+          "label": 2
+        }
+      },
+      "labels": 4,
+      "nonroot_sites": 4,
+      "profiles": {
+        "all_comparison_sides": {
+          "00100": 576,
+          "00110": 48,
+          "01110": 9468,
+          "11110": 9492
+        },
+        "one_sided_release_starts": {
+          "11110": 492
+        }
+      }
+    }
+  ]
+}
