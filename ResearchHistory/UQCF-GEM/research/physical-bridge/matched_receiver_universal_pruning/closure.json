@@ -1,0 +1,30 @@
+[
+  {
+    "eligible_pairs": 48,
+    "initial_ties": 18,
+    "labels": 3,
+    "nonroot_sites": 3,
+    "pair_reachable_state_checks_including_start": 132
+  },
+  {
+    "eligible_pairs": 156,
+    "initial_ties": 48,
+    "labels": 3,
+    "nonroot_sites": 4,
+    "pair_reachable_state_checks_including_start": 390
+  },
+  {
+    "eligible_pairs": 348,
+    "initial_ties": 216,
+    "labels": 4,
+    "nonroot_sites": 3,
+    "pair_reachable_state_checks_including_start": 1344
+  },
+  {
+    "eligible_pairs": 2148,
+    "initial_ties": 1104,
+    "labels": 4,
+    "nonroot_sites": 4,
+    "pair_reachable_state_checks_including_start": 7776
+  }
+]
