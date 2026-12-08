@@ -2014,3 +2014,7 @@ Pending wording corrections after the Av85 post. "Not linear" is scoped to "not 
 
 ## 2026-12-08 07:42 MST, Track A v86
 gpt 7520465875 (PR #243, pre-cut reader audit): no counterexample to N. A86.1: support-only accept/refuse bits, even queried adaptively, are constant on a∈(0,1) (at a = 1 the support changes, a scope question). A86.2: a linear reader recovers a iff L(e4−e1)≠0, which forces an asymmetric restriction pair; gpt's pattern "4 on donor, not on receiver" is one solution. Restriction and reader are SUPPLIED. The native normalizer path has Δ=0 on these fixtures. (4) is OPEN. Classical shadow, no witness. SUPPLIED: restriction (D,R), numerical reader, path grading. Cutoff 7520465875 at 2247. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 08:16 MST, Track Q v115
+In the ZX fragment {M_Z, M_H; P_0, P_1, P_+}, inherited CE steps act as Bloch projections. Read-aligned steps stay in the noncontextual square |z|+|x|≤1. One off-axis pinching at angle θ to the reads yields a contextual preparation iff θ∉(π/4)Z, max (1+√2)/2. SUPPLIED: reads, carrier, stabilizer preparations, step basis angle θ (forbidden observer-selected basis). No PR111 post. Cutoff 7520465875 at 2247 (no new comments). Next: Track B. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -395,3 +395,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 06:13 MST - Track Q v113: one non-stabilizer preparation suffices
 - Q113.1: the stabilizer ZX fragment with {M_Z, M_H} has a unique preparation-NC model (the toy bit, μ_στ=(1+σz+τx)/4); no outcome determinism is assumed. Q113.2: adding one off-axis pure ψ=(c,s) gives μ(ψ)=(1−|c|−|s|)/4<0 at the opposite corner, so the fragment is contextual. The Q112.1 minimal count is 1 (given P_−). With ψ alone and no P_−: OPEN. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 08:16 MST - Track Q v115: the contextuality witness needs a supplied step–read angle
+- The fragment is NC iff every prepared point satisfies |z|+|x|≤1 (from the v113 Correction). CEs on M_2 act as Bloch projections. Read-aligned steps preserve S, so there is no witness. One off-axis pinching at angle θ gives a witness iff θ∉(π/4)Z, with max |z|+|x| = (1+√2)/2 at θ=π/8+mπ/4. θ is a SUPPLIED basis relation, on the forbidden-import list. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
