@@ -1,0 +1,7 @@
+# Eight-site live parent-removal replay
+
+This review tests whether a parent-only deletion seen in an archived M1 path was executed during forward packet delivery. The frozen package contains the exact replay programs, the archived code, the witness, the plans and the expected byte-level outputs. Its SHA-256 is `af1aeb287aaeb488a4aa7f33f876fdf51e4a6504072b1724c1bc0b0420cda72d`. The source revision is `63bdb1e6c38b13385213e3003b1415374914afb4`.
+
+The author reports 3,360 M1 certificates across two mirrored eight-site fixtures and four targets. At target 3, 120 of 840 numberings produce the exact parent deletion in the returned history. In a separate intervention, imposing the parent prune at 1,164 eligible intermediate frames leaves a child without parent support after the pending writes resume. Occurrence inside the forward packet, presentation invariance and generalization beyond these fixtures are separate claims. The earlier five-row review and the private analytical reading are not execution receipts for this test.
+
+Extract the package and run `python3 -B followup.py > result.json`. Compare the output with `followup_evidence.json`. To reproduce the baseline run `python3 -B trace.py` and compare its output with `evidence.json`. The project review must independently replay the pinned package, submit the code and actual outputs to Gemini, and verify the replay and raw review on a separate runner. Preserve an adverse verdict if returned.
