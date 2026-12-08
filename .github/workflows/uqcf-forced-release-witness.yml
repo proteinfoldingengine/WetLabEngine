@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: ${{ github.sha }}
-          fetch-depth: 11
+          fetch-depth: 32
           persist-credentials: false
           sparse-checkout: |
             .github/scripts
@@ -27,7 +27,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_only_causal_pair
-      - name: Replay forced and avoiding traces and request independent scientific review
+      - name: Replay source switch and maximal-row obstruction and request independent scientific review
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 -B ResearchHistory/UQCF-GEM/research/physical-bridge/forced_protected_release/review.py review
@@ -45,7 +45,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: ${{ github.sha }}
-          fetch-depth: 11
+          fetch-depth: 32
           persist-credentials: false
           sparse-checkout: |
             .github/scripts
