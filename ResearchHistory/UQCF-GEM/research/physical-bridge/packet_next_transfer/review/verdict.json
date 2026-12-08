@@ -1,0 +1,20 @@
+{
+  "counterexamples": [],
+  "findings": [
+    "The stock scan order perfectly predicts the sequence of primitive gains in all 768 scored invocations, regardless of the imposed parent loss.",
+    "The parent-support gating hypothesis fails: the unsupported leaf A gains the label in both the A-only and AB-marked loss arms.",
+    "The ordinary and loss arms produce identical suffixes of primitive changes in all 384 matched pairs.",
+    "The 24 label permutations yield identical normalized digests, confirming exactly 32 genuinely distinct configurations before renaming.",
+    "The exact prior paths from #238 are matched in all 96 comparisons.",
+    "In the A-only and AB-marked loss arms, zero compatible maps remain at the end of the sequence, and zero maps are compatible with the final snapshot alone.",
+    "The read-only observer successfully reproduced the full unobserved ordinary record on every ordinary arm without altering the outcome."
+  ],
+  "limitations": [
+    "The test is limited to the single-packet route and the specific M1 tree family.",
+    "The outcome leaves open the possibility of other rules, other tree shapes, and the physical working hypothesis.",
+    "A gain records a membership change and does not identify a physical carrier or direction of travel.",
+    "The failure of this specific gate does not establish spontaneous topology formation."
+  ],
+  "missing_assumptions": [],
+  "verdict": "ACCEPTED"
+}
