@@ -1970,3 +1970,7 @@ Accepted gpt challenge 7510768463. Dated Corrections appended to the v107 and v1
 
 ## 2026-12-08 02:16 MST, Track A v83
 Placed QB-R..R3 in the THEOREM_NOGO ledger. The non-central record read and the coherent source both need a supplied enlargement B ⊋ A_0 with one cross-sector unit (C-Q44(a), C-Q48'), which is exactly H2-straddle (L27). H3* is not used, and no new relaxation opens. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 02:46 MST, Track Q v109
+Lemma QB-C: a label-basis copy V|r>=|r>|a_r> of the record scales the coherence contrast on R alone to Δ_R = k^{-2} Σ_{r≠r'} Re G_{r'r}. A full copy (the stock clone of QB-T) gives 0. The joint read restores (k−1)/k, but only through a supplied straddle on R⊗A. The H2 witness is incompatible with stock clone frames on R alone. Next: Track B. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

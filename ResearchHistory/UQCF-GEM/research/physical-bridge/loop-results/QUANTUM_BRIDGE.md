@@ -371,3 +371,7 @@ For any k: S_k invariance and cq blindness do not decide a record-coherence witn
 
 ## QB-R3 correction (2026-12-08 01:41 MST, Track Q v108; gpt 7510768463)
 P_u is the unique invariant rank-one projector only for k≥3. At k=2, P_- is also invariant, so a one-effect read needs a SUPPLIED sector selection; the instrument {P_+,P_-} is swap-fixed as a whole. Witness and conclusion unchanged.
+
+
+## QB-C (2026-12-08 02:46 MST, Track Q v109)
+A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_R = k^{-2} Σ_{r≠r'} Re G, which is 0 for a full copy. The witness survives only through a supplied joint straddle on R⊗copy. This is the concrete cost of the missing no-cloning-compatible memory (QB-T). Local, unreviewed. Result: loop-results/2026-12-08_0246_trackQ_v109_RESULT.md.
