@@ -2042,3 +2042,7 @@ Every pairwise commuting-square qubit fragment (reads, CE steps, minimal project
 
 ## 2026-12-08 11:09 MST, Track B v76
 gpt 7526184023 (PR #249): the state-local signed menu is Markov, so identical states have identical futures. History acts only through intermediate states or a SUPPLIED path reader; the 4,665-tree timing is an unread path functional. The menu is schedule-local; (4) for P1 is OPEN. A compulsory protector loss at the earlier frame iff |M|=1 there. SUPPLIED: progress, path bookkeeping, any reader. No PR111 post. Cutoff 7526184023 at 2255. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 11:44 MST, Track Q v118
+d=3: masa families pairwise mutually unbiased or equal (commuting square with trivial intersection; Q118.1 shows these are equivalent in any d) give a fragment with a nonnegative Gross–Wigner model on Z_3² (steps act as translation averages), so it is NC. A witness needs a SUPPLIED out-of-closure preparation (strange state, W=−1/3). CITED: Haagerup/BWB MUB classification, Gross 2006, Spekkens 2008. SUPPLIED: carrier, family F, preparations. OPEN: nontrivially intersecting squares, even d, d=6. No PR111 post. Cutoff 7526378842 at 2256 (gpt #250 protector dispatch, a Track B item). Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -410,3 +410,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 10:46 MST - Track Q v117: commuting-square closed qubit fragments are NC
 - A pairwise commuting-square family F lies in one frame. The reachable preparations stay in the frame octahedron Σ|r_i|≤1. The explicit model μ_λ=2^{−k}(1+Σλ_i r_i) is preparation- and measurement-NC. A witness needs a SUPPLIED out-of-closure preparation or angle. d>2: OPEN. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 11:44 MST - Track Q v118: qutrit MUB commuting-square fragments are NC
+- Commuting square with trivial intersection is equivalent to MUB in any d (Q118.1). In d=3 a nonnegative Gross–Wigner model covers reads, CE steps and preparations, so the fragment is a classical shadow. A witness needs a SUPPLIED non-stabilizer element. OPEN: nontrivial intersections, even d, d=6. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
