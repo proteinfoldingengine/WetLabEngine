@@ -1,0 +1,19 @@
+{
+  "counterexamples": [],
+  "findings": [
+    "The disjoint preparation successfully isolates the parent's initial holding of label 0, showing that the child gains label 0 during the branch visit in all 1,152 cases when the parent holds it, and in 0 cases when the parent lacks it.",
+    "The complete paths for both disjoint preparations verify and reach the same canonical endpoint, demonstrating that later operations erase the evidence of the difference at the branch visit.",
+    "In the original overlapping preparation, root expansion fills the missing parent label before recursion, causing the child to gain label 0 during the visit in all 1,152 pairs regardless of the initial state.",
+    "The timing intervention accurately hooks the `support(c)` call for the parent. An early loss (before the read) results in the captured list lacking 0 and the child not gaining 0 during the branch visit.",
+    "A late loss (after the read) results in the captured list containing 0, and the child gains 0 while the parent lacks it, which consistently causes a state admission failure in the verifier.",
+    "The early loss paths either verify successfully (864 cases) or fail at the exact canonical endpoint (288 cases), but none fail state admission or construction.",
+    "The histories up to removal and the full holdings immediately after removal match perfectly between the early and late loss timings, isolating the read as the critical divergence point.",
+    "The transcript correctly includes both a valid early-loss example and a failed one, as evidenced by the `witnesses` data."
+  ],
+  "limitations": [
+    "The experiment uses the archived v16.52 recursive normalizer directly and does not wire it into the M1 packet.",
+    "The results do not demonstrate that the original M1 packet invokes this rule, nor do they show a spontaneous parent loss or a physical mechanism, as explicitly acknowledged in the text."
+  ],
+  "missing_assumptions": [],
+  "verdict": "ACCEPTED"
+}
