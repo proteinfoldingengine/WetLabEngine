@@ -1,0 +1,29 @@
+{
+  "attempt": "1",
+  "head": "857946620c0f87456a893cfdcdf24d9c35864d70",
+  "prompt_sha256": "7818376f2c7053eb469368577fa10c893d30e9d6790c4f5939834a5bb3433030",
+  "registration": "fb05733b4203bf60d88d7b6ccc92878028046c5f",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "90f9b491569e43d0773160af6686802fc405bf5f7ff819eba34e7f13a114f7d9",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48126716038",
+  "science": "6ccfd1d44447f6bafa7dee6ef279b15b98e120d0",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The exhaustive breadth-first search correctly identifies 256 pre-protector-loss states within the registered window, confirming the exact counts of 457 ordinary closure edges and 30 boundary edges.",
+      "The distinction between the actual archived worker and the mathematical all-loss-orders test is rigorously maintained. The actual worker stops immediately at the initial frames due to multiple candidate losses (2 and 4 respectively), whereas the all-loss-orders test forces arbitrary progress.",
+      "The 28 unique-loss states are correctly identified, with the worker selecting the protector in all of them. In exactly 6 of these states, the worker also releases the receiver in the same invocation.",
+      "The shortest preparation to reach a complete cascade (protector then receiver loss) is verified to be two full-signed edits: site 6 dropping x and site 10 gaining b.",
+      "The full signed necessity is successfully challenged: the system is not forced to execute the protector loss. It can avoid it by restoring source x in one edit, cycling back to the initial state in two edits, or reaching a quiet state in five edits.",
+      "The two-site control matrix (source mask 8/10, site-8 mask 21/23) correctly isolates the roles of the source and site 8. The source holding x is the sole blocker for site 6 losing x, while site 8 holding x is required for the unique-loss loop to cascade to the receiver.",
+      "The all-loss-orders calculation confirms that from the source-detour frame, all 8 paths reach a single endpoint with protector loss by step 2 and receiver loss by step 4. In the paired control, 1,148 paths release the receiver and 147 retain x."
+    ],
+    "limitations": [
+      "The analysis relies on the specific initial frames and the bounded window (source retains z, lacks x, cannot drop z). Conclusions about the worker's behavior are strictly bound to this reachable state space.",
+      "The all-loss-orders calculation is a mathematical robustness test and does not imply any probability law or actual dispatcher behavior, as the real worker halts on ambiguity."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
