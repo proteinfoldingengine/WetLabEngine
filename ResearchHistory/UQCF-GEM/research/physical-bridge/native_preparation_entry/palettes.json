@@ -1,0 +1,84 @@
+{
+  "any_pair": {
+    "counts": {
+      "pair": 60,
+      "ready": 0,
+      "ready_then_pair": 0
+    },
+    "witness": {
+      "legal": [
+        [
+          2,
+          -2
+        ],
+        [
+          1,
+          -2
+        ]
+      ],
+      "pair_at": [
+        0
+      ],
+      "ready_at": [],
+      "stop": {
+        "lost_inclusions": [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "rejected": [
+          1,
+          8
+        ]
+      }
+    }
+  },
+  "worker_ready": {
+    "counts": {
+      "pair": 0,
+      "ready": 120,
+      "ready_then_pair": 0
+    },
+    "witness": {
+      "legal": [
+        [
+          10,
+          4
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "pair_at": [],
+      "ready_at": [
+        2
+      ],
+      "stop": {
+        "lost_inclusions": [
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "rejected": [
+          1,
+          8
+        ]
+      }
+    }
+  }
+}
