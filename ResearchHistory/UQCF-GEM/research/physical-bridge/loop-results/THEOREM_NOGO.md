@@ -249,3 +249,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-08 12:14 MST - Track A v89: #254 maximal-class filter
 - No inherited operation or invariant forces F_max. It is state-local (no schedule) but SUPPLIED; the only stated justification is a downstream target. Consistent with N; (4) OPEN. See 2026-12-08_1214_trackA_v89_RESULT.md.
+
+
+### 2026-12-08 14:15 MST - Track A v90: cross-check corrections
+- A89.5 N_coin is not a candidate (it rejects productive copies too). B77.3 is scoped to Π; a SUPPLIED state-local max-count ranking is a third option. Main results and N unchanged; (4) OPEN. See 2026-12-08_1415_trackA_v90_RESULT.md.

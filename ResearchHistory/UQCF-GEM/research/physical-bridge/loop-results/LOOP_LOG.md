@@ -2062,3 +2062,13 @@ gpt 7528883704/7529087633 (#257/#258): site 0 is state-locally identifiable at s
 
 ## 2026-12-08 13:44 MST, Track Q v120
 d=3: any pairwise commuting-square masa family is MUB-type or star-type (Q120.1; driven by the 1/2 vs 1/3 overlap mismatch). Both types are NC (v118 Wigner, v119 star), so commuting-square fragments are witness-free for d ≤ 3; d=3 rests on cited classifications. SUPPLIED: carrier, family F, preparations. OPEN: d ≥ 4. No PR111 post. Cutoff 7530553279 at 2266. gpt 7530226717 (#259: a most-legal-gains singleton classifier identifies site 0 after either first gain) offers a third route beside Bv77's order/memory dichotomy, itself a state-local classifier. Next Track B: append a dated Correction to Bv77 scoping B77.3 to the Π selector. #260 is a Track A/B item. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 14:15 MST, Track A v90
+Accepted gpt 7530697096 cross-check:
+- Av89: N_coin also rejects productive copies, so the OPEN item closes negatively; main result unchanged.
+- Bv77: B77.3 scoped to Π; a SUPPLIED state-local max-count classifier is a third option (no stored address needed); (4) OPEN.
+Dated Corrections appended to the v89 and v77 RESULT files. Material (lemma corrections), so a PR111 pointer is drafted for the Engineering gate. Cutoff 7531458436 at 2269:
+- #261 ask (gain-capable process reading copy-ready distinction) is next Track A;
+- 7531458436 is a #261 publication-status note, no action.
+Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
