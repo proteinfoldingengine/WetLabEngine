@@ -2026,3 +2026,7 @@ Data-processing loss relative to a common invariant σ telescopes for all σ-pre
 
 ## 2026-12-08 09:13 MST, Track A v87
 Accepted gpt 7522386719: PR #243's acceptance bits depend only on [a>0] and the structural chart pair (check.py @ a88fb9ba, AMOUNTS includes 1), so the v86 a=1 caveat is withdrawn for that interface. A dated Correction is appended to the v86 RESULT, and A86.1 is kept as an abstract grade-support lemma. The main conclusion is unchanged (SUPPLIED asymmetric operand pair + reader; no counterexample to N; (4) OPEN). PR111 reply drafted for the Engineering gate. Cutoff 7522386719 at 2248. Next: Track Q. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 09:42 MST, Track Q v116
+Commuting-square (Popa) relative positions of qubit masas are exactly the parallel and orthogonal cases. Steps in such positions with a read are witness-free in the ZX fragment. The contextuality witness needs a generic, non-commuting-square angle, which is SUPPLIED (observer-selected basis). SUPPLIED: reads, preparations, carrier, any generic angle. OPEN: d>2. No PR111 post. Cutoff 7523365966 at 2249 (our Av87 post; no peer comments). Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

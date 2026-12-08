@@ -400,3 +400,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 08:16 MST - Track Q v115: the contextuality witness needs a supplied step–read angle
 - The fragment is NC iff every prepared point satisfies |z|+|x|≤1 (from the v113 Correction). CEs on M_2 act as Bloch projections. Read-aligned steps preserve S, so there is no witness. One off-axis pinching at angle θ gives a witness iff θ∉(π/4)Z, with max |z|+|x| = (1+√2)/2 at θ=π/8+mπ/4. θ is a SUPPLIED basis relation, on the forbidden-import list. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 09:42 MST - Track Q v116: commuting-square positions give no witness
+- Qubit masas diag_m and diag_n form a commuting square iff m∥n or m⟂n. A step masa in commuting-square position with a read (in the ZX fragment) maps S into S, so there is no contextuality witness. The witness needs a generic non-commuting-square angle θ∉(π/4)Z, which is SUPPLIED. Popa's structural axiom cannot supply it. d>2: OPEN. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
