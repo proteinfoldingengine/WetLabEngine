@@ -1,0 +1,21 @@
+{
+  "counterexamples": [],
+  "findings": [
+    "Executed: Python observer transparency is confirmed; the read-only observer did not alter the execution record, as the script completed without raising the assertion error.",
+    "Executed: The imposed removal boundary correctly occurs at cut index 2, removing label 0 at site 1 immediately after its first gain.",
+    "Executed: Leaf masks and all ten candidate maps per case are correctly evaluated for edgewise containment. In the original presentations, only map '34' is valid at entry.",
+    "Executed: The marked child step occurs at vertex 3. The loss preserves containment until this child write.",
+    "Executed: In the paired (modified) presentations, exactly three maps (34, 35, 45) fit every state through the instant before the child gains 0.",
+    "Executed: At the child write in the paired presentations, two of the three compatible maps fail edgewise containment, while exactly one survives the complete run (map 45 for child 3; map 35 for child 4).",
+    "Executed: The complete path, packet attempts, and scan positions are identical for the paired cases up to the child write. This supports the deterministic indistinguishability argument: a deterministic function operating solely on this identical state history cannot exactly classify the write for both given maps without external map selection.",
+    "Source-inspected: M1's read/call chain consists only of `Path.packet`, `Path.toggle`, and `Path.last`. It does not read a parent map, nor does it demonstrate any autonomous callback or parent lookup within the running packet.",
+    "Source-inspected: The v16.52 recursive normalizer (`_normalize`) explicitly reads the parent's currently held labels (`current[j]>>c&1`) to construct child inputs.",
+    "Source-inspected: The v16.54 M9 native caller (`native`) iterates through consecutive states and conditionally invokes `clear_role` (the v16.53 clearance rule) for planned deletions."
+  ],
+  "limitations": [
+    "The study tests edgewise containment within a specific eight-site shape and does not exhaustively test every admissibility condition of the recursive normalizer.",
+    "The tree alternatives are supplied externally for scoring, and the parent loss is a diagnostic intervention; the tests do not model spontaneous loss or autonomous repair."
+  ],
+  "missing_assumptions": [],
+  "verdict": "ACCEPTED"
+}
