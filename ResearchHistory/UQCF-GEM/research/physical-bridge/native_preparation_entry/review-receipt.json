@@ -1,0 +1,36 @@
+{
+  "attempt": "1",
+  "head": "f2f2a698584de9c954fcdb7b7f4fdb14c2440979",
+  "prompt_sha256": "6e097d82b73581184645ee6eef5232f79c0d31ae77d596a09c27f65235490faa",
+  "registration": "d7732bbbbebabb37c34a835c3d7a0293b846b27e",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "4ca7e6a16ac1c0c199ff5a87faa1d7addddcfec1707a84974f47822115aee123",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48133331339",
+  "science": "a83480a3e94ee9f6426280b147218eedddb0e8e3",
+  "verdict": {
+    "counterexamples": [
+      "The normalizer's attempt to add z to the receiver breaks existing inclusions in sites 8 and 9, demonstrating that the normalizer's internal logic does not inherently respect the #242 signed rule at all intermediate steps.",
+      "The direct release of the pair in 4 runs shows that the normalizer can achieve the desired outcome without the unique-loss handoff, contradicting the necessity of the handoff for this specific pair."
+    ],
+    "findings": [
+      "The test correctly isolates the normalizer's behavior from the unbounded worker, demonstrating that the normalizer does not internally call the loss loop.",
+      "The test accurately tracks branch counts, showing 29,252 runs for the source-detour input and 10,592 for the site-8-detour input.",
+      "Conditional readiness is observed in 828 runs, but this relies on a counterfactual handoff to the unbounded worker, which the normalizer does not actually perform.",
+      "Direct release of the protector-receiver loss pair occurs in 4 runs, but this is highly sensitive to the presentation (palette order).",
+      "Downstream rejected edits are correctly identified; the normalizer attempts illegal edits (e.g., adding z to the receiver, breaking inclusions) which are caught by the strict signed rule enforcement.",
+      "Palette sensitivity is high, with 7,305 out of 7,313 trees showing different first edits depending on the presentation.",
+      "Derived coordinates are appropriately calculated using `producer.coordinate` on the initial columns."
+    ],
+    "limitations": [
+      "The test only explores a subset of all possible presentations (2 child orders, 2 palette orders for the main scan, and 120 palette orders for the specific samples), so it does not provide a complete probabilistic distribution of outcomes.",
+      "The evaluation is limited to degree-bounded trees (cap four) and specific inputs (#250 frame-two inputs), which may not generalize to all possible states or tree structures.",
+      "The test harness's strict enforcement of the signed rule may prematurely terminate paths that the normalizer would eventually resolve into a valid state, limiting the observation of the normalizer's full repair capabilities."
+    ],
+    "missing_assumptions": [
+      "The test assumes that the normalizer's intended behavior should strictly adhere to the #242 signed rule at every step, even though the normalizer itself might be designed to temporarily violate inclusions during its recursive repair process before restoring them.",
+      "The assumption that the unbounded worker's behavior is the primary or only valid mechanism to achieve the unique loss, whereas the normalizer might have other intended mechanisms not captured by this specific test."
+    ],
+    "verdict": "ACCEPTED"
+  }
+}
