@@ -1,0 +1,26 @@
+{
+  "attempt": "1",
+  "head": "7affe98cfc1171a35d8c92818208278c86fc5f96",
+  "prompt_sha256": "1117d0739bbd64671fb3634560bcfc96ff2dd9606c64f74aa892169764ddf668",
+  "registration": "293a042888944b37ac4f63cd2009b2a493cf8fa3",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "3e9d74dcb2b5c4aa94abaa275ccdb4826c1d591bb3906ae0039aad6854ff63c8",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48135603005",
+  "science": "b74bb7f2f517ea190c1a8173b04e471b7237c2e2",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The claim correctly distinguishes between permission (legality) and actual ordered execution, verifying that zero parent assignments are needed for permission alone.",
+      "The minimum sufficient conjunctions are accurately reported: 3 edges globally and 4 edges for the original witness tree, with all ties correctly enumerated.",
+      "The distinction between sufficient and necessary relations is explicitly and correctly made. The 5 edges common to all 27 successes are necessary for this fixed-traversal outcome but not sufficient (they occur in 693 trees, 666 of which fail). The 3-edge minimum is sufficient but its edges are not individually necessary for every success.",
+      "The analysis correctly identifies that 7->11 is the only edge forced by bare inclusion (memberships) across all 7,313 compatible trees.",
+      "The negative result regarding arbitrary traversal is rigorously established: all 27 palette-robust trees fail with ascending child traversal, proving that no positive parent assignment guarantees the gains without a traversal convention.",
+      "The partial-tree guarantees are accurately computed, showing a global minimum of 4 edges to leave at least two completions, a maximum of 4 extensions for any sufficient conjunction, and no such conjunction for the original witness.",
+      "The scope of the claims is properly bounded, explicitly stating that the negative result applies to the pinned producer and starting holdings, and does not establish a lower bound for a different rule."
+    ],
+    "limitations": [],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}

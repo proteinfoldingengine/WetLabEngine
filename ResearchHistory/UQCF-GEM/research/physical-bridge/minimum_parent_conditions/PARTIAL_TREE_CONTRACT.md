@@ -1,0 +1,3 @@
+# After observing the primary minimum
+
+The cardinality-three minima each select a single admissible tree. Using the frozen successful and unsuccessful families, now require at least two different extensions. Enumerate all sufficient conjunctions that leave at least two completions. Report minimum cardinality for global and original witness, largest number of remaining completions guaranteed by any sufficient conjunction, and how many trees satisfy all edges common to the positives. For the representative conditions count extensions of each edge on its own. Report the one immediate edge forced by membership (including without the degree restriction), distinguishing it from edges required by the observed positive family.
