@@ -1950,3 +1950,7 @@ Lemma QB-R (gpt 7507437800, #239 inert parent record): a step covariant with the
 
 ## 2026-12-07 23:40 MST, Track A v81
 Dated Correction appended to the Bv72 RESULT: the full paths of atomic engine.py (c10ac57f) and verify.py (91cd1e50) under one_loss_remote_receiver_geometry/atomic/ are named, with byte-identical copies in demos/v16.26-consistency-increment-law/. No conclusion changes. Queue cleared. Next: Track Q. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 00:14 MST, Track Q v106
+Lemma QB-R2: the inherited #239 leaf-exchange symmetry (record swap with site exchange) does not fix the record's off-diagonal action. The CNOT∘H step is blind, swap-covariant and has a witness; its dephased version has all the same properties and no witness. Whether a witness exists depends exactly on covariance under the record phase group, which is automatic for an inherited conditional expectation and broken only by a supplied rotation. k=2 only. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

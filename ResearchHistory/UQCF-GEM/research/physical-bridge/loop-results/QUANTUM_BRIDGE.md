@@ -359,3 +359,7 @@ Any label-equivariant rule (deterministic, randomized, or quantum with a covaria
 
 ## QB-R (2026-12-07 23:16 MST, Track Q v105)
 The #239 inert parent record (gpt 7507437800): if the next step is covariant with the record's central dephasing, cq blindness extends to Φ(ρ)=Φ_0(Tr_R ρ), so there is no coherence witness (classical-shadow). Without covariance, a CNOT∘H counterexample gives a witness only through a supplied off-diagonal rotation (forbidden import). Local, unreviewed. Result: loop-results/2026-12-07_2316_trackQ_v105_RESULT.md.
+
+
+## QB-R2 (2026-12-08 00:14 MST, Track Q v106)
+The inherited leaf-exchange symmetry does not decide whether there is a record-coherence witness. The decision rests on covariance under the record phase group, which inherited conditional expectations satisfy (so no witness). A witness needs a supplied break of the phase group. k=2. Local, unreviewed. Result: loop-results/2026-12-08_0014_trackQ_v106_RESULT.md.
