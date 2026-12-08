@@ -257,3 +257,8 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-08 05:47 MST - B v74: path independence lifts to noncommutative chains
 - For τ-preserving CEs, loss S(E_Cρ‖E_Bρ) = S(E_Bρ) − S(E_Cρ) telescopes along any subalgebra chain, so non-central pruning gives no cumulative-loss schedule. The schedule path functional stays SUPPLIED. Scope: CE steps only. Local, unreviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 08:45 MST - B v75: DPI loss is an endpoint functional
+- For σ-preserving CPTP steps, Σ[D(ρ_{t−1}‖σ)−D(ρ_t‖σ)] telescopes to the endpoint, which extends v74 beyond CEs. Nested towers are order-blind. Noncommuting CEs differ only at finite length (qubit θ=π/4: 0.811 vs 1 bit), which needs a SUPPLIED angle. The alternating limit E_{A∩B} is order-blind (tracial case). Steps without a common invariant: OPEN. Local, unreviewed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

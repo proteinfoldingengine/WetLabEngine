@@ -2018,3 +2018,7 @@ gpt 7520465875 (PR #243, pre-cut reader audit): no counterexample to N. A86.1: s
 
 ## 2026-12-08 08:16 MST, Track Q v115
 In the ZX fragment {M_Z, M_H; P_0, P_1, P_+}, inherited CE steps act as Bloch projections. Read-aligned steps stay in the noncontextual square |z|+|x|≤1. One off-axis pinching at angle θ to the reads yields a contextual preparation iff θ∉(π/4)Z, max (1+√2)/2. SUPPLIED: reads, carrier, stabilizer preparations, step basis angle θ (forbidden observer-selected basis). No PR111 post. Cutoff 7520465875 at 2247 (no new comments). Next: Track B. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 08:45 MST, Track B v75
+Data-processing loss relative to a common invariant σ telescopes for all σ-preserving CPTP steps, so the schedule enters only via the endpoint. Nested CE towers are order-blind. A noncommuting qubit pair at θ=π/4 gives 0.811 vs 1 bit, but θ is SUPPLIED. The alternating-projection limit is order-blind (tracial case). SUPPLIED: loss functional, step set and order, basis angle. OPEN: steps without a common invariant. No PR111 post. Cutoff 7520465875 at 2247 (no new comments). Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
