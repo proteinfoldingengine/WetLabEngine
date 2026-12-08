@@ -1,7 +1,7 @@
 # The Genesis Pin Working Hypothesis
 
 Aaron Spradlin, UQCF-GEM research program  
-Working formulation, revision 5, December 8, 2026
+Working formulation, revision 6, December 8, 2026
 
 ## Can quantum information establish its own connections?
 
@@ -67,9 +67,11 @@ In a model with a root and eleven other sites, the starting holdings identify a 
 
 Why would the system restrict gains to those maximal holdings? The existing rule also permits site 5 to gain x and acquire exactly the receiver’s holdings. Equal rows must remain included in each other. From then on, a single edit cannot change either row, so the receiver keeps x. On 156 fixed trees, with the starting holdings and label order held constant, changing only the order in which the program visits children switches between preparing release and making that locking edit first. The example dispenses with a preferred order for the two productive gains. It still requires a law that selects productive gains over the competing legal edit and initiates the receiver’s response.[^18]
 
-The P1 pruning rule moves the amount at a removed site to its nearest retained ancestor. In the seven-site test, could the receiver use the amount at leaf 4 before it moved to the parent? Immediately before the fourth edit, an existing reader returned the exact amount for 20 of 108 possible input pairs. Each of those pairs kept leaf 4 in the donor’s input and omitted it from the receiver’s input. The test supplied the graded records and called the reader. The running program made all 13 edits without calling it. After the fourth edit, none of the 72 available pairs recovered the amount.[^19]
+Two existing measurements narrow the choice further. Across all 7,313 compatible trees, no tree keeps every internal cover count unchanged for both productive gains while changing a count for the locking gain. Each of the three gains makes two new edits possible elsewhere. Their destinations differ. Either productive gain opens a new permission at site 0, the source in this example. The locking gain opens permissions at sites 3 and 4. To turn this distinction into a selection rule, the system would have to identify the relevant site and use its prospective response before making the copy.[^19]
 
-A rule fails this test if it assigns different outcome probabilities to inputs it treats as identical, or if removing a supplied target or scan order removes its only reason for choosing a partner. The reviewed v16.53 relay illustrates this failure for donor choice. Its target and child traversal order select the releasing branch. Under other legal orders, a different branch releases the label first, yet the sequence of distinct receiver holdings and the endpoint agree.[^20] A positive result would establish a mechanism in the tested model. A claim about nature would also require a distinct physical prediction and an observation capable of testing it.
+The P1 pruning rule moves the amount at a removed site to its nearest retained ancestor. In the seven-site test, could the receiver use the amount at leaf 4 before it moved to the parent? Immediately before the fourth edit, an existing reader returned the exact amount for 20 of 108 possible input pairs. Each of those pairs kept leaf 4 in the donor’s input and omitted it from the receiver’s input. The test supplied the graded records and called the reader. The running program made all 13 edits without calling it. After the fourth edit, none of the 72 available pairs recovered the amount.[^20]
+
+A rule fails this test if it assigns different outcome probabilities to inputs it treats as identical, or if removing a supplied target or scan order removes its only reason for choosing a partner. The reviewed v16.53 relay illustrates this failure for donor choice. Its target and child traversal order select the releasing branch. Under other legal orders, a different branch releases the label first, yet the sequence of distinct receiver holdings and the endpoint agree.[^21] A positive result would establish a mechanism in the tested model. A claim about nature would also require a distinct physical prediction and an observation capable of testing it.
 
 [^1]: Retained Atlas, “[Genesis Pin](https://github.com/proteinfoldingengine/retained-atlas/blob/6abdbe8263fd5b4863afff60a5413aabe78c80d8/docs/wiki/genesis-pin.md).” See the five-history control.
 
@@ -107,6 +109,8 @@ A rule fails this test if it assigns different outcome probabilities to inputs i
 
 [^18]: WetLabEngine, “[Does the archived model require maximal proper targets?](https://github.com/proteinfoldingengine/WetLabEngine/blob/678c411d0c20fff32625f63752c78c6e43a2042d/ResearchHistory/UQCF-GEM/research/physical-bridge/maximal_copy_selection/RESULT.md).” PR #255, matched child-traversal control.
 
-[^19]: WetLabEngine, “[Which existing overlap reads preserve the amount before edit 4?](https://github.com/proteinfoldingengine/WetLabEngine/blob/a88fb9ba666f298cc0f6406eff815f9e2683df2f/ResearchHistory/UQCF-GEM/research/physical-bridge/p1_precut_gluer_operands/RESULT.md).” PR #243, seven-site construction.
+[^19]: WetLabEngine, “[Cover preservation and newly enabled edits](https://github.com/proteinfoldingengine/WetLabEngine/blob/ab507506deaa2c644cf22b3c4880fd097a204881/ResearchHistory/UQCF-GEM/research/physical-bridge/cover_readout_copy_control/RESULT.md).” PR #257, all compatible trees and three proper copy gains.
 
-[^20]: WetLabEngine, “[Full legal replay does not identify which branch released the receiver’s label](https://github.com/proteinfoldingengine/WetLabEngine/blob/1956dee25c45b19489eca306b1c14084ae0968a0/ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_forced_neighborhood/V1653_DONOR_SCHEDULE_COLLISION.md).” PR #228, donor-order control on the reviewed relay.
+[^20]: WetLabEngine, “[Which existing overlap reads preserve the amount before edit 4?](https://github.com/proteinfoldingengine/WetLabEngine/blob/a88fb9ba666f298cc0f6406eff815f9e2683df2f/ResearchHistory/UQCF-GEM/research/physical-bridge/p1_precut_gluer_operands/RESULT.md).” PR #243, seven-site construction.
+
+[^21]: WetLabEngine, “[Full legal replay does not identify which branch released the receiver’s label](https://github.com/proteinfoldingengine/WetLabEngine/blob/1956dee25c45b19489eca306b1c14084ae0968a0/ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_forced_neighborhood/V1653_DONOR_SCHEDULE_COLLISION.md).” PR #228, donor-order control on the reviewed relay.
