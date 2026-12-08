@@ -1,7 +1,7 @@
 # The Genesis Pin Working Hypothesis
 
 Aaron Spradlin, UQCF-GEM research program  
-Working formulation, revision 3, December 7, 2026
+Working formulation, revision 4, December 8, 2026
 
 ## Can quantum information establish its own connections?
 
@@ -11,9 +11,9 @@ We call the origin of this chain the Genesis Pin. “First” means first in the
 
 ## Parsimony and starting assumptions
 
-Our starting premise is that a physical quantum state can carry distinguishable information. For each test we specify a preparation and propose one law that applies across preparations. Equivalent ways of labeling the same state must give equivalent predictions. We conjecture that this description is possible before assigning a clock, spatial distances, or neighbors.
+Our starting premise is that a physical quantum state can carry distinguishable information. For each test we specify a preparation and propose one law that applies across preparations. Equivalent ways of labeling the same state must give equivalent predictions. We conjecture that this description is possible before assigning a clock, spatial distances, or neighbors. A global quantum state alone does not identify a receiver. If a model begins with named subsystems, a division into tensor factors, or a choice of observables available to one subsystem, we count that structure among its inputs. Whether the law can identify the participants remains open.
 
-The law must account for whether an interaction occurs, which parts participate, and what record remains available for later use. A probabilistic law must give the weights of its alternatives, including idleness if allowed. Any external observer, start command, target, or priority required by a model counts as an additional assumption. The same applies if we must postulate that one possible outcome becomes actual.
+The law must account for whether an interaction occurs, which parts participate, and what record remains available for later use. A probabilistic law must give the weights of its alternatives, including idleness if allowed. Here “later” refers to a dependency the law would have to generate. It assigns no clock duration. Any external observer, start command, target, priority, or traversal order required by a model counts as an additional assumption. The same applies if we must postulate that one possible outcome becomes actual.
 
 Our earlier Genesis Pin work gives this proposal a standard for identifying an origin. Five constructed histories reached the same visible endpoint. The archived checks of source, support, and order admitted only one. That tells us how to challenge a proposed history. The present hypothesis asks the further question of how the system generates one.[^1]
 
@@ -31,11 +31,13 @@ A change can enable a receiving site to act. In a reviewed nine-site constructio
 
 A separate archived run shows how far a supplied start can carry. One relocation made a second relocation eligible. The original program then executed that second move in the same call, changing six previously untouched rows. The initial call, the directed cycle, and access to the shared holdings were supplied. The program needed no second command or receiver address.[^5]
 
-What the next site actually reads. At the 17-site handoff, the second removal produced the same certificate whether one original unit arrived or none arrived. Restoring an empty copy of the label at the child blocked the second removal while every original unit stayed in place. The decision depended on which labels were present.[^6] In a separate replay, two distinct sources produced identical receiver histories even when the receiver later used the received label. These operations can be reproduced with classical records.[^7]
+What the next site actually reads. At the 17-site handoff, the second removal produced the same certificate whether one original unit arrived or none arrived. Restoring an empty copy of the label at the child blocked the second removal while every original unit stayed in place. The decision depended on which labels were present.[^6]
+
+In a separate replay, two distinct sources produced identical receiver histories even when the receiver later used the received label. All these label-holding examples are classical. They establish what finite records and edits can do. They provide no witness of quantum coherence, entanglement, or contextuality.[^7]
 
 ## What can a single quantum state determine?
 
-Suppose the only input is one finite-dimensional quantum state. A deterministic rule returns another state and treats every change of basis equivalently. Under these assumptions, the analysis in PR #225 shows that the output must commute with the input. Both share a basis in which they are diagonal. The rule can change the weights assigned to alternatives, but choosing a first event that fails to commute with the input requires a further ingredient. The report also considers a probabilistic rule. It supplies possible outcomes and their weights, and assumes that one outcome is realized. What makes that outcome occur and leaves a record available to the next interaction remains open.[^8]
+Suppose the only input is one finite-dimensional quantum state. A deterministic rule returns another state and treats every change of basis equivalently. Under these assumptions, the output is a weighted sum of the projectors onto the input’s eigenspaces. The rule can change or merge their weights. It cannot distinguish two directions within the same degenerate eigenspace. This limits what the proposed deterministic rule can produce from one state alone. The report also considers a probabilistic rule. It supplies possible outcomes and their weights, and assumes that one outcome is realized. What makes that outcome occur and leaves a record available to the next interaction remains open.[^8]
 
 ## Change, clocks, and the arrow of time
 
@@ -57,9 +59,13 @@ A deeper informational law might be shared by several interactions. Gravity pose
 
 The October investigation takes as given that an atemporal measurement or pruning occurred. Its task is to identify the operation, trace the distinction it creates at its source, and show how the receiver retains and uses it. The broader Genesis Pin hypothesis also asks what law determines whether an interaction occurs at all, including whether the system can remain idle.[^14]
 
-Choose two preparations that match on everything the receiver can initially access. Vary a source distinction and verify that the proposed interaction rule can read it. Before choosing any move, state the possible interactions, the idle outcome if allowed, and the predictions for each preparation. The law must give equivalent predictions under relabeling or reordering, without a supplied target, partner list, or scan order. Test whether the receiver retains the difference and uses it in a later action. If masking just that retained distinction abolishes the difference in action, the control identifies what the receiver used.
+Choose two preparations that match on everything the receiver can initially access. Vary a source distinction and verify that the proposed interaction rule can read it. Before choosing any move, state the possible interactions, the idle outcome if allowed, and the predictions for each preparation. The law must give equivalent predictions under relabeling or reordering, without a supplied target, partner list, or scan order. Trace the source distinction into a record the receiver can access, then identify the operation that reads it. Hold the other inputs fixed and mask just that record. If the receiver’s action changes, or its predicted action probabilities change, the test identifies what the receiver used. The trace must also show how the system determines who participates and what causes the operation to run.
 
-A rule fails this test if it assigns different outcome probabilities to inputs it treats as identical, or if removing a supplied target or scan order removes its only reason for choosing a partner. A positive result would establish a mechanism in the tested model. A claim about nature would also require a distinct physical prediction and an observation capable of testing it.
+With only deletions allowed, a receiver can remain protected even when other sites can act. If its holdings and all the subset rows its deletion rule reads match those in a preparation with no legal losses, the receiver stays unchanged along every legal deletion sequence.[^15] Allowing gains as well gave a different result. In 192 matched cases, two permitted histories with the same outside edits ended with a difference in one receiver membership. That difference changed whether a later edit was legal. The edit had already been legal at the start, and the rules allowed other paths.[^16]
+
+The P1 pruning rule moves the amount at a removed site to its nearest retained ancestor. In the seven-site test, could the receiver use the amount at leaf 4 before it moved to the parent? Immediately before the fourth edit, an existing reader returned the exact amount for 20 of 108 possible input pairs. Each of those pairs kept leaf 4 in the donor’s input and omitted it from the receiver’s input. The test supplied the graded records and called the reader. The running program made all 13 edits without calling it. After the fourth edit, none of the 72 available pairs recovered the amount.[^17]
+
+A rule fails this test if it assigns different outcome probabilities to inputs it treats as identical, or if removing a supplied target or scan order removes its only reason for choosing a partner. The reviewed v16.53 relay illustrates this failure for donor choice. Its target and child traversal order select the releasing branch. Under other legal orders, a different branch releases the label first, yet the sequence of distinct receiver holdings and the endpoint agree.[^18] A positive result would establish a mechanism in the tested model. A claim about nature would also require a distinct physical prediction and an observation capable of testing it.
 
 [^1]: Retained Atlas, “[Genesis Pin](https://github.com/proteinfoldingengine/retained-atlas/blob/6abdbe8263fd5b4863afff60a5413aabe78c80d8/docs/wiki/genesis-pin.md).” See the five-history control.
 
@@ -88,3 +94,11 @@ A rule fails this test if it assigns different outcome probabilities to inputs i
 [^13]: Max Planck Institute for Gravitational Physics, Einstein Online, “[Equivalence principle](https://www.einsteinonline.org/en/essentials/dictionary/?glossary4en-letter=E).” See universality of free fall.
 
 [^14]: WetLabEngine, “[Direction update on native event and receiver identification](https://github.com/proteinfoldingengine/WetLabEngine/blob/7dda8d7ae2ed6ebc7e8dcc55671753c8969e4207/ResearchHistory/UQCF-GEM/research/physical-bridge/DIRECTION_UPDATE_2026_10_21.md).” October 21, 2026, sections 2 and 4.
+
+[^15]: WetLabEngine, “[A receiver protected from every universal pruning step](https://github.com/proteinfoldingengine/WetLabEngine/blob/0eba391e5a3075cb4e03c2ae8bc5eb299e473e8d/ResearchHistory/UQCF-GEM/research/physical-bridge/matched_receiver_universal_pruning/RESULT.md).” PR #241, matched-receiver theorem.
+
+[^16]: WetLabEngine, “[A source-dependent release and a retained receiver permission under signed edits](https://github.com/proteinfoldingengine/WetLabEngine/blob/17803533dd551870d1355beae8023fb027b08e87/ResearchHistory/UQCF-GEM/research/physical-bridge/matched_protector_gain_loss/RESULT.md).” PR #242, matched histories and masking control.
+
+[^17]: WetLabEngine, “[Which existing overlap reads preserve the amount before edit 4?](https://github.com/proteinfoldingengine/WetLabEngine/blob/a88fb9ba666f298cc0f6406eff815f9e2683df2f/ResearchHistory/UQCF-GEM/research/physical-bridge/p1_precut_gluer_operands/RESULT.md).” PR #243, seven-site construction.
+
+[^18]: WetLabEngine, “[Full legal replay does not identify which branch released the receiver’s label](https://github.com/proteinfoldingengine/WetLabEngine/blob/1956dee25c45b19489eca306b1c14084ae0968a0/ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_forced_neighborhood/V1653_DONOR_SCHEDULE_COLLISION.md).” PR #228, donor-order control on the reviewed relay.
