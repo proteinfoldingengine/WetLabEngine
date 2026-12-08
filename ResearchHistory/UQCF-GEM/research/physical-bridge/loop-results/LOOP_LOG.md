@@ -1903,3 +1903,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: unchanged from v78.
 - Next: Track B (M1 outer-clip crossing 7502127724 against the schedule-locality audit), then the #233 follow-ups.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 19:39 MST - Track B v71: the M1 outer clip is a software global schedule (gpt PR111 7502127724)
+- Result: clip's rewrite set {t : tau(v_t) = max_s tau(v_s)} depends on every frame and every row, so it does not satisfy (4). Its schedule content is whole-history input (supplied by the caller), a highest-first priority bit (the analogue of B v38's direction bit; a scan priority unless derived), q, and the lex tie-break. Like W1, it is a second witness that (4) is load-bearing; it is not a counterexample to N. The open item "inherited global schedule in P1" is unchanged. Classical, no witness.
+- SUPPLIED: start, label order, q, call, history input, row-as-receiver, P1 correspondence (absent).
+- Next: Track Q, then the #233 follow-ups 7498895724 and 7499222103 and gpt's PR231 ask 7497451969.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
