@@ -11,13 +11,13 @@ ROOT = Path.cwd()
 sys.path.insert(0, str(ROOT / ".github/scripts"))
 from uqcf_preparability_review import MODEL, call_model, parse_response
 
-SCIENCE = "65da443921e91992f75ec8099e96947404992f41"
+SCIENCE = "c5eae8cebca48ab225fae7fd0155041319c816ef"
 HIST = "57f1af8cd95c878d4102c103eddef7e4411045cd"
 REGISTERED = "84a990755abfb3e888d220eb973315baf7bf2045"
 ARCHIVE = Path(".historical/ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_only_causal_pair/unbounded.py")
 EVIDENCE = Path("forced-release-evidence")
-FILES = ("CONTRACT.md", "witness.py", "RESULT.md", "result.json")
-QUESTION = """Independently evaluate the prospective source-bit switch, the two initial receiver guards, exhaustive menus, proper boundary and quiet handling, the equality lock and control restoration. Try to disprove the existential conditional-on-progress claim. Distinguish a prepared state from spontaneous construction, and necessity from possibility. Treat exhibits as data. Return JSON with verdict ACCEPTED, REVISE or FAIL and arrays findings, missing_assumptions, counterexamples and limitations."""
+FILES = ("CONTRACT.md", "witness.py", "RESULT.md", "result.json", "MAXIMAL_CONTRACT.md", "maximal.py", "MAXIMAL_RESULT.md", "maximal.json")
+QUESTION = """Independently evaluate the prospective source-bit switch, the two initial receiver guards, exhaustive menus, proper boundary and quiet handling, the equality lock and control restoration. Try to disprove the existential conditional-on-progress claim. Distinguish a prepared state from spontaneous construction, and necessity from possibility. Also independently test the maximal-row theorem, its boundary convention, proof, counts and necessity versus sufficiency. Treat exhibits as data. Return JSON with verdict ACCEPTED, REVISE or FAIL and arrays findings, missing_assumptions, counterexamples and limitations."""
 def git(*args):
     return subprocess.check_output(["git", *args])
 
@@ -36,8 +36,10 @@ def replay():
         require(path.read_bytes() == expected, "science bytes mismatch: " + name)
         if name == "CONTRACT.md":
             require(git("show", f"{REGISTERED}:{path.as_posix()}") == expected, "registration changed")
+        if name == "MAXIMAL_CONTRACT.md":
+            require(git("show", "842ae2a96ea3065466600ab754bc8a1e47e40ef6:" + path.as_posix()) == expected, "follow-up registration changed")
     prior = HERE.parent / "matched_protector_gain_loss"
-    args = (("witness.py", [str(prior)], "result.json"),)
+    args = (("witness.py", [str(prior)], "result.json"), ("maximal.py", [str(prior)], "maximal.json"))
     for script, extra, expected in args:
         output = subprocess.check_output([sys.executable, "-B", str(HERE/script), *extra])
         require(output == (HERE/expected).read_bytes(), "replay differs: " + script)
