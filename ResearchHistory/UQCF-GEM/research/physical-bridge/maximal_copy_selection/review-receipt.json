@@ -1,0 +1,24 @@
+{
+  "attempt": "1",
+  "head": "ab089f30c67a5bf57744ac8acb8f18ff812d9184",
+  "prompt_sha256": "c76eb9fd5b066daa024d60d5fc41e9caf8b97fbc78eaf9e42f2f528c0d873c69",
+  "registration": "a359d6ca04dff689cd0341fe8effbec62d479fa3",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "28b6013f24f87700eb22ec1876807321296d7d03662edf0d74eaf1ae97878ecb",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48142443644",
+  "science": "678c411d0c20fff32625f63752c78c6e43a2042d",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The locking copy logic is mathematically sound: when site 5 gains label 2, its holding becomes 7, which equals site 1's holding. Mutual inclusion of equal rows permanently blocks independent edits to either row under the signed menu rules, as verified by the guard conditions.",
+      "The normalizer's execution paths are demonstrably sensitive to the test-supplied presentation (specifically child order), proving that the maximal-copy path is not natively guaranteed by the state alone.",
+      "The counts (156 child-order contrasts, 2124 maximal first, 1746 lock first, 828 prepared first two) exactly match the provided result.json.",
+      "The distinction between the native transition law (which allows both maximal and nonmaximal copies) and the normalizer's conditional execution (which selects one based on presentation) is correctly identified and supported by the data.",
+      "The conclusion that maximal-only selection is an additional restriction relative to the archived rules is fully justified, as the native rule admits the nonmaximal locking copy and the normalizer frequently executes it."
+    ],
+    "limitations": [],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
