@@ -1,0 +1,477 @@
+{
+  "inclusive": [
+    {
+      "length": 1,
+      "count": 1,
+      "ending_counts": [
+        [
+          [
+            8,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "length": 2,
+      "count": 0,
+      "ending_counts": []
+    },
+    {
+      "length": 3,
+      "count": 2,
+      "ending_counts": [
+        [
+          [
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            8,
+            2
+          ],
+          1
+        ]
+      ]
+    }
+  ],
+  "strict": [
+    {
+      "length": 1,
+      "count": 1,
+      "ending_counts": [
+        [
+          [
+            8,
+            1
+          ],
+          1
+        ]
+      ]
+    },
+    {
+      "length": 2,
+      "count": 0,
+      "ending_counts": []
+    },
+    {
+      "length": 3,
+      "count": 2,
+      "ending_counts": [
+        [
+          [
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            8,
+            2
+          ],
+          1
+        ]
+      ]
+    }
+  ],
+  "witnesses": [
+    [
+      [
+        0,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    [
+      [
+        8,
+        -2
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ]
+    ]
+  ],
+  "strict_witness": true,
+  "matched": [
+    {
+      "menu": [
+        [
+          0,
+          -8
+        ],
+        [
+          0,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "sha256": "d6f234ff9241895664e540dcd7f7a4eb00b61979a159470b7d0cb484ffb33091",
+      "dispatch": {
+        "bounded_calls": [
+          "fixture",
+          "completions"
+        ],
+        "unbounded_calls": [
+          "menus"
+        ],
+        "unbounded_frame": {
+          "universal_losses": [
+            [
+              0,
+              2,
+              false
+            ],
+            [
+              0,
+              8,
+              false
+            ],
+            [
+              2,
+              2,
+              false
+            ]
+          ],
+          "possible_count": 53,
+          "universal_count": 7
+        }
+      }
+    },
+    {
+      "menu": [
+        [
+          0,
+          -8
+        ],
+        [
+          0,
+          -2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "sha256": "d6f234ff9241895664e540dcd7f7a4eb00b61979a159470b7d0cb484ffb33091",
+      "dispatch": {
+        "bounded_calls": [
+          "fixture",
+          "completions"
+        ],
+        "unbounded_calls": [
+          "menus"
+        ],
+        "unbounded_frame": {
+          "universal_losses": [
+            [
+              0,
+              2,
+              false
+            ],
+            [
+              0,
+              8,
+              false
+            ],
+            [
+              2,
+              2,
+              false
+            ]
+          ],
+          "possible_count": 53,
+          "universal_count": 7
+        }
+      }
+    }
+  ],
+  "initial_bounded_trees_carried": 2182,
+  "frames": [
+    [
+      {
+        "tree_count": 2182,
+        "unique_tree": false,
+        "unique_loss": false,
+        "signed_loss_menu": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            2,
+            -2
+          ],
+          [
+            8,
+            -16
+          ],
+          [
+            8,
+            -2
+          ]
+        ],
+        "signed_menu_size": 11,
+        "source_loss": true,
+        "protector_loss": true
+      },
+      {
+        "tree_count": 2182,
+        "unique_tree": false,
+        "unique_loss": false,
+        "signed_loss_menu": [
+          [
+            2,
+            -2
+          ],
+          [
+            6,
+            -2
+          ],
+          [
+            8,
+            -16
+          ],
+          [
+            8,
+            -2
+          ]
+        ],
+        "signed_menu_size": 11,
+        "source_loss": false,
+        "protector_loss": true
+      },
+      {
+        "tree_count": 7313,
+        "unique_tree": false,
+        "unique_loss": false,
+        "signed_loss_menu": [
+          [
+            2,
+            -2
+          ],
+          [
+            6,
+            -2
+          ]
+        ],
+        "signed_menu_size": 7,
+        "source_loss": false,
+        "protector_loss": true
+      },
+      {
+        "tree_count": 7313,
+        "unique_tree": false,
+        "unique_loss": false,
+        "signed_loss_menu": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            2,
+            -2
+          ]
+        ],
+        "signed_menu_size": 7,
+        "source_loss": true,
+        "protector_loss": true
+      }
+    ],
+    [
+      {
+        "tree_count": 2182,
+        "unique_tree": false,
+        "unique_loss": false,
+        "signed_loss_menu": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            2,
+            -2
+          ],
+          [
+            8,
+            -16
+          ],
+          [
+            8,
+            -2
+          ]
+        ],
+        "signed_menu_size": 11,
+        "source_loss": true,
+        "protector_loss": true
+      },
+      {
+        "tree_count": 2182,
+        "unique_tree": false,
+        "unique_loss": false,
+        "signed_loss_menu": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            2,
+            -2
+          ],
+          [
+            8,
+            -16
+          ]
+        ],
+        "signed_menu_size": 11,
+        "source_loss": true,
+        "protector_loss": true
+      },
+      {
+        "tree_count": 2648,
+        "unique_tree": false,
+        "unique_loss": false,
+        "signed_loss_menu": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            2,
+            -2
+          ],
+          [
+            8,
+            -16
+          ]
+        ],
+        "signed_menu_size": 9,
+        "source_loss": true,
+        "protector_loss": true
+      },
+      {
+        "tree_count": 7313,
+        "unique_tree": false,
+        "unique_loss": false,
+        "signed_loss_menu": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            2,
+            -2
+          ]
+        ],
+        "signed_menu_size": 7,
+        "source_loss": true,
+        "protector_loss": true
+      }
+    ]
+  ],
+  "birth_frame_counts": [
+    [
+      0,
+      0,
+      2182
+    ],
+    [
+      2,
+      2,
+      466
+    ],
+    [
+      2,
+      3,
+      4665
+    ]
+  ],
+  "unequal_first_frame": 4665,
+  "bounded_trace_operations": [
+    "return trace",
+    "trace = []",
+    "trace.append(dict(tree=tree, losses=losses))",
+    "trace[-1]['receipt'] = receipt(rows, tree, e)"
+  ],
+  "unbounded_trace_operations": [
+    "data.append(dict(depth=depth, trace=trace))",
+    "trace = []",
+    "trace.append(frame)"
+  ]
+}
