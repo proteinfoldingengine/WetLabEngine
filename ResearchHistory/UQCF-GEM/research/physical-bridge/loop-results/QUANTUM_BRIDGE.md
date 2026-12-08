@@ -420,3 +420,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 12:41 MST - Track Q v119: qutrit shared-projection commuting squares
 - A shared-projection square is C ⊕ (qubit MUB pair). Star families are NC. The triangle with a common MUB partner is impossible. A witness needs a SUPPLIED out-of-closure element. OPEN: mixed families, even d, d=6. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 13:44 MST - Track Q v120: qutrit commuting-square families classified
+- Every family is MUB-type or star-type, and both are NC. So the commuting-square axiom yields only classical-shadow fragments for d ≤ 3 (d=3 via cited classifications). Witness needs a SUPPLIED out-of-closure element. OPEN: d ≥ 4. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
