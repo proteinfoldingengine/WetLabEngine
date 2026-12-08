@@ -1,0 +1,29 @@
+{
+  "attempt": "1",
+  "head": "5d64ef54de8a441ccc783196b1fd61b5421382fa",
+  "prompt_sha256": "ad7f00a27c9c6c939725a501f405fb197ccb4e3aa158cfec67fab41d0bd9c08b",
+  "registration": "6d1dfc41971388197d397e83c92d213636876d91",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "5e8434b15eb879581a00be20716fb9e1b845aca1e6585a3778b68ecbbab9da88",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48118272996",
+  "science": "6902469f933d85ed1347c362b1d7d3178d9b5358",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The archived routines `unbounded.main` and `study.path` do not select a move at the #247 preparation fork because their strict preconditions fail: `unbounded.main` requires exactly one universal loss (there are three), and `study.path` requires exactly one compatible bounded tree (there are 7,313).",
+      "The shared first move reduces the universal signed menu from 11 to 7 events. Both the build move (site 6 gaining a) and the departure move (source 0 losing z) were already legal, and no new remote edits become available.",
+      "The original fixed-tree events function admits both candidate actions across all 7,313 compatible trees, meaning legality alone cannot separate them.",
+      "Following the build move, the system can reach the original paired preparation (2 moves), a receiver loss of x (2 moves), or a quiet retention (4 moves).",
+      "Following the departure move, the source's singleton x becomes a subset of the protector and receiver, creating an inclusion obstruction that permanently prevents reaching the original preparation.",
+      "The breadth-first search for the departure move exhausts a 916-state closure without finding any legal loss of x at the receiver, though it identifies a 4-move path to quiet retention.",
+      "The 916-state closure contains 104 outgoing boundary edges where a second site becomes full, marking the limit of the negative receiver-loss claim.",
+      "Follow-up controls confirm the two nominated moves commute and do not directly conflict. The actual local order dependence lies between the source dropping z and the protector dropping x: if the source drops z first, it blocks the protector's loss; if the protector drops x first, the receiver's loss becomes legal, but a subsequent source loss of z will close that opportunity."
+    ],
+    "limitations": [
+      "The unreachability of receiver loss after the departure move is only exhaustively verified up to the 104 boundary edges where a second site becomes full; behavior beyond these full-row exits remains undefined by the archived rule."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
