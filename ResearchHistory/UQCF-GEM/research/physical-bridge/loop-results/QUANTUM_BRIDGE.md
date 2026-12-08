@@ -355,3 +355,7 @@ Stock v16.54 Path primitives are single (row, label) toggles. No primitive moves
 
 ## QB-E (2026-12-05 23:17 MST, Track Q v57)
 Any label-equivariant rule (deterministic, randomized, or quantum with a covariant instrument) gives identical bridge row-pair distributions on the M7 cover-rewiring arms A and B, because σ=(0 6) maps A to B and fixes every row. Stock gives S–U vs R–U, so its endpoints are assigned by the supplied numeric priority. Averaged over all 8! relabelings (40,320 runs, all PASS), every run removes both old links and keeps exactly one cross-block overlap: SU 10,688, RU 9,152, SV 13,076, RV 7,404. The classical average is already covariant, so there is no quantum witness. Local, unreviewed. Result: loop-results/2026-12-05_2317_trackQ_v57_RESULT.md.
+
+
+## QB-R (2026-12-07 23:16 MST, Track Q v105)
+The #239 inert parent record (gpt 7507437800): if the next step is covariant with the record's central dephasing, cq blindness extends to Φ(ρ)=Φ_0(Tr_R ρ), so there is no coherence witness (classical-shadow). Without covariance, a CNOT∘H counterexample gives a witness only through a supplied off-diagonal rotation (forbidden import). Local, unreviewed. Result: loop-results/2026-12-07_2316_trackQ_v105_RESULT.md.
