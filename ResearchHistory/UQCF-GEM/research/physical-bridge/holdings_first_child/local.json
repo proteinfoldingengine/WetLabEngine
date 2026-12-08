@@ -1,0 +1,38 @@
+{
+  "initial": {
+    "compatible_before": 7313,
+    "candidates": {
+      "1": {
+        "gain": 8,
+        "allowed": false
+      },
+      "6": {
+        "gain": 1,
+        "allowed": true,
+        "compatible_after": 42962,
+        "added": 35649
+      },
+      "10": {
+        "gain": 4,
+        "allowed": true,
+        "compatible_after": 39590,
+        "added": 32277
+      }
+    }
+  },
+  "after_site10": {
+    "compatible_before": 39590,
+    "candidates": {
+      "1": {
+        "gain": 8,
+        "allowed": false
+      },
+      "6": {
+        "gain": 1,
+        "allowed": true,
+        "compatible_after": 122670,
+        "added": 83080
+      }
+    }
+  }
+}
