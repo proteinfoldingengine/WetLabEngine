@@ -1,0 +1,30 @@
+{
+  "attempt": "1",
+  "head": "e91f15b66e424ae51dd257e2afeac87e4777628c",
+  "prompt_sha256": "239783d5c1a4655e9b2780ccb7e248f5ca34d640ac7199eca14320dd0052fcf3",
+  "registration": "81c0031b83fbecce967969ef390f71aa9575ab72",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "23e4b4d0921f6f2290977b91231d22be170e200632f398c2a725fcfc861072c0",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48145526916",
+  "science": "58e13025bad15b957c5a3cd73a120d8b5e0e9769",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The code successfully enumerates all seven signed options for the identified site and evaluates hypothetical successors.",
+      "Singleton identification uniquely isolates site 0 on the left frame by finding the only one-label holding with a legal gain. Equivariance is rigorously tested over 1,440 permutations of labels and sites.",
+      "Prospective classification correctly identifies the two productive gains (site 6 gaining 'a' and site 10 gaining 'b') by checking if they open a new remote permission at the identified site.",
+      "Post-first-gain fork analysis reveals that if site 6 gains 'a' first, the one-label holding predicate becomes ambiguous (identifying both site 0 and site 4). Retaining the initially identified address is required to reliably select the second productive gain.",
+      "Receipt generation and verification succeed for both the historical site-0 loss and the alternate site-8 loss on the common precursor.",
+      "Preloading the genuine site-0 receipt, the alternate site-8 receipt, or an empty trace into the live workers (normalizer, bounded, unbounded) results in identical execution paths and appended trace entries, confirming unchanged live worker results under receipt substitution.",
+      "The diagnostic is explicitly distinguished from native executable dispatch; the tested workers do not invoke this comparison to select or execute a copy."
+    ],
+    "limitations": [
+      "The singleton identification predicate is not a general history decoder, as it fails to return any site on the matched site-8-loss preparation.",
+      "The conclusion is strictly limited to the pinned workers and the specific tested inputs.",
+      "There is no demonstration of automatic production or delivery of the historical record on this frame, nor is there a native dispatch mechanism that consults the inferred address or the receipt."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
