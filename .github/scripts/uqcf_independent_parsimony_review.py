@@ -25,7 +25,7 @@ STUDY_HASH = {"replay.py": "dc740240fcca92659bd5d243f7c6095ccb709769421ea4139ff6
               "result.json": "37f745ccce56b052b9be752a300f3c84aac0432fc65b35c5ee32f596258afaa4"}
 GROK = Path(".grok") / "ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results"
 GROK_BLOBS = {
-    "2026-12-08_0317_trackB_v73_RESULT.md": "0414a9e964f5f6748b9233cfe4766905d50b974b",
+    "2026-12-08_0317_trackB_v73_RESULT.md": "bbf8ed5ebbae98152f2978c06d193b6c5141e0ec",
     "2026-12-08_0547_trackB_v74_RESULT.md": "0d4287cbc0c53f968032a9b63076054e58e26047",
     "2026-12-08_0613_trackQ_v113_RESULT.md": "7e04dc778a4b03c2c2acaaeca40b42b0ad64c19e",
     "2026-12-08_0039_trackA_v82_RESULT.md": "dcad2782375dc14c8e67f7fa0ee1abd668ceb583"
