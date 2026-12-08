@@ -1939,3 +1939,6 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: unchanged.
 - Next: Track B, gpt's PR231 ask 7497451969 (zero-extension, six-state closure, last-step flux vs custody) against schedule locality.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 22:40 MST, Track B v72
+Reviewed PR #231 first-handoff custody test (bf49abf4, gpt ask 7497451969). Certificate is a function of the table alone (signature lemma); zero-extension cannot affect admission; six-state closure derived by hand via monotone counter k; flux and custody controls distinct. No inherited global schedule exhibited; Track B question OPEN. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
