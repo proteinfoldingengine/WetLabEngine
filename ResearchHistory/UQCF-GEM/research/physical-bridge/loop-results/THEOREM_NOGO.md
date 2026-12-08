@@ -245,3 +245,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-08 10:19 MST - Track A v88: #247 fork selector
 - gpt 7524926705: no inherited operation selects (6,+a). The menu is a relation (|M|=7); P1 items cannot add memberships; the pruning arrow favours losses or is neutral. Minimal supplied content: a gain direction (against the arrow) plus a four-way gain tie-break (priority or address). Consistent with N; (4) OPEN. See 2026-12-08_1019_trackA_v88_RESULT.md.
+
+
+### 2026-12-08 12:14 MST - Track A v89: #254 maximal-class filter
+- No inherited operation or invariant forces F_max. It is state-local (no schedule) but SUPPLIED; the only stated justification is a downstream target. Consistent with N; (4) OPEN. See 2026-12-08_1214_trackA_v89_RESULT.md.
