@@ -1,0 +1,25 @@
+# Can the starting memberships select site 7 and launch its expansion?
+
+The holdings select site 7 and its two legal copy targets on this frame. The audited incoming transitions and the two holdings-based workers do not launch the expansion. Calling the archived expansion on a local tree reconstructed by the test demonstrates conditional execution.
+
+## Selection without a global tree
+
+Among holdings strictly below the full root, two distinct classes are maximal. Site 7 alone holds one class (mask 15). Sites 8 and 9 share the other (mask 23). Below site 7, three sites are immediate lower covers: 1, 6 and 10. Each is missing exactly one label from site 7. The original signed gain guard allows site 6 to gain a and site 10 to gain b. It blocks site 1 gaining z because the other maximal class contains site 1's present holding but lacks z.
+
+This follows from a general property of the signed rule. Suppose an observed parent holding P differs from a child holding C by one label. A one-label gain copying P is legal precisely when no other site holds C and P is the only immediate upper holding class of C (counting the full root). An equal peer would forbid the gain. A different immediate upper class cannot contain the missing label, since it would then contain P, contradicting immediacy. Conversely every strict upper holding contains a minimal upper holding in this finite set. When P is the only such class and C has no equal peer, all required upper holdings contain the added label. Thus restricting this particular expansion to sites 6 and 10 follows from the inherited guard. The single-label equivalence was also checked on 13 working-frame cases and 4,776 cases across 1,296 four-site tables with three labels.
+
+A second scan checked each parent class using its exclusive lower covers. Both site 7 and the root have arity two to four and cover coordinate one. Site 7 alone among proper parents has an eligible binary or ternary rank-one group whose required additions all pass the initial signed guard. Site 1 has just one exclusive child. A rank of one by itself is insufficient to identify site 7. The site and target pair transform together under all 120 label relabelings crossed with two site presentations. No parent table or child traversal enters this selection.
+
+## Which assumptions remain in execution?
+
+Among the 7,313 starting compatible 2–4-child trees, site 7 has 149 possible immediate child groups, including the empty group. Exactly 704 trees give it the pair {6,10}, 264 give it {1,6,10}, and 98 make it a leaf. The holdings therefore determine legal one-label copies more tightly than they determine adjacency.
+
+We supplied the derived pair to the unchanged normalizer as a local two-child star, with the local coordinate calculated from the memberships. All 48 child/palette orders reach the same two-gain state at the end of its rank-one expansion phase, and both edits obey the global signed rule in either order. A simultaneous assignment computed from a single snapshot, copying site 7 to both legal targets, gives the same result without choosing a traversal. This is an evaluated map; the worker can go on to other phases. Using all three covers in a star instead produces a globally forbidden site-1 gain in all 144 orders. A local star, invocation and phase observation are still test inputs. A continuing invocation matters because the singly represented maximal holding test no longer picks site 7 after either first gain.
+
+## Does arrival trigger the expansion?
+
+In both legal orders of the earlier site-0 loss of x and site-8 gain of a, the site-8 gain changes the singly represented maximal candidates from sites 7 and 9 to site 7 alone. It makes sites 8 and 9 equal. The site-0 loss leaves that candidate set unchanged. Under a different test, looking solely for a proper rank-one group with signed-legal expansion, site 7 already qualifies uniquely on the common precursor. In the alternate history where site 8 first loses x, gaining a at site 8 leaves both 7 and 9 as singly represented maximal candidates. Thus the appearance of uniqueness depends on the tested property and prior state.
+
+The archived advance function performs the one requested edit and returns the new rows. In each tested history its trace contains no normalization call. At the precursor, intermediate and endpoint states, the bounded worker stops when it finds multiple compatible trees. The unbounded unique-loss loop reads the menu and makes no edit. These entry paths neither emit nor call a site-7 expansion. As an additional control, all 18 legal one-edit predecessors within the proper holdings domain were replayed into the same starting frame. Ten newly make site 7 the sole singly represented maximal candidate. None of the 18 advance calls invokes expansion. A change in eligibility is a plausible input for a proposed trigger. Acting on it would add an operation beyond the traced transitions.
+
+Run launch.py with the four source directories used by #259. The JSON contains all parent classes, realized child groups, both sets of permutation replays and the event traces.
