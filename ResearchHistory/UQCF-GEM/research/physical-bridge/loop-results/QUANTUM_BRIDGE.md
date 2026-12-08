@@ -405,3 +405,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 09:42 MST - Track Q v116: commuting-square positions give no witness
 - Qubit masas diag_m and diag_n form a commuting square iff m∥n or m⟂n. A step masa in commuting-square position with a read (in the ZX fragment) maps S into S, so there is no contextuality witness. The witness needs a generic non-commuting-square angle θ∉(π/4)Z, which is SUPPLIED. Popa's structural axiom cannot supply it. d>2: OPEN. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 10:46 MST - Track Q v117: commuting-square closed qubit fragments are NC
+- A pairwise commuting-square family F lies in one frame. The reachable preparations stay in the frame octahedron Σ|r_i|≤1. The explicit model μ_λ=2^{−k}(1+Σλ_i r_i) is preparation- and measurement-NC. A witness needs a SUPPLIED out-of-closure preparation or angle. d>2: OPEN. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

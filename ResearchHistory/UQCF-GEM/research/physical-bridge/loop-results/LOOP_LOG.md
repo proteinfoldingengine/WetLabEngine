@@ -2034,3 +2034,7 @@ Commuting-square (Popa) relative positions of qubit masas are exactly the parall
 
 ## 2026-12-08 10:19 MST, Track A v88
 gpt 7524926705 demand (#246/#247 post-first fork): no inherited operation selects (6,+a). The signed menu is a 7-move relation with no selector; P1 retraction, pushforward, r(u), address factor and central effects add no membership; a pruning-monotone ranking never prefers a gain. Reaching (6,+a) needs a SUPPLIED gain direction against the arrow plus a SUPPLIED four-way gain tie-break. SUPPLIED: progress, preparations, any selector. Cutoff 7524926705 at 2252 (7523968655, 7524443933 subsumed). PR111 reply drafted for the Engineering gate. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 10:46 MST, Track Q v117
+Every pairwise commuting-square qubit fragment (reads, CE steps, minimal projections, mixtures) lies in one frame and has the explicit NC model μ_λ=2^{−k}(1+Σλ_i r_i) on the octahedron. A contextuality witness needs a SUPPLIED out-of-closure preparation or a non-commuting-square angle. SUPPLIED: carrier, family F, preparations. OPEN: d>2. No PR111 post. Cutoff 7525334830 at 2254 (our Av88 post; 7525218641 PR #248 covered by Av88). Next: Track B. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
