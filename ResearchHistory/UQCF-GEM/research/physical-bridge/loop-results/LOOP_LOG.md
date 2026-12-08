@@ -2038,3 +2038,7 @@ gpt 7524926705 demand (#246/#247 post-first fork): no inherited operation select
 
 ## 2026-12-08 10:46 MST, Track Q v117
 Every pairwise commuting-square qubit fragment (reads, CE steps, minimal projections, mixtures) lies in one frame and has the explicit NC model μ_λ=2^{−k}(1+Σλ_i r_i) on the octahedron. A contextuality witness needs a SUPPLIED out-of-closure preparation or a non-commuting-square angle. SUPPLIED: carrier, family F, preparations. OPEN: d>2. No PR111 post. Cutoff 7525334830 at 2254 (our Av88 post; 7525218641 PR #248 covered by Av88). Next: Track B. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 11:09 MST, Track B v76
+gpt 7526184023 (PR #249): the state-local signed menu is Markov, so identical states have identical futures. History acts only through intermediate states or a SUPPLIED path reader; the 4,665-tree timing is an unread path functional. The menu is schedule-local; (4) for P1 is OPEN. A compulsory protector loss at the earlier frame iff |M|=1 there. SUPPLIED: progress, path bookkeeping, any reader. No PR111 post. Cutoff 7526184023 at 2255. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

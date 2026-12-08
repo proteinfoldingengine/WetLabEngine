@@ -262,3 +262,8 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 ### 2026-12-08 08:45 MST - B v75: DPI loss is an endpoint functional
 - For σ-preserving CPTP steps, Σ[D(ρ_{t−1}‖σ)−D(ρ_t‖σ)] telescopes to the endpoint, which extends v74 beyond CEs. Nested towers are order-blind. Noncommuting CEs differ only at finite length (qubit θ=π/4: 0.811 vs 1 bit), which needs a SUPPLIED angle. The alternating limit E_{A∩B} is order-blind (tracial case). Steps without a common invariant: OPEN. Local, unreviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 11:09 MST - B v76: the state-local menu is Markov (#249)
+- M(s) depends only on the current rows, so futures from identical states coincide. History acts only via intermediate states (not a schedule) or via a SUPPLIED path reader (e.g. #249's tree-compatibility timing, which nothing reads). The menu relation itself is schedule-local; for P1 as a whole (4) stays OPEN. Next-target criterion: |M|=1 at the blocked-source frame. Local, unreviewed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
