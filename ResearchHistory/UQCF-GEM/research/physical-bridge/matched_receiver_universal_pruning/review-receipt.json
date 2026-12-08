@@ -1,0 +1,33 @@
+{
+  "attempt": "1",
+  "head": "0e36af052aa0c151d8b8d2ecfeba91bc6802abbb",
+  "prompt_sha256": "69881a706134e1ab0c997005e1f48defdd79e8d476248b13ac0eb3a7a72a0ca0",
+  "registration": "130bc8a005d592cecf30f207809b736131c3245a",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "a640901ccc50d46f7221491b0ae1b107587242bce124fec6cc11c693ef77b21a",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48072178302",
+  "science": "0eba391e5a3075cb4e03c2ae8bc5eb299e473e8d",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The unrestricted universal deletion rule and distinct-site subset witnesses are correctly reconstructed and implemented in the provided code.",
+      "The registered comparisons and counts in the report match the provided JSON results exactly across all four sizes.",
+      "The record masking control is correctly implemented, and its results (e.g., 48 cases where restoring a single receiver membership abolished a different site's later forced edit) match the report.",
+      "Comparing identities and contents (strict matching) is mathematically stronger than comparing legality bits, as it requires exact structural equivalence of the support cone rather than just boolean equivalence of the deletion condition.",
+      "The invariant proof is logically sound. The premise that quiescence provides a distinct nonroot witness within the receiver's subset cone is correct, and no hidden premises are omitted from the report.",
+      "The report correctly disclaims actual occurrence or physical interpretation, explicitly stating that the results are finite counts of presentations and that a conditional positive must not be promoted to autonomous interaction.",
+      "The post-registration proof and closure checks are clearly separated from the registered comparison, both in the text and in the provided scripts (check.py vs closure.py).",
+      "No explicit counterexample exists; the exhaustive search confirms the theorem holds for all tested sizes."
+    ],
+    "limitations": [
+      "The obstruction is classical and model-specific, relying entirely on the universal pruning relation.",
+      "The results leave open the possibility of a receiving rule with different native inputs, or a rule involving gains or exchanges that can alter the protecting memberships.",
+      "The experiment does not address the origin of a quantum interaction, as no quantum interpretation is built into the test."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  },
+  "artifact": "sha256:09cb1776295afaf0aead49e1111d0ea715ff7e8439f5439bbee12b7a245ce046",
+  "audit_job_url": "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/48072178302/job/147498048034"
+}
