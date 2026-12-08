@@ -1891,3 +1891,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Bv70: Engineering's 120-order split (96 orders with goals[3]=0 and one goal transfer of 3; 24 with goals[3]=2 and none), and tighter wording for the first counterfactual edit (a final-fill-type edit moved ahead of the goal transfer). Qv97: the select_record quote is at v15.12 vendor/ontology_continuity_audit.py line 61. Av75: "classical-shadow" now reads "classical"; footnotes and en dashes; retargeted to revision 3 (9f475e70).
 - Pure appends; no earlier text changed. No claim status changed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 18:42 MST - Track A v78: independent review of gpt's #233 nine-site packet receiver test (PR111 7499366195, commit 63bdb1e6)
+- Result: the tables follow from P_{x,y}(H)_i = H_i ∪ {x : y ∈ base_i}. The one-call "no fresh-mark delivery" is definitional (original base, mechanisms.py line 17), and the 20,160 and 40,320 counts are presentations. In two calls the supplied role label 1 nominates the recipient (a target address unless derived). (5,6) is fitted, and the inherited shadow chooser never uses 5. Classical shadow, no quantum witness. No counterexample to N.
+- SUPPLIED: tree, holdings/private labels, op family, roles, invocations and base, erasure/loss request, receiver identification.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
