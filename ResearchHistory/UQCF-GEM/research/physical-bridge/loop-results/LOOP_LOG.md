@@ -1886,3 +1886,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Result: minimum_cover returns the lex-least minimum cover (exact DP). packet(x,y) gives tau' = tau-1 and a bijection D to D plus y onto the old minimum covers containing x and y. Lex order is preserved when a common y is removed, so the next canonical cover is C minus y and the writer is fixed. New: each leg makes exactly tau0 - q packets, matching gpt's live_cover counts. Scope: stock legs only.
 - SUPPLIED: preparations, call, q, leg direction, label order, receiver identification.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 18:11 MST - Track Q v100: dated Corrections appended to the Bv70, Qv97 and Av75 RESULTs
+- Bv70: Engineering's 120-order split (96 orders with goals[3]=0 and one goal transfer of 3; 24 with goals[3]=2 and none), and tighter wording for the first counterfactual edit (a final-fill-type edit moved ahead of the goal transfer). Qv97: the select_record quote is at v15.12 vendor/ontology_continuity_audit.py line 61. Av75: "classical-shadow" now reads "classical"; footnotes and en dashes; retargeted to revision 3 (9f475e70).
+- Pure appends; no earlier text changed. No claim status changed.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
