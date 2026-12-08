@@ -1,0 +1,578 @@
+{
+  "double_by_second_pair": {
+    "(0, 1)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 0,
+      "one_extra_restoration_then_same_edits": 1164,
+      "restored_after_child_gain": 1164,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 1164,
+      "windows": 1164
+    },
+    "(0, 2)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    },
+    "(0, 3)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 0,
+      "one_extra_restoration_then_same_edits": 1164,
+      "restored_after_child_gain": 1164,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 1164,
+      "windows": 1164
+    },
+    "(1, 0)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    },
+    "(1, 2)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    },
+    "(1, 3)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    },
+    "(2, 0)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    },
+    "(2, 1)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    },
+    "(2, 3)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    },
+    "(3, 0)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    },
+    "(3, 1)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    },
+    "(3, 2)": {
+      "child_gains_without_parent": 1164,
+      "matched_suffix_predictions": 2328,
+      "never_restored": 1164,
+      "one_extra_restoration_then_same_edits": 0,
+      "restored_after_child_gain": 0,
+      "restored_before_child_gain": 0,
+      "same_attempt_schedule": 1164,
+      "same_endpoint_as_sham": 0,
+      "windows": 1164
+    }
+  },
+  "event_columns": [
+    "pass_one_based",
+    "site_in_presentation",
+    "label",
+    "new_write"
+  ],
+  "examples": {
+    "(0, 1)": {
+      "cut_after_site": 1,
+      "input_masks": [
+        15,
+        10,
+        7,
+        8,
+        10,
+        2,
+        1,
+        4
+      ],
+      "label_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "live_masks_after_cut": [
+        15,
+        10,
+        7,
+        8,
+        10,
+        2,
+        1,
+        4
+      ],
+      "observer_edits": [
+        [
+          1,
+          0,
+          false
+        ]
+      ],
+      "physical_child": 4,
+      "physical_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "physical_parent": 1,
+      "pruned_endpoint": [
+        15,
+        11,
+        7,
+        8,
+        11,
+        3,
+        1,
+        4
+      ],
+      "pruned_suffix": [
+        [
+          1,
+          2,
+          0,
+          false
+        ],
+        [
+          1,
+          4,
+          0,
+          true
+        ],
+        [
+          1,
+          5,
+          0,
+          true
+        ],
+        [
+          2,
+          0,
+          0,
+          false
+        ],
+        [
+          2,
+          1,
+          0,
+          true
+        ],
+        [
+          2,
+          2,
+          0,
+          false
+        ],
+        [
+          2,
+          4,
+          0,
+          false
+        ],
+        [
+          2,
+          5,
+          0,
+          false
+        ]
+      ],
+      "sham_suffix": [
+        [
+          1,
+          2,
+          0,
+          false
+        ],
+        [
+          1,
+          4,
+          0,
+          true
+        ],
+        [
+          1,
+          5,
+          0,
+          true
+        ],
+        [
+          2,
+          0,
+          0,
+          false
+        ],
+        [
+          2,
+          1,
+          0,
+          false
+        ],
+        [
+          2,
+          2,
+          0,
+          false
+        ],
+        [
+          2,
+          4,
+          0,
+          false
+        ],
+        [
+          2,
+          5,
+          0,
+          false
+        ]
+      ]
+    },
+    "(0, 2)": {
+      "cut_after_site": 1,
+      "input_masks": [
+        15,
+        10,
+        7,
+        8,
+        10,
+        2,
+        1,
+        4
+      ],
+      "label_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "live_masks_after_cut": [
+        15,
+        10,
+        7,
+        8,
+        10,
+        2,
+        1,
+        4
+      ],
+      "observer_edits": [
+        [
+          1,
+          0,
+          false
+        ]
+      ],
+      "physical_child": 4,
+      "physical_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "physical_parent": 1,
+      "pruned_endpoint": [
+        15,
+        10,
+        7,
+        8,
+        11,
+        3,
+        1,
+        5
+      ],
+      "pruned_suffix": [
+        [
+          1,
+          2,
+          0,
+          false
+        ],
+        [
+          1,
+          4,
+          0,
+          true
+        ],
+        [
+          1,
+          5,
+          0,
+          true
+        ],
+        [
+          2,
+          0,
+          0,
+          false
+        ],
+        [
+          2,
+          2,
+          0,
+          false
+        ],
+        [
+          2,
+          7,
+          0,
+          true
+        ]
+      ],
+      "sham_suffix": [
+        [
+          1,
+          2,
+          0,
+          false
+        ],
+        [
+          1,
+          4,
+          0,
+          true
+        ],
+        [
+          1,
+          5,
+          0,
+          true
+        ],
+        [
+          2,
+          0,
+          0,
+          false
+        ],
+        [
+          2,
+          2,
+          0,
+          false
+        ],
+        [
+          2,
+          7,
+          0,
+          true
+        ]
+      ]
+    },
+    "packet": {
+      "cut_after_site": 1,
+      "input_masks": [
+        15,
+        10,
+        7,
+        8,
+        10,
+        2,
+        1,
+        4
+      ],
+      "label_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "live_masks_after_cut": [
+        15,
+        10,
+        7,
+        8,
+        10,
+        2,
+        1,
+        4
+      ],
+      "observer_edits": [
+        [
+          1,
+          0,
+          false
+        ]
+      ],
+      "physical_child": 4,
+      "physical_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "physical_parent": 1,
+      "preload_suffix": [
+        [
+          1,
+          2,
+          0,
+          false
+        ],
+        [
+          1,
+          4,
+          0,
+          false
+        ],
+        [
+          1,
+          5,
+          0,
+          true
+        ]
+      ],
+      "pruned_endpoint": [
+        15,
+        10,
+        7,
+        8,
+        11,
+        3,
+        1,
+        4
+      ],
+      "pruned_suffix": [
+        [
+          1,
+          2,
+          0,
+          false
+        ],
+        [
+          1,
+          4,
+          0,
+          true
+        ],
+        [
+          1,
+          5,
+          0,
+          true
+        ]
+      ],
+      "sham_suffix": [
+        [
+          1,
+          2,
+          0,
+          false
+        ],
+        [
+          1,
+          4,
+          0,
+          true
+        ],
+        [
+          1,
+          5,
+          0,
+          true
+        ]
+      ]
+    }
+  },
+  "scope": {
+    "first_pass_windows": 1164,
+    "presentations": 840
+  },
+  "single": {
+    "child_gains_without_parent": 1164,
+    "matched_suffix_predictions": 3492,
+    "never_restored": 1164,
+    "one_extra_restoration_then_same_edits": 0,
+    "preloaded_child_attempted_noop": 1164,
+    "restored_after_child_gain": 0,
+    "restored_before_child_gain": 0,
+    "same_attempt_schedule": 1164,
+    "same_endpoint_as_sham": 0,
+    "windows": 1164
+  }
+}
