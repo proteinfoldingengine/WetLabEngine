@@ -1,0 +1,27 @@
+{
+  "attempt": "1",
+  "head": "521e126fe90fd2347ee34f913d951d69bb0834ca",
+  "prompt_sha256": "b5918f6da41405ed0e7f71510c550b3b570b28dcbae27800bb9b914130c3683e",
+  "registration": "213e3a070257d1d6bb3e2cbbcb10217cdb8c9862",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "55b78ceaad5b36f58a5c7fb838f7f83e1eb27066551f2c4589cbcc25489ea702",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48143956815",
+  "science": "ab507506deaa2c644cf22b3c4880fd097a204881",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The script `cover_control.py` successfully implements an independent minimum hitting-set computation to verify the archived cover coordinates.",
+      "The joint tree patterns reported in `RESULT.md` exactly match the `bit_one_means_all_internal_scores_preserved` dictionary in `result.json`, including the absence of the '011' pattern (zero trees).",
+      "The exact tree counts for exact preservation (6975, 6464, 6531) match the JSON output.",
+      "The newly enabled edits and existing unique-loss worker results for each of the three gains match the `response` array in `result.json`.",
+      "The unique-root boundary gain `[7, 16, true]` correctly explains the `all_event_compare_error` ('too many values to unpack (expected 1)') encountered by the unmodified comparison function.",
+      "The text correctly identifies that both productive gains open a new permission at site 0, while the locking copy does not.",
+      "The limitation regarding preselection (identifying the relevant receiving site before choosing the copy) is explicitly stated and does not exceed the exhibits.",
+      "The text explicitly bounds positive claims to the tested input and observables, disclaiming inferred activation or physical law."
+    ],
+    "limitations": [],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
