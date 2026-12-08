@@ -1,0 +1,82 @@
+name: Genesis Pin first child test
+on:
+  push:
+    branches: [research/holdings-first-child]
+    paths:
+      - .github/workflows/uqcf-holdings-first-child.yml
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 32
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            ResearchHistory/UQCF-GEM/research/physical-bridge/matched_protector_gain_loss
+            ResearchHistory/UQCF-GEM/research/physical-bridge/native_preparation_entry
+            ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_first_child
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 57f1af8cd95c878d4102c103eddef7e4411045cd
+          path: .historical
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_only_causal_pair
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 3ec4aa66e2ce5d3080c664a4626496796abf899d
+          path: .normalizer
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary
+      - name: Replay first-child and traversal controls and request independent scientific review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 -B ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_first_child/review.py review
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: first-child-evidence
+          path: first-child-evidence/
+          if-no-files-found: error
+  audit:
+    needs: review
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 32
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            ResearchHistory/UQCF-GEM/research/physical-bridge/matched_protector_gain_loss
+            ResearchHistory/UQCF-GEM/research/physical-bridge/native_preparation_entry
+            ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_first_child
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 57f1af8cd95c878d4102c103eddef7e4411045cd
+          path: .historical
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_only_causal_pair
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 3ec4aa66e2ce5d3080c664a4626496796abf899d
+          path: .normalizer
+          persist-credentials: false
+          sparse-checkout: |
+            ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: first-child-evidence
+          path: first-child-evidence/
+      - name: Independently replay and verify the raw response and submitted exhibits
+        run: python3 -B ResearchHistory/UQCF-GEM/research/physical-bridge/holdings_first_child/review.py audit
