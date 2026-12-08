@@ -1,0 +1,96 @@
+name: UQCF q3 Provenance Operand Control
+
+on:
+  push:
+    branches:
+      - research/uqcf-q3-provenance-operand-control-20261206
+    paths:
+      - 'ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/**'
+      - 'ResearchHistory/UQCF-GEM/research/physical-bridge/star_substitution_selection/fixed_presentation_role_record/active_receiver/same_original_two_edge/p1_q3_original_amount_custody_gap.py'
+      - '.github/workflows/uqcf-q3-provenance-operand-control.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  matched-source-grade-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile unchanged source harness
+        run: |
+          python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/verify.py
+          python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/copy_grade_verify.py
+          python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/handoff_verify.py
+          python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_graded_receipt_verify.py
+          python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_grade_fiber_verify.py
+          python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/grade_information_rank_verify.py
+          python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/unlabeled_chart_edit_verify.py
+          python -m py_compile ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/leaf_custody_rank_verify.py
+      - name: Original stock q3 matched cut with two provenance-only decorations
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
+        run: |
+          set -euo pipefail
+          python -B verify.py | tee /tmp/q3-origin-operand.json
+      - name: Original q3 copy operation versus conserved P1 site-grade ledger
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
+        run: |
+          set -euo pipefail
+          python -B copy_grade_verify.py | tee /tmp/q3-grade-copy.json
+      - name: Test two conserved grade-handoff ledgers on same stock primitive trace
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
+        run: |
+          set -euo pipefail
+          python -B handoff_verify.py | tee /tmp/q3-handoff-ambiguity.json
+      - name: Original v16.23 P1 joint reader versus true and zero-extension q3 receipt
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
+        run: |
+          set -euo pipefail
+          python -B live_graded_receipt_verify.py | tee /tmp/q3-live-graded-receipt.json
+      - name: Original v16.23 compatibility-fiber census after each actual q3 donor erasure
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
+        run: |
+          set -euo pipefail
+          python -B live_grade_fiber_verify.py | tee /tmp/q3-live-grade-fiber.json
+      - name: Exact original P1 source amount equality-oracle and general m-leaf rank census
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
+        run: |
+          set -euo pipefail
+          python -B grade_information_rank_verify.py | tee /tmp/q3-grade-information-rank.json
+      - name: Recover original q3 edited chart type without role index and expose independent grade gap
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
+        run: |
+          set -euo pipefail
+          python -B unlabeled_chart_edit_verify.py | tee /tmp/q3-unlabeled-chart-edit.json
+      - name: Verify two-scalar q3 original leaf custody rank across A18 to A19
+        working-directory: ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control
+        run: |
+          set -euo pipefail
+          python -B leaf_custody_rank_verify.py | tee /tmp/q3-leaf-custody-rank.json
+      - name: Preserve registration, source bytes, and output
+        if: always()
+        run: |
+          sha256sum ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/COPY_GRADE_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/copy_grade_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/HANDOFF_AMBIGUITY_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/handoff_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/LIVE_GRADED_RECEIPT_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_graded_receipt_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/LIVE_GRADE_FIBER_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/live_grade_fiber_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/GRADE_INFORMATION_RANK_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/grade_information_rank_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/UNLABELED_CHART_EDIT_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/unlabeled_chart_edit_verify.py ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/LEAF_CUSTODY_RANK_CONTRACT.md ResearchHistory/UQCF-GEM/research/physical-bridge/q3_provenance_operand_control/leaf_custody_rank_verify.py > /tmp/source-manifest.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: uqcf-q3-provenance-operand-evidence
+          path: |
+            /tmp/q3-origin-operand.json
+            /tmp/q3-grade-copy.json
+            /tmp/q3-handoff-ambiguity.json
+            /tmp/q3-live-graded-receipt.json
+            /tmp/q3-live-grade-fiber.json
+            /tmp/q3-grade-information-rank.json
+            /tmp/q3-unlabeled-chart-edit.json
+            /tmp/q3-leaf-custody-rank.json
+            /tmp/source-manifest.sha256
+          retention-days: 30
+          if-no-files-found: warn
