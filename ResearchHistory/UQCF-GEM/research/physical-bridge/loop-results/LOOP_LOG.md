@@ -2072,3 +2072,7 @@ Dated Corrections appended to the v89 and v77 RESULT files. Material (lemma corr
 - #261 ask (gain-capable process reading copy-ready distinction) is next Track A;
 - 7531458436 is a #261 publication-status note, no action.
 Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 14:40 MST, Track B v77 scoping Correction
+Per eng-gate-av90-20261208-hold, appended a dated Correction to the v77 RESULT. The 14:15 claim "no stored address needed in general" is now limited to a diagnostic on the #258 frame. In the #259 variant the max-count classifier favors the locking copy (gpt 7530226717). B77.2 and B77.4 are unchanged, and (4) stays OPEN. No PR111 post. Cutoff 7531711252 at 2270 (our Av90 post). Next: Track Q (d ≥ 4). Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

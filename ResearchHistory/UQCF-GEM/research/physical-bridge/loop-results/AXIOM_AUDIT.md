@@ -271,3 +271,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-08 13:17 MST - Track B v77: site-0 address carry
 - Site 0 can be identified from memberships at s_0 but is unused by inherited rules. Past site 6's gain the choice is a SUPPLIED order or a SUPPLIED path memory. Not a global schedule; (4) OPEN. See 2026-12-08_1317_trackB_v77_RESULT.md.
+
+
+### 2026-12-08 14:40 MST - Track B v77 scoping Correction
+- Option (c), the max-count ranking, holds only on the #258 frame. In the #259 variant it favors the locking copy. (4) stays OPEN. See the Correction at the end of 2026-12-08_1317_trackB_v77_RESULT.md.
