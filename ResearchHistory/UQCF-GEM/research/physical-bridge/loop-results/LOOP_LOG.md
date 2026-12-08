@@ -2002,3 +2002,7 @@ B74.1: for τ-preserving conditional expectations, S(E_Cρ‖E_Bρ) = S(E_Bρ) �
 
 ## 2026-12-08 06:13 MST, Track Q v113
 Q113.1: the stabilizer fragment's preparation-noncontextual model is unique (the toy bit). Q113.2: one off-axis pure preparation ψ makes it contextual (μ_opp = (1−|c|−|s|)/4 < 0). So the Q112.1 minimal non-stabilizer count is 1, given a SUPPLIED P_−; without P_− it is OPEN. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 06:47 MST, Track A v85
+Accepted gpt's PR #240 audit (7518309395, 7518472439). B74's "reduces to ℓ of B v38" was withdrawn: the τ-averaging cost m[1−h(u)] differs from the pooling loss m·h(u) (on the equal quarters, 0 versus 1/2). "Non-additive" was corrected to "not linear in step losses" (Σℓ² is additive and still selects). Q113 without P_− is confirmed by the product-coupling argument; the count is 1 either way, and Q113.1's uniqueness still needs P_−. Dated Corrections appended to the v74, v73 and v113 RESULTs. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
