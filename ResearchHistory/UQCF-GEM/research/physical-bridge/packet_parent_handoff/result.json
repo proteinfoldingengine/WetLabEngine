@@ -1,0 +1,1000 @@
+{
+  "archive_hashes": {
+    "mechanisms.py": "6a54d4fbb6d26b7f07e08e62e42afabaeb45b12995a5686ec25d13942f85dbdb",
+    "model.py": "3c01f1f348d1d9bc4a4b4ad6b501d41db24b02e54cfe8cd394eeac80152bbee7"
+  },
+  "cases": {
+    "original_child_3": {
+      "child_gain_vertex": 3,
+      "loss": {
+        "cut": 2,
+        "packet_attempts": [
+          [
+            0,
+            0,
+            true
+          ],
+          [
+            1,
+            0,
+            true
+          ],
+          [
+            2,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            5,
+            0,
+            true
+          ]
+        ],
+        "python_calls_in_packet": [
+          "Path.packet",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last"
+        ],
+        "vertices": [
+          [
+            15,
+            10,
+            7,
+            10,
+            8,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            10,
+            8,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            7,
+            10,
+            8,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            7,
+            11,
+            8,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            7,
+            11,
+            8,
+            3,
+            1,
+            4
+          ]
+        ]
+      },
+      "ordinary": {
+        "cut": null,
+        "packet_attempts": [
+          [
+            0,
+            0,
+            true
+          ],
+          [
+            1,
+            0,
+            true
+          ],
+          [
+            2,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            5,
+            0,
+            true
+          ]
+        ],
+        "python_calls_in_packet": [
+          "Path.packet",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last"
+        ],
+        "vertices": [
+          [
+            15,
+            10,
+            7,
+            10,
+            8,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            10,
+            8,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            11,
+            8,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            11,
+            8,
+            3,
+            1,
+            4
+          ]
+        ]
+      },
+      "sites_under_parent_1": {
+        "34": {
+          "child_step_ok": false,
+          "entry_ok": true,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": true,
+          "through_cut_ok": true,
+          "through_end_ok": false
+        },
+        "35": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "36": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "37": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "45": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "46": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "47": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "56": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "57": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "67": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        }
+      }
+    },
+    "original_child_4": {
+      "child_gain_vertex": 3,
+      "loss": {
+        "cut": 2,
+        "packet_attempts": [
+          [
+            0,
+            0,
+            true
+          ],
+          [
+            1,
+            0,
+            true
+          ],
+          [
+            2,
+            0,
+            true
+          ],
+          [
+            4,
+            0,
+            true
+          ],
+          [
+            5,
+            0,
+            true
+          ]
+        ],
+        "python_calls_in_packet": [
+          "Path.packet",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last"
+        ],
+        "vertices": [
+          [
+            15,
+            10,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            7,
+            8,
+            11,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            7,
+            8,
+            11,
+            3,
+            1,
+            4
+          ]
+        ]
+      },
+      "ordinary": {
+        "cut": null,
+        "packet_attempts": [
+          [
+            0,
+            0,
+            true
+          ],
+          [
+            1,
+            0,
+            true
+          ],
+          [
+            2,
+            0,
+            true
+          ],
+          [
+            4,
+            0,
+            true
+          ],
+          [
+            5,
+            0,
+            true
+          ]
+        ],
+        "python_calls_in_packet": [
+          "Path.packet",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last"
+        ],
+        "vertices": [
+          [
+            15,
+            10,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            10,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            11,
+            2,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            7,
+            8,
+            11,
+            3,
+            1,
+            4
+          ]
+        ]
+      },
+      "sites_under_parent_1": {
+        "34": {
+          "child_step_ok": false,
+          "entry_ok": true,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": true,
+          "through_cut_ok": true,
+          "through_end_ok": false
+        },
+        "35": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "36": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "37": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "45": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "46": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "47": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "56": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "57": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "67": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        }
+      }
+    },
+    "paired_child_3": {
+      "child_gain_vertex": 3,
+      "loss": {
+        "cut": 2,
+        "packet_attempts": [
+          [
+            0,
+            0,
+            true
+          ],
+          [
+            1,
+            0,
+            true
+          ],
+          [
+            2,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ]
+        ],
+        "python_calls_in_packet": [
+          "Path.packet",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last"
+        ],
+        "vertices": [
+          [
+            15,
+            10,
+            15,
+            10,
+            8,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            15,
+            10,
+            8,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            15,
+            10,
+            8,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            15,
+            11,
+            8,
+            8,
+            1,
+            4
+          ]
+        ]
+      },
+      "ordinary": {
+        "cut": null,
+        "packet_attempts": [
+          [
+            0,
+            0,
+            true
+          ],
+          [
+            1,
+            0,
+            true
+          ],
+          [
+            2,
+            0,
+            true
+          ],
+          [
+            3,
+            0,
+            true
+          ]
+        ],
+        "python_calls_in_packet": [
+          "Path.packet",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last"
+        ],
+        "vertices": [
+          [
+            15,
+            10,
+            15,
+            10,
+            8,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            15,
+            10,
+            8,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            15,
+            11,
+            8,
+            8,
+            1,
+            4
+          ]
+        ]
+      },
+      "sites_under_parent_1": {
+        "34": {
+          "child_step_ok": false,
+          "entry_ok": true,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": true,
+          "through_cut_ok": true,
+          "through_end_ok": false
+        },
+        "35": {
+          "child_step_ok": false,
+          "entry_ok": true,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": true,
+          "through_cut_ok": true,
+          "through_end_ok": false
+        },
+        "36": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "37": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "45": {
+          "child_step_ok": true,
+          "entry_ok": true,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": true,
+          "through_cut_ok": true,
+          "through_end_ok": true
+        },
+        "46": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "47": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "56": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "57": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "67": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        }
+      }
+    },
+    "paired_child_4": {
+      "child_gain_vertex": 3,
+      "loss": {
+        "cut": 2,
+        "packet_attempts": [
+          [
+            0,
+            0,
+            true
+          ],
+          [
+            1,
+            0,
+            true
+          ],
+          [
+            2,
+            0,
+            true
+          ],
+          [
+            4,
+            0,
+            true
+          ]
+        ],
+        "python_calls_in_packet": [
+          "Path.packet",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last"
+        ],
+        "vertices": [
+          [
+            15,
+            10,
+            15,
+            8,
+            10,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            15,
+            8,
+            10,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            15,
+            8,
+            10,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            10,
+            15,
+            8,
+            11,
+            8,
+            1,
+            4
+          ]
+        ]
+      },
+      "ordinary": {
+        "cut": null,
+        "packet_attempts": [
+          [
+            0,
+            0,
+            true
+          ],
+          [
+            1,
+            0,
+            true
+          ],
+          [
+            2,
+            0,
+            true
+          ],
+          [
+            4,
+            0,
+            true
+          ]
+        ],
+        "python_calls_in_packet": [
+          "Path.packet",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last",
+          "Path.toggle",
+          "Path.last"
+        ],
+        "vertices": [
+          [
+            15,
+            10,
+            15,
+            8,
+            10,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            15,
+            8,
+            10,
+            8,
+            1,
+            4
+          ],
+          [
+            15,
+            11,
+            15,
+            8,
+            11,
+            8,
+            1,
+            4
+          ]
+        ]
+      },
+      "sites_under_parent_1": {
+        "34": {
+          "child_step_ok": false,
+          "entry_ok": true,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": true,
+          "through_cut_ok": true,
+          "through_end_ok": false
+        },
+        "35": {
+          "child_step_ok": true,
+          "entry_ok": true,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": true,
+          "through_cut_ok": true,
+          "through_end_ok": true
+        },
+        "36": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "37": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "45": {
+          "child_step_ok": false,
+          "entry_ok": true,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": true,
+          "through_cut_ok": true,
+          "through_end_ok": false
+        },
+        "46": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "47": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": false,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "56": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "57": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        },
+        "67": {
+          "child_step_ok": false,
+          "entry_ok": false,
+          "parent_before_child_has_0": true,
+          "through_before_child_ok": false,
+          "through_cut_ok": false,
+          "through_end_ok": false
+        }
+      }
+    }
+  }
+}
