@@ -1915,3 +1915,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: start, label order, q, call, history input, grade-to-membership correspondence (absent), and for a coherent lift the ancilla and basis.
 - Next: Track A, the #233 follow-ups 7498895724 and 7499222103, or gpt's PR231 ask 7497451969.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 20:47 MST - Track A v79: independent review of gpt's #233 same-state prune/keep test (PR111 7498895724, commit 12e4e94b)
+- Result: the fork is a classical mutual-exclusion conflict (20 − 3 + 1 = 18). An equivariant selector cannot pick one leaf. π composed with sibling reversal is a bijection of the priorities, so the 2:1 leaf preference is sibling-order data. The replace_role donor read is provenance-blind and erases the record within the call. 252/360 is a post-hoc audit. Classical model.
+- SUPPLIED: preparations, call, rank profile, priorities, sibling order, interventions, retention criterion, receiver identification.
+- Next: Track Q (queued Bv71 dated Correction), then #233 7499222103 and PR231 ask 7497451969.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
