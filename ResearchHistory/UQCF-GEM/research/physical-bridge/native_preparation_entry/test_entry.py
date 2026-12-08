@@ -88,7 +88,7 @@ def score(start,idx,path,restrict):
     if before and 31 not in state and (not restrict or window(state)) and dispatch(state)[:2]==(P,R):
         ready.add(len(edits))
     pairs=[i for i in range(len(edits)-1) if tuple(edits[i:i+2])==(P,R)]
-    flags=(tuple(edits[:2]) in ((A,B),(B,A)),bool(ready),bool(ready.intersection(pairs)),bool(pairs))
+    flags=(tuple(edits[:2]) in ((A,B),(B,A)),bool(ready),bool(ready.intersection(pairs)),any(i<=j for i in ready for j in pairs),bool(pairs))
     return reason,first_raw,flags,edits
 def run(start,restrict):
     trees=native["completions"](packed(start))
@@ -114,7 +114,7 @@ def run(start,restrict):
                 stop[reason]+=1
                 first[str(e)]+=1
                 outcomes.add(e)
-                for yes,name in zip(flags,("preparation_prefix","worker_ready","same_ready_pair","any_pair")):
+                for yes,name in zip(flags,("preparation_prefix","worker_ready","same_ready_pair","ready_before_pair","any_pair")):
                     if yes:
                         totals[name]+=1
                         samples.setdefault(name,dict(tree=sorted(tree.items()),reverse_children=desc,
