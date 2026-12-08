@@ -1,0 +1,393 @@
+{
+  "initial": [
+    10,
+    7,
+    3,
+    1,
+    4,
+    5,
+    14,
+    15,
+    22,
+    23,
+    11
+  ],
+  "fork": [
+    10,
+    7,
+    3,
+    1,
+    4,
+    5,
+    14,
+    15,
+    23,
+    23,
+    11
+  ],
+  "target": [
+    11,
+    7,
+    3,
+    1,
+    5,
+    5,
+    15,
+    15,
+    23,
+    23,
+    11
+  ],
+  "initial_menu": [
+    [
+      0,
+      -8
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      2,
+      -2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      16
+    ],
+    [
+      8,
+      -16
+    ],
+    [
+      8,
+      -2
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      10,
+      4
+    ]
+  ],
+  "fork_menu": [
+    [
+      0,
+      -8
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      2,
+      -2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      16
+    ],
+    [
+      10,
+      4
+    ]
+  ],
+  "new_remote": [],
+  "universal_losses": [
+    [
+      0,
+      -8
+    ],
+    [
+      0,
+      -2
+    ],
+    [
+      2,
+      -2
+    ]
+  ],
+  "bounded_tree_count": 7313,
+  "bounded_trees_admitting_both": 7313,
+  "tree_menu_sizes": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "build": {
+    "loss": {
+      "moves": [
+        [
+          2,
+          -2
+        ],
+        [
+          1,
+          -2
+        ]
+      ],
+      "end": [
+        10,
+        5,
+        1,
+        1,
+        4,
+        5,
+        15,
+        15,
+        23,
+        23,
+        11
+      ]
+    },
+    "preparation": {
+      "moves": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "end": [
+        11,
+        7,
+        3,
+        1,
+        5,
+        5,
+        15,
+        15,
+        23,
+        23,
+        11
+      ]
+    },
+    "quiet": {
+      "moves": [
+        [
+          0,
+          -8
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          10,
+          -8
+        ]
+      ],
+      "end": [
+        3,
+        7,
+        3,
+        1,
+        5,
+        5,
+        15,
+        15,
+        23,
+        23,
+        3
+      ]
+    },
+    "seen": 218,
+    "clipped": false,
+    "inclusions_incompatible_with_target": []
+  },
+  "depart": {
+    "quiet": {
+      "moves": [
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          10,
+          -8
+        ]
+      ],
+      "end": [
+        3,
+        7,
+        3,
+        1,
+        5,
+        5,
+        15,
+        15,
+        23,
+        23,
+        3
+      ]
+    },
+    "exhausted_before_first_loss": true,
+    "boundary_edges_before_loss": 104,
+    "sites_always_holding_x": [
+      1,
+      2,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seen": 916,
+    "clipped": false,
+    "inclusions_incompatible_with_target": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ]
+    ]
+  },
+  "release_without_either_fork_move": {
+    "moves": [
+      [
+        2,
+        -2
+      ],
+      [
+        1,
+        -2
+      ]
+    ],
+    "end": [
+      10,
+      5,
+      1,
+      1,
+      4,
+      5,
+      14,
+      15,
+      23,
+      23,
+      11
+    ]
+  },
+  "commuting_pair": [
+    {
+      "moves": [
+        [
+          6,
+          1
+        ],
+        [
+          0,
+          -8
+        ]
+      ],
+      "end": [
+        2,
+        7,
+        3,
+        1,
+        4,
+        5,
+        15,
+        15,
+        23,
+        23,
+        11
+      ]
+    },
+    {
+      "moves": [
+        [
+          0,
+          -8
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "end": [
+        2,
+        7,
+        3,
+        1,
+        4,
+        5,
+        15,
+        15,
+        23,
+        23,
+        11
+      ]
+    }
+  ],
+  "competing_losses": {
+    "source_first": {
+      "other_loss_admissible": false,
+      "receiver_loss_admissible": false
+    },
+    "protector_first": {
+      "other_loss_admissible": true,
+      "receiver_loss_admissible": true,
+      "after_both_receiver_loss_admissible": false
+    }
+  }
+}
