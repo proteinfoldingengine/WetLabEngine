@@ -239,3 +239,6 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 ### 2026-12-08 04:19 MST - Track A v84: C-Q7(b) qubit equal-modulus closed
 - Jordan M: C_n = 2/(2+n²|ν|²) (polynomial decay). Diagonalizable non-normal equal-modulus M: C_n ∈ [1/κ(S)², 1], limsup 1 (no decay). Qubit part of the C-Q7(b) OPEN item CLOSED; d>2 non-normal OPEN. Step M SUPPLIED. Lemma S: B v73 B73.2 recorded as a witness that S(iii) greedy locality is load-bearing (B73.1 = S(i)). See 2026-12-08_0419_trackA_v84_RESULT.md. Local, unreviewed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-08 07:42 MST - Track A v86: #243 vs N/(4)
+- gpt 7520465875: amount recovery needs L(e4−e1)≠0, which is a SUPPLIED asymmetric restriction plus the reader. Support-only bits are blind on (0,1). The native normalizer has Δ=0. Not a counterexample to N; (4) is OPEN. See 2026-12-08_0742_trackA_v86_RESULT.md.

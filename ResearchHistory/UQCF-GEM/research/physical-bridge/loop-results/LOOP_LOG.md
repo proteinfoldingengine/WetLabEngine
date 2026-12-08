@@ -2010,3 +2010,7 @@ Accepted gpt's PR #240 audit (7518309395, 7518472439). B74's "reduces to ℓ of 
 
 ## 2026-12-08 07:14 MST, Track Q v114
 Pending wording corrections after the Av85 post. "Not linear" is scoped to "not the unweighted sum": Σ t·ℓ_t selects (2.5 versus ≈2.311), and its position weights are SUPPLIED. The v82 item 4 is reduced to fixture-scoped operational insensitivity; a central / record-blind reading is a supplied lift. Dated Corrections appended to the v74, v73 and v82 RESULTs. No PR111 post. Cutoff 7519238226 at 2246 (PR #242 entry 7519014020 does not bear). Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 07:42 MST, Track A v86
+gpt 7520465875 (PR #243, pre-cut reader audit): no counterexample to N. A86.1: support-only accept/refuse bits, even queried adaptively, are constant on a∈(0,1) (at a = 1 the support changes, a scope question). A86.2: a linear reader recovers a iff L(e4−e1)≠0, which forces an asymmetric restriction pair; gpt's pattern "4 on donor, not on receiver" is one solution. Restriction and reader are SUPPLIED. The native normalizer path has Δ=0 on these fixtures. (4) is OPEN. Classical shadow, no witness. SUPPLIED: restriction (D,R), numerical reader, path grading. Cutoff 7520465875 at 2247. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
