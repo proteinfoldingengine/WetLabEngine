@@ -50,8 +50,23 @@ def replay():
         pinned = subprocess.check_output(["git", "-C", ".historical", "show", f"{HISTORICAL}:{relative}"])
         require(pinned == path.read_bytes(), "Archived source differs: " + relative)
     actual = subprocess.check_output([sys.executable, "-B", str(SCIENCE_DIR / "replay.py"), str(M1), str(REPAIR)])
-    require(actual == (SCIENCE_DIR / "result.json").read_bytes(), "Output differs from the frozen evidence")
     (OUTPUT / "result.json").write_bytes(actual)
+    require(actual == (SCIENCE_DIR / "result.json").read_bytes(), "Primary output differs from the frozen evidence")
+    alternate = subprocess.check_output([os.environ["REPLAY_PY311"], "-B", str(SCIENCE_DIR / "replay.py"), str(M1), str(REPAIR)])
+    (OUTPUT / "python311.json").write_bytes(alternate)
+    primary_data, alternate_data = map(json.loads, (actual, alternate))
+    # CPython 3.11 records comprehension calls in the profiler; 3.12 inlines them.
+    # Preserve both raw files, and constrain the ONLY permissible cross-version differences.
+    compiler_frames = {"<listcomp>", "<dictcomp>", "<setcomp>"}
+    primary_packet, alternate_packet = primary_data["m1"], alternate_data["m1"]
+    differences = {"added_function_names": [f for f in alternate_packet["stock_function_names"]
+                                           if f not in primary_packet["stock_function_names"]], "per_witness": {}}
+    alternate_packet["stock_function_names"] = [f for f in alternate_packet["stock_function_names"] if f not in compiler_frames]
+    for mode, witness in alternate_packet["witnesses"].items():
+        calls = witness["stock_calls"]
+        differences["per_witness"][mode] = {f:calls.pop(f) for f in sorted(compiler_frames.intersection(calls))}
+    require(alternate_data == primary_data, "Cross-version scientific output or named stock calls differ")
+    write_json("cross_version.json", differences)
     write_json("replay.json", {**identity(), "actual_output_sha256": digest(actual),
                                "source_sha256": {str(p): digest(p.read_bytes()) for p in SOURCES}})
 
@@ -59,7 +74,7 @@ def replay():
 def packet():
     task = """Independently review the claimed bounded result on the executed eight-site live delivery test. Challenge the actual Python code, not just the report. Inspect snapshot vs live membership, controls and observer interventions, object continuity, future writes after equal current tables, paired trajectory alignment, possible vacuity, the call and target profile supplied to the second producer, and reindexed topology/label ordering. Were all 1,164 windows and 2,304 matched comparisons counted as described? Is an existing conditional restoration demonstrated? Can this be attributed to the M1 packet invoking such a rule? What does it mean that the two callers operate on different representations? Look for counters, successful paths hidden by failures, observer side effects, and stronger readings unsupported by the experiment. Do not infer independent samples, autonomous control, provenance or a physical law. Return one JSON object with verdict ACCEPTED, REVISE or FAIL and arrays findings, missing_assumptions, counterexamples, limitations, and any concrete corrections. Scientific disagreements must be preserved.\n"""
     parts = [task.encode()]
-    for path in [*[SCIENCE_DIR / name for name in DOCS], *SOURCES, OUTPUT / "result.json", OUTPUT / "replay.json"]:
+    for path in [*[SCIENCE_DIR / name for name in DOCS], *SOURCES, OUTPUT / "result.json", OUTPUT / "replay.json", OUTPUT / "cross_version.json", OUTPUT / "python311.json"]:
         parts += [f"\\nBEGIN {path.as_posix()}\\n".encode(), path.read_bytes(), b"\\nEND\\n"]
     return b"".join(parts)
 
