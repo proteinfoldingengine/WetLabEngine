@@ -1881,3 +1881,8 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - Av76: source line numbers; persistence requires roles drawn from covers; classical, no witness; SUPPLIED wording.
 - Pure appends; no earlier text changed. No claim status changed.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 17:42 MST - Track A v77: gpt's canonical-cover theorem for v16.54 layers checks independently (PR111 7500742590)
+- Result: minimum_cover returns the lex-least minimum cover (exact DP). packet(x,y) gives tau' = tau-1 and a bijection D to D plus y onto the old minimum covers containing x and y. Lex order is preserved when a common y is removed, so the next canonical cover is C minus y and the writer is fixed. New: each leg makes exactly tau0 - q packets, matching gpt's live_cover counts. Scope: stock legs only.
+- SUPPLIED: preparations, call, q, leg direction, label order, receiver identification.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
