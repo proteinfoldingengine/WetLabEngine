@@ -1,0 +1,29 @@
+{
+  "attempt": "1",
+  "head": "f0366c5d9b3dd5a11426a5157cd062c3a383b9f5",
+  "prompt_sha256": "a9ebcef98774df7aecebd2604aa02d002e5b7d88f9afc65309dac89c8e3369dd",
+  "registration": "4060b063aabc2dea2cdbf35feabbad4e9499d098",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "8288282b1d00f649946d5be10773af61ed64f2a4dd25f8587349e1eb3c2fa3ae",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48175708559",
+  "science": "c157db81120cfe2b495ac63c02fd1397687473ee",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The preregistered predictions for all six arms match the experimental results exactly, confirming the expected behavior of the unmodified v16.53 normalizer.",
+      "Signed legality is preserved across all preparations; the target copies at sites 6 and 10 are initially legal in every arm, as verified by the 'targets_initially_legal' arrays.",
+      "The tree is fixed across all arms, and coordinate inputs are correctly applied as either frozen (baseline) or live (recomputed).",
+      "The first parent check correctly reads the cover coordinate, rejecting the execution before any writes when the observed cover (2) mismatches the frozen target (1) in the mask 22 frozen arm.",
+      "A rejected run raises a construction error ('recursive call requires exact parent') and does not represent a successful idle outcome. The model exhibits no successful idle outcome in this panel.",
+      "The results establish a causal read by the running normalizer, which conditionally proceeds or rejects based on the input.",
+      "The results do not establish an autonomous launch, as the normalizer is invoked externally with a tree and traversal in every arm."
+    ],
+    "limitations": [
+      "The experiment does not identify what initiates a gain-capable operation or causes a valid state to stay idle without an external call.",
+      "The demonstrated causal read occurs inside an already executing caller, relying on externally supplied inputs, meaning autonomous initiation remains unproven by this protocol alone."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  }
+}
