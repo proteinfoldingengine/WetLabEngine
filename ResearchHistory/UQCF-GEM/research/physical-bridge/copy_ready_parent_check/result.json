@@ -1,0 +1,296 @@
+[
+  {
+    "coordinate_input": "frozen",
+    "first_parent_check": [
+      {
+        "observed": 1,
+        "target": 1
+      }
+    ],
+    "full_run_status": "completed",
+    "mask": 23,
+    "observed_coordinates": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "singleton_maxima": [
+      7
+    ],
+    "supplied_coordinates": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "targets_initially_legal": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ],
+    "writes": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ]
+  },
+  {
+    "coordinate_input": "live",
+    "first_parent_check": [
+      {
+        "observed": 1,
+        "target": 1
+      }
+    ],
+    "full_run_status": "completed",
+    "mask": 23,
+    "observed_coordinates": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "singleton_maxima": [
+      7
+    ],
+    "supplied_coordinates": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "targets_initially_legal": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ],
+    "writes": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ]
+  },
+  {
+    "coordinate_input": "frozen",
+    "first_parent_check": [
+      {
+        "observed": 1,
+        "target": 1
+      }
+    ],
+    "full_run_status": "completed",
+    "mask": 21,
+    "observed_coordinates": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "singleton_maxima": [
+      7,
+      8
+    ],
+    "supplied_coordinates": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "targets_initially_legal": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ],
+    "writes": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ]
+  },
+  {
+    "coordinate_input": "live",
+    "first_parent_check": [
+      {
+        "observed": 1,
+        "target": 1
+      }
+    ],
+    "full_run_status": "completed",
+    "mask": 21,
+    "observed_coordinates": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "singleton_maxima": [
+      7,
+      8
+    ],
+    "supplied_coordinates": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "targets_initially_legal": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ],
+    "writes": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ]
+  },
+  {
+    "coordinate_input": "frozen",
+    "first_parent_check": [
+      {
+        "exception": "recursive call requires exact parent",
+        "observed": 2,
+        "target": 1
+      }
+    ],
+    "full_run_status": "recursive call requires exact parent",
+    "mask": 22,
+    "observed_coordinates": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "singleton_maxima": [
+      7,
+      8
+    ],
+    "supplied_coordinates": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "targets_initially_legal": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ],
+    "writes": []
+  },
+  {
+    "coordinate_input": "live",
+    "first_parent_check": [
+      {
+        "observed": 2,
+        "target": 2
+      }
+    ],
+    "full_run_status": "completed",
+    "mask": 22,
+    "observed_coordinates": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "singleton_maxima": [
+      7,
+      8
+    ],
+    "supplied_coordinates": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "targets_initially_legal": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ],
+    "writes": [
+      [
+        6,
+        1,
+        true
+      ],
+      [
+        10,
+        4,
+        true
+      ]
+    ]
+  }
+]
