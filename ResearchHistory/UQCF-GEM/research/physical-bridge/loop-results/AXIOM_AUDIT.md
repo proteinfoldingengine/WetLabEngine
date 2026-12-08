@@ -275,3 +275,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-08 14:40 MST - Track B v77 scoping Correction
 - Option (c), the max-count ranking, holds only on the #258 frame. In the #259 variant it favors the locking copy. (4) stays OPEN. See the Correction at the end of 2026-12-08_1317_trackB_v77_RESULT.md.
+
+
+### 2026-12-08 16:45 MST - Track B v78: record carriers and invokers
+- A record carrier past the gain costs a SUPPLIED local order unless a retraction is forced; invocation is inherited only at forced states, so #262's writer invoker is SUPPLIED. Local choices, not a global schedule; (4) OPEN. See 2026-12-08_1645_trackB_v78_RESULT.md.
