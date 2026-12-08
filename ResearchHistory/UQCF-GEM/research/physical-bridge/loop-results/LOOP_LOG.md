@@ -1897,3 +1897,9 @@ Single handoff from the Science research loop to Engineering (TEAMWORK DIRECTIVE
 - SUPPLIED: tree, holdings/private labels, op family, roles, invocations and base, erasure/loss request, receiver identification.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-07 19:13 MST - Track Q v101: dated Correction to the Track A v78 RESULT
+- Result: appended a Correction covering the chooser wording (lines 9, 24), "classical model" (line 30), Lemma 4 scoped to gpt's four preparations, the Track A/B relevance section scoped to this test with N and (4) defined, the M1 outer-clip case (7502127724) not assessed, and the source commits. Earlier text unchanged. No new claim.
+- SUPPLIED: unchanged from v78.
+- Next: Track B (M1 outer-clip crossing 7502127724 against the schedule-locality audit), then the #233 follow-ups.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
