@@ -1,0 +1,87 @@
+{
+  "M": [
+    [
+      "1/2",
+      "-1/3"
+    ],
+    [
+      "0",
+      "2/3"
+    ]
+  ],
+  "M_prime": [
+    [
+      "191/318",
+      "-1/53"
+    ],
+    [
+      "-56/159",
+      "30/53"
+    ]
+  ],
+  "T": [
+    [
+      "13/36",
+      "-2/9"
+    ],
+    [
+      "-2/9",
+      "4/9"
+    ]
+  ],
+  "contraction_difference_frobenius_squared": "116/477",
+  "exploratory_penultimate_event_relation": {
+    "commutator_frobenius_squared_a": "196/7569",
+    "commutator_frobenius_squared_b": "153/1682",
+    "final_anchor_is_same": true,
+    "interpretation": "The common output does not fix its joint-unitary invariant with the actual penultimate event. The event operand is not claimed internally retained or required for fixed-law prediction.",
+    "overlap_a": "74/87",
+    "overlap_b": "49/58",
+    "overlap_difference": "1/174",
+    "registration_status": "EXPLORATORY: additional to frozen primary exact quantities"
+  },
+  "full_coherent_block_formula_exact": true,
+  "full_coherent_handoff_states_equal": true,
+  "input_effect_difference_frobenius_squared": "490/4293",
+  "method": "Independent SymPy exact reconstruction from qutrit ray projectors",
+  "output_gram_equal": true,
+  "polar_V": [
+    [
+      "7*sqrt(53)/53",
+      "-2*sqrt(53)/53"
+    ],
+    [
+      "2*sqrt(53)/53",
+      "7*sqrt(53)/53"
+    ]
+  ],
+  "preregistration_commit": "3bdb298852406ec680eb0ad461823bf46d3ec2f7",
+  "record_weight_for_isotropic_input": "29/72",
+  "right_unitary_R": [
+    [
+      "45/53",
+      "28/53"
+    ],
+    [
+      "-28/53",
+      "45/53"
+    ]
+  ],
+  "scope": "Maximally mixed active input I/2; no claim for arbitrary common input state",
+  "sector_commutator_frobenius_squared": "491/2592",
+  "sigma": [
+    [
+      "13/29",
+      "-8/29"
+    ],
+    [
+      "-8/29",
+      "16/29"
+    ]
+  ],
+  "source_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "status": "PASS",
+  "successor_weight_for_isotropic_input": "43/72",
+  "sympy_version": "1.14.0",
+  "writer_right_covariance_exact": true
+}

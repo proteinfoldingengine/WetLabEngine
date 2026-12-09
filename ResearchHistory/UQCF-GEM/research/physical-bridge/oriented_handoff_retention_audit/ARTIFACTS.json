@@ -1,0 +1,65 @@
+{
+  "files": {
+    "PREREGISTRATION.md": {
+      "bytes": 1928,
+      "sha256": "966132795c942f64eef9a9ce12fca66a5733ef68e3c0f07966ea7ddb33a51d14"
+    },
+    "README.md": {
+      "bytes": 1285,
+      "sha256": "cee9136bbaf69ae45cbeb3f3357f8bc12efd00c2d8202e128d7ed9ab40786b2f"
+    },
+    "RESULT.md": {
+      "bytes": 12172,
+      "sha256": "d68b4443e8870e5bf77e5b76378e3bd5f7847daf7492758c353ff6db46f0a9c6"
+    },
+    "REVIEW.md": {
+      "bytes": 10011,
+      "sha256": "63ddd147e70ec3571b01da8fcf83c719c871dce943879263eb8941b91462ade8"
+    },
+    "audit.py": {
+      "bytes": 9644,
+      "sha256": "812e024b70af18999686309eb03fa79eebf8c6738532fbde6b934eca62abbba6"
+    },
+    "exact_results.json": {
+      "bytes": 1994,
+      "sha256": "cec49dadf2ed9f3e2dac0d3ceef81b6706ccc8d747f66c39be20887891ba8d7f"
+    },
+    "exact_verification.log": {
+      "bytes": 1994,
+      "sha256": "cec49dadf2ed9f3e2dac0d3ceef81b6706ccc8d747f66c39be20887891ba8d7f"
+    },
+    "execution.log": {
+      "bytes": 4764,
+      "sha256": "10be91d22f20e703685aca8c29128aaff06e3eaf1fe58b3ae9c04df42bcf8841"
+    },
+    "requirements.txt": {
+      "bytes": 27,
+      "sha256": "11c495c6fd22a834f03652c1be83034c9a747b39e16b60ffae0249f92e6e4a09"
+    },
+    "results.json": {
+      "bytes": 44885,
+      "sha256": "fb6afa0c23f8aa5d5df659b751b9447c26d1885173332e8c4c990859afbd4241"
+    },
+    "reviewer_math/review_handoff.py": {
+      "bytes": 7273,
+      "sha256": "e9069b60ff307f8f3f8a781e2c3af6b21a887812f469beb1a984280ed71bcdd2"
+    },
+    "reviewer_math/review_results.json": {
+      "bytes": 2206,
+      "sha256": "539cc854430159bb2cb162b397f8f3377d54441e9126974d6925ccadea1a9982"
+    },
+    "source_audit.md": {
+      "bytes": 13100,
+      "sha256": "173dca12a40aedd08f6eb041cac2e80f516d2694109ddb31067112dfde7576f3"
+    },
+    "source_manifest.json": {
+      "bytes": 4386,
+      "sha256": "c15d85bc575e818f3ac61d53005549d048b1b3c109f644696f30dea819d1155d"
+    },
+    "verify_exact.py": {
+      "bytes": 8078,
+      "sha256": "d38d7c3c9deb215434b1b084de578a37430e14bbabd9bc806ab2b2502ed30da3"
+    }
+  },
+  "parent_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38"
+}

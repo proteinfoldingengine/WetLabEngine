@@ -1,0 +1,54 @@
+{
+  "review_scope": "Independent symbolic and imported-source checks; not external peer review or a new native mechanism",
+  "source_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "source_git_blobs": {
+    "defect_handoff.py": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+    "closure_descent.py": "b9d4f093c7bf84e2c6f94d9694972adeca1fa070",
+    "process_phase.py": "7d5ec2f3a12d03fe5aeb62230a20fb1a2d6bcdcd"
+  },
+  "registration_status": "REVIEW/EXPLORATORY: separate from the root's prospectively registered 128-case domain",
+  "exact": {
+    "alternate_M": "Matrix([[191/318, -1/53], [-56/159, 30/53]])",
+    "shared_T": "Matrix([[13/36, -2/9], [-2/9, 4/9]])",
+    "product_difference_squared": "116/477",
+    "input_effect_difference_squared": "490/4293",
+    "record_weight": "29/72",
+    "successor_weight": "43/72",
+    "full_state_sector_commutator_squared": "491/2592"
+  },
+  "source_witness": {
+    "native_loop_M_error": 1.6984154592619538e-16,
+    "native_loop_Mprime_error": 2.5589376332604516e-16,
+    "full_handoff_output_difference": 4.1855394224200536e-16,
+    "full_state_sector_commutator_squared": 0.18942901234567897,
+    "geometric_holonomy_reverse_error": 1.0499634411806177e-15,
+    "raw_positive_defect_writer_difference": 0.2927813878422825,
+    "penultimate_retained_overlap_1": 0.8505747126436781,
+    "penultimate_retained_overlap_2": 0.8448275862068966,
+    "penultimate_retained_overlap_gap": "1/174 (exploratory; final anchor is identical)"
+  },
+  "random_controls": {
+    "seed": 108761,
+    "cases": 0,
+    "dimensions": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "status": "NOT_RERUN: original 250 checks were exploratory",
+    "maximum_common_handoff_difference": null,
+    "maximum_formula_error": null,
+    "maximum_right_unitary_equivariance_error": null
+  },
+  "nonisotropic_rejection_control": {
+    "rho": "Matrix([[4/5, 0], [0, 1/5]])",
+    "M1": "Matrix([[1/3, 0], [0, 1/3]])",
+    "M2": "Matrix([[0, -2/3], [1/6, 0]])",
+    "exact_active_output_equal": true,
+    "full_difference_squared_exact": "-64*sqrt(10)/2025 - 8*sqrt(70)/2025 + 368/405",
+    "active_output_difference": 0.0,
+    "common_handoff_difference": 0.8807071871202051
+  }
+}
