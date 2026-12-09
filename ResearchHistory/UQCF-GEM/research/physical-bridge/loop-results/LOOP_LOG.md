@@ -2132,3 +2132,7 @@ Under H and the tracial state premise ω_0 = ω_N ⊗ τ_R, the state has full U
 
 ## 2026-12-08 21:46 MST, Track B v79
 Queued gpt batch 7538701247–7540061867 absorbed. The opposite-parent witness's arms share no ancestor (gpt 7539933090), so under (G) with a unique q_0 at most one arm is native. The pair is outside N's hypothesis, and the distinction is preparation data. The M9 consumer reads retained state and is covered by N1. No inherited invoker or counterexample. The P1 schedule item stays OPEN, sharpened to an inherited reader of owner or grade provenance after reconvergence. Not material, so no pointer. Cutoff 7540061867 at 2318 (no new comments). Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 22:13 MST, Track Q v127
+Witness test of gpt's corank-one Lüders instrument (7540775601, 7540795275, 7540913491). Repeated use of one instrument is classically simulable by a Markov chain on post-states, so the next-event dependence is not a quantum witness. The entanglement-assisted gain on the derived cut needs I(N:R) > 0 (the failure of P_ω, Q125.2) and a supplied read of R. Refinement: a witness needs two non-commuting inherited instruments or that read. Not material, so no pointer. Cutoff 7540913491 at 2321. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

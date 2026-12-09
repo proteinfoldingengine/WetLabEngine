@@ -463,3 +463,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 21:13 MST - Track Q v126: tracial premise leaves only commuting covariant reads
 - Under H and ω_0 = ω_N ⊗ τ_R, every state-typed covariant read lies in {ρ_N}'' ⊗ 1 (commutative, one context). A contextuality witness then needs a SUPPLIED non-covariant read. The state premise and inherited frames pull against each other. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 22:13 MST - Track Q v127: corank-one instrument witness test
+- One instrument used repeatedly is classically simulable (a Markov chain on post-states), so gpt's q2(t) is memory, not a quantum witness. The assisted 1/d gain on the derived cut needs I(N:R) > 0, which is the failure of P_ω, plus a supplied read of R. A witness needs two non-commuting inherited instruments or that read. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
