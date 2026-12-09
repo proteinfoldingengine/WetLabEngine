@@ -269,3 +269,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-08 20:47 MST - Track A v93: retraction independence
 - N, N1, N2 and L16–L20 depend only on retained states, so they hold for every P1 retraction (A93.1, from Q125.1). C-Q4's τ-preserving E_m is the trace dual of restriction, canonical for factor A_0. For non-factor A_0, a central-weight bookkeeping check is recorded as open (A93.2). The Track Q state premise can't be checked by any inherited receiver (A93.3). N unchanged; (4) OPEN. See 2026-12-08_2047_trackA_v93_RESULT.md.
+
+
+### 2026-12-08 22:47 MST - Track A v94: C-Q4 reference-trace check closed
+- For τ' = τ(h ·) with h central, E_m(h) is central in A_m and therefore scalar on every sector of A_n ∨ (A_n' ∩ A_m). C-Q4's sector form holds for every reference trace, and A93.2's open check is closed. N unchanged; (4) OPEN. See 2026-12-08_2247_trackA_v94_RESULT.md.

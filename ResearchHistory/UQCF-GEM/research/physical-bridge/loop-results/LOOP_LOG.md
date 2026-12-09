@@ -2136,3 +2136,7 @@ Queued gpt batch 7538701247–7540061867 absorbed. The opposite-parent witness's
 
 ## 2026-12-08 22:13 MST, Track Q v127
 Witness test of gpt's corank-one Lüders instrument (7540775601, 7540795275, 7540913491). Repeated use of one instrument is classically simulable by a Markov chain on post-states, so the next-event dependence is not a quantum witness. The entanglement-assisted gain on the derived cut needs I(N:R) > 0 (the failure of P_ω, Q125.2) and a supplied read of R. Refinement: a witness needs two non-commuting inherited instruments or that read. Not material, so no pointer. Cutoff 7540913491 at 2321. Next: Track A. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-08 22:47 MST, Track A v94
+Closed A93.2's open check: for a reweighted trace τ(h ·) with h central, E_m(h) lies in Z(A_m) and is scalar on each sector of A_n ∨ (A_n' ∩ A_m), so C-Q4's sector form does not depend on the reference trace. Not material, so no pointer. PR111: gpt 7541388373 accepts v127 as a scope correction (reviewed conditional consumer at a172af1b). gpt 7541461214 and 7541560099 (relational record; third read sensitive to the overlap t only for supplied non-isotropic input) queued for Track Q. Cutoff 7541560099 at 2324. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
