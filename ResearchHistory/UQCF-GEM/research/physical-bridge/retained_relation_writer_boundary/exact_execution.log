@@ -1,0 +1,20 @@
+=== Exact verifier attempt 1; contract 113c46cbbcebfb1c08e29708586948f1cf8dbf22 already committed ===
+[exact] reconstructing event algebra
+[exact] coherent_h1: exact commutant and bicommutant systems
+[exact] coherent_h2: exact commutant and bicommutant systems
+[exact] dephased_h1: exact commutant and bicommutant systems
+[exact] dephased_h2: exact commutant and bicommutant systems
+[exact] isolated: exact commutant and bicommutant systems
+[exact] spread: exact commutant and bicommutant systems
+[exact] coherent support and polar pairings
+[exact] writer phase and continuous-sector controls
+[exact] CPTP reset exception
+[exact] PASS; wrote exact_results.json
+Attempt 1 exit code: 0
+
+=== Expected negative control: optimized Python is refused ===
+Traceback (most recent call last):
+  File "/workspace/scratch/310f3e3fa8db/retained_relation_writer_boundary/verify_exact.py", line 16, in <module>
+    raise RuntimeError("Run without -O; exact assertion gates must be enabled.")
+RuntimeError: Run without -O; exact assertion gates must be enabled.
+Exit code: 1; expected rejection confirmed: True

@@ -1,0 +1,165 @@
+Pinned-source retained-relation audit
+Contract commit:113c46cbbcebfb1c08e29708586948f1cf8dbf22
+Command: python retained_relation_writer_boundary/replay.py --source-dir inherited --output retained_relation_writer_boundary/results.json
+Exit code:0
+No failed scientific assertions or interrupted primary attempts.
+The full basis evidence and every conjugation case are in results.json.
+
+{
+  "coherent_comparisons": {
+    "coherent_1": {
+      "full_output_difference_under_alternative_writer": 0.6785858070777006,
+      "h_q_algebra_dimension": 8,
+      "polar_pairing": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      ],
+      "scalar_difference_under_alternative_writer": 0.0,
+      "state_stabilizer_error": 0.0,
+      "writer_channel_infidelity_under_S": 0.3139952145526398
+    },
+    "coherent_2": {
+      "full_output_difference_under_alternative_writer": 0.3967505199599812,
+      "h_q_algebra_dimension": 8,
+      "polar_pairing": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      ],
+      "scalar_difference_under_alternative_writer": 0.0,
+      "state_stabilizer_error": 0.0,
+      "writer_channel_infidelity_under_S": 0.3139952145526398
+    }
+  },
+  "conjugation_count": 48,
+  "conjugation_seed": 264265,
+  "contract_commit": "113c46cbbcebfb1c08e29708586948f1cf8dbf22",
+  "controls": {
+    "S_changes_full_event_tuple_norm": 1.4142135623730951,
+    "global_phase_channel_infidelity": 0.0,
+    "reset_record_weight": 0.9999999999999999,
+    "reset_trace_preservation_error": 4.440892098500626e-16,
+    "swap_pi_phase_channel_infidelity": 0.0,
+    "swap_quarter_phase_channel_infidelity": 1.0
+  },
+  "event_algebra_dimension": 5,
+  "fixtures": {
+    "coherent_1": {
+      "F_rank": 2,
+      "K_dimension": 2,
+      "algebra_dimension": 16,
+      "basis_closure_residual": 1.357984736535827e-15,
+      "basis_minimum_singular_value": 0.004696538914892805,
+      "commutant_dimension": 1,
+      "formal_scalar_response_derivative": 0.1577777777777778,
+      "minimum_state_eigenvalue": -1.068632491432271e-17
+    },
+    "coherent_2": {
+      "F_rank": 2,
+      "K_dimension": 2,
+      "algebra_dimension": 16,
+      "basis_closure_residual": 9.181980625870263e-16,
+      "basis_minimum_singular_value": 0.005526268659017153,
+      "commutant_dimension": 1,
+      "formal_scalar_response_derivative": 0.11777777777777781,
+      "minimum_state_eigenvalue": 0.0
+    },
+    "dephased_1": {
+      "F_rank": 0,
+      "K_dimension": 0,
+      "algebra_dimension": 6,
+      "basis_closure_residual": 1.2043757339230592e-15,
+      "basis_minimum_singular_value": 0.018228748651897476,
+      "commutant_dimension": 3,
+      "formal_scalar_response_derivative": 0.0,
+      "minimum_state_eigenvalue": 0.0666666666666667
+    },
+    "dephased_2": {
+      "F_rank": 0,
+      "K_dimension": 0,
+      "algebra_dimension": 6,
+      "basis_closure_residual": 3.271039039668852e-15,
+      "basis_minimum_singular_value": 0.007404769973023366,
+      "commutant_dimension": 3,
+      "formal_scalar_response_derivative": 0.0,
+      "minimum_state_eigenvalue": 0.0666666666666667
+    },
+    "rank_one_isolated": {
+      "F_rank": 1,
+      "K_dimension": 1,
+      "algebra_dimension": 10,
+      "basis_closure_residual": 9.302268320921484e-16,
+      "basis_minimum_singular_value": 0.002464809629055155,
+      "commutant_dimension": 2,
+      "formal_scalar_response_derivative": 0.0078125,
+      "minimum_state_eigenvalue": 0.1875
+    },
+    "rank_one_spread": {
+      "F_rank": 1,
+      "K_dimension": 2,
+      "algebra_dimension": 16,
+      "basis_closure_residual": 8.458227428988028e-16,
+      "basis_minimum_singular_value": 0.00014935276071640965,
+      "commutant_dimension": 1,
+      "formal_scalar_response_derivative": 0.0078125,
+      "minimum_state_eigenvalue": 0.16161165235168157
+    }
+  },
+  "max_derivative_covariance_error": 2.636779683484747e-16,
+  "max_reset_covariance_error": 4.422721005959231e-16,
+  "native_bridge": "NOT_DERIVED",
+  "numpy_version": "2.3.5",
+  "python_version": "3.12.16",
+  "scientific_breakthrough": false,
+  "scope": "State/event algebraic availability and covariant unitary-selection boundary; no physical state-programming, coupling choice, or invocation derived.",
+  "source_identities": {
+    "defect_handoff.py": {
+      "bytes": 8244,
+      "git_blob": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+      "sha256": "146578f7c8e536ba0d634ea1914c82f4c40c6ac2aa0196a73cfcf42ad91a93c6"
+    },
+    "event_commutant_handoff.py": {
+      "bytes": 12461,
+      "git_blob": "69d7dda4c9807cb82458e47257eb152f951479e3",
+      "sha256": "6fa1c7832c4ef88286bf3b9c4d0529beac5a426099dc2ebf622d62d2814a7f62"
+    }
+  },
+  "source_mutation_control": "REJECTED through actual verifier",
+  "source_parent": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "status": "PASS"
+}
