@@ -435,3 +435,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 16:10 MST - Track Q v122: Peres-Mermin family from the derived cut
 - Under SUPPLIED H in d = 4, the v121 factorization is derived from the inclusion (v91 A91.1) and the KS family exists for every local frame, commuting-square with tracial E. Frames (reads of contexts) stay SUPPLIED; not a Genesis Pin witness. Refined candidate smallest postulate: reads of non-central masas adapted to the derived cut. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 17:15 MST - Track Q v123: non-tracial φ and the Peres-Mermin family
+- With non-tracial φ at most two of six contexts are commuting-square with E (row3, col3 never), so the E-compatible part has no KS witness; full family iff φ tracial. v122's candidate postulate needs SUPPLIED tracial φ. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
