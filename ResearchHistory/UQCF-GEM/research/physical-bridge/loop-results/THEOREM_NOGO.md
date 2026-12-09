@@ -301,3 +301,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-09 13:43 MST - Track A v101: immediate enabling chains are nested and at most 2d-4 long
 - gpt 7565171992 bound and sign-switch exclusivity confirmed by hand (exclusivity uses the nonempty-row domain clause). Immediate enabling is containment-local; the choice among legal edits and the first legal edit stay SUPPLIED. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_1343_trackA_v101_RESULT.md.
+
+
+### 2026-12-09 15:48 MST - Track A v102: weak-event operand not covariantly recoverable at length two
+- gpt 7567244579's length-two invariant determination and the length-three collision confirmed by hand. New: the last ray is not a covariant function of the returned state at length two (it does not commute with sigma), so a relational selector needs a supplied record. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_1548_trackA_v102_RESULT.md.

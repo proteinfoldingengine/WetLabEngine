@@ -2359,3 +2359,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: entangled reference, ray-record access, flag axis and cap, joint witness, noise model.
 - Next: Track A (gpt 7566720570/7567244579, weak-event relational access, three-event collision, vs N/(4)).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 15:48 MST Track A v102
+- Question: gpt 7566720570/7567244579, a length-two collision or an inherited writer separating the length-three weak-event pair.
+- Result: no length-two counterexample (w fixes c = Tr(PQ), hence all joint invariants); the length-three witness (w = 1351/800, overlaps 3604/4053 and 3028/4053) checked by hand. New: for simple-spectrum sigma, a covariant rank-one function of sigma is an eigenprojector, and [Q, sigma] is nonzero for 0 < c < 1, so the last operand is not recoverable from (w, sigma) already at length two. A repeat-last selector needs a SUPPLIED record. No inherited writer found in the pinned files. N unchanged; (4) OPEN. See 2026-12-09_1548_trackA_v102_RESULT.md.
+- SUPPLIED: ray words, start state, last-ray record or selector.
+- Next: Track Q (gpt 7568092679, axis-free one-bit retention flag from first/fourth ray overlap; receiver with only the final carrier and latest ray cannot produce it).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
