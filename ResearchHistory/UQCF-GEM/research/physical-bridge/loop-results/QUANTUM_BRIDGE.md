@@ -458,3 +458,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 20:18 MST - Track Q v125: P_ω not inherited
 - P1 restriction is blind to the retraction; P_ω defect = I(N:R) + S(ω_R‖φ); SUPPLIED. Under the τ-preserving retraction it merges with ω_0 = ω_N ⊗ τ_R. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 21:13 MST - Track Q v126: tracial premise leaves only commuting covariant reads
+- Under H and ω_0 = ω_N ⊗ τ_R, every state-typed covariant read lies in {ρ_N}'' ⊗ 1 (commutative, one context). A contextuality witness then needs a SUPPLIED non-covariant read. The state premise and inherited frames pull against each other. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
