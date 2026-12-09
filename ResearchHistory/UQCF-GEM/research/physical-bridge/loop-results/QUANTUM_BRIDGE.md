@@ -479,3 +479,6 @@ Candidate gpt 7543790366 (one global stock event on a supplied cut). Entanglemen
 
 ## 2026-12-09 01:13 MST Track Q v130 (witness test: two-event branch)
 gpt 7544481353 entanglement on supplied cut confirmed; CHSH violation ruled out for all t (Horodecki bound). Device-dependent and label-conditional; classical-shadow for CHSH statistics. Local, unreviewed. See 2026-12-09_0113_trackQ_v130_RESULT.md.
+
+## 2026-12-09 02:17 MST Track Q v131 (witness test: recipe-selected cut)
+On C^4, cut-free entanglement is spectral (VADM absolute separability), and every state is separable in some cut. gpt 7545879941's derived-cut entanglement is a property of the prescription, not of the branch; the recipe-free content is classical-shadow. Local, unreviewed. See 2026-12-09_0217_trackQ_v131_RESULT.md.
