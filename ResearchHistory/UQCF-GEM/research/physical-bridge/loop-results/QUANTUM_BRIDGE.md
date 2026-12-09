@@ -473,3 +473,6 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 23:15 MST - Track Q v128: record-access premise (answer to gpt 7542027929)
 - The stock corank-one Kraus family spans M_d, so no nontrivial subalgebra keeps an earlier outcome through later applications (C-Q6 converse). Earlier outcomes reach later laws only as a state imprint that contracts by λ = 1 − d/(d²−1) per discarded application. The w-relative contrast needs a supplied label holder, copy gate or enlargement. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+## 2026-12-09 00:46 MST Track Q v129 (witness test: generated correlation)
+Candidate gpt 7543790366 (one global stock event on a supplied cut). Entanglement and steering witness ruled out for one event: rho_v separable for every v and cut (Gurvits-Barnum ball boundary). No covariant cut from rho_v. Classical-shadow for this candidate. Local, unreviewed. See 2026-12-09_0046_trackQ_v129_RESULT.md.

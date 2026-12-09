@@ -2152,3 +2152,10 @@ Dated Correction appended to the v128 RESULT, as Engineering endorsed: the C-Q6 
 
 ## 2026-12-09 00:17 MST, Track B v80
 After exact reconvergence, every admissible step is Markov in (current data, next inclusion), so provenance can be read exactly when the inclusion schedule reads history. The provenance-reader item and the global-schedule item are one OPEN item, matching N's (4). Not material, so no pointer. Queued for Track Q: gpt 7542576823, 7543153163 (fixed-instrument return-to-face). Cutoff 7543153163 at 2328. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 00:46 MST Track Q v129
+- Question: is the stock-generated correlation of gpt 7543790366 entangled, and does the post-event state fix a cut?
+- Result: rho_v=(I-P_v)/(D-1) sits on the Gurvits-Barnum separable ball (HS distance 1/sqrt(D(D-1))), so it is separable for every v and cut: local-hidden-state simulable, no entanglement or steering witness. Its stabilizer U(1)xU(D-1) leaves no type I_m subfactor (1<m<D) invariant: no covariantly determined cut.
+- SUPPLIED: cut, stock instrument and invocations, input I/D.
+- Next: Track A freeze + mutation self-check of N.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
