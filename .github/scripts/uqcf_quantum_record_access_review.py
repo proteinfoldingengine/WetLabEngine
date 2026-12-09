@@ -101,7 +101,7 @@ def verify_source(payload: dict, path: str, blob: str) -> bytes:
     require(payload.get("type") == "file", "source is not a file")
     require(payload.get("sha") == blob, "immutable source blob mismatch")
     require(payload.get("encoding") == "base64", "unexpected source encoding")
-    raw = base64.b64decode(payload["content"], validate=True)
+    raw = base64.b64decode("".join(payload["content"].split()), validate=True)
     require(git_blob(raw) == blob, "source bytes do not match blob")
     require(path.endswith((".md", ".py")), "unexpected source path")
     return raw

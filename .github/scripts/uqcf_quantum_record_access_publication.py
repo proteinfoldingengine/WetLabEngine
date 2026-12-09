@@ -83,7 +83,7 @@ def remote_file(path, ref, token, expected_blob=None):
     quoted = urllib.parse.quote(path, safe="/")
     payload = api("/contents/" + quoted + "?ref=" + ref, token)
     require(payload.get("type") == "file" and payload.get("encoding") == "base64", "bad remote file")
-    raw = base64.b64decode(payload["content"], validate=True)
+    raw = base64.b64decode("".join(payload["content"].split()), validate=True)
     require(payload.get("sha") == git_blob(raw), "remote blob reconstruction mismatch")
     if expected_blob is not None:
         require(payload["sha"] == expected_blob, "immutable original source mismatch")
