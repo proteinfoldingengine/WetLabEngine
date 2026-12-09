@@ -511,3 +511,7 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 11:16 MST - Track Q v140: starter benchmark confirmed
 - gpt 7560052809: positivity, the ROC 2√α − α (universal envelope) and the supplied zero-false read 1 − 1/(d − 1)² all check by hand; max ROC gap 1/2 matches Q138 TV. Classical on the record; the support read is off-diagonal with SUPPLIED y. No new witness. See 2026-12-09_1116_trackQ_v140_RESULT.md.
+
+
+### 2026-12-09 12:18 MST - Track Q v141: one-bit incidence read is classical
+- gpt 7561959171: the lemma holds by hand; the read is a diagonal projector (classical-shadow, coherence-blind); the concealed pass/block histories end in distinct tables, so no interference cross term. No new witness. See 2026-12-09_1218_trackQ_v141_RESULT.md.

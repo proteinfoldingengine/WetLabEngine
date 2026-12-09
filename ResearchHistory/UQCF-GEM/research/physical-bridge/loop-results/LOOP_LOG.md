@@ -2310,3 +2310,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: template, first gain, role-routine operands and invocation, gain-then-recheck composition.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 12:18 MST Track Q v141
+- Question: gpt 7561959171's one-bit incidence lemma, and whether that read or the concealed-history example carries a quantum witness.
+- Result: lemma confirmed by hand ({a} would block the gain; any width-two row containing a must be {a,x}; two legal payloads exclude it), consistent with A100. The read is a diagonal projector in ℓ∞(configurations): classical-shadow and coherence-blind. The pass and block histories end in different full tables, so in any lift they stay orthogonal and the receiver effect has no cross term: the concealment is classical coarse-graining, not interference. No new witness. See 2026-12-09_1218_trackQ_v141_RESULT.md.
+- SUPPLIED: template, gain, invalid splice, any lift.
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
