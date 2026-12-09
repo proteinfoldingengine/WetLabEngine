@@ -453,3 +453,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 
 ### 2026-12-08 19:40 MST - Track Q v124 Correction
 - The candidate postulate is stated under P_ω. The pure-state impossibility needs R nontrivial. The converse of Q124.2 uses innerness of derivations; conclusions unchanged. See the dated Correction in 2026-12-08_1914_trackQ_v124_RESULT.md.
+
+
+### 2026-12-08 20:18 MST - Track Q v125: P_ω not inherited
+- P1 restriction is blind to the retraction; P_ω defect = I(N:R) + S(ω_R‖φ); SUPPLIED. Under the τ-preserving retraction it merges with ω_0 = ω_N ⊗ τ_R. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
