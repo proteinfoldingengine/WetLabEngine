@@ -1,0 +1,23 @@
+{
+  "constructive_analysis": [
+    "Independently reconstructed the 11-site parent maps: exactly 3 compatible maps exist. Two of these realize the focal local ranks (site 4 having rank 2 requires its children to be site 10 and either site 3 or 9).",
+    "Verified the 103,680 presentation domain: 6 outer orders \u00d7 2 source orders \u00d7 2 wide-branch orders \u00d7 6 ternary orders \u00d7 720 palette permutations.",
+    "Confirmed the cut cohort of 17,280: The source width is 2, so label 2 is trimmed exactly when it is last among the local labels {0,1,2} (1/3 probability). Combined with the requirement that the source precedes the ternary branch (1/2 probability), this yields 103,680 \u00d7 (1/6) = 17,280.",
+    "Confirmed the 288 positive delivery cases: Delivery requires the outer order (1,2,5) and label 2 in the 3rd global palette position immediately following 0 and 1. This leaves 1 outer order \u00d7 12 palette prefixes \u00d7 2 source orders \u00d7 2 wide-branch orders \u00d7 6 ternary orders = 288 cases.",
+    "Substantiated the asymmetric width mechanics: In all 288 positive cases, label 2 occupies the second compact role of the rank-one source. The narrow child (site 3, width 1) only takes the first role, thus never receiving label 2. The wide child (site 4, width 2) takes both roles, guaranteeing it receives label 2. The leaves of the wide child (sites 9 and 10) partition these roles, resulting in exactly one receiving label 2 (explaining the exact 144/144 split).",
+    "Verified the focal trace and history control: Branch 4 acquires label 2 at edit 3, loses it at edit 6, and the source cut occurs at edit 7. At edit 50, the stock worker reads donor 3 and writes label 2 to the guard subtree [2, 4, 10]. Branch 4 reacquires the label, while leaf 10 acquires it for the first time. Omitting the cut at edit 7 produces a verifier-admissible 63-edit path that is correctly refused by the stock guard due to the destination being occupied, bounding historical inference.",
+    "The bounded scientific proposition of conditional physical branch selection is fully corroborated by the asymmetric role transport."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The conclusion is an order-independent branch identity conditional on retained delivery, not an unconditional guarantee of delivery in all presentations.",
+    "The mechanism does not supply an order-free launch or make the first anchor consume the source vacancy.",
+    "Holding words at the receiving branch and leaf do not historically certify the event, leaving receiver access to event-specific information unresolved.",
+    "The remaining leaf choice (between the two grandchildren) is not fixed by the preparation, and operation initiation remains exogenous."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Establish endogenous initiation, historical identifiability of the event at the receiver (certifying the cut via holding words), and a contraction-specific read at the original first anchor.",
+  "verdict": "ACCEPTED"
+}
