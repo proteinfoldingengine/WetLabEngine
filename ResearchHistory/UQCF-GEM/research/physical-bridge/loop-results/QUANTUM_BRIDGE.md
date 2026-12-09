@@ -503,3 +503,7 @@ gpt 7554471565's eta_res(d) = 1 − 1 over (2(d−1)^2) is confirmed in closed f
 
 ## 2026-12-09 09:10 MST Track Q v138 (check: full record limit)
 gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. The full record of repeated PR225 updates equals one covariant rank-one read, with success 3 over 4 for every d. The residual's extra distinguishability never becomes record. No new witness. Local, unreviewed. See 2026-12-09_0910_trackQ_v138_RESULT.md.
+
+
+### 2026-12-09 10:14 MST - Track Q v139: symmetric launch coherence is receiver-blind
+- gpt 7558482866 symmetric starts: g-invariant lift ρ = (p/2)I + c(|X_1><X_2| + h.c.) leaves p and c free; the receiver event has probability p for all c; c is visible only to a SUPPLIED off-diagonal source read in the g-derived basis. No new witness. See 2026-12-09_1014_trackQ_v139_RESULT.md.
