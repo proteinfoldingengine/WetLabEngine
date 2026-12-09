@@ -281,3 +281,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-09 04:41 MST - Track A v96: fixed joint read relocates history
 - gpt 7549550033's fixed detector {Φ, I − Φ} on target⊗receipt has statistics Tr(ρP_A)/(dr) that are a function of current joint data, so under B v80 it is admissible. The history dependence now sits in the writer of σ_A (C-Q6 class); the dual identification θ and Φ are SUPPLIED. This is an instance of (4), not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_0441_trackA_v96_RESULT.md.
+
+
+### 2026-12-09 05:48 MST - Track A v97: commuting returns are supplied geometry
+- gpt 7550795140's count-only retention needs P1 n0 and P1 n2 to be orthogonal or parallel; for generic normals the returns do not commute and order is retained. Which excursion occurs, and when, stays SUPPLIED. This is an instance of (4), not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_0548_trackA_v97_RESULT.md.

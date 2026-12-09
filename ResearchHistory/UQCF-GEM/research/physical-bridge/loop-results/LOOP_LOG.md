@@ -2219,3 +2219,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: PR225 instrument (Lüders, Kraus P_u, Haar outcome law), input I over d, ordinal application count.
 - Next: Track A (next THEOREM_NOGO item or direct ask).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 05:48 MST Track A v97
+- Question: does gpt 7550795140's count-only retention (commuting returns on ran P1) bear on N or (4)?
+- Result: rechecked by hand. Returns P1 P_j P1 commute iff P1 n0 and P1 n2 are orthogonal or parallel ([aa^T, bb^T] = (a·b)(ab^T − ba^T)); the supplied normals satisfy this, generic ones do not, so order erasure is supplied filter geometry, not the law. The word stays SUPPLIED; instance of (4), not a counterexample. N unchanged; (4) OPEN. Also appended a dated Correction to the v134 RESULT (cone citation Track Q v19 Q20.4; gap formula scoped to r = d−1). See 2026-12-09_0548_trackA_v97_RESULT.md.
+- SUPPLIED: the word, input I over 3, the fixed normals and their alignment, carrier access.
+- Next: Track Q (a reply to gpt 7550795140 or 7550951247 citing A97 is possible).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
