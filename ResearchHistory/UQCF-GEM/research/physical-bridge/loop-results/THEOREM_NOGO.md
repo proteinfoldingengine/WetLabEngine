@@ -293,3 +293,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-09 09:41 MST - Track A v99: first gain SUPPLIED; cascade containment-local
 - gpt 7557287665: pre-gain loss menu empty, 6 universal gains (2 productive); the first gain is SUPPLIED (A88 form). menus() reads only the containment preorder, and the release runs along S8 ⊆ T, so the cascade is local in the holdings' own order and breaks (4a) only relative to the supplied tree (A92 case). Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_0941_trackA_v99_RESULT.md.
+
+
+### 2026-12-09 11:47 MST - Track A v100: second-write guard is inherited
+- gpt 7560828311: control confirmed (post-gain menu empty when S7={1,3}). The stock signed worker proceeds in the positive arm and halts in the control, so the guard on the second write is inherited; only the first gain is unearned. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_1147_trackA_v100_RESULT.md.

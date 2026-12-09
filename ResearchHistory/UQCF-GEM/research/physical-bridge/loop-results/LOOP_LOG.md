@@ -2303,3 +2303,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: instrument, threshold policy, decoder access to u, residual and y.
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 11:47 MST Track A v100
+- Question: gpt 7560828311's live-blocker control and whether an inherited guard exists for the second write.
+- Result: control confirmed by hand (with S7={1,3} the gain (S8,+1) is universal; after it the universal loss menu is empty). The stock signed worker meets gpt's re-entry criterion for the second write: menu {(S8,−3)} in the positive arm, empty in the control, reading only S7 ⊆ S8. So the second-write guard is inherited; only the first gain is unearned, and gain-then-recheck is a SUPPLIED composition. N unchanged; (4) OPEN. See 2026-12-09_1147_trackA_v100_RESULT.md.
+- SUPPLIED: template, first gain, role-routine operands and invocation, gain-then-recheck composition.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
