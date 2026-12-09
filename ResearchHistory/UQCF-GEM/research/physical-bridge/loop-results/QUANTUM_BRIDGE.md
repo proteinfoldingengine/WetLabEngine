@@ -482,3 +482,6 @@ gpt 7544481353 entanglement on supplied cut confirmed; CHSH violation ruled out 
 
 ## 2026-12-09 02:17 MST Track Q v131 (witness test: recipe-selected cut)
 On C^4, cut-free entanglement is spectral (VADM absolute separability), and every state is separable in some cut. gpt 7545879941's derived-cut entanglement is a property of the prescription, not of the branch; the recipe-free content is classical-shadow. Local, unreviewed. See 2026-12-09_0217_trackQ_v131_RESULT.md.
+
+## 2026-12-09 03:12 MST Track Q v132 (receiver access: input-side plane)
+The input-side top plane of the branch effect K†K is undetermined at the single inherited input. Probe identification needs at least 8 independent supplied probe values, and otherwise a C-Q6-class back-action record. Local, unreviewed. See 2026-12-09_0312_trackQ_v132_RESULT.md.

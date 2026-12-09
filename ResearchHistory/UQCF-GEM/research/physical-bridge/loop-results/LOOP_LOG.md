@@ -2187,3 +2187,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: recipe; any order or span holder.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 03:12 MST Track Q v132
+- Question: can the input-side plane of gpt 7547301016's K-recipe be obtained from inherited inputs?
+- Result: from one input, K -> KV leaves the probability and the output state unchanged and moves A over all of Gr(2,4). Linear probe identification needs at least 8 independent probe values (dimension count, constant-rank theorem). Otherwise a back-action record (C-Q6 class) is needed.
+- SUPPLIED: instrument, invocations, input, K-recipe, probes or record.
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
