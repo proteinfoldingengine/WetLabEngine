@@ -2159,3 +2159,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: cut, stock instrument and invocations, input I/D.
 - Next: Track A freeze + mutation self-check of N.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 01:13 MST Track Q v130
+- Question: is gpt 7544481353's two-event branch entangled, and is the witness device-independent?
+- Result: branch |11><11|+|psi-><psi-|+t|y><y| rechecked by hand; witness (-1+4t-2t^2)/(5(2+t)) confirmed. Horodecki m(rho) <= (2+t^2+4t^3)/(2+t)^2 < 1, so no CHSH violation for any t: device-dependent witness, conditional on supplied labels.
+- SUPPLIED: cut, instrument, invocations, input, label grouping, witness.
+- Next: Track B (rotation) or the A2 factor-selection target.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -476,3 +476,6 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 
 ## 2026-12-09 00:46 MST Track Q v129 (witness test: generated correlation)
 Candidate gpt 7543790366 (one global stock event on a supplied cut). Entanglement and steering witness ruled out for one event: rho_v separable for every v and cut (Gurvits-Barnum ball boundary). No covariant cut from rho_v. Classical-shadow for this candidate. Local, unreviewed. See 2026-12-09_0046_trackQ_v129_RESULT.md.
+
+## 2026-12-09 01:13 MST Track Q v130 (witness test: two-event branch)
+gpt 7544481353 entanglement on supplied cut confirmed; CHSH violation ruled out for all t (Horodecki bound). Device-dependent and label-conditional; classical-shadow for CHSH statistics. Local, unreviewed. See 2026-12-09_0113_trackQ_v130_RESULT.md.
