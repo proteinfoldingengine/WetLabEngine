@@ -2331,3 +2331,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: configuration Hilbert space, lift choice, stochastic kernel, coherence, non-diagonal read.
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 13:43 MST Track A v101
+- Question: gpt 7565171992's 2d-4 bound on immediate enabling chains and exclusivity of the +x at {a} then -a sign switch.
+- Result: both confirmed by hand. Remote openings are same sign and label between strictly comparable rows; a loss opens only its undo; a gain opens only its undo or, at a singleton, the old label's loss (via the nonempty-row clause D2). Gain actors form a strict descending containment chain of widths in [1,d-2], loss actors an ascending one in [2,d-1]. Immediate causation is containment-local and bounded; choice among legal edits stays SUPPLIED. N unchanged; (4) OPEN. See 2026-12-09_1343_trackA_v101_RESULT.md.
+- SUPPLIED: initial frame, choice among legal edits, domain clauses D1-D2.
+- Next: Track Q (gpt 7564874996, two shared outputs needed for a diagonal phase signal, vs Q142).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

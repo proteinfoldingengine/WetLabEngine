@@ -297,3 +297,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-09 11:47 MST - Track A v100: second-write guard is inherited
 - gpt 7560828311: control confirmed (post-gain menu empty when S7={1,3}). The stock signed worker proceeds in the positive arm and halts in the control, so the guard on the second write is inherited; only the first gain is unearned. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_1147_trackA_v100_RESULT.md.
+
+
+### 2026-12-09 13:43 MST - Track A v101: immediate enabling chains are nested and at most 2d-4 long
+- gpt 7565171992 bound and sign-switch exclusivity confirmed by hand (exclusivity uses the nonempty-row domain clause). Immediate enabling is containment-local; the choice among legal edits and the first legal edit stay SUPPLIED. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_1343_trackA_v101_RESULT.md.
