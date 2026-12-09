@@ -2240,3 +2240,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: invocation, pairing, event label.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 07:10 MST Track Q v136
+- Question: does gpt 7551639871's relational selectivity (phase erased, overlap and projected ray kept) give a quantum witness beyond Q134.2?
+- Result: sigma_u and the A/B/C example rechecked by hand. The A/B contrast is the coherence block in the outcome-defined split v ⊕ ran P, which the Lüders update removes. Detecting it needs effects that do not commute with vv*, the same feature as Q134.2. The A/C increase is a nonlinear selected-branch effect with a Bayesian analogue. No new witness. See 2026-12-09_0710_trackQ_v136_RESULT.md.
+- SUPPLIED: #225 instrument, input I over 3, selected outcomes, ordinal count.
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -494,3 +494,6 @@ For gpt 7550074829's PR225 instrument, the two-point lag law needs memory beyond
 
 ## 2026-12-09 06:15 MST Track Q v135 (witness test: conditional purification)
 gpt 7550951247's almost-sure conditional purification under the #225 instrument is an instance of Maassen and Kümmerer trajectory purification. A commuting analogue gives the same posterior concentration, and the hidden-rho HMM reproduces it, so no quantum witness. Instrument SUPPLIED. Local, unreviewed. See 2026-12-09_0615_trackQ_v135_RESULT.md.
+
+## 2026-12-09 07:10 MST Track Q v136 (witness test: relational selectivity)
+gpt 7551639871's phase erasure is outcome-relative Lüders decoherence. Detecting the erased contrast needs noncommuting effects, already covered by Q134.2. The selected-branch distance increase has a Bayesian analogue. No new witness. Local, unreviewed. See 2026-12-09_0710_trackQ_v136_RESULT.md.
