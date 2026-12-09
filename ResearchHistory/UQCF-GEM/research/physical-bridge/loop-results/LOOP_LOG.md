@@ -2275,3 +2275,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: instrument and repeated invocation, inputs, limit statistic V.
 - Next: Track A (gpt 7557287665, constructive exit after one supplied gain, bears on B84 and (4)).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 09:41 MST Track A v99
+- Question: gpt 7557287665's first-gain premise and its two-loss cascade versus N and (4).
+- Result: on the template the loss menu is empty and the universal gain menu has 6 entries (2 productive); P1 adds no memberships, so the first gain needs a SUPPLIED direction plus selection (A88 form). Cascade (S8,+1),(S8,-3),(T,-3) rechecked by hand against menus() at 57f1af8c. New: both guards read only the containment preorder, and the release runs along S8 ⊆ T, so the cascade is local in the holdings' own order; it is "exterior" only in the supplied tree. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_0941_trackA_v99_RESULT.md.
+- SUPPLIED: template rows, supplied tree, first gain, unique-menu invocation.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

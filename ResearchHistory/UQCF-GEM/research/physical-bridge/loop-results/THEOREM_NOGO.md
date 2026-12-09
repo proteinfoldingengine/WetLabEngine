@@ -289,3 +289,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-09 07:42 MST - Track A v98: invariant sibling guard is schedule-local
 - gpt 7553476435's v16.53 guard reads only the cover rank, which equals 2 on every admitted earlier-sibling contraction (anchor kept, empty triple intersection). The next target is fixed before the alternative, so (4) holds for this guard. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_0742_trackA_v98_RESULT.md.
+
+
+### 2026-12-09 09:41 MST - Track A v99: first gain SUPPLIED; cascade containment-local
+- gpt 7557287665: pre-gain loss menu empty, 6 universal gains (2 productive); the first gain is SUPPLIED (A88 form). menus() reads only the containment preorder, and the release runs along S8 ⊆ T, so the cascade is local in the holdings' own order and breaks (4a) only relative to the supplied tree (A92 case). Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_0941_trackA_v99_RESULT.md.
