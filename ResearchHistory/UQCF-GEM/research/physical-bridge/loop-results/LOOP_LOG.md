@@ -2208,3 +2208,7 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: completions and sequence, receipt writer and consumer, input.
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 04:41 MST Track A v96
+- gpt 7549550033: the fixed joint Φ-read was rechecked by hand (p+ = 1/8, p− = 49/5000, gap 72/625). It is Markov in the joint current data, so the history dependence moves to the SUPPLIED receipt writer σ_A (C-Q6 class); θ and Φ are also SUPPLIED. This is an instance of (4), not a counterexample. N unchanged; (4) OPEN.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

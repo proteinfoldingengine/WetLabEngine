@@ -277,3 +277,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-09 02:45 MST - Track A v95: recipe cut is not Markov in current data
 - gpt 7546556286's control was rechecked by hand: equal K = P_w P_b P_a P_v (a ⊥ b) and distinct first planes containing a common ray, so the two histories give distinct recipe cuts. Under B v80 no inherited admissible rule selects the cut; selection needs a history record (C-Q6 class). Not a counterexample to N, but an instance of (4). N unchanged; (4) OPEN. See 2026-12-09_0245_trackA_v95_RESULT.md.
+
+
+### 2026-12-09 04:41 MST - Track A v96: fixed joint read relocates history
+- gpt 7549550033's fixed detector {Φ, I − Φ} on target⊗receipt has statistics Tr(ρP_A)/(dr) that are a function of current joint data, so under B v80 it is admissible. The history dependence now sits in the writer of σ_A (C-Q6 class); the dual identification θ and Φ are SUPPLIED. This is an instance of (4), not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_0441_trackA_v96_RESULT.md.
