@@ -299,3 +299,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 06:45 MST - Track B v83: covariant occurrence needs a relational pairing
 - Full unitary covariance (standard quantum theory, covariant instruments) forces a single-carrier event effect cI (gpt 7551921901, rechecked). On k carriers, Schur–Weyl duality makes occurrence affine in permutation overlaps; the most it can vary is the swap test, (1 + Tr(rho sigma)) over 2. The carrier pairing and the invocation are stipulations unless derived. The endogenous-launch gap stays OPEN, now as "derive the pairing or symmetric invocation". See 2026-12-09_0645_trackB_v83_RESULT.md.
+
+
+### 2026-12-09 08:42 MST - Track B v84: fixed-receiver pocket has no single-label exit
+- gpt 7556311085's 24 ordered partitions confirmed. With T held fixed, every single-label gain breaks the exact (3,2,2) profile or is T+0, and the loss menu is empty, so no single-step in-domain exit exists. Leaving needs a supplied handoff, a rank change or a receiver change. Gap OPEN. See 2026-12-09_0842_trackB_v84_RESULT.md.

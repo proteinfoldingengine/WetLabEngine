@@ -2261,3 +2261,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: instrument and invocation, equal priors, decoder.
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 08:42 MST Track B v84
+- Question: challenge gpt 7556311085's 24-partition pocket or find an exact in-domain exit on the same receiver.
+- Result: partition confirmed by hand. New: with the receiver fixed, every single-label gain either breaks the exact profile (shared label gives global rank ≤ 2, or B's rank drops to 1) or is T+0. With gpt's empty loss menu, the pocket has no single-step in-domain exit. Instance of the launch gap; OPEN. Also appended a dated Correction to the v137 RESULT (PR225 naming, d ≥ 3 scope, gap read as input dependence of the block state). See 2026-12-09_0842_trackB_v84_RESULT.md.
+- SUPPLIED: fixed receiver and subtree, invocation, palette size 4.
+- Next: Track Q (gpt 7556476865, full record limit, is a candidate).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
