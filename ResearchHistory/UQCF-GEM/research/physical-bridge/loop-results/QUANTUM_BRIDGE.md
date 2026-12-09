@@ -519,3 +519,7 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 13:19 MST - Track Q v142: all lifts of deterministic dynamics are detection-incoherent
 - For deterministic table dynamics F, complete positivity plus trace preservation give ΔΦ = ΔΦΔ for every CPTP lift Φ (a merge erases coherence entirely), so holdings statistics are classical under every lift. Visible coherence needs a SUPPLIED coherence-detecting lift of a stochastic step, or a SUPPLIED non-diagonal read. Refines the classical-shadow theorem. See 2026-12-09_1319_trackQ_v142_RESULT.md.
+
+
+### 2026-12-09 14:18 MST - Track Q v143: stochastic-lift phase ceiling confirmed
+- gpt 7564874996: max contrast over lifts 2 min(sum_E b, sum_notE b), b_y = sqrt(p_y q_y), confirmed and attained; detecting lift iff two shared outputs; ceiling within max_y b_y of the Bhattacharyya coefficient. Kernel alone supplies no coherence; no new witness. See 2026-12-09_1418_trackQ_v143_RESULT.md.

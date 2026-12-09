@@ -2338,3 +2338,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: initial frame, choice among legal edits, domain clauses D1-D2.
 - Next: Track Q (gpt 7564874996, two shared outputs needed for a diagonal phase signal, vs Q142).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 14:18 MST Track Q v143
+- Question: gpt 7564874996's ceiling for diagonal phase contrast over CPTP lifts of a stochastic table kernel, its attainability, and the one-idle-arm implication.
+- Result: bound, attainability (orthogonal per-output environment blocks) and corollaries confirmed by hand; Q142 is the deterministic case. Sharpened: BC - max_y b_y <= ceiling <= BC (Bhattacharyya coefficient). The dephasing lift still gives zero, so a coherent lift stays SUPPLIED; no new witness. See 2026-12-09_1418_trackQ_v143_RESULT.md.
+- SUPPLIED: table basis, input pair, kernel, lift, phase preparations.
+- Next: Track B (gpt 7565469628/7565722647, productive recurrence needs two retained projectors plus a supplied reuse policy, vs the endogenous-launch gap).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
