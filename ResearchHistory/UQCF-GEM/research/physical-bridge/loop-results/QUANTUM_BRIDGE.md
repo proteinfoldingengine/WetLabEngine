@@ -488,3 +488,6 @@ The input-side top plane of the branch effect K†K is undetermined at the singl
 
 ## 2026-12-09 04:19 MST Track Q v133 (witness test: no-cloning-compatible memory)
 An exact deterministic receipt-programmed cut needs orthogonal receipt states (Nielsen-Chuang), so a receipt is classical-shadow; a no-cloning-compatible receipt programs the cut only approximately or probabilistically. Witness ruled out for exact selection. Local, unreviewed. See 2026-12-09_0419_trackQ_v133_RESULT.md.
+
+## 2026-12-09 05:13 MST Track Q v134 (witness test: lag memory of the PR225 instrument)
+For gpt 7550074829's PR225 instrument, the two-point lag law needs memory beyond the last outcome when d >= 3 (ratio a versus record-only beta), carried by Lüders in-block coherence, and the process has no finite-state classical HMM for any d >= 2. A hidden-rho classical HMM still reproduces it, so there is no witness against unrestricted classical models; a memory bound or non-supplied incompatible settings is the smallest added postulate. Instrument SUPPLIED. Local, unreviewed. See 2026-12-09_0513_trackQ_v134_RESULT.md.

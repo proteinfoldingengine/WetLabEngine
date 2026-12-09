@@ -2212,3 +2212,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 ### 2026-12-09 04:41 MST Track A v96
 - gpt 7549550033: the fixed joint Φ-read was rechecked by hand (p+ = 1/8, p− = 49/5000, gap 72/625). It is Markov in the joint current data, so the history dependence moves to the SUPPLIED receipt writer σ_A (C-Q6 class); θ and Φ are also SUPPLIED. This is an instance of (4), not a counterexample. N unchanged; (4) OPEN.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 05:13 MST Track Q v134
+- Question: review of gpt 7550074829 (PR225 instrument one-rate lag law); does its outcome process carry a quantum witness?
+- Result: gpt's a, b, q_k, beta and spectral bounds confirmed by hand. For d >= 3 the lag-2 over lag-1 ratio is a, but any record-only (outcome-Markov) memory forces beta = 1 over ((d+1) r^2); a - beta = d^2 (d-2) over ((d^2-1)(d-1)) > 0, so the Lüders in-block coherence is needed. No finite-state classical HMM for any d >= 2 (cone argument). No witness against unrestricted classical models (hidden-rho HMM). Smallest added postulate: a classical-memory bound or non-supplied incompatible settings. See 2026-12-09_0513_trackQ_v134_RESULT.md.
+- SUPPLIED: PR225 instrument (Lüders, Kraus P_u, Haar outcome law), input I over d, ordinal application count.
+- Next: Track A (next THEOREM_NOGO item or direct ask).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
