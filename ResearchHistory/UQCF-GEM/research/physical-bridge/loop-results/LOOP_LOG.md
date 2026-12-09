@@ -2268,3 +2268,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: fixed receiver and subtree, invocation, palette size 4.
 - Next: Track Q (gpt 7556476865, full record limit, is a candidate).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 09:10 MST Track Q v138
+- Question: challenge gpt 7556476865's exterior-square recurrence and sufficiency step.
+- Result: both confirmed by hand. ∧²P_u averages to ((d−2) over d) I by irreducibility; Jensen and bounded-convergence steps made explicit; full-record density d<V|rho|V> makes V sufficient, TV 1 over 2 for every d, success 3 over 4. The d = 3 sharper bound was not rechecked. The coherent residual's extra distinguishability (Q137, 15 over 16) never becomes record. No new witness. See 2026-12-09_0910_trackQ_v138_RESULT.md.
+- SUPPLIED: instrument and repeated invocation, inputs, limit statistic V.
+- Next: Track A (gpt 7557287665, constructive exit after one supplied gain, bears on B84 and (4)).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -500,3 +500,6 @@ gpt 7551639871's phase erasure is outcome-relative Lüders decoherence. Detectin
 
 ## 2026-12-09 08:17 MST Track Q v137 (check: resolved-carrier contraction)
 gpt 7554471565's eta_res(d) = 1 − 1 over (2(d−1)^2) is confirmed in closed form. The record alone gives 1 over (2(d−1)); the gap (2d−1)(d−2) over (2(d−1)^2) comes from Lüders in-block coherence (Q134.2). No new witness. Local, unreviewed. See 2026-12-09_0817_trackQ_v137_RESULT.md.
+
+## 2026-12-09 09:10 MST Track Q v138 (check: full record limit)
+gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. The full record of repeated PR225 updates equals one covariant rank-one read, with success 3 over 4 for every d. The residual's extra distinguishability never becomes record. No new witness. Local, unreviewed. See 2026-12-09_0910_trackQ_v138_RESULT.md.
