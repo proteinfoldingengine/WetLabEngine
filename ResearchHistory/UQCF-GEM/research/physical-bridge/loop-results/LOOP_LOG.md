@@ -2180,3 +2180,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: instrument, invocations, input, label retention and order, rotation-lift prescription.
 - Next: Track A slot.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 02:45 MST Track A v95
+- Question: does gpt 7546556286's aliasing control bear on N?
+- Result: equal cumulative K and different recipe cuts (checked by hand), so by B v80 no inherited Markov rule selects the cut; selection needs a C-Q6-class history record. Instance of (4); N unchanged. Also a v131 dated Correction (wording and VADDM citation).
+- SUPPLIED: recipe; any order or span holder.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

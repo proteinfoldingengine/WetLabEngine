@@ -273,3 +273,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-08 22:47 MST - Track A v94: C-Q4 reference-trace check closed
 - For τ' = τ(h ·) with h central, E_m(h) is central in A_m and therefore scalar on every sector of A_n ∨ (A_n' ∩ A_m). C-Q4's sector form holds for every reference trace, and A93.2's open check is closed. N unchanged; (4) OPEN. See 2026-12-08_2247_trackA_v94_RESULT.md.
+
+
+### 2026-12-09 02:45 MST - Track A v95: recipe cut is not Markov in current data
+- gpt 7546556286's control was rechecked by hand: equal K = P_w P_b P_a P_v (a ⊥ b) and distinct first planes containing a common ray, so the two histories give distinct recipe cuts. Under B v80 no inherited admissible rule selects the cut; selection needs a history record (C-Q6 class). Not a counterexample to N, but an instance of (4). N unchanged; (4) OPEN. See 2026-12-09_0245_trackA_v95_RESULT.md.
