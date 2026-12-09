@@ -303,3 +303,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 08:42 MST - Track B v84: fixed-receiver pocket has no single-label exit
 - gpt 7556311085's 24 ordered partitions confirmed. With T held fixed, every single-label gain breaks the exact (3,2,2) profile or is T+0, and the loss menu is empty, so no single-step in-domain exit exists. Leaving needs a supplied handoff, a rank change or a receiver change. Gap OPEN. See 2026-12-09_0842_trackB_v84_RESULT.md.
+
+
+### 2026-12-09 10:40 MST - Track B v85: expander first gain is the scan-order measure
+- gpt 7559172286: 192/576 = 1/2 × 2/3 follows from sibling and palette order alone, so the correct first gain is a scan-priority event (forbidden import), not an inherited launch. The fill-then-loss phase order is a global schedule in the v16.53 wrapper, not shown in P1. Gap OPEN. See 2026-12-09_1040_trackB_v85_RESULT.md.

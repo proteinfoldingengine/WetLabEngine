@@ -2289,3 +2289,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: template, first gain, p, configuration Hilbert space, c, off-diagonal read.
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 10:40 MST Track B v85
+- Question: does gpt 7559172286's v16.53 expander run (desired first gain in 192/576) close any part of the endogenous-launch gap?
+- Result: 192/576 is derived by hand as 1/2 (source processed first) × 2/3 (palette lists 1 or 2 before 0) over 12 starts, so the "correct first gain" is the uniform measure of a supplied scan-order set, not an inherited launch probability. The expander fills all gains before any loss (a global phase order inside the wrapper, not shown in P1), so it cannot release the A99 cascade. The unique immediate upper (T) is DERIVED and fixes where a gain must land, not that one issues. Gap OPEN. See 2026-12-09_1040_trackB_v85_RESULT.md.
+- SUPPLIED: two-child projection, sibling order, palette order, invocation.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
