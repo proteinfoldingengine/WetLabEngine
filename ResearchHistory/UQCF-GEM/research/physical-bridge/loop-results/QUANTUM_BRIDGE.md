@@ -440,3 +440,7 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 ### 2026-12-08 17:15 MST - Track Q v123: non-tracial φ and the Peres-Mermin family
 - With non-tracial φ at most two of six contexts are commuting-square with E (row3, col3 never), so the E-compatible part has no KS witness; full family iff φ tracial. v122's candidate postulate needs SUPPLIED tracial φ. Local.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-08 17:47 MST - Track Q v123 Correction
+- Under the full commuting-square definition, no PM context is commuting-square with E for non-tracial φ. "At most two" holds only for the commuting condition. See the dated Correction in 2026-12-08_1715_trackQ_v123_RESULT.md.
