@@ -2201,3 +2201,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: instrument, stored word, forward plane, selector.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 04:19 MST Track Q v133
+- Question: can a no-cloning-compatible receipt carry the input plane for an exact cut (gpt 7548806574)?
+- Result: gpt's equal-receipt control was rechecked by hand (K†K = (9/25)|n±><n±| + |e2><e2|). By Nielsen-Chuang no-programming, exactly programming a plane-dependent unitary needs orthogonal receipt states, so the receipt is a classical, copyable record; nonorthogonal receipts allow only approximate or probabilistic programming. No no-cloning witness for exact cut selection.
+- SUPPLIED: completions and sequence, receipt writer and consumer, input.
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

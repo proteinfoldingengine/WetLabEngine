@@ -485,3 +485,6 @@ On C^4, cut-free entanglement is spectral (VADM absolute separability), and ever
 
 ## 2026-12-09 03:12 MST Track Q v132 (receiver access: input-side plane)
 The input-side top plane of the branch effect K†K is undetermined at the single inherited input. Probe identification needs at least 8 independent supplied probe values, and otherwise a C-Q6-class back-action record. Local, unreviewed. See 2026-12-09_0312_trackQ_v132_RESULT.md.
+
+## 2026-12-09 04:19 MST Track Q v133 (witness test: no-cloning-compatible memory)
+An exact deterministic receipt-programmed cut needs orthogonal receipt states (Nielsen-Chuang), so a receipt is classical-shadow; a no-cloning-compatible receipt programs the cut only approximately or probabilistically. Witness ruled out for exact selection. Local, unreviewed. See 2026-12-09_0419_trackQ_v133_RESULT.md.
