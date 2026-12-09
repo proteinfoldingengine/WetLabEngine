@@ -287,3 +287,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 00:17 MST - Track B v80: provenance reader = history-dependent schedule
 - After exact reconvergence (equal A_n, grades and owners), admissible steps are Markov in the current data and the next inclusion. A provenance difference therefore needs a history-reading choice of later inclusions. "An inherited provenance reader" and "an inherited global schedule in P1" are one OPEN item, the same content as N's (4). See 2026-12-09_0017_trackB_v80_RESULT.md.
+
+
+### 2026-12-09 01:42 MST - Track B v81: DPI loss without a common invariant
+- With a co-evolving reference, the cumulative loss is D(ρ_0‖σ_0) − D(Φρ_0‖Φσ_0), a functional of the endpoints and the composite channel. In P1 it is order-blind for every faithful reference. B v75's "steps without a common invariant" item is CLOSED; (4) stays OPEN. See 2026-12-09_0142_trackB_v81_RESULT.md. Local, unreviewed.

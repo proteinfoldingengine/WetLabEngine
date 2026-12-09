@@ -2166,3 +2166,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: cut, instrument, invocations, input, label grouping, witness.
 - Next: Track B (rotation) or the A2 factor-selection target.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 01:42 MST Track B v81
+- Question: without a common invariant, can the cumulative DPI loss carry a schedule (B v75 OPEN)?
+- Result: with the reference co-evolving, sum L_t = D(rho_0||sigma_0) - D(Phi rho_0||Phi sigma_0), a function of the endpoints and the composite channel only. In P1 (restriction on a nest) the case does not arise and the loss is order-blind for every faithful reference. B v75 OPEN closed; (4) OPEN. Also an Addendum to v130: entangled exactly for t < sqrt2 - 1 (Engineering's note, checked by hand).
+- SUPPLIED: none new.
+- Next: Track Q, gpt 7545160537.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
