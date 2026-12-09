@@ -1,0 +1,150 @@
+{
+  "left": {
+    "all_cover_choices": {
+      "distinct_states": 1296,
+      "distinct_states_by_minimum_cover": {
+        "1": 625,
+        "2": 500,
+        "3": 150,
+        "4": 20,
+        "5": 1
+      },
+      "primitive_writes_checked": 6480,
+      "state_and_ordered_pair_choices": 2160,
+      "watched_label_leaf_gains": 0
+    },
+    "frame": [
+      3,
+      13,
+      21,
+      353,
+      161,
+      5,
+      5
+    ],
+    "stock_calls": [
+      {
+        "independent_certificate_errors": [],
+        "returned_path_vertices": 1,
+        "target": 5,
+        "writes_on_each_internal_leg": [
+          [],
+          []
+        ]
+      },
+      {
+        "independent_certificate_errors": [],
+        "returned_path_vertices": 10,
+        "target": 3,
+        "writes_on_each_internal_leg": [
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "right": {
+    "all_cover_choices": {
+      "distinct_states": 1296,
+      "distinct_states_by_minimum_cover": {
+        "1": 625,
+        "2": 500,
+        "3": 150,
+        "4": 20,
+        "5": 1
+      },
+      "primitive_writes_checked": 6480,
+      "state_and_ordered_pair_choices": 2160,
+      "watched_label_leaf_gains": 0
+    },
+    "frame": [
+      3,
+      21,
+      13,
+      353,
+      161,
+      5,
+      5
+    ],
+    "stock_calls": [
+      {
+        "independent_certificate_errors": [],
+        "returned_path_vertices": 1,
+        "target": 5,
+        "writes_on_each_internal_leg": [
+          [],
+          []
+        ]
+      },
+      {
+        "independent_certificate_errors": [],
+        "returned_path_vertices": 10,
+        "target": 3,
+        "writes_on_each_internal_leg": [
+          [
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              4
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ]
+      }
+    ]
+  }
+}

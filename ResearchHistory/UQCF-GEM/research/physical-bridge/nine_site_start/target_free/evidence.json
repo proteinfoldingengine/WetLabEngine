@@ -1,0 +1,172 @@
+{
+  "canonical": {
+    "base": {
+      "atomic_menu": {
+        "accepted": [],
+        "rejections": {
+          "leaf": 44,
+          "non-leaf": 4,
+          "same union": 6
+        }
+      },
+      "changed_site_labels": [],
+      "distinct_safe_interval_outputs": 1,
+      "normalizer": {
+        "edits_when_profile_fed_back": 0,
+        "empty_profile": "rejected before first frame",
+        "observed_profile": [
+          3,
+          2,
+          2
+        ],
+        "omitted_profile": "required argument q"
+      },
+      "output": [
+        3,
+        13,
+        21,
+        353,
+        161,
+        1
+      ],
+      "receiver_site_4_changed": false
+    },
+    "presentations_per_state": 51840,
+    "surplus": {
+      "atomic_menu": {
+        "accepted": [
+          {
+            "after": [
+              3,
+              13,
+              21,
+              353,
+              161,
+              1
+            ],
+            "delta_cover": 0,
+            "label": 5,
+            "site": 2,
+            "trigger": false
+          }
+        ],
+        "rejections": {
+          "leaf": 43,
+          "non-leaf": 4,
+          "same union": 6
+        }
+      },
+      "changed_site_labels": [
+        [
+          2,
+          5
+        ]
+      ],
+      "distinct_safe_interval_outputs": 2,
+      "normalizer": {
+        "edits_when_profile_fed_back": 1,
+        "empty_profile": "rejected before first frame",
+        "observed_profile": [
+          3,
+          2,
+          2
+        ],
+        "omitted_profile": "required argument q"
+      },
+      "output": [
+        3,
+        13,
+        21,
+        353,
+        161,
+        1
+      ],
+      "receiver_site_4_changed": false
+    }
+  },
+  "witness": {
+    "base": {
+      "atomic_menu": {
+        "accepted": [],
+        "rejections": {
+          "leaf": 44,
+          "non-leaf": 4,
+          "same union": 6
+        }
+      },
+      "changed_site_labels": [],
+      "distinct_safe_interval_outputs": 1,
+      "normalizer": {
+        "edits_when_profile_fed_back": 42,
+        "empty_profile": "rejected before first frame",
+        "observed_profile": [
+          3,
+          2,
+          2
+        ],
+        "omitted_profile": "required argument q"
+      },
+      "output": [
+        13,
+        21,
+        1,
+        3,
+        225,
+        289
+      ],
+      "receiver_site_4_changed": false
+    },
+    "presentations_per_state": 51840,
+    "surplus": {
+      "atomic_menu": {
+        "accepted": [
+          {
+            "after": [
+              13,
+              21,
+              1,
+              3,
+              225,
+              289
+            ],
+            "delta_cover": 0,
+            "label": 2,
+            "site": 2,
+            "trigger": false
+          }
+        ],
+        "rejections": {
+          "leaf": 43,
+          "non-leaf": 4,
+          "same union": 6
+        }
+      },
+      "changed_site_labels": [
+        [
+          2,
+          2
+        ]
+      ],
+      "distinct_safe_interval_outputs": 2,
+      "normalizer": {
+        "edits_when_profile_fed_back": 43,
+        "empty_profile": "rejected before first frame",
+        "observed_profile": [
+          3,
+          2,
+          2
+        ],
+        "omitted_profile": "required argument q"
+      },
+      "output": [
+        13,
+        21,
+        1,
+        3,
+        225,
+        289
+      ],
+      "receiver_site_4_changed": false
+    }
+  }
+}
