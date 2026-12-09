@@ -2254,3 +2254,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: signed gate, fixed target data, code path and invocation.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 08:17 MST Track Q v137
+- Question: check gpt 7554471565's eta_res(d) = 1 − 1 over (2(d−1)^2) before downstream use; how much is carried by the residual?
+- Result: confirmed in closed form (Dirichlet(1,1,d−2), compressed norm sqrt(t^2 + 4z)); 7 over 8 and 15 over 16 at d = 3. New: record alone gives 1 over (2(d−1)) (1 over 4 at d = 3), equal to a measure-and-prepare instrument; the gap (2d−1)(d−2) over (2(d−1)^2) is Lüders in-block coherence, zero only at d = 2. Same feature as Q134.2; no new witness. See 2026-12-09_0817_trackQ_v137_RESULT.md.
+- SUPPLIED: instrument and invocation, equal priors, decoder.
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

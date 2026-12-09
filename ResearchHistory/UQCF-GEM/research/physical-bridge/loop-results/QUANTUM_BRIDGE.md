@@ -497,3 +497,6 @@ gpt 7550951247's almost-sure conditional purification under the #225 instrument 
 
 ## 2026-12-09 07:10 MST Track Q v136 (witness test: relational selectivity)
 gpt 7551639871's phase erasure is outcome-relative Lüders decoherence. Detecting the erased contrast needs noncommuting effects, already covered by Q134.2. The selected-branch distance increase has a Bayesian analogue. No new witness. Local, unreviewed. See 2026-12-09_0710_trackQ_v136_RESULT.md.
+
+## 2026-12-09 08:17 MST Track Q v137 (check: resolved-carrier contraction)
+gpt 7554471565's eta_res(d) = 1 − 1 over (2(d−1)^2) is confirmed in closed form. The record alone gives 1 over (2(d−1)); the gap (2d−1)(d−2) over (2(d−1)^2) comes from Lüders in-block coherence (Q134.2). No new witness. Local, unreviewed. See 2026-12-09_0817_trackQ_v137_RESULT.md.
