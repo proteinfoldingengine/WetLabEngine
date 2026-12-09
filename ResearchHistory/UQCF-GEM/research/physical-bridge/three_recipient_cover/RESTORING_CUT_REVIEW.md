@@ -1,0 +1,7 @@
+# Independent review of the named restoring cut
+
+All three jobs in [Actions run 46724044813](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46724044813) succeeded on the [scientific commit](https://github.com/proteinfoldingengine/WetLabEngine/commit/878eff7e3bbf3183b74e69d5c19b7bef61bbae01) using the [workflow commit](https://github.com/proteinfoldingengine/WetLabEngine/commit/ab1d07d31e1642278640d1bfaddbc476c84164be). Gemini accepted the singleton and matching characterizations, the signed preservation proof and the scoped stock example. It recorded `NOT_DERIVED` for endogenous initiation, with empty findings, missing assumptions and counterexamples.
+
+The three original ZIP digests, publication manifest, common file bytes, submitted prompt, replayed output, raw response, workflow identity and complete job logs were checked on download. Raw response SHA-256 was `bca8c0386a2899f6f05948b11fdc923695ce3d8a3f0b791a894b7626300b793e`. In the reviewer's witness description “edit 32” refers to the hexadecimal event byte `0x32`. Its ordinal position in the stock run is **10**. The proof and signed paths use the latter ordering throughout.
+
+[Proof and controls](RESTORING_CUT.md) · [Independent verdict](review/46724044813/verdict.json) · [Readback and archive digests](review/46724044813/READBACK.json) · [Agent thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7322466232)
