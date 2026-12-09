@@ -295,3 +295,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 03:45 MST - Track B v82: reverse-word return is history-reading
 - Equal forward states K K† = K' K† arise with different return words and different K†K (B82.2), so the reverse invocation is not a function of the current state. It needs a stored ordered word (C-Q6 class) and a supplied outcome selector. It is the same item as B v80 and (4); (4) OPEN. See 2026-12-09_0345_trackB_v82_RESULT.md. Local, unreviewed.
+
+
+### 2026-12-09 06:45 MST - Track B v83: covariant occurrence needs a relational pairing
+- Full unitary covariance (standard quantum theory, covariant instruments) forces a single-carrier event effect cI (gpt 7551921901, rechecked). On k carriers, Schur–Weyl duality makes occurrence affine in permutation overlaps; the most it can vary is the swap test, (1 + Tr(rho sigma)) over 2. The carrier pairing and the invocation are stipulations unless derived. The endogenous-launch gap stays OPEN, now as "derive the pairing or symmetric invocation". See 2026-12-09_0645_trackB_v83_RESULT.md.

@@ -2233,3 +2233,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: #225 instrument, input I over 3, ordinal application count, realized trajectories.
 - Next: Track B (next schedule-locality item).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 06:45 MST Track B v83
+- Question: gpt 7551921901 shows covariant single-carrier occurrence is constant (E = cI). What can a covariant linear instrument's occurrence read?
+- Result: rechecked (Schur). On k carriers with U^(⊗k) covariance, E is a combination of permutations (Schur–Weyl), so occurrence is affine in overlaps; k = 2 gives α + β Tr(rho sigma), and the maximum is the swap test (1 + Tr(rho sigma)) over 2. State-dependent launch under full covariance is relational and needs a carrier pairing (a target address unless derived) plus SUPPLIED invocation. Gap sharpened, not closed. See 2026-12-09_0645_trackB_v83_RESULT.md.
+- SUPPLIED: invocation, pairing, event label.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
