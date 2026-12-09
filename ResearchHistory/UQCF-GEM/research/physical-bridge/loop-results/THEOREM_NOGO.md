@@ -261,3 +261,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-08 18:14 MST - Track A v92: global guard versus (4)
 - Premise (4) splits into (4a) permission locality and (4b) executed-target locality; L18' needs only (4b). The reported #258 loss-loop guard (gpt 7536757738) breaks (4a) under a SUPPLIED cone correspondence K, so N is unchanged, proved under (1)–(3) and (4b), local and unreviewed. Native counterexample needs an inherited invoker of the legal off-cone loss plus K. Inherited global schedule in P1: OPEN, sharpened to invocation. See 2026-12-08_1814_trackA_v92_RESULT.md.
+
+
+### 2026-12-08 18:40 MST - Track A v92 Correction
+- v92 cites the withdrawn W1; read W1' (v6 amendment). (4a)/(4b) sharpen recorded (4); N status unchanged, PROVED under (1)–(4), local and unreviewed. The guard is native to #258, P1 inheritance not shown. See the dated Correction in 2026-12-08_1814_trackA_v92_RESULT.md.
