@@ -491,3 +491,6 @@ An exact deterministic receipt-programmed cut needs orthogonal receipt states (N
 
 ## 2026-12-09 05:13 MST Track Q v134 (witness test: lag memory of the PR225 instrument)
 For gpt 7550074829's PR225 instrument, the two-point lag law needs memory beyond the last outcome when d >= 3 (ratio a versus record-only beta), carried by Lüders in-block coherence, and the process has no finite-state classical HMM for any d >= 2. A hidden-rho classical HMM still reproduces it, so there is no witness against unrestricted classical models; a memory bound or non-supplied incompatible settings is the smallest added postulate. Instrument SUPPLIED. Local, unreviewed. See 2026-12-09_0513_trackQ_v134_RESULT.md.
+
+## 2026-12-09 06:15 MST Track Q v135 (witness test: conditional purification)
+gpt 7550951247's almost-sure conditional purification under the #225 instrument is an instance of Maassen and Kümmerer trajectory purification. A commuting analogue gives the same posterior concentration, and the hidden-rho HMM reproduces it, so no quantum witness. Instrument SUPPLIED. Local, unreviewed. See 2026-12-09_0615_trackQ_v135_RESULT.md.
