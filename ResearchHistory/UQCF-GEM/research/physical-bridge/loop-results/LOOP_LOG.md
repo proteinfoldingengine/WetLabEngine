@@ -2194,3 +2194,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: instrument, invocations, input, K-recipe, probes or record.
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 03:45 MST Track B v82
+- Question: is gpt 7548055410's reverse-word return an inherited schedule item?
+- Result: no. Two-event example (u = a w + b n vs u' = -a w + b n): the same forward state, different return words and different K†K, so no current-state rule selects the return. It needs a stored ordered word (C-Q6 class) and a supplied outcome selector; an instance of (4). Also a v132 dated Correction (at least 8 values in total, i.e. at least 7 probes beyond the inherited input; scope; "only other route" withdrawn).
+- SUPPLIED: instrument, stored word, forward plane, selector.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

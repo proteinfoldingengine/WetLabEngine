@@ -291,3 +291,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 01:42 MST - Track B v81: DPI loss without a common invariant
 - With a co-evolving reference, the cumulative loss is D(ρ_0‖σ_0) − D(Φρ_0‖Φσ_0), a functional of the endpoints and the composite channel. In P1 it is order-blind for every faithful reference. B v75's "steps without a common invariant" item is CLOSED; (4) stays OPEN. See 2026-12-09_0142_trackB_v81_RESULT.md. Local, unreviewed.
+
+
+### 2026-12-09 03:45 MST - Track B v82: reverse-word return is history-reading
+- Equal forward states K K† = K' K† arise with different return words and different K†K (B82.2), so the reverse invocation is not a function of the current state. It needs a stored ordered word (C-Q6 class) and a supplied outcome selector. It is the same item as B v80 and (4); (4) OPEN. See 2026-12-09_0345_trackB_v82_RESULT.md. Local, unreviewed.
