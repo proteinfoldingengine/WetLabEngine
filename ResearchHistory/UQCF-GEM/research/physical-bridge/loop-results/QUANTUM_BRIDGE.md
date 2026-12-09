@@ -507,3 +507,7 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 10:14 MST - Track Q v139: symmetric launch coherence is receiver-blind
 - gpt 7558482866 symmetric starts: g-invariant lift ρ = (p/2)I + c(|X_1><X_2| + h.c.) leaves p and c free; the receiver event has probability p for all c; c is visible only to a SUPPLIED off-diagonal source read in the g-derived basis. No new witness. See 2026-12-09_1014_trackQ_v139_RESULT.md.
+
+
+### 2026-12-09 11:16 MST - Track Q v140: starter benchmark confirmed
+- gpt 7560052809: positivity, the ROC 2√α − α (universal envelope) and the supplied zero-false read 1 − 1/(d − 1)² all check by hand; max ROC gap 1/2 matches Q138 TV. Classical on the record; the support read is off-diagonal with SUPPLIED y. No new witness. See 2026-12-09_1116_trackQ_v140_RESULT.md.

@@ -2296,3 +2296,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: two-child projection, sibling order, palette order, invocation.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 11:16 MST Track Q v140
+- Question: check gpt 7560052809's starter benchmark (positivity, ROC 2√α − α with universal envelope, supplied zero-false support read 1 − 1/(d − 1)²).
+- Result: all three confirmed by hand (Dirichlet/Beta for W, Neyman–Pearson, eigenvector envelope; E[a|b] = (1 − b)/(d − 1)). New: max ROC gap (true − false) is 1/2, matching Q138's TV = 1/2; the support read gives 0 at d = 2. Record parts classical; the support read is the Q134.2 off-diagonal pattern with SUPPLIED y and access. No new witness. See 2026-12-09_1116_trackQ_v140_RESULT.md.
+- SUPPLIED: instrument, threshold policy, decoder access to u, residual and y.
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
