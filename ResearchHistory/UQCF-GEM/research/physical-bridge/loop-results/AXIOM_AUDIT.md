@@ -311,3 +311,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 12:49 MST - Track B v86: gain regress and erasure at the convergence
 - gpt 7562464891: a loss opens only its own undo (proved by hand), so launch regresses to a first gain not issued by P1. After the arms reach the same table, table-driven inherited dynamics have the same future law, and P1's ordered record holds no gains, so the arriving bit is a SUPPLIED event-bound input. Gap OPEN. See 2026-12-09_1249_trackB_v86_RESULT.md.
+
+
+### 2026-12-09 14:39 MST - Track B v87: two-projector reuse is a supplied period-two schedule
+- gpt 7565469628/7565722647 confirmed by hand. The reuse policy is a deterministic alternation on a supplied two-slot memory (global schedule not in P1); its contrast needs a supplied reflection-breaking reference. No inherited two-operand call found. Gap OPEN. See 2026-12-09_1439_trackB_v87_RESULT.md.

@@ -2345,3 +2345,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: table basis, input pair, kernel, lift, phase preparations.
 - Next: Track B (gpt 7565469628/7565722647, productive recurrence needs two retained projectors plus a supplied reuse policy, vs the endogenous-launch gap).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 14:39 MST Track B v87
+- Question: gpt 7565469628/7565722647 one-versus-two retained projector boundary and same-state contrast, vs the endogenous-launch gap.
+- Result: stabilizer freeze (scalar claim needs full-stabilizer covariance), two-projector alternation D_n = diag(1, c^(n/2)) and the sqrt2/15 contrast all confirmed by hand. New: the support alternates between two fixed planes and the normalized state converges to the common line; the arms are swapped by the reflection v -> -v fixing (sigma, L), so reading the contrast needs a supplied reference. The reuse policy is a SUPPLIED period-two schedule; no inherited two-operand call found. Gap OPEN. See 2026-12-09_1439_trackB_v87_RESULT.md.
+- SUPPLIED: P, L and access, reuse policy and its order, reflection-breaking reference.
+- Next: Track Q (gpt 7566563962, one middle bit passes a quantum retention test neither endpoint passes).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
