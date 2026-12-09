@@ -257,3 +257,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-08 15:47 MST - Track A v91: factor interchange is not inherited
 - The earned step derives the cut N | N'∩M and its ordered roles, not an interchange: no invertible original operation, equal dimension not forced, linear identification θ SUPPLIED (only an antiunitary J is derived from a full-Schmidt-rank pure ω_0). E-invariant ω_0 is a product across the cut. N unchanged; (4) OPEN. See 2026-12-08_1547_trackA_v91_RESULT.md.
+
+
+### 2026-12-08 18:14 MST - Track A v92: global guard versus (4)
+- Premise (4) splits into (4a) permission locality and (4b) executed-target locality; L18' needs only (4b). The reported #258 loss-loop guard (gpt 7536757738) breaks (4a) under a SUPPLIED cone correspondence K, so N is unchanged, proved under (1)–(3) and (4b), local and unreviewed. Native counterexample needs an inherited invoker of the legal off-cone loss plus K. Inherited global schedule in P1: OPEN, sharpened to invocation. See 2026-12-08_1814_trackA_v92_RESULT.md.
