@@ -444,3 +444,8 @@ A label-basis copy of the record erases the H2 coherence witness on R alone: Δ_
 
 ### 2026-12-08 17:47 MST - Track Q v123 Correction
 - Under the full commuting-square definition, no PM context is commuting-square with E for non-tracial φ. "At most two" holds only for the commuting condition. See the dated Correction in 2026-12-08_1715_trackQ_v123_RESULT.md.
+
+
+### 2026-12-08 19:14 MST - Track Q v124: tracial φ as a Genesis-state symmetry
+- With an ω_0-preserving step, φ = ω_0|_R; it exists for faithful ω_0 iff ω_0 is a product across the cut. Tracial φ ⇔ ω_0 = ω_N ⊗ τ_R (invariance under the unitaries of the pruned factor), which is SUPPLIED. Refined candidate smallest postulate. Local.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
