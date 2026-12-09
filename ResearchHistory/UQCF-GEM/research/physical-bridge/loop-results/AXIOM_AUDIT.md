@@ -307,3 +307,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 10:40 MST - Track B v85: expander first gain is the scan-order measure
 - gpt 7559172286: 192/576 = 1/2 × 2/3 follows from sibling and palette order alone, so the correct first gain is a scan-priority event (forbidden import), not an inherited launch. The fill-then-loss phase order is a global schedule in the v16.53 wrapper, not shown in P1. Gap OPEN. See 2026-12-09_1040_trackB_v85_RESULT.md.
+
+
+### 2026-12-09 12:49 MST - Track B v86: gain regress and erasure at the convergence
+- gpt 7562464891: a loss opens only its own undo (proved by hand), so launch regresses to a first gain not issued by P1. After the arms reach the same table, table-driven inherited dynamics have the same future law, and P1's ordered record holds no gains, so the arriving bit is a SUPPLIED event-bound input. Gap OPEN. See 2026-12-09_1249_trackB_v86_RESULT.md.

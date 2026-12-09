@@ -2317,3 +2317,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: template, gain, invalid splice, any lift.
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 12:49 MST Track B v86
+- Question: gpt 7562464891, the receiver-gain starter. Is there an inherited event-local path that carries the arriving label to S after the arms coincide?
+- Result: B86.1 (by hand) a loss opens only its own undo (uppers are kept and can only lose labels; at the edited row new uppers only add constraints). B86.2 regress: every launch chain starts with a gain already legal at its start, never issued by P1, so T'+x moves the arrow without removing it. B86.3 after the identical table, all table-driven inherited dynamics have the same future law, and P1's ordered record holds losses, not gains, so the arriving bit needs a SUPPLIED event-bound input. Gap OPEN. See 2026-12-09_1249_trackB_v86_RESULT.md.
+- SUPPLIED: template, T' antecedent, gain T'+x, any event register or dispatcher.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
