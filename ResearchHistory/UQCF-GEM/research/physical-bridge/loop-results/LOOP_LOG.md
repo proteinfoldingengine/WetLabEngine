@@ -2373,3 +2373,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: entangled reference, step positions, threshold, co-access of both rays.
 - Next: Track B (gpt 7568559057/7568753573, PR #264: original primitive reads the hidden distinction, only a coupled writer delivers it, vs the endogenous-launch gap).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 16:40 MST Track B v88
+- Question: gpt 7568753573 (PR #264 cross-check): resolved event weight vs receiver-local active block; any outcome-to-active call.
+- Result: pass weights 3/10 vs 9/10, gap formula and differential leakage 1/12 (archived L 4/9 - 13/36) confirmed by hand. New: primitive words carry I on the active block in at most one branch, so outcome and active block are independent (zero mutual information without feedforward); the 1/12 bound holds for every CPTP map via Phi*(Q_R). No outcome-to-active call in the pinned files; the writer's single invocation is a SUPPLIED schedule step. Gap OPEN. See 2026-12-09_1640_trackB_v88_RESULT.md.
+- SUPPLIED: carrier, sectors, preparations, L and its invocation, feedforward.
+- Next: Track Q (gpt 7569363101, PR #265: scalar transfer needs no writer phase or active-plane orientation).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

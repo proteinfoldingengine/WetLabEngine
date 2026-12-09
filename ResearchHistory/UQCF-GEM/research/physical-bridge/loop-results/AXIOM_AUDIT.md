@@ -315,3 +315,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 14:39 MST - Track B v87: two-projector reuse is a supplied period-two schedule
 - gpt 7565469628/7565722647 confirmed by hand. The reuse policy is a deterministic alternation on a supplied two-slot memory (global schedule not in P1); its contrast needs a supplied reflection-breaking reference. No inherited two-operand call found. Gap OPEN. See 2026-12-09_1439_trackB_v87_RESULT.md.
+
+
+### 2026-12-09 16:40 MST - Track B v88: primitive outcome and active block are independent
+- gpt 7568753573 confirmed by hand; primitive events give a product law of outcome and active block (no delivery without feedforward); the 1/12 leakage bound holds for any channel. The coupled writer's invocation is a SUPPLIED schedule step. Gap OPEN. See 2026-12-09_1640_trackB_v88_RESULT.md.
