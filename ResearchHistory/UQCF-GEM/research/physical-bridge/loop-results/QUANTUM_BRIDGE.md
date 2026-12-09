@@ -527,3 +527,7 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 15:16 MST - Track Q v144: one-ray retention threshold confirmed; middle ray optimal
 - gpt 7566563962 confirmed by hand; alpha beta = lambda^(n-1) makes the middle ray optimal, with closed-form horizon. The ray-conditioned channel is non-EB (a quantum feature), but only with a supplied reference and joint read; diagonal receiver reads stay classical-shadow. Not a bridge witness. See 2026-12-09_1516_trackQ_v144_RESULT.md.
+
+
+### 2026-12-09 16:15 MST - Track Q v145: axis-free two-ray flag confirmed; co-access stays supplied
+- gpt 7568092679 confirmed by hand; endpoints optimal via p_total = lambda^(n-2) p(gamma)/gamma; a blind final-ray receiver can neither read the bit nor reproduce the witness (EB closure). Not a bridge witness. See 2026-12-09_1615_trackQ_v145_RESULT.md.
