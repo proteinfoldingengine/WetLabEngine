@@ -1,0 +1,114 @@
+PRIMARY RUN BEFORE REVIEW FIX (exit 0)
+{
+  "native_bridge": "NOT_DERIVED",
+  "numpy_version": "2.3.5",
+  "parent_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "preregistration_commit": "3bdb298852406ec680eb0ad461823bf46d3ec2f7",
+  "random_domain": {
+    "count": 128,
+    "maxima": {
+      "fixed_probe_gap": 7.965317183511986e-16,
+      "full_state_gap": 2.062220843938535e-15,
+      "isometry_error": 5.550414576613106e-15,
+      "reference_formula_error": 1.728996578404158e-15,
+      "right_unitary_error": 9.903322596152046e-15
+    },
+    "seed": 20261209
+  },
+  "scientific_breakthrough": false,
+  "sharp_fixture": {
+    "active_product_error": 1.6984154592619538e-16,
+    "alternate_product_error": 3.787898901196402e-16,
+    "changed_pure_input_gap": 0.7471316933291825,
+    "changed_supplied_target_gap": 0.7695497320663927,
+    "changed_unoriented_writer_gap": 0.2927813878422825,
+    "common_fixed_probe_gap": 7.401486830834378e-17,
+    "full_formula_error": 2.0182521726432015e-16,
+    "full_handoff_gap": 5.701727585675814e-16,
+    "input_effect_gap_squared": 0.11413929652923377,
+    "operator_gap_squared": 0.24318658280922453,
+    "qutrit_retained_output_gap": 2.9569785165804047e-16,
+    "record_weight": 0.4027777777777777,
+    "restricted_active_gap": 3.0467987022359185e-16,
+    "restricted_weight_gap": 4.996003610813204e-16,
+    "retained_T_gap": 9.338421059357628e-16,
+    "reversed_holonomy_error": 1.8700651738615863e-15,
+    "sector_commutator_norm_squared": 0.1894290123456789,
+    "substituted_contraction_T_gap": 0.12411196906099557,
+    "successor_weight": 0.5972222222222221
+  },
+  "source_mutation_control": "REJECTED by blob mismatch",
+  "status": "PASS",
+  "weak_fixture": {
+    "common_next_probe_density_gap": 0.0,
+    "cumulative_density": 1.688750000000001,
+    "density_gap": 1.3322676295501878e-15,
+    "diagnostic_contraction_T_gap": 6.030054506389723e-16,
+    "diagnostic_full_handoff_gap": 3.558509432943248e-16,
+    "diagnostic_scaling": "Both length-three Kraus amplitudes divided by (sqrt(2))^3; not a new event law.",
+    "expected_density": 1.68875,
+    "invariant_overlap_gap": 0.14211695040710615,
+    "last_ray_overlap_1": 0.8892178633111276,
+    "last_ray_overlap_2": 0.7471009129040215,
+    "retained_state_gap": 1.5796464744355657e-16
+  }
+}
+
+REVIEW FIX: source mutation now invokes the same rejecting verifier; disabled Python assertions are rejected; Python version recorded.
+
+FINAL PRIMARY RUN (exit 0)
+{
+  "native_bridge": "NOT_DERIVED",
+  "numpy_version": "2.3.5",
+  "parent_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "preregistration_commit": "3bdb298852406ec680eb0ad461823bf46d3ec2f7",
+  "python_version": "3.12.16",
+  "random_domain": {
+    "count": 128,
+    "maxima": {
+      "fixed_probe_gap": 7.965317183511986e-16,
+      "full_state_gap": 2.062220843938535e-15,
+      "isometry_error": 5.550414576613106e-15,
+      "reference_formula_error": 1.728996578404158e-15,
+      "right_unitary_error": 9.903322596152046e-15
+    },
+    "seed": 20261209
+  },
+  "scientific_breakthrough": false,
+  "sharp_fixture": {
+    "active_product_error": 1.6984154592619538e-16,
+    "alternate_product_error": 3.787898901196402e-16,
+    "changed_pure_input_gap": 0.7471316933291825,
+    "changed_supplied_target_gap": 0.7695497320663927,
+    "changed_unoriented_writer_gap": 0.2927813878422825,
+    "common_fixed_probe_gap": 7.401486830834378e-17,
+    "full_formula_error": 2.0182521726432015e-16,
+    "full_handoff_gap": 5.701727585675814e-16,
+    "input_effect_gap_squared": 0.11413929652923377,
+    "operator_gap_squared": 0.24318658280922453,
+    "qutrit_retained_output_gap": 2.9569785165804047e-16,
+    "record_weight": 0.4027777777777777,
+    "restricted_active_gap": 3.0467987022359185e-16,
+    "restricted_weight_gap": 4.996003610813204e-16,
+    "retained_T_gap": 9.338421059357628e-16,
+    "reversed_holonomy_error": 1.8700651738615863e-15,
+    "sector_commutator_norm_squared": 0.1894290123456789,
+    "substituted_contraction_T_gap": 0.12411196906099557,
+    "successor_weight": 0.5972222222222221
+  },
+  "source_mutation_control": "REJECTED by blob mismatch",
+  "status": "PASS",
+  "weak_fixture": {
+    "common_next_probe_density_gap": 0.0,
+    "cumulative_density": 1.688750000000001,
+    "density_gap": 1.3322676295501878e-15,
+    "diagnostic_contraction_T_gap": 6.030054506389723e-16,
+    "diagnostic_full_handoff_gap": 3.558509432943248e-16,
+    "diagnostic_scaling": "Both length-three Kraus amplitudes divided by (sqrt(2))^3; not a new event law.",
+    "expected_density": 1.68875,
+    "invariant_overlap_gap": 0.14211695040710615,
+    "last_ray_overlap_1": 0.8892178633111276,
+    "last_ray_overlap_2": 0.7471009129040215,
+    "retained_state_gap": 1.5796464744355657e-16
+  }
+}
