@@ -1,0 +1,93 @@
+Primary source-import replay
+Contract commit: c8a243f87d70207d93a7201d0cb32a2e5bdcb32e
+Scientific source: 33710b92f7d89e6bdc73c31d49f0fe50c6010c38
+Command: python record_consumption_sufficiency/replay.py --source-dir inherited --output record_consumption_sufficiency/results.json
+Exit code: 0
+
+{
+  "bounded_pairs": {
+    "count": 96,
+    "max_covariance_error": 5.273559366969494e-16,
+    "max_effect_error": 1.8041124150158794e-16,
+    "max_erased_output_gap": 0.0,
+    "nonzero_scalar_responses_at_1e_10": 96,
+    "seed": 20261209
+  },
+  "contract_commit": "c8a243f87d70207d93a7201d0cb32a2e5bdcb32e",
+  "native_bridge": "NOT_DERIVED",
+  "numpy_version": "2.3.5",
+  "primary": {
+    "current_gap": {
+      "record_mass_gap": 0.0,
+      "successor_frobenius_gap": 2.7755575615628914e-17
+    },
+    "current_restriction": {
+      "record_mass": 0.8333333333333334,
+      "successor_diagonal": [
+        0.10000000000000002,
+        0.0666666666666667
+      ]
+    },
+    "dephased_next_gap": {
+      "record_mass_gap": 0.050000000000000155,
+      "successor_frobenius_gap": 0.2872281323269015
+    },
+    "dephased_record_masses": [
+      0.5833333333333334,
+      0.5333333333333332
+    ],
+    "dephased_successor_difference": [
+      [
+        0.1764150943396227,
+        0.007547169811320753
+      ],
+      [
+        0.007547169811320767,
+        -0.22641509433962265
+      ]
+    ],
+    "effect_outside_current_algebra_norm": 0.9273368879235333,
+    "effect_prediction_error": 2.498001805406602e-16,
+    "effect_prediction_gap": 0.06812328582673424,
+    "erased_input_gap": 2.7755575615628914e-17,
+    "erased_next_state_gap": 5.238750013840908e-17,
+    "fixed_order_convention_error": 5.991605307709952e-16,
+    "identity_writer_gap": {
+      "record_mass_gap": 0.0,
+      "successor_frobenius_gap": 2.7755575615628914e-17
+    },
+    "next_gap": {
+      "record_mass_gap": 0.06812328582673399,
+      "successor_frobenius_gap": 0.10725649668788566
+    },
+    "next_record_masses": [
+      0.8738845000379953,
+      0.8057612142112613
+    ],
+    "same_readout_for_both": true,
+    "same_writer_for_both": true,
+    "unitarity_error": 2.4169661501770345e-16,
+    "wrong_order_operator_gap": 2.8284271247461907
+  },
+  "python_version": "3.12.16",
+  "scientific_breakthrough": false,
+  "scope": "Conditional consumption using one supplied fixed writer on the retained full carrier; no native invocation or destination derivation.",
+  "source_identities": {
+    "defect_handoff.py": {
+      "bytes": 8244,
+      "git_blob": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+      "sha256": "146578f7c8e536ba0d634ea1914c82f4c40c6ac2aa0196a73cfcf42ad91a93c6"
+    },
+    "event_commutant_handoff.py": {
+      "bytes": 12461,
+      "git_blob": "69d7dda4c9807cb82458e47257eb152f951479e3",
+      "sha256": "6fa1c7832c4ef88286bf3b9c4d0529beac5a426099dc2ebf622d62d2814a7f62"
+    }
+  },
+  "source_mutation_control": "REJECTED through same verifier",
+  "source_parent": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "status": "PASS"
+}
+
+The full 96-case output is in results.json; the command prints a compact summary when --output is specified. No scientific assertion failed. Published source modules retain the verified Git blob identities.
+

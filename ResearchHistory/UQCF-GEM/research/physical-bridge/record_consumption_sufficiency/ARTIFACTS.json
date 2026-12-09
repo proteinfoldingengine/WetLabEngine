@@ -1,0 +1,101 @@
+{
+  "contract_commit": "c8a243f87d70207d93a7201d0cb32a2e5bdcb32e",
+  "date": "2026-12-09",
+  "files": [
+    {
+      "bytes": 4834,
+      "git_blob": "be65199a612d52440a2f68f7d6c7edd5778f50ed",
+      "path": "CONTRACT.md",
+      "sha256": "ff3b0ed13aa721fdda6ae76f08f4da3482f9a6c9457964ad4015111c7c0d3a58"
+    },
+    {
+      "bytes": 13698,
+      "git_blob": "e2a4df8f0816891e79d8de2711d6ba18fb71180f",
+      "path": "PRINCIPLE.md",
+      "sha256": "7cf24232814deff89121aa2a921e6003cac7f30dc024efdb6a609aa11bdbb943"
+    },
+    {
+      "bytes": 2606,
+      "git_blob": "63713d2bbb0e88b5b9387bde11dfe1c3630e8bd4",
+      "path": "README.md",
+      "sha256": "5b55ec9481cbc1ee851b850d7f02d2e4f62849d80476e60a434d81a39eb03c73"
+    },
+    {
+      "bytes": 1877,
+      "git_blob": "6973e70594ff37aaff55dedc3b795f3516f5c402",
+      "path": "RELATED_WORK.md",
+      "sha256": "bc4d5a619c6ee5fd65b49bb943af41dd74c5566e2fed3ff79f8a0225656bd6d5"
+    },
+    {
+      "bytes": 15307,
+      "git_blob": "b5e3383e606a84380b51c12f2857a044c2f569cf",
+      "path": "RESULT.md",
+      "sha256": "8b82fadc242a14019a2180f2516ccfdacfe4bdf7ef4e29af3315382d4366bf33"
+    },
+    {
+      "bytes": 12533,
+      "git_blob": "ab111548de25e4649ce165c994287e9af97879e2",
+      "path": "REVIEW.md",
+      "sha256": "ed07c10c5e009a6dee4fa2cf4f40f2a9a286f06f50faab39c23b5801a4829da4"
+    },
+    {
+      "bytes": 3004,
+      "git_blob": "21919175dcaaac826926e0e65f753c65cde0efb2",
+      "path": "exact_execution.log",
+      "sha256": "e42c087462dde25832419d0d95d9d2def23c1aad32bc13b38a274f18337b5f74"
+    },
+    {
+      "bytes": 2100,
+      "git_blob": "21f4305d6012a3c7dae27780cd1992c579cf5b6e",
+      "path": "exact_results.json",
+      "sha256": "7f34dd8d8048e93bcc0658c1a84f5b6b77cac27b378add1ed18b14640b7e81ed"
+    },
+    {
+      "bytes": 3223,
+      "git_blob": "9bf123c1edc8fa7287b4409c29c92414b44e56f8",
+      "path": "execution.log",
+      "sha256": "3897962a3d01d11e18d6f3ae8c47def0e5d15e9132e995813c68af1127d6990c"
+    },
+    {
+      "bytes": 9049,
+      "git_blob": "7e9339212d2aec0263a331f7c7ed526366eddf26",
+      "path": "replay.py",
+      "sha256": "93b4498e78f844d96778d196594aa29a83fac6f2a7ee5f8034dcc4aae57a4689"
+    },
+    {
+      "bytes": 27,
+      "git_blob": "5bcff843735513f6e3030f32aaa1ac15822707af",
+      "path": "requirements.txt",
+      "sha256": "11c495c6fd22a834f03652c1be83034c9a747b39e16b60ffae0249f92e6e4a09"
+    },
+    {
+      "bytes": 41362,
+      "git_blob": "3e0f98d799d51d7b6e71548ded00ba8f44c444ee",
+      "path": "results.json",
+      "sha256": "35c134cb9e53a03c2d23c5846e5eaa6172325a3b7b1ab7dc2c6e141dc84d891a"
+    },
+    {
+      "bytes": 7595,
+      "git_blob": "2427939c0cac9e1bcdd62c1afefb52b0e18aa463",
+      "path": "verify_exact.py",
+      "sha256": "b4f99a140339544a12954115375af30fab0b156335186180ac5ff4da9bdc49db"
+    }
+  ],
+  "manifest_scope": "All final audit files except this manifest itself. Source modules remain unchanged in the sibling source directory.",
+  "publication_parent": "92d5b2694a7184988e4c1a9702428876443b19bd",
+  "schema_version": 1,
+  "scientific_source_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "source_identities": {
+    "defect_handoff.py": {
+      "bytes": 8244,
+      "git_blob": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+      "sha256": "146578f7c8e536ba0d634ea1914c82f4c40c6ac2aa0196a73cfcf42ad91a93c6"
+    },
+    "event_commutant_handoff.py": {
+      "bytes": 12461,
+      "git_blob": "69d7dda4c9807cb82458e47257eb152f951479e3",
+      "sha256": "6fa1c7832c4ef88286bf3b9c4d0529beac5a426099dc2ebf622d62d2814a7f62"
+    }
+  },
+  "timezone": "America/Phoenix"
+}

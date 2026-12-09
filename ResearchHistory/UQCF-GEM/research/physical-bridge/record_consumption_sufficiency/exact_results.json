@@ -1,0 +1,54 @@
+{
+  "complete_restriction_erasure_output_equal": true,
+  "contract_commit": "c8a243f87d70207d93a7201d0cb32a2e5bdcb32e",
+  "current_restriction_equal": true,
+  "dephased_record_weight_gap": "1/20",
+  "dephased_record_weights": [
+    "7/12",
+    "8/15"
+  ],
+  "dephased_successor_contrast": [
+    [
+      "187/1060",
+      "2/265"
+    ],
+    [
+      "2/265",
+      "-12/53"
+    ]
+  ],
+  "effect_formula_exact": true,
+  "full_record_weight_gap_decimal": "0.068123285826734119391",
+  "full_record_weight_gap_exact": "(32 + 12*sqrt(11))*(-sqrt(11) + sqrt(2))/(135*sqrt(12*sqrt(11) + 43)) + 1/20 + (-1 + sqrt(7))*(6*sqrt(11) + 23)/(60*sqrt(12*sqrt(11) + 43))",
+  "full_record_weights": [
+    "sqrt(2)*(32 + 12*sqrt(11))/(135*sqrt(12*sqrt(11) + 43)) + sqrt(7)*(6*sqrt(11) + 23)/(60*sqrt(12*sqrt(11) + 43)) + 7/12",
+    "(6*sqrt(11) + 23)/(60*sqrt(12*sqrt(11) + 43)) + sqrt(11)*(32 + 12*sqrt(11))/(135*sqrt(12*sqrt(11) + 43)) + 8/15"
+  ],
+  "full_successor_trace_contrast_exact": "-(-1 + sqrt(7))*(6*sqrt(11) + 23)/(60*sqrt(12*sqrt(11) + 43)) - 1/20 - (32 + 12*sqrt(11))*(-sqrt(11) + sqrt(2))/(135*sqrt(12*sqrt(11) + 43))",
+  "full_successor_unequal_certified_by_nonzero_trace": true,
+  "heisenberg_effect_outside_current_algebra": true,
+  "identity_writer_scalar_gap": "0",
+  "method": "independent exact SymPy reconstruction; no production imports",
+  "record_mass": "5/6",
+  "rigorous_gap_interval": {
+    "lower": "152295493502623899334016587361606054472041965519/2235586432075149454839995534864721000000000000000",
+    "lower_decimal": "0.068123285826734017118",
+    "positive": true,
+    "upper": "5288037968841129739217720011410674968552405223/77624528891498244959722067182802812500000000000",
+    "upper_decimal": "0.068123285826734302124"
+  },
+  "same_fixed_writer_unitary": true,
+  "scope": "One common supplied inherited cross-sector writer and current restricted reader; no autonomous invocation, native destination, or new event law claimed.",
+  "status": "PASS",
+  "successor_block": [
+    [
+      "1/10",
+      "0"
+    ],
+    [
+      "0",
+      "1/15"
+    ]
+  ],
+  "sympy_version": "1.14.0"
+}

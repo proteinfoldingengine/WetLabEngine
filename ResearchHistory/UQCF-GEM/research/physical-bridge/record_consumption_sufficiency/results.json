@@ -1,0 +1,1142 @@
+{
+  "bounded_pairs": {
+    "cases": [
+      {
+        "case": 0,
+        "covariance_error": 1.249000902703301e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 7.632783294297951e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999997,
+        "next_scalar_gap": -0.047990346653440596,
+        "next_successor_gap": 0.17583686319770123
+      },
+      {
+        "case": 1,
+        "covariance_error": 4.163336342344337e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": 0.12378514969378229,
+        "next_successor_gap": 0.13497133838154984
+      },
+      {
+        "case": 2,
+        "covariance_error": 2.914335439641036e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": -0.11676186481940753,
+        "next_successor_gap": 0.13322935499581917
+      },
+      {
+        "case": 3,
+        "covariance_error": 1.5265566588595902e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 4.163336342344337e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": -0.08347927588313553,
+        "next_successor_gap": 0.2035004375108143
+      },
+      {
+        "case": 4,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": -0.11771395061087964,
+        "next_successor_gap": 0.15122027927225826
+      },
+      {
+        "case": 5,
+        "covariance_error": 4.440892098500626e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.6653345369377348e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": 0.1314529054523127,
+        "next_successor_gap": 0.16489017489588645
+      },
+      {
+        "case": 6,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": -0.07778995635026398,
+        "next_successor_gap": 0.2523651765049598
+      },
+      {
+        "case": 7,
+        "covariance_error": 1.3877787807814457e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999993,
+        "next_scalar_gap": -0.07601708388835926,
+        "next_successor_gap": 0.07161632234425748
+      },
+      {
+        "case": 8,
+        "covariance_error": 1.5265566588595902e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 8.326672684688674e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999982,
+        "next_scalar_gap": -0.11251983765526619,
+        "next_successor_gap": 0.24816116715382777
+      },
+      {
+        "case": 9,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 0.0,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": 0.1281410387015539,
+        "next_successor_gap": 0.20772380581160133
+      },
+      {
+        "case": 10,
+        "covariance_error": 2.7755575615628914e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999994,
+        "next_scalar_gap": -0.20005490308601015,
+        "next_successor_gap": 0.19140205654108838
+      },
+      {
+        "case": 11,
+        "covariance_error": 2.498001805406602e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.0816681711721685e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.1249999999999999,
+        "next_scalar_gap": 0.05509563846710319,
+        "next_successor_gap": 0.06818052576780241
+      },
+      {
+        "case": 12,
+        "covariance_error": 1.214306433183765e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.0408340855860843e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": 0.014610234483573126,
+        "next_successor_gap": 0.15706508413150036
+      },
+      {
+        "case": 13,
+        "covariance_error": 1.249000902703301e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.0408340855860843e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": -0.044573344658561,
+        "next_successor_gap": 0.04707780058909943
+      },
+      {
+        "case": 14,
+        "covariance_error": 2.7755575615628914e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.1249999999999999,
+        "next_scalar_gap": -0.12673987026587868,
+        "next_successor_gap": 0.13923185467516758
+      },
+      {
+        "case": 15,
+        "covariance_error": 1.5959455978986625e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 4.163336342344337e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": 0.03695290925700473,
+        "next_successor_gap": 0.12490298144286868
+      },
+      {
+        "case": 16,
+        "covariance_error": 4.163336342344337e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 4.163336342344337e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999999,
+        "next_scalar_gap": 0.06951866955911246,
+        "next_successor_gap": 0.12130195454147794
+      },
+      {
+        "case": 17,
+        "covariance_error": 2.7755575615628914e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.6653345369377348e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": -0.18081567124427433,
+        "next_successor_gap": 0.22149578712965387
+      },
+      {
+        "case": 18,
+        "covariance_error": 6.938893903907228e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 4.5102810375396984e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": 0.022344994878405522,
+        "next_successor_gap": 0.08415086775485564
+      },
+      {
+        "case": 19,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999997,
+        "next_scalar_gap": 0.186068269411154,
+        "next_successor_gap": 0.14991869344613504
+      },
+      {
+        "case": 20,
+        "covariance_error": 1.3877787807814457e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 8.326672684688674e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000014,
+        "next_scalar_gap": -0.15959527701884024,
+        "next_successor_gap": 0.19494503197736054
+      },
+      {
+        "case": 21,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 8.326672684688674e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": 0.11306239985152255,
+        "next_successor_gap": 0.13266908723465
+      },
+      {
+        "case": 22,
+        "covariance_error": 6.938893903907228e-18,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.8041124150158794e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": -0.03296342350029979,
+        "next_successor_gap": 0.16082651281649382
+      },
+      {
+        "case": 23,
+        "covariance_error": 4.163336342344337e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 6.245004513516506e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": -0.022561643789141994,
+        "next_successor_gap": 0.06966670993076943
+      },
+      {
+        "case": 24,
+        "covariance_error": 2.3592239273284576e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000008,
+        "next_scalar_gap": 0.0903972325374558,
+        "next_successor_gap": 0.0769777628243334
+      },
+      {
+        "case": 25,
+        "covariance_error": 4.163336342344337e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.1250000000000001,
+        "next_scalar_gap": 0.09903526420222397,
+        "next_successor_gap": 0.13396629561503282
+      },
+      {
+        "case": 26,
+        "covariance_error": 8.326672684688674e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 0.0,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999994,
+        "next_scalar_gap": 0.15338279838240693,
+        "next_successor_gap": 0.25835508034132276
+      },
+      {
+        "case": 27,
+        "covariance_error": 0.0,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.249000902703301e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": -0.12004885036117768,
+        "next_successor_gap": 0.20964909320443198
+      },
+      {
+        "case": 28,
+        "covariance_error": 2.498001805406602e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.0408340855860843e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.1249999999999999,
+        "next_scalar_gap": 0.04029868018667815,
+        "next_successor_gap": 0.1389591657285055
+      },
+      {
+        "case": 29,
+        "covariance_error": 2.7755575615628914e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999993,
+        "next_scalar_gap": 0.12936873487471273,
+        "next_successor_gap": 0.10644839129437539
+      },
+      {
+        "case": 30,
+        "covariance_error": 1.7694179454963432e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.3877787807814457e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999999,
+        "next_scalar_gap": -0.022193302491857025,
+        "next_successor_gap": 0.10893031947992046
+      },
+      {
+        "case": 31,
+        "covariance_error": 1.942890293094024e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000008,
+        "next_scalar_gap": 0.10407017651329087,
+        "next_successor_gap": 0.2162707613948785
+      },
+      {
+        "case": 32,
+        "covariance_error": 8.326672684688674e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000008,
+        "next_scalar_gap": 0.23199375589383742,
+        "next_successor_gap": 0.17825519043758764
+      },
+      {
+        "case": 33,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 3.469446951953614e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000014,
+        "next_scalar_gap": 0.03266466898076198,
+        "next_successor_gap": 0.20476266587051156
+      },
+      {
+        "case": 34,
+        "covariance_error": 2.220446049250313e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": -0.09935502556415754,
+        "next_successor_gap": 0.1621474840280377
+      },
+      {
+        "case": 35,
+        "covariance_error": 2.498001805406602e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 6.938893903907228e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": 0.07892434140879223,
+        "next_successor_gap": 0.20930493520102317
+      },
+      {
+        "case": 36,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 6.938893903907228e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000008,
+        "next_scalar_gap": 0.08803086972889518,
+        "next_successor_gap": 0.2087737305109556
+      },
+      {
+        "case": 37,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": -0.15939758804263066,
+        "next_successor_gap": 0.21545313416269019
+      },
+      {
+        "case": 38,
+        "covariance_error": 5.273559366969494e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999983,
+        "next_scalar_gap": -0.23282517112955026,
+        "next_successor_gap": 0.22511091169184688
+      },
+      {
+        "case": 39,
+        "covariance_error": 8.326672684688674e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": 0.16837903370528123,
+        "next_successor_gap": 0.16294741477898161
+      },
+      {
+        "case": 40,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": 0.18556413803372396,
+        "next_successor_gap": 0.14748333987616077
+      },
+      {
+        "case": 41,
+        "covariance_error": 1.5265566588595902e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000014,
+        "next_scalar_gap": 0.08393553033679557,
+        "next_successor_gap": 0.21399760927722328
+      },
+      {
+        "case": 42,
+        "covariance_error": 0.0,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 4.163336342344337e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999992,
+        "next_scalar_gap": 0.05058126038410382,
+        "next_successor_gap": 0.23203524202121792
+      },
+      {
+        "case": 43,
+        "covariance_error": 7.632783294297951e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 3.469446951953614e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000008,
+        "next_scalar_gap": -0.020268966079028117,
+        "next_successor_gap": 0.08456789566035221
+      },
+      {
+        "case": 44,
+        "covariance_error": 2.688821387764051e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1275702593849246e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": -0.010857268508348394,
+        "next_successor_gap": 0.10766489332258057
+      },
+      {
+        "case": 45,
+        "covariance_error": 1.942890293094024e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.6653345369377348e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": -0.10889338810499771,
+        "next_successor_gap": 0.1380125446837487
+      },
+      {
+        "case": 46,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999986,
+        "next_scalar_gap": 0.13480850444574477,
+        "next_successor_gap": 0.1457135504536524
+      },
+      {
+        "case": 47,
+        "covariance_error": 8.326672684688674e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999997,
+        "next_scalar_gap": 0.14013861316566245,
+        "next_successor_gap": 0.15722234325953796
+      },
+      {
+        "case": 48,
+        "covariance_error": 9.71445146547012e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.0816681711721685e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999992,
+        "next_scalar_gap": -0.05384862953881342,
+        "next_successor_gap": 0.053075084681740964
+      },
+      {
+        "case": 49,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 8.326672684688674e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999989,
+        "next_scalar_gap": 0.08022451865866032,
+        "next_successor_gap": 0.14419569227271356
+      },
+      {
+        "case": 50,
+        "covariance_error": 1.5612511283791264e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.42861286636753e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.1250000000000001,
+        "next_scalar_gap": 0.014869640996543754,
+        "next_successor_gap": 0.07753174393506959
+      },
+      {
+        "case": 51,
+        "covariance_error": 2.185751579730777e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 3.469446951953614e-18,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999989,
+        "next_scalar_gap": -0.02903488911729024,
+        "next_successor_gap": 0.1337805515020597
+      },
+      {
+        "case": 52,
+        "covariance_error": 1.6653345369377348e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.0816681711721685e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": 0.04133175007211953,
+        "next_successor_gap": 0.12408820286230433
+      },
+      {
+        "case": 53,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 6.938893903907228e-18,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": -0.0028422429453517917,
+        "next_successor_gap": 0.050110787086740806
+      },
+      {
+        "case": 54,
+        "covariance_error": 9.71445146547012e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 0.0,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": 0.11896567391300839,
+        "next_successor_gap": 0.2298279122464519
+      },
+      {
+        "case": 55,
+        "covariance_error": 6.938893903907228e-18,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 6.938893903907228e-18,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999993,
+        "next_scalar_gap": 0.013268665161485838,
+        "next_successor_gap": 0.14451265538119465
+      },
+      {
+        "case": 56,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999992,
+        "next_scalar_gap": 0.13918578813411897,
+        "next_successor_gap": 0.1180311144184709
+      },
+      {
+        "case": 57,
+        "covariance_error": 4.163336342344337e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.3877787807814457e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": -0.08236447465392499,
+        "next_successor_gap": 0.16154534990631142
+      },
+      {
+        "case": 58,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": 0.12491323033943769,
+        "next_successor_gap": 0.21971415121430332
+      },
+      {
+        "case": 59,
+        "covariance_error": 2.0816681711721685e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999982,
+        "next_scalar_gap": 0.07098957963522767,
+        "next_successor_gap": 0.17031468480574372
+      },
+      {
+        "case": 60,
+        "covariance_error": 4.163336342344337e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.3877787807814457e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999993,
+        "next_scalar_gap": 0.11506146067361617,
+        "next_successor_gap": 0.19895989101569456
+      },
+      {
+        "case": 61,
+        "covariance_error": 1.6653345369377348e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 9.71445146547012e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999989,
+        "next_scalar_gap": 0.03689006834520131,
+        "next_successor_gap": 0.14535571526190402
+      },
+      {
+        "case": 62,
+        "covariance_error": 6.938893903907228e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999988,
+        "next_scalar_gap": 0.06908482654392667,
+        "next_successor_gap": 0.139421511848057
+      },
+      {
+        "case": 63,
+        "covariance_error": 3.608224830031759e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 8.326672684688674e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": -0.031895611456877804,
+        "next_successor_gap": 0.14980187748706808
+      },
+      {
+        "case": 64,
+        "covariance_error": 2.220446049250313e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": 0.13125592301498556,
+        "next_successor_gap": 0.12963553766064423
+      },
+      {
+        "case": 65,
+        "covariance_error": 6.938893903907228e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.3877787807814457e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": 0.08736757036908932,
+        "next_successor_gap": 0.15172025334943193
+      },
+      {
+        "case": 66,
+        "covariance_error": 0.0,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": 0.13729205424250157,
+        "next_successor_gap": 0.17427330062575122
+      },
+      {
+        "case": 67,
+        "covariance_error": 2.2898349882893854e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 3.469446951953614e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": 0.01771571261200694,
+        "next_successor_gap": 0.15122963505728504
+      },
+      {
+        "case": 68,
+        "covariance_error": 2.7755575615628914e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 0.0,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999993,
+        "next_scalar_gap": -0.13361778611818287,
+        "next_successor_gap": 0.14570096190814846
+      },
+      {
+        "case": 69,
+        "covariance_error": 2.7755575615628914e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.734723475976807e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000008,
+        "next_scalar_gap": 0.00882189514774634,
+        "next_successor_gap": 0.1104468281413599
+      },
+      {
+        "case": 70,
+        "covariance_error": 2.914335439641036e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.5265566588595902e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999999,
+        "next_scalar_gap": -0.11054934612874867,
+        "next_successor_gap": 0.13657506637211578
+      },
+      {
+        "case": 71,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 4.163336342344337e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999988,
+        "next_scalar_gap": -0.0014268593669223284,
+        "next_successor_gap": 0.11521252469902993
+      },
+      {
+        "case": 72,
+        "covariance_error": 4.163336342344337e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 6.938893903907228e-18,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999996,
+        "next_scalar_gap": 0.04963566833021982,
+        "next_successor_gap": 0.2065845499016041
+      },
+      {
+        "case": 73,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.1249999999999999,
+        "next_scalar_gap": 0.18027706123004916,
+        "next_successor_gap": 0.13151337817435757
+      },
+      {
+        "case": 74,
+        "covariance_error": 4.163336342344337e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999996,
+        "next_scalar_gap": -0.11639620920566895,
+        "next_successor_gap": 0.16883111870282252
+      },
+      {
+        "case": 75,
+        "covariance_error": 1.3877787807814457e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 6.245004513516506e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999994,
+        "next_scalar_gap": -0.029930466031614644,
+        "next_successor_gap": 0.11742976957519967
+      },
+      {
+        "case": 76,
+        "covariance_error": 2.7755575615628914e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 6.938893903907228e-18,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": -0.05435215377970071,
+        "next_successor_gap": 0.09595522556181929
+      },
+      {
+        "case": 77,
+        "covariance_error": 2.0816681711721685e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": 0.05769825810571971,
+        "next_successor_gap": 0.09909115290675141
+      },
+      {
+        "case": 78,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999988,
+        "next_scalar_gap": -0.10821777892405515,
+        "next_successor_gap": 0.1852437909635696
+      },
+      {
+        "case": 79,
+        "covariance_error": 2.0816681711721685e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 4.5102810375396984e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999993,
+        "next_scalar_gap": 0.00983446411085348,
+        "next_successor_gap": 0.19243078330162605
+      },
+      {
+        "case": 80,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": 0.14068509832406406,
+        "next_successor_gap": 0.22579096298477624
+      },
+      {
+        "case": 81,
+        "covariance_error": 1.5959455978986625e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999999,
+        "next_scalar_gap": -0.05497483602399811,
+        "next_successor_gap": 0.2477659282761225
+      },
+      {
+        "case": 82,
+        "covariance_error": 1.249000902703301e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.0816681711721685e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999992,
+        "next_scalar_gap": -0.006800904815882136,
+        "next_successor_gap": 0.1147290549463726
+      },
+      {
+        "case": 83,
+        "covariance_error": 1.249000902703301e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 8.326672684688674e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": -0.03637893058774955,
+        "next_successor_gap": 0.18023519888055192
+      },
+      {
+        "case": 84,
+        "covariance_error": 3.469446951953614e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999999,
+        "next_scalar_gap": -0.033858348837789265,
+        "next_successor_gap": 0.2775307545413674
+      },
+      {
+        "case": 85,
+        "covariance_error": 1.942890293094024e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999997,
+        "next_scalar_gap": 0.1697922125677332,
+        "next_successor_gap": 0.20431744409645117
+      },
+      {
+        "case": 86,
+        "covariance_error": 0.0,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 6.245004513516506e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999993,
+        "next_scalar_gap": 0.0054153270837439815,
+        "next_successor_gap": 0.0669689461269103
+      },
+      {
+        "case": 87,
+        "covariance_error": 1.5265566588595902e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.9081958235744878e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.1250000000000001,
+        "next_scalar_gap": -0.0053250157219808525,
+        "next_successor_gap": 0.22692421239746882
+      },
+      {
+        "case": 88,
+        "covariance_error": 2.7755575615628914e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 0.0,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": -0.1241747183058437,
+        "next_successor_gap": 0.21239356148608013
+      },
+      {
+        "case": 89,
+        "covariance_error": 1.3877787807814457e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.3877787807814457e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000008,
+        "next_scalar_gap": 0.10210946810640664,
+        "next_successor_gap": 0.16341821860722333
+      },
+      {
+        "case": 90,
+        "covariance_error": 1.3877787807814457e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.8041124150158794e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000008,
+        "next_scalar_gap": -0.0018200896724219762,
+        "next_successor_gap": 0.06751896419453277
+      },
+      {
+        "case": 91,
+        "covariance_error": 9.71445146547012e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 5.551115123125783e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12499999999999997,
+        "next_scalar_gap": 0.06211795096407846,
+        "next_successor_gap": 0.15944203105670685
+      },
+      {
+        "case": 92,
+        "covariance_error": 2.498001805406602e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.1102230246251565e-16,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000003,
+        "next_scalar_gap": -0.10658676601611683,
+        "next_successor_gap": 0.18568421843647484
+      },
+      {
+        "case": 93,
+        "covariance_error": 5.551115123125783e-17,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 8.326672684688674e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": 0.16259642282257492,
+        "next_successor_gap": 0.15510818259599726
+      },
+      {
+        "case": 94,
+        "covariance_error": 1.1102230246251565e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 1.3877787807814457e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.125,
+        "next_scalar_gap": -0.058566503997905195,
+        "next_successor_gap": 0.173273518167089
+      },
+      {
+        "case": 95,
+        "covariance_error": 1.3877787807814457e-16,
+        "current_scalar_gap": 0.0,
+        "current_successor_gap": 0.0,
+        "effect_formula_error": 2.7755575615628914e-17,
+        "erased_output_gap": 0.0,
+        "minimum_input_eigenvalue": 0.12500000000000006,
+        "next_scalar_gap": -0.17147835227139818,
+        "next_successor_gap": 0.1908011265574716
+      }
+    ],
+    "count": 96,
+    "max_covariance_error": 5.273559366969494e-16,
+    "max_effect_error": 1.8041124150158794e-16,
+    "max_erased_output_gap": 0.0,
+    "nonzero_scalar_responses_at_1e_10": 96,
+    "seed": 20261209
+  },
+  "contract_commit": "c8a243f87d70207d93a7201d0cb32a2e5bdcb32e",
+  "native_bridge": "NOT_DERIVED",
+  "numpy_version": "2.3.5",
+  "primary": {
+    "current_gap": {
+      "record_mass_gap": 0.0,
+      "successor_frobenius_gap": 2.7755575615628914e-17
+    },
+    "current_restriction": {
+      "record_mass": 0.8333333333333334,
+      "successor_diagonal": [
+        0.10000000000000002,
+        0.0666666666666667
+      ]
+    },
+    "dephased_next_gap": {
+      "record_mass_gap": 0.050000000000000155,
+      "successor_frobenius_gap": 0.2872281323269015
+    },
+    "dephased_record_masses": [
+      0.5833333333333334,
+      0.5333333333333332
+    ],
+    "dephased_successor_difference": [
+      [
+        0.1764150943396227,
+        0.007547169811320753
+      ],
+      [
+        0.007547169811320767,
+        -0.22641509433962265
+      ]
+    ],
+    "effect_outside_current_algebra_norm": 0.9273368879235333,
+    "effect_prediction_error": 2.498001805406602e-16,
+    "effect_prediction_gap": 0.06812328582673424,
+    "erased_input_gap": 2.7755575615628914e-17,
+    "erased_next_state_gap": 5.238750013840908e-17,
+    "fixed_order_convention_error": 5.991605307709952e-16,
+    "identity_writer_gap": {
+      "record_mass_gap": 0.0,
+      "successor_frobenius_gap": 2.7755575615628914e-17
+    },
+    "next_gap": {
+      "record_mass_gap": 0.06812328582673399,
+      "successor_frobenius_gap": 0.10725649668788566
+    },
+    "next_record_masses": [
+      0.8738845000379953,
+      0.8057612142112613
+    ],
+    "same_readout_for_both": true,
+    "same_writer_for_both": true,
+    "unitarity_error": 2.4169661501770345e-16,
+    "wrong_order_operator_gap": 2.8284271247461907
+  },
+  "python_version": "3.12.16",
+  "scientific_breakthrough": false,
+  "scope": "Conditional consumption using one supplied fixed writer on the retained full carrier; no native invocation or destination derivation.",
+  "source_identities": {
+    "defect_handoff.py": {
+      "bytes": 8244,
+      "git_blob": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+      "sha256": "146578f7c8e536ba0d634ea1914c82f4c40c6ac2aa0196a73cfcf42ad91a93c6"
+    },
+    "event_commutant_handoff.py": {
+      "bytes": 12461,
+      "git_blob": "69d7dda4c9807cb82458e47257eb152f951479e3",
+      "sha256": "6fa1c7832c4ef88286bf3b9c4d0529beac5a426099dc2ebf622d62d2814a7f62"
+    }
+  },
+  "source_mutation_control": "REJECTED through same verifier",
+  "source_parent": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "status": "PASS"
+}
