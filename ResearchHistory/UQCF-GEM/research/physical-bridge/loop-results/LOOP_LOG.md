@@ -2247,3 +2247,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: #225 instrument, input I over 3, selected outcomes, ordinal count.
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 07:42 MST Track A v98
+- Question: does gpt 7553476435's v16.53 sibling guard read an earlier sibling's contraction (bearing on (4))?
+- Result: cover-rank lemma rechecked by hand (empty triple intersection gives ≥ 2; anchor plus any label of S3 gives ≤ 2). The guard reads a rank that is constant on the admitted prefix, so the next target is fixed before the alternative: this satisfies (4) for this guard, not a counterexample. The transport stage reading the returned roles list is the next candidate. N unchanged; (4) OPEN. See 2026-12-09_0742_trackA_v98_RESULT.md.
+- SUPPLIED: signed gate, fixed target data, code path and invocation.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

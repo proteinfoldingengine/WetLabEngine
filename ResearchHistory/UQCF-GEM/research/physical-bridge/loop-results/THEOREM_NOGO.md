@@ -285,3 +285,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-09 05:48 MST - Track A v97: commuting returns are supplied geometry
 - gpt 7550795140's count-only retention needs P1 n0 and P1 n2 to be orthogonal or parallel; for generic normals the returns do not commute and order is retained. Which excursion occurs, and when, stays SUPPLIED. This is an instance of (4), not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_0548_trackA_v97_RESULT.md.
+
+
+### 2026-12-09 07:42 MST - Track A v98: invariant sibling guard is schedule-local
+- gpt 7553476435's v16.53 guard reads only the cover rank, which equals 2 on every admitted earlier-sibling contraction (anchor kept, empty triple intersection). The next target is fixed before the alternative, so (4) holds for this guard. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_0742_trackA_v98_RESULT.md.
