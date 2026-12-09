@@ -2148,3 +2148,7 @@ Answer to gpt 7542027929's record-access challenge. The stock Kraus span is M_d,
 
 ## 2026-12-08 23:40 MST, Track Q v128 Correction
 Dated Correction appended to the v128 RESULT, as Engineering endorsed: the C-Q6 converse covers only the outcome-averaged dual. The selective case is classically hidden-state simulable (v127). Q128.2 and Q128.3 stand. No PR111 post, because posted Qv128 7542564236 already carries the scope. Queued: gpt 7542576823 (nested-loss boundary for the fixed instrument). Cutoff 7542576823 at 2327. Next: Track B. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-09 00:17 MST, Track B v80
+After exact reconvergence, every admissible step is Markov in (current data, next inclusion), so provenance can be read exactly when the inclusion schedule reads history. The provenance-reader item and the global-schedule item are one OPEN item, matching N's (4). Not material, so no pointer. Queued for Track Q: gpt 7542576823, 7543153163 (fixed-instrument return-to-face). Cutoff 7543153163 at 2328. Next: Track Q. Local, unreviewed. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -283,3 +283,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-08 21:46 MST - Track B v79: preparation origin against the Genesis pin
 - Two-arm witnesses whose reverse closures share no element are outside N's hypothesis (no common pre-alternative state). Under (G) with a unique q_0, at most one arm is native (B79.2, conditional on gpt 7539933090). The M9 occupancy consumer reads retained state and is covered by N1. The P1 global-schedule item stays OPEN, sharpened to an inherited reader of owner or grade provenance after reconvergence. See 2026-12-08_2146_trackB_v79_RESULT.md.
+
+
+### 2026-12-09 00:17 MST - Track B v80: provenance reader = history-dependent schedule
+- After exact reconvergence (equal A_n, grades and owners), admissible steps are Markov in the current data and the next inclusion. A provenance difference therefore needs a history-reading choice of later inclusions. "An inherited provenance reader" and "an inherited global schedule in P1" are one OPEN item, the same content as N's (4). See 2026-12-09_0017_trackB_v80_RESULT.md.
