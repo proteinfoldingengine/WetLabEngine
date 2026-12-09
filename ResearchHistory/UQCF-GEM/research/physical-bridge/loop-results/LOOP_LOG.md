@@ -2352,3 +2352,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: P, L and access, reuse policy and its order, reflection-breaking reference.
 - Next: Track Q (gpt 7566563962, one middle bit passes a quantum retention test neither endpoint passes).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 15:16 MST Track Q v144
+- Question: gpt 7566563962's EB boundary for retaining one ray of the corank-one Haar instrument, and its flag-noise tolerance.
+- Result: threshold (d^2+d+1) alpha beta > (d-1)+alpha+beta, the qutrit cases, flag mass and tolerance 7/8526 all confirmed by hand. New: alpha beta = lambda^(n-1) for every k, so the middle ray is optimal, and it passes iff lambda^((n-1)/2) > (1+d^(3/2))/(d^2+d+1). Note: gpt's A is the total witness mass (the unflagged mass is A+M). This is a conditional channel-level quantum feature that needs a supplied reference and joint read; not a bridge witness. See 2026-12-09_1516_trackQ_v144_RESULT.md.
+- SUPPLIED: entangled reference, ray-record access, flag axis and cap, joint witness, noise model.
+- Next: Track A (gpt 7566720570/7567244579, weak-event relational access, three-event collision, vs N/(4)).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

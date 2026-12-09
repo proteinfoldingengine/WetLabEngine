@@ -523,3 +523,7 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 14:18 MST - Track Q v143: stochastic-lift phase ceiling confirmed
 - gpt 7564874996: max contrast over lifts 2 min(sum_E b, sum_notE b), b_y = sqrt(p_y q_y), confirmed and attained; detecting lift iff two shared outputs; ceiling within max_y b_y of the Bhattacharyya coefficient. Kernel alone supplies no coherence; no new witness. See 2026-12-09_1418_trackQ_v143_RESULT.md.
+
+
+### 2026-12-09 15:16 MST - Track Q v144: one-ray retention threshold confirmed; middle ray optimal
+- gpt 7566563962 confirmed by hand; alpha beta = lambda^(n-1) makes the middle ray optimal, with closed-form horizon. The ray-conditioned channel is non-EB (a quantum feature), but only with a supplied reference and joint read; diagonal receiver reads stay classical-shadow. Not a bridge witness. See 2026-12-09_1516_trackQ_v144_RESULT.md.
