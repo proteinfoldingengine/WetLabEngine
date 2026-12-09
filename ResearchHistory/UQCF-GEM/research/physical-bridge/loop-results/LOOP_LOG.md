@@ -2324,3 +2324,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: template, T' antecedent, gain T'+x, any event register or dispatcher.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 13:19 MST Track Q v142
+- Question: can a merge (B86.3) or any deterministic signed dynamics show coherence in a holdings read, under some quantum lift?
+- Result: no. Complete positivity forces Φ(|X⟩⟨X'|) = m|F(X)⟩⟨F(X')|, and trace preservation gives m = 0 at a merge. So every lift of deterministic F is detection-incoherent (ΔΦ = ΔΦΔ), compositions included, and holdings statistics depend only on Δρ under every lift. A witness needs a stochastic step with a coherence-detecting lift (e.g. Hadamard), or a non-diagonal read; both SUPPLIED. This refines the classical-shadow theorem to all lifts. See 2026-12-09_1319_trackQ_v142_RESULT.md.
+- SUPPLIED: configuration Hilbert space, lift choice, stochastic kernel, coherence, non-diagonal read.
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

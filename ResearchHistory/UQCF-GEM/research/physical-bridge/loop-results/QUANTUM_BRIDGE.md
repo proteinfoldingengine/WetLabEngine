@@ -515,3 +515,7 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 12:18 MST - Track Q v141: one-bit incidence read is classical
 - gpt 7561959171: the lemma holds by hand; the read is a diagonal projector (classical-shadow, coherence-blind); the concealed pass/block histories end in distinct tables, so no interference cross term. No new witness. See 2026-12-09_1218_trackQ_v141_RESULT.md.
+
+
+### 2026-12-09 13:19 MST - Track Q v142: all lifts of deterministic dynamics are detection-incoherent
+- For deterministic table dynamics F, complete positivity plus trace preservation give ΔΦ = ΔΦΔ for every CPTP lift Φ (a merge erases coherence entirely), so holdings statistics are classical under every lift. Visible coherence needs a SUPPLIED coherence-detecting lift of a stochastic step, or a SUPPLIED non-diagonal read. Refines the classical-shadow theorem. See 2026-12-09_1319_trackQ_v142_RESULT.md.
