@@ -7,7 +7,9 @@ ROOT=Path(__file__).resolve().parents[2]
 BASE=ROOT/"ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup"
 SUPPLEMENT_REL="ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_joint_interaction_supplement/JOINT_INTERACTION_CLAIMS.md"
 SUPPLEMENT=ROOT/SUPPLEMENT_REL
-FROZEN_SHA="9e723082d42178ee660c174ed6d65523127e9b75"
+SUPPLEMENT2_REL="ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_persistence_supplement/PERSISTENCE_AND_STRENGTH_CLAIMS.md"
+SUPPLEMENT2=ROOT/SUPPLEMENT2_REL
+FROZEN_SHA="9f8e90d45b5b29f037d4da26d9672da710942162"
 REPO="proteinfoldingengine/WetLabEngine"
 CORE=[
  "README.md","SOURCE.md","orientation_generation/PETZ_REPORT.md",
@@ -36,6 +38,7 @@ def packet():
  for rel in CORE[:7]:
   sections.append(f"\n\n===== {rel} =====\n\n"+(BASE/rel).read_text())
  sections.append(f"\n\n===== {SUPPLEMENT_REL} =====\n\n"+SUPPLEMENT.read_text())
+ sections.append(f"\n\n===== {SUPPLEMENT2_REL} =====\n\n"+SUPPLEMENT2.read_text())
  scope=r"""
 Review the whole argument and keep necessary mathematics, physical identification, and verification separate.
 
@@ -56,7 +59,11 @@ Required checks:
 9. Check the direct-rotation/exchange/unwrite assembly with exact tensor ordering: whether U=D^dagger F D is unitary, has the two stated actions, satisfies U^2=I, and reduces to the g=1 return on Q after tracing the fresh pointer. State behavior outside Q and count the fresh blank, exchange, factor access and record disposal as supplied resources.
 10. Re-derive the separable-input entanglement theorem for every g>0. Verify the output matrix element, carrier partial transpose, zero diagonal block, and the 5/864 negative weight at g=3/4. State the exact partition and resource assumptions behind the LOCC/separable-channel consequence.
 11. Check whether a pointer-only CPTP channel fixing all three nonorthogonal spanning v_j rays must act as identity on the pointer, including phase and dilation caveats.
-12. Keep these new claims separate from the already accepted frozen return packet. Do not infer a receiver, probability of invocation, matching-coordinate event, necessary coupling law, durable record disposal, or native bridge from a conditional channel.
+12. Check PERSISTENCE_AND_STRENGTH_CLAIMS.md independently. Prove or reject the mutual-orthogonality and finite-record dimension bound; recompute the ordinary-record N<=1 symmetry bound and the fixture weights 29/324 and 29/648.
+13. Derive the general equivariant capacity N=b+c and the tensor-power values (3^k-1)/2. Treat the numerical four-embedding/five-use wraparound construction as conditional unless independently reproducible.
+14. Prove or reject the fixed-channel theorem: pointwise S fixation, carrier-population preservation and covariance imply a single constant 0<=g<=1 with Tr(TY)-Tr(T Phi(Y))=g Tr(TY) for every Y on Q. Explicitly check Kraus freedom and cross-block cancellation.
+15. Check the affine-mixture objection to state-dependent g(t), and verify the bounded historical source conclusions without mapping them to the quantum pair.
+16. Keep all supplements separate from the already accepted frozen return packet. Do not infer a receiver, probability of invocation, matching-coordinate event, positive coupling law, durable record disposal, or native bridge from a conditional channel.
 
 Return exactly one JSON object with:
 - verdict: ACCEPTED, REVISE, or FAIL
@@ -79,7 +86,7 @@ def verify(out):
  (out/"verify_manifest.stdout").write_text(m.stdout); (out/"verify_manifest.stderr").write_text(m.stderr)
  (out/"run_audit.stdout").write_text(a.stdout); (out/"run_audit.stderr").write_text(a.stderr)
  writej(out/"integrity.json",{"status":"PASS","frozen_sha":FROZEN_SHA,"workflow_sha":os.getenv("GITHUB_SHA"),
-  "core_sha256":({r:sha((BASE/r).read_bytes()) for r in CORE}|{SUPPLEMENT_REL:sha(SUPPLEMENT.read_bytes())}),"prompt_sha256":sha(prompt),
+  "core_sha256":({r:sha((BASE/r).read_bytes()) for r in CORE}|{SUPPLEMENT_REL:sha(SUPPLEMENT.read_bytes()),SUPPLEMENT2_REL:sha(SUPPLEMENT2.read_bytes())}),"prompt_sha256":sha(prompt),
   "native_bridge_status":"NOT_DERIVED","external_review_completed":False})
  manifest(out)
 
@@ -123,6 +130,9 @@ def publication(out,prev,rev):
  raw,blob=gh(SUPPLEMENT_REL,FROZEN_SHA)
  assert raw==SUPPLEMENT.read_bytes()
  reads.append({"path":SUPPLEMENT_REL,"blob":blob,"sha256":sha(raw)})
+ raw,blob=gh(SUPPLEMENT2_REL,FROZEN_SHA)
+ assert raw==SUPPLEMENT2.read_bytes()
+ reads.append({"path":SUPPLEMENT2_REL,"blob":blob,"sha256":sha(raw)})
  writej(out/"publication_audit.json",{"status":"PASS","frozen_sha":FROZEN_SHA,"workflow_sha":os.getenv("GITHUB_SHA"),
   "review_verdict":v["verdict"],"model":model,"response_sha256":sha((rev/"response.json").read_bytes()),
   "immutable_readback":reads,"adverse_evidence_preserved":True,"native_bridge_status":"NOT_DERIVED","physical_result_claimed":False})
