@@ -1,0 +1,138 @@
+{
+  "scientific_commit": "69e296616695890035bd11d2a7bed4a9875b8764",
+  "workflow_path": ".github/workflows/uqcf-native-connection-rule.yml",
+  "run_id": 48573154987,
+  "run_url": "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/48573154987",
+  "status": "completed",
+  "conclusion": "success",
+  "event": "push",
+  "created_at": "2026-12-10T14:52:32Z",
+  "completed_at": "2026-12-10T14:53:21Z",
+  "job": {
+    "id": 149246398071,
+    "run_id": 48573154987,
+    "workflow_name": "UQCF native connection rule scoped verification",
+    "head_branch": "research/native-connection-rule-20261210",
+    "run_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/runs/48573154987",
+    "run_attempt": 1,
+    "node_id": "CR_kwDORG4isM8AAAAiv8dOdw",
+    "head_sha": "69e296616695890035bd11d2a7bed4a9875b8764",
+    "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/jobs/149246398071",
+    "html_url": "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/48573154987/job/149246398071",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-10T14:52:33Z",
+    "started_at": "2026-12-10T14:52:35Z",
+    "completed_at": "2026-12-10T14:53:20Z",
+    "name": "verification",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-10T14:52:36Z",
+        "completed_at": "2026-12-10T14:52:38Z"
+      },
+      {
+        "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2026-12-10T14:52:38Z",
+        "completed_at": "2026-12-10T14:52:43Z"
+      },
+      {
+        "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-10T14:52:43Z",
+        "completed_at": "2026-12-10T14:52:43Z"
+      },
+      {
+        "name": "Install pinned scientific dependencies",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2026-12-10T14:52:43Z",
+        "completed_at": "2026-12-10T14:52:54Z"
+      },
+      {
+        "name": "Verify exact frozen packet manifest",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-12-10T14:52:54Z",
+        "completed_at": "2026-12-10T14:52:54Z"
+      },
+      {
+        "name": "Reproduce all five scoped audits",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-10T14:52:54Z",
+        "completed_at": "2026-12-10T14:53:17Z"
+      },
+      {
+        "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-10T14:53:17Z",
+        "completed_at": "2026-12-10T14:53:18Z"
+      },
+      {
+        "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13,
+        "started_at": "2026-12-10T14:53:18Z",
+        "completed_at": "2026-12-10T14:53:18Z"
+      },
+      {
+        "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 14,
+        "started_at": "2026-12-10T14:53:18Z",
+        "completed_at": "2026-12-10T14:53:18Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15,
+        "started_at": "2026-12-10T14:53:18Z",
+        "completed_at": "2026-12-10T14:53:18Z"
+      }
+    ],
+    "check_run_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/check-runs/149246398071",
+    "labels": [
+      "ubuntu-24.04"
+    ],
+    "runner_id": 1000006042,
+    "runner_name": "GitHub Actions 1000006042",
+    "runner_group_id": 0,
+    "runner_group_name": "GitHub Actions"
+  },
+  "artifact": {
+    "id": 16417889256,
+    "name": "native-connection-rule-1",
+    "size_in_bytes": 18334,
+    "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16417889256",
+    "archive_download_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16417889256/zip",
+    "expired": false,
+    "created_at": "2026-12-10T14:53:18Z",
+    "expires_at": "2027-03-10T14:52:32Z",
+    "updated_at": "2026-12-10T14:53:18Z",
+    "digest": "sha256:c509b2cc9fb889990f1945c2f5ad81aac30ccd0ac7b21e979a5be560a73ead51",
+    "workflow_run": {
+      "id": 48573154987,
+      "repository_id": 1148068528,
+      "head_repository_id": 1148068528,
+      "head_branch": "research/native-connection-rule-20261210",
+      "head_sha": "69e296616695890035bd11d2a7bed4a9875b8764"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "scientific_commit": "69e296616695890035bd11d2a7bed4a9875b8764",
+  "run_id": 48573154987,
+  "job_id": 149246398071,
+  "artifact_id": 16417889256,
+  "artifact_zip_sha256": "c509b2cc9fb889990f1945c2f5ad81aac30ccd0ac7b21e979a5be560a73ead51",
+  "artifact_downloaded_digest_verified": true,
+  "artifact_bytes": 18334,
+  "artifact_files": [
+    "MANIFEST.json",
+    "execution/independent_return.stderr",
+    "execution/covariant_return.stderr",
+    "execution/covariant_return.stdout",
+    "execution/orientation_generation.stderr",
+    "execution/independent_return.stdout",
+    "execution/orientation_generation.stdout",
+    "execution/petz_recovery.stderr",
+    "execution/petz_recovery.stdout",
+    "execution/source_trace.stderr",
+    "execution/source_trace.stdout",
+    "execution_metadata.json",
+    "run_results.json",
+    "source_trace/results.json",
+    "covariant_environment/results.json",
+    "independent_check/results.json",
+    "orientation_generation/results.json",
+    "orientation_generation/petz_results.json"
+  ],
+  "frozen_manifest_reproduced_exactly": true,
+  "all_five_audits_passed": true,
+  "all_scientific_result_bytes_reproduced": true,
+  "scope": "Scoped verification only; external review of new packet and full inherited stack outstanding"
+}

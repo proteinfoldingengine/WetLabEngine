@@ -1,0 +1,79 @@
+{
+  "scope": "Five scoped audits, not the complete inherited foundational stack",
+  "comparison": "exact identities and values, bounded named roundoff diagnostics",
+  "floating_diagnostic_bounds": {
+    "supplied_intermediate_transport_error": 1e-12,
+    "native_direct_rotation_supplied_target_error": 2e-13,
+    "new_native_constructor_composition_max_error": 2e-14,
+    "max_absolute_error": 2e-14,
+    "max_sign_state_comparison_error": 2e-14
+  },
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "source_trace",
+      "script": "source_trace/check_source_trace.py",
+      "result": "source_trace/results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "db24c012dc384c507286e0b2eb56901e10f90c3fe4ce96f28f3e634ba89f0b73",
+      "stdout_sha256": "db24c012dc384c507286e0b2eb56901e10f90c3fe4ce96f28f3e634ba89f0b73",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    },
+    {
+      "name": "covariant_return",
+      "script": "covariant_environment/check_environment.py",
+      "result": "covariant_environment/results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "0b344bd753397ccead396fb00bd4ab8d3e13115997a4c715a847c3c62c4d7b75",
+      "stdout_sha256": "0b344bd753397ccead396fb00bd4ab8d3e13115997a4c715a847c3c62c4d7b75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    },
+    {
+      "name": "independent_return",
+      "script": "independent_check/verify.py",
+      "result": "independent_check/results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "a327dff3836d9eed643a70613f40a45bf1d89bf6596e929a59a7ea7a1f13f640",
+      "stdout_sha256": "a327dff3836d9eed643a70613f40a45bf1d89bf6596e929a59a7ea7a1f13f640",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    },
+    {
+      "name": "orientation_generation",
+      "script": "orientation_generation/check_orientation.py",
+      "result": "orientation_generation/results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "9ea380e46e9b2430ba570d3f00b9812011fbc202fcd72f1c1aa5eaff170b8a1c",
+      "stdout_sha256": "9ea380e46e9b2430ba570d3f00b9812011fbc202fcd72f1c1aa5eaff170b8a1c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    },
+    {
+      "name": "petz_recovery",
+      "script": "orientation_generation/petz_check.py",
+      "result": "orientation_generation/petz_results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "c6dcc8b3638f6b0cacc6b5eb0ef0ce17e91d4d1ba4d368edbcfeddbab833d152",
+      "stdout_sha256": "c6dcc8b3638f6b0cacc6b5eb0ef0ce17e91d4d1ba4d368edbcfeddbab833d152",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    }
+  ]
+}
