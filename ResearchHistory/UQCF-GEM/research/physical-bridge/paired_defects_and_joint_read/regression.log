@@ -1,0 +1,88 @@
+archived/J:g=0 worst gate 0.0 strict model 0.0 failed gates []
+archived/J:g=1/4 worst gate 7.384085778809082e-16 strict model 3.399349888776296e-16 failed gates []
+archived/J:g=1/2 worst gate 6.695942734621828e-16 strict model 2.8031757299712627e-16 failed gates []
+archived/J:g=3/4 worst gate 8.219978715665647e-16 strict model 3.399349888776296e-16 failed gates []
+archived/J:g=1-2^-52 worst gate 5.926969055564841e-16 strict model 1.511889509334417e-08 failed gates []
+archived/J:g=1 worst gate 6.172263166117231e-09 strict model 3.4946320630749685e-08 failed gates ['julia/intertwining', 'julia/left_unitarity', 'julia/perm/021', 'julia/perm/102', 'julia/perm/120', 'julia/perm/201', 'julia/unitarity', 'shift/intertwining', 'shift/left_unitarity', 'shift/perm/021', 'shift/perm/102', 'shift/perm/120', 'shift/perm/201', 'shift/unitarity']
+archived/Q worst gate 0.0 strict model 0.0 failed gates []
+archived/I worst gate 0.0 strict model 0.0 failed gates []
+archived/halfI worst gate 4.710277376051325e-16 strict model 0.0 failed gates []
+archived/closure worst gate 4.1825893926197853e-16 strict model 1.9675159943996247e-16 failed gates []
+numpy/J:g=0 worst gate 0.0 strict model 0.0 failed gates []
+numpy/J:g=1/4 worst gate 1.3514070153296105e-15 strict model 6.760376467165886e-16 failed gates []
+numpy/J:g=1/2 worst gate 1.2345435170148441e-15 strict model 7.28685535497016e-16 failed gates []
+numpy/J:g=3/4 worst gate 1.1218713869771507e-15 strict model 5.882969785587874e-16 failed gates []
+numpy/J:g=1-2^-52 worst gate 9.795963288251142e-16 strict model 1.511889509334417e-08 failed gates []
+numpy/J:g=1 worst gate 2.980232238769532e-08 strict model 2.107342425544702e-08 failed gates ['julia/perm/102', 'julia/perm/120', 'julia/perm/201', 'julia/perm/210', 'shift/perm/102', 'shift/perm/120', 'shift/perm/201', 'shift/perm/210']
+numpy/Q worst gate 0.0 strict model 0.0 failed gates []
+numpy/I worst gate 0.0 strict model 0.0 failed gates []
+numpy/halfI worst gate 4.710277376051325e-16 strict model 0.0 failed gates []
+numpy/closure worst gate 1.7955773972680646e-15 strict model 1.2214030190409523e-15 failed gates []
+mp80/J:g=0 worst gate 0.0 strict model 0.0 failed gates []
+mp80/J:g=1/4 worst gate 1.9401154776287785e-16 strict model 2.9044058181349403e-16 failed gates []
+mp80/J:g=1/2 worst gate 2.5667258169289103e-16 strict model 6.798699777552591e-17 failed gates []
+mp80/J:g=3/4 worst gate 4.697995015182298e-16 strict model 3.597533769998862e-16 failed gates []
+mp80/J:g=1-2^-52 worst gate 4.0100229870785263e-16 strict model 1.779455441404544e-08 failed gates []
+mp80/J:g=1 worst gate 3.350959353217424e-16 strict model 3.261616025365841e-08 failed gates []
+mp80/Q worst gate 0.0 strict model 0.0 failed gates []
+mp80/I worst gate 0.0 strict model 0.0 failed gates []
+mp80/halfI worst gate 4.710277376051325e-16 strict model 0.0 failed gates []
+mp80/closure worst gate 1.6184142622847344e-16 strict model 1.9724042404289787e-16 failed gates []
+structured/J:g=0 worst gate 0.0 strict model 0.0 failed gates []
+structured/J:g=1/4 worst gate 2.7321138989440525e-16 strict model 2.176645966433816e-16 failed gates []
+structured/J:g=1/2 worst gate 3.0889438086420735e-16 strict model 1.9229626863835638e-16 failed gates []
+structured/J:g=3/4 worst gate 4.286417113330693e-16 strict model 1.3597399555105182e-16 failed gates []
+structured/J:g=1-2^-52 worst gate 7.855886147861933e-16 strict model 5.438959822042073e-16 failed gates []
+structured/J:g=1 worst gate 7.150843112248003e-16 strict model 5.438959822042073e-16 failed gates []
+{
+  "archived": {
+    "count": 10,
+    "gate_failures": [
+      "archived/J:g=1"
+    ],
+    "strict_failures": [
+      "archived/J:g=1-2^-52",
+      "archived/J:g=1"
+    ],
+    "prior_operator_failures": [],
+    "maximum_gate_residual": 6.172263166117231e-09,
+    "maximum_unitarity": 6.172263166117231e-09,
+    "maximum_model_error": 3.4946320630749685e-08
+  },
+  "numpy": {
+    "count": 10,
+    "gate_failures": [
+      "numpy/J:g=1"
+    ],
+    "strict_failures": [
+      "numpy/J:g=1-2^-52",
+      "numpy/J:g=1"
+    ],
+    "prior_operator_failures": [],
+    "maximum_gate_residual": 2.980232238769532e-08,
+    "maximum_unitarity": 1.7955773972680646e-15,
+    "maximum_model_error": 2.107342425544702e-08
+  },
+  "mp80": {
+    "count": 10,
+    "gate_failures": [],
+    "strict_failures": [
+      "mp80/J:g=1-2^-52",
+      "mp80/J:g=1"
+    ],
+    "prior_operator_failures": [],
+    "maximum_gate_residual": 4.710277376051325e-16,
+    "maximum_unitarity": 4.710277376051325e-16,
+    "maximum_model_error": 3.261616025365841e-08
+  },
+  "structured": {
+    "count": 6,
+    "gate_failures": [],
+    "strict_failures": [],
+    "prior_operator_failures": [],
+    "maximum_gate_residual": 7.855886147861933e-16,
+    "maximum_unitarity": 7.855886147861933e-16,
+    "maximum_model_error": 5.438959822042073e-16
+  }
+}
+All 36 named comparisons collected. Failures retained by individual gate and method.
