@@ -1,0 +1,39 @@
+{
+  "files": [
+    {
+      "bytes": 459,
+      "path": "model_metadata.json",
+      "sha256": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438"
+    },
+    {
+      "bytes": 104136,
+      "path": "prompt.txt",
+      "sha256": "b7e4162623de59d61767efa5f66849a51cb484942ade3a499b941860a3e3d94b"
+    },
+    {
+      "bytes": 106249,
+      "path": "request.json",
+      "sha256": "21d23e5be2b82afc6bb43d911a0f3fbcbdaf90863103cbe438266449877f8f86"
+    },
+    {
+      "bytes": 23313,
+      "path": "response.json",
+      "sha256": "17485849f7f6af3feeef5ed912415e1c98fd03be0a8f54c0b89358a76df4c3cb"
+    },
+    {
+      "bytes": 2469,
+      "path": "review.txt",
+      "sha256": "2c02c661e2aff9fbbd4e370ef130f7594a9c218b123add63e0bdfe6795d1ecef"
+    },
+    {
+      "bytes": 661,
+      "path": "review_identity.json",
+      "sha256": "9547fda9743ccd6e08c5f132ea39167e14399bf348ea40efe46349585a29b972"
+    },
+    {
+      "bytes": 2470,
+      "path": "verdict.json",
+      "sha256": "05450ff1f8554210298401d5d99fc3358d58be2dea2a54cf086a67bcd36d35d4"
+    }
+  ]
+}
