@@ -5,13 +5,14 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[2]
 BASE=ROOT/"ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup"
-FROZEN_SHA="7285dabc7ee62f1e6af2226e4dbd858b87d326b8"
+SUPPLEMENT_REL="ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_joint_interaction_supplement/JOINT_INTERACTION_CLAIMS.md"
+SUPPLEMENT=ROOT/SUPPLEMENT_REL
+FROZEN_SHA="9e723082d42178ee660c174ed6d65523127e9b75"
 REPO="proteinfoldingengine/WetLabEngine"
 CORE=[
  "README.md","SOURCE.md","orientation_generation/PETZ_REPORT.md",
  "orientation_generation/REPORT.md","covariant_environment/REPORT.md",
- "source_trace/REPORT.md","independent_check/REPORT.md","POST_REVIEW_JOINT_INTERACTION_CLAIMS.md",
- "run_results.json","MANIFEST.json"
+ "source_trace/REPORT.md","independent_check/REPORT.md","run_results.json","MANIFEST.json"
 ]
 
 def sha(b): return hashlib.sha256(b).hexdigest()
@@ -34,6 +35,7 @@ def packet():
  sections=[]
  for rel in CORE[:7]:
   sections.append(f"\n\n===== {rel} =====\n\n"+(BASE/rel).read_text())
+ sections.append(f"\n\n===== {SUPPLEMENT_REL} =====\n\n"+SUPPLEMENT.read_text())
  scope=r"""
 Review the whole argument and keep necessary mathematics, physical identification, and verification separate.
 
@@ -50,7 +52,7 @@ Required checks:
    with two stock writers K_i=P_i/sqrt(2) and any carrier-only CPTP map between them that cannot access the first pointer, exact preservation of the first record's exclusion forces every middle Kraus operator diagonal and hence zero final signed-record probability. The claimed bound for the stated positive H is
    p_sign <= [(sqrt(13)+2)/(12(sqrt(13)-2))] p_E.
    Decide whether the zero-leakage theorem and coefficient are correct, and state exact assumptions.
-8. Independently review POST_REVIEW_JOINT_INTERACTION_CLAIMS.md as adverse post-publication evidence. Recompute the fixed two-pointer sign overlaps and whether the pulled-back branch is J^dagger/sqrt(6) on the complete Q support. Recompute the antisymmetric pullback T/2.
+8. Independently review JOINT_INTERACTION_CLAIMS.md as adverse post-publication evidence. Recompute the fixed two-pointer sign overlaps and whether the pulled-back branch is J^dagger/sqrt(6) on the complete Q support. Recompute the antisymmetric pullback T/2.
 9. Check the direct-rotation/exchange/unwrite assembly with exact tensor ordering: whether U=D^dagger F D is unitary, has the two stated actions, satisfies U^2=I, and reduces to the g=1 return on Q after tracing the fresh pointer. State behavior outside Q and count the fresh blank, exchange, factor access and record disposal as supplied resources.
 10. Re-derive the separable-input entanglement theorem for every g>0. Verify the output matrix element, carrier partial transpose, zero diagonal block, and the 5/864 negative weight at g=3/4. State the exact partition and resource assumptions behind the LOCC/separable-channel consequence.
 11. Check whether a pointer-only CPTP channel fixing all three nonorthogonal spanning v_j rays must act as identity on the pointer, including phase and dilation caveats.
@@ -77,7 +79,7 @@ def verify(out):
  (out/"verify_manifest.stdout").write_text(m.stdout); (out/"verify_manifest.stderr").write_text(m.stderr)
  (out/"run_audit.stdout").write_text(a.stdout); (out/"run_audit.stderr").write_text(a.stderr)
  writej(out/"integrity.json",{"status":"PASS","frozen_sha":FROZEN_SHA,"workflow_sha":os.getenv("GITHUB_SHA"),
-  "core_sha256":{r:sha((BASE/r).read_bytes()) for r in CORE},"prompt_sha256":sha(prompt),
+  "core_sha256":({r:sha((BASE/r).read_bytes()) for r in CORE}|{SUPPLEMENT_REL:sha(SUPPLEMENT.read_bytes())}),"prompt_sha256":sha(prompt),
   "native_bridge_status":"NOT_DERIVED","external_review_completed":False})
  manifest(out)
 
@@ -118,6 +120,9 @@ def publication(out,prev,rev):
   rp=str((BASE/rel).relative_to(ROOT)); raw,blob=gh(rp,FROZEN_SHA)
   assert raw==(BASE/rel).read_bytes()
   reads.append({"path":rp,"blob":blob,"sha256":sha(raw)})
+ raw,blob=gh(SUPPLEMENT_REL,FROZEN_SHA)
+ assert raw==SUPPLEMENT.read_bytes()
+ reads.append({"path":SUPPLEMENT_REL,"blob":blob,"sha256":sha(raw)})
  writej(out/"publication_audit.json",{"status":"PASS","frozen_sha":FROZEN_SHA,"workflow_sha":os.getenv("GITHUB_SHA"),
   "review_verdict":v["verdict"],"model":model,"response_sha256":sha((rev/"response.json").read_bytes()),
   "immutable_readback":reads,"adverse_evidence_preserved":True,"native_bridge_status":"NOT_DERIVED","physical_result_claimed":False})
