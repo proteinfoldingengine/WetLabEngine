@@ -1,0 +1,118 @@
+{
+  "science_commit": "09d1c49842f1aafc4be594e04621884b7a181110",
+  "science_tree": "87ad84ae507290bb5a8113365f8a7f1366576a99",
+  "authority_head": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "parent_head": "096aeec98baee01352abea9432a808bb9c612ed8",
+  "run_id": 48600569872,
+  "run_url": "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/48600569872",
+  "run_status": "completed",
+  "run_conclusion": "success",
+  "jobs": [
+    {
+      "id": 149345277468,
+      "name": "verification",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-10T17:04:07Z",
+          "completed_at": "2026-12-10T17:04:09Z"
+        },
+        {
+          "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-10T17:04:09Z",
+          "completed_at": "2026-12-10T17:04:16Z"
+        },
+        {
+          "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-10T17:04:16Z",
+          "completed_at": "2026-12-10T17:04:16Z"
+        },
+        {
+          "name": "Install pinned scientific dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-10T17:04:16Z",
+          "completed_at": "2026-12-10T17:04:29Z"
+        },
+        {
+          "name": "Verify exact frozen packet manifest",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-10T17:04:29Z",
+          "completed_at": "2026-12-10T17:04:29Z"
+        },
+        {
+          "name": "Reproduce all six scoped audits",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-10T17:04:29Z",
+          "completed_at": "2026-12-10T17:04:55Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-10T17:04:55Z",
+          "completed_at": "2026-12-10T17:04:57Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-10T17:04:57Z",
+          "completed_at": "2026-12-10T17:04:57Z"
+        },
+        {
+          "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-10T17:04:57Z",
+          "completed_at": "2026-12-10T17:04:58Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-10T17:04:58Z",
+          "completed_at": "2026-12-10T17:04:58Z"
+        }
+      ]
+    }
+  ],
+  "artifact_id": 16431915338,
+  "artifact_bytes": 22592,
+  "artifact_sha256": "c6f90731a303c0e339e32237156543a5c3b5cca15b63c429a9daf4667f40087c",
+  "artifact_digest_verified_against": "GitHub artifact metadata, job upload log and downloaded ZIP bytes",
+  "science_file_readback_count": 117,
+  "science_file_readback_exact": true,
+  "scientific_result_files": 6,
+  "scientific_result_bytes_reproduced": true,
+  "new_external_review": "PENDING; prior PR270 acceptances are not transferred",
+  "publication": {
+    "branch": "research/native-rule-resolution-20261210",
+    "dedicated_PR": "NOT_CREATED: three create_pull_request calls returned MCP -32603 Internal error; queried head returned no matching PR",
+    "existing_review_threads": [
+      270,
+      111
+    ]
+  },
+  "scope": "Six scoped retrospective audits, not a complete foundational-stack or physical initiation certification"
+}

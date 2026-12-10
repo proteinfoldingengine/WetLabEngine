@@ -1,0 +1,339 @@
+{
+  "actual_frame_also_retains_y_base_and_loop_position": true,
+  "actual_original_call_supplies_both_gains": true,
+  "arms": [
+    {
+      "incoming_label": 0,
+      "original_case": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "packet",
+            "q": 3
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "original_independent_verifier_errors": [],
+      "path": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      ],
+      "primitive_edits": [
+        [
+          0,
+          0,
+          true
+        ],
+        [
+          1,
+          0,
+          true
+        ]
+      ],
+      "tau": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "incoming_label": 1,
+      "original_case": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "packet",
+            "q": 3
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "original_independent_verifier_errors": [],
+      "path": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      ],
+      "primitive_edits": [
+        [
+          0,
+          1,
+          true
+        ],
+        [
+          1,
+          1,
+          true
+        ]
+      ],
+      "tau": [
+        3,
+        3,
+        2
+      ]
+    }
+  ],
+  "authority_head": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "continuing_call_retains_incoming_label": true,
+  "direct_packet_call_inventory": {
+    "calls": [
+      {
+        "call": "route.packet(*ch, a)",
+        "file": "mechanisms.py",
+        "line": 14
+      },
+      {
+        "call": "route.packet(*pair, a)",
+        "file": "mechanisms.py",
+        "line": 17
+      },
+      {
+        "call": "leg.packet(*(pairs[-1] if reverse else pairs[0]))",
+        "file": "mechanisms.py",
+        "line": 31
+      },
+      {
+        "call": "p.packet(*pair)",
+        "file": "model.py",
+        "line": 101
+      }
+    ],
+    "files_scanned": 15,
+    "scope": "Every Python file in pinned v16.54 subtree; syntactic direct .packet calls only, not a general alias/reflection or archive-wide proof."
+  },
+  "endpoint_row_effect_is_order_invariant_but_first_write_order_is_not": true,
+  "full_original_event_reconstruction_needed_for_remaining_step": false,
+  "identical_intermediate_table": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      2
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "minimal_distinction_for_this_two_arm_continuation_bits": 1,
+  "next_receiver_rows": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "one_bit_is_behavioral_sufficiency_not_storage_measurement": true,
+  "original_path_last_adopts_each_successor": true,
+  "original_verifier_accepts_both_arms_under_all_24_row_orders": true,
+  "remaining_supplied_inputs": [
+    "ordered row presentation",
+    "packet pair x,y from case identity",
+    "packet invocation",
+    "preparation/interface",
+    "physical/quantum binding"
+  ],
+  "repeated_completed_packet_no_change": [
+    true,
+    true
+  ],
+  "restarting_with_common_operand_erases_continuation_contrast": true,
+  "row_order_controls_first_emitted_primitive": [
+    {
+      "first_edit": [
+        0,
+        0,
+        true
+      ],
+      "first_edit_hits_receiver": true,
+      "incoming_label": 0
+    },
+    {
+      "first_edit": [
+        0,
+        1,
+        true
+      ],
+      "first_edit_hits_receiver": true,
+      "incoming_label": 1
+    }
+  ],
+  "row_permutation_endpoint_checks": 48,
+  "same_actual_source_gain_without_packet_continuation": [
+    {
+      "incoming_label": 0,
+      "packet_automatically_invoked": false,
+      "receiver_after_original_primitive": [
+        2
+      ],
+      "source_gain_occurred": true
+    },
+    {
+      "incoming_label": 1,
+      "packet_automatically_invoked": false,
+      "receiver_after_original_primitive": [
+        2
+      ],
+      "source_gain_occurred": true
+    }
+  ],
+  "same_initial_receiver_row": [
+    2
+  ],
+  "scope": "Existing conditional software handoff; the whole active program state includes x and the remaining loop. No physical initiation law or qutrit all-quiet compatibility-restoration claim.",
+  "source_rows_selected_from_common_y_memberships": [
+    0,
+    1
+  ],
+  "status": "PASS",
+  "verified_exact_source_files": 42
+}

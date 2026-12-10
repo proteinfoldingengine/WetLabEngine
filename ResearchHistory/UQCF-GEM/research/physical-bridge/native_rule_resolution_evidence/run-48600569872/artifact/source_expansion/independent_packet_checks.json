@@ -1,0 +1,114 @@
+{
+  "bit_bound_context": "Exact continuation, fixed common table, y=2, fixed remaining operation and row context. This is not Shannon entropy without a prior, actual Python allocation, arbitrary packet memory, or a physical record-origin result.",
+  "conditional_two_arm_memory_state_lower_bound": 2,
+  "conditional_two_arm_worst_case_binary_capacity_bits": 1,
+  "source_identities_reverified": 42,
+  "source_modules_modified": false,
+  "status": "PASS",
+  "witnesses": [
+    {
+      "active_frame": {
+        "archived_history_vertices": 2,
+        "current_table": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "incoming_label": 0,
+        "original_base": [
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "source_index_already_visited": 0,
+        "source_role_label": 2
+      },
+      "primitive_only_prefix_legal": true,
+      "primitive_only_tau": [
+        3,
+        3
+      ],
+      "receiver_after_continuation": [
+        0,
+        2
+      ],
+      "receiver_after_primitive_only": [
+        2
+      ],
+      "same_bit_restart_exact_suffix": true
+    },
+    {
+      "active_frame": {
+        "archived_history_vertices": 2,
+        "current_table": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "incoming_label": 1,
+        "original_base": [
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "source_index_already_visited": 0,
+        "source_role_label": 2
+      },
+      "primitive_only_prefix_legal": true,
+      "primitive_only_tau": [
+        3,
+        3
+      ],
+      "receiver_after_continuation": [
+        1,
+        2
+      ],
+      "receiver_after_primitive_only": [
+        2
+      ],
+      "same_bit_restart_exact_suffix": true
+    }
+  ]
+}

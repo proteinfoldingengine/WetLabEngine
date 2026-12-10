@@ -1,0 +1,708 @@
+{
+  "science_commit": "09d1c49842f1aafc4be594e04621884b7a181110",
+  "all_exact": true,
+  "files": [
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/CI_SCOPE.md",
+      "git_blob": "553c9291b6d8937b80c5e85a56681b208d531ac9",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/MANIFEST.json",
+      "git_blob": "71b79a345f2102ac1b2f40e6a44272ecd82cb68e",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/NATIVE_RULE_CONTRACT.md",
+      "git_blob": "631327a8191aba847d7f343ad88beee0c6805893",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/README.md",
+      "git_blob": "8d9159dc6321a908777f5512ca8815e40fbeb96d",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/UPDATES_CHECKED.json",
+      "git_blob": "12eac21e4769cf4a525a647ccda83530343c75e2",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/VERIFY_MANIFEST.py",
+      "git_blob": "3d4087036a4820a7089a83e897e5f10e614a1fb1",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/REPORT.md",
+      "git_blob": "5427b42eca4ff235ca9682203c8c400eddca3ba7",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/check_axioms.py",
+      "git_blob": "2ab58e036831bc03d69fbb14de821fd541263026",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/check_axioms.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/check_axioms.stdout",
+      "git_blob": "29b6570656a8e12dd0f749de3aed3e06df6b29dd",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/inventory.json",
+      "git_blob": "1b2daecb63fa4739eae1a03d688ef01b2be092f2",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/results.json",
+      "git_blob": "29b6570656a8e12dd0f749de3aed3e06df6b29dd",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/2026-12-09_1848_trackB_v89_RESULT.md",
+      "git_blob": "370e544290bf6f762418ccb45f3bf5a339a2a858",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/ATOMIC_ACTUALIZATION.md",
+      "git_blob": "3c4652da3ed31c249d96ca73e7b0deffa681f1f6",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/AXIOM_AUDIT.md",
+      "git_blob": "818e128bb5eee68b7ca5e008fdc6f2b12cf96706",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/CLOSED_PROCESS_SELECTION.md",
+      "git_blob": "14516a128eb0e2c5951761281becde3f3e1104b9",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/EVENT_COMMUTANT_HANDOFF_BOUNDARY.md",
+      "git_blob": "d7b6c0c7294611e962e53c6a1254ae63b0b30639",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/INTERNAL_ACCESS_STATE.md",
+      "git_blob": "fae72102b646857086fe9d049ed05a49fb29f3b2",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/METHOD.md",
+      "git_blob": "c401f3e0f7fc0ec8e464f0b1a3afe078b032f295",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/MINIMAL_RECORD_DILATION.md",
+      "git_blob": "3d96f1354282121ed3fc76d57bff4f926bcb339f",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/PRIMITIVE_SYSTEMHOOD.md",
+      "git_blob": "133d33954903661b4c2687746e9f1797daf2224e",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/source/RESULT.md",
+      "git_blob": "90ffd9f48f4690c5fc54d8752a9826e0434d841d",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/axioms/stationarity_sources.json",
+      "git_blob": "283180f9021b756ea14d7dc19076e18863449266",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/axioms.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/axioms.stdout",
+      "git_blob": "29b6570656a8e12dd0f749de3aed3e06df6b29dd",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/independent_packet.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/independent_packet.stdout",
+      "git_blob": "8ceeb45186f2f835c825736b79020cb5fffe3630",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/live_rules.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/live_rules.stdout",
+      "git_blob": "315be7ca4d41badf30528112869afdbfe4e6d3a0",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/one_use.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/one_use.stdout",
+      "git_blob": "ed60813c5f7d017015fb9058e58e0b75b3e72434",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/packet_handoff.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/packet_handoff.stdout",
+      "git_blob": "70031150daeaea797954ec4e0b7ac74f250986f4",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/strictness.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution/strictness.stdout",
+      "git_blob": "e85ed76131d1fa18263d0d6d4f9e66163de562a7",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/execution_metadata.json",
+      "git_blob": "d19e983f6079fcfc18a45af7a9a9f31e3d99a1b2",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/requirements.txt",
+      "git_blob": "5bcff843735513f6e3030f32aaa1ac15822707af",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/run_audit.py",
+      "git_blob": "0b719c2e65fde3a42bed51e34b0822d86dcd4a2b",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/run_results.json",
+      "git_blob": "730c461e024d8237d235df4e348319da4a534094",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/INDEPENDENT_REVIEW.md",
+      "git_blob": "3c4120367cc5e0ead920132efe2dc55facc52bef",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/REPORT.md",
+      "git_blob": "058b851a77037f36f9b2cc5b466739cdabdd4aee",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/additional_sources.json",
+      "git_blob": "71d21bbe00bca9c158308be3d874306bbdaf4cd2",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/check_live_rules.py",
+      "git_blob": "f409ef17ab1b21c7f5427833dcaaacb9077d6120",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/check_packet_handoff.py",
+      "git_blob": "9264a229761a3004cf30c8d21ae4c6546066f959",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/independent_packet_checks.json",
+      "git_blob": "8ceeb45186f2f835c825736b79020cb5fffe3630",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/independent_packet_checks.py",
+      "git_blob": "a9e233868d80b23d316c876bfd58f5aee5156df8",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/independent_packet_checks.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/independent_packet_checks.stdout",
+      "git_blob": "8ceeb45186f2f835c825736b79020cb5fffe3630",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/independent_packet_handoff.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/independent_packet_handoff.stdout",
+      "git_blob": "70031150daeaea797954ec4e0b7ac74f250986f4",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/inventory.json",
+      "git_blob": "a12fd1ef7ff3a3cefe9364b414e4f472dabbb6e6",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/live_rules.log",
+      "git_blob": "315be7ca4d41badf30528112869afdbfe4e6d3a0",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/packet_family_sources.json",
+      "git_blob": "e9447f0e58d7ee811049110ca4a64884bc1a7eee",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/packet_handoff.log",
+      "git_blob": "70031150daeaea797954ec4e0b7ac74f250986f4",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/packet_handoff_results.json",
+      "git_blob": "70031150daeaea797954ec4e0b7ac74f250986f4",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/results.json",
+      "git_blob": "315be7ca4d41badf30528112869afdbfe4e6d3a0",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/producer.py",
+      "git_blob": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/GENERAL_PARENT_CONNECTIVITY.md",
+      "git_blob": "922ae44713c6810c5a99716c52ecb37738a880a6",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/campaign.py",
+      "git_blob": "734503b5c127f3085758099aee75d6aa837f6b7c",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/development.py",
+      "git_blob": "5ea0fea62babcc23abfacc540003250d4213c713",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/inherited_binding.py",
+      "git_blob": "528d40b034d670b1ace3c4d75d84d62df3cef923",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/mechanisms.py",
+      "git_blob": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/model.py",
+      "git_blob": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/preserve.py",
+      "git_blob": "001e1fa43c7e5889c60c10361863895f8551f226",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/publication.py",
+      "git_blob": "b3fe67c742ffa51e88dd78913427da6b78ff3109",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/tests/test_campaign.py",
+      "git_blob": "9bfd5287119275b19372c954eeec303317cde049",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/tests/test_publication.py",
+      "git_blob": "c1f043cbd0190d655fa6a9af7ef254d1560ee419",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/tests/test_review.py",
+      "git_blob": "3ce6597e4adce936968a85cac727f7a21aeda8af",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/tests/test_task1.py",
+      "git_blob": "f40877df0229fd65881a8ef37983f80092519f3e",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/tests/test_task2.py",
+      "git_blob": "962e67e2d1d7549fbc85bd1a98032b5308af7a99",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/tests/test_task3.py",
+      "git_blob": "5ce7c032e30fe51827fecebbf5a8a8497bad130f",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/universe.py",
+      "git_blob": "517ab8e20bc364c106e9a9b3ffaac23dc3a3b258",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/verifier.py",
+      "git_blob": "e19999dfd46cd134d8191a59da7b8bf2cdb74b43",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/COUPLED_C3_AUTONOMY_RESULT.md",
+      "git_blob": "65bb41f9b1c19e01775053abb787848032be5600",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/COUPLED_C3_EVENT_INIT_RESULT.md",
+      "git_blob": "61ebfbea1649a5ea28fec0c7de4cbc16f4f70265",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/COUPLED_C3_NATIVE_CONTROL_BOUNDARY.md",
+      "git_blob": "84204cef0faf2ebd5e6a7d41e960d34b649fbb2c",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/COUPLED_C3_NATIVE_INTERFACE_RESULT.md",
+      "git_blob": "f027b1c98a8f20032b835265aa651dfc1dc1bdbb",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/COUPLED_C3_NATIVE_RECORD_ORIGIN_DEPENDENCIES.md",
+      "git_blob": "1f954715e39a3298ca26d236846c59438fb24f01",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/core_autonomy/producer.py",
+      "git_blob": "ca404cc92c8ae110d575ed428743cd69a1861f3e",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/core_readout/pins.py",
+      "git_blob": "15968c097ff8e3d6a663e64d9e4d83846b79a8ce",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/core_readout/producer.py",
+      "git_blob": "b0a71f89ba2cb02bf4ea2f485c07f56ee292405e",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/inherited_event_record_reconciliation/RECONCILIATION.md",
+      "git_blob": "cdd69068a63855f244804c4d660def2cb6937e9a",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_1317_trackB_v77_RESULT.md",
+      "git_blob": "6930332f71b5a7a7d1e06045daba7f0d78aefa3c",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-08_1645_trackB_v78_RESULT.md",
+      "git_blob": "e3ee0e25699ea8de1b035496ebda65071e0a6bce",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-09_1040_trackB_v85_RESULT.md",
+      "git_blob": "6c1f1a6c31fb400332437ccd47d5fb2c0891fb3b",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-09_1249_trackB_v86_RESULT.md",
+      "git_blob": "a654d9456cc9547938aded1cd6ca4ea5c3b8919e",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/2026-12-09_1848_trackB_v89_RESULT.md",
+      "git_blob": "370e544290bf6f762418ccb45f3bf5a339a2a858",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/loop-results/AXIOM_AUDIT.md",
+      "git_blob": "818e128bb5eee68b7ca5e008fdc6f2b12cf96706",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/native_action_eligibility_screen/RESULT.md",
+      "git_blob": "ab7292e5a1bef2b63659509f0dda191eec4d712b",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/native_joint_source_audit/ADJUDICATION.md",
+      "git_blob": "2dcb74c47022db10753b4e1556f0f11837e8a860",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/native_record_writer_trace/ASSESSMENT.md",
+      "git_blob": "d9896af3c7ffb7928c43e7481cf85ceb01f44dcd",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/pipeline_handoff/producer.py",
+      "git_blob": "4c0a668700c172da206f65c9d29d6e6d7f6a8bf9",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/reactive_handoff/producer.py",
+      "git_blob": "a0be1f5adb1d291b4bd23af4408e7d2f8f3e3aa1",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/record_consumer_trace/NATIVE_STATE_RECORD_INTERFACE.md",
+      "git_blob": "e14824cb24f049882d41f416e0728ea075898274",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/record_consumer_trace/TRACE.md",
+      "git_blob": "19605ddf5a91c6607c9621796daffcbaf3d31978",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/research/physical-bridge/selective_record_consumer/RESULT.md",
+      "git_blob": "e18e03efff4cec2ec4f65cfef6f12915f0de5d7c",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/v15/v15.11/REPORT.md",
+      "git_blob": "255a62a329cc4ebb445122a8c5602df6e2dabc9c",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/source_expansion/source_cache/ResearchHistory/UQCF-GEM/v15/v15.11/ontology_continuity_audit.py",
+      "git_blob": "8871e50f19322adbb62f34ea3837ba8e6cb16c8b",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/strictness/REPORT.md",
+      "git_blob": "e95e5a0d05e66032c49745c2dc95022d35f2a534",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/strictness/check_strictness.py",
+      "git_blob": "d1dd6857f1dc180b8e23e665eb9ab62c19491ef8",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/strictness/results.json",
+      "git_blob": "e85ed76131d1fa18263d0d6d4f9e66163de562a7",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/strictness/review.md",
+      "git_blob": "ed299c320b2af8dc48cce0ed7b17088a582c1f8a",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/strictness/run.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/strictness/run.stdout",
+      "git_blob": "e85ed76131d1fa18263d0d6d4f9e66163de562a7",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/REPORT.md",
+      "git_blob": "b007e3065bd7e6821c0cc6cd71d1e2298b6da40b",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/check_one_use.py",
+      "git_blob": "9e09b24b8dba95fdee6e3312b70fd1cacbbe545c",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/results.json",
+      "git_blob": "ed60813c5f7d017015fb9058e58e0b75b3e72434",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/run.stderr",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/run.stdout",
+      "git_blob": "ed60813c5f7d017015fb9058e58e0b75b3e72434",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/source/atomic_actualization.py",
+      "git_blob": "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/source/defect_handoff.py",
+      "git_blob": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/source/julia_recurrence.py",
+      "git_blob": "77aad0be9d03cfa8e6284a7ded3904852e60922d",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/source/primitive_systemhood.py",
+      "git_blob": "3c1fc14d8843cb5c24110291b47203098a880f0d",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/source/record_dilation.py",
+      "git_blob": "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/source/subspace_holonomy.py",
+      "git_blob": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_rule_resolution/writer_inverse/source_inventory.json",
+      "git_blob": "9d4decc160c334ec1ef605b77bc15ce32d0e7ded",
+      "exact_content_equal": true,
+      "match": true
+    },
+    {
+      "path": ".github/workflows/uqcf-native-rule-resolution.yml",
+      "git_blob": "648fbd9c2b55c60c0fa7a543950ee38583c58c83",
+      "exact_content_equal": true,
+      "match": true
+    }
+  ]
+}
