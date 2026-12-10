@@ -1,0 +1,116 @@
+{
+  "source_commit": "57f1af8cd95c878d4102c103eddef7e4411045cd",
+  "source_blob_pins": {
+    "unbounded_source.py": "e00df2e301952f1e07b303c213a014abc2d641fd",
+    "study_source.py": "883ef02cb68d3b6bd87bff4248cee7b146cc242b"
+  },
+  "depth2_loss_sequence": [
+    [
+      "C2",
+      "x",
+      false
+    ],
+    [
+      "C1",
+      "x",
+      false
+    ]
+  ],
+  "matched_added_x_source_child_loss_sequence": [],
+  "tenrow_pass_menus": [
+    [
+      [
+        1,
+        "x",
+        true
+      ]
+    ],
+    [
+      [
+        2,
+        "x",
+        true
+      ]
+    ],
+    []
+  ],
+  "tenrow_block_menus": [
+    [
+      [
+        1,
+        "x",
+        true
+      ]
+    ],
+    []
+  ],
+  "stock_initial_loss_policy_on_tenrow_both": [
+    [],
+    []
+  ],
+  "seventeen_row_compare_responses": [
+    [
+      [
+        [
+          6,
+          "a",
+          true
+        ],
+        [
+          [
+            2,
+            "a",
+            true
+          ]
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          2,
+          "a",
+          true
+        ],
+        []
+      ]
+    ],
+    [
+      [
+        [
+          2,
+          "x",
+          false
+        ],
+        [
+          [
+            1,
+            "x",
+            false
+          ]
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          "x",
+          false
+        ],
+        []
+      ]
+    ]
+  ],
+  "stock_main_depths_checked": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "verification": "PASS",
+  "scope": "existing results replicated by hash-pinned source excerpts"
+}

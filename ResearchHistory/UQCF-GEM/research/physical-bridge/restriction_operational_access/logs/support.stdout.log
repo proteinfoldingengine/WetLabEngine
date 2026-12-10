@@ -1,0 +1,76 @@
+{
+  "joint_decoder": {
+    "baseline_probability": "0",
+    "after_nonselective_local_projection": "1/2",
+    "conditional_receiver_initial": "Matrix([[1/2, 0], [0, 1/2]])",
+    "receiver_marginal_unchanged_before_decoder": true,
+    "baseline_joint_rank": 1,
+    "after_joint_rank": 2,
+    "unnormalized_branch_flag_weights": [
+      "1/4",
+      "1/4"
+    ],
+    "joint_unitary_supplied": true
+  },
+  "qutrit_projection": {
+    "initial_rank": 1,
+    "selected_rank": 1,
+    "initial_flag_probability": "0",
+    "selected_branch_weight": "1/2",
+    "selected_flag_probability": "1/2",
+    "unread_flag_probability": "1/2",
+    "selected_support_is_subset": false
+  },
+  "all_assertions_passed": true
+}
+{
+  "archive_writer_reconstruction": {
+    "coherent_rank": 3,
+    "sharp_pointer_branch_ranks": [
+      2,
+      2,
+      2
+    ],
+    "sharp_pointer_unread_rank": 6,
+    "sharp_pointer_dark_sector_after": "1/2",
+    "stock_coordinate_branch_ranks": [
+      3,
+      3,
+      3
+    ],
+    "stock_coordinate_unread_rank": 6,
+    "stock_coordinate_dark_sector_after": "1/4",
+    "stock_branch_probabilities": [
+      "187/432",
+      "121/432",
+      "31/108"
+    ],
+    "stock_joint_flag_conditional": [
+      "29/374",
+      "95/242",
+      "23/62"
+    ]
+  },
+  "additional_assertions_passed": true
+}
+{
+  "support_certificate": {
+    "future_complete_instrument_branches": 3,
+    "branchwise_dominance_and_exact_darkness": true
+  },
+  "archive_local_flags": {
+    "record_marginal_rank": 3,
+    "carrier_marginal_rank": 3,
+    "record_leading_principal_minors": [
+      "29/216",
+      "833/15552",
+      "1027/157464"
+    ],
+    "carrier_leading_principal_minors": [
+      "79/108",
+      "1027/11664",
+      "79/6561"
+    ],
+    "all_assertions_passed": true
+  }
+}

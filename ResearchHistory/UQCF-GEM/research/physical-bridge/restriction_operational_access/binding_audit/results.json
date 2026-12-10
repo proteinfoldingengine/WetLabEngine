@@ -1,0 +1,91 @@
+{
+  "source_blob_sha": "9ecbd92ccde7c8e60b245d5939551ed02e384ae0",
+  "source_blob_sha_verified_from_local_bytes": "9ecbd92ccde7c8e60b245d5939551ed02e384ae0",
+  "source_frozen_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "exact_Q_matrix_units": 36,
+  "exact_quiet_matrix_units": 9,
+  "original_source_numeric_full_matrix_units": 81,
+  "max_original_source_comparison_error": 3.3306690738754696e-16,
+  "deficit_before": "1/4",
+  "quiet_joint_rank": 3,
+  "disturbed_joint_rank": 6,
+  "quiet_carrier": "Matrix([[79/108, 0, 0], [0, 13/108, -1/27], [0, -1/27, 4/27]])",
+  "quiet_record": "Matrix([[29/216, 2/27, 13/216], [2/27, 95/216, 79/216], [13/216, 79/216, 23/54]])",
+  "deficit_after": "1/16",
+  "jump_probability_disturbed": "3/16",
+  "carrier_before": "Matrix([[79/108, 0, 0], [0, 13/108, -1/27], [0, -1/27, 4/27]])",
+  "carrier_after": "Matrix([[79/108, 0, 0], [0, 13/108, -11/432], [0, -11/432, 4/27]])",
+  "closure_probability_before": "485/3888",
+  "closure_probability_after": "235/1944",
+  "record_before": "Matrix([[29/216, 1/27, 13/432], [1/27, 95/216, 79/432], [13/432, 79/432, 23/54]])",
+  "record_after": "Matrix([[29/216, 7/108, 91/1728], [7/108, 95/216, 553/1728], [91/1728, 553/1728, 23/54]])",
+  "route_resolved_quiet_trace_distance": "2/27",
+  "route_resolved_disturbed_deficit": "1/16",
+  "permutation_tests": [
+    {
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "Q_bad_matrix_units": 0,
+      "E_witness_Frobenius_sq": "0"
+    },
+    {
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "Q_bad_matrix_units": 0,
+      "E_witness_Frobenius_sq": "32/81"
+    },
+    {
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "Q_bad_matrix_units": 0,
+      "E_witness_Frobenius_sq": "32/81"
+    },
+    {
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "Q_bad_matrix_units": 0,
+      "E_witness_Frobenius_sq": "0"
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "Q_bad_matrix_units": 0,
+      "E_witness_Frobenius_sq": "0"
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "Q_bad_matrix_units": 0,
+      "E_witness_Frobenius_sq": "32/81"
+    }
+  ],
+  "phase_changed_carrier_difference": "Matrix([[0, 0, 0], [0, 0, -1/144], [0, -1/144, 0]])",
+  "phase_changed_deficit": "1/16",
+  "phase_changed_closure_probability": "479/3888",
+  "loss_only_coordinate_resolution_quiet_fixed": true,
+  "loss_only_coordinate_resolution_deficit": "1/16",
+  "loss_only_coordinate_resolution_carrier": "Matrix([[79/108, 0, 0], [0, 13/108, -25/864], [0, -25/864, 4/27]])",
+  "loss_only_coordinate_resolution_closure_probability": "949/7776",
+  "common_loss_restricted_Kraus_rank": 2,
+  "resolved_loss_restricted_Kraus_rank": 4,
+  "resolved_loss_full_Kraus_rank": 7,
+  "all_assertions_passed": true
+}
