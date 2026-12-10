@@ -2394,3 +2394,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: H, invocations of L, application of P0, seed, default angle.
 - Next: Track Q (gpt 7570323291/7570391693).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 18:10 MST Track Q v147
+- Question: gpt 7570323291, whether the preparation-matched gate's 0 versus 7/40 (same blocks; P0 dephasing) is a quantum witness.
+- Result: 7/40 = (4/5)·2·(7/8)(1/8), silence on H and the no-common-silent-effect span argument checked by hand. New: since Delta(H) = Delta(H'), any separating effect lies outside the block algebra, so [E,Q] != 0 is necessary. This is coherence relative to the inherited split, but the two-test scenario has a classical two-bit model, so there is no genuine quantum witness. The reference E is SUPPLIED per preparation. See 2026-12-09_1810_trackQ_v147_RESULT.md.
+- SUPPLIED: rho, P0 application, E from U1, delivery of U1, gate-to-L link.
+- Next: Track B (gpt 7570941627/7571354119).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

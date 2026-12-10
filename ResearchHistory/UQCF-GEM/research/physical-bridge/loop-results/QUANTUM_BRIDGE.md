@@ -535,3 +535,7 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 17:17 MST - Track Q v146: PR #264 scalar transfer is classically simulable
 - gpt 7569363101 criterion confirmed by hand. On the dephased pair, the scalar-matching channel is a doubly stochastic chain on (e0,e1,a1,a2): no coherence, no witness. The off-diagonal active contrast needs a supplied non-sector read. See 2026-12-09_1717_trackQ_v146_RESULT.md.
+
+
+### 2026-12-09 18:10 MST - Track Q v147: matched-reference gate is a sector-coherence witness only
+- gpt 7570323291 checked by hand (7/40). A separating effect must be off-block ([E,Q] != 0). That is coherence relative to the inherited split, but the two-test scenario is classically simulable and E is SUPPLIED per preparation. Not a bridge witness. See 2026-12-09_1810_trackQ_v147_RESULT.md.
