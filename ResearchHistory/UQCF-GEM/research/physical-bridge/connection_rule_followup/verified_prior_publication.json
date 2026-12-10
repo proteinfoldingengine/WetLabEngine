@@ -1,0 +1,43 @@
+{
+  "adverse_evidence_preserved": true,
+  "frozen_sha": "c9c42bd22ec927cd336066cca908c984f9971ee4",
+  "immutable_readback": [
+    {
+      "blob": "f62ac2198c0921aba48792a5d7199e053bca1d1a",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/restriction_operational_access/README.md",
+      "sha256": "92279ac545da17ad4279c78937a3de45829545d59bfaf40224c0e9e4af345581"
+    },
+    {
+      "blob": "3777699c5dd56f0e493ad7da59c2974a6905b6b8",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/restriction_operational_access/SOURCE.md",
+      "sha256": "a1d195b0631e346494a690647d763a9e997d1172cc22834866804ba78d941e1f"
+    },
+    {
+      "blob": "4a7b66f639eeebea259d0418450b9ee3c9521ea1",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/restriction_operational_access/restriction_math/PROOF_REPORT.md",
+      "sha256": "214236a2975a5bba3c9dd83278601834a996dc698739cfcea82788813cca8c37"
+    },
+    {
+      "blob": "116ad9c2cdd14e6e8d96a3fd128694d24bedf509",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/restriction_operational_access/binding_audit/REPORT.md",
+      "sha256": "e4bdf27cb8d5aa2b9a55c0148435a23206c607ba55f859bf75db82f46a32bf62"
+    },
+    {
+      "blob": "751ae29971d4544e4475397294f468b3ddd78051",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/restriction_operational_access/run_results.json",
+      "sha256": "611c292e1882545894a4be6231e138f3d37d5fc559ccead86dd035d61ac903a1"
+    },
+    {
+      "blob": "d5c10d92ece58659b9a6a4215612dd3d38033c4a",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/restriction_operational_access/MANIFEST.json",
+      "sha256": "c6039eba11351cc6c9bd09f59e3c4a2e0822b7a1a249ba5c6ff024c66716be5e"
+    }
+  ],
+  "model": "gemini-3.1-pro-preview",
+  "native_bridge_status": "NOT_DERIVED",
+  "physical_result_claimed": false,
+  "response_sha256": "fe821c4b65982b739ef74409fa189bda12959c6da38befe7b5bb0fc1495d9a00",
+  "review_verdict": "ACCEPTED",
+  "status": "PASS",
+  "workflow_sha": "d8a8fdbfc3d510bdaff085d19bf23b05c3da63e5"
+}
