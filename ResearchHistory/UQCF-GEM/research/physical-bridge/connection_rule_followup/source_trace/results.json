@@ -1,0 +1,276 @@
+{
+  "scope": "36 named source files, direct calls plus narrow original-helper domain tests",
+  "source_files_verified": 36,
+  "direct_calls": [
+    {
+      "file": "closure_descent.py",
+      "caller": "<module>.loop_holonomy",
+      "callee": "direct_rotation",
+      "line": 54,
+      "expression": "direct_rotation(p, q)"
+    },
+    {
+      "file": "event_commutant_handoff.py",
+      "caller": "<module>.result_packet",
+      "callee": "global_writer",
+      "line": 293,
+      "expression": "global_writer(1, 0)"
+    },
+    {
+      "file": "event_commutant_handoff.py",
+      "caller": "<module>.result_packet",
+      "callee": "global_writer",
+      "line": 294,
+      "expression": "global_writer(2, 1)"
+    },
+    {
+      "file": "event_geometry.py",
+      "caller": "<module>.triangle_holonomy",
+      "callee": "canonical_transport",
+      "line": 47,
+      "expression": "canonical_transport(r, p)"
+    },
+    {
+      "file": "event_geometry.py",
+      "caller": "<module>.triangle_holonomy",
+      "callee": "canonical_transport",
+      "line": 47,
+      "expression": "canonical_transport(q, r)"
+    },
+    {
+      "file": "event_geometry.py",
+      "caller": "<module>.triangle_holonomy",
+      "callee": "canonical_transport",
+      "line": 47,
+      "expression": "canonical_transport(p, q)"
+    },
+    {
+      "file": "predictive_consumer.py",
+      "caller": "<module>.full_qutrit_closure_amplitude",
+      "callee": "active_event_projectors",
+      "line": 38,
+      "expression": "active_event_projectors()"
+    },
+    {
+      "file": "predictive_consumer.py",
+      "caller": "<module>.event_readings",
+      "callee": "active_event_projectors",
+      "line": 70,
+      "expression": "active_event_projectors()"
+    },
+    {
+      "file": "predictive_consumer.py",
+      "caller": "<module>.result_packet",
+      "callee": "qutrit_absorbing_channel_kraus",
+      "line": 181,
+      "expression": "qutrit_absorbing_channel_kraus(m)"
+    },
+    {
+      "file": "subspace_holonomy.py",
+      "caller": "<module>.loop_holonomy",
+      "callee": "direct_rotation",
+      "line": 56,
+      "expression": "direct_rotation(p, q)"
+    },
+    {
+      "file": "verify_record_dilation.py",
+      "caller": "<module>",
+      "callee": "coordinate_plane_instrument",
+      "line": 20,
+      "expression": "coordinate_plane_instrument()"
+    },
+    {
+      "file": "verify_record_dilation.py",
+      "caller": "<module>",
+      "callee": "isometry_from_kraus",
+      "line": 31,
+      "expression": "isometry_from_kraus(kraus)"
+    },
+    {
+      "file": "test_record_dilation.py",
+      "caller": "<module>.test_coordinate_plane_instrument_is_normalized_and_has_minimal_pointer_rank_three",
+      "callee": "coordinate_plane_instrument",
+      "line": 21,
+      "expression": "coordinate_plane_instrument()"
+    },
+    {
+      "file": "test_record_dilation.py",
+      "caller": "<module>.test_coordinate_plane_instrument_is_normalized_and_has_minimal_pointer_rank_three",
+      "callee": "isometry_from_kraus",
+      "line": 25,
+      "expression": "isometry_from_kraus(kraus)"
+    },
+    {
+      "file": "test_record_dilation.py",
+      "caller": "<module>.test_symmetric_pin_pointer_state_has_exact_overlap_pattern",
+      "callee": "coordinate_plane_instrument",
+      "line": 32,
+      "expression": "coordinate_plane_instrument()"
+    },
+    {
+      "file": "test_record_dilation.py",
+      "caller": "<module>.test_fourier_readout_detects_coherence_destroyed_by_record_dephasing",
+      "callee": "coordinate_plane_instrument",
+      "line": 48,
+      "expression": "coordinate_plane_instrument()"
+    },
+    {
+      "file": "test_record_dilation.py",
+      "caller": "<module>.test_system_channel_preserves_populations_and_halves_coherences",
+      "callee": "coordinate_plane_instrument",
+      "line": 62,
+      "expression": "coordinate_plane_instrument()"
+    },
+    {
+      "file": "test_record_dilation.py",
+      "caller": "<module>.test_symmetric_pointer_witness_is_orientation_blind",
+      "callee": "coordinate_plane_instrument",
+      "line": 99,
+      "expression": "coordinate_plane_instrument()"
+    },
+    {
+      "file": "verify_primitive_systemhood.py",
+      "caller": "<module>.main",
+      "callee": "polar_split",
+      "line": 54,
+      "expression": "polar_split(two_amplitude, p0)"
+    },
+    {
+      "file": "verify_primitive_systemhood.py",
+      "caller": "<module>.main",
+      "callee": "direct_rotation",
+      "line": 57,
+      "expression": "direct_rotation(p1, p0)"
+    },
+    {
+      "file": "verify_primitive_systemhood.py",
+      "caller": "<module>.main",
+      "callee": "direct_rotation",
+      "line": 57,
+      "expression": "direct_rotation(p0, p1)"
+    },
+    {
+      "file": "verify_primitive_systemhood.py",
+      "caller": "<module>.main",
+      "callee": "sequential_unnormalized",
+      "line": 71,
+      "expression": "sequential_unnormalized(carrier, history)"
+    },
+    {
+      "file": "verify_relative_commutant.py",
+      "caller": "<module>",
+      "callee": "active_qutrit_projectors",
+      "line": 19,
+      "expression": "active_qutrit_projectors()"
+    },
+    {
+      "file": "verify_event_geometry.py",
+      "caller": "<module>.main",
+      "callee": "canonical_transport",
+      "line": 41,
+      "expression": "canonical_transport(p, q)"
+    },
+    {
+      "file": "verify_event_geometry.py",
+      "caller": "<module>.main",
+      "callee": "canonical_transport",
+      "line": 42,
+      "expression": "canonical_transport(q, p)"
+    },
+    {
+      "file": "verify_subspace_holonomy.py",
+      "caller": "<module>.main",
+      "callee": "polar_split",
+      "line": 60,
+      "expression": "polar_split(branch_amplitude, p0)"
+    },
+    {
+      "file": "historical_coherent_records.py",
+      "caller": "<module>.event_gate",
+      "callee": "controller_gate",
+      "line": 75,
+      "expression": "controller_gate(event, wrong)"
+    },
+    {
+      "file": "historical_coherent_records.py",
+      "caller": "<module>.encoding",
+      "callee": "event_gate",
+      "line": 85,
+      "expression": "event_gate(event, wrong)"
+    },
+    {
+      "file": "historical_coherent_records.py",
+      "caller": "<module>.audit",
+      "callee": "encoding",
+      "line": 208,
+      "expression": "encoding(schedule)"
+    },
+    {
+      "file": "historical_coherent_records.py",
+      "caller": "<module>.audit",
+      "callee": "event_gate",
+      "line": 216,
+      "expression": "event_gate(schedule[index - 1])"
+    },
+    {
+      "file": "historical_coherent_records.py",
+      "caller": "<module>.audit",
+      "callee": "encoding",
+      "line": 233,
+      "expression": "encoding(prior.schedules()[0])"
+    },
+    {
+      "file": "historical_coherent_records.py",
+      "caller": "<module>.audit",
+      "callee": "encoding",
+      "line": 234,
+      "expression": "encoding(prior.schedules()[0], True)"
+    },
+    {
+      "file": "historical_coherent_records.py",
+      "caller": "<module>.visual_payload",
+      "callee": "encoding",
+      "line": 254,
+      "expression": "encoding(schedule)"
+    },
+    {
+      "file": "historical_coherent_records.py",
+      "caller": "<module>.main",
+      "callee": "encoding",
+      "line": 273,
+      "expression": "encoding(prior.schedules()[0])"
+    }
+  ],
+  "transport_metric_rank": 3,
+  "transport_metric_nullity": 6,
+  "expected_rejections": [
+    {
+      "test": "direct_rotation(S,T)",
+      "exception": "direct rotation requires I-(P-Q)^2 to be positive definite"
+    },
+    {
+      "test": "canonical_transport(v0,w0)",
+      "exception": "canonical transport requires distinct nonorthogonal rays"
+    },
+    {
+      "test": "canonical_transport(v1,w1)",
+      "exception": "canonical transport requires distinct nonorthogonal rays"
+    },
+    {
+      "test": "canonical_transport(v2,w2)",
+      "exception": "canonical transport requires distinct nonorthogonal rays"
+    },
+    {
+      "test": "polar_split(VJdagger,T)",
+      "exception": "amplitude is not invertible on the supplied support"
+    },
+    {
+      "test": "polar_split(S_times_T,T)",
+      "exception": "amplitude is not invertible on the supplied support"
+    }
+  ],
+  "supplied_intermediate_transport_error": 1.6961851381078707e-15,
+  "all_assertions_passed": true,
+  "native_caller_found": false,
+  "archive_wide_absence_proved": false
+}

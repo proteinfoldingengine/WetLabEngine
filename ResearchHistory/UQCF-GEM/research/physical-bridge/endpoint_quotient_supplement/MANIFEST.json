@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_INPUT",
+  "authoritative_source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "source_blobs": {
+    "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/model.py": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8",
+    "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/mechanisms.py": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+    "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/universe.py": "517ab8e20bc364c106e9a9b3ffaac23dc3a3b258",
+    "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/verifier.py": "e19999dfd46cd134d8191a59da7b8bf2cdb74b43"
+  },
+  "files": {
+    "RESULT.md": "4d7ba72079b781f9f05285c6775b3f180b1afa91b4c27a4b8a2e60f58d9fde43",
+    "verify_endpoint_quotient.py": "071758b7eec81664491d506ef4211836a90e37fc284e6ccf3ffc8c8e75d53e87"
+  },
+  "verification_domain": "Only the three literal fixtures in RESULT.md; no numbered or statistical campaign",
+  "native_bridge_status": "NOT_DERIVED"
+}

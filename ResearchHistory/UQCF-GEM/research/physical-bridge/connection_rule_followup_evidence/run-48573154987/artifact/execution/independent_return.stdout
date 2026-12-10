@@ -1,0 +1,97 @@
+{
+  "all_assertions_passed": true,
+  "assertion_count": 768,
+  "independent_reconstruction": true,
+  "imports_other_agent_or_archive_code": false,
+  "g": "3/4",
+  "joint_dimension": 9,
+  "full_covariance": [
+    {
+      "pi": [
+        0,
+        1,
+        2
+      ],
+      "sign": 1,
+      "matrix_units_checked": 81
+    },
+    {
+      "pi": [
+        0,
+        2,
+        1
+      ],
+      "sign": -1,
+      "matrix_units_checked": 81
+    },
+    {
+      "pi": [
+        1,
+        0,
+        2
+      ],
+      "sign": -1,
+      "matrix_units_checked": 81
+    },
+    {
+      "pi": [
+        1,
+        2,
+        0
+      ],
+      "sign": 1,
+      "matrix_units_checked": 81
+    },
+    {
+      "pi": [
+        2,
+        0,
+        1
+      ],
+      "sign": 1,
+      "matrix_units_checked": 81
+    },
+    {
+      "pi": [
+        2,
+        1,
+        0
+      ],
+      "sign": -1,
+      "matrix_units_checked": 81
+    }
+  ],
+  "jump_probability": "3/16",
+  "residual_T_weight": "1/16",
+  "S_weight": "15/16",
+  "E_weight": "0",
+  "output_rank": 6,
+  "carrier_matrix": "Matrix([[79/108, 0, 0], [0, 13/108, -53/1728], [0, -53/1728, 4/27]])",
+  "carrier_coherence_relative_to_H": "53/128",
+  "closure_before": "485/3888",
+  "closure_after": "1907/15552",
+  "closure_drop": "11/5184",
+  "loss_Kraus_rank": 2,
+  "total_Kraus_rank": 3,
+  "ordinary_environment_dimension": 3,
+  "full_dilation_output_dimension": 27,
+  "Gram_rank_examples": [
+    {
+      "c": "1",
+      "loss_rank": 1,
+      "total_Kraus_rank_g_positive": 2
+    },
+    {
+      "c": "-1/2",
+      "loss_rank": 2,
+      "total_Kraus_rank_g_positive": 3
+    },
+    {
+      "c": "0",
+      "loss_rank": 3,
+      "total_Kraus_rank_g_positive": 4
+    }
+  ],
+  "g_zero_total_Kraus_rank": 1,
+  "resource_condition": "The 3-dimensional pointer environment and its invariant pure blank must actually be available. Neither resource availability nor g nor the call is derived."
+}

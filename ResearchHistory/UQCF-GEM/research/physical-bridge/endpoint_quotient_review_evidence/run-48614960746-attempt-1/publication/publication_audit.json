@@ -1,0 +1,56 @@
+{
+  "adverse_evidence_preserved": true,
+  "authoritative_source_sha": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "frozen_sha": "e02acc2af7ee8abdf41040b7701200ef398a305c",
+  "immutable_readback": [
+    {
+      "blob": "0faa6691c8d60856f0a735f2d04c2ca64112e049",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/endpoint_quotient_supplement/RESULT.md",
+      "ref": "e02acc2af7ee8abdf41040b7701200ef398a305c",
+      "sha256": "4d7ba72079b781f9f05285c6775b3f180b1afa91b4c27a4b8a2e60f58d9fde43"
+    },
+    {
+      "blob": "5c233b83bf93023a03546f51f59dac7d7be7ab05",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/endpoint_quotient_supplement/verify_endpoint_quotient.py",
+      "ref": "e02acc2af7ee8abdf41040b7701200ef398a305c",
+      "sha256": "071758b7eec81664491d506ef4211836a90e37fc284e6ccf3ffc8c8e75d53e87"
+    },
+    {
+      "blob": "e462aaa279caee69654d20ae738043c0a6cb603a",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/endpoint_quotient_supplement/MANIFEST.json",
+      "ref": "e02acc2af7ee8abdf41040b7701200ef398a305c",
+      "sha256": "0bc5337a9686cffbcedb5eba462c21b1b6068ee9d7d50a3c5800c5ff749b4e48"
+    },
+    {
+      "blob": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8",
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/model.py",
+      "ref": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+      "sha256": "3c01f1f348d1d9bc4a4b4ad6b501d41db24b02e54cfe8cd394eeac80152bbee7"
+    },
+    {
+      "blob": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/mechanisms.py",
+      "ref": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+      "sha256": "6a54d4fbb6d26b7f07e08e62e42afabaeb45b12995a5686ec25d13942f85dbdb"
+    },
+    {
+      "blob": "517ab8e20bc364c106e9a9b3ffaac23dc3a3b258",
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/universe.py",
+      "ref": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+      "sha256": "acae5a97c27549cc12908adc662a54e77319f3c493707c35b9d5c18c4737f52f"
+    },
+    {
+      "blob": "e19999dfd46cd134d8191a59da7b8bf2cdb74b43",
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/verifier.py",
+      "ref": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+      "sha256": "19f3cb383e3976a72285ad30a0cd5a52a74b4b7f2e9a86653a2f8ecfbaaac150"
+    }
+  ],
+  "model": "gemini-3.1-pro-preview",
+  "native_bridge_status": "NOT_DERIVED",
+  "physical_result_claimed": false,
+  "response_sha256": "17485849f7f6af3feeef5ed912415e1c98fd03be0a8f54c0b89358a76df4c3cb",
+  "review_verdict": "ACCEPTED",
+  "status": "PASS",
+  "workflow_sha": "5785e39ea0b3ca3a4c4180b1636993fe46136486"
+}

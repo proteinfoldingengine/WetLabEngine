@@ -1,0 +1,32 @@
+{
+  "counterexamples": [
+    "The g=0 idle channel satisfies all listed static premises (CPTP, covariance, quietness, population preservation), proving that these premises do not logically force a nonzero interaction.",
+    "The full Petz recovery map attenuates intact logical coherences, serving as a counterexample to using standard Petz recovery directly as the physical law.",
+    "The intermediate noncommuting event breaks the first record's exclusion relation, showing it cannot serve as a quiet-preserving continuation of the original pair."
+  ],
+  "findings": [
+    "Re-derivation confirms complete positivity, trace preservation, quiet fixation, covariance, population preservation, and the g=3/4 numerical consequences of the phase-free formula for \u03a6_g.",
+    "The formula genuinely removes the arbitrary J-to-V phase binding. However, it still strictly requires the inherited tensor factorization, the joint projector T, an environment interface, routing, a chosen nonzero g, and an explicit invocation.",
+    "The Petz identity on the T restriction is mathematically correct. The inference from this identity to a physical law is invalid because the full Petz map attenuates intact logical off-diagonals by 5/6; the candidate must artificially splice identity survival on S to recovery on T.",
+    "The ordinary-pointer representation correctly selects c=-1/2, but only under the explicitly stated equivariant-dilation premises with an invariant pure blank. Hilbert-space dimension alone does not force this selection.",
+    "The source-constructor assembly is a supplied harness that provides P=S+E, the route, arguments, and calls. It demonstrates conditional reuse, not a native caller.",
+    "The zero-leakage theorem is correct: exact preservation of the first record's exclusion forces every middle carrier-only Kraus operator to be diagonal, which commutes with the writers and yields zero final signed-record probability. The coefficient bound is correct under the exact assumption of a carrier-only CPTP map applied to the prepared state H.",
+    "Claim A is verified: a second stock writer yields a fixed joint sign read, and the pulled-back branch is exactly J^\u2020/\u221a6 on the complete Q support.",
+    "Claim B is verified: the antisymmetric pullback is exactly T/2. The U=D^\u2020 F D assembly is unitary, has the two stated actions, satisfies U^2=I, and reduces to the g=1 return on Q after tracing the fresh pointer. The fresh blank, exchange, factor access, and record disposal are supplied resources.",
+    "Claim C is verified: the separable-input entanglement theorem holds for every g>0. The output matrix element \u03c1_{jk}(b^2/2 + g/16), carrier partial transpose, zero diagonal block, and the 5/864 negative weight at g=3/4 are exactly correct.",
+    "A pointer-only CPTP channel fixing all three nonorthogonal spanning v_j rays must act as the identity on their span due to Stinespring dilation constraints, confirming the necessity of a joint operation."
+  ],
+  "limitations": [
+    "The strongest defensible result is the mathematical existence of a conditional, resource-dependent joint-interaction return channel and a reversible defect export construction.",
+    "The first unsupported correspondence is the identification and invocation of an inherited joint record-accessing operation on the live provenance-bound object.",
+    "Hilbert-space capacity (e.g., a 3D environment) must not be identified with an inherited accessible resource; the invariant blank and coupling must be explicitly supplied.",
+    "The mathematical existence of the return channel does not derive a physical probability law, a receiver, or a durable record disposal mechanism."
+  ],
+  "missing_assumptions": [
+    "The physical binding, native caller, and event schedule are missing; the mathematical existence of a channel does not supply its invocation.",
+    "The LOCC/separable-channel exclusion requires the specific R-C partition and assumes no prior shared entanglement between the record and carrier.",
+    "The U=D^\u2020 F D construction requires a supplied blank pointer, tensor embeddings, and an explicit invocation.",
+    "The zero-leakage bound assumes a carrier-only CPTP map and the specific prepared state H."
+  ],
+  "verdict": "ACCEPTED"
+}

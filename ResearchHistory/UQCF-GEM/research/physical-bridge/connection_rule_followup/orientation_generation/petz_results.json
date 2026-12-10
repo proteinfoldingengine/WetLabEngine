@@ -1,0 +1,450 @@
+{
+  "scope": "mathematical Petz map and separately glued quiet-return diagnostic",
+  "reference": "sigma=S/3",
+  "noise": "N=(id+Delta_R)/2",
+  "reference_noise_image": "(3S+T)/12",
+  "inverse_sqrt_on_Q": "2S+2sqrt(3)T",
+  "Petz_formula": "R(Y)=S N(D Y D) S/3",
+  "Petz_completeness": "sum_i R_i_dagger R_i=Q",
+  "Petz_trace_preserving_domain": "Q-supported input operators",
+  "Petz_global_9D_behavior": "trace decreases on E=I-Q; no full TP extension chosen",
+  "reference_recovered_exactly": true,
+  "Q_matrix_unit_checks": [
+    {
+      "unit": [
+        0,
+        0
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        0,
+        1
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        0,
+        2
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        0,
+        3
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        0,
+        4
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        0,
+        5
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        1,
+        0
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        1,
+        1
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        1,
+        2
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        1,
+        3
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        1,
+        4
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        1,
+        5
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        2,
+        0
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        2,
+        1
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        2,
+        2
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        2,
+        3
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        2,
+        4
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        2,
+        5
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        3,
+        0
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        3,
+        1
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        3,
+        2
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        3,
+        3
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        3,
+        4
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        3,
+        5
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        4,
+        0
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        4,
+        1
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        4,
+        2
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        4,
+        3
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        4,
+        4
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        4,
+        5
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        5,
+        0
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        5,
+        1
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        5,
+        2
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        5,
+        3
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        5,
+        4
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    },
+    {
+      "unit": [
+        5,
+        5
+      ],
+      "trace_preserved": true,
+      "Kraus_formula_matches": true,
+      "T_restriction_partial_trace_identity": true
+    }
+  ],
+  "quiet_logical_matrix_unit_checks": [
+    {
+      "logical_unit": [
+        0,
+        0
+      ],
+      "quiet_fixed": true,
+      "off_diagonal_factor": "1"
+    },
+    {
+      "logical_unit": [
+        0,
+        1
+      ],
+      "quiet_fixed": false,
+      "off_diagonal_factor": "5/6"
+    },
+    {
+      "logical_unit": [
+        0,
+        2
+      ],
+      "quiet_fixed": false,
+      "off_diagonal_factor": "5/6"
+    },
+    {
+      "logical_unit": [
+        1,
+        0
+      ],
+      "quiet_fixed": false,
+      "off_diagonal_factor": "5/6"
+    },
+    {
+      "logical_unit": [
+        1,
+        1
+      ],
+      "quiet_fixed": true,
+      "off_diagonal_factor": "1"
+    },
+    {
+      "logical_unit": [
+        1,
+        2
+      ],
+      "quiet_fixed": false,
+      "off_diagonal_factor": "5/6"
+    },
+    {
+      "logical_unit": [
+        2,
+        0
+      ],
+      "quiet_fixed": false,
+      "off_diagonal_factor": "5/6"
+    },
+    {
+      "logical_unit": [
+        2,
+        1
+      ],
+      "quiet_fixed": false,
+      "off_diagonal_factor": "5/6"
+    },
+    {
+      "logical_unit": [
+        2,
+        2
+      ],
+      "quiet_fixed": true,
+      "off_diagonal_factor": "1"
+    }
+  ],
+  "T_restriction": "R(TYT)=V Tr_R(TYT) V_dagger",
+  "T_logical_return": "tau -> (3 Delta(tau)-tau)/2",
+  "quiet_action": "rho -> (5 rho+Delta(rho))/6",
+  "quiet_actual_H_joint_trace_distance": "1/81",
+  "quiet_actual_H_logical_output": "Matrix([[79/108, 0, 0], [0, 13/108, -5/81], [0, -5/81, 4/27]])",
+  "separately_glued_channel_controls": [
+    {
+      "g": "0",
+      "every_S_state_fixed": true,
+      "trace_preserving_on_Q": true,
+      "disturbed_deficit": "1/4",
+      "disturbed_jump_probability": "0"
+    },
+    {
+      "g": "1/4",
+      "every_S_state_fixed": true,
+      "trace_preserving_on_Q": true,
+      "disturbed_deficit": "3/16",
+      "disturbed_jump_probability": "1/16"
+    },
+    {
+      "g": "3/4",
+      "every_S_state_fixed": true,
+      "trace_preserving_on_Q": true,
+      "disturbed_deficit": "1/16",
+      "disturbed_jump_probability": "3/16"
+    },
+    {
+      "g": "1",
+      "every_S_state_fixed": true,
+      "trace_preserving_on_Q": true,
+      "disturbed_deficit": "0",
+      "disturbed_jump_probability": "1/4"
+    }
+  ],
+  "gluing_and_strength_derived_from_Petz": false,
+  "physical_invocation_derived": false,
+  "all_assertions_passed": true
+}
