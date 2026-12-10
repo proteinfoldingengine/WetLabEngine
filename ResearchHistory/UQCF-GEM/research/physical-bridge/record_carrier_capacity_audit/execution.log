@@ -1,0 +1,8 @@
+Pinned archive source verified: 2b722dc944b0c36361265fcdc6e37bc2d841067b
+Coherent stable-source matches: [{'label': 0, 'repair': 0.9999999999999998, 'label_loss': 0.5000000000000001}, {'label': 1, 'repair': 0.9999999999999998, 'label_loss': 0.5000000000000001}, {'label': 2, 'repair': 0.9999999999999998, 'label_loss': 0.5000000000000001}]
+Weak one-use quiet control; second-use match: 0.49999999999999956
+Open-channel controls: [{'strength': 0.0, 'repair': 0.0, 'quiet_entry': 0.0, 'unital_defect': 0.0}, {'strength': 0.5, 'repair': 0.5, 'quiet_entry': 0.0, 'unital_defect': 1.224744871391589}, {'strength': 1.0, 'repair': 0.9999999999999998, 'quiet_entry': 0.0, 'unital_defect': 2.449489742783178}]
+Independent ancillary cases: 12 permutation controls: 18
+All rejecting controls passed: {'modified_source': True, 'coherent_equals_resolved': True, 'weak_means_unchanged': True, 'weak_means_permanent_quiet': True, 'open_control_is_unital': True, 'full_rank_blank_is_clean': True, 'python_optimized': True}
+Maximum numerical residual: 8.881784197001252e-16
+PASS_SCOPED_AUDIT; native initiation NOT_DERIVED

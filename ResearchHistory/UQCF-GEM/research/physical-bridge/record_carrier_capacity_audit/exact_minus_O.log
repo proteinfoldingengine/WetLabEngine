@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/310f3e3fa8db/capacity_audit/verify_exact.py", line 18, in <module>
+    raise RuntimeError("Scientific assertions must remain enabled; do not use -O")
+RuntimeError: Scientific assertions must remain enabled; do not use -O
