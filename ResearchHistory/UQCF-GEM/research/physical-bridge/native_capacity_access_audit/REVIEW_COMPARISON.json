@@ -1,0 +1,1426 @@
+{
+  "review_type": "Read-only comparison of saved outputs; no scientific executable rerun",
+  "overall_source_status": "SOURCE_NUMERIC_GATE_FAILED",
+  "exact_status": "PASS_SCOPED_EXACT_AUDIT",
+  "canonical_ids": [
+    "julia/J:g=0",
+    "julia/J:g=1/2",
+    "julia/J:g=1",
+    "julia/Q",
+    "julia/I",
+    "julia/halfI",
+    "shift_first/J:g=0",
+    "shift_first/J:g=1/2",
+    "shift_first/J:g=1",
+    "shift_first/Q",
+    "shift_first/I",
+    "shift_first/halfI",
+    "common_transport/J:g=0",
+    "common_transport/J:g=1/2",
+    "common_transport/J:g=1",
+    "common_transport/Q",
+    "common_transport/I",
+    "common_transport/halfI",
+    "retained_copy/g=0",
+    "retained_copy/g=1/2",
+    "retained_copy/g=1",
+    "product_copy/g=0",
+    "product_copy/g=1/2",
+    "product_copy/g=1",
+    "output_swap/g=0",
+    "output_swap/g=1/2",
+    "output_swap/g=1",
+    "symmetry/julia/g=0/012",
+    "symmetry/julia/g=0/021",
+    "symmetry/julia/g=0/102",
+    "symmetry/julia/g=0/120",
+    "symmetry/julia/g=0/201",
+    "symmetry/julia/g=0/210",
+    "symmetry/julia/g=1/2/012",
+    "symmetry/julia/g=1/2/021",
+    "symmetry/julia/g=1/2/102",
+    "symmetry/julia/g=1/2/120",
+    "symmetry/julia/g=1/2/201",
+    "symmetry/julia/g=1/2/210",
+    "symmetry/julia/g=1/012",
+    "symmetry/julia/g=1/021",
+    "symmetry/julia/g=1/102",
+    "symmetry/julia/g=1/120",
+    "symmetry/julia/g=1/201",
+    "symmetry/julia/g=1/210",
+    "symmetry/retained_copy/g=0/012",
+    "symmetry/retained_copy/g=0/021",
+    "symmetry/retained_copy/g=0/102",
+    "symmetry/retained_copy/g=0/120",
+    "symmetry/retained_copy/g=0/201",
+    "symmetry/retained_copy/g=0/210",
+    "symmetry/retained_copy/g=1/2/012",
+    "symmetry/retained_copy/g=1/2/021",
+    "symmetry/retained_copy/g=1/2/102",
+    "symmetry/retained_copy/g=1/2/120",
+    "symmetry/retained_copy/g=1/2/201",
+    "symmetry/retained_copy/g=1/2/210",
+    "symmetry/retained_copy/g=1/012",
+    "symmetry/retained_copy/g=1/021",
+    "symmetry/retained_copy/g=1/102",
+    "symmetry/retained_copy/g=1/120",
+    "symmetry/retained_copy/g=1/201",
+    "symmetry/retained_copy/g=1/210"
+  ],
+  "canonical_case_count": 63,
+  "quiet_matrix_unit_ids": [
+    "quiet/01:01",
+    "quiet/01:02",
+    "quiet/01:10",
+    "quiet/01:12",
+    "quiet/01:20",
+    "quiet/01:21",
+    "quiet/02:01",
+    "quiet/02:02",
+    "quiet/02:10",
+    "quiet/02:12",
+    "quiet/02:20",
+    "quiet/02:21",
+    "quiet/10:01",
+    "quiet/10:02",
+    "quiet/10:10",
+    "quiet/10:12",
+    "quiet/10:20",
+    "quiet/10:21",
+    "quiet/12:01",
+    "quiet/12:02",
+    "quiet/12:10",
+    "quiet/12:12",
+    "quiet/12:20",
+    "quiet/12:21",
+    "quiet/20:01",
+    "quiet/20:02",
+    "quiet/20:10",
+    "quiet/20:12",
+    "quiet/20:20",
+    "quiet/20:21",
+    "quiet/21:01",
+    "quiet/21:02",
+    "quiet/21:10",
+    "quiet/21:12",
+    "quiet/21:20",
+    "quiet/21:21"
+  ],
+  "required_quiet_case_count": 12,
+  "required_quiet_identity_count": 432,
+  "individual_Julia_shift_match_rate_count": 36,
+  "all_rate_comparison_count": 129,
+  "maximum_rate_difference": 4.440892098500626e-16,
+  "rate_comparisons": [
+    {
+      "id": "julia/J:g=0",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=0",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=0",
+      "field": "b",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=0",
+      "field": "second_use_match",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=0",
+      "field": "matched_r[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=0",
+      "field": "matched_r[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=0",
+      "field": "matched_r[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1/2",
+      "field": "r",
+      "numeric": 0.5,
+      "exact": "1/2",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1/2",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1/2",
+      "field": "b",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1/2",
+      "field": "second_use_match",
+      "numeric": 0.25,
+      "exact": "1/4",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1/2",
+      "field": "matched_r[0]",
+      "numeric": 0.5,
+      "exact": "1/2",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1/2",
+      "field": "matched_r[1]",
+      "numeric": 0.5,
+      "exact": "1/2",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1/2",
+      "field": "matched_r[2]",
+      "numeric": 0.5,
+      "exact": "1/2",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1",
+      "field": "r",
+      "numeric": 0.9999999999999998,
+      "exact": "1",
+      "absolute_difference": 2.220446049250313e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1",
+      "field": "b",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1",
+      "field": "second_use_match",
+      "numeric": 0.4999999999999999,
+      "exact": "1/2",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1",
+      "field": "matched_r[0]",
+      "numeric": 0.9999999999999998,
+      "exact": "1",
+      "absolute_difference": 2.220446049250313e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1",
+      "field": "matched_r[1]",
+      "numeric": 0.9999999999999998,
+      "exact": "1",
+      "absolute_difference": 2.220446049250313e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/J:g=1",
+      "field": "matched_r[2]",
+      "numeric": 0.9999999999999998,
+      "exact": "1",
+      "absolute_difference": 2.220446049250313e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/Q",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/Q",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/Q",
+      "field": "b",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/Q",
+      "field": "matched_r[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/Q",
+      "field": "matched_r[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/Q",
+      "field": "matched_r[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/I",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/I",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/I",
+      "field": "b",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/I",
+      "field": "matched_r[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/I",
+      "field": "matched_r[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/I",
+      "field": "matched_r[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/halfI",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/halfI",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/halfI",
+      "field": "b",
+      "numeric": 0.7499999999999999,
+      "exact": "3/4",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/halfI",
+      "field": "matched_r[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/halfI",
+      "field": "matched_r[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "julia/halfI",
+      "field": "matched_r[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=0",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=0",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=0",
+      "field": "b",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=0",
+      "field": "matched_r[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=0",
+      "field": "matched_r[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=0",
+      "field": "matched_r[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1/2",
+      "field": "r",
+      "numeric": 0.5,
+      "exact": "1/2",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1/2",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1/2",
+      "field": "b",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1/2",
+      "field": "matched_r[0]",
+      "numeric": 0.5,
+      "exact": "1/2",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1/2",
+      "field": "matched_r[1]",
+      "numeric": 0.5,
+      "exact": "1/2",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1/2",
+      "field": "matched_r[2]",
+      "numeric": 0.5,
+      "exact": "1/2",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1",
+      "field": "r",
+      "numeric": 0.9999999999999998,
+      "exact": "1",
+      "absolute_difference": 2.220446049250313e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1",
+      "field": "b",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1",
+      "field": "matched_r[0]",
+      "numeric": 0.9999999999999998,
+      "exact": "1",
+      "absolute_difference": 2.220446049250313e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1",
+      "field": "matched_r[1]",
+      "numeric": 0.9999999999999998,
+      "exact": "1",
+      "absolute_difference": 2.220446049250313e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/J:g=1",
+      "field": "matched_r[2]",
+      "numeric": 0.9999999999999998,
+      "exact": "1",
+      "absolute_difference": 2.220446049250313e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/Q",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/Q",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/Q",
+      "field": "b",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/Q",
+      "field": "matched_r[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/Q",
+      "field": "matched_r[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/Q",
+      "field": "matched_r[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/I",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/I",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/I",
+      "field": "b",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/I",
+      "field": "matched_r[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/I",
+      "field": "matched_r[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/I",
+      "field": "matched_r[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/halfI",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/halfI",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/halfI",
+      "field": "b",
+      "numeric": 0.7499999999999999,
+      "exact": "3/4",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/halfI",
+      "field": "matched_r[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/halfI",
+      "field": "matched_r[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "shift_first/halfI",
+      "field": "matched_r[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "common_transport/I",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "common_transport/I",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "common_transport/I",
+      "field": "b",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "common_transport/halfI",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "common_transport/halfI",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "common_transport/halfI",
+      "field": "b",
+      "numeric": 0.7499999999999999,
+      "exact": "3/4",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "matched_r[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "matched_r[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "matched_r[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "D_label_loss[0]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "R_label_survival[0]",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "D_label_loss[1]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "R_label_survival[1]",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "D_label_loss[2]",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=0",
+      "field": "R_label_survival[2]",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "r",
+      "numeric": 0.4999999999999999,
+      "exact": "1/2",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "matched_r[0]",
+      "numeric": 0.4999999999999999,
+      "exact": "1/2",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "matched_r[1]",
+      "numeric": 0.4999999999999999,
+      "exact": "1/2",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "matched_r[2]",
+      "numeric": 0.49999999999999994,
+      "exact": "1/2",
+      "absolute_difference": 5.551115123125783e-17,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "D_label_loss[0]",
+      "numeric": 0.4999999999999999,
+      "exact": "1/2",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "R_label_survival[0]",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "D_label_loss[1]",
+      "numeric": 0.4999999999999999,
+      "exact": "1/2",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "R_label_survival[1]",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "D_label_loss[2]",
+      "numeric": 0.4999999999999999,
+      "exact": "1/2",
+      "absolute_difference": 1.1102230246251565e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1/2",
+      "field": "R_label_survival[2]",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "r",
+      "numeric": 0.9999999999999996,
+      "exact": "1",
+      "absolute_difference": 4.440892098500626e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "matched_r[0]",
+      "numeric": 0.9999999999999996,
+      "exact": "1",
+      "absolute_difference": 4.440892098500626e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "matched_r[1]",
+      "numeric": 0.9999999999999996,
+      "exact": "1",
+      "absolute_difference": 4.440892098500626e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "matched_r[2]",
+      "numeric": 0.9999999999999996,
+      "exact": "1",
+      "absolute_difference": 4.440892098500626e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "D_label_loss[0]",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "R_label_survival[0]",
+      "numeric": 0.9999999999999996,
+      "exact": "1",
+      "absolute_difference": 4.440892098500626e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "D_label_loss[1]",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "R_label_survival[1]",
+      "numeric": 0.9999999999999996,
+      "exact": "1",
+      "absolute_difference": 4.440892098500626e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "D_label_loss[2]",
+      "numeric": 1.0,
+      "exact": "1",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "retained_copy/g=1",
+      "field": "R_label_survival[2]",
+      "numeric": 0.9999999999999996,
+      "exact": "1",
+      "absolute_difference": 4.440892098500626e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "product_copy/g=0",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "product_copy/g=0",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "product_copy/g=1/2",
+      "field": "r",
+      "numeric": 0.16666666666666663,
+      "exact": "1/6",
+      "absolute_difference": 2.7755575615628914e-17,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "product_copy/g=1/2",
+      "field": "a",
+      "numeric": 0.08333333333333331,
+      "exact": "1/12",
+      "absolute_difference": 1.3877787807814457e-17,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "product_copy/g=1",
+      "field": "r",
+      "numeric": 0.33333333333333315,
+      "exact": "1/3",
+      "absolute_difference": 1.6653345369377348e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "product_copy/g=1",
+      "field": "a",
+      "numeric": 0.16666666666666657,
+      "exact": "1/6",
+      "absolute_difference": 8.326672684688674e-17,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "output_swap/g=0",
+      "field": "r",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "output_swap/g=0",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "output_swap/g=0",
+      "field": "b",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "output_swap/g=1/2",
+      "field": "r",
+      "numeric": 0.5,
+      "exact": "1/2",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "output_swap/g=1/2",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "output_swap/g=1/2",
+      "field": "b",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "output_swap/g=1",
+      "field": "r",
+      "numeric": 0.9999999999999998,
+      "exact": "1",
+      "absolute_difference": 2.220446049250313e-16,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "output_swap/g=1",
+      "field": "a",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    },
+    {
+      "id": "output_swap/g=1",
+      "field": "b",
+      "numeric": 0.0,
+      "exact": "0",
+      "absolute_difference": 0.0,
+      "within_probability_tolerance": true
+    }
+  ],
+  "covariance_comparisons": [
+    {
+      "id": "symmetry/julia/g=0/012",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=0/021",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=0/102",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=0/120",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=0/201",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=0/210",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=1/2/012",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=1/2/021",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=1/2/102",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=1/2/120",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=1/2/201",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=1/2/210",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=1/012",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/julia/g=1/021",
+      "numeric_residual": 6.172263159612666e-09,
+      "exact_residual": "0",
+      "source_passes_threshold": false
+    },
+    {
+      "id": "symmetry/julia/g=1/102",
+      "numeric_residual": 6.172263159612666e-09,
+      "exact_residual": "0",
+      "source_passes_threshold": false
+    },
+    {
+      "id": "symmetry/julia/g=1/120",
+      "numeric_residual": 6.172263159612666e-09,
+      "exact_residual": "0",
+      "source_passes_threshold": false
+    },
+    {
+      "id": "symmetry/julia/g=1/201",
+      "numeric_residual": 6.172263159612666e-09,
+      "exact_residual": "0",
+      "source_passes_threshold": false
+    },
+    {
+      "id": "symmetry/julia/g=1/210",
+      "numeric_residual": 1.904841565079193e-17,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=0/012",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=0/021",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=0/102",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=0/120",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=0/201",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=0/210",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/2/012",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/2/021",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/2/102",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/2/120",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/2/201",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/2/210",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/012",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/021",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/102",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/120",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/201",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    },
+    {
+      "id": "symmetry/retained_copy/g=1/210",
+      "numeric_residual": 0.0,
+      "exact_residual": "0",
+      "source_passes_threshold": true
+    }
+  ],
+  "recorded_numeric_failures": {
+    "julia/J:g=1/unitary": {
+      "residual": 6.172263166117231e-09,
+      "threshold": 2e-12
+    },
+    "shift/J:g=1/unitary": {
+      "residual": 6.172263138527835e-09,
+      "threshold": 2e-12
+    },
+    "symmetry/julia/g=1/021": {
+      "residual": 6.172263159612666e-09,
+      "threshold": 2e-12
+    },
+    "symmetry/julia/g=1/102": {
+      "residual": 6.172263159612666e-09,
+      "threshold": 2e-12
+    },
+    "symmetry/julia/g=1/120": {
+      "residual": 6.172263159612666e-09,
+      "threshold": 2e-12
+    },
+    "symmetry/julia/g=1/201": {
+      "residual": 6.172263159612666e-09,
+      "threshold": 2e-12
+    }
+  },
+  "dependent_failure": {
+    "id": "output_swap/g=1",
+    "stored_status": "SUPPLIED_COMPARISON",
+    "review_status": "INHERITS_SOURCE_UNITARITY_FAILURE",
+    "reason": "Left multiplication by an exact sector permutation preserves U-dagger U minus identity. Successful measured rates do not establish numerical unitarity."
+  },
+  "source_blob_checks": [
+    {
+      "name": "defect_handoff.py",
+      "git_blob": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+      "matches": true
+    },
+    {
+      "name": "julia_recurrence.py",
+      "git_blob": "77aad0be9d03cfa8e6284a7ded3904852e60922d",
+      "matches": true
+    },
+    {
+      "name": "record_dilation.py",
+      "git_blob": "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+      "matches": true
+    },
+    {
+      "name": "shift_history.py",
+      "git_blob": "f18caabac70571a0b8d410c96c0daccccd78b5ae",
+      "matches": true
+    }
+  ],
+  "reviewed_executables": {
+    "replay_run1.py": "dc705df310159b901a36c307b173f3a23359d5d9593d7e1fef8d8f0e5dd938be",
+    "replay.py": "a80089cfd0610a316a1a5c07a19ec4a73d5271b554ab1aab63644a58be2b6417",
+    "verify_exact.py": "f2d0cb4f2499f30c6d087b676aea32758951f5c070af9bd34362dd2c7232e166"
+  },
+  "proof_clarification": "Root caught and corrected coherent S/3 pointer marginal: diagonal probabilities1/3, offdiagonal1/6; it is not I/3. The decoder record-rewriting argument and tested A/3,K/6 D marginals are unchanged."
+}

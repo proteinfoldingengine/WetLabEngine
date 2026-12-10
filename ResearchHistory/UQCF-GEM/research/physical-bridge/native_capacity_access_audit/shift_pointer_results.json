@@ -1,0 +1,103 @@
+{
+  "status": "PASS_CONTRACTED_POINTER_SUPPLEMENT",
+  "purpose": "Complete the existing source-shift global-pointer gate identified in review; no added contractions or new thresholds",
+  "contract_sha": "54c7ba9a2625bd777fab1276873f14114834a2a5",
+  "source_sha": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "source_blob": "f18caabac70571a0b8d410c96c0daccccd78b5ae",
+  "input_sha256": "bbbf052bad702b34c06c39d1df1cf0c441f34542b99119a4a4c8f4765f2ba610",
+  "tolerance": 2e-12,
+  "rows": [
+    {
+      "id": "shift_first/J:g=0/pointer0",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/J:g=0/pointer1",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/J:g=0/pointer2",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/J:g=1/2/pointer0",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/J:g=1/2/pointer1",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/J:g=1/2/pointer2",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/J:g=1/pointer0",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/J:g=1/pointer1",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/J:g=1/pointer2",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/Q/pointer0",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/Q/pointer1",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/Q/pointer2",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/I/pointer0",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/I/pointer1",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/I/pointer2",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/halfI/pointer0",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/halfI/pointer1",
+      "residual": 0.0,
+      "passes": true
+    },
+    {
+      "id": "shift_first/halfI/pointer2",
+      "residual": 0.0,
+      "passes": true
+    }
+  ],
+  "maximum_residual": 0.0,
+  "overall_source_status": "SOURCE_NUMERIC_GATE_FAILED"
+}
