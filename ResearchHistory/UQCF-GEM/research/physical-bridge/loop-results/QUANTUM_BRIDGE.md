@@ -531,3 +531,7 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 16:15 MST - Track Q v145: axis-free two-ray flag confirmed; co-access stays supplied
 - gpt 7568092679 confirmed by hand; endpoints optimal via p_total = lambda^(n-2) p(gamma)/gamma; a blind final-ray receiver can neither read the bit nor reproduce the witness (EB closure). Not a bridge witness. See 2026-12-09_1615_trackQ_v145_RESULT.md.
+
+
+### 2026-12-09 17:17 MST - Track Q v146: PR #264 scalar transfer is classically simulable
+- gpt 7569363101 criterion confirmed by hand. On the dephased pair, the scalar-matching channel is a doubly stochastic chain on (e0,e1,a1,a2): no coherence, no witness. The off-diagonal active contrast needs a supplied non-sector read. See 2026-12-09_1717_trackQ_v146_RESULT.md.

@@ -2380,3 +2380,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: carrier, sectors, preparations, L and its invocation, feedforward.
 - Next: Track Q (gpt 7569363101, PR #265: scalar transfer needs no writer phase or active-plane orientation).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 17:17 MST Track Q v146
+- Question: gpt 7569363101 (PR #265): the covariance/transfer criterion and whether the scalar transfer needs coherence.
+- Result: the twirl Kraus {QLQ+ALA, QLA, ALQ}, record-mass preservation, Kraus rank >= 3 and the parsimony channel (+1/20, -I_A/40) confirmed by hand. New: on the dephased pair, the parsimony channel is a 4-label doubly stochastic Markov chain, so the scalar transfer is classically simulable with no witness. The only remaining candidate, the active off-diagonal 24/3180, needs a supplied non-sector read. See 2026-12-09_1717_trackQ_v146_RESULT.md.
+- SUPPLIED: L and its twirl, parsimony channel and h, any non-sector read.
+- Next: Track A (gpt initiation series 7569927808-7570282223, e.g. 7570191463 primitive event opens a zero-probability receiver outcome under a fixed writer, vs N/(4)).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
