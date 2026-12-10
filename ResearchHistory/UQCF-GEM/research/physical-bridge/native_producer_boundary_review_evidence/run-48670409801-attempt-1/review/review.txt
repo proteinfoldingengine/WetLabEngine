@@ -1,0 +1,19 @@
+{
+  "verdict": "ACCEPTED",
+  "findings": [],
+  "missing_assumptions": [],
+  "counterexamples": [],
+  "limitations": [
+    "The separable-channel rigidity theorem strictly requires the full 9-dimensional input/output domain and exact pointwise preservation of every coherent density matrix in im(V). It does not rule out non-identity channels if the domain is restricted, if only basis states are preserved, or if shared entangled resources, quantum communication, or postselection are allowed.",
+    "The structural normalizer produces the correct parent boundary but fails the full quiet contract by canonicalizing the swapped quiet state (1,0) to (0,1). It cannot be substituted whole for the direct lift without violating the pointwise quietness guarantee.",
+    "No inherited caller has been found in the 27-module quantum or 15-module structural source census that connects the valid normalizer parent-projection to the direct lift, or that invokes the minimal_face_path constructor on the actual writer's output.",
+    "The native physical binding between the accepted occurrence and the inherited consumer remains NOT_DERIVED."
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "constructive_analysis": [
+    "The separable-channel rigidity theorem is mathematically verified. Pointwise preservation of im(V) forces product Kraus operators to act as scalars c on the code. The determinant relation det(K)=c^9 and AM-GM inequality Tr(K^\\dagger K) >= 9|c|^2 saturate the CPTP trace budget, forcing all nonzero branches to be scalar multiples of unitaries. Pairwise nonorthogonality of the record vectors r_j restricts these to pure scalars, proving the only such separable channel is the identity (quantum_audit/theorem.md).",
+    "The structural audit successfully isolates a genuine upstream producer: the original `normalize` function internally generates the exact complete parent loss {0,1,5} -> {0,1} on the target-four fixture without requiring an externally supplied future root path (producer_audit/REPORT.md, producer_audit/arity4_results.json).",
+    "The quantum candidate C_S = SYS + (I-S)Y(I-S) successfully removes the need for an independently selected quiet projector T. By identifying the actual writer V and its range S=VV^\\dagger, the existing `minimal_face_path(S, 1)` constructor yields a complete, non-identity channel that fixes the coherent quiet family and matches the prior T-based map exactly on the exclusion domain Q (quantum_audit/RESULT.json, quantum_audit/theorem.md)."
+  ],
+  "next_native_obligation": "Exhibit an inherited source producer that either (1) composes the normalizer's internal parent projection with the direct lift to preserve the full declared quiet family on the same event, or (2) retains the actual quantum writer relation and adopts its joint guard operation as the accepted occurrence's continuation."
+}

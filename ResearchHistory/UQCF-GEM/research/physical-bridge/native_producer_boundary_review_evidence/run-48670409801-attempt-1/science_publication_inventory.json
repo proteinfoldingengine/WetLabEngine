@@ -1,0 +1,340 @@
+{
+  "source_sha": "25a28ce095e9bc2fdb9e84a376517c623c74c9a0",
+  "files": [
+    {
+      "path": "MANIFEST.json",
+      "sha": "72c1e88c3df7eea2d692a0ba8d8762b48a4cd574",
+      "bytes": 15434
+    },
+    {
+      "path": "README.md",
+      "sha": "dd39708a2afbd01f9ab2ec9340d984c15c0b465b",
+      "bytes": 14884
+    },
+    {
+      "path": "reproduce.py",
+      "sha": "d16fd2fc36a4d8204364cdef4402788829a75ec5",
+      "bytes": 12636
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "86fa9cb493450b33c4a7db74fd872681565f615d",
+      "bytes": 41
+    },
+    {
+      "path": "review_driver.py",
+      "sha": "2713aacd8e0b76b1db9a3d4ec222f4139e3bc98b",
+      "bytes": 17036
+    },
+    {
+      "path": "quantum_audit/DIRECTORY_INVENTORY.json",
+      "sha": "403cf47032af3db70d619e5f5e54a7db8bc8eff4",
+      "bytes": 3030
+    },
+    {
+      "path": "quantum_audit/RESULT.json",
+      "sha": "8c45c79a884c10218ad673a7cbb1ec09b2a84e22",
+      "bytes": 1628
+    },
+    {
+      "path": "quantum_audit/SOURCE_MANIFEST.json",
+      "sha": "0b06abd15c19a1f62eff079ffe6a50fb4ba598c9",
+      "bytes": 3549
+    },
+    {
+      "path": "quantum_audit/check.py",
+      "sha": "9790172ff8fdfe994d2d7f08942585ddba2db974",
+      "bytes": 9401
+    },
+    {
+      "path": "quantum_audit/theorem.md",
+      "sha": "388cfe0baf23214e6dc3ee8d1387847ac7d06c63",
+      "bytes": 10534
+    },
+    {
+      "path": "quantum_audit/verify_sources.py",
+      "sha": "3e5de5502a6f4625420d852bfc7ca264863e1ff8",
+      "bytes": 2861
+    },
+    {
+      "path": "quantum_audit/source/atomic_actualization.py",
+      "sha": "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+      "bytes": 3488
+    },
+    {
+      "path": "quantum_audit/source/branch_order.py",
+      "sha": "6f089b7ff2e64a78abed41bf78af42c6307a8f82",
+      "bytes": 2877
+    },
+    {
+      "path": "quantum_audit/source/branch_weight_access.py",
+      "sha": "d1b46ee89d6319690190a765bac222d4d7f02bda",
+      "bytes": 4456
+    },
+    {
+      "path": "quantum_audit/source/carrier_succession.py",
+      "sha": "cb16883e459987cd47a10f3f36f1d896e5f70883",
+      "bytes": 2572
+    },
+    {
+      "path": "quantum_audit/source/center_emergence.py",
+      "sha": "e0e13b924e36f48e8834373837ed890bf70314c0",
+      "bytes": 4445
+    },
+    {
+      "path": "quantum_audit/source/closed_process_selection.py",
+      "sha": "f2228278b43e7d174322e82135d899fe49fdd315",
+      "bytes": 3419
+    },
+    {
+      "path": "quantum_audit/source/closure_descent.py",
+      "sha": "b9d4f093c7bf84e2c6f94d9694972adeca1fa070",
+      "bytes": 5035
+    },
+    {
+      "path": "quantum_audit/source/defect_handoff.py",
+      "sha": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+      "bytes": 8244
+    },
+    {
+      "path": "quantum_audit/source/event_commutant_handoff.py",
+      "sha": "69d7dda4c9807cb82458e47257eb152f951479e3",
+      "bytes": 12461
+    },
+    {
+      "path": "quantum_audit/source/event_geometry.py",
+      "sha": "c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f",
+      "bytes": 1588
+    },
+    {
+      "path": "quantum_audit/source/history_algebra.py",
+      "sha": "44dfe458bfb620ca219c2351f4d4c5fc1d133613",
+      "bytes": 5545
+    },
+    {
+      "path": "quantum_audit/source/internal_access_state.py",
+      "sha": "c550f9e8c5bf28d6ea201c3eb6450d6bef9d26a3",
+      "bytes": 8617
+    },
+    {
+      "path": "quantum_audit/source/julia_recurrence.py",
+      "sha": "77aad0be9d03cfa8e6284a7ded3904852e60922d",
+      "bytes": 5056
+    },
+    {
+      "path": "quantum_audit/source/phase_sync_resource.py",
+      "sha": "4e131351eec248d34eacc06775b7a7dd5cb8c64c",
+      "bytes": 4261
+    },
+    {
+      "path": "quantum_audit/source/predictive_consumer.py",
+      "sha": "9ecbd92ccde7c8e60b245d5939551ed02e384ae0",
+      "bytes": 8284
+    },
+    {
+      "path": "quantum_audit/source/predictive_sufficiency.py",
+      "sha": "7a37e1185b7a29445724cf9a6cdec3d9d83b0903",
+      "bytes": 4428
+    },
+    {
+      "path": "quantum_audit/source/primitive_systemhood.py",
+      "sha": "3c1fc14d8843cb5c24110291b47203098a880f0d",
+      "bytes": 1866
+    },
+    {
+      "path": "quantum_audit/source/process_phase.py",
+      "sha": "7d5ec2f3a12d03fe5aeb62230a20fb1a2d6bcdcd",
+      "bytes": 2904
+    },
+    {
+      "path": "quantum_audit/source/rank_selection.py",
+      "sha": "be41266a7001e078ce34abbecc0c8b65c65440be",
+      "bytes": 3411
+    },
+    {
+      "path": "quantum_audit/source/record_dilation.py",
+      "sha": "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+      "bytes": 3326
+    },
+    {
+      "path": "quantum_audit/source/record_tradeoff.py",
+      "sha": "b345ad3cb13aa97dbb885077fc5634fc8fbd2013",
+      "bytes": 2230
+    },
+    {
+      "path": "quantum_audit/source/relative_commutant.py",
+      "sha": "f5854faba4e3405e93fed928995ecdb2806d20bc",
+      "bytes": 5866
+    },
+    {
+      "path": "quantum_audit/source/shift_history.py",
+      "sha": "f18caabac70571a0b8d410c96c0daccccd78b5ae",
+      "bytes": 10044
+    },
+    {
+      "path": "quantum_audit/source/soft_descent.py",
+      "sha": "cd7dd91c5fb2d74c7b5485df190874757ac6d1c5",
+      "bytes": 4960
+    },
+    {
+      "path": "quantum_audit/source/subspace_holonomy.py",
+      "sha": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5",
+      "bytes": 6414
+    },
+    {
+      "path": "quantum_audit/source/weak_ray.py",
+      "sha": "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+      "bytes": 2549
+    },
+    {
+      "path": "quantum_audit/source/writer_gauge.py",
+      "sha": "1c1e00c499c292e7aff38e2e41c748c9d9daeb7f",
+      "bytes": 3746
+    },
+    {
+      "path": "producer_audit/AGENTS.md",
+      "sha": "e464c9d9115dde1be7a83db2c14fbeef9019cef8",
+      "bytes": 2369
+    },
+    {
+      "path": "producer_audit/PRIOR_PARENT_PROJECTION_README.md",
+      "sha": "e43930c3dbebc2f614f8592ce04a1204e7838346",
+      "bytes": 4784
+    },
+    {
+      "path": "producer_audit/REPORT.md",
+      "sha": "38d66ed8bc2cdd9045570c278539f0eb3d0145b6",
+      "bytes": 8539
+    },
+    {
+      "path": "producer_audit/STRUCTURAL_REVIEW.md",
+      "sha": "b7b19bc4e394a567018cde51c2ae4ae7e52f3865",
+      "bytes": 10695
+    },
+    {
+      "path": "producer_audit/arity4_adverse_result.json",
+      "sha": "a2dc236d8ba3731ab2fdcbb2fdc5844530c72504",
+      "bytes": 8058
+    },
+    {
+      "path": "producer_audit/arity4_initial_result.json",
+      "sha": "9a88af488c10ce6586500372e36a8dc1ac39fc00",
+      "bytes": 4441
+    },
+    {
+      "path": "producer_audit/arity4_results.json",
+      "sha": "4f176a4f489ad7e0b6932f0a832990e4ae25d81a",
+      "bytes": 32175
+    },
+    {
+      "path": "producer_audit/check_arity4.py",
+      "sha": "613432eab5bc368632e397464f792fe64b27d337",
+      "bytes": 4841
+    },
+    {
+      "path": "producer_audit/check_upstream.py",
+      "sha": "2e622b285a96b855766ffb0515e558b931aeb746",
+      "bytes": 6164
+    },
+    {
+      "path": "producer_audit/cover.py",
+      "sha": "7680cbacb22eac984f5377ad0b679e95b4632785",
+      "bytes": 1854
+    },
+    {
+      "path": "producer_audit/current15_archive.json",
+      "sha": "1645b9c9e3144523c4713e34cdd9602ce93a49ed",
+      "bytes": 167061
+    },
+    {
+      "path": "producer_audit/current15_scan.json",
+      "sha": "9130ee4a8665a4cedd96bd284faa8f5bfa9b3eae",
+      "bytes": 4923
+    },
+    {
+      "path": "producer_audit/feasibility.py",
+      "sha": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+      "bytes": 1952
+    },
+    {
+      "path": "producer_audit/inherited_binding.py",
+      "sha": "528d40b034d670b1ace3c4d75d84d62df3cef923",
+      "bytes": 1515
+    },
+    {
+      "path": "producer_audit/mechanisms.py",
+      "sha": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+      "bytes": 18707
+    },
+    {
+      "path": "producer_audit/model.py",
+      "sha": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8",
+      "bytes": 4502
+    },
+    {
+      "path": "producer_audit/producer.py",
+      "sha": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "bytes": 16406
+    },
+    {
+      "path": "producer_audit/results.json",
+      "sha": "f357c0a3debe803304e7230c5b0b754e6acd857d",
+      "bytes": 185540
+    },
+    {
+      "path": "producer_audit/scan_current15.py",
+      "sha": "57e69aabfdb65930870c86fae309c7c20e4c40d9",
+      "bytes": 2449
+    },
+    {
+      "path": "producer_audit/universe.py",
+      "sha": "517ab8e20bc364c106e9a9b3ffaac23dc3a3b258",
+      "bytes": 10503
+    },
+    {
+      "path": "producer_audit/verifier.py",
+      "sha": "e19999dfd46cd134d8191a59da7b8bf2cdb74b43",
+      "bytes": 56808
+    },
+    {
+      "path": "binding_theory/SEPARABLE_RIGIDITY_REVIEW.md",
+      "sha": "e2002490eeb125464cd77c1b48f43cbe33d564d1",
+      "bytes": 10458
+    },
+    {
+      "path": "binding_theory/STRUCTURAL_REVIEW.md",
+      "sha": "b7b19bc4e394a567018cde51c2ae4ae7e52f3865",
+      "bytes": 10695
+    },
+    {
+      "path": "binding_theory/check_separable_review.py",
+      "sha": "52bff0d1828e671a7d25d2a91b5aba52f72d1f8a",
+      "bytes": 3773
+    },
+    {
+      "path": "binding_theory/check_structural_review.py",
+      "sha": "3a6a7b8d9a943464ee5d41f93c2c04f1e9199f0a",
+      "bytes": 6110
+    },
+    {
+      "path": "binding_theory/producer_original.py",
+      "sha": "729e70a64dc537eb8725337fac56e968f07085ac",
+      "bytes": 16407
+    },
+    {
+      "path": "binding_theory/separable_review_results.json",
+      "sha": "bdae413e5b12a288d076e24bad215d8fb559d98b",
+      "bytes": 929
+    },
+    {
+      "path": "binding_theory/structural_review_results.json",
+      "sha": "cdb0df199d375a51af214524c2250d56cb4cf39a",
+      "bytes": 5341
+    }
+  ],
+  "workflow": {
+    "path": ".github/workflows/uqcf-native-producer-boundary.yml",
+    "git_blob": "b8397d51ffaa7026ccffcf537a604a3d5c76d56b",
+    "bytes": 4951
+  }
+}
