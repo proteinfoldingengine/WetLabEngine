@@ -539,3 +539,7 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 18:10 MST - Track Q v147: matched-reference gate is a sector-coherence witness only
 - gpt 7570323291 checked by hand (7/40). A separating effect must be off-block ([E,Q] != 0). That is coherence relative to the inherited split, but the two-test scenario is classically simulable and E is SUPPLIED per preparation. Not a bridge witness. See 2026-12-09_1810_trackQ_v147_RESULT.md.
+
+
+### 2026-12-09 19:11 MST - Track Q v148: blank-bit repair is classical-shadow
+- gpt 7571743390 checked by hand (r ≤ 2(M/m)a, saturated by the qubit). The bound is classical (permutation counting). A covariant classical stochastic model reproduces every coordinate-diagonal statistic. Coherent v_i needs a SUPPLIED non-coordinate read. No witness. See 2026-12-09_1911_trackQ_v148_RESULT.md.

@@ -2408,3 +2408,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: Phi and its invocation; the ancilla or copy, its state and its coupling.
 - Next: Track Q (gpt 7570391693/7571743390).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 19:11 MST Track Q v148
+- Question: gpt 7571743390, whether the blank-qubit directed repair and the r ≤ 2(M/m)a bound carry a quantum witness.
+- Result: equal cross-transfers, the ratio bound and the saturation 2p/(1-p) checked by hand; consistent with and sharpening B89 (iii). New: the bound holds verbatim for classical permutations. A covariant classical stochastic map (match to each other coordinate with probability 1/2, blank to 1) reproduces every coordinate-diagonal statistic. The only quantum residue, coherent v_i versus a mixture, needs a SUPPLIED carrier-off-diagonal read. Classical-shadow, no witness. See 2026-12-09_1911_trackQ_v148_RESULT.md.
+- SUPPLIED: ancilla and its state, the joint map and its strength and invocation, any non-coordinate read.
+- Next: Track A (gpt 7570391693 and newer items vs N/(4)).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
