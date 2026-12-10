@@ -5,12 +5,13 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[2]
 BASE=ROOT/"ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup"
-FROZEN_SHA="69e296616695890035bd11d2a7bed4a9875b8764"
+FROZEN_SHA="7285dabc7ee62f1e6af2226e4dbd858b87d326b8"
 REPO="proteinfoldingengine/WetLabEngine"
 CORE=[
  "README.md","SOURCE.md","orientation_generation/PETZ_REPORT.md",
  "orientation_generation/REPORT.md","covariant_environment/REPORT.md",
- "source_trace/REPORT.md","independent_check/REPORT.md","run_results.json","MANIFEST.json"
+ "source_trace/REPORT.md","independent_check/REPORT.md","POST_REVIEW_JOINT_INTERACTION_CLAIMS.md",
+ "run_results.json","MANIFEST.json"
 ]
 
 def sha(b): return hashlib.sha256(b).hexdigest()
@@ -49,7 +50,11 @@ Required checks:
    with two stock writers K_i=P_i/sqrt(2) and any carrier-only CPTP map between them that cannot access the first pointer, exact preservation of the first record's exclusion forces every middle Kraus operator diagonal and hence zero final signed-record probability. The claimed bound for the stated positive H is
    p_sign <= [(sqrt(13)+2)/(12(sqrt(13)-2))] p_E.
    Decide whether the zero-leakage theorem and coefficient are correct, and state exact assumptions.
-8. Do not infer a receiver, probability of invocation, matching-coordinate event, necessary coupling, or native bridge from a conditional channel.
+8. Independently review POST_REVIEW_JOINT_INTERACTION_CLAIMS.md as adverse post-publication evidence. Recompute the fixed two-pointer sign overlaps and whether the pulled-back branch is J^dagger/sqrt(6) on the complete Q support. Recompute the antisymmetric pullback T/2.
+9. Check the direct-rotation/exchange/unwrite assembly with exact tensor ordering: whether U=D^dagger F D is unitary, has the two stated actions, satisfies U^2=I, and reduces to the g=1 return on Q after tracing the fresh pointer. State behavior outside Q and count the fresh blank, exchange, factor access and record disposal as supplied resources.
+10. Re-derive the separable-input entanglement theorem for every g>0. Verify the output matrix element, carrier partial transpose, zero diagonal block, and the 5/864 negative weight at g=3/4. State the exact partition and resource assumptions behind the LOCC/separable-channel consequence.
+11. Check whether a pointer-only CPTP channel fixing all three nonorthogonal spanning v_j rays must act as identity on the pointer, including phase and dilation caveats.
+12. Keep these new claims separate from the already accepted frozen return packet. Do not infer a receiver, probability of invocation, matching-coordinate event, necessary coupling law, durable record disposal, or native bridge from a conditional channel.
 
 Return exactly one JSON object with:
 - verdict: ACCEPTED, REVISE, or FAIL
