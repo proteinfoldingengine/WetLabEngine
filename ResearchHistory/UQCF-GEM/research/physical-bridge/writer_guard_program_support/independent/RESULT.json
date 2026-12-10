@@ -1,0 +1,247 @@
+{
+  "assertions": 78,
+  "common_record_phase_control": {
+    "distinct_writer_guards": true,
+    "finite_copy_overlap": "(5/18)^n > 0 for every finite positive n",
+    "identical_positive_p_program_supports": true,
+    "phase_diagonal": [
+      1,
+      -1,
+      1
+    ],
+    "trace_Z_Zphase": "5/18"
+  },
+  "counterexample_H": [
+    [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    [
+      "1/3",
+      "1/3",
+      "1/3"
+    ]
+  ],
+  "counterexample_Z": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1/6",
+      "1/6",
+      "1/12",
+      "0",
+      "1/12",
+      "1/12",
+      "1/12",
+      "0"
+    ],
+    [
+      "0",
+      "1/6",
+      "1/6",
+      "1/12",
+      "0",
+      "1/12",
+      "1/12",
+      "1/12",
+      "0"
+    ],
+    [
+      "0",
+      "1/12",
+      "1/12",
+      "1/6",
+      "0",
+      "1/6",
+      "1/12",
+      "1/12",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1/12",
+      "1/12",
+      "1/6",
+      "0",
+      "1/6",
+      "1/12",
+      "1/12",
+      "0"
+    ],
+    [
+      "0",
+      "1/12",
+      "1/12",
+      "1/12",
+      "0",
+      "1/12",
+      "1/6",
+      "1/6",
+      "0"
+    ],
+    [
+      "0",
+      "1/12",
+      "1/12",
+      "1/12",
+      "0",
+      "1/12",
+      "1/6",
+      "1/6",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "counterexample_eigenvalues_full9D": {
+    "0": 6,
+    "1/6": 2,
+    "2/3": 1
+  },
+  "counterexample_p": "1/2",
+  "larger_entry_phase_scope_control": {
+    "S_prime": "Q-S",
+    "dephased_states_differ": true,
+    "entry_signs": [
+      [
+        "0",
+        "1",
+        "-1"
+      ],
+      [
+        "-1",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "-1",
+        "0"
+      ]
+    ],
+    "program_supports_orthogonal": true
+  },
+  "native_binding_status": "NOT_DERIVED",
+  "rank_cases": [
+    {
+      "H_diagonal": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "H_rank": 1,
+      "Z_rank_for_positive_p": 3,
+      "fixture": "pure_positive_populations",
+      "principal_determinants": [
+        "0",
+        "0",
+        "0"
+      ],
+      "principal_ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "H_diagonal": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "H_rank": 3,
+      "Z_rank_for_positive_p": 6,
+      "fixture": "maximally_mixed",
+      "principal_determinants": [
+        "1/9",
+        "1/9",
+        "1/9"
+      ],
+      "principal_ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "H_diagonal": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "H_rank": 2,
+      "Z_rank_for_positive_p": 6,
+      "fixture": "rank2_all_principal_blocks_positive",
+      "principal_determinants": [
+        "1/12",
+        "1/12",
+        "1/12"
+      ],
+      "principal_ranks": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "H_diagonal": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "H_rank": 2,
+      "Z_rank_for_positive_p": 5,
+      "fixture": "rank2_one_singular_principal_block",
+      "principal_determinants": [
+        "1/9",
+        "1/9",
+        "0"
+      ],
+      "principal_ranks": [
+        2,
+        2,
+        1
+      ]
+    }
+  ],
+  "review_lineage": "separate GPT task, same model lineage; not external review",
+  "source_comment": "https://github.com/proteinfoldingengine/WetLabEngine/pull/272#issuecomment-7604073151",
+  "status": "PASS: exact counterexample confirmed; scope controls preserved",
+  "sympy_version": "1.14.0"
+}

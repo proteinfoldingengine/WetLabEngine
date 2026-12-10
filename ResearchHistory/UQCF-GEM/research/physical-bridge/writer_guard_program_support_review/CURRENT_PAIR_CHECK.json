@@ -1,0 +1,18 @@
+{
+  "commit": "937363a5709afeeb679131495417665045fca63d",
+  "body_paragraphs_markdown": 80,
+  "body_paragraphs_docx": 80,
+  "native_footnotes": 42,
+  "markdown_footnotes": 42,
+  "footnote_reference_count": 42,
+  "footnote_reference_order_matches": true,
+  "body_hyperlinks": 0,
+  "footnote_hyperlinks": 44,
+  "all_body_note_text_and_link_targets_match": true,
+  "normalization": "Markdown heading/emphasis/backtick/link syntax removed; line breaks and whitespace normalized; footnote IDs retained in body comparisons.",
+  "differences": [],
+  "sha256": {
+    "README.md": "fb7780c75f18e58ff5589adf508323d87bedfccf6b3e102528f21b859d2603c1",
+    "Genesis_Pin_Working_Hypothesis.docx": "2c195d5fc969dce3a8f6226539a51d3fa241c4ecf8f4f31eaea15df5ac804b00"
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "checker": "program_support_review",
+    "exit_code": 0,
+    "byte_identical": true,
+    "result_sha256": "684d5084b5715955fdbda735e3c8d6104f0f00b5c71d227342961b932b74b18a",
+    "stdout": "{\n  \"status\": \"PASS_COUNTEREXAMPLE_AND_CORRECTION\",\n  \"checks\": 48,\n  \"counterexample_rank\": 3,\n  \"Q_dimension\": 6,\n  \"unequal_overlap_bound\": \"Tr(Z_theta Z_phi) >= p^2 * 463/2592 > 0 for p>0\"\n}"
+  },
+  {
+    "checker": "program_independent",
+    "exit_code": 0,
+    "byte_identical": true,
+    "result_sha256": "6003fb910e848e511baf320211cc63efd350344520d1dd377668deaefa299f68",
+    "stdout": "{\"assertions\": 78, \"counterexample_rank\": 3, \"program_overlap\": \"5/18\", \"result\": \"/workspace/scratch/f3b53152dce3/program_independent/RESULT.json\", \"status\": \"PASS: exact counterexample confirmed; scope controls preserved\"}"
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "science_commit": "7d80e305df3545fdf229ca0830a15e34b85181c4",
+  "source_files": 14,
+  "all_exact": true,
+  "files": [
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/MANIFEST.json",
+      "sha": "3e2b00a0f6e825413b039ba91931f9991c723c45",
+      "expected_sha": "3e2b00a0f6e825413b039ba91931f9991c723c45",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/PARENT_REPLAY.json",
+      "sha": "bb7744a2f127adb77e9335367dc4862b94bd2d8a",
+      "expected_sha": "bb7744a2f127adb77e9335367dc4862b94bd2d8a",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/README.md",
+      "sha": "f2a074b25877d6b3a85b9113272cf36dbbdb30e3",
+      "expected_sha": "f2a074b25877d6b3a85b9113272cf36dbbdb30e3",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/RESULT.json",
+      "sha": "d6fd04427e11cb1e595023ad06c42aaa5ea84c24",
+      "expected_sha": "d6fd04427e11cb1e595023ad06c42aaa5ea84c24",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/STATUS.md",
+      "sha": "6586b381a296c963abfd292a28664f150bddae76",
+      "expected_sha": "6586b381a296c963abfd292a28664f150bddae76",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/TARGETED_SOURCE_FOLLOWUP.md",
+      "sha": "b6047b34ec0d9557495970c6b28219996cfc3673",
+      "expected_sha": "b6047b34ec0d9557495970c6b28219996cfc3673",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/check_program_support.py",
+      "sha": "5ac950e6176fd19eeaf6712b8755f600c07f8fa1",
+      "expected_sha": "5ac950e6176fd19eeaf6712b8755f600c07f8fa1",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/independent/INDEPENDENT_REVIEW.md",
+      "sha": "634285beb4199b0daf9885c9849cacbd925594f1",
+      "expected_sha": "634285beb4199b0daf9885c9849cacbd925594f1",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/independent/RESULT.json",
+      "sha": "89786fe04480f2a80401b4db5f292ef9aadd9b51",
+      "expected_sha": "89786fe04480f2a80401b4db5f292ef9aadd9b51",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/independent/check_program_support.py",
+      "sha": "d8f47bca6cc1b01d6c9f88e295149434cdf393ee",
+      "expected_sha": "d8f47bca6cc1b01d6c9f88e295149434cdf393ee",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/independent/parent_replay.log",
+      "sha": "808413c122485dd625b06da9f7d4abb159070ec7",
+      "expected_sha": "808413c122485dd625b06da9f7d4abb159070ec7",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/parent_replay.log",
+      "sha": "96e0f7cd23731a2d4252de2cfb513c90277213fb",
+      "expected_sha": "96e0f7cd23731a2d4252de2cfb513c90277213fb",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/reproduce.py",
+      "sha": "8721811bdd667d399cfa2e035b159ca97bbaf170",
+      "expected_sha": "8721811bdd667d399cfa2e035b159ca97bbaf170",
+      "exact_content": true,
+      "isError": false
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/writer_guard_program_support/requirements.txt",
+      "sha": "1ca5fd06160543f8bd736f1b51db6f42372c66f4",
+      "expected_sha": "1ca5fd06160543f8bd736f1b51db6f42372c66f4",
+      "exact_content": true,
+      "isError": false
+    }
+  ],
+  "manuscript_commit": "937363a5709afeeb679131495417665045fca63d",
+  "manuscript_markdown_blob": "f99dcf4a4a746bc9cffae152d11a944e1066dfbd",
+  "manuscript_docx_blob": "48b51189eb93d66654fcd8160fd04fbea862558d",
+  "manuscript_body_paragraphs": 80,
+  "manuscript_notes": 42,
+  "manuscript_note_links": 44,
+  "manuscript_render_pages": 13,
+  "review_scope": "Source and document review by separate tasks in the same GPT lineage; no new external acceptance.",
+  "native_binding": "NOT_DERIVED"
+}
+
