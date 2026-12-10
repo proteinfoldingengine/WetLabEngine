@@ -1,0 +1,189 @@
+{
+  "archived_modules_checked": [
+    "atomic_actualization",
+    "predictive_consumer",
+    "primitive_systemhood",
+    "record_dilation",
+    "record_tradeoff",
+    "relative_commutant",
+    "subspace_holonomy",
+    "writer_gauge"
+  ],
+  "canonical_ids": [
+    "mixed/joint",
+    "mixed/R_dephased",
+    "mixed/C_dephased",
+    "mixed/product",
+    "absorbed/joint",
+    "absorbed/R_dephased",
+    "absorbed/C_dephased",
+    "absorbed/product",
+    "absorbed_diag/joint",
+    "absorbed_diag/R_dephased",
+    "absorbed_diag/C_dephased",
+    "absorbed_diag/product",
+    "loss/joint",
+    "loss/R_dephased",
+    "loss/C_dephased",
+    "loss/product",
+    "pass/joint",
+    "pass/R_dephased",
+    "pass/C_dephased",
+    "pass/product",
+    "pooled/joint",
+    "pooled/R_dephased",
+    "pooled/C_dephased",
+    "pooled/product",
+    "loss/binary_shadow",
+    "loss/phase_fixed",
+    "loss/phase_carried"
+  ],
+  "common_permutations": [
+    "012",
+    "021",
+    "102",
+    "120",
+    "201",
+    "210"
+  ],
+  "component_maximum": 1.6653345369377348e-15,
+  "components": 4331,
+  "contract": "2e2bfd2d1498325b8b0ec17c43a41fe25d26f2ef",
+  "inputs_sha256": {
+    "CONTRACT.md": "10f062dd1b4d520bb28549e028956c29188f7aba3eff07f0667ad80dc2a21186",
+    "joint.json": "06eb8eaef0c04ec0f5ac47b33146ff5c4ed2a7c0fefbdf190056c579e6b4eb9d",
+    "joint.log": "9dcc6db377d78bc2fbe529e16d788d39dfbc42d96608379d1f1f6305afe69872",
+    "joint.py": "1e4c2211f302a29b7b5cf7d0a6de84bdbe33ec8974fe91f0928074857df1d3af",
+    "joint_exact.json": "cfc8c374a8e15dda808f3cd989402d49f49d250dfdc114cb3d3e868b911a2c22",
+    "joint_exact.log": "4259dbeb965b678e68a34cc2df0cad3c1a44a00ae52dc70254e8a3bb60a72726",
+    "joint_exact.py": "6f2889074f9c35918b13be31b273613cd0c131ab0cfd817f09c54cf9dcda1189",
+    "joint_exact_O.log": "713dce0388a25042ccfb74af478793913f914bfff1e42e1d965e4ec253a49244"
+  },
+  "largest_component": "loss/joint/witness",
+  "numeric_internal_residual_maximum": 5.9529077749218605e-16,
+  "per_case": {
+    "absorbed/C_dephased": {
+      "components": 157,
+      "maximum": 3.3306690738754696e-16
+    },
+    "absorbed/R_dephased": {
+      "components": 157,
+      "maximum": 2.220446049250313e-16
+    },
+    "absorbed/joint": {
+      "components": 164,
+      "maximum": 3.3306690738754696e-16
+    },
+    "absorbed/product": {
+      "components": 157,
+      "maximum": 3.3306690738754696e-16
+    },
+    "absorbed_diag/C_dephased": {
+      "components": 157,
+      "maximum": 3.3306690738754696e-16
+    },
+    "absorbed_diag/R_dephased": {
+      "components": 157,
+      "maximum": 2.220446049250313e-16
+    },
+    "absorbed_diag/joint": {
+      "components": 164,
+      "maximum": 3.3306690738754696e-16
+    },
+    "absorbed_diag/product": {
+      "components": 157,
+      "maximum": 3.3306690738754696e-16
+    },
+    "loss/C_dephased": {
+      "components": 157,
+      "maximum": 3.3306690738754696e-16
+    },
+    "loss/R_dephased": {
+      "components": 157,
+      "maximum": 4.440892098500626e-16
+    },
+    "loss/binary_shadow": {
+      "components": 157,
+      "maximum": 1.2212453270876722e-15
+    },
+    "loss/joint": {
+      "components": 161,
+      "maximum": 1.6653345369377348e-15
+    },
+    "loss/phase_carried": {
+      "components": 157,
+      "maximum": 5.551115123125783e-16
+    },
+    "loss/phase_fixed": {
+      "components": 157,
+      "maximum": 3.3306690738754696e-16
+    },
+    "loss/product": {
+      "components": 157,
+      "maximum": 5.551115123125783e-16
+    },
+    "mixed/C_dephased": {
+      "components": 157,
+      "maximum": 3.3306690738754696e-16
+    },
+    "mixed/R_dephased": {
+      "components": 157,
+      "maximum": 1.6653345369377348e-16
+    },
+    "mixed/joint": {
+      "components": 164,
+      "maximum": 3.3306690738754696e-16
+    },
+    "mixed/product": {
+      "components": 157,
+      "maximum": 1.942890293094024e-16
+    },
+    "pass/C_dephased": {
+      "components": 157,
+      "maximum": 5.551115123125783e-16
+    },
+    "pass/R_dephased": {
+      "components": 157,
+      "maximum": 2.7755575615628914e-16
+    },
+    "pass/joint": {
+      "components": 161,
+      "maximum": 1.1102230246251565e-15
+    },
+    "pass/product": {
+      "components": 157,
+      "maximum": 5.551115123125783e-16
+    },
+    "pooled/C_dephased": {
+      "components": 157,
+      "maximum": 5.551115123125783e-16
+    },
+    "pooled/R_dephased": {
+      "components": 157,
+      "maximum": 3.885780586188048e-16
+    },
+    "pooled/joint": {
+      "components": 164,
+      "maximum": 5.551115123125783e-16
+    },
+    "pooled/product": {
+      "components": 157,
+      "maximum": 5.551115123125783e-16
+    }
+  },
+  "scope": "Saved output comparison only. No scientific executables or archived modules imported.",
+  "source": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "status": "PASS_SAVED_PART_B_COMPARISON",
+  "tolerance": 2e-12,
+  "units": [
+    "unit/00",
+    "unit/01",
+    "unit/02",
+    "unit/10",
+    "unit/11",
+    "unit/12",
+    "unit/20",
+    "unit/21",
+    "unit/22"
+  ]
+}

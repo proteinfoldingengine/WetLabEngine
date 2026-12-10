@@ -1,0 +1,352 @@
+{
+  "contract": "2e2bfd2d1498325b8b0ec17c43a41fe25d26f2ef",
+  "rows": [
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "archived/J:g=0",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "archived/J:g=1/4",
+      "ideal_error": 3.3306690738754696e-16,
+      "max_gate": 7.395629073675747e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "archived/J:g=1/2",
+      "ideal_error": 3.040470972244059e-16,
+      "max_gate": 6.695942734621828e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "archived/J:g=3/4",
+      "ideal_error": 3.399349888776296e-16,
+      "max_gate": 8.089631505679464e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "archived/J:g=1-2^-52",
+      "ideal_error": 1.5118895093344173e-08,
+      "max_gate": 5.926969055564841e-16,
+      "original": true,
+      "strict": false
+    },
+    {
+      "checks": 112,
+      "failed": {
+        "intertwining": 4.364449140029383e-09,
+        "julia/perm/021": 6.172263159612666e-09,
+        "julia/perm/102": 6.172263159612665e-09,
+        "julia/perm/120": 6.172263159612666e-09,
+        "julia/perm/201": 6.172263159612666e-09,
+        "julia/unitarity": 6.172263166117232e-09,
+        "shift/perm/021": 6.172263159612665e-09,
+        "shift/perm/102": 6.172263159612666e-09,
+        "shift/perm/120": 6.172263159612665e-09,
+        "shift/perm/201": 6.172263159612666e-09,
+        "shift/unitarity": 6.172263138527835e-09
+      },
+      "id": "archived/J:g=1",
+      "ideal_error": 3.4946320630749685e-08,
+      "max_gate": 6.172263166117232e-09,
+      "original": true,
+      "strict": false
+    },
+    {
+      "checks": 111,
+      "failed": {},
+      "id": "archived/Q",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 111,
+      "failed": {},
+      "id": "archived/I",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 111,
+      "failed": {},
+      "id": "archived/halfI",
+      "ideal_error": 0.0,
+      "max_gate": 4.710277376051325e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 11,
+      "failed": {},
+      "id": "archived/closure",
+      "ideal_error": 0.0,
+      "max_gate": 4.1825893926197853e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "numpy/J:g=0",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "numpy/J:g=1/4",
+      "ideal_error": 6.657027896730755e-16,
+      "max_gate": 1.3514070153296103e-15,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "numpy/J:g=1/2",
+      "ideal_error": 7.19107720750504e-16,
+      "max_gate": 1.2345435170148443e-15,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "numpy/J:g=3/4",
+      "ideal_error": 5.882969785587874e-16,
+      "max_gate": 1.1218713869771507e-15,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "numpy/J:g=1-2^-52",
+      "ideal_error": 1.511889509334417e-08,
+      "max_gate": 9.79553137753217e-16,
+      "original": true,
+      "strict": false
+    },
+    {
+      "checks": 112,
+      "failed": {
+        "julia/perm/102": 2.980232238769532e-08,
+        "julia/perm/120": 2.980232238769532e-08,
+        "julia/perm/201": 2.980232238769532e-08,
+        "julia/perm/210": 2.980232238769532e-08,
+        "shift/perm/102": 2.980232238769532e-08,
+        "shift/perm/120": 2.980232238769532e-08,
+        "shift/perm/201": 2.980232238769532e-08,
+        "shift/perm/210": 2.980232238769532e-08
+      },
+      "id": "numpy/J:g=1",
+      "ideal_error": 2.1073424255447024e-08,
+      "max_gate": 2.980232238769532e-08,
+      "original": true,
+      "strict": false
+    },
+    {
+      "checks": 111,
+      "failed": {},
+      "id": "numpy/Q",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 111,
+      "failed": {},
+      "id": "numpy/I",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 111,
+      "failed": {},
+      "id": "numpy/halfI",
+      "ideal_error": 0.0,
+      "max_gate": 4.710277376051325e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 11,
+      "failed": {},
+      "id": "numpy/closure",
+      "ideal_error": 1.2888423398670572e-15,
+      "max_gate": 1.7955773972680646e-15,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "mp80/J:g=0",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "mp80/J:g=1/4",
+      "ideal_error": 2.74064349799645e-16,
+      "max_gate": 1.935579388964716e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "mp80/J:g=1/2",
+      "ideal_error": 0.0,
+      "max_gate": 2.5667258169289103e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "mp80/J:g=3/4",
+      "ideal_error": 3.597533769998862e-16,
+      "max_gate": 4.65681985627534e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "mp80/J:g=1-2^-52",
+      "ideal_error": 1.779455441404544e-08,
+      "max_gate": 4.0040685631515173e-16,
+      "original": true,
+      "strict": false
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "mp80/J:g=1",
+      "ideal_error": 3.261616025365841e-08,
+      "max_gate": 3.3512527522611953e-16,
+      "original": true,
+      "strict": false
+    },
+    {
+      "checks": 111,
+      "failed": {},
+      "id": "mp80/Q",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 111,
+      "failed": {},
+      "id": "mp80/I",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 111,
+      "failed": {},
+      "id": "mp80/halfI",
+      "ideal_error": 0.0,
+      "max_gate": 4.710277376051325e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 11,
+      "failed": {},
+      "id": "mp80/closure",
+      "ideal_error": 2.833924464077117e-16,
+      "max_gate": 5.008619813922921e-17,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "structured/J:g=0",
+      "ideal_error": 0.0,
+      "max_gate": 0.0,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "structured/J:g=1/4",
+      "ideal_error": 1.952777839357751e-16,
+      "max_gate": 3.8459253727671276e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "structured/J:g=1/2",
+      "ideal_error": 2.0396099332657776e-16,
+      "max_gate": 3.0889438086420735e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "structured/J:g=3/4",
+      "ideal_error": 1.3597399555105182e-16,
+      "max_gate": 4.2774214746361787e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "structured/J:g=1-2^-52",
+      "ideal_error": 5.438959822042073e-16,
+      "max_gate": 7.855886147861933e-16,
+      "original": true,
+      "strict": true
+    },
+    {
+      "checks": 112,
+      "failed": {},
+      "id": "structured/J:g=1",
+      "ideal_error": 5.438959822042073e-16,
+      "max_gate": 6.991483875655471e-16,
+      "original": true,
+      "strict": true
+    }
+  ],
+  "sha256": "9a80d97052a351d0a6ba745ed98584d2ecfd43ebdf2b2538aae14a6e039e3995",
+  "status": "INDEPENDENT_CLASSIFICATION_VERIFIED"
+}

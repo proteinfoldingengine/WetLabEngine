@@ -1,0 +1,6 @@
+EXACT_PASS_PART_B
+27 rows, 9 instrument units, 6 simultaneous permutations, 18 principal minors
+absorbed/joint {'e': '0', 'table': ['46/243', '116/243', '29/243', '52/243'], 'next': ['533/3888', '389/3888'], 'weighted': '485/3888', 'unconditional': '485/3888', 'minors': {'01': '0', '02': '0', '12': '-1/729'}, 'witness': '62/81'}
+Selection probabilities 1/3 and 2/3. Binary shadow leakage 1/3. Phase control AA zero and recovered.
+Classical joint simulations and nonselective identities verified. Native initiation remains unresolved.
+Rejected mutations ['binary shadow full replacement', 'conditional contrast implies unattended change', 'duplicate', 'missing', 'same marginals imply joint product', 'substitution', 'wrong rate']
