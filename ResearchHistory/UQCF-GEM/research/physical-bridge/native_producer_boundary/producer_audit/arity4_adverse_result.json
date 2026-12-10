@@ -1,0 +1,625 @@
+{
+  "quiet_canonical": {
+    "original_verifier_errors": [],
+    "path": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    ],
+    "trace": [
+      {
+        "child": 1,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 1,
+        "end": 1,
+        "kind": "child_normalization"
+      },
+      {
+        "child": 4,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 4,
+        "end": 1,
+        "kind": "child_normalization"
+      },
+      {
+        "child": 5,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 5,
+        "end": 1,
+        "kind": "child_normalization"
+      },
+      {
+        "child": 6,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 6,
+        "end": 1,
+        "kind": "child_normalization"
+      }
+    ]
+  },
+  "quiet_swapped": {
+    "original_verifier_errors": [],
+    "path": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    ],
+    "trace": [
+      {
+        "child": 1,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 1,
+        "end": 5,
+        "kind": "child_normalization"
+      },
+      {
+        "child": 4,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 4,
+        "end": 5,
+        "kind": "child_normalization"
+      },
+      {
+        "child": 5,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 5,
+        "end": 5,
+        "kind": "child_normalization"
+      },
+      {
+        "child": 6,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 6,
+        "end": 5,
+        "kind": "child_normalization"
+      }
+    ]
+  },
+  "retargeted": {
+    "original_verifier_errors": [],
+    "path": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          5
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    ],
+    "trace": [
+      {
+        "child": 1,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 1,
+        "end": 7,
+        "kind": "child_normalization"
+      },
+      {
+        "child": 4,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 4,
+        "end": 7,
+        "kind": "child_normalization"
+      },
+      {
+        "child": 5,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 5,
+        "end": 7,
+        "kind": "child_normalization"
+      },
+      {
+        "child": 6,
+        "kind": "recursive_call",
+        "parent_exact": true
+      },
+      {
+        "child": 6,
+        "end": 7,
+        "kind": "child_normalization"
+      }
+    ]
+  }
+}

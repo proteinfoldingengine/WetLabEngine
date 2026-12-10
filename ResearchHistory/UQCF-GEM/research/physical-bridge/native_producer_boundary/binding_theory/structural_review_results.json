@@ -1,0 +1,190 @@
+{
+  "archive_wide_absence_claim": false,
+  "failed_precondition_counted_as_quiet": false,
+  "independent_checks": {
+    "paths_independently_guard_checked": 20
+  },
+  "new_native_event_binding_derived": false,
+  "original_direct_lift_positive_and_quiet_contract_preserved": true,
+  "q2_fixed_event_boundaries": [
+    {
+      "arm": "positive",
+      "boundaries": {
+        "lift": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "normalize": [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "arm": "quiet",
+      "boundaries": {
+        "lift": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "normalize": [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "q2_full_normalizer_preserves_same_complete_event_contract": false,
+  "q4_complete_six_case_summary": [
+    {
+      "direct_final_leaf_pair": [
+        0,
+        1
+      ],
+      "direct_steps": 1,
+      "initial_leaf_pair": [
+        0,
+        1
+      ],
+      "normal_final_leaf_pair": [
+        0,
+        1
+      ],
+      "normal_steps": 1,
+      "quiet": true
+    },
+    {
+      "direct_final_leaf_pair": [
+        0,
+        1
+      ],
+      "direct_steps": 3,
+      "initial_leaf_pair": [
+        0,
+        5
+      ],
+      "normal_final_leaf_pair": [
+        0,
+        1
+      ],
+      "normal_steps": 3,
+      "quiet": false
+    },
+    {
+      "direct_final_leaf_pair": [
+        1,
+        0
+      ],
+      "direct_steps": 1,
+      "initial_leaf_pair": [
+        1,
+        0
+      ],
+      "normal_final_leaf_pair": [
+        0,
+        1
+      ],
+      "normal_steps": 5,
+      "quiet": true
+    },
+    {
+      "direct_final_leaf_pair": [
+        1,
+        0
+      ],
+      "direct_steps": 3,
+      "initial_leaf_pair": [
+        1,
+        5
+      ],
+      "normal_final_leaf_pair": [
+        0,
+        1
+      ],
+      "normal_steps": 5,
+      "quiet": false
+    },
+    {
+      "direct_final_leaf_pair": [
+        1,
+        0
+      ],
+      "direct_steps": 3,
+      "initial_leaf_pair": [
+        5,
+        0
+      ],
+      "normal_final_leaf_pair": [
+        0,
+        1
+      ],
+      "normal_steps": 7,
+      "quiet": false
+    },
+    {
+      "direct_final_leaf_pair": [
+        0,
+        1
+      ],
+      "direct_steps": 3,
+      "initial_leaf_pair": [
+        5,
+        1
+      ],
+      "normal_final_leaf_pair": [
+        0,
+        1
+      ],
+      "normal_steps": 3,
+      "quiet": false
+    }
+  ],
+  "q4_full_declared_quiet_family_preserved_by_normalizer": false,
+  "q4_same_actual_parent_event_occurs_in_every_compared_path": true,
+  "replays": [
+    {
+      "byte_identical": true,
+      "output": "results.json",
+      "script": "check_upstream.py",
+      "sha256": "8165dfd8fe991290c8c5620309cf38ef01e78b574549a8f8abee7dd722cfdc55",
+      "stdout": "{\"positive_direct_steps\": 3, \"positive_normalizer_steps\": 37, \"quiet_direct_steps\": 1, \"quiet_normalizer_steps\": 37, \"quiet_receiver_final\": [1], \"quiet_receiver_initial\": [2], \"retention_direct_endpoints\": [[1], [2]], \"retention_normalizer_endpoints\": [[1], [1]], \"status\": \"PASS\"}\n{\"case_count\": 6, \"cases\": [{\"direct_steps\": 1, \"equal_paths\": true, \"leaf_pair\": [0, 1], \"normalizer_steps\": 1, \"quiet\": true}, {\"direct_steps\": 3, \"equal_paths\": true, \"leaf_pair\": [0, 5], \"normalizer_steps\": 3, \"quiet\": false}, {\"direct_steps\": 1, \"equal_paths\": false, \"leaf_pair\": [1, 0], \"normalizer_steps\": 5, \"quiet\": true}, {\"direct_steps\": 3, \"equal_paths\": false, \"leaf_pair\": [1, 5], \"normalizer_steps\": 5, \"quiet\": false}, {\"direct_steps\": 3, \"equal_paths\": false, \"leaf_pair\": [5, 0], \"normalizer_steps\": 7, \"quiet\": false}, {\"direct_steps\": 3, \"equal_paths\": true, \"leaf_pair\": [5, 1], \"normalizer_steps\": 3, \"quiet\": false}], \"status\": \"PASS with preserved claim-level quiet counterexample\"}"
+    },
+    {
+      "byte_identical": true,
+      "output": "arity4_results.json",
+      "script": "check_arity4.py",
+      "sha256": "e499b9ff7921b99c707c118e566c4c27516071e94055f2796a92a560618e3f3f",
+      "stdout": "{\"case_count\": 6, \"cases\": [{\"direct_steps\": 1, \"equal_paths\": true, \"leaf_pair\": [0, 1], \"normalizer_steps\": 1, \"quiet\": true}, {\"direct_steps\": 3, \"equal_paths\": true, \"leaf_pair\": [0, 5], \"normalizer_steps\": 3, \"quiet\": false}, {\"direct_steps\": 1, \"equal_paths\": false, \"leaf_pair\": [1, 0], \"normalizer_steps\": 5, \"quiet\": true}, {\"direct_steps\": 3, \"equal_paths\": false, \"leaf_pair\": [1, 5], \"normalizer_steps\": 5, \"quiet\": false}, {\"direct_steps\": 3, \"equal_paths\": false, \"leaf_pair\": [5, 0], \"normalizer_steps\": 7, \"quiet\": false}, {\"direct_steps\": 3, \"equal_paths\": true, \"leaf_pair\": [5, 1], \"normalizer_steps\": 3, \"quiet\": false}], \"status\": \"PASS with preserved claim-level quiet counterexample\"}"
+    }
+  ],
+  "review_class": "same-lineage separate-agent review; not external acceptance",
+  "status": "PASS"
+}
