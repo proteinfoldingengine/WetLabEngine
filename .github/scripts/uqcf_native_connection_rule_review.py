@@ -146,6 +146,10 @@ def main():
   elif mode=="archive": archive(out,Path(sys.argv[3]).resolve(),Path(sys.argv[4]).resolve(),Path(sys.argv[5]).resolve())
   else: raise ValueError("mode")
  except Exception as e:
-  writej(out/"failure.json",{"status":"INCOMPLETE","error_type":type(e).__name__,"http_status":getattr(e,"code",None)})
+  failure={"status":"INCOMPLETE","error_type":type(e).__name__,"error":str(e),
+   "http_status":getattr(e,"code",None),"mode":mode}
+  if isinstance(e,subprocess.CalledProcessError):
+   failure.update({"cmd":e.cmd,"returncode":e.returncode,"stdout":e.stdout,"stderr":e.stderr})
+  writej(out/"failure.json",failure)
   manifest(out); raise
 if __name__=="__main__": main()
