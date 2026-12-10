@@ -1,0 +1,149 @@
+{
+  "all_assertions_passed": true,
+  "source_files_verified": 6,
+  "source_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "symbolic_original_instrument_channel": "Lambda_s(Y)=(I-sT)Y(I-sT)+(2s-s^2)TYT",
+  "symbolic_carrier_offdiagonal": "(4-s) H_12 / 8",
+  "symbolic_closure_readout": "(485-12s)/3888",
+  "symbolic_T_weight": "1/4",
+  "face_path_controls": [
+    {
+      "s": "0",
+      "g_equivalent_branch_weight_parameter": "0",
+      "source_matrix_units": 81,
+      "source_max_absolute_error": 0.0,
+      "quiet_logical_units_fixed": 9,
+      "simultaneous_permutations": 6,
+      "input_T_weight": "1/4",
+      "output_T_weight": "1/4",
+      "return_to_S_claimed": false,
+      "flag_probability": "0",
+      "carrier_offdiagonal": "-1/27",
+      "closure_readout": "485/3888",
+      "minimal_kraus_rank": 1,
+      "environment_available_or_call_derived": false
+    },
+    {
+      "s": "1/2",
+      "g_equivalent_branch_weight_parameter": "3/4",
+      "source_matrix_units": 81,
+      "source_max_absolute_error": 2.7755575615628914e-17,
+      "quiet_logical_units_fixed": 9,
+      "simultaneous_permutations": 6,
+      "input_T_weight": "1/4",
+      "output_T_weight": "1/4",
+      "return_to_S_claimed": false,
+      "flag_probability": "3/16",
+      "carrier_offdiagonal": "-7/216",
+      "closure_readout": "479/3888",
+      "minimal_kraus_rank": 2,
+      "environment_available_or_call_derived": false
+    },
+    {
+      "s": "1",
+      "g_equivalent_branch_weight_parameter": "1",
+      "source_matrix_units": 81,
+      "source_max_absolute_error": 0.0,
+      "quiet_logical_units_fixed": 9,
+      "simultaneous_permutations": 6,
+      "input_T_weight": "1/4",
+      "output_T_weight": "1/4",
+      "return_to_S_claimed": false,
+      "flag_probability": "1/4",
+      "carrier_offdiagonal": "-1/36",
+      "closure_readout": "473/3888",
+      "minimal_kraus_rank": 2,
+      "environment_available_or_call_derived": false
+    }
+  ],
+  "corank_one_retained_projectors": 3,
+  "each_retained_rank": 8,
+  "composite_retained_rank": 6,
+  "all_outcome_sequence_checks": [
+    {
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "all_outcome_histories": 8,
+      "matrix_units": 81,
+      "source_max_absolute_error": 0.0
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "all_outcome_histories": 8,
+      "matrix_units": 81,
+      "source_max_absolute_error": 0.0
+    },
+    {
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "all_outcome_histories": 8,
+      "matrix_units": 81,
+      "source_max_absolute_error": 0.0
+    },
+    {
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "all_outcome_histories": 8,
+      "matrix_units": 81,
+      "source_max_absolute_error": 0.0
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "all_outcome_histories": 8,
+      "matrix_units": 81,
+      "source_max_absolute_error": 0.0
+    },
+    {
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "all_outcome_histories": 8,
+      "matrix_units": 81,
+      "source_max_absolute_error": 0.0
+    }
+  ],
+  "all_outcome_sequence_T_weight": "1/4",
+  "all_outcome_sequence_carrier_offdiagonal": "-5/216",
+  "all_outcome_sequence_closure": "467/3888",
+  "retained_branch_success_probability": "3/4",
+  "retained_branch_normalized_closure": "53/432",
+  "unread_and_selected_channels_distinguished": true,
+  "original_interface_rejections": [
+    {
+      "input": "julia_unitary(V_dagger)",
+      "exception_type": "ValueError",
+      "message": "contraction must be square"
+    },
+    {
+      "input": "common_transport_complement(S)",
+      "exception_type": "ValueError",
+      "message": "operator must be invertible"
+    }
+  ],
+  "square_projection_Julia_dimension": 18,
+  "square_projection_Julia_flag_effect_on_Q": "T",
+  "square_projection_Julia_T_weight_changed": false,
+  "larger_definite_labelled_quiet_family_preserved": false,
+  "projector_acquisition_derived": false,
+  "native_caller_found": false,
+  "scope": "New supplied diagnostic composition of unchanged constructors; no autonomous rule claimed"
+}

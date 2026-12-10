@@ -1,0 +1,198 @@
+{
+  "authority_head": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "core_guard": {
+    "command": "+e4",
+    "enumerated_edges": 110,
+    "enumerated_states": 14,
+    "every_declared_state_command_has_noop": true,
+    "hidden_taus": [
+      4,
+      3
+    ],
+    "interpretation": "Supplied full-state guard permits a distinguishing commit; it does not force a commit or acquire the hidden guard input.",
+    "outcomes": [
+      [
+        "00000",
+        "00001"
+      ],
+      [
+        "11000"
+      ]
+    ],
+    "preparations": [
+      "00000",
+      "11000"
+    ],
+    "rejected_target_tau": 2,
+    "same_initial_visible_core": "000",
+    "source_claims": {
+      "guaranteed_completion": false,
+      "immediate_payload_decode": false,
+      "physical_origin_derived": false,
+      "tau_observed": false,
+      "uniformly_safe_attempts": false
+    },
+    "visible_outcomes": [
+      [
+        "000",
+        "001"
+      ],
+      [
+        "000"
+      ]
+    ]
+  },
+  "pipeline_handoff": {
+    "changed_successor_adopted_into_original_graph": true,
+    "command": [
+      5,
+      5,
+      1
+    ],
+    "edges": 54,
+    "every_original_policy_edge_has_noop": true,
+    "fixture": {
+      "b": 0,
+      "c": 0,
+      "slack": 1,
+      "z": 0
+    },
+    "initial_state": [
+      1,
+      1,
+      1,
+      2,
+      4,
+      24
+    ],
+    "interpretation": "The original graph caller adopts candidate states into exploration, with supplied template/guard/floors and universally permitted NOOP; this is not a unique live physical trajectory.",
+    "outcomes": [
+      [
+        1,
+        1,
+        1,
+        2,
+        4,
+        24
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        4,
+        56
+      ]
+    ],
+    "source_claims": {
+      "all_issued_commands_safe": false,
+      "arbitrary_macro_composition": false,
+      "band": [
+        3,
+        4
+      ],
+      "guaranteed_progress": false,
+      "marker_observed": false,
+      "mutable_phase_input": false,
+      "observable_completion": false,
+      "observer_origin": false,
+      "path_optimal": false,
+      "raw_core_simple": false
+    },
+    "states": 26,
+    "targets": 1
+  },
+  "reactive_handoff": {
+    "changed_successor_adopted_into_original_graph": true,
+    "command": [
+      5,
+      5,
+      1
+    ],
+    "edges": 38,
+    "every_original_policy_edge_has_noop": true,
+    "fixture": {
+      "b": 0,
+      "c": 0,
+      "slack": 1,
+      "z": 0
+    },
+    "initial_state": [
+      1,
+      1,
+      1,
+      2,
+      4,
+      24
+    ],
+    "interpretation": "The original graph caller adopts candidate states into exploration, with supplied template/guard/floors and universally permitted NOOP; this is not a unique live physical trajectory.",
+    "outcomes": [
+      [
+        1,
+        1,
+        1,
+        2,
+        4,
+        24
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        4,
+        56
+      ]
+    ],
+    "source_claims": {
+      "all_issued_commands_safe": false,
+      "arbitrary_macro_composition": false,
+      "band": [
+        3,
+        4
+      ],
+      "guaranteed_progress": false,
+      "marker_observed": false,
+      "mutable_phase_input": false,
+      "observable_completion": false,
+      "observer_origin": false
+    },
+    "states": 18,
+    "targets": 1
+  },
+  "retained_record": {
+    "both_explicit_positive_weight_records_work": true,
+    "changed_supplied_projectors_change_output_distance": 0.223606797749979,
+    "idempotent_output": true,
+    "input_unchanged": true,
+    "interpretation": "Original conditional expectation and selected-record primitive execute; algebra/projectors and positive-weight outcome are explicit inputs. No invocation, projector acquisition or outcome choice is inferred.",
+    "omitted_record_error": "one record must be supplied explicitly; actuality is not derived",
+    "record_weights": [
+      0.6,
+      0.4
+    ],
+    "state": [
+      [
+        0.6,
+        0.2
+      ],
+      [
+        0.2,
+        0.4
+      ]
+    ],
+    "unresolved_output": [
+      [
+        0.6,
+        0.0
+      ],
+      [
+        0.0,
+        0.4
+      ]
+    ]
+  },
+  "scope": "Focused executable source-architecture probes; no original source edited, no new physical law, no archive-wide impossibility theorem, no full historical audit replay.",
+  "status": "PASS",
+  "verified_exact_source_files": 42
+}

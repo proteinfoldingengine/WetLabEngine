@@ -1,0 +1,93 @@
+{
+  "scope": "Six scoped audits, not the complete inherited foundational stack",
+  "comparison": "exact identities and values, bounded named roundoff diagnostics",
+  "floating_diagnostic_bounds": {
+    "source_max_absolute_error": 2e-13,
+    "native_pinch_max_error": 2e-13,
+    "native_two_pinch_merge_max_error": 2e-13
+  },
+  "floating_value_absolute_tolerances": {
+    "changed_supplied_projectors_change_output_distance": 2e-15
+  },
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "independent_packet",
+      "script": "source_expansion/independent_packet_checks.py",
+      "result": "source_expansion/independent_packet_checks.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "33779ddd5d74dc3b40726384aa2f66407c115a66d1de0b0e20dc38bc3f53d02c",
+      "stdout_sha256": "33779ddd5d74dc3b40726384aa2f66407c115a66d1de0b0e20dc38bc3f53d02c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    },
+    {
+      "name": "packet_handoff",
+      "script": "source_expansion/check_packet_handoff.py",
+      "result": "source_expansion/packet_handoff_results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "7ca20823fdcb3c53e38c36fa9de03546c0ffa89450eb7a2d0e04bf213c1bbecb",
+      "stdout_sha256": "7ca20823fdcb3c53e38c36fa9de03546c0ffa89450eb7a2d0e04bf213c1bbecb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    },
+    {
+      "name": "live_rules",
+      "script": "source_expansion/check_live_rules.py",
+      "result": "source_expansion/results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "e10dd27c2a3c74193caae1f7b99357fde89fd3e60912e80346444063fce963fd",
+      "stdout_sha256": "e10dd27c2a3c74193caae1f7b99357fde89fd3e60912e80346444063fce963fd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    },
+    {
+      "name": "one_use",
+      "script": "writer_inverse/check_one_use.py",
+      "result": "writer_inverse/results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "1f441caf8e3a7c760959d53efc3caff6882e075017ef0c33ed852118697a26c3",
+      "stdout_sha256": "1f441caf8e3a7c760959d53efc3caff6882e075017ef0c33ed852118697a26c3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    },
+    {
+      "name": "axioms",
+      "script": "axioms/check_axioms.py",
+      "result": "axioms/results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "afd88b352758cf9adf83c0b939c50177b523f4dcef2051ccccfae6486a46a5f6",
+      "stdout_sha256": "afd88b352758cf9adf83c0b939c50177b523f4dcef2051ccccfae6486a46a5f6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    },
+    {
+      "name": "strictness",
+      "script": "strictness/check_strictness.py",
+      "result": "strictness/results.json",
+      "returncode": 0,
+      "all_assertions_passed": true,
+      "scientific_result_bytes_reproduced": true,
+      "exact_results_and_bounded_roundoff_reproduced": true,
+      "result_sha256": "b2a067bb7a8bf0a52f0f9f1da1038c8532fce32f2c42275d736e092d1056df11",
+      "stdout_sha256": "b2a067bb7a8bf0a52f0f9f1da1038c8532fce32f2c42275d736e092d1056df11",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pass": true
+    }
+  ]
+}
