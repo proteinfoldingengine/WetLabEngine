@@ -1,0 +1,48 @@
+{
+  "receipt": {
+    "attempt": "1",
+    "base": "3ec4aa66e2ce5d3080c664a4626496796abf899d",
+    "prompt_sha256": "44ae9934de721519347d06d7c3fdb6d8334ee24b5b4da185992cf93f3a38b30d",
+    "registration": "3205cefbf0f54250eea3a3de6e76acbf8d7482b9",
+    "requested_model": "gemini-3.1-pro-preview",
+    "response_sha256": "7604df3031e3029e61d4f20c465af39ab46ac9974f2b3e65f7066beb20cd74d5",
+    "returned_model": "gemini-3.1-pro-preview",
+    "review": {
+      "counterexamples": [],
+      "findings": [
+        "The three subchart classes (refuses all positive, returns exact leaf amount, accepts without amount) are correctly derived and depend strictly on the retention of leaf 4 in the donor and receiver subcharts.",
+        "The 108-pair counts at frame 3, as well as the counts for frames 1, 2, and 4, are fully verified by the enumeration script and match the provided results exactly.",
+        "The adaptive acceptance-only obstruction is confirmed: the binary accept/refuse sequence is identical for all positive amounts, making them indistinguishable without access to the numerical returns.",
+        "The distinction between full numerical return (which successfully recovers the amount) and binary responses (which cannot) is clearly established and proven.",
+        "Live graded arrays are successfully supplied using the explicit transport assumptions implemented in the overlay function.",
+        "The stock worker behavior is verified to make 13 edits without calling the overlap or grade modules, confirming it neither chooses the restrictions nor writes the return into the receiver natively."
+      ],
+      "limitations": [
+        "The findings are specific to the seven-site 95/47 fixture and the chosen source family.",
+        "Native binding, unaided receiver writes, and physical interpretation remain open problems, as explicitly acknowledged in the report."
+      ],
+      "missing_assumptions": [],
+      "verdict": "ACCEPTED"
+    },
+    "run_id": "48083885173",
+    "runner_sha": "612aa5ed12a89d4bd5f0c80b1d74f78d027d580d",
+    "science": "a88fb9ba666f298cc0f6406eff815f9e2683df2f"
+  },
+  "member_hashes": {
+    "receipt.json": "a28189bab92a80281c187b4cd63c47c80e975a495111c8592caaf874a7dcf895",
+    "request.json": "87cf8787e218d01c0994dbbe62dda805d6abdf79519ce767e31a6c6bbb457297",
+    "prompt.txt": "44ae9934de721519347d06d7c3fdb6d8334ee24b5b4da185992cf93f3a38b30d",
+    "model_metadata.json": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438",
+    "response.json": "7604df3031e3029e61d4f20c465af39ab46ac9974f2b3e65f7066beb20cd74d5"
+  },
+  "artifact": {
+    "id": 16177712420,
+    "archive": "review-evidence.zip",
+    "size": 52236,
+    "sha256": "fae51666c5b2750fdd46840e6958b047277cf158288c012a20903f1ca26d954a",
+    "git_blob": "17c9e6450e40c3323d29608d9ab947fd9c77d292"
+  },
+  "audit_job": 147539629731,
+  "review_job": 147538973892,
+  "run_url": "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/48083885173"
+}
