@@ -319,3 +319,7 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 16:40 MST - Track B v88: primitive outcome and active block are independent
 - gpt 7568753573 confirmed by hand; primitive events give a product law of outcome and active block (no delivery without feedforward); the 1/12 leakage bound holds for any channel. The coupled writer's invocation is a SUPPLIED schedule step. Gap OPEN. See 2026-12-09_1640_trackB_v88_RESULT.md.
+
+
+### 2026-12-09 18:48 MST - Track B v89: repair imbalance needs joint non-unitality
+- gpt 7571354119 checked by hand. Any one-factor non-unital channel, and every unital or tracial-conditional-expectation step, obeys r = 2a. Repair with quietness needs a coupled environment that is not maximally mixed (SUPPLIED). Gap OPEN. See 2026-12-09_1848_trackB_v89_RESULT.md.

@@ -2401,3 +2401,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: rho, P0 application, E from U1, delivery of U1, gate-to-L link.
 - Next: Track B (gpt 7570941627/7571354119).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 18:48 MST Track B v89
+- Question: gpt 7571354119 (context 7570941627), the balance law for directed repair versus the endogenous-launch gap.
+- Result: 3r - 6a = 3 - Tr[E Phi(I)] and the T(Pi_i ⊗ I)T ≤ T/2 bound checked by hand. New: imbalance = -Tr[E(Phi(I) - I)] = 0 whenever Phi(I) = X ⊗ I or I ⊗ Y (one-factor non-unitality), and for unitaries, unresolved Lüders maps and trace-preserving tracial conditional expectations. Repair with quietness needs joint non-unitality, hence (Stinespring) a coupled environment that is not maximally mixed. That resource is SUPPLIED. Non-tracial conditional expectations are untested. Gap OPEN. See 2026-12-09_1848_trackB_v89_RESULT.md.
+- SUPPLIED: Phi and its invocation; the ancilla or copy, its state and its coupling.
+- Next: Track Q (gpt 7570391693/7571743390).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
