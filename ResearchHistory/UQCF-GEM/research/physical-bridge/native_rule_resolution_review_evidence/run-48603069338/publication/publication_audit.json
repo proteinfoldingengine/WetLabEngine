@@ -1,0 +1,33 @@
+{
+  "adverse_evidence_preserved": true,
+  "archive_basis": "review and verification artifacts downloaded from completed jobs in Actions run 48603069338",
+  "audit_mode": "manual_after_transient_workflow_publication_failure",
+  "external_review": {
+    "model": "gemini-3.1-pro-preview",
+    "prompt_sha256": "b1d1e05d5b4884a7c88f03d4cbe7585a7bcf491da0d1eefa8a18ad2cf2d2c519",
+    "response_sha256": "163f1a03bee67bfb2e54f79f960539acce15135eee02dc6c3f0d1dba2da96665",
+    "verdict": "ACCEPTED"
+  },
+  "frozen_sha": "09d1c49842f1aafc4be594e04621884b7a181110",
+  "immutable_readback": [
+    {"blob_sha":"8d9159dc6321a908777f5512ca8815e40fbeb96d","bytes":13633,"path":"README.md","sha256":"ad444d359e6f04a1b71d622fac429cc3e3ffb9f2aba088fc6337d3162c8c8a47"},
+    {"blob_sha":"631327a8191aba847d7f343ad88beee0c6805893","bytes":3700,"path":"NATIVE_RULE_CONTRACT.md","sha256":"0965d5be2484159b722a2c676fc4b770b80d8d860aa3c0de2c9cdc56b5600c96"},
+    {"blob_sha":"058b851a77037f36f9b2cc5b466739cdabdd4aee","bytes":14883,"path":"source_expansion/REPORT.md","sha256":"bf079be35fb156b278be26dbe758b1515bf0fde0973f2010e310d70013306c01"},
+    {"blob_sha":"3c4120367cc5e0ead920132efe2dc55facc52bef","bytes":10791,"path":"source_expansion/INDEPENDENT_REVIEW.md","sha256":"da9c7624e9423d6620b5966fa3a9ef46a353c1bf4e5d83cb40a7c410fd71470a"},
+    {"blob_sha":"b007e3065bd7e6821c0cc6cd71d1e2298b6da40b","bytes":10112,"path":"writer_inverse/REPORT.md","sha256":"dc73ecda7d35d65e379cb8fed7dac59d65288b85d968dd2ca892fd8f8225bf8b"},
+    {"blob_sha":"5427b42eca4ff235ca9682203c8c400eddca3ba7","bytes":15025,"path":"axioms/REPORT.md","sha256":"a63d38ff15c75f5cfc2660c5cc333c957d701e58b344d8b68491418d6a2c1dbc"},
+    {"blob_sha":"e95e5a0d05e66032c49745c2dc95022d35f2a534","bytes":6268,"path":"strictness/REPORT.md","sha256":"cd708ca519011a0aa69158e35be05712f4d82ccbb03c43d03f7791f9d6dc8c05"},
+    {"blob_sha":"730c461e024d8237d235df4e348319da4a534094","bytes":4140,"path":"run_results.json","sha256":"fbc1bdcf0e8c40a68395b5a3db7e9aaff75507eb2c0e302673a5e4d9cb269d7d"},
+    {"blob_sha":"71b79a345f2102ac1b2f40e6a44272ecd82cb68e","path":"MANIFEST.json","sha256":"7ad3ca31410c143bbc95fe0bc4aff488da0f526635fafafe1b8668522aba102b"}
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "original_publication_failure": {
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "error_type": "URLError",
+    "run_id": 48603069338
+  },
+  "physical_result_claimed": false,
+  "scoped_verification_status": "PASS",
+  "status": "PASS",
+  "workflow_sha": "f0aff43b9dac44b739c9f559d6875cd766d5f2a0"
+}

@@ -1,0 +1,19 @@
+{
+  "core_sha256": {
+    "MANIFEST.json": "7ad3ca31410c143bbc95fe0bc4aff488da0f526635fafafe1b8668522aba102b",
+    "NATIVE_RULE_CONTRACT.md": "0965d5be2484159b722a2c676fc4b770b80d8d860aa3c0de2c9cdc56b5600c96",
+    "README.md": "ad444d359e6f04a1b71d622fac429cc3e3ffb9f2aba088fc6337d3162c8c8a47",
+    "axioms/REPORT.md": "a63d38ff15c75f5cfc2660c5cc333c957d701e58b344d8b68491418d6a2c1dbc",
+    "run_results.json": "fbc1bdcf0e8c40a68395b5a3db7e9aaff75507eb2c0e302673a5e4d9cb269d7d",
+    "source_expansion/INDEPENDENT_REVIEW.md": "da9c7624e9423d6620b5966fa3a9ef46a353c1bf4e5d83cb40a7c410fd71470a",
+    "source_expansion/REPORT.md": "bf079be35fb156b278be26dbe758b1515bf0fde0973f2010e310d70013306c01",
+    "strictness/REPORT.md": "cd708ca519011a0aa69158e35be05712f4d82ccbb03c43d03f7791f9d6dc8c05",
+    "writer_inverse/REPORT.md": "dc73ecda7d35d65e379cb8fed7dac59d65288b85d968dd2ca892fd8f8225bf8b"
+  },
+  "external_review_completed": false,
+  "frozen_sha": "09d1c49842f1aafc4be594e04621884b7a181110",
+  "native_bridge_status": "NOT_DERIVED",
+  "prompt_sha256": "b1d1e05d5b4884a7c88f03d4cbe7585a7bcf491da0d1eefa8a18ad2cf2d2c519",
+  "status": "PASS",
+  "workflow_sha": "f0aff43b9dac44b739c9f559d6875cd766d5f2a0"
+}

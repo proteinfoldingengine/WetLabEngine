@@ -1,0 +1,24 @@
+{
+  "verdict": "ACCEPTED",
+  "findings": [
+    "The unchanged v16.54 produce -> packet_family -> Path.packet -> Path.toggle execution successfully carries a retained operand x through an identical intermediate visible table into a different receiver write, with actual successor adoption and all stated endpoint controls.",
+    "The operand x predates both writes in the active packet frame. It is a shared-operand continuation, not a record created by the first write. The one-bit behaviorally sufficient statistic in the two-arm diagnostic is distinct from the richer actual frame state.",
+    "The bounded caller census confirms that no inspected original caller binds an independently occurring event to the packet operand pair without a supplied case identity, cover ordering, lexicographic priority, route, or call.",
+    "The one-use quantum instrument Lambda_s(Y) = (I-sT)Y(I-sT) + (2s-s^2)TYT is CP/TP, fixes coherent-S quiet states, leaves the T population unchanged, and yields a receiver readout of (485-12s)/3888 (including 479/3888 at s=1/2). It is a valid information-sensitive one-use response despite having zero T-to-S transfer.",
+    "The faithful-stationary obstruction is validly derived: a common-domain CPTP map, invariant S, and a faithful stationary state imply Phi^dagger(S)=S. This applies to the named omega-preserving conditional-expectation class, subject to exclusions for pure restriction between different algebras, changing references, or nonfaithful references.",
+    "The strongest defensible source advance is that an existing active packet operation retains a distinction (shared-operand continuation) and uses it in a subsequent legal receiver write without requiring full historical reconstruction."
+  ],
+  "missing_assumptions": [
+    "The first unsupported correspondence is the binding: (accepted event, current native state) -> (operation type, operand relation, receiver domain). This remains a gap rather than merely the absence of a conditional continuation.",
+    "The argument does not infer a physical probability law, arbitrary mathematical map/event identity, universal completion, receiver availability, temporal source-before-receiver ordering, or a structural-to-quantum correspondence that is not explicitly in the frozen packet."
+  ],
+  "counterexamples": [
+    "The unchanged primitive toggle acts as an essential adverse control: it performs the same source gain and reaches the same intermediate table while leaving the receiver unchanged. If the accepted event is only the individual source gain, packet continuation is not implied.",
+    "Strict-pruning countermodels, including the owner-preserving M6+C^3 -> M6+C I3 reduction with a faithful nontracial actual-algebra state, leave the Q receiver unchanged. Therefore, actual strict pruning or central-owner consistency does not select this receiver."
+  ],
+  "limitations": [
+    "The joint projector T, physical record/carrier interface, nonzero s, outcome factor, and event association remain explicitly supplied.",
+    "The stated all-outcome corank-one compilation has primitive-type limitations (complementary outcomes are rank-one); s=1/2 cannot be silently called a repeatable atomic primitive.",
+    "The packet's six scoped suites and immutable source identities support only the bounded claims. Local separate-agent checks and inherited verifier code are kept separate from new external acceptance."
+  ]
+}
