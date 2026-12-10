@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "bytes": 1611,
+      "path": "integrity.json",
+      "sha256": "8bee8818383437a451d49f3a95821ad1c80056630cb15a05e3e021fea6aca371"
+    },
+    {
+      "bytes": 93326,
+      "path": "review_input.md",
+      "sha256": "e261159492a565c17eac3c2e199aee186cccbf8580298734577d6f46bba7a3f0"
+    },
+    {
+      "bytes": 0,
+      "path": "run_audit.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 111,
+      "path": "run_audit.stdout",
+      "sha256": "cff19e78d43f707794c3acdd9076b9131c20549c9a10af528f478cd4ce531524"
+    },
+    {
+      "bytes": 0,
+      "path": "verify_manifest.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 59,
+      "path": "verify_manifest.stdout",
+      "sha256": "1d9909e51b0e361c618e06ceb84bb18b587a6d99d751e8c5eeb766f249d5f822"
+    }
+  ]
+}

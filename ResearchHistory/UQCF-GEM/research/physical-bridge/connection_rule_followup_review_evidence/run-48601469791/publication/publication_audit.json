@@ -1,0 +1,68 @@
+{
+  "adverse_evidence_preserved": true,
+  "frozen_sha": "9f8e90d45b5b29f037d4da26d9672da710942162",
+  "immutable_readback": [
+    {
+      "blob": "6290ef19e0d82e66b3711faeb1ce7c93e99f00de",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup/README.md",
+      "sha256": "5b4dc15e917d70088d8083900364f0580e90f430e6f57d7ed647173a3d6f7cbf"
+    },
+    {
+      "blob": "254289f17bb216e63686aef10ba3e37eb1832393",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup/SOURCE.md",
+      "sha256": "78eac74cad518de8e7734b0b6e8440a72cce4b1673d2a84c21c2e0499b65fe9e"
+    },
+    {
+      "blob": "17ee8dae90d31b757ad74c8e12ef1fb0ed0a0955",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup/orientation_generation/PETZ_REPORT.md",
+      "sha256": "db7a3913102ccd0f08248a22863809c2e32c061e0b1ec6d3941f5467725bbe7c"
+    },
+    {
+      "blob": "d6d84830db49a45de384de5e2f9d4047aa77276d",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup/orientation_generation/REPORT.md",
+      "sha256": "054b141bccae2d58c6af2ea0a71261f02a1609835c63f0086e19af32ebda9d81"
+    },
+    {
+      "blob": "ed260329ce9e099cb05baa404cd1f554c1938696",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup/covariant_environment/REPORT.md",
+      "sha256": "9edd3160af2a8176d26cbf39e81ce48592b589a4a68c170b3f8b86d45864c640"
+    },
+    {
+      "blob": "ac3d0823d2e2568ca0b797cf49b6421d1d15115a",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup/source_trace/REPORT.md",
+      "sha256": "9ab8cc5dc5c9d09bcd8acc66cd4013a4272b303e7b755cbf78857d2d27012b18"
+    },
+    {
+      "blob": "88df61ad2be3f60e1bf6d6132df310ae4d7d1209",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup/independent_check/REPORT.md",
+      "sha256": "e04d0635060178db5e196ba5520a81482faa4724c5cc05e02cfbc56f54bc0676"
+    },
+    {
+      "blob": "4fc45a35d9b2807e1d12bdbf3595e959e32d4cf8",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup/run_results.json",
+      "sha256": "24e2f45a9b3d9e0ec7ab5146cfa456018c73349370c2b7e2661b18dd7d2ae8ac"
+    },
+    {
+      "blob": "6d7c55089807b8f1e5999a34f5ac167f65c029ca",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_followup/MANIFEST.json",
+      "sha256": "d23224d680c49f63d0e36162f39abb173921c107b516dc572b5c78fdcc7ec36a"
+    },
+    {
+      "blob": "e52e7d7fdb4971a32507cc3b92473c66fc0ab765",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_joint_interaction_supplement/JOINT_INTERACTION_CLAIMS.md",
+      "sha256": "09d07f938d38a5a0448cdded69aa6ff837f1b8b36b07763446206569827f8c73"
+    },
+    {
+      "blob": "9eed95a1320e48c59a26ab6ed0c268b684e0d8f0",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/connection_rule_persistence_supplement/PERSISTENCE_AND_STRENGTH_CLAIMS.md",
+      "sha256": "9cebb1024146c40fb0aa97c725bc043f2b0ce899858b9c400a024c6b72b9e2f7"
+    }
+  ],
+  "model": "gemini-3.1-pro-preview",
+  "native_bridge_status": "NOT_DERIVED",
+  "physical_result_claimed": false,
+  "response_sha256": "51af34cf632abb71a5e480229ee1085a138e2a2cc2038b372a2b5fb54b3a60bc",
+  "review_verdict": "ACCEPTED",
+  "status": "PASS",
+  "workflow_sha": "461cbf70328c5363c2a1a4bb94b03792d61ef0e6"
+}

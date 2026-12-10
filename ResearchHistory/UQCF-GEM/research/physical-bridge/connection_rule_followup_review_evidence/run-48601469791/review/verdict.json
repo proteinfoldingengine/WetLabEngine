@@ -1,0 +1,33 @@
+{
+  "counterexamples": [
+    "The idle channel at $g=0$ satisfies all listed static premises (CPTP, covariance, quiet fixation, population preservation) without requiring any interaction, serving as a countermodel to necessity.",
+    "The full Petz recovery map attenuates intact logical coherences by 5/6, serving as a counterexample to the assumption that standard quantum recovery automatically satisfies the all-quiet requirement.",
+    "Two consecutive stock writers with a carrier-only intermediate map that preserves exact exclusion produce zero sign-sector population, countering the possibility of generating the required orientation reference without breaking the exclusion."
+  ],
+  "findings": [
+    "The formula for $\\Phi_g$ is completely positive, trace-preserving, covariant, and preserves carrier populations. It successfully removes the arbitrary $J$-to-$V$ phase binding by using only $V$ and $T$.",
+    "The Petz recovery map for the stipulated reference $S/3$ exactly matches the $T$-to-$S$ return ingredient on the restricted support, but the full Petz map fails the quietness requirement by attenuating intact logical off-diagonals by 5/6.",
+    "The ordinary-pointer representation claim correctly selects $c=-1/2$ under the strict premises of an equivariant physical dilation, an invariant pure blank, and the absence of an external symmetry reference.",
+    "The zero-leakage theorem is correct: exact preservation of the first record's exclusion forces the middle Kraus operators to be diagonal, resulting in commuting writers and zero final signed-record probability. The coefficient bound holds under the assumption of bounded off-diagonal creation relative to the exclusion-violating leakage $p_E$.",
+    "The two-pointer sign overlap is exactly $1/\\sqrt{6}$, yielding the pulled-back branch $J^\\dagger/\\sqrt{6}$ on the complete $Q$ support, and the antisymmetric pullback is exactly $T/2$.",
+    "The direct-rotation/exchange/unwrite assembly $U=D^\\dagger F D$ is a valid joint unitary with $U^2=I$ that exports the defect and reduces to the $g=1$ return on $Q$ after tracing the fresh pointer.",
+    "The separable-input entanglement theorem correctly yields an NPT output for every $g>0$, with the principal negative weight $5/864$ at $g=3/4$, proving that LOCC or separable channels cannot implement the full return without prior nonlocal resources.",
+    "A pointer-only CPTP channel fixing the three nonorthogonal spanning $v_j$ rays must act as the identity on the pointer, preventing local-only repair.",
+    "Finite closed reuse cannot make exact repair permanent; the mutual-orthogonality bound $N \\le \\dim(R_{\\rm rec})-1$ and the symmetric capacity $N=b+c$ (yielding $(3^k-1)/2$ for tensor powers) are mathematically correct.",
+    "The fixed-channel theorem correctly proves that pointwise $S$ fixation, population preservation, and covariance force a single constant transfer strength $g$. Linearity excludes a state-dependent $g(t)$ without an added controller."
+  ],
+  "limitations": [
+    "The strongest defensible result is a conditional, resource-dependent mathematical construction of a quiet-preserving return channel and a finite-record persistence obstruction.",
+    "The first unsupported correspondence is the identification and invocation of an inherited joint record-accessing operation on the live provenance-bound object.",
+    "The source-constructor assembly is a supplied harness demonstrating conditional reuse, not an inherited native caller.",
+    "The four-embedding and five-use wraparound statements remain conditional numerical claims and do not imply a live inherited dynamics.",
+    "The historical source checks confirm compatibility detection but do not map their scalar coefficients to the quantum return without an explicit correspondence."
+  ],
+  "missing_assumptions": [
+    "A physical mechanism or native caller that supplies the joint projector $T$, the routing operation, and the nonzero coupling strength $g$.",
+    "An autonomous Genesis event or live rule that invokes the conditional composition on the provenance-bearing state.",
+    "A physical supply of the required fresh blank pointer, the exchange operation, and durable record disposal for the reversible defect export.",
+    "A physical partition and prior nonlocal resource that would allow the implementation of the NPT-entangling channel."
+  ],
+  "verdict": "ACCEPTED"
+}
