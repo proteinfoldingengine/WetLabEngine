@@ -1,0 +1,128 @@
+{
+  "all_passed": true,
+  "all_result_files_reproduced_exactly": true,
+  "checks": [
+    {
+      "errors": [],
+      "outputs": [
+        {
+          "bytes": 40266,
+          "exact_bytes_equal": true,
+          "expected_bytes": 40266,
+          "expected_sha256": "90b71def89fe08e78440a3b581c6f7daa72815adcfd837ae781f6da6612d29ff",
+          "path": "source_dispatch/results.json",
+          "sha256": "90b71def89fe08e78440a3b581c6f7daa72815adcfd837ae781f6da6612d29ff"
+        },
+        {
+          "bytes": 120127,
+          "exact_bytes_equal": true,
+          "expected_bytes": 120127,
+          "expected_sha256": "43006c0b6e01fc5e277aebd5d602f583d80bfcbe62351eb8b0deae7d069f07a3",
+          "path": "source_dispatch/full_original_run.json",
+          "sha256": "43006c0b6e01fc5e277aebd5d602f583d80bfcbe62351eb8b0deae7d069f07a3"
+        }
+      ],
+      "pass": true,
+      "returncode": 0,
+      "script": "source_dispatch/check_dispatch.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "90b71def89fe08e78440a3b581c6f7daa72815adcfd837ae781f6da6612d29ff",
+      "suite": "source_dispatch",
+      "validation": {
+        "linked_output_checks": "PASS",
+        "primary_result": "source_dispatch/results.json",
+        "primary_status": "PASS"
+      }
+    },
+    {
+      "errors": [],
+      "outputs": [
+        {
+          "bytes": 5022,
+          "exact_bytes_equal": true,
+          "expected_bytes": 5022,
+          "expected_sha256": "3ad63c014862bc438040982f69fca46645de79632b34022e8a0fd297a168639f",
+          "path": "clearance_constraints/results.json",
+          "sha256": "3ad63c014862bc438040982f69fca46645de79632b34022e8a0fd297a168639f"
+        },
+        {
+          "bytes": 304901,
+          "exact_bytes_equal": true,
+          "expected_bytes": 304901,
+          "expected_sha256": "b4ce5dce22f7eb614151c6b895b7d182c48ed18ba2e064723b9505dc5034e440",
+          "path": "clearance_constraints/universes.json",
+          "sha256": "b4ce5dce22f7eb614151c6b895b7d182c48ed18ba2e064723b9505dc5034e440"
+        }
+      ],
+      "pass": true,
+      "returncode": 0,
+      "script": "clearance_constraints/check_constraints.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "3ad63c014862bc438040982f69fca46645de79632b34022e8a0fd297a168639f",
+      "suite": "clearance_constraints",
+      "validation": {
+        "linked_output_checks": "PASS",
+        "primary_result": "clearance_constraints/results.json",
+        "primary_status": "PASS"
+      }
+    },
+    {
+      "errors": [],
+      "outputs": [
+        {
+          "bytes": 24964,
+          "exact_bytes_equal": true,
+          "expected_bytes": 24964,
+          "expected_sha256": "ed944deb41dc3b74f2ae1faa81480d88bd0f958799d32ea406da9fd7b3f426a4",
+          "path": "intervention/results.json",
+          "sha256": "ed944deb41dc3b74f2ae1faa81480d88bd0f958799d32ea406da9fd7b3f426a4"
+        }
+      ],
+      "pass": true,
+      "returncode": 0,
+      "script": "intervention/check_intervention.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "ed944deb41dc3b74f2ae1faa81480d88bd0f958799d32ea406da9fd7b3f426a4",
+      "suite": "intervention",
+      "validation": {
+        "linked_output_checks": "PASS",
+        "primary_result": "intervention/results.json",
+        "primary_status": "PASS"
+      }
+    },
+    {
+      "errors": [],
+      "outputs": [
+        {
+          "bytes": 12331,
+          "exact_bytes_equal": true,
+          "expected_bytes": 12331,
+          "expected_sha256": "18a01e2d1dfb76e62ea1411e71f700a467d86363d4836babac44ebe42bb9e3c5",
+          "path": "theory/results.json",
+          "sha256": "18a01e2d1dfb76e62ea1411e71f700a467d86363d4836babac44ebe42bb9e3c5"
+        }
+      ],
+      "pass": true,
+      "returncode": 0,
+      "script": "theory/check_response_quotient.py",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "18a01e2d1dfb76e62ea1411e71f700a467d86363d4836babac44ebe42bb9e3c5",
+      "suite": "response_quotient",
+      "validation": {
+        "linked_output_checks": "PASS",
+        "primary_result": "theory/results.json",
+        "primary_status": "PASS"
+      }
+    }
+  ],
+  "comparison": "Exact bytes, no numerical tolerances",
+  "errors": [],
+  "expected_output_files": 6,
+  "expected_suite_count": 4,
+  "manifest_present": true,
+  "original_packet_outputs_unchanged": true,
+  "packet_manifest_sha256": "7f1d22b352127d7c7c96cd9d352556be750a646c7a7c5132973ff0beb74772eb",
+  "scope": "Four scoped retrospective suites; no physical binding or complete foundational-stack certification",
+  "status": "PASS",
+  "suite_count": 4
+}

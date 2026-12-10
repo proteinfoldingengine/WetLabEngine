@@ -1,0 +1,46 @@
+{
+  "all_three_jobs_succeeded": true,
+  "artifacts": [
+    {
+      "artifact_id": 16467341033,
+      "members": 10,
+      "name": "native-producer-review-1",
+      "zip_bytes": 283917,
+      "zip_git_blob": "4ab917dd5090f322ef9cfc27afee27074e8bfc7b",
+      "zip_sha256": "d79927be9d986f0881098b2ffd500ce02821963f606bcdd5ea6d45d0003bd1c7"
+    },
+    {
+      "artifact_id": 16466502540,
+      "members": 22,
+      "name": "native-producer-inherited-1",
+      "zip_bytes": 102152,
+      "zip_git_blob": "825b329ccf7409ff1c4e3ac288265c858855daec",
+      "zip_sha256": "c7c974fd5932467e3026e907696d6bc5c01b0a125b22bc1c458e8dedd0d9a623"
+    },
+    {
+      "artifact_id": 16464964995,
+      "members": 19,
+      "name": "native-producer-verification-1",
+      "zip_bytes": 27735,
+      "zip_git_blob": "013720915a7b7aecc5e6569256dfc2aed3a06bdf",
+      "zip_sha256": "1fe03969be360c5c3f3c5c39f2dc7e3c7882b87160715559851efb8e1cf4f8c9"
+    }
+  ],
+  "attempt": 1,
+  "inherited_outputs_byte_identical": 6,
+  "inherited_suites": 4,
+  "manifest_and_workflow_verified": true,
+  "model_requested": "gemini-3.1-pro-preview",
+  "model_returned": "gemini-3.1-pro-preview",
+  "native_bridge_status": "NOT_DERIVED",
+  "new_outputs_byte_identical": 6,
+  "published_science_files_verified": 65,
+  "raw_response_sha256": "ea6d11ee418a57b049c86f3331f4ff5bfb3574012ff93c08ea1e87067d485fe6",
+  "review_text_sha256": "c7a771f6265e645f8f1054f526d4291901c978e7c75840a50642086254c3caa8",
+  "run_id": 48670409801,
+  "science_manifest_sha256": "3905b72d8b15237ae86bbfe0932c12cbfb87aedea4a8290df8c6f72863af47bb",
+  "scope": "Bounded source/proof acceptance and reproducibility; no full foundational-stack certification or merge closure",
+  "source_sha": "25a28ce095e9bc2fdb9e84a376517c623c74c9a0",
+  "status": "PASS",
+  "verdict": "ACCEPTED"
+}

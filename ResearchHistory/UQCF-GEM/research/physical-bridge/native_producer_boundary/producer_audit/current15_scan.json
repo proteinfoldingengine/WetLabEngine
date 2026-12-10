@@ -1,0 +1,156 @@
+{
+  "base": "ResearchHistory/UQCF-GEM/demos/v16.54-parent-support-connectivity/",
+  "direct_lift_root_path_calls": [],
+  "direct_normalizer_calls": [],
+  "inventory": [
+    {
+      "bytes": 9102,
+      "git_blob": "734503b5c127f3085758099aee75d6aa837f6b7c",
+      "path": "campaign.py",
+      "sha256": "301e18f6b145ef6ac79f8fb3b7f29dd425266d601829a497bf4d37002e80b524"
+    },
+    {
+      "bytes": 2459,
+      "git_blob": "5ea0fea62babcc23abfacc540003250d4213c713",
+      "path": "development.py",
+      "sha256": "221d1e593e51ea601a4d9f20b187362688819a330118df958d76a22156666ea7"
+    },
+    {
+      "bytes": 1515,
+      "git_blob": "528d40b034d670b1ace3c4d75d84d62df3cef923",
+      "path": "inherited_binding.py",
+      "sha256": "5d95155c79cf5fc3a9126a9b21d6805188a4fad9ceb9423903a28674d777ea43"
+    },
+    {
+      "bytes": 18707,
+      "git_blob": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+      "path": "mechanisms.py",
+      "sha256": "6a54d4fbb6d26b7f07e08e62e42afabaeb45b12995a5686ec25d13942f85dbdb"
+    },
+    {
+      "bytes": 4502,
+      "git_blob": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8",
+      "path": "model.py",
+      "sha256": "3c01f1f348d1d9bc4a4b4ad6b501d41db24b02e54cfe8cd394eeac80152bbee7"
+    },
+    {
+      "bytes": 7000,
+      "git_blob": "001e1fa43c7e5889c60c10361863895f8551f226",
+      "path": "preserve.py",
+      "sha256": "9e3c4251551848ea929a8a326bb8cbd44998b63f6d63e23269a78a099d4ab4cd"
+    },
+    {
+      "bytes": 23532,
+      "git_blob": "b3fe67c742ffa51e88dd78913427da6b78ff3109",
+      "path": "publication.py",
+      "sha256": "cda96a18afb67c03179efc0fb7964791a39c81f4ed637fef4df13fa912570442"
+    },
+    {
+      "bytes": 3458,
+      "git_blob": "9bfd5287119275b19372c954eeec303317cde049",
+      "path": "tests/test_campaign.py",
+      "sha256": "eafcb3f1f376d2c7ad269bfc972fe74ed6d19e81d4c229f8cc3765cf47315fac"
+    },
+    {
+      "bytes": 8230,
+      "git_blob": "c1f043cbd0190d655fa6a9af7ef254d1560ee419",
+      "path": "tests/test_publication.py",
+      "sha256": "2f2f5dc6aee992b852e3be502cc4ee7d14f52d9a012fa6b08818902625784107"
+    },
+    {
+      "bytes": 6032,
+      "git_blob": "3ce6597e4adce936968a85cac727f7a21aeda8af",
+      "path": "tests/test_review.py",
+      "sha256": "543afef6cff1fc7eee5ee13ee5e7f2c4d412941e96dcfc35725982ad26c62c66"
+    },
+    {
+      "bytes": 2813,
+      "git_blob": "f40877df0229fd65881a8ef37983f80092519f3e",
+      "path": "tests/test_task1.py",
+      "sha256": "f4ec6fb1a206de83b7ff4dfef5bc2057690d1d3275d8ebb0b20b8be0f214a10f"
+    },
+    {
+      "bytes": 5063,
+      "git_blob": "962e67e2d1d7549fbc85bd1a98032b5308af7a99",
+      "path": "tests/test_task2.py",
+      "sha256": "79be5ff649375cd57330433ad48b56287fa09eee2f0f8af77247221d90ca759c"
+    },
+    {
+      "bytes": 2027,
+      "git_blob": "5ce7c032e30fe51827fecebbf5a8a8497bad130f",
+      "path": "tests/test_task3.py",
+      "sha256": "1068eb43d68852e87c7b5c39cad99e8eac0117db5fe1b9dfaa2f9ce092648b55"
+    },
+    {
+      "bytes": 10503,
+      "git_blob": "517ab8e20bc364c106e9a9b3ffaac23dc3a3b258",
+      "path": "universe.py",
+      "sha256": "acae5a97c27549cc12908adc662a54e77319f3c493707c35b9d5c18c4737f52f"
+    },
+    {
+      "bytes": 56808,
+      "git_blob": "e19999dfd46cd134d8191a59da7b8bf2cdb74b43",
+      "path": "verifier.py",
+      "sha256": "19f3cb383e3976a72285ad30a0cd5a52a74b4b7f2e9a86653a2f8ecfbaaac150"
+    }
+  ],
+  "python_files": 15,
+  "relevant_direct_calls": [
+    {
+      "call": "route.packet(*ch, a)",
+      "function": "route.packet",
+      "line": 14,
+      "path": "mechanisms.py"
+    },
+    {
+      "call": "route.packet(*pair, a)",
+      "function": "route.packet",
+      "line": 17,
+      "path": "mechanisms.py"
+    },
+    {
+      "call": "leg.packet(*(pairs[-1] if reverse else pairs[0]))",
+      "function": "leg.packet",
+      "line": 31,
+      "path": "mechanisms.py"
+    },
+    {
+      "call": "load_clearance()",
+      "function": "load_clearance",
+      "line": 298,
+      "path": "mechanisms.py"
+    },
+    {
+      "call": "guards(parentcase)",
+      "function": "guards",
+      "line": 300,
+      "path": "mechanisms.py"
+    },
+    {
+      "call": "clear_role(current, nodes, child, x, y, masks)",
+      "function": "clear_role",
+      "line": 313,
+      "path": "mechanisms.py"
+    },
+    {
+      "call": "guards(c)",
+      "function": "guards",
+      "line": 332,
+      "path": "mechanisms.py"
+    },
+    {
+      "call": "native(c)",
+      "function": "native",
+      "line": 335,
+      "path": "mechanisms.py"
+    },
+    {
+      "call": "p.packet(*pair)",
+      "function": "p.packet",
+      "line": 101,
+      "path": "model.py"
+    }
+  ],
+  "scope": "Syntactic scan of the complete fifteen-file pinned v16.54 Python subtree, including tests. Not general Python call-graph resolution or an archive-wide absence theorem. The scientific native/import chain is inspected separately.",
+  "snapshot": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+}

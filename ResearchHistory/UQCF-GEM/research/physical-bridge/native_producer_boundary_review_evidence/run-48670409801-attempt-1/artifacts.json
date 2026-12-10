@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "id": 16467341033,
+      "name": "native-producer-review-1",
+      "size_in_bytes": 283917,
+      "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16467341033",
+      "archive_download_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16467341033/zip",
+      "expired": false,
+      "created_at": "2026-12-10T23:15:42Z",
+      "expires_at": "2027-03-10T23:14:26Z",
+      "updated_at": "2026-12-10T23:15:42Z",
+      "digest": "sha256:d79927be9d986f0881098b2ffd500ce02821963f606bcdd5ea6d45d0003bd1c7",
+      "workflow_run": {
+        "id": 48670409801,
+        "repository_id": 1148068528,
+        "head_repository_id": 1148068528,
+        "head_branch": "research/native-producer-boundary-20261210",
+        "head_sha": "25a28ce095e9bc2fdb9e84a376517c623c74c9a0"
+      }
+    },
+    {
+      "id": 16466502540,
+      "name": "native-producer-inherited-1",
+      "size_in_bytes": 102152,
+      "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16466502540",
+      "archive_download_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16466502540/zip",
+      "expired": false,
+      "created_at": "2026-12-10T23:14:35Z",
+      "expires_at": "2027-03-10T23:14:26Z",
+      "updated_at": "2026-12-10T23:14:35Z",
+      "digest": "sha256:c7c974fd5932467e3026e907696d6bc5c01b0a125b22bc1c458e8dedd0d9a623",
+      "workflow_run": {
+        "id": 48670409801,
+        "repository_id": 1148068528,
+        "head_repository_id": 1148068528,
+        "head_branch": "research/native-producer-boundary-20261210",
+        "head_sha": "25a28ce095e9bc2fdb9e84a376517c623c74c9a0"
+      }
+    },
+    {
+      "id": 16464964995,
+      "name": "native-producer-verification-1",
+      "size_in_bytes": 27735,
+      "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16464964995",
+      "archive_download_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16464964995/zip",
+      "expired": false,
+      "created_at": "2026-12-10T23:14:53Z",
+      "expires_at": "2027-03-10T23:14:26Z",
+      "updated_at": "2026-12-10T23:14:53Z",
+      "digest": "sha256:1fe03969be360c5c3f3c5c39f2dc7e3c7882b87160715559851efb8e1cf4f8c9",
+      "workflow_run": {
+        "id": 48670409801,
+        "repository_id": 1148068528,
+        "head_repository_id": 1148068528,
+        "head_branch": "research/native-producer-boundary-20261210",
+        "head_sha": "25a28ce095e9bc2fdb9e84a376517c623c74c9a0"
+      }
+    }
+  ]
+}
