@@ -1,0 +1,25 @@
+{
+  "verdict": "ACCEPTED",
+  "findings": [
+    "The support-dominance theorem, selected/adaptive qualification, and local conditional-state bounds are mathematically sound. A true local restriction cannot activate a previously dark fixed receiver effect.",
+    "The correction regarding compressed effects is accurate: the noncommuting effects belong to a single POVM, their binary coarse-grainings are jointly measurable, and generating the M2 algebra does not physically install incompatible measurements or new available operations.",
+    "The conditional stock-absorber construction on Q is verified. It successfully fixes quiet states, reduces the deficit from 1/4 to 1/16, and yields a 3/16 loss probability on the disturbed preparation.",
+    "Both common-loss and loss-resolved alternatives fix quiet states, demonstrating that quietness and deficit reduction do not uniquely mandate an unlabelled loss environment.",
+    "The strongest defensible result is strictly conditional: mathematical opportunities for response exist if specific operations are invoked, but the calculations do not establish native physical access."
+  ],
+  "missing_assumptions": [
+    "The first unsupported correspondence is the physical binding: no inspected source actually binds the writer rays to the absorber axes or supplies a live caller.",
+    "The coordination of loss environments across the triads and the invocation of the channel are manually supplied by the experimenter, not natively derived from the structural or quantum sources.",
+    "A full-space physical law requires an explicit extension choice and transport rule for the active axes, as the literal stock binding fails permutation covariance on the matching-coordinate sector E."
+  ],
+  "counterexamples": [
+    "Post-publication challenge: An equivariant coherent common return carries a sign-representation environment direction, whereas two sequential stock coordinate-writer calls populate only the exchange-symmetric sector because their native K_i commute. This challenges the positive construction's physical realizability from the existing packet.",
+    "Rank reduction does not imply support inclusion: a noncommuting projection can reduce rank while rotating the occupied subspace (as in the qutrit example), activating a previously zero outcome without violating the support theorem.",
+    "Phase freedom in the binding (e.g., replacing J with J diag(1,1,-1)) preserves the loss probability and final deficit but alters the carrier off-diagonal entry and closure probability, proving that projectors alone do not uniquely define the coherent identification."
+  ],
+  "limitations": [
+    "The conditional channel calculations do not infer a probability law, observer receiver, autonomous launch, matching-coordinate event, or native bridge.",
+    "The full nine-dimensional lift of the unchanged stock absorber fails permutation covariance on the matching sector E (squared Frobenius error 32/81), meaning it cannot serve as a universal covariant physical law without modification.",
+    "The structural source demonstrates conditional execution (loss cascades) only within an already invoked global loss worker; it does not establish a local receiver-owned read or physical initial event."
+  ]
+}

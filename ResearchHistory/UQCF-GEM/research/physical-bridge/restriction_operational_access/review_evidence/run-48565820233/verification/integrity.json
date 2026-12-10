@@ -1,0 +1,16 @@
+{
+  "core_sha256": {
+    "MANIFEST.json": "c6039eba11351cc6c9bd09f59e3c4a2e0822b7a1a249ba5c6ff024c66716be5e",
+    "README.md": "92279ac545da17ad4279c78937a3de45829545d59bfaf40224c0e9e4af345581",
+    "SOURCE.md": "a1d195b0631e346494a690647d763a9e997d1172cc22834866804ba78d941e1f",
+    "binding_audit/REPORT.md": "e4bdf27cb8d5aa2b9a55c0148435a23206c607ba55f859bf75db82f46a32bf62",
+    "restriction_math/PROOF_REPORT.md": "214236a2975a5bba3c9dd83278601834a996dc698739cfcea82788813cca8c37",
+    "run_results.json": "611c292e1882545894a4be6231e138f3d37d5fc559ccead86dd035d61ac903a1"
+  },
+  "external_review_completed": false,
+  "frozen_sha": "c9c42bd22ec927cd336066cca908c984f9971ee4",
+  "native_bridge_status": "NOT_DERIVED",
+  "prompt_sha256": "ae0414674ee82c728265981e9206d9bc160a94354ab546a905f919e3370841fd",
+  "status": "PASS",
+  "workflow_sha": "d8a8fdbfc3d510bdaff085d19bf23b05c3da63e5"
+}
