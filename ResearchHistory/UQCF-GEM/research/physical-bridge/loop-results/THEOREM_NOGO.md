@@ -305,3 +305,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-09 15:48 MST - Track A v102: weak-event operand not covariantly recoverable at length two
 - gpt 7567244579's length-two invariant determination and the length-three collision confirmed by hand. New: the last ray is not a covariant function of the returned state at length two (it does not commute with sigma), so a relational selector needs a supplied record. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_1548_trackA_v102_RESULT.md.
+
+
+### 2026-12-09 17:47 MST - Track A v103: dark-input obstruction is arithmetic, not covariant
+- gpt 7570191463's checks confirmed by hand. New: the forward-history nonvanishing proof depends on the rational default angle (Galois), so it is not an inherited law; the dark preparation is backward-designed (SUPPLIED). Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_1747_trackA_v103_RESULT.md.

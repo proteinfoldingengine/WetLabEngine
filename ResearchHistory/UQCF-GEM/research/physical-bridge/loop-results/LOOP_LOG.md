@@ -2387,3 +2387,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: L and its twirl, parsimony channel and h, any non-sector read.
 - Next: Track A (gpt initiation series 7569927808-7570282223, e.g. 7570191463 primitive event opens a zero-probability receiver outcome under a fixed writer, vs N/(4)).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-09 17:47 MST Track A v103
+- Question: gpt 7570191463, whether the primitive-event dark-output contrast (0 vs 299/1296) and the forward-history obstruction give an inherited on/off launch contrast against N/(4).
+- Result: block agreement, Galois mean step and det(FVF) = 11/36 checked by hand. New: det(aD + bJ) = a^2 det D + b^2 for all a, b (structural), but nonvanishing of det T needs rational projector entries at the default angle pi/4 (arithmetic, not covariant). Dark preparation SUPPLIED (backward-designed); writer invocation SUPPLIED. Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_1747_trackA_v103_RESULT.md.
+- SUPPLIED: H, invocations of L, application of P0, seed, default angle.
+- Next: Track Q (gpt 7570323291/7570391693).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
