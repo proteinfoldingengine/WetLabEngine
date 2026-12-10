@@ -1,0 +1,142 @@
+{
+  "source_sha": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "path_prefix": "ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/",
+  "files": [
+    {
+      "name": "atomic_actualization.py",
+      "git_blob": "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c"
+    },
+    {
+      "name": "branch_order.py",
+      "git_blob": "6f089b7ff2e64a78abed41bf78af42c6307a8f82"
+    },
+    {
+      "name": "branch_weight_access.py",
+      "git_blob": "d1b46ee89d6319690190a765bac222d4d7f02bda"
+    },
+    {
+      "name": "carrier_succession.py",
+      "git_blob": "cb16883e459987cd47a10f3f36f1d896e5f70883"
+    },
+    {
+      "name": "center_emergence.py",
+      "git_blob": "e0e13b924e36f48e8834373837ed890bf70314c0"
+    },
+    {
+      "name": "closed_process_selection.py",
+      "git_blob": "f2228278b43e7d174322e82135d899fe49fdd315"
+    },
+    {
+      "name": "closure_descent.py",
+      "git_blob": "b9d4f093c7bf84e2c6f94d9694972adeca1fa070"
+    },
+    {
+      "name": "defect_handoff.py",
+      "git_blob": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad"
+    },
+    {
+      "name": "event_commutant_handoff.py",
+      "git_blob": "69d7dda4c9807cb82458e47257eb152f951479e3"
+    },
+    {
+      "name": "event_geometry.py",
+      "git_blob": "c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f"
+    },
+    {
+      "name": "history_algebra.py",
+      "git_blob": "44dfe458bfb620ca219c2351f4d4c5fc1d133613"
+    },
+    {
+      "name": "internal_access_state.py",
+      "git_blob": "c550f9e8c5bf28d6ea201c3eb6450d6bef9d26a3"
+    },
+    {
+      "name": "julia_recurrence.py",
+      "git_blob": "77aad0be9d03cfa8e6284a7ded3904852e60922d"
+    },
+    {
+      "name": "phase_sync_resource.py",
+      "git_blob": "4e131351eec248d34eacc06775b7a7dd5cb8c64c"
+    },
+    {
+      "name": "predictive_consumer.py",
+      "git_blob": "9ecbd92ccde7c8e60b245d5939551ed02e384ae0"
+    },
+    {
+      "name": "predictive_sufficiency.py",
+      "git_blob": "7a37e1185b7a29445724cf9a6cdec3d9d83b0903"
+    },
+    {
+      "name": "primitive_systemhood.py",
+      "git_blob": "3c1fc14d8843cb5c24110291b47203098a880f0d"
+    },
+    {
+      "name": "process_phase.py",
+      "git_blob": "7d5ec2f3a12d03fe5aeb62230a20fb1a2d6bcdcd"
+    },
+    {
+      "name": "rank_selection.py",
+      "git_blob": "be41266a7001e078ce34abbecc0c8b65c65440be"
+    },
+    {
+      "name": "record_dilation.py",
+      "git_blob": "2b722dc944b0c36361265fcdc6e37bc2d841067b"
+    },
+    {
+      "name": "record_tradeoff.py",
+      "git_blob": "b345ad3cb13aa97dbb885077fc5634fc8fbd2013"
+    },
+    {
+      "name": "relative_commutant.py",
+      "git_blob": "f5854faba4e3405e93fed928995ecdb2806d20bc"
+    },
+    {
+      "name": "shift_history.py",
+      "git_blob": "f18caabac70571a0b8d410c96c0daccccd78b5ae"
+    },
+    {
+      "name": "soft_descent.py",
+      "git_blob": "cd7dd91c5fb2d74c7b5485df190874757ac6d1c5"
+    },
+    {
+      "name": "subspace_holonomy.py",
+      "git_blob": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5"
+    },
+    {
+      "name": "weak_ray.py",
+      "git_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+    },
+    {
+      "name": "writer_gauge.py",
+      "git_blob": "1c1e00c499c292e7aff38e2e41c748c9d9daeb7f"
+    },
+    {
+      "name": "verify_record_dilation.py",
+      "git_blob": "5f4a84a7ec9ea9be98ce194fb13be51e335b6c93"
+    },
+    {
+      "name": "test_record_dilation.py",
+      "git_blob": "64b653e18db587b5970b8c3506aba561bc9df1fb"
+    },
+    {
+      "name": "SHIFT_DILATION_AND_RESOLVED_HISTORY.md",
+      "git_blob": "51ced320efe0be9992c3adb312437584092fa9b4"
+    },
+    {
+      "name": "JULIA_DILATION_RECURRENCE_BOUNDARY.md",
+      "git_blob": "b30057c407b33429d16444f922d7bb60a4d30393"
+    },
+    {
+      "name": "EVENT_COMMUTANT_HANDOFF_BOUNDARY.md",
+      "git_blob": "d7b6c0c7294611e962e53c6a1254ae63b0b30639"
+    },
+    {
+      "name": "DEFECT_HANDOFF_MULTIPLICITY_BOUNDARY.md",
+      "git_blob": "1db72c554e7d25ce784832648a0192a491264802"
+    },
+    {
+      "name": "INTERNAL_ACCESS_STATE.md",
+      "git_blob": "fae72102b646857086fe9d049ed05a49fb29f3b2"
+    }
+  ]
+}

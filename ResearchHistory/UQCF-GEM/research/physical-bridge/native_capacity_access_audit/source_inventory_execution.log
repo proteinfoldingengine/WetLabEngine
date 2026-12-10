@@ -1,0 +1,6 @@
+Static source replay PASS: 34 exact Git blobs; 27 canonical production modules.
+AST inventory reconstructed from pinned source, without importing or executing scientific modules.
+Structural and byte equality with the existing inventory: PASS.
+Inventory SHA256: f6d0c82c36f12e7cbcb502c14313802a95356c410e5c79d51eaa08647f7a0664
+Scientific source SHA: 33710b92f7d89e6bdc73c31d49f0fe50c6010c38
+Python: 3.12.16

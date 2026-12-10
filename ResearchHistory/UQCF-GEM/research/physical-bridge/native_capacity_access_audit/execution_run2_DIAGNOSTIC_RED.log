@@ -1,0 +1,32 @@
+Pinned source builders:4; canonical cases: 63 ; quiet matrix units per case: 36
+julia/J:g=0 PASS {'r': 0.0, 'a': 0.0, 'b': 1.0, 'second_use_match': 0.0}
+shift_first/J:g=0 PASS {'r': 0.0, 'a': 0.0, 'b': 1.0}
+common_transport/J:g=0 REJECTED_SINGULAR {}
+julia/J:g=1/2 PASS {'r': 0.5, 'a': 0.0, 'b': 1.0, 'second_use_match': 0.25}
+shift_first/J:g=1/2 PASS {'r': 0.5, 'a': 0.0, 'b': 1.0}
+common_transport/J:g=1/2 REJECTED_SINGULAR {}
+julia/J:g=1 NUMERIC_GATE_FAILED {'r': 0.9999999999999998, 'a': 0.0, 'b': 1.0, 'second_use_match': 0.4999999999999999}
+shift_first/J:g=1 NUMERIC_GATE_FAILED {'r': 0.9999999999999998, 'a': 0.0, 'b': 1.0}
+common_transport/J:g=1 REJECTED_SINGULAR {}
+julia/Q PASS {'r': 0.0, 'a': 0.0, 'b': 0.0}
+shift_first/Q PASS {'r': 0.0, 'a': 0.0, 'b': 0.0}
+common_transport/Q REJECTED_SINGULAR {}
+julia/I PASS {'r': 0.0, 'a': 0.0, 'b': 0.0}
+shift_first/I PASS {'r': 0.0, 'a': 0.0, 'b': 0.0}
+common_transport/I PASS {'r': 0.0, 'a': 0.0, 'b': 0.0}
+julia/halfI PASS {'r': 0.0, 'a': 0.0, 'b': 0.7499999999999999}
+shift_first/halfI PASS {'r': 0.0, 'a': 0.0, 'b': 0.7499999999999999}
+common_transport/halfI PASS {'r': 0.0, 'a': 0.0, 'b': 0.7499999999999999}
+output_swap/g=0 SUPPLIED_COMPARISON {'r': 0.0, 'a': 0.0, 'b': 0.0}
+output_swap/g=1/2 SUPPLIED_COMPARISON {'r': 0.5, 'a': 0.0, 'b': 0.0}
+output_swap/g=1 SUPPLIED_COMPARISON {'r': 0.9999999999999998, 'a': 0.0, 'b': 0.0}
+retained_copy/g=0 CONDITIONAL_RESOURCE {'r': 0.0, 'a': 0.0}
+product_copy/g=0 REJECTING_BASELINE {'r': 0.0, 'a': 0.0}
+retained_copy/g=1/2 CONDITIONAL_RESOURCE {'r': 0.4999999999999999, 'a': 0.0}
+product_copy/g=1/2 REJECTING_BASELINE {'r': 0.16666666666666663, 'a': 0.08333333333333331}
+retained_copy/g=1 CONDITIONAL_RESOURCE {'r': 0.9999999999999996, 'a': 0.0}
+product_copy/g=1 REJECTING_BASELINE {'r': 0.33333333333333315, 'a': 0.16666666666666657}
+Maximum residual 6.172263166117231e-09 ; source square-root operator residual 3.494632037444044e-08
+Rejecting controls {'missing_case': True, 'duplicated_case': True, 'substituted_case': True, 'wrong_value': True, 'quiet_universe_substitution': True, 'corrupted_source': True, 'zero_g_is_full_julia_idleness': True, 'flagging_is_repair': True, 'product_equals_correlated': True, 'copy_label_is_preserved': True, 'output_swap_is_unchanged_source': True, 'python_optimized': True}
+Numerical failures {'julia/J:g=1/unitary': {'residual': 6.172263166117231e-09, 'threshold': 2e-12}, 'shift/J:g=1/unitary': {'residual': 6.172263138527835e-09, 'threshold': 2e-12}, 'symmetry/julia/g=1/021': {'residual': 6.172263159612666e-09, 'threshold': 2e-12}, 'symmetry/julia/g=1/102': {'residual': 6.172263159612666e-09, 'threshold': 2e-12}, 'symmetry/julia/g=1/120': {'residual': 6.172263159612666e-09, 'threshold': 2e-12}, 'symmetry/julia/g=1/201': {'residual': 6.172263159612666e-09, 'threshold': 2e-12}}
+SOURCE_NUMERIC_GATE_FAILED; native resource access and initiation NOT_DERIVED

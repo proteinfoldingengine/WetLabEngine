@@ -1,0 +1,9 @@
+Post-failure diagnostic of saved J:g=1 Julia matrix only.
+No scientific source imported or executed; no additional parameter cases; no fix implemented.
+D_out M - M D_in Frobenius: 4.364449140029383e-09
+Defect square residuals, input/output: 0.0 9.947464308101407e-16
+U†U - I Frobenius: 6.172263166117231e-09
+Block-identity predicted residual: 6.172263166117225e-09
+D_in spectrum: [1.4901161193847656e-08, 1.4901161193847656e-08, 1.4901161193847656e-08, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+D_out spectrum: [1.0536712058417663e-08, 1.4901161193847656e-08, 1.4901161193847656e-08, 0.9999999999999997, 0.9999999999999998, 0.9999999999999998, 1.0, 1.0, 1.0]
+Saved snapshot SHA256: bbbf052bad702b34c06c39d1df1cf0c441f34542b99119a4a4c8f4765f2ba610

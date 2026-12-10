@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/310f3e3fa8db/native_capacity_followup/replay.py", line 272, in <module>
+    if __name__=="__main__": main()
+                             ^^^^^^
+  File "/workspace/scratch/310f3e3fa8db/native_capacity_followup/replay.py", line 151, in main
+    near("julia/"+label+"/unitary",U.conj().T@U,np.eye(18))
+  File "/workspace/scratch/310f3e3fa8db/native_capacity_followup/replay.py", line 52, in near
+    raise AssertionError(f"{name}: residual {error}")
+AssertionError: julia/J:g=1/unitary: residual 6.172263166117231e-09

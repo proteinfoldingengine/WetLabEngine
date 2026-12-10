@@ -1,0 +1,388 @@
+{
+  "source_sha": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "scope": "27 Python modules directly in pinned directory, excluding test_* and verify*; direct AST imports/calls only, not an exhaustive dynamic or repository-wide call graph. No scientific source executed.",
+  "modules": [
+    {
+      "name": "atomic_actualization.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "branch_order.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "branch_weight_access.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "carrier_succession.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "center_emergence.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "closed_process_selection.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "closure_descent.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "defect_handoff.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": [
+        {
+          "function": "handoff_isometry",
+          "line": 48,
+          "call": "common_transport_complement(contraction)"
+        },
+        {
+          "function": "accessible_handoff_state",
+          "line": 85,
+          "call": "common_transport_complement(contraction)"
+        },
+        {
+          "function": "defect_handoff_channel_kraus",
+          "line": 117,
+          "call": "common_transport_complement(contraction)"
+        },
+        {
+          "function": "result_packet",
+          "line": 159,
+          "call": "common_transport_complement(m)"
+        },
+        {
+          "function": "result_packet",
+          "line": 160,
+          "call": "handoff_isometry(m)"
+        },
+        {
+          "function": "result_packet",
+          "line": 161,
+          "call": "handoff_unitary(m)"
+        }
+      ]
+    },
+    {
+      "name": "event_commutant_handoff.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": [
+        {
+          "function": "oriented_handoff_unitary",
+          "line": 225,
+          "call": "julia_unitary(matrix)"
+        },
+        {
+          "function": "result_packet",
+          "line": 293,
+          "call": "global_writer(1, 0)"
+        },
+        {
+          "function": "result_packet",
+          "line": 294,
+          "call": "global_writer(2, 1)"
+        }
+      ]
+    },
+    {
+      "name": "event_geometry.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "history_algebra.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "internal_access_state.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "julia_recurrence.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": [
+        {
+          "function": "result_packet",
+          "line": 95,
+          "call": "julia_unitary(m)"
+        },
+        {
+          "function": "result_packet",
+          "line": 120,
+          "call": "julia_unitary(first)"
+        },
+        {
+          "function": "result_packet",
+          "line": 120,
+          "call": "julia_unitary(second)"
+        }
+      ]
+    },
+    {
+      "name": "phase_sync_resource.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "predictive_consumer.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "predictive_sufficiency.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "primitive_systemhood.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "process_phase.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "rank_selection.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "record_dilation.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": [
+        {
+          "function": "max_record_commutator_norm",
+          "line": 72,
+          "call": "record_projectors(operation.shape[0])"
+        }
+      ]
+    },
+    {
+      "name": "record_tradeoff.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "relative_commutant.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "shift_history.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": [
+        {
+          "function": "dilation_profile_at_horizon",
+          "line": 136,
+          "call": "finite_cyclic_power_dilation(contraction, tail_slots)"
+        }
+      ]
+    },
+    {
+      "name": "soft_descent.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "subspace_holonomy.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "weak_ray.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    },
+    {
+      "name": "writer_gauge.py",
+      "record_dilation_imports": [],
+      "direct_target_calls": []
+    }
+  ],
+  "verified_cached_files": [
+    {
+      "name": "atomic_actualization.py",
+      "git_blob": "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+      "sha256": "c96aeaca970842648e673939b2073365bb45b0caa4adba0579d1caf109e95a0a"
+    },
+    {
+      "name": "branch_order.py",
+      "git_blob": "6f089b7ff2e64a78abed41bf78af42c6307a8f82",
+      "sha256": "586447406f589d169f9d30a9d16accc0deb967dedab30bae27f65d5894eb3920"
+    },
+    {
+      "name": "branch_weight_access.py",
+      "git_blob": "d1b46ee89d6319690190a765bac222d4d7f02bda",
+      "sha256": "72b113b47a5ad1018f6312e51e5c931d9c65539059396551bf493f20cce78846"
+    },
+    {
+      "name": "carrier_succession.py",
+      "git_blob": "cb16883e459987cd47a10f3f36f1d896e5f70883",
+      "sha256": "f7928405c64bc736c3e17aceff41e472a16e5330e8303318d3a2a2dc2f951298"
+    },
+    {
+      "name": "center_emergence.py",
+      "git_blob": "e0e13b924e36f48e8834373837ed890bf70314c0",
+      "sha256": "c3cef25a08e840f062bf95422f61a3669d126f177929ad3ed79d9e287e7781e0"
+    },
+    {
+      "name": "closed_process_selection.py",
+      "git_blob": "f2228278b43e7d174322e82135d899fe49fdd315",
+      "sha256": "08a80cd552cca15a16f3ceafffca535c0a3e1172fba1ea0205ff89c5e560012e"
+    },
+    {
+      "name": "closure_descent.py",
+      "git_blob": "b9d4f093c7bf84e2c6f94d9694972adeca1fa070",
+      "sha256": "e07efeef20984b23e23bb8439bc8160458986424d5431d187090c09305bbad1f"
+    },
+    {
+      "name": "defect_handoff.py",
+      "git_blob": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+      "sha256": "146578f7c8e536ba0d634ea1914c82f4c40c6ac2aa0196a73cfcf42ad91a93c6"
+    },
+    {
+      "name": "event_commutant_handoff.py",
+      "git_blob": "69d7dda4c9807cb82458e47257eb152f951479e3",
+      "sha256": "6fa1c7832c4ef88286bf3b9c4d0529beac5a426099dc2ebf622d62d2814a7f62"
+    },
+    {
+      "name": "event_geometry.py",
+      "git_blob": "c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f",
+      "sha256": "a4e2fcaa3a56b899831dcb1fb4ddf7b0d3a1c7173bf9ff004107f6f6c50f2173"
+    },
+    {
+      "name": "history_algebra.py",
+      "git_blob": "44dfe458bfb620ca219c2351f4d4c5fc1d133613",
+      "sha256": "176feab6e5b6865043636de7802848b7159ace42aee866bbc063c3ff19aaf1fe"
+    },
+    {
+      "name": "internal_access_state.py",
+      "git_blob": "c550f9e8c5bf28d6ea201c3eb6450d6bef9d26a3",
+      "sha256": "547dc43bf4213fbc00ce052330f7f727387f964d913ed008d10ff403950c5339"
+    },
+    {
+      "name": "julia_recurrence.py",
+      "git_blob": "77aad0be9d03cfa8e6284a7ded3904852e60922d",
+      "sha256": "12e1a35212a39e6a07433aa9fbde4c10848ff34324d5151efee96f062ac9e419"
+    },
+    {
+      "name": "phase_sync_resource.py",
+      "git_blob": "4e131351eec248d34eacc06775b7a7dd5cb8c64c",
+      "sha256": "b6fe1eb7200a6a4ef5a3065551653391901a8eccead5b60cb8007672c45b4fdc"
+    },
+    {
+      "name": "predictive_consumer.py",
+      "git_blob": "9ecbd92ccde7c8e60b245d5939551ed02e384ae0",
+      "sha256": "1d9f0a0467e2f0eef7b03843910bfa8a38a32712e9b6db535a77e7a1b005d736"
+    },
+    {
+      "name": "predictive_sufficiency.py",
+      "git_blob": "7a37e1185b7a29445724cf9a6cdec3d9d83b0903",
+      "sha256": "63e82aef86e1b6b42b9acdb32b56e92e85c921b762ca6855ebcc0fc4a6c6ac5e"
+    },
+    {
+      "name": "primitive_systemhood.py",
+      "git_blob": "3c1fc14d8843cb5c24110291b47203098a880f0d",
+      "sha256": "d901467144bc59eeef0bffeae9930a76a81fa67be772c0455ceb4ed1110ba66a"
+    },
+    {
+      "name": "process_phase.py",
+      "git_blob": "7d5ec2f3a12d03fe5aeb62230a20fb1a2d6bcdcd",
+      "sha256": "90842aefd24752037b27af3a3faedb1684347a5c99cbf73deff11d0837284833"
+    },
+    {
+      "name": "rank_selection.py",
+      "git_blob": "be41266a7001e078ce34abbecc0c8b65c65440be",
+      "sha256": "0d997e1f4051d3cdb9abe85ce8f84706b90dc7c591e0af0cb4edf4c044a8315b"
+    },
+    {
+      "name": "record_dilation.py",
+      "git_blob": "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+      "sha256": "de926a541e06dc097a76198cfe672df14530cbc9dfe65e36807b60f8976d47c5"
+    },
+    {
+      "name": "record_tradeoff.py",
+      "git_blob": "b345ad3cb13aa97dbb885077fc5634fc8fbd2013",
+      "sha256": "399ba055070c1ee1fa5559871f717efe754e03c336c3ca6331c1832604cf5a70"
+    },
+    {
+      "name": "relative_commutant.py",
+      "git_blob": "f5854faba4e3405e93fed928995ecdb2806d20bc",
+      "sha256": "24b779d0a82f0c3776fa890e372d7e4c8b19fa7ac6f9bc44420cd7d378c001ae"
+    },
+    {
+      "name": "shift_history.py",
+      "git_blob": "f18caabac70571a0b8d410c96c0daccccd78b5ae",
+      "sha256": "c92424dbe12f5da59e028ed4ce4d4ce0e4396787abc8cfeaae65ce3645e1a187"
+    },
+    {
+      "name": "soft_descent.py",
+      "git_blob": "cd7dd91c5fb2d74c7b5485df190874757ac6d1c5",
+      "sha256": "5a1f039ea2382ae9915e5171041efe2723683d2ff4f7d965d77863da402243bf"
+    },
+    {
+      "name": "subspace_holonomy.py",
+      "git_blob": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5",
+      "sha256": "c8424fb6a2cca2e992e781539777384fecd29ace613fbe55e05e4d5c8a04bb57"
+    },
+    {
+      "name": "weak_ray.py",
+      "git_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+      "sha256": "03d310051ddcfd9dcfca9ac2ab33ac775c948bd8ccc03bce49b7cb3217d51197"
+    },
+    {
+      "name": "writer_gauge.py",
+      "git_blob": "1c1e00c499c292e7aff38e2e41c748c9d9daeb7f",
+      "sha256": "395b581ad751865ad1aef61669527791f8d96ed8a6d4db80cb90d42cb0be6edc"
+    },
+    {
+      "name": "verify_record_dilation.py",
+      "git_blob": "5f4a84a7ec9ea9be98ce194fb13be51e335b6c93",
+      "sha256": "9e591edb3e5af2bea9f0c93e9329ee0a5580a538420dcb813ec4d1cc0d838730"
+    },
+    {
+      "name": "test_record_dilation.py",
+      "git_blob": "64b653e18db587b5970b8c3506aba561bc9df1fb",
+      "sha256": "6f3fed0056f69b593c5d908437b257323abaf11b685c64e2c94066ef0f3976dd"
+    },
+    {
+      "name": "SHIFT_DILATION_AND_RESOLVED_HISTORY.md",
+      "git_blob": "51ced320efe0be9992c3adb312437584092fa9b4",
+      "sha256": "141235701d017cad53f71cc91eb6071c2cde0cb26277dfcefb0ed475cb6326b6"
+    },
+    {
+      "name": "JULIA_DILATION_RECURRENCE_BOUNDARY.md",
+      "git_blob": "b30057c407b33429d16444f922d7bb60a4d30393",
+      "sha256": "3cb813ada53ae7cffa730df3d0bd7a516539569c305b8197c79ca11328b3659c"
+    },
+    {
+      "name": "EVENT_COMMUTANT_HANDOFF_BOUNDARY.md",
+      "git_blob": "d7b6c0c7294611e962e53c6a1254ae63b0b30639",
+      "sha256": "50a86ee37e2989249793a63040e8d3f7adc07657c26899c53893b31f037e7f69"
+    },
+    {
+      "name": "DEFECT_HANDOFF_MULTIPLICITY_BOUNDARY.md",
+      "git_blob": "1db72c554e7d25ce784832648a0192a491264802",
+      "sha256": "b55bbb011d2ecbd0679c5c39c69a2ddfdac4644a7641d4bf22cde8d1b095b429"
+    },
+    {
+      "name": "INTERNAL_ACCESS_STATE.md",
+      "git_blob": "fae72102b646857086fe9d049ed05a49fb29f3b2",
+      "sha256": "28c7a44b273bce5ecd05788ffeae483b3ebe07499c6cabc0129069a01e62dc1f"
+    }
+  ]
+}

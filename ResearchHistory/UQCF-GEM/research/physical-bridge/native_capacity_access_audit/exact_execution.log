@@ -1,0 +1,6 @@
+PASS_SCOPED_EXACT_AUDIT
+Canonical cases: 63; Julia/shift quiet matrix units: 432
+All six Julia, six first-shift, six common-transport, nine resource/swap and 36 covariance identities passed.
+Retained-copy, same-marginal product, supplied output swap, source-family and reuse distinctions verified exactly.
+Expected coverage and semantic rejecting controls passed; native production/access/initiation NOT_DERIVED.
+/workspace/scratch/310f3e3fa8db/native_capacity_followup/exact_results.json
