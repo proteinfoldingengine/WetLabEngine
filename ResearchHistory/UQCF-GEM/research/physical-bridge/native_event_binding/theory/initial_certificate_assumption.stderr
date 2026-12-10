@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/310f3e3fa8db/native_event_binding/theory/check_response_quotient.py", line 239, in <module>
+    main()
+  File "/workspace/scratch/310f3e3fa8db/native_event_binding/theory/check_response_quotient.py", line 229, in main
+    "potential_mask_witness": potential_mask_fixture(model, mechanism, universe, verifier),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/310f3e3fa8db/native_event_binding/theory/check_response_quotient.py", line 177, in potential_mask_fixture
+    assert certificate_errors == []
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

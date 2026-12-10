@@ -1,0 +1,33 @@
+{
+  "source": "Exact prior sources; read-and-reason update, no quantum replay in this packet",
+  "files": [
+    {
+      "path": "ONE_USE_REPORT.md",
+      "bytes": 10112,
+      "sha256": "dc73ecda7d35d65e379cb8fed7dac59d65288b85d968dd2ca892fd8f8225bf8b",
+      "git_blob": "b007e3065bd7e6821c0cc6cd71d1e2298b6da40b",
+      "commit": "09d1c49842f1aafc4be594e04621884b7a181110"
+    },
+    {
+      "path": "PAIR_ROLE_ASSESSMENT.md",
+      "bytes": 7513,
+      "sha256": "72a91600e35393872110bf5b79a891fd14dd7632c7d016d6461c069cc5822c9d",
+      "git_blob": "f0cff3c8e2ea6be9ce6a329a4fff34b2cab42b0b",
+      "commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38"
+    },
+    {
+      "path": "ROC1_ASSESSMENT.md",
+      "bytes": 8874,
+      "sha256": "3ec064ae0e23ca338493444cb30a1bc904d9a3c46a567ab2df4fba58bfea8c0a",
+      "git_blob": "7c75318ad20ece0ed8b018fa319553812cf3f15d",
+      "commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38"
+    },
+    {
+      "path": "atomic_actualization.py",
+      "bytes": 3488,
+      "sha256": "c96aeaca970842648e673939b2073365bb45b0caa4adba0579d1caf109e95a0a",
+      "git_blob": "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+      "commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38"
+    }
+  ]
+}

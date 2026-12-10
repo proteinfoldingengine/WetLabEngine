@@ -1,0 +1,277 @@
+{
+  "assertions": 24798,
+  "graphs": {
+    "exact_interior_everywhere": {
+      "directed_edges": 3300,
+      "goal_distances": [
+        5,
+        3
+      ],
+      "goal_states": [
+        [
+          12,
+          4,
+          8
+        ],
+        [
+          12,
+          8,
+          4
+        ]
+      ],
+      "legal_five_edit_alternative": [
+        [
+          28,
+          8,
+          16
+        ],
+        [
+          28,
+          12,
+          16
+        ],
+        [
+          28,
+          4,
+          16
+        ],
+        [
+          28,
+          4,
+          24
+        ],
+        [
+          28,
+          4,
+          8
+        ],
+        [
+          12,
+          4,
+          8
+        ]
+      ],
+      "minimum_edits": 3,
+      "parent_4_loss_edges_checked": 110,
+      "reachable_states": 570,
+      "shortest_path_counts_to_goals": [
+        1,
+        1
+      ],
+      "states": 570,
+      "unique_shortest_path": [
+        [
+          28,
+          8,
+          16
+        ],
+        [
+          28,
+          8,
+          20
+        ],
+        [
+          28,
+          8,
+          4
+        ],
+        [
+          12,
+          8,
+          4
+        ]
+      ],
+      "universe_sha256": "5451a2ea7326ab7f7366da60c095dcc1fea029c95a7b17069430431bf1130110"
+    },
+    "guarded_intermediate_exact_parent_boundaries": {
+      "directed_edges": 21260,
+      "goal_distances": [
+        5,
+        3
+      ],
+      "goal_states": [
+        [
+          12,
+          4,
+          8
+        ],
+        [
+          12,
+          8,
+          4
+        ]
+      ],
+      "legal_five_edit_alternative": [
+        [
+          28,
+          8,
+          16
+        ],
+        [
+          28,
+          12,
+          16
+        ],
+        [
+          28,
+          4,
+          16
+        ],
+        [
+          28,
+          4,
+          24
+        ],
+        [
+          28,
+          4,
+          8
+        ],
+        [
+          12,
+          4,
+          8
+        ]
+      ],
+      "minimum_edits": 3,
+      "parent_4_loss_edges_checked": 110,
+      "reachable_states": 2608,
+      "shortest_path_counts_to_goals": [
+        6,
+        1
+      ],
+      "states": 2608,
+      "unique_shortest_path": [
+        [
+          28,
+          8,
+          16
+        ],
+        [
+          28,
+          8,
+          20
+        ],
+        [
+          28,
+          8,
+          4
+        ],
+        [
+          12,
+          8,
+          4
+        ]
+      ],
+      "universe_sha256": "ce8529dd51bacaee3c44bbbeb2cb732b87d0aa3da5ee4a1c228aecb2bd77634c"
+    }
+  },
+  "inherited_source_hashes": {
+    "feasibility.py": "18c4757d7c01e610966f6f38babf1c555efd3d8b0579e655092d1eb9ad5fe015",
+    "producer.py": "c134d1de7b9e16495a07ab2dc1e7a1ed3b4e7bc4661776ca20961e606732d4a8"
+  },
+  "initial_native_rows": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      2
+    ]
+  ],
+  "minimality": "Unique three-incidence path only under the stated fixed fixture, exact endpoint and unit edit-count cost. A different legal endpoint exists via five edits.",
+  "necessity": "Accepted legal parent loss of x requires every descendant to stop holding x before the parent mutation.",
+  "nodes": [
+    [
+      1,
+      4,
+      5,
+      6
+    ],
+    [
+      2,
+      3
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "original_lift_matches_unique_minimum": true,
+  "original_source_objects": [
+    {
+      "bytes": 1233,
+      "git_sha": "f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8",
+      "kind": "commit"
+    },
+    {
+      "bytes": 288,
+      "git_sha": "2063d52a660a85b5a1675424d5d974b7038dad90",
+      "kind": "tree"
+    },
+    {
+      "bytes": 35,
+      "git_sha": "d2fbbcaf377406145df8b648710db2ac1b1f390a",
+      "kind": "tree"
+    },
+    {
+      "bytes": 1368,
+      "git_sha": "17f860df9b8d2fec2cf5d5c8d57617e3c560efc3",
+      "kind": "tree"
+    },
+    {
+      "bytes": 4806,
+      "git_sha": "653ebcf29bb5593e9ecde8e79e5b897370964f9e",
+      "kind": "tree"
+    },
+    {
+      "bytes": 3597,
+      "git_sha": "9750dad16406b49c6e5c2825a2aff559deed7575",
+      "kind": "tree"
+    },
+    {
+      "bytes": 16406,
+      "git_sha": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "kind": "blob"
+    },
+    {
+      "bytes": 1952,
+      "git_sha": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+      "kind": "blob"
+    }
+  ],
+  "physical_minimization_postulate_claimed": false,
+  "premature_parent_loss_rejected": [
+    "native nesting"
+  ],
+  "scope": "All local parent+two-leaf states over the fixed five-label palette, all other native rows fixed; every admitted edge checked by original verify_nested. Parent boundaries have exact interior.",
+  "source_event_occurrence_or_ancestry_derived": false,
+  "status": "PASS",
+  "targets": {
+    "0": 2,
+    "1": 2
+  },
+  "weak_guard_only_wrong_endpoint_fails_exact_interior": true,
+  "weak_guard_only_wrong_endpoint_is_admitted": true
+}

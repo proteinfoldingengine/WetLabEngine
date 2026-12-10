@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "reviewer": "relation_quotient_theory independent agent",
+  "full_original_guard_run_repeated": false,
+  "strict_states_combinatorial": 570,
+  "weak_states_before_outer_deviation_filter": 2666,
+  "excluded_overlapping_states_in_parent_disjoint_from_2_3": 58,
+  "weak_states_combinatorial": 2608,
+  "universes": [
+    {
+      "graph": "exact_interior_everywhere",
+      "states": 570,
+      "edges": 3300,
+      "sha256": "5451a2ea7326ab7f7366da60c095dcc1fea029c95a7b17069430431bf1130110",
+      "exact_identities_and_single_incidence_edges_checked": true
+    },
+    {
+      "graph": "guarded_intermediate_exact_parent_boundaries",
+      "states": 2608,
+      "edges": 21260,
+      "sha256": "ce8529dd51bacaee3c44bbbeb2cb732b87d0aa3da5ee4a1c228aecb2bd77634c",
+      "exact_identities_and_single_incidence_edges_checked": true
+    }
+  ]
+}

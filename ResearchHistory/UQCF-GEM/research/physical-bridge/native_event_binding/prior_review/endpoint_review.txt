@@ -1,0 +1,23 @@
+{
+  "verdict": "ACCEPTED",
+  "findings": [
+    "Path.packet and toggle are exactly reconstructed. The first actual edit is verified to be the minimum presentation index j with y in A_j and x absent from A_j, because earlier y-holders already containing x are no-ops.",
+    "First-edit compatibility is a necessary correction to PR comment 7595481469; omitting it admits false operands that would have triggered an earlier edit.",
+    "The original M1 universe admits all ordered distinct pairs and therefore does not itself impose minimum-cover co-occurrence.",
+    "The conditional minimum-cover lemma is proven: if tau(A)=q and tau(C_y)=q-1, any (q-1)-cover of C_y must contain x and miss some rows of A which must contain y, making their union a q-element minimum cover of A containing x and y.",
+    "The endpoint-quotient theorem is proven: after the observed first edit B, C_y is exactly B plus x on M_y. Endpoint independence over the eligible set is equivalent to equality of all residual masks.",
+    "The positive fixture is correctly computed: minimum covers are {0,1,3} and {0,2,3}, both y=1 and y=2 are first-edit compatible, the common mask is {1}, the endpoint is identical, and cover counts are 3->3->2.",
+    "The different-mask adverse fixture and the first-edit-incompatible fixture are correctly computed. The isolated-toggle control is preserved: the same first edit alone does not execute any receiver continuation.",
+    "The strongest defensible advance is that, given the inherited M1 packet operation type, no separate operand-label selection or receiver-address selection is needed to identify the endpoint on the positive fixture.",
+    "The first unsupported correspondence is (accepted event, current provenance-bound state) -> inherited M1 packet operation type.",
+    "The frozen verifier's scope is audited: it checks only three literal fixtures and is not an exhaustive campaign or independent scientific acceptance."
+  ],
+  "missing_assumptions": [],
+  "counterexamples": [],
+  "limitations": [
+    "No coordinate, cover, mask, fiber product, or software diagnostic is identified with a physical receiver.",
+    "Event typing, occurrence, probability, a new dispatcher/reader, general receiver availability, PN/Bl/Side, Path B, broad C3/C4-C6, and physical origin are not inferred.",
+    "Outside the common-mask class, the operand relation and receiver domain remain unresolved.",
+    "The physical bridge remains NOT_DERIVED."
+  ]
+}

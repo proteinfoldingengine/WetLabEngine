@@ -1,0 +1,1269 @@
+{
+  "commit": {
+    "sha": "f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8",
+    "node_id": "C_kwDORG4isNoAKGY2ZDRkNzkyYWE2ZWMxZDdjMDU4ZWViMjFmYTNhNGRlMjY3ZGFjYjg",
+    "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/git/commits/f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8",
+    "html_url": "https://github.com/proteinfoldingengine/WetLabEngine/commit/f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8",
+    "author": {
+      "name": "proteinfoldingengine",
+      "email": "aspradaz@gmail.com",
+      "date": "2026-10-02T00:32:00Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-10-02T00:32:00Z"
+    },
+    "tree": {
+      "sha": "2063d52a660a85b5a1675424d5d974b7038dad90",
+      "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/git/trees/2063d52a660a85b5a1675424d5d974b7038dad90"
+    },
+    "message": "Merge PR #101: reviewed reusable four-child repair interface\n\nv16.53: reusable four-child repair interface and focused implementation validation",
+    "parents": [
+      {
+        "sha": "b6bf95798ec5892963c29f4020f8b75069fd2e3b",
+        "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/git/commits/b6bf95798ec5892963c29f4020f8b75069fd2e3b",
+        "html_url": "https://github.com/proteinfoldingengine/WetLabEngine/commit/b6bf95798ec5892963c29f4020f8b75069fd2e3b"
+      },
+      {
+        "sha": "e84643fdb667e28c41018a56c3422f4b90ef5160",
+        "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/git/commits/e84643fdb667e28c41018a56c3422f4b90ef5160",
+        "html_url": "https://github.com/proteinfoldingengine/WetLabEngine/commit/e84643fdb667e28c41018a56c3422f4b90ef5160"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqvvuACRC1aQ7uu5UhlAAAMuwQAG2R8MhwbsVS2b2VCm2gxrlk\nn92cl2NFvY1ZjlfQnd4CXN39CIneWfRA+vgcF0ux4k3EJOPY5dw83UK5+1XJ87Ay\nQLyV9jweMIuLrFyXXlHiKm7EEUjdATZ8M4h0xP792clfUU7Bi/NYZYmRwfpsE5xJ\nwOu08AdJdgz81vVvzTOFVAyzvQThf3ZamGioNOzQfHz/RSCJShA5NBHTeRScW6pd\nf3vJEpJZypDbQAM+wYibGpSNM+lVFa7LLEpAkc+vyPSOFpZHf1ddxS1WPUcwKXiX\n/+2BKqR+ipcoM06pH7Jv4HkrcW6UV1eH7CQfcJBtZylVW0NfaPviDYhuwIuUYvvn\nuuK0+ttd74pZrWmPbOVhLRJWvd/SO+vxuh8C2pVZLrDyVeM6ER22Vc0H7xrFL6lr\nYsLashh4s/5u6yUF83T64FvhZsQAdNSUVq28eWuj6nKDt62LkE28c0prsjMeqfbL\nTQxi5Jh5AEmMat0G1tB8XL2lWZzqwJj4E5UD1xKT37OxD5UxqHkiNwhHgVqkaU8+\n/VuEPaUOUnxY24IjAHnUZNehAYE7D17F5XuKwX6ZDtXVf5HYFGIFK1ZcO+IkAmUk\n7AcjJ3sBnTZtieTs++XLadcnOwT4ry+iRZytnN4qjaVMWgwjKdRr7UEUxk9c6tjW\nYg8ske35dyD1KOsyiV9a\n=4IFU\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 2063d52a660a85b5a1675424d5d974b7038dad90\nparent b6bf95798ec5892963c29f4020f8b75069fd2e3b\nparent e84643fdb667e28c41018a56c3422f4b90ef5160\nauthor proteinfoldingengine <aspradaz@gmail.com> 1790901120 -0700\ncommitter GitHub <noreply@github.com> 1790901120 -0700\n\nMerge PR #101: reviewed reusable four-child repair interface\n\nv16.53: reusable four-child repair interface and focused implementation validation",
+      "verified_at": "2026-10-02T00:32:01Z"
+    }
+  },
+  "trees": [
+    {
+      "sha": "2063d52a660a85b5a1675424d5d974b7038dad90",
+      "tree": [
+        {
+          "path": ".github",
+          "mode": "040000",
+          "sha": "f2e691ab180bbe11fe9752599fc6388883bb4a39",
+          "type": "tree"
+        },
+        {
+          "path": "License",
+          "mode": "100644",
+          "sha": "51b4b9490ff44415b221e97e0f73a7837562db07",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "mode": "100644",
+          "sha": "1eef0cac34831aae82c49cee13c7d11d6f42446f",
+          "type": "blob"
+        },
+        {
+          "path": "ResearchHistory",
+          "mode": "040000",
+          "sha": "d2fbbcaf377406145df8b648710db2ac1b1f390a",
+          "type": "tree"
+        },
+        {
+          "path": "Tmp",
+          "mode": "040000",
+          "sha": "662c8e152836f726c45abf294f4fef45d4e23eee",
+          "type": "tree"
+        },
+        {
+          "path": "docs",
+          "mode": "040000",
+          "sha": "48dbdd27ac84e829eba167e0ecf0a6117a663947",
+          "type": "tree"
+        },
+        {
+          "path": "retained-atlas-agent",
+          "mode": "040000",
+          "sha": "56143cb744e418d3d0b468db57f8302e95a5ec86",
+          "type": "tree"
+        },
+        {
+          "path": "tools",
+          "mode": "040000",
+          "sha": "7e18922335b5ae074a5e213db6a7bdacce4ef604",
+          "type": "tree"
+        }
+      ]
+    },
+    {
+      "sha": "d2fbbcaf377406145df8b648710db2ac1b1f390a",
+      "tree": [
+        {
+          "path": "UQCF-GEM",
+          "mode": "040000",
+          "sha": "17f860df9b8d2fec2cf5d5c8d57617e3c560efc3",
+          "type": "tree"
+        }
+      ]
+    },
+    {
+      "sha": "17f860df9b8d2fec2cf5d5c8d57617e3c560efc3",
+      "tree": [
+        {
+          "path": "AGENTS.md",
+          "mode": "100644",
+          "sha": "e5407215a81b914fc02f5c107333a2f0261634ee",
+          "type": "blob"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "mode": "100644",
+          "sha": "f43c0b724a45a84a19418a79c428c9fa5fd7ef35",
+          "type": "blob"
+        },
+        {
+          "path": "GITHUB_DELIVERY_POLICY.md",
+          "mode": "100644",
+          "sha": "05b6f82c4447cbe514fa05e3a06e85456b5587ea",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "mode": "100644",
+          "sha": "f75bd1620c441432c5ab5c8dca23e48866c628f6",
+          "type": "blob"
+        },
+        {
+          "path": "STATUS.md",
+          "mode": "100644",
+          "sha": "9126fca760640bfe31ed2fccf737030fdb53ac58",
+          "type": "blob"
+        },
+        {
+          "path": "V16_09-11_REPORT.md",
+          "mode": "100644",
+          "sha": "206e74699bb198a572132c172698505e6251fd11",
+          "type": "blob"
+        },
+        {
+          "path": "V16_09-11_RESULTS.json",
+          "mode": "100644",
+          "sha": "5073deaf493623f50dfc1ecc884da9b60dd7733d",
+          "type": "blob"
+        },
+        {
+          "path": "V16_09-11_SHA256SUMS",
+          "mode": "100644",
+          "sha": "e13b802ce14e272f8cdcb57407eefd49490e6e78",
+          "type": "blob"
+        },
+        {
+          "path": "V16_12_REPORT.md",
+          "mode": "100644",
+          "sha": "efa6500cfe715727a73866b6de822ed4d4ce89b5",
+          "type": "blob"
+        },
+        {
+          "path": "V16_21_REPORT.md",
+          "mode": "100644",
+          "sha": "e7a271486e1706a05df4c5f5a992120b1a89fe61",
+          "type": "blob"
+        },
+        {
+          "path": "V16_22_REPORT.md",
+          "mode": "100644",
+          "sha": "5b2b6c4d5a263a35a02e3caa69d4dcd19590533a",
+          "type": "blob"
+        },
+        {
+          "path": "V16_23_REPORT.md",
+          "mode": "100644",
+          "sha": "ab4264b61e21a88b27ed789762deecab7ce9677f",
+          "type": "blob"
+        },
+        {
+          "path": "V16_24_REPORT.md",
+          "mode": "100644",
+          "sha": "90f70711774471b8fd4e021661f64ac9234612ea",
+          "type": "blob"
+        },
+        {
+          "path": "V16_25_REPORT.md",
+          "mode": "100644",
+          "sha": "900e935f7bca02333061104cc55fa61f2de69c58",
+          "type": "blob"
+        },
+        {
+          "path": "V16_26_REPORT.md",
+          "mode": "100644",
+          "sha": "0499161bf137ffe1a41633e45fcdec2724863ddb",
+          "type": "blob"
+        },
+        {
+          "path": "V16_27_COMPLETION_REPORT.md",
+          "mode": "100644",
+          "sha": "01d55ea6b4882c32fc3fa26e8e2a51eb7b191e5e",
+          "type": "blob"
+        },
+        {
+          "path": "V16_27_REPORT.md",
+          "mode": "100644",
+          "sha": "6a64db3e20a55a8e4e7f617f539c0d1fd900523f",
+          "type": "blob"
+        },
+        {
+          "path": "V16_28_REPORT.md",
+          "mode": "100644",
+          "sha": "34d62304ca9e68851da931674e854d8a63ab8552",
+          "type": "blob"
+        },
+        {
+          "path": "V16_29_REPORT.md",
+          "mode": "100644",
+          "sha": "7887047b5a1b6e9b72091a6e6dd3496dddc6435e",
+          "type": "blob"
+        },
+        {
+          "path": "V16_30_REPORT.md",
+          "mode": "100644",
+          "sha": "f6b05a4b2fb2aa8bd43bc65fef501cc39b276057",
+          "type": "blob"
+        },
+        {
+          "path": "V16_31_REPORT.md",
+          "mode": "100644",
+          "sha": "5173bb3edd048343ec8d8013ec6ca0310bc717ae",
+          "type": "blob"
+        },
+        {
+          "path": "V16_32_REPORT.md",
+          "mode": "100644",
+          "sha": "ad9beb27fe5b2df6d1a0108ee48a32d201d9049e",
+          "type": "blob"
+        },
+        {
+          "path": "V16_33_REPORT.md",
+          "mode": "100644",
+          "sha": "9ffca4853f25d8cffbd3ff6db4e7c3fc98f23cbb",
+          "type": "blob"
+        },
+        {
+          "path": "V16_34_REPORT.md",
+          "mode": "100644",
+          "sha": "4ca4f9c0b6e7e57ffd34bb79ed3b2820f8fc7f07",
+          "type": "blob"
+        },
+        {
+          "path": "V16_35_REPORT.md",
+          "mode": "100644",
+          "sha": "be38acc16984fd65104ccdfeecd39a1b9ea6f744",
+          "type": "blob"
+        },
+        {
+          "path": "V16_36_REPORT.md",
+          "mode": "100644",
+          "sha": "f1ace33995475a3dd9630eb08dcd11424e2a8164",
+          "type": "blob"
+        },
+        {
+          "path": "demos",
+          "mode": "040000",
+          "sha": "653ebcf29bb5593e9ecde8e79e5b897370964f9e",
+          "type": "tree"
+        },
+        {
+          "path": "foundational-closure-verification",
+          "mode": "040000",
+          "sha": "d91907df74abc46c2f564935a8205de1b8a881fb",
+          "type": "tree"
+        },
+        {
+          "path": "results",
+          "mode": "040000",
+          "sha": "c5345286115d71990ea59759b3124b312d8ce85a",
+          "type": "tree"
+        },
+        {
+          "path": "v13",
+          "mode": "040000",
+          "sha": "d5139b65420ba0620b2276cfa0c6e1b4b383e35d",
+          "type": "tree"
+        },
+        {
+          "path": "v14",
+          "mode": "040000",
+          "sha": "201f7badc0e4d7c07c376f4cb1b0352e80ec103d",
+          "type": "tree"
+        },
+        {
+          "path": "v15",
+          "mode": "040000",
+          "sha": "bb729fc5aa93f3e0aa2e2f75614142b697a3c11e",
+          "type": "tree"
+        }
+      ]
+    },
+    {
+      "sha": "653ebcf29bb5593e9ecde8e79e5b897370964f9e",
+      "tree": [
+        {
+          "path": "v13.27-gravity-progress",
+          "mode": "040000",
+          "sha": "9190080d02e6ecc9c191f2235c25fc3a4edf9d5b",
+          "type": "tree"
+        },
+        {
+          "path": "v15.12-pretime-to-history",
+          "mode": "040000",
+          "sha": "31a169d9b64fcc2003a21cd50316d449f13c0f22",
+          "type": "tree"
+        },
+        {
+          "path": "v15.13-independent-events",
+          "mode": "040000",
+          "sha": "4268d3a512cba327047abeff3ed4a2c61d89b853",
+          "type": "tree"
+        },
+        {
+          "path": "v15.14-record-dependencies",
+          "mode": "040000",
+          "sha": "839f90cd7ba2d0ce9b7d80ebd81b43ee9268b697",
+          "type": "tree"
+        },
+        {
+          "path": "v15.15-coherent-records",
+          "mode": "040000",
+          "sha": "ffe1b5c0544bd32ab9aa03713448d0319a68c413",
+          "type": "tree"
+        },
+        {
+          "path": "v15.16-partial-pruning",
+          "mode": "040000",
+          "sha": "b5eff12c1f6412e2766e935bc971060a23870dcd",
+          "type": "tree"
+        },
+        {
+          "path": "v15.17-retained-motion",
+          "mode": "040000",
+          "sha": "d69b5756aa435c66fcc7929c57f389d540c887db",
+          "type": "tree"
+        },
+        {
+          "path": "v15.18-invariant-completion",
+          "mode": "040000",
+          "sha": "63072e035f4a8a54c5f7d02356e11f6f653e5d0c",
+          "type": "tree"
+        },
+        {
+          "path": "v15.19-linear-prediction",
+          "mode": "040000",
+          "sha": "ee0f0c3eaa9ca26accada031e2560aad1b867e6c",
+          "type": "tree"
+        },
+        {
+          "path": "v15.20-physical-predictor",
+          "mode": "040000",
+          "sha": "545ff15baf67c86eae5eb9e7330a4a6718e1ac9f",
+          "type": "tree"
+        },
+        {
+          "path": "v15.21-record-readout",
+          "mode": "040000",
+          "sha": "7b198ae2236a2d67549213d8b915b3d85642846b",
+          "type": "tree"
+        },
+        {
+          "path": "v15.22-event-sufficient-retention",
+          "mode": "040000",
+          "sha": "5ef054e6127369ce127fbae5813485528853106a",
+          "type": "tree"
+        },
+        {
+          "path": "v15.23-sufficient-channel-family",
+          "mode": "040000",
+          "sha": "d3b9a336ccf23734874aa98be190cb6235074f39",
+          "type": "tree"
+        },
+        {
+          "path": "v15.24-composition-gate",
+          "mode": "040000",
+          "sha": "6c24b12a01f80633b73c287f1a0f47b596f812c5",
+          "type": "tree"
+        },
+        {
+          "path": "v15.25-pretime-gravity-canary",
+          "mode": "040000",
+          "sha": "82c45595e0fa627d548e7bf0d2d5523636fef8dc",
+          "type": "tree"
+        },
+        {
+          "path": "v15.26-response-selector-rank",
+          "mode": "040000",
+          "sha": "13e4fae116818c84757dbf38912691b048a6d3b8",
+          "type": "tree"
+        },
+        {
+          "path": "v15.27-target-origin",
+          "mode": "040000",
+          "sha": "bc58fdecea1ae3fbf334d15bf6328ca3ff9c4a94",
+          "type": "tree"
+        },
+        {
+          "path": "v15.28-coupling-space",
+          "mode": "040000",
+          "sha": "aaa17889f8dcd2d292f18fde8b996661b756e364",
+          "type": "tree"
+        },
+        {
+          "path": "v15.29-provenance-faithfulness",
+          "mode": "040000",
+          "sha": "33746b8575789191397c49d961490acf1e8ab5e2",
+          "type": "tree"
+        },
+        {
+          "path": "v15.30-provenance-fiber-definability",
+          "mode": "040000",
+          "sha": "113f63e7cf3f37df7ae708620c1221e0283f6ee4",
+          "type": "tree"
+        },
+        {
+          "path": "v15.31-source-extension-minimality",
+          "mode": "040000",
+          "sha": "b53cbbf3d7e8e8c4887f5b11fd5eec9e65c560eb",
+          "type": "tree"
+        },
+        {
+          "path": "v15.32-commutant-sector-decomposition",
+          "mode": "040000",
+          "sha": "6fcca842b89bf8825c9349efdf43a95af6875430",
+          "type": "tree"
+        },
+        {
+          "path": "v15.33-sector-weight-constraint-audit",
+          "mode": "040000",
+          "sha": "4890bab4134061c536b213b8208f0a89aa9b26a3",
+          "type": "tree"
+        },
+        {
+          "path": "v15.34-canonical-adjacency-commutant",
+          "mode": "040000",
+          "sha": "ca72414cc03bafb41aa28da8c740b9bc55c5337f",
+          "type": "tree"
+        },
+        {
+          "path": "v15.35-support-radius-locality",
+          "mode": "040000",
+          "sha": "2a9ff32d61967cd236fab4afcc93bcce81796723",
+          "type": "tree"
+        },
+        {
+          "path": "v15.36-order-semigroup-constraint",
+          "mode": "040000",
+          "sha": "cd3b903277b65ed97248347710a889b543fe09a4",
+          "type": "tree"
+        },
+        {
+          "path": "v15.37-response-selector-irreducibility",
+          "mode": "040000",
+          "sha": "705bfd7613c6dd8d8e5ea5fcc96ea0c3d14073db",
+          "type": "tree"
+        },
+        {
+          "path": "v15.38-response-axiom-admissibility",
+          "mode": "040000",
+          "sha": "23a32ffa4a1ab68470bd5c21842d0b0484c8d180",
+          "type": "tree"
+        },
+        {
+          "path": "v15.39-higher-incidence-source-axioms",
+          "mode": "040000",
+          "sha": "c52c32b336f952f2c963a42621216957a589f269",
+          "type": "tree"
+        },
+        {
+          "path": "v15.40-global-balance-geometry-specificity",
+          "mode": "040000",
+          "sha": "80efb952da0a2651372ed94176dcc28b93500879",
+          "type": "tree"
+        },
+        {
+          "path": "v15.41-formal-connection-curvature-source-correspondence",
+          "mode": "040000",
+          "sha": "49accd52067c638020125dd8ff30dcc023906df0",
+          "type": "tree"
+        },
+        {
+          "path": "v15.42-duality-covariant-transport-repair",
+          "mode": "040000",
+          "sha": "9ca89ff270b809ff56b459639b448cc1bde26530",
+          "type": "tree"
+        },
+        {
+          "path": "v15.43-certified-response-geometry",
+          "mode": "040000",
+          "sha": "189eaa4514ec09d7f1fc90fbe4df15af70c41ff3",
+          "type": "tree"
+        },
+        {
+          "path": "v15.44-intrinsic-curvature-interpretation",
+          "mode": "040000",
+          "sha": "d37f88b98d38aad864e22146ad7dcd2d00f89cd4",
+          "type": "tree"
+        },
+        {
+          "path": "v15.45-curvature-factorization-spectral-boundary",
+          "mode": "040000",
+          "sha": "5ee68624075fedb83096e86a603b204e5ad4c9df",
+          "type": "tree"
+        },
+        {
+          "path": "v15.46-primitive-joint-source-admissibility",
+          "mode": "040000",
+          "sha": "ef142c5d083496089fc22749a6571aa514e2ee60",
+          "type": "tree"
+        },
+        {
+          "path": "v15.47-cross-domain-representation-functoriality",
+          "mode": "040000",
+          "sha": "c2c809c9621527ddb26a32acbdaeaae0e1c1cae9",
+          "type": "tree"
+        },
+        {
+          "path": "v15.48-recoverability-signature-completeness",
+          "mode": "040000",
+          "sha": "3818d31759ded24ca731d90e8b7a3c55d91378ee",
+          "type": "tree"
+        },
+        {
+          "path": "v15.49-cross-domain-recoverability-bridge-classification",
+          "mode": "040000",
+          "sha": "9523655c3d0a9e63974ea141c339b4add1996577",
+          "type": "tree"
+        },
+        {
+          "path": "v15.50-common-ancestor-universal-object",
+          "mode": "040000",
+          "sha": "7c2bbe9966ea904f176e07c62a71460c85009d66",
+          "type": "tree"
+        },
+        {
+          "path": "v15.51-minimal-quantum-origin-primitive",
+          "mode": "040000",
+          "sha": "16b9e3df383e9fe3a854293db8addc6874d64503",
+          "type": "tree"
+        },
+        {
+          "path": "v15.52-quantum-origin-invariance-obstruction",
+          "mode": "040000",
+          "sha": "1806f70b3ec150ad61e1ca0b5dda252623ddc857",
+          "type": "tree"
+        },
+        {
+          "path": "v15.53-lawful-quantum-realization-reduction",
+          "mode": "040000",
+          "sha": "c7dc09098c718e03f9c765b165a309d18fe64d8d",
+          "type": "tree"
+        },
+        {
+          "path": "v15.54-operational-nonclassicality-gate",
+          "mode": "040000",
+          "sha": "b8b6bc30d951f048404bec034c03bae2a0570be4",
+          "type": "tree"
+        },
+        {
+          "path": "v15.55-source-compatibility-response",
+          "mode": "040000",
+          "sha": "0d2643b5fd1fe8623ce541d6a55f64c2040a99b1",
+          "type": "tree"
+        },
+        {
+          "path": "v15.56-response-selector-obstruction",
+          "mode": "040000",
+          "sha": "732f4b10cac278990c32dcfd457ba4418dbc6763",
+          "type": "tree"
+        },
+        {
+          "path": "v16.13F-foundational-closure",
+          "mode": "040000",
+          "sha": "f57a7b20aad6fbad94b82413bbfb4b165fdc6ea9",
+          "type": "tree"
+        },
+        {
+          "path": "v16.14F-obstruction-carrier-closure",
+          "mode": "040000",
+          "sha": "28f0aad57e8f41db4ec92e4f7b055c7abc8b7047",
+          "type": "tree"
+        },
+        {
+          "path": "v16.15F-graded-obstruction-descent",
+          "mode": "040000",
+          "sha": "75a6e4f16f67f8924e4bdac114129766c2f154a4",
+          "type": "tree"
+        },
+        {
+          "path": "v16.22-response-selection-closure",
+          "mode": "040000",
+          "sha": "e99e0d47e3039083e01e157e4623cdab1ed249a8",
+          "type": "tree"
+        },
+        {
+          "path": "v16.23-overlap-descent",
+          "mode": "040000",
+          "sha": "5cd861635ce90b51a6bc2c735eb446b765c2fb86",
+          "type": "tree"
+        },
+        {
+          "path": "v16.24-consistency-order",
+          "mode": "040000",
+          "sha": "d92c4dfb65bf141a16da1f0cc81969147340139d",
+          "type": "tree"
+        },
+        {
+          "path": "v16.25-pruning-refinement-closure",
+          "mode": "040000",
+          "sha": "66e8553232b16a73683b5818741c4207c0119c40",
+          "type": "tree"
+        },
+        {
+          "path": "v16.26-consistency-increment-law",
+          "mode": "040000",
+          "sha": "3a026e2789bdb19453e601c7578796720e3c8de4",
+          "type": "tree"
+        },
+        {
+          "path": "v16.27-increment-attribution-closure",
+          "mode": "040000",
+          "sha": "debf43ea4eefccf617f734bb266b1b0d7a293449",
+          "type": "tree"
+        },
+        {
+          "path": "v16.28-diamond-attribution-closure",
+          "mode": "040000",
+          "sha": "5c6eb906c934c6418e1adeffed330694c3d9e740",
+          "type": "tree"
+        },
+        {
+          "path": "v16.29-local-profile-closure",
+          "mode": "040000",
+          "sha": "bd3bb953c6dd6a71fdc7af76df96cfb1fb1ed1ad",
+          "type": "tree"
+        },
+        {
+          "path": "v16.30-interaction-component-closure",
+          "mode": "040000",
+          "sha": "5d510babb82d5aef2d4eb4a6b12e60287681a0aa",
+          "type": "tree"
+        },
+        {
+          "path": "v16.31-global-component-factorization",
+          "mode": "040000",
+          "sha": "8b97e0b5125a695c1c716f85f7bcbce6638cf89c",
+          "type": "tree"
+        },
+        {
+          "path": "v16.32-retained-state-reconstruction",
+          "mode": "040000",
+          "sha": "6186d5e14ca970caf770d4aa82c39025a5e18ac0",
+          "type": "tree"
+        },
+        {
+          "path": "v16.33-consistency-quotient-kernel",
+          "mode": "040000",
+          "sha": "bdd58c276d8ef344cf1e8489aa879b38b13f2c4c",
+          "type": "tree"
+        },
+        {
+          "path": "v16.34-fiber-component-invariant",
+          "mode": "040000",
+          "sha": "59995c5045c2ea9cf099ed9ff03756a8ef367957",
+          "type": "tree"
+        },
+        {
+          "path": "v16.35-fiber-barrier-closure",
+          "mode": "040000",
+          "sha": "ddf27f7ceb5f07777f4edf8999757a1f36e241af",
+          "type": "tree"
+        },
+        {
+          "path": "v16.36-barrier-law-closure",
+          "mode": "040000",
+          "sha": "5e50e41ce5c1a300bf58c34521e63460540df277",
+          "type": "tree"
+        },
+        {
+          "path": "v16.37-certified-closure",
+          "mode": "040000",
+          "sha": "13e6838710df2fedd8e2745d9e1a654dd77e1097",
+          "type": "tree"
+        },
+        {
+          "path": "v16.38-six-vertex-barriers",
+          "mode": "040000",
+          "sha": "323ee1e230a3cb9b9349aeb7ed90752c3698e430",
+          "type": "tree"
+        },
+        {
+          "path": "v16.39-theorem-validation",
+          "mode": "040000",
+          "sha": "0849f8c07edcfef7b5b07101ca9860b57c932ff5",
+          "type": "tree"
+        },
+        {
+          "path": "v16.40-coordinate-obstruction",
+          "mode": "040000",
+          "sha": "5ea019fc85052015484633b56ffb831839e4ed2c",
+          "type": "tree"
+        },
+        {
+          "path": "v16.41-unit-barrier-dichotomy",
+          "mode": "040000",
+          "sha": "bc36f71be574f662f38f427d4ce4dc78b0d1882a",
+          "type": "tree"
+        },
+        {
+          "path": "v16.42-overlapping-core-repair",
+          "mode": "040000",
+          "sha": "95f731db39fc1b3c5ffc51c2e9769865f6705472",
+          "type": "tree"
+        },
+        {
+          "path": "v16.43-star-fiber-classification",
+          "mode": "040000",
+          "sha": "4a56c6eb7126f2bf3790eb6a9a0459feb889b808",
+          "type": "tree"
+        },
+        {
+          "path": "v16.44-two-branch-unit-barrier",
+          "mode": "040000",
+          "sha": "17acf3c41f3e29f4c6ac8ec514e4822d905114df",
+          "type": "tree"
+        },
+        {
+          "path": "v16.45-binary-fork-unit-barrier",
+          "mode": "040000",
+          "sha": "fea1d49cbc0759cf54e92ad422a602ef91a7c1ea",
+          "type": "tree"
+        },
+        {
+          "path": "v16.46-nested-chain-repair",
+          "mode": "040000",
+          "sha": "6032fd64c60434331edeb3905ff1ac166d4e9e77",
+          "type": "tree"
+        },
+        {
+          "path": "v16.47-saturated-chain-repair",
+          "mode": "040000",
+          "sha": "dffd2be317ceb853e4aaf74cc018b4eadb8e4dc1",
+          "type": "tree"
+        },
+        {
+          "path": "v16.48-recursive-chain-repair",
+          "mode": "040000",
+          "sha": "495eca7c5b2bee0beeb92bd6ae083533c3e67e3e",
+          "type": "tree"
+        },
+        {
+          "path": "v16.49-fork-chain-interface",
+          "mode": "040000",
+          "sha": "cf50a397a7f2c066ccd2569fa7d00e821b8b496c",
+          "type": "tree"
+        },
+        {
+          "path": "v16.50-recursive-binary-composition",
+          "mode": "040000",
+          "sha": "d2844d6626573d185d1c8f65a7790cda4678ce6a",
+          "type": "tree"
+        },
+        {
+          "path": "v16.51-ternary-interface",
+          "mode": "040000",
+          "sha": "00794bbdc79457fcea80f11331d72b2b6b0c540e",
+          "type": "tree"
+        },
+        {
+          "path": "v16.52-recursive-ternary-composition",
+          "mode": "040000",
+          "sha": "d8930f46dde87056021e7b0d7ac9d2488339f859",
+          "type": "tree"
+        },
+        {
+          "path": "v16.53-four-child-boundary",
+          "mode": "040000",
+          "sha": "9750dad16406b49c6e5c2825a2aff559deed7575",
+          "type": "tree"
+        }
+      ]
+    },
+    {
+      "sha": "9750dad16406b49c6e5c2825a2aff559deed7575",
+      "tree": [
+        {
+          "path": ".gitignore",
+          "mode": "100644",
+          "sha": "43ae0e2a6c6d8fca34872506ca0f2e64194fec7c",
+          "type": "blob"
+        },
+        {
+          "path": "BOOTSTRAP_RECEIPT.json",
+          "mode": "100644",
+          "sha": "bca223b9faee94a1ed295f4f00bce378cd48d1a1",
+          "type": "blob"
+        },
+        {
+          "path": "BOOTSTRAP_RED.log",
+          "mode": "100644",
+          "sha": "babbdbb7c996209cada28e06013059d3b0c5ca87",
+          "type": "blob"
+        },
+        {
+          "path": "BOOTSTRAP_RED.zip.b64",
+          "mode": "100644",
+          "sha": "ab153e0ad758ecf92970cb480695c6ceca733e0d",
+          "type": "blob"
+        },
+        {
+          "path": "CAMPAIGN_RED.log",
+          "mode": "100644",
+          "sha": "d94b8d19c3202e7b434f8b0cd4002dff7faf4549",
+          "type": "blob"
+        },
+        {
+          "path": "CAMPAIGN_RED.zip.b64",
+          "mode": "100644",
+          "sha": "d034b579026a43f7a1d18b00cb8cedfe2f4c4a7d",
+          "type": "blob"
+        },
+        {
+          "path": "CAMPAIGN_RED_RECEIPT.json",
+          "mode": "100644",
+          "sha": "71019d0f7d72f68476eed7794584e95442a8d7ca",
+          "type": "blob"
+        },
+        {
+          "path": "DEV_PHASE.json",
+          "mode": "100644",
+          "sha": "c5e5241b4685b2373398d0ad2861c79617f13396",
+          "type": "blob"
+        },
+        {
+          "path": "DOCUMENT_MANIFEST.json",
+          "mode": "100644",
+          "sha": "45217af26e6fb09fe637ff78eadeb7cd6072b95b",
+          "type": "blob"
+        },
+        {
+          "path": "EXECUTION_PLAN.md",
+          "mode": "100644",
+          "sha": "ddc6cb229b733e89486dbb2a83c8212c8a73dce3",
+          "type": "blob"
+        },
+        {
+          "path": "FOCUSED_GREEN.log",
+          "mode": "100644",
+          "sha": "094f1a1fc845931d61c6ecc144c8f9df4bd9fadc",
+          "type": "blob"
+        },
+        {
+          "path": "FOCUSED_GREEN.zip.b64",
+          "mode": "100644",
+          "sha": "1c30ff7c60984a6006b9cd0d9570828a5f76112f",
+          "type": "blob"
+        },
+        {
+          "path": "FOCUSED_GREEN_RECEIPT.json",
+          "mode": "100644",
+          "sha": "8aa960fa8af78972925668a8aaee0b06c35daa75",
+          "type": "blob"
+        },
+        {
+          "path": "FOUR_CHILD_INTERFACE.md",
+          "mode": "100644",
+          "sha": "7d903c609a94bdee960bc6c90c4a458f077ffcb9",
+          "type": "blob"
+        },
+        {
+          "path": "INDEPENDENT_PROOF_REVIEW.md",
+          "mode": "100644",
+          "sha": "ed790f441e5318f938f33c0a5424bba3f82ed727",
+          "type": "blob"
+        },
+        {
+          "path": "INTEGRATION_RED.log",
+          "mode": "100644",
+          "sha": "6339bec8210dee0c02652e726d5dc893206f40b5",
+          "type": "blob"
+        },
+        {
+          "path": "INTEGRATION_RED.zip.b64",
+          "mode": "100644",
+          "sha": "9e2979cf6f7533806fd0a6c8992e36649365eadd",
+          "type": "blob"
+        },
+        {
+          "path": "INTEGRATION_RED_RECEIPT.json",
+          "mode": "100644",
+          "sha": "c07c15e50758c132054207293832532277ae7d53",
+          "type": "blob"
+        },
+        {
+          "path": "MECHANISMS_RED.log",
+          "mode": "100644",
+          "sha": "1a71405c7d5e879847e4fcb89010dd15e8752543",
+          "type": "blob"
+        },
+        {
+          "path": "MECHANISMS_RED.zip.b64",
+          "mode": "100644",
+          "sha": "ad5b1f12b1adc7bf58063beb3a977e029e8064fd",
+          "type": "blob"
+        },
+        {
+          "path": "MECHANISMS_RED_RECEIPT.json",
+          "mode": "100644",
+          "sha": "5fd892229522150834ff4e518d130663d0b7e3f8",
+          "type": "blob"
+        },
+        {
+          "path": "NATIVE_ADMISSIBILITY.md",
+          "mode": "100644",
+          "sha": "ebc315f7f2f6423fe9f6861cc3b8a0cfcf8420f2",
+          "type": "blob"
+        },
+        {
+          "path": "NEXT_VALIDATION_GATE.md",
+          "mode": "100644",
+          "sha": "83c385f576e43bbd5427249dc63ef9cb26a3f198",
+          "type": "blob"
+        },
+        {
+          "path": "PREFLIGHT_AST_FAILURE.log",
+          "mode": "100644",
+          "sha": "9c3b763749eb1ce3665065b5d2b62692bc92c826",
+          "type": "blob"
+        },
+        {
+          "path": "PREIMPLEMENTATION_RED.log",
+          "mode": "100644",
+          "sha": "d96ad2b4f8b51577481f79a48b224d2b99e45668",
+          "type": "blob"
+        },
+        {
+          "path": "PREIMPLEMENTATION_RED.zip.b64",
+          "mode": "100644",
+          "sha": "ce24509476c5c13f02e911a2b98a22e7a283df56",
+          "type": "blob"
+        },
+        {
+          "path": "PREIMPLEMENTATION_RED_RECEIPT.json",
+          "mode": "100644",
+          "sha": "50ffedcae49a649eab71a6e3abd1f755ffbef0b0",
+          "type": "blob"
+        },
+        {
+          "path": "PROGRESS.md",
+          "mode": "100644",
+          "sha": "5fd54381e4783551bca066f4208618fea41ab62e",
+          "type": "blob"
+        },
+        {
+          "path": "PUBLICATION_MANIFEST.json",
+          "mode": "100644",
+          "sha": "25caaa0db6cf248e7601813f867179949fc994c6",
+          "type": "blob"
+        },
+        {
+          "path": "README.md",
+          "mode": "100644",
+          "sha": "1c71d8dbf680fcffaa9973516d88b1d52094c262",
+          "type": "blob"
+        },
+        {
+          "path": "REPORT.md",
+          "mode": "100644",
+          "sha": "6c3c066d54ec87d32648e59734baea377457913d",
+          "type": "blob"
+        },
+        {
+          "path": "REVIEW_GREEN.log",
+          "mode": "100644",
+          "sha": "a03ac43e59b0d45361c2bb594d9b86feb9224855",
+          "type": "blob"
+        },
+        {
+          "path": "REVIEW_GREEN.zip.b64",
+          "mode": "100644",
+          "sha": "80002ceefce1ca806b9f0d5f2a5f2abef1305bb6",
+          "type": "blob"
+        },
+        {
+          "path": "REVIEW_GREEN_RECEIPT.json",
+          "mode": "100644",
+          "sha": "b0c30bcfd4c97ea465833193e0f06ade26755582",
+          "type": "blob"
+        },
+        {
+          "path": "REVIEW_HARNESS_REJECTED.log",
+          "mode": "100644",
+          "sha": "6f3d0a0a443cba95f5be721a4bac0b00dab6363e",
+          "type": "blob"
+        },
+        {
+          "path": "REVIEW_HARNESS_REJECTED.zip.b64",
+          "mode": "100644",
+          "sha": "de9b7a485371079db7bff10a7e2b78035df22f11",
+          "type": "blob"
+        },
+        {
+          "path": "REVIEW_HARNESS_REJECTED_RECEIPT.json",
+          "mode": "100644",
+          "sha": "65473c473e2dc7c20d6a60b2f016038f42b7df6a",
+          "type": "blob"
+        },
+        {
+          "path": "REVIEW_RED.log",
+          "mode": "100644",
+          "sha": "98af4ddc860b78f113756036436bdb1354721f6f",
+          "type": "blob"
+        },
+        {
+          "path": "REVIEW_RED.zip.b64",
+          "mode": "100644",
+          "sha": "910356a447f5798c06e6a419abb92f0c368f57ef",
+          "type": "blob"
+        },
+        {
+          "path": "REVIEW_RED_RECEIPT.json",
+          "mode": "100644",
+          "sha": "8ef495f977e3b17d10d1c91e3eb9f5e1d7cde917",
+          "type": "blob"
+        },
+        {
+          "path": "SCOPE.md",
+          "mode": "100644",
+          "sha": "8fbb0156d2996d8c3e31f6d9a060754e7d19c433",
+          "type": "blob"
+        },
+        {
+          "path": "SOURCE_REVIEW.md",
+          "mode": "100644",
+          "sha": "1f9f7a7772b8217e5af059a2fd11c38b1df4bca9",
+          "type": "blob"
+        },
+        {
+          "path": "SOURCE_REVIEW_INPUT.json",
+          "mode": "100644",
+          "sha": "bb326707de578a8051387f95932675b195aa3981",
+          "type": "blob"
+        },
+        {
+          "path": "TEST_MANIFEST_BOOTSTRAP.json",
+          "mode": "100644",
+          "sha": "5507b577d3b90d2ffceafe890e0af24f61fd60d5",
+          "type": "blob"
+        },
+        {
+          "path": "TEST_MANIFEST_CAMPAIGN.json",
+          "mode": "100644",
+          "sha": "9957e3cf89e1919e63fbf0541d56c3319b6fb26c",
+          "type": "blob"
+        },
+        {
+          "path": "TEST_MANIFEST_CAMPAIGN_RED.json",
+          "mode": "100644",
+          "sha": "c2b2948a89f85928bb70d5ea0754a8cf331c3274",
+          "type": "blob"
+        },
+        {
+          "path": "TEST_MANIFEST_INHERITED.json",
+          "mode": "100644",
+          "sha": "82a95e5b2036579159ce225626b4bdeafc9df014",
+          "type": "blob"
+        },
+        {
+          "path": "TEST_MANIFEST_INTEGRATION_RED.json",
+          "mode": "100644",
+          "sha": "68885e67c7fecf3583ab54ed7688f0a1a84b0ddf",
+          "type": "blob"
+        },
+        {
+          "path": "TEST_MANIFEST_MECHANISMS_RED.json",
+          "mode": "100644",
+          "sha": "dfd504c0cea707e0e37059570c7d8502078138cc",
+          "type": "blob"
+        },
+        {
+          "path": "TEST_MANIFEST_RED.json",
+          "mode": "100644",
+          "sha": "1b7ce227edb89f54b731a7e494958c8565e44dff",
+          "type": "blob"
+        },
+        {
+          "path": "TEST_MANIFEST_REVIEW_RED.json",
+          "mode": "100644",
+          "sha": "7fb1890d80828122a2e98b56b3d7f78ee778a714",
+          "type": "blob"
+        },
+        {
+          "path": "VALIDATION_PROTOCOL.md",
+          "mode": "100644",
+          "sha": "f2c7e6810df82635468fcedbb5fd984034594dd6",
+          "type": "blob"
+        },
+        {
+          "path": "archive.py",
+          "mode": "100644",
+          "sha": "8ca6782dd9a6922dc9c6ed2331131b83f1cf2c36",
+          "type": "blob"
+        },
+        {
+          "path": "bindings.py",
+          "mode": "100644",
+          "sha": "dc882b1d80df52688c6d6ba91dd9e20200ecb76e",
+          "type": "blob"
+        },
+        {
+          "path": "cover.py",
+          "mode": "100644",
+          "sha": "7680cbacb22eac984f5377ad0b679e95b4632785",
+          "type": "blob"
+        },
+        {
+          "path": "coverage.py",
+          "mode": "100644",
+          "sha": "e90576a0285357f62ca2f9d9cac872b2a226e823",
+          "type": "blob"
+        },
+        {
+          "path": "development.py",
+          "mode": "100644",
+          "sha": "735aeaafe4289f49d29395ed3085c085bb9acbbe",
+          "type": "blob"
+        },
+        {
+          "path": "evidence",
+          "mode": "040000",
+          "sha": "ca5ebd9c825e049d984e28487707dc0c2391066c",
+          "type": "tree"
+        },
+        {
+          "path": "feasibility.py",
+          "mode": "100644",
+          "sha": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+          "type": "blob"
+        },
+        {
+          "path": "integrity.py",
+          "mode": "100644",
+          "sha": "e3f3c88f23142b78c4965706e4e3b4262120080b",
+          "type": "blob"
+        },
+        {
+          "path": "producer.py",
+          "mode": "100644",
+          "sha": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+          "type": "blob"
+        },
+        {
+          "path": "publish.py",
+          "mode": "100644",
+          "sha": "248b5e740087ee681ad8e6adb0710383cb8d0503",
+          "type": "blob"
+        },
+        {
+          "path": "run.py",
+          "mode": "100644",
+          "sha": "c111d7758159786a43a21ab75c33aedd84a55e5f",
+          "type": "blob"
+        },
+        {
+          "path": "run_campaign.py",
+          "mode": "100644",
+          "sha": "6d09f058232fcda6166b303abb0559bc3d9d9f5b",
+          "type": "blob"
+        },
+        {
+          "path": "snapshot.py",
+          "mode": "100644",
+          "sha": "9a28ae20eb32305a5ce0254f41c30e51a3279fd9",
+          "type": "blob"
+        },
+        {
+          "path": "test_bootstrap.py",
+          "mode": "100644",
+          "sha": "750e8f2c70f86785c9d2cea3e1e4c1644443e623",
+          "type": "blob"
+        },
+        {
+          "path": "test_campaign.py",
+          "mode": "100644",
+          "sha": "693942be586d48ab688fefb0ae111c98c64f0518",
+          "type": "blob"
+        },
+        {
+          "path": "test_feasibility.py",
+          "mode": "100644",
+          "sha": "f0113995210920b82dd43782afb5386a38989101",
+          "type": "blob"
+        },
+        {
+          "path": "test_gate.py",
+          "mode": "100644",
+          "sha": "50bbfff87d9f682eabfe2b45c47d5a94a3ff6d3c",
+          "type": "blob"
+        },
+        {
+          "path": "test_integration.py",
+          "mode": "100644",
+          "sha": "8757c7f42481ef4132719b8bffc847586d22bbea",
+          "type": "blob"
+        },
+        {
+          "path": "test_integrity.py",
+          "mode": "100644",
+          "sha": "c6bee3c8b74a46f00805bfa851b1ae527797ad40",
+          "type": "blob"
+        },
+        {
+          "path": "test_lifting.py",
+          "mode": "100644",
+          "sha": "7e08b7b621fd7527b968b587303c6dca88282525",
+          "type": "blob"
+        },
+        {
+          "path": "test_mechanisms.py",
+          "mode": "100644",
+          "sha": "99112f9719836bc777b9373e2184a1788da6b6a5",
+          "type": "blob"
+        },
+        {
+          "path": "test_red.py",
+          "mode": "100644",
+          "sha": "6fb4edf8b8271b4d866b632e558949250a1cd79d",
+          "type": "blob"
+        },
+        {
+          "path": "test_review.py",
+          "mode": "100644",
+          "sha": "5248b426b63921ed9146ae2c54ffa15cff1f5e1e",
+          "type": "blob"
+        },
+        {
+          "path": "verifier.py",
+          "mode": "100644",
+          "sha": "54e23706c170d0bb82c1b78161290145b6b99af7",
+          "type": "blob"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/producer.py",
+      "sha": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "content": "\"\"\"Native recursive arity2/3/4 repair, with guarded four-child root paths.\"\"\"\nfrom itertools import combinations,product,permutations\nimport feasibility\n\ndef layout(t):\n    nodes=[]\n    def walk(t):\n        if len(t) not in (0,2,3,4):raise ValueError('scope')\n        i=len(nodes);nodes.append([]);nodes[i]=[walk(c) for c in t];return i\n    walk(t);return nodes\ndef vertices(nodes,i):return [i]+[v for c in nodes[i] for v in vertices(nodes,c)]\ndef data(t,q):\n    nodes=layout(t);internal=[i for i,c in enumerate(nodes) if c]\n    if len(q)!=len(internal) or any(type(r)!=int or r not in range(1,len(nodes[v])+1) for v,r in zip(internal,q)):raise ValueError('target')\n    targets=dict(zip(internal,q));width={}\n    for v in reversed(range(len(nodes))):\n        sizes=tuple(width[c] for c in nodes[v])\n        if not sizes:width[v]=1\n        elif len(sizes)==4:width[v]=feasibility.minimum(sizes,targets[v])[0]\n        elif targets[v]==1:width[v]=max(sizes)\n        elif targets[v]==len(sizes):width[v]=sum(sizes)\n        else:width[v]=max(max(sizes),(sum(sizes)+1)//2)\n    return nodes,targets,width\ndef coordinate(state,children):\n    full=(1<<len(children))-1;best={0:0}\n    for z in state:\n        mask=sum(1<<i for i,c in enumerate(children) if z&(1<<c))\n        for old,cost in list(best.items()):\n            joint=old|mask;best[joint]=min(best.get(joint,len(children)+1),cost+1)\n    return best.get(full,len(children)+1)\nclass ConstructionFailure(Exception):\n    def __init__(self,original,path):\n        super().__init__(str(original));self.original=getattr(original,'original',original);self.path=[s[:] for s in path]\n        self.category='construction' if isinstance(self.original,(ValueError,AssertionError)) else 'incomplete'\ndef clear_role(state,nodes,child,x,y,path):\n    proper=vertices(nodes,child)[1:]\n    if x==y or not state[x]&(1<<child) or not state[y]&(1<<child):raise ValueError('clearance root boundary')\n    if any(state[y]&(1<<v) for v in proper):raise ValueError('destination used in proper descendants')\n    used=[v for v in proper if state[x]&(1<<v)]\n    for v in used:state[y]|=1<<v;path.append(state[:])\n    for v in reversed(used):state[x]&=~(1<<v);path.append(state[:])\ndef lift_root_path(state,tree,q,root_path,order,trace):\n    current=list(state);path=[current[:]]\n    try:\n        nodes,targets,width=data(tree,q);children=nodes[0];order=list(order)\n        if len(children)!=4 or set(order)!=set(range(len(state))) or len(order)!=len(state):raise ValueError('lift dimensions')\n        def roots():return [{j for j in order if current[j]&(1<<c)} for c in children]\n        if not root_path or [set(A) for A in root_path[0]]!=roots():raise ValueError('root path start')\n        for step in root_path[1:]:\n            before=roots();after=[set(A) for A in step]\n            if len(after)!=4 or any(not A<=set(order) for A in after):raise ValueError('root step domain')\n            edits=[(i,j,j in after[i]) for i in range(4) for j in order if (j in before[i])!=(j in after[i])]\n            if len(edits)!=1:raise ValueError('root step not primitive')\n            i,x,add=edits[0];child=children[i]\n            if any(len(A)<width[c] for A,c in zip(after,children)):raise ValueError('root deletion below minimum')\n            if not add:\n                proper=vertices(nodes,child)[1:]\n                used={j for j in order if any(current[j]&(1<<v) for v in proper)}\n                if proper and len(used)!=width[child]:raise ValueError('proper union not compact')\n                if x in used:\n                    y=next(j for j in order if j in before[i] and j not in used)\n                    clear_role(current,nodes,child,x,y,path)\n                    trace.append({'kind':'fixed_root_clearance','child':child,'x':x,'y':y})\n                current[x]&=~(1<<child)\n            else:current[x]|=1<<child\n            path.append(current[:])\n            if abs(coordinate(current,children)-targets[0])>1:raise ValueError('unguarded root path')\n            if any(coordinate(current,nodes[v])!=r for v,r in targets.items() if v):raise ValueError('inexact interior lift')\n    except Exception as exc:raise ConstructionFailure(exc,path) from exc\n    return path\n\ndef palettes(P,widths,r):\n if len(widths)==4:\n  _,roots=feasibility.minimum(tuple(widths),r)\n  return [[P[j] for j in A] for A in roots]\n if r==1:return [P[:w] for w in widths]\n if r==len(widths):\n  out=[];offset=0\n  for w in widths:out.append(P[offset:offset+w]);offset+=w\n  return out\n M=max(max(widths),(sum(widths)+1)//2);out=[];offset=0\n for w in widths:\n  chosen={P[j%M] for j in range(offset,offset+w)};out.append([j for j in P if j in chosen]);offset+=w\n return out\ndef canonical(t,k,q,order=None):\n nodes,target,w=data(t,q);P=list(range(k)) if order is None else list(order)\n if len(P)!=k or set(P)!=set(range(k)) or k<w[0]:raise ValueError('palette')\n state=[0]*k\n def fill(v,labels):\n  for j in labels:state[j]|=1<<v\n  if nodes[v]:\n   child_palettes=palettes(labels,[w[c] for c in nodes[v]],target[v])\n   for c,assigned in zip(nodes[v],child_palettes):fill(c,assigned)\n fill(0,P);return state\n\ndef initial(t,k,q,perm,mode):\n nodes,target,w=data(t,q);base=canonical(t,k,q);state=[0]*k\n if perm not in ('identity','reversal','cyclic') or mode not in ('compact','inflated'):raise ValueError('case mode')\n for j,z in enumerate(base):state[j if perm=='identity' else k-1-j if perm=='reversal' else (j+1)%k]=z\n if mode=='inflated':\n  parents={c:v for v,cs in enumerate(nodes) for c in cs}\n  for v in range(1,len(nodes)):\n   for j in range(k):\n    if state[j]>>v&1 or not state[j]>>parents[v]&1:continue\n    state[j]|=1<<v\n    if any(coordinate(state,nodes[u])!=r for u,r in target.items()):state[j]&=~(1<<v)\n return state\ndef replace_role(current,nodes,child,x,y,path):\n vs=vertices(nodes,child)\n if any(current[y]>>v&1 for v in vs):raise ValueError('role destination occupied')\n used=[v for v in vs if current[x]>>v&1]\n for v in used:current[y]|=1<<v;path.append(current[:])\n for v in reversed(used):current[x]&=~(1<<v);path.append(current[:])\ndef transport_child(state,t,child,roles,desired,P,trace=None):\n trace=[] if trace is None else trace;nodes=layout(t);current=list(state);path=[current[:]];roles=list(roles)\n try:\n  for i,y in enumerate(desired):\n   if roles[i]==y:continue\n   if y in roles:\n    other=roles.index(y);hole=next(j for j in P if j not in roles)\n    replace_role(current,nodes,child,roles[other],hole,path);roles[other]=hole\n    trace.append({'kind':'local_hole','child':child,'label':hole})\n   replace_role(current,nodes,child,roles[i],y,path);roles[i]=y\n except Exception as exc:raise ConstructionFailure(exc,path) from exc\n return path\n\ndef _normalize(state,t,k,q,order=None,trace=None,_record=None):\n trace=[] if trace is None else trace;nodes,target,w=data(t,q);P=list(range(k)) if order is None else list(order)\n if len(P)!=k or set(P)!=set(range(k)):raise ValueError('ordered palette')\n current=list(state);path=[] if _record is None else _record;path.append(current[:]);children=nodes[0]\n if not children:return path\n r=target[0]\n if len(children)==4 and r<4:return normalize_four(current,t,k,q,P,trace,path)\n middle=(len(children)==3 and r==2)\n def support(c):return [j for j in P if current[j]>>c&1]\n def change(j,c,add):\n  if add:current[j]|=1<<c\n  else:current[j]&=~(1<<c)\n  path.append(current[:])\n chosen=();anchor=None\n if middle:\n  for i,j in combinations(range(3),2):\n   overlap=[x for x in P if x in support(children[i]) and x in support(children[j])]\n   if overlap:chosen=(i,j);anchor=overlap[0];break\n  if not chosen:raise ValueError('no shared pair')\n  trace.append({'kind':'anchor','pair':list(chosen),'label':anchor,'end':0})\n if r==1:\n  for c in children:\n   for j in P:\n    if not current[j]>>c&1:change(j,c,True)\n  trace.append({'kind':'root_expansion','end':len(path)-1})\n roles=[]\n for i,c in enumerate(children):\n  labels=support(c)\n  if middle and i in chosen and w[c]<k:labels=[anchor]+[j for j in labels if j!=anchor]\n  vs=vertices(nodes,c);cq=[target[v] for v in vs if nodes[v]]\n  raw=[sum(1<<n for n,v in enumerate(vs) if current[j]>>v&1) for j in labels]\n  failure=None\n  try:\n   require_exact_parent(current,nodes,r)\n   trace.append({'kind':'recursive_call','child':c,'parent_exact':True})\n   inner=normalize(raw,t[i],len(labels),cq)\n  except ConstructionFailure as exc:inner=exc.path;failure=exc\n  region=sum(1<<v for v in vs)\n  for rawstep in inner[1:]:\n   for j in P:current[j]&=~region\n   for n,j in enumerate(labels):\n    for pos,v in enumerate(vs):\n     if rawstep[n]>>pos&1:current[j]|=1<<v\n   path.append(current[:])\n  if failure is not None:raise failure\n  for j in labels[w[c]:]:change(j,c,False)\n  roles.append(labels[:w[c]])\n  trace.append({'kind':'child_normalization','child':c,'end':len(path)-1})\n  if middle and w[c]==k:trace.append({'kind':'whole_palette_child','child':c,'end':len(path)-1})\n targets=palettes(P,[w[c] for c in children],r)\n if middle:\n  for i,c in enumerate(children):\n   if w[c]==k:continue\n   trace.append({'kind':'role_transport','child':c})\n   failure=None\n   try:transport=transport_child(current,t,c,roles[i],targets[i],P,trace)\n   except ConstructionFailure as exc:transport=exc.path;failure=exc\n   for nxt in transport[1:]:current[:]=nxt;path.append(current[:])\n   if failure is not None:raise failure\n  trace.append({'kind':'transport_complete','end':len(path)-1})\n if r==len(children):\n  flat=[j for row in roles for j in row];owner=[c for c,row in zip(children,roles) for j in row]\n  def replace(i,y):\n   replace_role(current,nodes,owner[i],flat[i],y,path);flat[i]=y\n  def cross(i,j):\n   x,y=flat[i],flat[j];replace(i,y);replace(j,x)\n  def swap(i,j):\n   if owner[i]!=owner[j]:cross(i,j)\n   else:\n    pivot=next(n for n,c in enumerate(owner) if c!=owner[i]);cross(i,pivot);cross(j,pivot);cross(i,pivot)\n  for i,y in enumerate(P[:len(flat)]):\n   if flat[i]==y:continue\n   if y in flat:swap(i,flat.index(y))\n   else:replace(i,y)\n   trace.append({'kind':'disjoint_transport','end':len(path)-1})\n return path\n\ndef normalize(state,t,k,q,order=None,trace=None):\n attempted=[]\n try:return _normalize(state,t,k,q,order,trace,attempted)\n except Exception as exc:raise ConstructionFailure(exc,attempted) from exc\n\ndef require_exact_parent(state,nodes,q):\n    if coordinate(state,nodes[0])!=q:raise ValueError('recursive call requires exact parent')\n\ndef normalize_four(current,t,k,q,P,trace,path):\n    import cover\n    nodes,targets,width=data(t,q);children=nodes[0];r=targets[0]\n    def supports():return [{j for j in P if current[j]&(1<<c)} for c in children]\n    def child_call(i):\n        c=children[i];require_exact_parent(current,nodes,r)\n        trace.append({'kind':'recursive_call','child':c,'parent_exact':True})\n        labels=[j for j in P if current[j]&(1<<c)];vs=vertices(nodes,c)\n        childq=[targets[v] for v in vs if nodes[v]]\n        raw=[sum(1<<pos for pos,v in enumerate(vs) if current[j]&(1<<v)) for j in labels]\n        failure=None\n        try:inner=normalize(raw,t[i],len(labels),childq)\n        except ConstructionFailure as exc:inner=exc.path;failure=exc\n        region=sum(1<<v for v in vs)\n        for step in inner[1:]:\n            for j in P:current[j]&=~region\n            for n,j in enumerate(labels):\n                for pos,v in enumerate(vs):\n                    if step[n]&(1<<pos):current[j]|=1<<v\n            path.append(current[:])\n        if failure is not None:raise failure\n    for i in range(4):child_call(i)\n    start=supports();target=[set(A) for A in palettes(P,[width[c] for c in children],r)]\n    if r in (1,2):\n        roots=[set(A) for A in start];root_path=[[set(A) for A in roots]]\n        for i in range(4):\n            for j in P:\n                if j not in roots[i]:roots[i].add(j);root_path.append([set(A) for A in roots])\n        for i in range(4):\n            for j in P:\n                if j not in target[i]:roots[i].remove(j);root_path.append([set(A) for A in roots])\n        trace.append({'kind':'four_root_expand_contract','target':r})\n    else:\n        full=set(P);caps=[k-width[c] for c in children]\n        complements=cover.reconfigure([full-A for A in start],[full-A for A in target],caps,P)\n        root_path=[[full-B for B in step] for step in complements]\n        trace.append({'kind':'four_root_cover','capacities':caps})\n    failure=None\n    try:lifted=lift_root_path(current,t,q,root_path,P,trace)\n    except ConstructionFailure as exc:lifted=exc.path;failure=exc\n    for step in lifted[1:]:current[:]=step;path.append(current[:])\n    if failure is not None:raise failure\n    for i in range(4):child_call(i)\n    return path\n\nL=();B=(L,L);T=(L,L,L);Q=(L,L,L,L)\nTEMPLATES=[('C',(B,L,L,L),[(2,2),(3,2)]),('Z',(T,L,L,L),[(3,3)]),\n           ('D',(B,B,B,L),[(3,2,2,2)]),('E',(Q,L),[(2,2),(2,3)]),\n           ('G',(Q,L,L,L),[(2,3),(3,3)])]\nTREES={name:t for name,t,profiles in TEMPLATES}\ndef specs():\n    rows=[]\n    for a in product(range(1,3),repeat=4):\n        for r in range(1,5):\n            for k in range(1,5):rows.append(['F',list(a),r,k])\n    for k in range(1,4):\n        choices=[[x for x in range(k) if mask>>x&1] for mask in range(1,2**k)]\n        for roots in product(choices,repeat=4):rows.append(['R',k,*roots])\n    for labels in permutations(range(4)):rows.append(['R',4,*[[j] for j in labels]])\n    for name,t,profiles in TEMPLATES:\n        for q in profiles:\n            m=data(t,q)[2][0]\n            for k in [m,m+1]:\n                for perm in ['identity','reversal','cyclic']:\n                    for mode in ['compact','inflated']:rows.append(['N',name,list(q),k,perm,mode])\n    rows.extend([['M',name] for name in ['clearance_root_full','spare_current_bin','unsafe_q2','unsafe_q3']])\n    return rows\ndef encode_roots(k,roots):return [1|sum(1<<(i+1) for i,A in enumerate(roots) if j in A) for j in range(k)]\ndef mechanism_record(name):\n    if name=='spare_current_bin':\n        import cover\n        start=[{0},{1,2},set(),set()];end=[{1},{0,2},set(),set()];caps=[2,2,2,0]\n        path=cover.reconfigure(start,end,caps,[0,1,2])\n        return {'start_cover':[sorted(A) for A in start],'target_cover':[sorted(A) for A in end],'capacities':caps,'cover_path':[[sorted(A) for A in row] for row in path]}\n    if name=='clearance_root_full':\n        tree=(B,L,L,L);k=4;q=[3,2];start=[23,43,67,3]\n        roots=[{0,1,2,3},{0},{1},{2}];end=[{1,2,3},{0},{1},{2}]\n        path=lift_root_path(start,tree,q,[roots,end],list(range(k)),[])\n        outcome='exact_interior_clearance'\n    else:\n        tree=Q;k=4 if name=='unsafe_q2' else 3;q=[2 if k==4 else 3]\n        roots=[{0},{0},{1},{1 if k==4 else 2}];current=encode_roots(k,roots);path=[current[:]]\n        edits=[(2,0,2),(4,1,3)] if k==4 else [(3,1,0),(4,2,0)]\n        for child,x,y in edits:\n            current[y]|=1<<child;path.append(current[:]);current[x]&=~(1<<child);path.append(current[:])\n        outcome='native_but_not_unit'\n    return {'tree':tree,'q':q,'k':k,'start':path[0],'end':path[-1],'path':path,'expected_outcome':outcome}\ndef produce():\n    records=[]\n    for identity in specs():\n        row={'identity':identity,'status':'ok'};phase='metadata';start=None\n        try:\n            family=identity[0]\n            if family=='F':\n                _,widths,r,k=identity;roots=feasibility.at_width(tuple(widths),r,k)\n                row['feasible']=roots is not None\n                if roots is not None:row['canonical_roots']=[list(A) for A in roots]\n            elif family=='M':\n                phase='mechanism';row.update(mechanism_record(identity[1]))\n            else:\n                if family=='R':\n                    k=identity[1];tree=Q;start=encode_roots(k,identity[2:]);q=[coordinate(start,layout(tree)[0])]\n                else:\n                    _,name,q,k,perm,mode=identity;tree=TREES[name];start=initial(tree,k,q,perm,mode)\n                row.update(tree=tree,q=q,k=k,start=start,end=canonical(tree,k,q));phase='normalization'\n                row['path']=normalize(start,tree,k,q)\n        except Exception as exc:\n            original=getattr(exc,'original',exc)\n            row.update(status='interrupted',phase=phase,exception_type=type(original).__name__,category='construction' if isinstance(original,(ValueError,AssertionError)) else 'incomplete',partial_path=getattr(exc,'path',[start] if start is not None else []),message=str(original))\n        records.append(row)\n    return {'schema':1,'kind':'campaign','records':records}\n"
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/feasibility.py",
+      "sha": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+      "content": "\"\"\"Producer-side exact 15-region multiplicities and positional canonical form.\"\"\"\nfrom functools import lru_cache\n\ndef cover_number(regions):\n    distances={0:0}\n    for region in regions:\n        for mask,n in list(distances.items()):\n            joined=mask|region;distances[joined]=min(distances.get(joined,5),n+1)\n    return distances.get(15,5)\n\n@lru_cache(None)\ndef at_width(widths,q,k):\n    widths=tuple(widths)\n    if len(widths)!=4 or any(type(a)!=int or a<1 for a in widths) or type(q)!=int or q not in range(1,5):raise ValueError('four-child feasibility arguments')\n    if type(k)!=int or k<max(widths):return None\n    regions=sorted(range(1,16),key=lambda r:tuple(-((r>>i)&1) for i in range(4)))\n    best=None;best_key=None\n    def search(pos,remaining,slots,columns):\n        nonlocal best,best_key\n        if not any(remaining):\n            if cover_number(set(columns))!=q:return\n            roots=tuple(tuple(j for j,r in enumerate(columns) if r&(1<<i)) for i in range(4))\n            key=tuple(0 if j in root else 1 for root in roots for j in range(k))\n            if best_key is None or key<best_key:best,best_key=roots,key\n            return\n        if pos==15 or slots==0:return\n        region=regions[pos];members=[i for i in range(4) if region&(1<<i)]\n        for count in range(min(slots,*(remaining[i] for i in members)),-1,-1):\n            left=tuple(a-count if i in members else a for i,a in enumerate(remaining))\n            if max(left)>slots-count:continue\n            if any(left[i] and not any(r&(1<<i) for r in regions[pos+1:]) for i in range(4)):continue\n            search(pos+1,left,slots-count,columns+(region,)*count)\n    search(0,widths,k,())\n    return best\n\n@lru_cache(None)\ndef minimum(widths,q):\n    widths=tuple(widths)\n    for k in range(max(widths),sum(widths)-(4-q)+1):\n        roots=at_width(widths,q,k)\n        if roots is not None:return k,roots\n    raise ValueError('finite feasibility bound violated')\n"
+    }
+  ]
+}
