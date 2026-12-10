@@ -1,0 +1,276 @@
+{
+  "checks": 48,
+  "corrected_rank_criterion": {
+    "full_rank_H": "Sufficient, but not necessary.",
+    "full_support_iff": "Every 2x2 principal minor H_jj*H_kk-|H_jk|^2 is strictly positive.",
+    "p_domain": "0<p<=1",
+    "rank": "rank Z_p = sum_i rank H[complement(i), complement(i)]"
+  },
+  "counterexample": {
+    "Delta_R_rho_rank": 3,
+    "H": [
+      [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      [
+        "1/3",
+        "1/3",
+        "1/3"
+      ]
+    ],
+    "H_diagonal": [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "H_rank": 1,
+    "Q_coordinate_order": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "Q_dimension": 6,
+    "Q_spectrum": {
+      "0": 3,
+      "1/6": 2,
+      "2/3": 1
+    },
+    "Z_rank": 3,
+    "Z_restricted_to_Q": [
+      [
+        "1/6",
+        "1/6",
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/12"
+      ],
+      [
+        "1/6",
+        "1/6",
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/12"
+      ],
+      [
+        "1/12",
+        "1/12",
+        "1/6",
+        "1/6",
+        "1/12",
+        "1/12"
+      ],
+      [
+        "1/12",
+        "1/12",
+        "1/6",
+        "1/6",
+        "1/12",
+        "1/12"
+      ],
+      [
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/6",
+        "1/6"
+      ],
+      [
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/6",
+        "1/6"
+      ]
+    ],
+    "each_carrier_conditional_block_spectrum": {
+      "1/12": 1,
+      "1/4": 1
+    },
+    "p": "1/2",
+    "p_panel": [
+      {
+        "p": "1/4",
+        "rank": 3
+      },
+      {
+        "p": "1/2",
+        "rank": 3
+      },
+      {
+        "p": "3/4",
+        "rank": 3
+      },
+      {
+        "p": "1",
+        "rank": 3
+      }
+    ],
+    "rho_rank": 1
+  },
+  "distinct_guard_record_phase_control": {
+    "both_program_ranks": 3,
+    "combined_support_rank": 3,
+    "no_programming_application": "Valid: nonorthogonal supports suffice; full Q support is unnecessary.",
+    "phase": [
+      1,
+      -1,
+      1
+    ],
+    "trace_program_product": "5/18"
+  },
+  "native_binding": "NOT_DERIVED",
+  "rank_controls": [
+    {
+      "H": [
+        [
+          "79/108",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "13/108",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4/27"
+        ]
+      ],
+      "H_rank": 3,
+      "Z_half_rank": 6,
+      "case": "positive_diagonal",
+      "principal_minors": {
+        "01": "1027/11664",
+        "02": "79/729",
+        "12": "13/729"
+      }
+    },
+    {
+      "H": [
+        [
+          "2/17",
+          "3/17",
+          "4/17"
+        ],
+        [
+          "3/17",
+          "5/17",
+          "7/17"
+        ],
+        [
+          "4/17",
+          "7/17",
+          "10/17"
+        ]
+      ],
+      "H_rank": 2,
+      "Z_half_rank": 6,
+      "case": "rank_two_all_strict_principal_minors",
+      "principal_minors": {
+        "01": "1/289",
+        "02": "4/289",
+        "12": "1/289"
+      }
+    },
+    {
+      "H": [
+        [
+          "1/3",
+          "1/3",
+          "0"
+        ],
+        [
+          "1/3",
+          "1/3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/3"
+        ]
+      ],
+      "H_rank": 2,
+      "Z_half_rank": 5,
+      "case": "rank_two_one_saturated_pair",
+      "principal_minors": {
+        "01": "0",
+        "02": "1/9",
+        "12": "1/9"
+      }
+    }
+  ],
+  "review_status": "Independent same-lineage exact check; not external Gemini/Grok acceptance.",
+  "reviewed_claim": {
+    "claim": "For 0<p<1 and positive H_jj, each Z_p has full support on Q.",
+    "created_at": "2026-12-10T23:31:14Z",
+    "scope": "Unreviewed comment after accepted PR272 science; accepted theorem unchanged.",
+    "url": "https://github.com/proteinfoldingengine/WetLabEngine/pull/272#issuecomment-7604073151",
+    "verdict": "FALSE_WITH_ONLY_POSITIVE_POPULATIONS"
+  },
+  "status": "PASS_COUNTEREXAMPLE_AND_CORRECTION",
+  "unequal_population_rescue": {
+    "domain": "Same logical H, with the specified populations; arbitrary coordinatewise phase variants of the exclusion writer.",
+    "general_lower_bound": "Tr(Z_theta Z_phi) >= p^2 * 463/2592 > 0 for p>0",
+    "half_noise_lower_bound": "463/10368",
+    "half_noise_trace_product": "463/3456",
+    "pinching_trace_product": "463/2592",
+    "populations": [
+      "79/108",
+      "13/108",
+      "16/108"
+    ],
+    "pure_diagnostic_rank": 3
+  },
+  "wider_joint_coordinate_phase_scope_control": {
+    "both_program_ranks": 3,
+    "guard_sum": "Q",
+    "joint_diagonal_signs": [
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "programs_orthogonal": true,
+    "qualification": "Only applies if arbitrary joint-coordinate phases are admitted. Not attributed to the source's unspecified phase-gauge phrase."
+  }
+}

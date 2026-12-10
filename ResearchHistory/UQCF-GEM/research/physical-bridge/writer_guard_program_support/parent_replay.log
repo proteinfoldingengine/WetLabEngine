@@ -1,0 +1,7 @@
+{
+  "status": "PASS_COUNTEREXAMPLE_AND_CORRECTION",
+  "checks": 48,
+  "counterexample_rank": 3,
+  "Q_dimension": 6,
+  "unequal_overlap_bound": "Tr(Z_theta Z_phi) >= p^2 * 463/2592 > 0 for p>0"
+}
