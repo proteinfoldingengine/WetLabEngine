@@ -1,0 +1,41 @@
+{
+  "scope": "unnumbered retrospective audit and replication",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sympy": "1.14.0",
+  "cases": [
+    {
+      "name": "support",
+      "script": "restriction_math/exact.py",
+      "returncode": 0,
+      "stdout_sha256": "a2cd97bedd13395aa4c54a5c66d242c02d0168b3a74e8bdb2a395249542e2a91",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "compression",
+      "script": "check_compression.py",
+      "returncode": 0,
+      "stdout_sha256": "9714d8550852f71323cf342460967c14d6603905748d78011d8c995b7dc9885a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "absorber",
+      "script": "binding_audit/check_binding.py",
+      "returncode": 0,
+      "stdout_sha256": "efba3329be16ab3049ab202443f868af789f240d80350a9def451f46a7aa4474",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "signed_rule",
+      "script": "genesis_access_source/recheck.py",
+      "returncode": 0,
+      "stdout_sha256": "bc3c42d39a6b585033de9ffd6a51cb4a8154e4a554d2820526f4e29aeaa3afbd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "all_assertions_passed": true,
+  "native_initiation_derived": false,
+  "external_review_completed": false,
+  "inherited_github_stack_run": false,
+  "merge_or_post_merge_audit_completed": false
+}
