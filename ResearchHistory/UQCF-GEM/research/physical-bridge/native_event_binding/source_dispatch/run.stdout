@@ -1,0 +1,2532 @@
+{
+  "current_source_files_verified": 5,
+  "direct_inherited_lift": {
+    "all_120_label_renamings_same_restored_path": 120,
+    "all_120_order_inputs_same_path": 120,
+    "initial": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "legal_longer_alternative_path": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    "no_parent_transition_no_change": true,
+    "nodes": [
+      [
+        1,
+        4,
+        5,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "parent_after": [
+      [
+        2,
+        3
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "parent_before": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "positive_event_trace": [
+      {
+        "child": 1,
+        "kind": "fixed_root_clearance",
+        "x": 4,
+        "y": 2
+      }
+    ],
+    "positive_path": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    "premature_parent_deletion_rejected": [
+      "native nesting"
+    ],
+    "same_parent_event_quiet_path": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    "same_parent_event_quiet_trace": [],
+    "same_parent_event_retargeted_path": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    "same_parent_event_retargeted_trace": [
+      {
+        "child": 1,
+        "kind": "fixed_root_clearance",
+        "x": 4,
+        "y": 2
+      }
+    ],
+    "same_receiver_unused_loss_path": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ]
+    ],
+    "same_receiver_unused_loss_trace": [],
+    "targets": {
+      "0": 2,
+      "1": 2
+    },
+    "tree": [
+      [
+        [],
+        []
+      ],
+      [],
+      [],
+      []
+    ],
+    "two_event_retention_controls": [
+      {
+        "common_initial_state": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "earlier_gain_label": 1,
+        "erasure_is_unused_parent_loss_and_keeps_receiver_unchanged": true,
+        "erasure_path": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "fresh_call_suffix": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "fresh_call_trace": [
+          {
+            "child": 1,
+            "kind": "fixed_root_clearance",
+            "x": 4,
+            "y": 1
+          }
+        ],
+        "fresh_call_uses_no_previous_frame_or_path": true,
+        "later_fixed_parent_loss_label": 4,
+        "loss_after_erasure_rejected": {
+          "exception_type": "ConstructionFailure",
+          "message": "root deletion below minimum"
+        },
+        "original_gain_path": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "receiver_unchanged_during_gain": true,
+        "rejection_is_not_claimed_as_physical_idleness": true,
+        "two_call_concatenation_equals_original_whole_path": true
+      },
+      {
+        "common_initial_state": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "earlier_gain_label": 2,
+        "erasure_is_unused_parent_loss_and_keeps_receiver_unchanged": true,
+        "erasure_path": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "fresh_call_suffix": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "fresh_call_trace": [
+          {
+            "child": 1,
+            "kind": "fixed_root_clearance",
+            "x": 4,
+            "y": 2
+          }
+        ],
+        "fresh_call_uses_no_previous_frame_or_path": true,
+        "later_fixed_parent_loss_label": 4,
+        "loss_after_erasure_rejected": {
+          "exception_type": "ConstructionFailure",
+          "message": "root deletion below minimum"
+        },
+        "original_gain_path": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "receiver_unchanged_during_gain": true,
+        "rejection_is_not_claimed_as_physical_idleness": true,
+        "two_call_concatenation_equals_original_whole_path": true
+      }
+    ],
+    "unique_replacement_label": 2,
+    "uniqueness_from_nesting_alone_claimed": false
+  },
+  "full_original_M9": {
+    "case_parameters": {
+      "h": 2,
+      "q": 3,
+      "r": 6,
+      "reverse": 1,
+      "shift": 1
+    },
+    "clearance_count": 16,
+    "events": [
+      {
+        "active_descendant_labels": [
+          3,
+          4
+        ],
+        "add": true,
+        "child": 10,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            10,
+            2,
+            true
+          ]
+        ],
+        "label": 2,
+        "parent_step": 0,
+        "unused_parent_labels": []
+      },
+      {
+        "active_descendant_labels": [
+          3,
+          4
+        ],
+        "add": false,
+        "child": 10,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            12,
+            2,
+            true
+          ],
+          [
+            12,
+            4,
+            false
+          ],
+          [
+            10,
+            4,
+            false
+          ]
+        ],
+        "label": 4,
+        "parent_step": 1,
+        "unused_parent_labels": [
+          2
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": false,
+        "child": 13,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            14,
+            2,
+            true
+          ],
+          [
+            14,
+            0,
+            false
+          ],
+          [
+            13,
+            0,
+            false
+          ]
+        ],
+        "label": 0,
+        "parent_step": 2,
+        "unused_parent_labels": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          1,
+          2
+        ],
+        "add": false,
+        "child": 13,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            15,
+            3,
+            true
+          ],
+          [
+            15,
+            1,
+            false
+          ],
+          [
+            13,
+            1,
+            false
+          ]
+        ],
+        "label": 1,
+        "parent_step": 3,
+        "unused_parent_labels": [
+          3,
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          2,
+          3
+        ],
+        "add": false,
+        "child": 13,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            15,
+            4,
+            true
+          ],
+          [
+            15,
+            3,
+            false
+          ],
+          [
+            13,
+            3,
+            false
+          ]
+        ],
+        "label": 3,
+        "parent_step": 4,
+        "unused_parent_labels": [
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": false,
+        "child": 16,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            17,
+            2,
+            true
+          ],
+          [
+            17,
+            0,
+            false
+          ],
+          [
+            16,
+            0,
+            false
+          ]
+        ],
+        "label": 0,
+        "parent_step": 5,
+        "unused_parent_labels": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          1,
+          2
+        ],
+        "add": false,
+        "child": 16,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            18,
+            3,
+            true
+          ],
+          [
+            18,
+            1,
+            false
+          ],
+          [
+            16,
+            1,
+            false
+          ]
+        ],
+        "label": 1,
+        "parent_step": 6,
+        "unused_parent_labels": [
+          3,
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          2,
+          3
+        ],
+        "add": false,
+        "child": 16,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            17,
+            4,
+            true
+          ],
+          [
+            17,
+            2,
+            false
+          ],
+          [
+            16,
+            2,
+            false
+          ]
+        ],
+        "label": 2,
+        "parent_step": 7,
+        "unused_parent_labels": [
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": true,
+        "child": 1,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            1,
+            2,
+            true
+          ]
+        ],
+        "label": 2,
+        "parent_step": 8,
+        "unused_parent_labels": []
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": true,
+        "child": 1,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            1,
+            3,
+            true
+          ]
+        ],
+        "label": 3,
+        "parent_step": 9,
+        "unused_parent_labels": [
+          2
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": true,
+        "child": 1,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            1,
+            4,
+            true
+          ]
+        ],
+        "label": 4,
+        "parent_step": 10,
+        "unused_parent_labels": [
+          2,
+          3
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          2
+        ],
+        "add": true,
+        "child": 4,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            4,
+            1,
+            true
+          ]
+        ],
+        "label": 1,
+        "parent_step": 11,
+        "unused_parent_labels": []
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          2
+        ],
+        "add": false,
+        "child": 4,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            6,
+            1,
+            true
+          ],
+          [
+            6,
+            2,
+            false
+          ],
+          [
+            4,
+            2,
+            false
+          ]
+        ],
+        "label": 2,
+        "parent_step": 12,
+        "unused_parent_labels": [
+          1
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          1,
+          2
+        ],
+        "add": true,
+        "child": 7,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            7,
+            0,
+            true
+          ]
+        ],
+        "label": 0,
+        "parent_step": 13,
+        "unused_parent_labels": []
+      },
+      {
+        "active_descendant_labels": [
+          1,
+          2
+        ],
+        "add": true,
+        "child": 7,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            7,
+            3,
+            true
+          ]
+        ],
+        "label": 3,
+        "parent_step": 14,
+        "unused_parent_labels": [
+          0
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          1,
+          2
+        ],
+        "add": true,
+        "child": 7,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            7,
+            4,
+            true
+          ]
+        ],
+        "label": 4,
+        "parent_step": 15,
+        "unused_parent_labels": [
+          0,
+          3
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": true,
+        "child": 4,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            4,
+            3,
+            true
+          ]
+        ],
+        "label": 3,
+        "parent_step": 16,
+        "unused_parent_labels": []
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": true,
+        "child": 4,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            4,
+            4,
+            true
+          ]
+        ],
+        "label": 4,
+        "parent_step": 17,
+        "unused_parent_labels": [
+          3
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          3,
+          4
+        ],
+        "add": true,
+        "child": 16,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            16,
+            0,
+            true
+          ]
+        ],
+        "label": 0,
+        "parent_step": 18,
+        "unused_parent_labels": []
+      },
+      {
+        "active_descendant_labels": [
+          3,
+          4
+        ],
+        "add": true,
+        "child": 16,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            16,
+            1,
+            true
+          ]
+        ],
+        "label": 1,
+        "parent_step": 19,
+        "unused_parent_labels": [
+          0
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": false,
+        "child": 4,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            5,
+            3,
+            true
+          ],
+          [
+            5,
+            0,
+            false
+          ],
+          [
+            4,
+            0,
+            false
+          ]
+        ],
+        "label": 0,
+        "parent_step": 20,
+        "unused_parent_labels": [
+          3,
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          1,
+          3
+        ],
+        "add": false,
+        "child": 4,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            6,
+            4,
+            true
+          ],
+          [
+            6,
+            1,
+            false
+          ],
+          [
+            4,
+            1,
+            false
+          ]
+        ],
+        "label": 1,
+        "parent_step": 21,
+        "unused_parent_labels": [
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          3,
+          4
+        ],
+        "add": false,
+        "child": 16,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            18,
+            0,
+            true
+          ],
+          [
+            18,
+            3,
+            false
+          ],
+          [
+            16,
+            3,
+            false
+          ]
+        ],
+        "label": 3,
+        "parent_step": 22,
+        "unused_parent_labels": [
+          0,
+          1
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          4
+        ],
+        "add": false,
+        "child": 16,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            17,
+            1,
+            true
+          ],
+          [
+            17,
+            4,
+            false
+          ],
+          [
+            16,
+            4,
+            false
+          ]
+        ],
+        "label": 4,
+        "parent_step": 23,
+        "unused_parent_labels": [
+          1
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          2,
+          4
+        ],
+        "add": true,
+        "child": 13,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            13,
+            0,
+            true
+          ]
+        ],
+        "label": 0,
+        "parent_step": 24,
+        "unused_parent_labels": []
+      },
+      {
+        "active_descendant_labels": [
+          2,
+          4
+        ],
+        "add": true,
+        "child": 13,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            13,
+            1,
+            true
+          ]
+        ],
+        "label": 1,
+        "parent_step": 25,
+        "unused_parent_labels": [
+          0
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          2,
+          4
+        ],
+        "add": true,
+        "child": 13,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            13,
+            3,
+            true
+          ]
+        ],
+        "label": 3,
+        "parent_step": 26,
+        "unused_parent_labels": [
+          0,
+          1
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          1,
+          2
+        ],
+        "add": false,
+        "child": 7,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            7,
+            0,
+            false
+          ]
+        ],
+        "label": 0,
+        "parent_step": 27,
+        "unused_parent_labels": [
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          1,
+          2
+        ],
+        "add": false,
+        "child": 7,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            8,
+            3,
+            true
+          ],
+          [
+            8,
+            1,
+            false
+          ],
+          [
+            7,
+            1,
+            false
+          ]
+        ],
+        "label": 1,
+        "parent_step": 28,
+        "unused_parent_labels": [
+          3,
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          2,
+          3
+        ],
+        "add": false,
+        "child": 7,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            8,
+            4,
+            true
+          ],
+          [
+            8,
+            3,
+            false
+          ],
+          [
+            7,
+            3,
+            false
+          ]
+        ],
+        "label": 3,
+        "parent_step": 29,
+        "unused_parent_labels": [
+          4
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": true,
+        "child": 16,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            16,
+            2,
+            true
+          ]
+        ],
+        "label": 2,
+        "parent_step": 30,
+        "unused_parent_labels": []
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": true,
+        "child": 16,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            16,
+            3,
+            true
+          ]
+        ],
+        "label": 3,
+        "parent_step": 31,
+        "unused_parent_labels": [
+          2
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          1
+        ],
+        "add": true,
+        "child": 16,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            16,
+            4,
+            true
+          ]
+        ],
+        "label": 4,
+        "parent_step": 32,
+        "unused_parent_labels": [
+          2,
+          3
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          2,
+          4
+        ],
+        "add": false,
+        "child": 13,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            14,
+            0,
+            true
+          ],
+          [
+            14,
+            2,
+            false
+          ],
+          [
+            13,
+            2,
+            false
+          ]
+        ],
+        "label": 2,
+        "parent_step": 33,
+        "unused_parent_labels": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          4
+        ],
+        "add": false,
+        "child": 13,
+        "clearance_required_by_original_branch": false,
+        "committed_nested_edits": [
+          [
+            13,
+            3,
+            false
+          ]
+        ],
+        "label": 3,
+        "parent_step": 34,
+        "unused_parent_labels": [
+          1,
+          3
+        ]
+      },
+      {
+        "active_descendant_labels": [
+          0,
+          4
+        ],
+        "add": false,
+        "child": 13,
+        "clearance_required_by_original_branch": true,
+        "committed_nested_edits": [
+          [
+            15,
+            1,
+            true
+          ],
+          [
+            15,
+            4,
+            false
+          ],
+          [
+            13,
+            4,
+            false
+          ]
+        ],
+        "label": 4,
+        "parent_step": 35,
+        "unused_parent_labels": [
+          1
+        ]
+      }
+    ],
+    "first_clearance": {
+      "child": 10,
+      "end": 3,
+      "start": 1,
+      "x": 4,
+      "y": 2
+    },
+    "first_clearance_nested_prefix": [
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    ],
+    "nested_vertices": 69,
+    "original_verifier_errors": [],
+    "parent_vertices": 37,
+    "premature_parent_deletion_rejected": [
+      "native nesting"
+    ],
+    "record_sha256": "43006c0b6e01fc5e277aebd5d602f583d80bfcbe62351eb8b0deae7d069f07a3"
+  },
+  "inherited_source_hashes": {
+    "feasibility.py": "18c4757d7c01e610966f6f38babf1c555efd3d8b0579e655092d1eb9ad5fe015",
+    "producer.py": "c134d1de7b9e16495a07ab2dc1e7a1ed3b4e7bc4661776ca20961e606732d4a8"
+  },
+  "logical_scope": {
+    "M1_gain_binding_derived": false,
+    "descendant_change_necessary_given_legal_parent_loss_and_nesting": true,
+    "native_existing_event_to_clearance_dispatch": true,
+    "nested_clearance_precedes_corresponding_parent_mutation": true,
+    "parent_loss_occurrence_itself_derived": false,
+    "physical_time_or_source_causality_inferred": false,
+    "quantum_binding_derived": false,
+    "required_parent_path_and_tree_given": true
+  },
+  "original_binding_and_verifier_git_reads": "Executed unchanged against exact sparse Git objects; no subprocess or scientific-function adapter",
+  "source_objects_verified": [
+    {
+      "bytes": 1233,
+      "git_sha": "f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8",
+      "kind": "commit"
+    },
+    {
+      "bytes": 288,
+      "git_sha": "2063d52a660a85b5a1675424d5d974b7038dad90",
+      "kind": "tree"
+    },
+    {
+      "bytes": 35,
+      "git_sha": "d2fbbcaf377406145df8b648710db2ac1b1f390a",
+      "kind": "tree"
+    },
+    {
+      "bytes": 1368,
+      "git_sha": "17f860df9b8d2fec2cf5d5c8d57617e3c560efc3",
+      "kind": "tree"
+    },
+    {
+      "bytes": 4806,
+      "git_sha": "653ebcf29bb5593e9ecde8e79e5b897370964f9e",
+      "kind": "tree"
+    },
+    {
+      "bytes": 3597,
+      "git_sha": "9750dad16406b49c6e5c2825a2aff559deed7575",
+      "kind": "tree"
+    },
+    {
+      "bytes": 16406,
+      "git_sha": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "kind": "blob"
+    },
+    {
+      "bytes": 1952,
+      "git_sha": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+      "kind": "blob"
+    }
+  ],
+  "status": "PASS"
+}

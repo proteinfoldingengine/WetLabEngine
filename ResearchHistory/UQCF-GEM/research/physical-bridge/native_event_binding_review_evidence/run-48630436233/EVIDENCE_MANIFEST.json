@@ -1,0 +1,56 @@
+{
+  "schema": "uqcf-native-event-binding-publication-evidence-v1",
+  "science_freeze": "6422685a2f5145ab597a39cf6a10f48e871168ef",
+  "workflow_run": 48630436233,
+  "files": [
+    {
+      "path": "review_artifact.zip",
+      "git_blob": "8298d4ca328d990f26435f17aacdd994c22415df",
+      "sha256": "7b51526b7d2ef8993f86e63fd7067bccefde862bcf975e6342078e962f82c38a",
+      "artifact_id": 16447576536
+    },
+    {
+      "path": "verification_artifact.zip",
+      "git_blob": "295626779393d5df6ce1b137ce2642fcb1bfa59a",
+      "sha256": "36e8d93161d0e153774ac0ea69ec5f25a4e1ed7146d3ed53b8c21970da3396b8",
+      "artifact_id": 16447276809
+    },
+    {
+      "path": "publication_audit.json",
+      "git_blob": "3d608fcd865d01053fbf264e642944643d641983"
+    },
+    {
+      "path": "ARCHIVE_RECEIPT.json",
+      "git_blob": "3e11e559bcf7948610a5887d4afeb00bc814296a"
+    },
+    {
+      "path": "response.json",
+      "git_blob": "e217cd4dc9e3001ce0835cd51535386f3c4dd078"
+    },
+    {
+      "path": "review.txt",
+      "git_blob": "4d8203dc69fa20fa48dba9b98954c97966e81284"
+    },
+    {
+      "path": "verdict.json",
+      "git_blob": "5345033ebfdc5e49354b46151a8f6006c134bd10"
+    },
+    {
+      "path": "review_run.json",
+      "git_blob": "a695a20e0262d3b75ee7304e9b6df150ce1d1742"
+    },
+    {
+      "path": "model_metadata.json",
+      "git_blob": "928720139032813386b0cf0819cb291a2846a468"
+    },
+    {
+      "path": "input_manifest.json",
+      "git_blob": "c0fbe6da4eeb56ea23e3b61c58bb785d5eed0a4e"
+    },
+    {
+      "path": "packet_manifest.json",
+      "git_blob": "52b3f4f57e168fc27884c2c0927a4f0980531bed"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED"
+}

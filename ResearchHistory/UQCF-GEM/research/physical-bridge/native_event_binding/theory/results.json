@@ -1,0 +1,718 @@
+{
+  "method_names_are_not_required": {
+    "all_original_packet_join_full_traces_identical": true,
+    "complete_three_label_three_row_cases": 2058,
+    "native_target_producer_derived": false,
+    "nonidentity_cases": 1308,
+    "target_relation_supplied_in_diagnostic": true
+  },
+  "native_binding_derived": false,
+  "new_physical_trigger_or_preparation_claimed": false,
+  "potential_mask_witness": {
+    "arms": [
+      {
+        "baseline_original_verifier_errors": [],
+        "baseline_path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ]
+        ],
+        "baseline_residual_mask": [
+          2
+        ],
+        "baseline_tau": [
+          3,
+          3,
+          2
+        ],
+        "captured_potential_mask": [
+          1,
+          2
+        ],
+        "paused_erasure_path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ]
+        ],
+        "paused_erasure_tau": [
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        "paused_experiment_is_supplied_counterfactual_harness": true,
+        "paused_frame_capture": {
+          "base": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          "next_unvisited_row": 1,
+          "x": 0,
+          "y": 1
+        },
+        "paused_next_write_after_probe": [
+          1,
+          0,
+          true
+        ],
+        "paused_primitive_guard_errors": [],
+        "paused_single_original_packet_certificate_errors": [
+          "packet deleted an incidence"
+        ],
+        "pre_entry_erasure_path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ]
+        ],
+        "pre_entry_erasure_tau": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "pre_entry_next_write_after_source": [
+          1,
+          0,
+          true
+        ],
+        "pre_entry_original_verifier_errors": [],
+        "y": 1
+      },
+      {
+        "baseline_original_verifier_errors": [],
+        "baseline_path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ]
+        ],
+        "baseline_residual_mask": [
+          2
+        ],
+        "baseline_tau": [
+          3,
+          3,
+          2
+        ],
+        "captured_potential_mask": [
+          2
+        ],
+        "paused_erasure_path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ]
+        ],
+        "paused_erasure_tau": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "paused_experiment_is_supplied_counterfactual_harness": true,
+        "paused_frame_capture": {
+          "base": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          "next_unvisited_row": 1,
+          "x": 0,
+          "y": 2
+        },
+        "paused_next_write_after_probe": [
+          2,
+          0,
+          true
+        ],
+        "paused_primitive_guard_errors": [],
+        "paused_single_original_packet_certificate_errors": [
+          "packet endpoint mismatch",
+          "packet deleted an incidence"
+        ],
+        "pre_entry_erasure_path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              3
+            ]
+          ]
+        ],
+        "pre_entry_erasure_tau": [
+          3,
+          3,
+          2
+        ],
+        "pre_entry_next_write_after_source": [
+          2,
+          0,
+          true
+        ],
+        "pre_entry_original_verifier_errors": [],
+        "y": 2
+      }
+    ],
+    "baseline_active_context_response_classes": 1,
+    "binary_memory_scope": "Relative to stated fixed contexts, x/cursor/current state and admissible query family; not measured program memory or Shannon entropy without a prior.",
+    "fixed_source_actual_edit": [
+      0,
+      0,
+      true
+    ],
+    "floors": [
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "including_stopped_toggle_baseline_classes": 2,
+    "including_stopped_toggle_with_probe_classes": 3,
+    "initial_table": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0
+      ],
+      [
+        3
+      ]
+    ],
+    "next_write_row_profiles_identity_then_probe": {
+      "active_packet_y1": [
+        2,
+        1
+      ],
+      "active_packet_y2": [
+        2,
+        2
+      ],
+      "stopped_original_toggle": [
+        null,
+        null
+      ]
+    },
+    "response_edit_masks_on_two_receiver_rows": {
+      "active_packet_y1": [
+        2,
+        3
+      ],
+      "active_packet_y2": [
+        2,
+        2
+      ],
+      "stopped_original_toggle": [
+        0,
+        0
+      ]
+    },
+    "with_probe_active_context_response_classes": 2
+  },
+  "response_equivalence": {
+    "complete_nonempty_intervention_families": 255,
+    "exact_pairwise_equivalence_checks": 16320,
+    "possible_availability_interventions": 8,
+    "possible_pending_row_masks": 8
+  },
+  "scope": "Exact operational quotient and bounded original-source diagnostics; external interventions and target computation remain supplied.",
+  "status": "PASS",
+  "verified_original_sources": 4
+}

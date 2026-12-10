@@ -1,0 +1,27 @@
+{
+  "controls_confirmed": [
+    "original full M9 case/verifier",
+    "same complete root-transition quiet and retargeted inputs",
+    "actual unused-label quiet loss",
+    "120 palette orders",
+    "120 label renamings",
+    "two prior-gain retained-spare arms",
+    "fresh-call exact suffix",
+    "retained-spare erasure and invalid-loss rejection"
+  ],
+  "files": {
+    "REPORT.md": "42cb02a2082e15f2cd81ce582ff60c4eec17c90db92344c209ffc77d5e1b2cdd",
+    "check_dispatch.py": "b605fe3f1f3df63d65deeb5eec3bc4daf4b84867da7cdde98f00e916446e490d",
+    "full_original_run.json": "43006c0b6e01fc5e277aebd5d602f583d80bfcbe62351eb8b0deae7d069f07a3",
+    "independent_run.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "independent_run.stdout": "90b71def89fe08e78440a3b581c6f7daa72815adcfd837ae781f6da6612d29ff",
+    "results.json": "90b71def89fe08e78440a3b581c6f7daa72815adcfd837ae781f6da6612d29ff",
+    "source_setup.py": "9dec9d0b682e66ef723377485fe29ba2e825d88d618afec028800e384c0a383c"
+  },
+  "independent_scope": "Read original code, exact-object setup and final report; reran unchanged author test; checked column-dominance and necessity arguments. Did not rerun prior Dec8 panels or full normalize_four.",
+  "rerun_exit_code": 0,
+  "result_bytes_reproduced": true,
+  "reviewer": "live_relation_intervention agent, independent of source_dispatch author",
+  "stderr_empty": true,
+  "verdict": "PASS for scoped existing conditional dispatcher, current-state retention and preserved premises"
+}

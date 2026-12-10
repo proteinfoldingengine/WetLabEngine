@@ -1,0 +1,13 @@
+{
+  "input_manifest_sha256": "700147164ea640535e9b4dcaf4706f96e6d559e19f1b4ef410bedb61d5155a91",
+  "native_bridge_status": "NOT_DERIVED",
+  "packet_manifest_sha256": "7f1d22b352127d7c7c96cd9d352556be750a646c7a7c5132973ff0beb74772eb",
+  "prompt_sha256": "384e9c5128f636f51ba71818a3db668e67f15d33399d975116638f6d5905671e",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "bf208254e55f8d7181cf9ff34f8d70e90765be13d36128e35615034fa7eb5d1d",
+  "returned_model": "gemini-3.1-pro-preview",
+  "review_sha256": "bbd4c33ef66888fce52913bd0949926de6f40e2613b56af74fbbd259db1d2717",
+  "source_sha": "6422685a2f5145ab597a39cf6a10f48e871168ef",
+  "status": "REVIEWED",
+  "verdict": "ACCEPTED"
+}

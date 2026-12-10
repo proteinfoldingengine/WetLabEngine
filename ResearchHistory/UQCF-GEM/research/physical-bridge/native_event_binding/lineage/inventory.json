@@ -1,0 +1,26 @@
+{
+  "source": "Earlier user-supplied research archives, historical versions identified in the chat",
+  "files": [
+    {
+      "original_archive": "Genesis_Pin_M9_Retained_Child_Audit.zip",
+      "archive_sha256": "4d41faf689333e7a317d580cccef4728cf0a9e08ef8463b3828dc230c8136f9d",
+      "readme_copy": "PRIOR_M9_README.md",
+      "readme_sha256": "5f6f94768c196f7a196793a52c096d2c3b3abc2d34a1b8ca62960af37bee3940",
+      "scope": "Recovered historical report; its full numerical campaigns were not rerun in this packet."
+    },
+    {
+      "original_archive": "Genesis_Pin_Parent_Projection.zip",
+      "archive_sha256": "611e1cf053da2eb154d4168cbc244261c7a21b61f5a692b4e069f8c4fd9af183",
+      "readme_copy": "PRIOR_PARENT_PROJECTION_README.md",
+      "readme_sha256": "d39861be2522b9a729da1490f3b02be62c126daf1f106054378f48f1486d67d8",
+      "scope": "Recovered historical report; its full numerical campaigns were not rerun in this packet."
+    },
+    {
+      "original_archive": "Genesis_Pin_Opposite_Parent_Selection.zip",
+      "archive_sha256": "5c3855bff7fbe14636e6e45780af9f39dedf9dd43f409568b1f5318315bdf793",
+      "readme_copy": "PRIOR_OPPOSITE_PARENT_README.md",
+      "readme_sha256": "e21f3230cf344e4dc134d6269b13bb4a82b0fcb3c3e86e8453388ab728c1e1cf",
+      "scope": "Recovered historical report; its full numerical campaigns were not rerun in this packet."
+    }
+  ]
+}
