@@ -1,0 +1,121 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 150347321975,
+      "run_id": 48888141072,
+      "workflow_name": "Native canonical producer bounded replay",
+      "head_branch": "research/native-canonical-producer-20261211",
+      "run_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/runs/48888141072",
+      "run_attempt": 1,
+      "node_id": "CR_kwDORG4isM8AAAAjAWYSdw",
+      "head_sha": "2909b98a3ba412bf2930360592584af0013bcea3",
+      "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/jobs/150347321975",
+      "html_url": "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/48888141072/job/150347321975",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-11T22:21:09Z",
+      "started_at": "2026-12-11T22:21:11Z",
+      "completed_at": "2026-12-11T22:22:20Z",
+      "name": "bounded-replay-review",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-11T22:21:12Z",
+          "completed_at": "2026-12-11T22:21:15Z"
+        },
+        {
+          "name": "Check out frozen submission",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-11T22:21:15Z",
+          "completed_at": "2026-12-11T22:21:21Z"
+        },
+        {
+          "name": "Set up Python",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-11T22:21:21Z",
+          "completed_at": "2026-12-11T22:21:21Z"
+        },
+        {
+          "name": "Fetch immutable source and prospective scope",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-11T22:21:21Z",
+          "completed_at": "2026-12-11T22:21:23Z"
+        },
+        {
+          "name": "Verify original sources and frozen packet",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-11T22:21:23Z",
+          "completed_at": "2026-12-11T22:21:25Z"
+        },
+        {
+          "name": "Reproduce and independently verify all bounded results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-11T22:21:25Z",
+          "completed_at": "2026-12-11T22:21:28Z"
+        },
+        {
+          "name": "Review complete source argument and exact same-run evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-11T22:21:28Z",
+          "completed_at": "2026-12-11T22:22:15Z"
+        },
+        {
+          "name": "Preserve execution and review evidence including failures",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-11T22:22:15Z",
+          "completed_at": "2026-12-11T22:22:17Z"
+        },
+        {
+          "name": "Post Set up Python",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-11T22:22:17Z",
+          "completed_at": "2026-12-11T22:22:17Z"
+        },
+        {
+          "name": "Post Check out frozen submission",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-11T22:22:17Z",
+          "completed_at": "2026-12-11T22:22:17Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-11T22:22:17Z",
+          "completed_at": "2026-12-11T22:22:17Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/check-runs/150347321975",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000006083,
+      "runner_name": "GitHub Actions 1000006083",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
