@@ -1,0 +1,177 @@
+{
+  "all_declared_outputs_byte_identical": true,
+  "artifact_hashes": {
+    "input_manifest.json": {
+      "bytes": 19771,
+      "sha256": "a33db6d273101cd243ded97fb04bc1786629d32188bd77b10f2566bc72e2dfaa"
+    },
+    "logs/01_quantum_static_check.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/01_quantum_static_check.stdout": {
+      "bytes": 204,
+      "sha256": "a4e10d0e4cbba2c47b7604b2b2d59d0492d5e400f559155c9e4665e36c9c84db"
+    },
+    "logs/02_structural_primary_receipt.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/02_structural_primary_receipt.stdout": {
+      "bytes": 171,
+      "sha256": "2a97d0d5eaa9df1ebee09784bd9d15f0c7a2d96d19cc43a403d0f646df398f4d"
+    },
+    "logs/03_independent_check_receipts.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/03_independent_check_receipts.stdout": {
+      "bytes": 99,
+      "sha256": "970f9d938b79a4ec0026cf1fabd37081ca99e5cdbcd38b32ebc99447177dd381"
+    },
+    "reproduced_outputs/independent/INDEPENDENT.json": {
+      "bytes": 2829,
+      "sha256": "bcda1317370a38498d6fe904222ffb80e478737488ba424de19fbe1b8d7ced2a"
+    },
+    "reproduced_outputs/quantum/ADMISSION.json": {
+      "bytes": 2287,
+      "sha256": "843068f828b29dad8949b0e3a5c05a8c931875235a2442a188bafd08d2a322fc"
+    },
+    "reproduced_outputs/quantum/STATIC_CALLS.json": {
+      "bytes": 47007,
+      "sha256": "d7169a71bf8b73318241ff52d39f08446c1e1f3f8fe873d0f360dab66546cad2"
+    },
+    "reproduced_outputs/structural/receipt_results/FACTOR_TRACE.json": {
+      "bytes": 1891,
+      "sha256": "296ace225728bc5c5d743420fd34a3a1ce24ce181c9cf913d549cdad5773680d"
+    },
+    "reproduced_outputs/structural/receipt_results/PRIMARY.json": {
+      "bytes": 7476,
+      "sha256": "ee3067cfbd6a1f241fbd879c1f1122c84a67ded72b5ac6ab1fb19e9a6e7058a1"
+    },
+    "science_manifest.json": {
+      "bytes": 21757,
+      "sha256": "f23289352c070f26b1b81a2057323b409856e98f6060a1b4c6e7c35492d05152"
+    }
+  },
+  "commands": [
+    {
+      "args": [],
+      "changed_outputs": [],
+      "generated_outputs": [
+        "quantum/ADMISSION.json",
+        "quantum/STATIC_CALLS.json"
+      ],
+      "missing_outputs": [],
+      "returncode": 0,
+      "script": "quantum/static_check.py",
+      "stderr": "logs/01_quantum_static_check.stderr",
+      "stdout": "logs/01_quantum_static_check.stdout",
+      "stdout_path": null,
+      "timed_out": false
+    },
+    {
+      "args": [
+        "--output-dir",
+        "structural/receipt_results"
+      ],
+      "changed_outputs": [],
+      "generated_outputs": [
+        "structural/receipt_results/PRIMARY.json",
+        "structural/receipt_results/FACTOR_TRACE.json"
+      ],
+      "missing_outputs": [],
+      "returncode": 0,
+      "script": "structural/primary_receipt.py",
+      "stderr": "logs/02_structural_primary_receipt.stderr",
+      "stdout": "logs/02_structural_primary_receipt.stdout",
+      "stdout_path": null,
+      "timed_out": false
+    },
+    {
+      "args": [
+        "--primary",
+        "structural/receipt_results/PRIMARY.json",
+        "--output",
+        "independent/INDEPENDENT.json"
+      ],
+      "changed_outputs": [],
+      "generated_outputs": [
+        "independent/INDEPENDENT.json"
+      ],
+      "missing_outputs": [],
+      "returncode": 0,
+      "script": "independent/check_receipts.py",
+      "stderr": "logs/03_independent_check_receipts.stderr",
+      "stdout": "logs/03_independent_check_receipts.stdout",
+      "stdout_path": null,
+      "timed_out": false
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "original_source_files_verified": {
+    "quantum": 34,
+    "structural": 29
+  },
+  "outputs": [
+    {
+      "byte_identical": true,
+      "bytes": 2287,
+      "freshly_generated": true,
+      "path": "quantum/ADMISSION.json",
+      "sha256": "843068f828b29dad8949b0e3a5c05a8c931875235a2442a188bafd08d2a322fc"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 47007,
+      "freshly_generated": true,
+      "path": "quantum/STATIC_CALLS.json",
+      "sha256": "d7169a71bf8b73318241ff52d39f08446c1e1f3f8fe873d0f360dab66546cad2"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 7476,
+      "freshly_generated": true,
+      "path": "structural/receipt_results/PRIMARY.json",
+      "sha256": "ee3067cfbd6a1f241fbd879c1f1122c84a67ded72b5ac6ab1fb19e9a6e7058a1"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 1891,
+      "freshly_generated": true,
+      "path": "structural/receipt_results/FACTOR_TRACE.json",
+      "sha256": "296ace225728bc5c5d743420fd34a3a1ce24ce181c9cf913d549cdad5773680d"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 2829,
+      "freshly_generated": true,
+      "path": "independent/INDEPENDENT.json",
+      "sha256": "bcda1317370a38498d6fe904222ffb80e478737488ba424de19fbe1b8d7ced2a"
+    }
+  ],
+  "run_identity": {
+    "checkout_sha": null,
+    "local_run_is_not_github_execution": true,
+    "mode": "local",
+    "repository": null,
+    "run_attempt": null,
+    "run_id": null,
+    "source_sha": null,
+    "workflow_sha": null
+  },
+  "runtime": {
+    "dependencies": "Python standard library only",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+  },
+  "schema_version": 1,
+  "science_manifest": {
+    "bytes": 21757,
+    "file_count": 89,
+    "git_blob": "198db6516b94d311603dcdaf1b0e0fd35f4eef8e",
+    "sha256": "f23289352c070f26b1b81a2057323b409856e98f6060a1b4c6e7c35492d05152"
+  },
+  "scope": "bounded native-example source admission and two-arm receipt diagnostic; not foundational-stack certification",
+  "source_unchanged": true,
+  "status": "PASS"
+}

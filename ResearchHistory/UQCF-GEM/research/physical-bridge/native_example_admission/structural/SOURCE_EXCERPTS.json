@@ -1,0 +1,121 @@
+[
+  {
+    "file": "source/v16.26/engine.py",
+    "first_line": 20,
+    "function": "trigger",
+    "last_line": 23,
+    "text": "def trigger(p,ys,zs,parent):\n t=tau_at(p,ys,parent);U=set().union(*map(set,ys));kids={w for w in U if w and p[w]==parent}\n old=[S for S in combinations(range(len(ys)),t) if kids<=set().union(*(set(ys[i]) for i in S))]\n return bool(old) and all(not kids<=set().union(*(set(zs[i]) for i in S)) for S in old)"
+  },
+  {
+    "file": "source/v16.26/engine.py",
+    "first_line": 24,
+    "function": "atomic",
+    "last_line": 26,
+    "text": "def atomic(raw,before,index,leaf):\n p=parents(raw);ys=tuple(view(p,y) for y in before);need(type(index)is int and 0<=index<len(ys),'index');y=ys[index];need(leaf in y and leaf!=0,'leaf');need(not any(p[w]==leaf and w in y for w in y),'non-leaf');z=tuple(v for v in y if v!=leaf);zs=list(ys);zs[index]=z;zs=tuple(zs);need(set().union(*map(set,ys))==set().union(*map(set,zs)),'same union');hb,ha=h(p,ys),h(p,zs);par=p[leaf];tr=trigger(p,ys,zs,par)\n return {'version':'16.26','genesis':GENESIS,'parents':list(p),'before':[list(x) for x in ys],'after':[list(x) for x in zs],'index':index,'leaf':leaf,'parent':par,'tau_before':tau_at(p,ys,par),'tau_after':tau_at(p,zs,par),'h_before':hb,'h_after':ha,'delta_h':ha-hb,'trigger':tr}"
+  },
+  {
+    "file": "source/v16.26/engine.py",
+    "first_line": 27,
+    "function": "factor",
+    "last_line": 36,
+    "text": "def factor(raw,before,after):\n p=parents(raw);cur=[view(p,y) for y in before];zs=tuple(view(p,z) for z in after);need(len(cur)==len(zs) and all(set(z)<=set(y) for y,z in zip(cur,zs)),'endpoint');need(set().union(*map(set,cur))==set().union(*map(set,zs)),'same union');hb=h(p,cur);steps=[]\n while tuple(cur)!=zs:\n  moved=False\n  for i,(y,z) in enumerate(zip(cur,zs)):\n   rem=[v for v in y if v not in z and not any(p[w]==v and w in y and w not in z for w in y)]\n   if rem:\n    d=atomic(p,cur,i,max(rem));steps.append(d);cur=[tuple(x) for x in d['after']];moved=True;break\n  need(moved,'factor')\n return {'version':'16.26','genesis':GENESIS,'parents':list(p),'before':[list(x) for x in before],'after':[list(x) for x in zs],'h_before':hb,'h_after':h(p,zs),'steps':steps}"
+  },
+  {
+    "file": "source/v16.23/engine.py",
+    "first_line": 50,
+    "function": "push",
+    "last_line": 57,
+    "text": "def push(p,X,Y,values):\n    p=validate(p);X=retained(p,X);Y=retained(p,Y);x=scalars(values,len(X))\n    if not set(Y)<=set(X):raise ValueError('incompatible pruning endpoints')\n    out={y:F(0) for y in Y}\n    for v,a in zip(X,x):\n        candidates=[z for z in ancestors(p,v) if z in out]\n        w=max(candidates,key=lambda z:len(ancestors(p,z)));out[w]+=a\n    return tuple(out[y] for y in Y)"
+  },
+  {
+    "file": "source/pr186/replay.py",
+    "first_line": 31,
+    "function": "parent_assignments",
+    "last_line": 40,
+    "text": "def parent_assignments(rows, cap):\n    \"\"\"Distinct holdings force strict inclusion and therefore preclude cycles.\"\"\"\n    root = root_of(rows)\n    others = list(rows.keys() - {root})\n    choices = [[p for p in rows if rows[v] < rows[p]] for v in others]\n    answers = set()\n    for parents in product(*choices):\n        if all(2 <= n <= cap for n in Counter(parents).values()):\n            answers.add(tuple(sorted(zip(others, parents))))\n    return answers"
+  },
+  {
+    "file": "source/pr186/replay.py",
+    "first_line": 43,
+    "function": "block_partitions",
+    "last_line": 67,
+    "text": "def block_partitions(rows, cap):\n    \"\"\"Independent exact cover of every nonroot by disjoint child blocks.\"\"\"\n    root = root_of(rows)\n    remaining = frozenset(rows.keys() - {root})\n    blocks = {}\n    for p, row in rows.items():\n        below = [v for v in remaining if v != p and not (rows[v] - row)]\n        if len(below) >= 2:\n            blocks[p] = [()] + [c for n in range(2, min(len(below), cap) + 1)\n                                for c in combinations(below, n)]\n    answers = set()\n\n    def cover(parents, available, edges):\n        if not parents:\n            if not available:\n                answers.add(tuple(sorted(edges)))\n            return\n        p, *rest = parents\n        for children in blocks[p]:\n            if available.issuperset(children):\n                cover(rest, available.difference(children), edges + [(c, p) for c in children])\n    # Leave the root to last: its direct children must be exactly the residual sites.\n    parents = list(blocks.keys() - {root})\n    cover(parents + [root], remaining, [])\n    return answers"
+  },
+  {
+    "file": "source/pr186/replay.py",
+    "first_line": 70,
+    "function": "serialize",
+    "last_line": 87,
+    "text": "def serialize(edges, rows, upper, reversed_children):\n    root = root_of(rows)\n    names, parents = [], []\n\n    def visit(site, parent):\n        index = len(names)\n        names.append(site)\n        parents.append(parent)\n        children = [v for v, p in edges if p == site]\n        if site == root:\n            children = sorted(children, key=upper.index)\n        else:\n            children = sorted(children, reverse=reversed_children)\n        return tuple(visit(child, index) for child in children)\n\n    shape = visit(root, -1)\n    assert set(names) == set(rows)\n    return shape, names, parents"
+  },
+  {
+    "file": "source/pr186/replay.py",
+    "first_line": 90,
+    "function": "native_run",
+    "last_line": 121,
+    "text": "def native_run(edges, rows, upper, reversed_children, palette, detail=False):\n    shape, names, parents = serialize(edges, rows, upper, reversed_children)\n    initial = [sum(1 << i for i, site in enumerate(names) if label in rows[site])\n               for label in palette]\n    ranks = verifier.profile_check(shape, len(palette), initial)\n    path = producer.normalize(initial, shape, len(palette), ranks)\n    verifier.path_check(shape, len(palette), ranks, path, initial,\n                        verifier.model(shape, ranks, len(palette))[2])\n    moves = []\n    for before, after in zip(path, path[1:]):\n        changes = [(names[i], label, bool(new & (1 << i)))\n                   for label, old, new in zip(palette, before, after)\n                   for i in range(len(names)) if (old ^ new) & (1 << i)]\n        move, = changes\n        moves.append(move)\n    end_x = [label for label, z in zip(palette, path[-1]) if z & (1 << names.index('X'))]\n    result = dict(endpoint_X=sorted(end_x), edits_X=[m[1:] for m in moves if m[0] == 'X'])\n    if detail:\n        views = [[i for i in range(len(names)) if mask & (1 << i)] for mask in initial]\n        legality = {}\n        for site in ('A', 'B'):\n            try:\n                receipt = atom.atomic(parents, views, palette.index(0), names.index(site))\n            except ValueError as exc:\n                legality[site] = str(exc)\n            else:\n                atom_verifier.verify_atomic(receipt)\n                legality[site] = 'accepted'\n        internal_names = [name for name, children in zip(names, producer.layout(shape)) if children]\n        result.update(cut_zero=legality, profile=dict(zip(internal_names, ranks)),\n                      frames=len(path), physical_edits=moves)\n    return result"
+  },
+  {
+    "file": "source/pr186/write.py",
+    "first_line": 32,
+    "function": "completions",
+    "last_line": 35,
+    "text": "def completions(rows):\n    edges = parent_assignments(rows, 4)\n    assert edges == block_partitions(rows, 4)\n    return sorted(edges)"
+  },
+  {
+    "file": "source/pr186/write.py",
+    "first_line": 38,
+    "function": "write",
+    "last_line": 60,
+    "text": "def write(rows, reverse_rows, reverse_labels):\n    names = list(rows)\n    if reverse_rows:\n        names.reverse()\n    translate = {l: 9-l if reverse_labels else l for l in range(10)}\n    matrix = [sorted(translate[l] for l in rows[n]) for n in names]\n    request = case('M4', 'clone_sequence', 10, [1] * len(matrix), tau(matrix), matrix,\n                   {'operations': [[translate[8], translate[9]]]})\n    record = produce(request)\n    errors = clone_verifier.verify_record(request, record)\n    assert not errors, errors\n    assert record['status'] == 'PASS'\n    # Exercise rejecting semantics on the same case and frame count.\n    bad = deepcopy(record)\n    bad['path'][-1][names.index('Y')] = []\n    assert clone_verifier.verify_record(request, bad)\n    reverse = {v:k for k,v in translate.items()}\n    after = {s: frozenset(reverse[l] for l in row) for s,row in zip(names,record['path'][-1])}\n    edit_sites = [s for s in names if rows[s] != after[s]]\n    assert edit_sites == (['Y'] if len(rows['Z']) > 1 else [])\n    assert len(record['path']) == 1 + len(edit_sites)\n    return after, dict(measured_cover=request['identity'][1]['q'], facts=record['facts']['clones'][0],\n                       primitive_frames=record['path'], row_order=names, label_order=translate)"
+  },
+  {
+    "file": "source/pr186/grade.py",
+    "first_line": 13,
+    "function": "grade_map",
+    "last_line": 29,
+    "text": "def grade_map(rows, edges):\n    _, sites, parents = serialize(edges, rows, 'ABCD', False)\n    full = list(range(len(sites)))\n    focal = sites.index('X')\n    keep = [i for i in full if i != focal]\n    assert all(parents[i] != focal for i in full)\n    # Compare the entire linear operator on the coordinate basis plus an identity control.\n    for source in full:\n        values = [int(i == source) for i in full]\n        result = p1.push(parents, full, keep, values)\n        expected_row = parents[focal] if source == focal else source\n        assert result == tuple(int(i == expected_row) for i in keep)\n        assert p1.push(parents, full, full, values) == tuple(values)\n    result = dict(zip((sites[i] for i in keep), p1.push(parents, full, keep, [1]*len(full))))\n    changed, = [s for s in result if result[s] != 1]\n    assert result[changed] == 2 and sum(result.values()) == len(full)\n    return changed"
+  },
+  {
+    "file": "source/v16.54/mechanisms.py",
+    "first_line": 210,
+    "function": "guards",
+    "last_line": 231,
+    "text": "def guards(c):\n    _,p,rows,ch=c['identity'];n=p['N'];r=len(rows)\n    if r<2*n:\n        return result(c,[state(rows)],{'reason':'prescribed disjoint N-guard slots unavailable','required_slots':2*n,'available_slots':r},status='REFUSED')\n    # Transformation indices specify guard roles even for equal supports.\n    guard_indices=sorted(((i+ch['shift'])%r for i in range(n)),\n                         key=lambda i:(ch['target'][i],i))\n    rest=[i for i in range(r) if i not in guard_indices]\n    order=rest+guard_indices\n    target=state(ch['target']);permuted=tuple(target[i] for i in order)\n    route=Path(rows);j_indices=list(range(r-n,r))\n    for j in j_indices:route.replace(j,permuted[j])\n    guard_end=len(route.vertices)-1\n    for i in range(r-n):route.replace(i,permuted[i])\n    coexist_end=len(route.vertices)-1\n    route.reorder(target)\n    preliminary=route.vertices\n    clipped,layers=clip(preliminary,p['q'])\n    facts={'source_guard':list(range(n)),'target_guard':j_indices,'target_order':order,\n           'guard_end':guard_end,'coexist_end':coexist_end,\n           'preliminary_path':[plain(v) for v in preliminary],'layers':layers}\n    return result(c,clipped,facts)"
+  },
+  {
+    "file": "source/v16.54/mechanisms.py",
+    "first_line": 296,
+    "function": "native",
+    "last_line": 322,
+    "text": "def native(c):\n    from inherited_binding import load_clearance\n    clear_role,binding=load_clearance()\n    family,p,rows,ch=c['identity'];parentcase={'identity':['M6',dict(p,kind='guards'),rows,ch]}\n    parent=guards(parentcase);rootpath=[state(v) for v in parent['path']]\n    h=p['h'];k=p['k'];nodes=[[]];targets={0:p['q']};supports=[frozenset(range(k))]\n    for row in rootpath[0]:\n        child=len(nodes);nodes[0].append(child);nodes.append([]);supports.append(row);targets[child]=h\n        for x in sorted(row)[:h]:nodes[child].append(len(nodes));nodes.append([]);supports.append(frozenset([x]))\n    current=[sum(1<<v for v,row in enumerate(supports) if x in row) for x in range(k)]\n    masks=[current[:]];trace=[];parent_boundaries=[0]\n    for before,after in zip(rootpath,rootpath[1:]):\n        i,x=next((i,x) for i,(a,b) in enumerate(zip(before,after)) for x in sorted(a^b));child=nodes[0][i];add=x in after[i]\n        if not add:\n            active={z for z in range(k) if any(current[z]&(1<<v) for v in nodes[child])}\n            if x in active:\n                y=min(before[i]-active);start=len(masks)-1\n                clear_role(current,nodes,child,x,y,masks)\n                trace.append({'child':child,'x':x,'y':y,'start':start,'end':len(masks)-1})\n        if add:current[x]|=1<<child\n        else:current[x]&=~(1<<child)\n        masks.append(current[:]);parent_boundaries.append(len(masks)-1)\n        if len(masks)>1000000:raise RuntimeError('INCOMPLETE: native vertex bound')\n    nested=[[[x for x in range(k) if masks_at[x]&(1<<v)] for v in range(len(nodes))] for masks_at in masks]\n    return result(c,rootpath,{'inherited_parent':'f6d4d792aa6ec1d7c058eeb21fa3a4de267dacb8','inherited_sha256':binding,\n                             'parent_record':parent,'clearance':trace,'parent_boundaries':parent_boundaries},\n                  nested_path=nested,nodes=nodes,targets={str(v):q for v,q in targets.items()})"
+  },
+  {
+    "file": "source/v16.54/mechanisms.py",
+    "first_line": 325,
+    "function": "produce",
+    "last_line": 336,
+    "text": "def produce(c):\n    family,p,rows,ch=c['identity']\n    if family=='M1':return packet_family(c)\n    if family=='M2':return element(c) if p['kind']=='element' else degree_two(c)\n    if family=='M3':return saturated(c)\n    if family=='M4':return clone_sequence(c)\n    if family=='M5':return modules(c)\n    if family=='M6':return guards(c)\n    if family=='M7':return splitting(c)\n    if family=='M8':return finite_support(c)\n    if family=='M9':return native(c)\n    raise ValueError('unknown protocol family')"
+  },
+  {
+    "file": "source/v16.53/producer.py",
+    "first_line": 35,
+    "function": "clear_role",
+    "last_line": 41,
+    "text": "def clear_role(state,nodes,child,x,y,path):\n    proper=vertices(nodes,child)[1:]\n    if x==y or not state[x]&(1<<child) or not state[y]&(1<<child):raise ValueError('clearance root boundary')\n    if any(state[y]&(1<<v) for v in proper):raise ValueError('destination used in proper descendants')\n    used=[v for v in proper if state[x]&(1<<v)]\n    for v in used:state[y]|=1<<v;path.append(state[:])\n    for v in reversed(used):state[x]&=~(1<<v);path.append(state[:])"
+  },
+  {
+    "file": "source/v16.53/producer.py",
+    "first_line": 42,
+    "function": "lift_root_path",
+    "last_line": 70,
+    "text": "def lift_root_path(state,tree,q,root_path,order,trace):\n    current=list(state);path=[current[:]]\n    try:\n        nodes,targets,width=data(tree,q);children=nodes[0];order=list(order)\n        if len(children)!=4 or set(order)!=set(range(len(state))) or len(order)!=len(state):raise ValueError('lift dimensions')\n        def roots():return [{j for j in order if current[j]&(1<<c)} for c in children]\n        if not root_path or [set(A) for A in root_path[0]]!=roots():raise ValueError('root path start')\n        for step in root_path[1:]:\n            before=roots();after=[set(A) for A in step]\n            if len(after)!=4 or any(not A<=set(order) for A in after):raise ValueError('root step domain')\n            edits=[(i,j,j in after[i]) for i in range(4) for j in order if (j in before[i])!=(j in after[i])]\n            if len(edits)!=1:raise ValueError('root step not primitive')\n            i,x,add=edits[0];child=children[i]\n            if any(len(A)<width[c] for A,c in zip(after,children)):raise ValueError('root deletion below minimum')\n            if not add:\n                proper=vertices(nodes,child)[1:]\n                used={j for j in order if any(current[j]&(1<<v) for v in proper)}\n                if proper and len(used)!=width[child]:raise ValueError('proper union not compact')\n                if x in used:\n                    y=next(j for j in order if j in before[i] and j not in used)\n                    clear_role(current,nodes,child,x,y,path)\n                    trace.append({'kind':'fixed_root_clearance','child':child,'x':x,'y':y})\n                current[x]&=~(1<<child)\n            else:current[x]|=1<<child\n            path.append(current[:])\n            if abs(coordinate(current,children)-targets[0])>1:raise ValueError('unguarded root path')\n            if any(coordinate(current,nodes[v])!=r for v,r in targets.items() if v):raise ValueError('inexact interior lift')\n    except Exception as exc:raise ConstructionFailure(exc,path) from exc\n    return path"
+  },
+  {
+    "file": "source/v16.53/producer.py",
+    "first_line": 212,
+    "function": "normalize_four",
+    "last_line": 255,
+    "text": "def normalize_four(current,t,k,q,P,trace,path):\n    import cover\n    nodes,targets,width=data(t,q);children=nodes[0];r=targets[0]\n    def supports():return [{j for j in P if current[j]&(1<<c)} for c in children]\n    def child_call(i):\n        c=children[i];require_exact_parent(current,nodes,r)\n        trace.append({'kind':'recursive_call','child':c,'parent_exact':True})\n        labels=[j for j in P if current[j]&(1<<c)];vs=vertices(nodes,c)\n        childq=[targets[v] for v in vs if nodes[v]]\n        raw=[sum(1<<pos for pos,v in enumerate(vs) if current[j]&(1<<v)) for j in labels]\n        failure=None\n        try:inner=normalize(raw,t[i],len(labels),childq)\n        except ConstructionFailure as exc:inner=exc.path;failure=exc\n        region=sum(1<<v for v in vs)\n        for step in inner[1:]:\n            for j in P:current[j]&=~region\n            for n,j in enumerate(labels):\n                for pos,v in enumerate(vs):\n                    if step[n]&(1<<pos):current[j]|=1<<v\n            path.append(current[:])\n        if failure is not None:raise failure\n    for i in range(4):child_call(i)\n    start=supports();target=[set(A) for A in palettes(P,[width[c] for c in children],r)]\n    if r in (1,2):\n        roots=[set(A) for A in start];root_path=[[set(A) for A in roots]]\n        for i in range(4):\n            for j in P:\n                if j not in roots[i]:roots[i].add(j);root_path.append([set(A) for A in roots])\n        for i in range(4):\n            for j in P:\n                if j not in target[i]:roots[i].remove(j);root_path.append([set(A) for A in roots])\n        trace.append({'kind':'four_root_expand_contract','target':r})\n    else:\n        full=set(P);caps=[k-width[c] for c in children]\n        complements=cover.reconfigure([full-A for A in start],[full-A for A in target],caps,P)\n        root_path=[[full-B for B in step] for step in complements]\n        trace.append({'kind':'four_root_cover','capacities':caps})\n    failure=None\n    try:lifted=lift_root_path(current,t,q,root_path,P,trace)\n    except ConstructionFailure as exc:lifted=exc.path;failure=exc\n    for step in lifted[1:]:current[:]=step;path.append(current[:])\n    if failure is not None:raise failure\n    for i in range(4):child_call(i)\n    return path"
+  }
+]

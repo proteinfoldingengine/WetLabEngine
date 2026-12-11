@@ -1,0 +1,133 @@
+{
+  "active": {
+    "adoption": [
+      {
+        "current": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "function": "factor",
+        "last_atomic_after": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ]
+      }
+    ],
+    "calls": [
+      {
+        "before": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "function": "atomic",
+        "index": 0,
+        "leaf": 3,
+        "parent_caller": "factor"
+      }
+    ]
+  },
+  "quiet": {
+    "adoption": [
+      {
+        "current": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "function": "factor",
+        "last_atomic_after": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ]
+      }
+    ],
+    "calls": [
+      {
+        "before": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "function": "atomic",
+        "index": 0,
+        "leaf": 3,
+        "parent_caller": "factor"
+      }
+    ]
+  }
+}
