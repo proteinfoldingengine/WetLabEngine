@@ -1,0 +1,143 @@
+{
+  "all_declared_outputs_byte_identical": true,
+  "artifact_hashes": {
+    "input_manifest.json": {
+      "bytes": 7149,
+      "sha256": "81a619a46c62261638a8c792c2d9ca795dc211156ebb95f2bc0f2a94a8b3070a"
+    },
+    "logs/01_primary_replay.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/01_primary_replay.stdout": {
+      "bytes": 75,
+      "sha256": "aee7714fd800c747d3151f6d28a0a8013fe84b1d3afb5f00af14073bb6cb980d"
+    },
+    "logs/02_independent_check.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/02_independent_check.stdout": {
+      "bytes": 76,
+      "sha256": "e00409a1745c67bf930d3350c5ed8aaac744291073b9825142ad66e95fb709ba"
+    },
+    "reproduced_outputs/independent/INDEPENDENT.json": {
+      "bytes": 5306,
+      "sha256": "14fd7a76a28617630f99bcfe45ef1ef4d85985b80c0213073c9119125f5f29ef"
+    },
+    "reproduced_outputs/primary/results/PRIMARY.json": {
+      "bytes": 163665,
+      "sha256": "b199316d4f39201d09db273d38eab00a67ad4648e0cf9e3326734a8911b0e1a0"
+    },
+    "reproduced_outputs/primary/results/TRACE.json": {
+      "bytes": 317164,
+      "sha256": "7b1f759ceeeed2a99242f9a744b6284b4fc19fc613391a312dfb554b4e325a0e"
+    },
+    "science_manifest.json": {
+      "bytes": 8488,
+      "sha256": "3eade2386ae2926d5638cf6f6fad22f326c72c08b8b765079e21305f42da2a9a"
+    }
+  },
+  "commands": [
+    {
+      "args": [
+        "--source-root",
+        ".",
+        "--scope-commit",
+        "254bc28d54d5913bb3c35545c6708d0ea477841a",
+        "--output-dir",
+        "primary/results"
+      ],
+      "changed_outputs": [],
+      "generated_outputs": [
+        "primary/results/PRIMARY.json",
+        "primary/results/TRACE.json"
+      ],
+      "missing_outputs": [],
+      "returncode": 0,
+      "script": "primary/replay.py",
+      "stderr": "logs/01_primary_replay.stderr",
+      "stdout": "logs/01_primary_replay.stdout",
+      "stdout_path": null,
+      "timed_out": false
+    },
+    {
+      "args": [
+        "--primary",
+        "primary/results/PRIMARY.json",
+        "--output",
+        "independent/INDEPENDENT.json"
+      ],
+      "changed_outputs": [],
+      "generated_outputs": [
+        "independent/INDEPENDENT.json"
+      ],
+      "missing_outputs": [],
+      "returncode": 0,
+      "script": "independent/check.py",
+      "stderr": "logs/02_independent_check.stderr",
+      "stdout": "logs/02_independent_check.stdout",
+      "stdout_path": null,
+      "timed_out": false
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "original_source_files_verified": {
+    "original": 20
+  },
+  "outputs": [
+    {
+      "byte_identical": true,
+      "bytes": 163665,
+      "freshly_generated": true,
+      "path": "primary/results/PRIMARY.json",
+      "sha256": "b199316d4f39201d09db273d38eab00a67ad4648e0cf9e3326734a8911b0e1a0"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 317164,
+      "freshly_generated": true,
+      "path": "primary/results/TRACE.json",
+      "sha256": "7b1f759ceeeed2a99242f9a744b6284b4fc19fc613391a312dfb554b4e325a0e"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 5306,
+      "freshly_generated": true,
+      "path": "independent/INDEPENDENT.json",
+      "sha256": "14fd7a76a28617630f99bcfe45ef1ef4d85985b80c0213073c9119125f5f29ef"
+    }
+  ],
+  "run_identity": {
+    "checkout_sha": "b58c10c8fb4564553656d5d6225ec0d06908f660",
+    "event_name": "push",
+    "mode": "github_actions",
+    "ref": "refs/heads/research/receipt-packet-handoff-20261211",
+    "repository": "proteinfoldingengine/WetLabEngine",
+    "run_attempt": "1",
+    "run_id": "48862112078",
+    "source_sha": "b58c10c8fb4564553656d5d6225ec0d06908f660",
+    "workflow_file": {
+      "bytes": 3223,
+      "git_blob": "3958c2ec132bf8a1428f6bac3e77fc5ea5443124",
+      "sha256": "e6a337a705b3b3dee07cd920a33c08ec5e5a276fe892e858d1a6b72c28c922a3"
+    },
+    "workflow_path": ".github/workflows/uqcf-receipt-packet-handoff.yml",
+    "workflow_ref": "proteinfoldingengine/WetLabEngine/.github/workflows/uqcf-receipt-packet-handoff.yml@refs/heads/research/receipt-packet-handoff-20261211",
+    "workflow_sha": "b58c10c8fb4564553656d5d6225ec0d06908f660"
+  },
+  "runtime": {
+    "dependencies": "Python standard library only",
+    "python": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]"
+  },
+  "schema_version": 1,
+  "science_manifest": {
+    "bytes": 8488,
+    "file_count": 36,
+    "git_blob": "aea6faf38567fddfe13c0f2029474a26c2d9eca4",
+    "sha256": "3eade2386ae2926d5638cf6f6fad22f326c72c08b8b765079e21305f42da2a9a"
+  },
+  "scope": "bounded receipt-to-packet handoff; twelve identities, original route construction and event preservation; not foundational-stack certification",
+  "source_unchanged": true,
+  "status": "PASS"
+}

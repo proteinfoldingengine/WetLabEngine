@@ -1,0 +1,261 @@
+﻿2026-12-11T19:49:01.4346675Z Current runner version: '2.338.2'
+2026-12-11T19:49:01.4369617Z ##[group]Runner Image Provisioner
+2026-12-11T19:49:01.4370604Z Hosted Compute Agent
+2026-12-11T19:49:01.4371252Z Version: 20261111.635
+2026-12-11T19:49:01.4371881Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-11T19:49:01.4372595Z Build Date: 2026-11-11T01:49:01Z
+2026-12-11T19:49:01.4373275Z Worker ID: {bbbe5bce-c8bb-47aa-952b-f4882c75aa73}
+2026-12-11T19:49:01.4374016Z Region: eastus3
+2026-12-11T19:49:01.4374536Z Cloud: Azure
+2026-12-11T19:49:01.4375402Z ##[endgroup]
+2026-12-11T19:49:01.4377244Z ##[group]Operating System
+2026-12-11T19:49:01.4377881Z Ubuntu
+2026-12-11T19:49:01.4378648Z 24.04.5
+2026-12-11T19:49:01.4379317Z LTS
+2026-12-11T19:49:01.4379839Z ##[endgroup]
+2026-12-11T19:49:01.4380369Z ##[group]Runner Image
+2026-12-11T19:49:01.4380970Z Image: ubuntu-24.04
+2026-12-11T19:49:01.4381553Z Version: 20261129.29.1
+2026-12-11T19:49:01.4382756Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-11T19:49:01.4384217Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-11T19:49:01.4385132Z ##[endgroup]
+2026-12-11T19:49:01.4386309Z ##[group]GITHUB_TOKEN Permissions
+2026-12-11T19:49:01.4388957Z Actions: read
+2026-12-11T19:49:01.4389558Z Contents: read
+2026-12-11T19:49:01.4390115Z Metadata: read
+2026-12-11T19:49:01.4390663Z ##[endgroup]
+2026-12-11T19:49:01.4392919Z Secret source: Actions
+2026-12-11T19:49:01.4393861Z Cache mode: write
+2026-12-11T19:49:01.4395261Z Prepare workflow directory
+2026-12-11T19:49:01.4865338Z Prepare all required actions
+2026-12-11T19:49:01.4933430Z Getting action download info
+2026-12-11T19:49:01.8083442Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-11T19:49:01.9202172Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-11T19:49:02.0375420Z Download action repository 'actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+2026-12-11T19:49:02.3635044Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-11T19:49:02.6367348Z Complete job name: review
+2026-12-11T19:49:02.7121599Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-11T19:49:02.7122785Z with:
+2026-12-11T19:49:02.7123414Z   ref: b58c10c8fb4564553656d5d6225ec0d06908f660
+2026-12-11T19:49:02.7124152Z   fetch-depth: 1
+2026-12-11T19:49:02.7124753Z   persist-credentials: false
+2026-12-11T19:49:02.7125788Z   sparse-checkout: .github
+ResearchHistory/UQCF-GEM/research/physical-bridge/receipt_packet_handoff
+
+2026-12-11T19:49:02.7126978Z   repository: proteinfoldingengine/WetLabEngine
+2026-12-11T19:49:02.7131429Z   token: ***
+2026-12-11T19:49:02.7132004Z   ssh-strict: true
+2026-12-11T19:49:02.7132650Z   ssh-user: git
+2026-12-11T19:49:02.7133182Z   clean: true
+2026-12-11T19:49:02.7133828Z   sparse-checkout-cone-mode: true
+2026-12-11T19:49:02.7134477Z   fetch-tags: false
+2026-12-11T19:49:02.7135057Z   show-progress: true
+2026-12-11T19:49:02.7135645Z   lfs: false
+2026-12-11T19:49:02.7136175Z   submodules: false
+2026-12-11T19:49:02.7136785Z   set-safe-directory: true
+2026-12-11T19:49:02.7137555Z   allow-unsafe-pr-checkout: false
+2026-12-11T19:49:02.7138511Z env:
+2026-12-11T19:49:02.7139146Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-11T19:49:02.7139808Z   PYTHONHASHSEED: 0
+2026-12-11T19:49:02.7140509Z   UQCF_WORKFLOW_SHA: b58c10c8fb4564553656d5d6225ec0d06908f660
+2026-12-11T19:49:02.7141298Z ##[endgroup]
+2026-12-11T19:49:02.9724100Z Syncing repository: proteinfoldingengine/WetLabEngine
+2026-12-11T19:49:02.9726728Z ##[group]Getting Git version info
+2026-12-11T19:49:02.9727916Z Working directory is '/home/runner/work/WetLabEngine/WetLabEngine'
+2026-12-11T19:49:02.9729393Z [command]/usr/bin/git version
+2026-12-11T19:49:02.9799758Z git version 2.56.1
+2026-12-11T19:49:02.9823489Z ##[endgroup]
+2026-12-11T19:49:02.9838884Z Temporarily overriding HOME='/home/runner/work/_temp/b9b59187-1de3-4ef8-9b4f-759898f38d88' before making global git config changes
+2026-12-11T19:49:02.9841013Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T19:49:02.9844483Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/WetLabEngine/WetLabEngine
+2026-12-11T19:49:02.9892631Z Deleting the contents of '/home/runner/work/WetLabEngine/WetLabEngine'
+2026-12-11T19:49:02.9896499Z ##[group]Initializing the repository
+2026-12-11T19:49:02.9901856Z [command]/usr/bin/git init /home/runner/work/WetLabEngine/WetLabEngine
+2026-12-11T19:49:03.0010915Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-11T19:49:03.0012498Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-11T19:49:03.0014080Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-11T19:49:03.0015455Z hint: call:
+2026-12-11T19:49:03.0016300Z hint:
+2026-12-11T19:49:03.0017597Z hint: 	git config --global init.defaultBranch <name>
+2026-12-11T19:49:03.0018849Z hint:
+2026-12-11T19:49:03.0020009Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-11T19:49:03.0021403Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-11T19:49:03.0022485Z hint:
+2026-12-11T19:49:03.0023228Z hint: 	git branch -m <name>
+2026-12-11T19:49:03.0023953Z hint:
+2026-12-11T19:49:03.0024654Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-11T19:49:03.0025789Z Initialized empty Git repository in /home/runner/work/WetLabEngine/WetLabEngine/.git/
+2026-12-11T19:49:03.0043916Z [command]/usr/bin/git remote add origin https://github.com/proteinfoldingengine/WetLabEngine
+2026-12-11T19:49:03.0100623Z ##[endgroup]
+2026-12-11T19:49:03.0101692Z ##[group]Disabling automatic garbage collection
+2026-12-11T19:49:03.0106979Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-11T19:49:03.0146139Z ##[endgroup]
+2026-12-11T19:49:03.0147401Z ##[group]Setting up auth
+2026-12-11T19:49:03.0154157Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T19:49:03.0195361Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T19:49:03.0558936Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T19:49:03.0619104Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T19:49:03.0807038Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T19:49:03.0838851Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T19:49:03.1027429Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-11T19:49:03.1067112Z ##[endgroup]
+2026-12-11T19:49:03.1068043Z ##[group]Fetching the repository
+2026-12-11T19:49:03.1081316Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin b58c10c8fb4564553656d5d6225ec0d06908f660
+2026-12-11T19:49:03.4744256Z From https://github.com/proteinfoldingengine/WetLabEngine
+2026-12-11T19:49:03.4747844Z  * branch            b58c10c8fb4564553656d5d6225ec0d06908f660 -> FETCH_HEAD
+2026-12-11T19:49:03.4755138Z ##[endgroup]
+2026-12-11T19:49:03.4758242Z ##[group]Determining the checkout info
+2026-12-11T19:49:03.4761575Z ##[endgroup]
+2026-12-11T19:49:03.4764497Z ##[group]Setting up sparse checkout
+2026-12-11T19:49:03.4768937Z [command]/usr/bin/git sparse-checkout set .github ResearchHistory/UQCF-GEM/research/physical-bridge/receipt_packet_handoff
+2026-12-11T19:49:03.4820350Z ##[endgroup]
+2026-12-11T19:49:03.4822845Z ##[group]Checking out the ref
+2026-12-11T19:49:03.4825639Z [command]/usr/bin/git checkout --progress --force b58c10c8fb4564553656d5d6225ec0d06908f660
+2026-12-11T19:49:04.1128121Z Note: switching to 'b58c10c8fb4564553656d5d6225ec0d06908f660'.
+2026-12-11T19:49:04.1130506Z 
+2026-12-11T19:49:04.1131649Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-11T19:49:04.1134306Z changes and commit them, and you can discard any commits you make in this
+2026-12-11T19:49:04.1136889Z state without impacting any branches by switching back to a branch.
+2026-12-11T19:49:04.1138299Z 
+2026-12-11T19:49:04.1139563Z If you want to create a new branch to retain commits you create, you may
+2026-12-11T19:49:04.1141928Z do so (now or later) by using -c with the switch command. Example:
+2026-12-11T19:49:04.1143253Z 
+2026-12-11T19:49:04.1143930Z   git switch -c <new-branch-name>
+2026-12-11T19:49:04.1144863Z 
+2026-12-11T19:49:04.1145535Z Or undo this operation with:
+2026-12-11T19:49:04.1146422Z 
+2026-12-11T19:49:04.1146962Z   git switch -
+2026-12-11T19:49:04.1147661Z 
+2026-12-11T19:49:04.1148922Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-11T19:49:04.1151205Z 
+2026-12-11T19:49:04.1152788Z HEAD is now at b58c10c Verify original packet route construction and distinguish accepted event adoption
+2026-12-11T19:49:04.1169798Z ##[endgroup]
+2026-12-11T19:49:04.1220863Z [command]/usr/bin/git log -1 --format=%H
+2026-12-11T19:49:04.1247469Z b58c10c8fb4564553656d5d6225ec0d06908f660
+2026-12-11T19:49:04.1258575Z ##[group]Removing auth
+2026-12-11T19:49:04.1260941Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T19:49:04.1292106Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T19:49:04.1506758Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T19:49:04.1531010Z http.https://github.com/.extraheader
+2026-12-11T19:49:04.1538905Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-11T19:49:04.1574779Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T19:49:04.1784559Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T19:49:04.1811261Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T19:49:04.2015026Z ##[endgroup]
+2026-12-11T19:49:04.2369523Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+2026-12-11T19:49:04.2371241Z with:
+2026-12-11T19:49:04.2372193Z   python-version: 3.12
+2026-12-11T19:49:04.2373227Z   check-latest: false
+2026-12-11T19:49:04.2382311Z   token: ***
+2026-12-11T19:49:04.2383336Z   update-environment: true
+2026-12-11T19:49:04.2384442Z   allow-prereleases: false
+2026-12-11T19:49:04.2385564Z   freethreaded: false
+2026-12-11T19:49:04.2386536Z env:
+2026-12-11T19:49:04.2387443Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-11T19:49:04.2388777Z   PYTHONHASHSEED: 0
+2026-12-11T19:49:04.2390031Z   UQCF_WORKFLOW_SHA: b58c10c8fb4564553656d5d6225ec0d06908f660
+2026-12-11T19:49:04.2391487Z ##[endgroup]
+2026-12-11T19:49:04.3714531Z ##[group]Installed versions
+2026-12-11T19:49:04.3819825Z (node:2418) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T19:49:04.3823264Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T19:49:04.3825599Z Successfully set up CPython (3.12.16)
+2026-12-11T19:49:04.3828730Z ##[endgroup]
+2026-12-11T19:49:04.4061695Z ##[group]Run actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+2026-12-11T19:49:04.4063533Z with:
+2026-12-11T19:49:04.4064509Z   name: receipt-packet-verification-1
+2026-12-11T19:49:04.4065747Z   path: receipt_packet_verification
+2026-12-11T19:49:04.4066984Z   merge-multiple: false
+2026-12-11T19:49:04.4068120Z   repository: proteinfoldingengine/WetLabEngine
+2026-12-11T19:49:04.4069721Z   run-id: 48862112078
+2026-12-11T19:49:04.4070679Z env:
+2026-12-11T19:49:04.4071584Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-11T19:49:04.4072705Z   PYTHONHASHSEED: 0
+2026-12-11T19:49:04.4073907Z   UQCF_WORKFLOW_SHA: b58c10c8fb4564553656d5d6225ec0d06908f660
+2026-12-11T19:49:04.4075839Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:04.4077577Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-11T19:49:04.4079695Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:04.4081454Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:04.4083112Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:04.4084750Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-11T19:49:04.4086089Z ##[endgroup]
+2026-12-11T19:49:04.5658757Z Downloading single artifact
+2026-12-11T19:49:04.5885457Z (node:2427) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T19:49:04.5889094Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T19:49:04.7483798Z Preparing to download the following artifacts:
+2026-12-11T19:49:04.7485055Z - receipt-packet-verification-1 (ID: 16562861515, Size: 28284, Expected Digest: sha256:7ef3314d9ea6e72fae1db6f85930c8e8c0cc960f534e75318d139a86d7f1e4c6)
+2026-12-11T19:49:04.9592899Z Redirecting to blob download url: https://productionresultssa31.blob.core.windows.net/actions-results/8b2623a1-f058-8d75-a44f-3f79e24df73e/workflow-job-run-e50b74d5-d49b-54c4-a0c3-b59237d4cfbc/artifacts/d9aef024550ffd1c178a584f16e046edfa239229c7ec8c402010d9884e0d1bbf.zip
+2026-12-11T19:49:04.9595596Z Starting download of artifact to: /home/runner/work/WetLabEngine/WetLabEngine/receipt_packet_verification
+2026-12-11T19:49:05.0369783Z (node:2427) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-11T19:49:05.0497084Z SHA256 digest of downloaded artifact is 7ef3314d9ea6e72fae1db6f85930c8e8c0cc960f534e75318d139a86d7f1e4c6
+2026-12-11T19:49:05.0498168Z Artifact download completed successfully.
+2026-12-11T19:49:05.0499015Z Total of 1 artifact(s) downloaded
+2026-12-11T19:49:05.0503130Z Download artifact has finished successfully
+2026-12-11T19:49:05.0637758Z ##[group]Run python ResearchHistory/UQCF-GEM/research/physical-bridge/receipt_packet_handoff/review_driver.py \
+2026-12-11T19:49:05.0639222Z [36;1mpython ResearchHistory/UQCF-GEM/research/physical-bridge/receipt_packet_handoff/review_driver.py \[0m
+2026-12-11T19:49:05.0640084Z [36;1m  --verification-dir "${GITHUB_WORKSPACE}/receipt_packet_verification" \[0m
+2026-12-11T19:49:05.0640739Z [36;1m  --output-dir "${GITHUB_WORKSPACE}/receipt_packet_review"[0m
+2026-12-11T19:49:05.0685943Z shell: /usr/bin/bash -e {0}
+2026-12-11T19:49:05.0686422Z env:
+2026-12-11T19:49:05.0686798Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-11T19:49:05.0687266Z   PYTHONHASHSEED: 0
+2026-12-11T19:49:05.0687748Z   UQCF_WORKFLOW_SHA: b58c10c8fb4564553656d5d6225ec0d06908f660
+2026-12-11T19:49:05.0688316Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:05.0689206Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-11T19:49:05.0689951Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:05.0690496Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:05.0691098Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:05.0691816Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-11T19:49:05.0692513Z   GEMINI_API_KEY: ***
+2026-12-11T19:49:05.0692943Z ##[endgroup]
+2026-12-11T19:49:30.6520090Z Independent Gemini receipt-to-packet handoff review ACCEPTED; physical status is not automatically promoted.
+2026-12-11T19:49:30.6708291Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-11T19:49:30.6709016Z with:
+2026-12-11T19:49:30.6709331Z   name: receipt-packet-review-1
+2026-12-11T19:49:30.6709742Z   path: receipt_packet_review
+2026-12-11T19:49:30.6710089Z   if-no-files-found: error
+2026-12-11T19:49:30.6710444Z   retention-days: 90
+2026-12-11T19:49:30.6710777Z   include-hidden-files: true
+2026-12-11T19:49:30.6711126Z   compression-level: 6
+2026-12-11T19:49:30.6711462Z   overwrite: false
+2026-12-11T19:49:30.6711748Z env:
+2026-12-11T19:49:30.6712115Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-11T19:49:30.6712438Z   PYTHONHASHSEED: 0
+2026-12-11T19:49:30.6712805Z   UQCF_WORKFLOW_SHA: b58c10c8fb4564553656d5d6225ec0d06908f660
+2026-12-11T19:49:30.6713337Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:30.6713857Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-11T19:49:30.6714460Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:30.6714919Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:30.6715427Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-11T19:49:30.6715882Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-11T19:49:30.6716305Z ##[endgroup]
+2026-12-11T19:49:30.8321129Z (node:2501) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T19:49:30.8322149Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T19:49:30.8406132Z With the provided path, there will be 10 files uploaded
+2026-12-11T19:49:30.8410986Z Artifact name is valid!
+2026-12-11T19:49:30.8411873Z Root directory input is valid!
+2026-12-11T19:49:31.0821343Z Beginning upload of artifact content to blob storage
+2026-12-11T19:49:31.1569390Z (node:2501) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-11T19:49:31.3519274Z Uploaded bytes 321457
+2026-12-11T19:49:31.3751446Z Finished uploading artifact content to blob storage!
+2026-12-11T19:49:31.3752673Z SHA256 digest of uploaded artifact zip is 1e82f6776e2d6728796a7b22901e706b6587080ecfe72a809976a093b6f0369b
+2026-12-11T19:49:31.3753730Z Finalizing artifact upload
+2026-12-11T19:49:31.7630748Z Artifact receipt-packet-review-1.zip successfully finalized. Artifact ID 16564395414
+2026-12-11T19:49:31.7632146Z Artifact receipt-packet-review-1 has been successfully uploaded! Final size is 321457 bytes. Artifact ID is 16564395414
+2026-12-11T19:49:31.7637650Z Artifact download URL: https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/48862112078/artifacts/16564395414
+2026-12-11T19:49:31.7813812Z Post job cleanup.
+2026-12-11T19:49:31.8973046Z (node:2515) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T19:49:31.8974362Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T19:49:31.9109670Z Post job cleanup.
+2026-12-11T19:49:32.0129518Z [command]/usr/bin/git version
+2026-12-11T19:49:32.0165457Z git version 2.56.1
+2026-12-11T19:49:32.0201975Z Temporarily overriding HOME='/home/runner/work/_temp/3b88b836-3a70-46a8-beee-9e1ff48991ad' before making global git config changes
+2026-12-11T19:49:32.0203762Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T19:49:32.0207536Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/WetLabEngine/WetLabEngine
+2026-12-11T19:49:32.0309567Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T19:49:32.0340015Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T19:49:32.0600568Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T19:49:32.0630613Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T19:49:32.0917946Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T19:49:32.0947814Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T19:49:32.1366524Z Cleaning up orphan processes
+2026-12-11T19:49:32.1715111Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

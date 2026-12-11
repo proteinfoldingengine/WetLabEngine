@@ -1,0 +1,36 @@
+{
+  "complete_native_example_qualified": false,
+  "native_bridge_status": "NOT_DERIVED",
+  "prompt_bytes": 1351766,
+  "prompt_input_file_identities_checked": 50,
+  "prompt_sha256": "31a2c391c5cea865a850d4a76a947b30ee4a34c8da486d865103681353d654b8",
+  "raw_response_sha256": "a167395e814b1d9b8c7defeb6f5ba5a607f211097d7df798384250fda439c6cc",
+  "remote_science_and_workflow_file_identities": 38,
+  "review_artifact_files_checked": 9,
+  "reviewer_requested": "gemini-3.1-pro-preview",
+  "reviewer_returned": "gemini-3.1-pro-preview",
+  "run_attempt": 1,
+  "run_id": 48862112078,
+  "science_file_count": 37,
+  "science_manifest_sha256": "3eade2386ae2926d5638cf6f6fad22f326c72c08b8b765079e21305f42da2a9a",
+  "science_sha": "b58c10c8fb4564553656d5d6225ec0d06908f660",
+  "status": "VERIFIED",
+  "verification_artifact_files_checked": 9,
+  "verification_output_count": 3,
+  "zips": [
+    {
+      "artifact_id": 16564395414,
+      "bytes": 321457,
+      "file": "receipt-packet-review-1.zip",
+      "github_digest_matched": true,
+      "sha256": "1e82f6776e2d6728796a7b22901e706b6587080ecfe72a809976a093b6f0369b"
+    },
+    {
+      "artifact_id": 16562861515,
+      "bytes": 28284,
+      "file": "receipt-packet-verification-1.zip",
+      "github_digest_matched": true,
+      "sha256": "7ef3314d9ea6e72fae1db6f85930c8e8c0cc960f534e75318d139a86d7f1e4c6"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "name": "missing independent command",
+      "rejected": true
+    },
+    {
+      "name": "altered original despite new file inventory",
+      "rejected": true
+    },
+    {
+      "name": "substituted run identity",
+      "rejected": true
+    }
+  ],
+  "scope": "targeted integration gates; not physical cases",
+  "status": "PASS"
+}

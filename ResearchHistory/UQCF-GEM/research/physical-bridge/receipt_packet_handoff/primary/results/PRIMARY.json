@@ -1,0 +1,9124 @@
+{
+  "domain": {
+    "before_masks": {
+      "active": [
+        1,
+        23,
+        47
+      ],
+      "quiet": [
+        5,
+        23,
+        43
+      ]
+    },
+    "lost_leaf": 2,
+    "parents": [
+      -1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "permutation_convention": "old view index i becomes permutation[i]",
+    "permutations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "record_count": 12,
+    "source_indices": {
+      "active": 2,
+      "quiet": 0
+    }
+  },
+  "failures": [],
+  "records": [
+    {
+      "audit_analysis": {
+        "after_indices": [],
+        "before_indices": [
+          2
+        ],
+        "direction": "reverse",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "compensated_loss": {
+          "harness_oriented_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          ],
+          "matches_reconstructed_endpoint": true,
+          "original_verifier": [
+            0,
+            false
+          ],
+          "receipt": {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 1,
+            "tau_before": 1,
+            "trigger": false,
+            "version": "16.26"
+          },
+          "same_edit_identifiers": true,
+          "same_typed_receipt": false,
+          "status": "audit orientation and full-state reconstruction; no native adopter"
+        },
+        "default_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "direct_clip": {
+          "exception": "AssertionError",
+          "message": "",
+          "outcome": "raised"
+        },
+        "ordered_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "supplied_endpoint_clip": {
+          "result": {
+            "layers": [
+              {
+                "after": 3,
+                "before": 3,
+                "peak": 2
+              }
+            ],
+            "outcome": "returned",
+            "path": [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            ]
+          },
+          "supplied_endpoint": [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [],
+              "original_path": [
+                [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    2
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              2
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "active",
+        "permutation": [
+          0,
+          1,
+          2
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "before": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          true
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [
+          0
+        ],
+        "before_indices": [],
+        "direction": "stationary",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "default_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "direct_clip": {
+          "layers": [],
+          "outcome": "returned",
+          "path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "ordered_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [
+                {
+                  "after": 3,
+                  "before": 3,
+                  "peak": 2
+                }
+              ],
+              "original_path": [
+                [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    2
+                  ]
+                ],
+                [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    2
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              1,
+              1,
+              1
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "quiet",
+        "permutation": [
+          0,
+          1,
+          2
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "before": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          false
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [],
+        "before_indices": [
+          0
+        ],
+        "direction": "forward",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "compensated_loss": {
+          "harness_oriented_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          ],
+          "matches_reconstructed_endpoint": true,
+          "original_verifier": [
+            0,
+            false
+          ],
+          "receipt": {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 1,
+            "tau_before": 1,
+            "trigger": false,
+            "version": "16.26"
+          },
+          "same_edit_identifiers": true,
+          "same_typed_receipt": false,
+          "status": "audit orientation and full-state reconstruction; no native adopter"
+        },
+        "default_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "direct_clip": {
+          "exception": "AssertionError",
+          "message": "",
+          "outcome": "raised"
+        },
+        "ordered_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "supplied_endpoint_clip": {
+          "result": {
+            "layers": [
+              {
+                "after": 3,
+                "before": 3,
+                "peak": 2
+              }
+            ],
+            "outcome": "returned",
+            "path": [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            ]
+          },
+          "supplied_endpoint": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  1
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [],
+              "original_path": [
+                [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    2
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  1
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  1
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              2
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "active",
+        "permutation": [
+          0,
+          2,
+          1
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "before": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          true
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [
+          0
+        ],
+        "before_indices": [],
+        "direction": "stationary",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "default_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "direct_clip": {
+          "layers": [],
+          "outcome": "returned",
+          "path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        "ordered_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  1
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [
+                {
+                  "after": 3,
+                  "before": 3,
+                  "peak": 2
+                }
+              ],
+              "original_path": [
+                [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    2
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    2
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  1
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              1,
+              1,
+              1
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "quiet",
+        "permutation": [
+          0,
+          2,
+          1
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "before": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          false
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [],
+        "before_indices": [
+          2
+        ],
+        "direction": "reverse",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "compensated_loss": {
+          "harness_oriented_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "matches_reconstructed_endpoint": true,
+          "original_verifier": [
+            0,
+            false
+          ],
+          "receipt": {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 1,
+            "tau_before": 1,
+            "trigger": false,
+            "version": "16.26"
+          },
+          "same_edit_identifiers": true,
+          "same_typed_receipt": false,
+          "status": "audit orientation and full-state reconstruction; no native adopter"
+        },
+        "default_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "direct_clip": {
+          "exception": "AssertionError",
+          "message": "",
+          "outcome": "raised"
+        },
+        "ordered_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "supplied_endpoint_clip": {
+          "result": {
+            "layers": [
+              {
+                "after": 3,
+                "before": 3,
+                "peak": 2
+              }
+            ],
+            "outcome": "returned",
+            "path": [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0
+                ],
+                [
+                  0,
+                  2
+                ]
+              ]
+            ]
+          },
+          "supplied_endpoint": [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0
+                ],
+                [
+                  2
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [],
+              "original_path": [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0
+                  ],
+                  [
+                    2
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0
+                ],
+                [
+                  2
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0
+                ],
+                [
+                  2
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              2
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "active",
+        "permutation": [
+          1,
+          0,
+          2
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          true
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [
+          0
+        ],
+        "before_indices": [],
+        "direction": "stationary",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "default_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "direct_clip": {
+          "layers": [],
+          "outcome": "returned",
+          "path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "ordered_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0
+                ],
+                [
+                  2
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [
+                {
+                  "after": 3,
+                  "before": 3,
+                  "peak": 2
+                }
+              ],
+              "original_path": [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0
+                  ],
+                  [
+                    2
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    2
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0
+                ],
+                [
+                  2
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  2
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              1,
+              1,
+              1
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "quiet",
+        "permutation": [
+          1,
+          0,
+          2
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ],
+              [
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          false
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [],
+        "before_indices": [
+          0
+        ],
+        "direction": "forward",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "compensated_loss": {
+          "harness_oriented_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "matches_reconstructed_endpoint": true,
+          "original_verifier": [
+            0,
+            false
+          ],
+          "receipt": {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 1,
+            "tau_before": 1,
+            "trigger": false,
+            "version": "16.26"
+          },
+          "same_edit_identifiers": true,
+          "same_typed_receipt": false,
+          "status": "audit orientation and full-state reconstruction; no native adopter"
+        },
+        "default_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "direct_clip": {
+          "exception": "AssertionError",
+          "message": "",
+          "outcome": "raised"
+        },
+        "ordered_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "supplied_endpoint_clip": {
+          "result": {
+            "layers": [
+              {
+                "after": 3,
+                "before": 3,
+                "peak": 2
+              }
+            ],
+            "outcome": "returned",
+            "path": [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  0,
+                  2
+                ]
+              ]
+            ]
+          },
+          "supplied_endpoint": [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  0
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [],
+              "original_path": [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    2
+                  ],
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  0
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  0
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              2
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "active",
+        "permutation": [
+          1,
+          2,
+          0
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          true
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [
+          0
+        ],
+        "before_indices": [],
+        "direction": "stationary",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "default_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "direct_clip": {
+          "layers": [],
+          "outcome": "returned",
+          "path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                0
+              ]
+            ]
+          ]
+        },
+        "ordered_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  0
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [
+                {
+                  "after": 3,
+                  "before": 3,
+                  "peak": 2
+                }
+              ],
+              "original_path": [
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    2
+                  ],
+                  [
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    2
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  0
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  2
+                ],
+                [
+                  0,
+                  2
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              1,
+              1,
+              1
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "quiet",
+        "permutation": [
+          1,
+          2,
+          0
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                0
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2
+              ],
+              [
+                0
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            0,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          false
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [],
+        "before_indices": [
+          2
+        ],
+        "direction": "reverse",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "compensated_loss": {
+          "harness_oriented_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "matches_reconstructed_endpoint": true,
+          "original_verifier": [
+            0,
+            false
+          ],
+          "receipt": {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 1,
+            "tau_before": 1,
+            "trigger": false,
+            "version": "16.26"
+          },
+          "same_edit_identifiers": true,
+          "same_typed_receipt": false,
+          "status": "audit orientation and full-state reconstruction; no native adopter"
+        },
+        "default_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "direct_clip": {
+          "exception": "AssertionError",
+          "message": "",
+          "outcome": "raised"
+        },
+        "ordered_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "supplied_endpoint_clip": {
+          "result": {
+            "layers": [
+              {
+                "after": 3,
+                "before": 3,
+                "peak": 2
+              }
+            ],
+            "outcome": "returned",
+            "path": [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            ]
+          },
+          "supplied_endpoint": [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0
+                ],
+                [
+                  1
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [],
+              "original_path": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0
+                ],
+                [
+                  1
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0
+                ],
+                [
+                  1
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              2
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "active",
+        "permutation": [
+          2,
+          0,
+          1
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          true
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [
+          0
+        ],
+        "before_indices": [],
+        "direction": "stationary",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "default_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "direct_clip": {
+          "layers": [],
+          "outcome": "returned",
+          "path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        "ordered_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0
+                ],
+                [
+                  1
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [
+                {
+                  "after": 3,
+                  "before": 3,
+                  "peak": 2
+                }
+              ],
+              "original_path": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0
+                ],
+                [
+                  1
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              1,
+              1,
+              1
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "quiet",
+        "permutation": [
+          2,
+          0,
+          1
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          false
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [],
+        "before_indices": [
+          0
+        ],
+        "direction": "forward",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "compensated_loss": {
+          "harness_oriented_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "matches_reconstructed_endpoint": true,
+          "original_verifier": [
+            0,
+            false
+          ],
+          "receipt": {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 1,
+            "tau_before": 1,
+            "trigger": false,
+            "version": "16.26"
+          },
+          "same_edit_identifiers": true,
+          "same_typed_receipt": false,
+          "status": "audit orientation and full-state reconstruction; no native adopter"
+        },
+        "default_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "direct_clip": {
+          "exception": "AssertionError",
+          "message": "",
+          "outcome": "raised"
+        },
+        "ordered_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "supplied_endpoint_clip": {
+          "result": {
+            "layers": [
+              {
+                "after": 3,
+                "before": 3,
+                "peak": 2
+              }
+            ],
+            "outcome": "returned",
+            "path": [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            ]
+          },
+          "supplied_endpoint": [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  0
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [],
+              "original_path": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 2
+              },
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  0
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  0
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              2
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "active",
+        "permutation": [
+          2,
+          1,
+          0
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [
+            {
+              "after": 3,
+              "before": 3,
+              "peak": 2
+            }
+          ],
+          "original_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 1
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          1,
+          1,
+          1
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          true
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    },
+    {
+      "audit_analysis": {
+        "after_indices": [
+          0
+        ],
+        "before_indices": [],
+        "direction": "stationary",
+        "native_full_state_adoption_performed": false,
+        "native_orientation_performed": false
+      },
+      "case_minimal": {
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          {}
+        ]
+      },
+      "case_validation": {
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ]
+      },
+      "controls": {
+        "default_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "direct_clip": {
+          "layers": [],
+          "outcome": "returned",
+          "path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ]
+            ]
+          ]
+        },
+        "ordered_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "reverse_shadow": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "swapped_cap": {
+          "cap_matches_receipt": false,
+          "case": {
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  0
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ]
+          },
+          "output": {
+            "events": [],
+            "facts": {
+              "layers": [
+                {
+                  "after": 3,
+                  "before": 3,
+                  "peak": 2
+                }
+              ],
+              "original_path": [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    0
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              ]
+            },
+            "identity": [
+              "M1",
+              {
+                "a": [
+                  1,
+                  1,
+                  1
+                ],
+                "k": 3,
+                "kind": "layers",
+                "q": 1
+              },
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  0
+                ]
+              ],
+              {
+                "peak": 2
+              }
+            ],
+            "path": [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            ],
+            "status": "PASS",
+            "tau": [
+              1,
+              1,
+              1
+            ]
+          },
+          "route_verifier_errors": [],
+          "status": "unauthenticated-cap audit counterfactual"
+        }
+      },
+      "factor_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "input_case_unchanged": true,
+      "key": {
+        "arm": "quiet",
+        "permutation": [
+          2,
+          1,
+          0
+        ]
+      },
+      "minimal_route_verifier_errors": [
+        "malformed or invalid certificate: KeyError: 'a'"
+      ],
+      "output_minimal": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          {}
+        ],
+        "path": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "output_validation": {
+        "events": [],
+        "facts": {
+          "layers": [],
+          "original_path": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ]
+            ]
+          ]
+        },
+        "identity": [
+          "M1",
+          {
+            "a": [
+              1,
+              1,
+              1
+            ],
+            "k": 3,
+            "kind": "layers",
+            "q": 2
+          },
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          {
+            "peak": 2
+          }
+        ],
+        "path": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "status": "PASS",
+        "tau": [
+          2
+        ]
+      },
+      "projection": {
+        "after": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "parent": 0
+      },
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receipt_verification": {
+        "atomic": [
+          0,
+          false
+        ],
+        "factor": true
+      },
+      "route_verifier_errors": [],
+      "same_scientific_output": true
+    }
+  ],
+  "schema": "receipt-packet-route-primary/v1",
+  "scope": {
+    "complete_native_example_qualified": false,
+    "cross_version_composition": "audit wiring",
+    "native_bridge_status": "NOT_DERIVED",
+    "original_campaign_reproduced": false,
+    "route_constructor": "unchanged original M1 layers"
+  },
+  "scope_commit": "254bc28d54d5913bb3c35545c6708d0ea477841a",
+  "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "source_identities": [
+    {
+      "file": "source/v16.54/campaign.py",
+      "git_blob": "734503b5c127f3085758099aee75d6aa837f6b7c",
+      "sha256": "301e18f6b145ef6ac79f8fb3b7f29dd425266d601829a497bf4d37002e80b524"
+    },
+    {
+      "file": "source/v16.54/development.py",
+      "git_blob": "5ea0fea62babcc23abfacc540003250d4213c713",
+      "sha256": "221d1e593e51ea601a4d9f20b187362688819a330118df958d76a22156666ea7"
+    },
+    {
+      "file": "source/v16.54/inherited_binding.py",
+      "git_blob": "528d40b034d670b1ace3c4d75d84d62df3cef923",
+      "sha256": "5d95155c79cf5fc3a9126a9b21d6805188a4fad9ceb9423903a28674d777ea43"
+    },
+    {
+      "file": "source/v16.54/mechanisms.py",
+      "git_blob": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+      "sha256": "6a54d4fbb6d26b7f07e08e62e42afabaeb45b12995a5686ec25d13942f85dbdb"
+    },
+    {
+      "file": "source/v16.54/model.py",
+      "git_blob": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8",
+      "sha256": "3c01f1f348d1d9bc4a4b4ad6b501d41db24b02e54cfe8cd394eeac80152bbee7"
+    },
+    {
+      "file": "source/v16.54/preserve.py",
+      "git_blob": "001e1fa43c7e5889c60c10361863895f8551f226",
+      "sha256": "9e3c4251551848ea929a8a326bb8cbd44998b63f6d63e23269a78a099d4ab4cd"
+    },
+    {
+      "file": "source/v16.54/publication.py",
+      "git_blob": "b3fe67c742ffa51e88dd78913427da6b78ff3109",
+      "sha256": "cda96a18afb67c03179efc0fb7964791a39c81f4ed637fef4df13fa912570442"
+    },
+    {
+      "file": "source/v16.54/universe.py",
+      "git_blob": "517ab8e20bc364c106e9a9b3ffaac23dc3a3b258",
+      "sha256": "acae5a97c27549cc12908adc662a54e77319f3c493707c35b9d5c18c4737f52f"
+    },
+    {
+      "file": "source/v16.54/verifier.py",
+      "git_blob": "e19999dfd46cd134d8191a59da7b8bf2cdb74b43",
+      "sha256": "19f3cb383e3976a72285ad30a0cd5a52a74b4b7f2e9a86653a2f8ecfbaaac150"
+    },
+    {
+      "file": "source/v16.54/tests/test_campaign.py",
+      "git_blob": "9bfd5287119275b19372c954eeec303317cde049",
+      "sha256": "eafcb3f1f376d2c7ad269bfc972fe74ed6d19e81d4c229f8cc3765cf47315fac"
+    },
+    {
+      "file": "source/v16.54/tests/test_publication.py",
+      "git_blob": "c1f043cbd0190d655fa6a9af7ef254d1560ee419",
+      "sha256": "2f2f5dc6aee992b852e3be502cc4ee7d14f52d9a012fa6b08818902625784107"
+    },
+    {
+      "file": "source/v16.54/tests/test_review.py",
+      "git_blob": "3ce6597e4adce936968a85cac727f7a21aeda8af",
+      "sha256": "543afef6cff1fc7eee5ee13ee5e7f2c4d412941e96dcfc35725982ad26c62c66"
+    },
+    {
+      "file": "source/v16.54/tests/test_task1.py",
+      "git_blob": "f40877df0229fd65881a8ef37983f80092519f3e",
+      "sha256": "f4ec6fb1a206de83b7ff4dfef5bc2057690d1d3275d8ebb0b20b8be0f214a10f"
+    },
+    {
+      "file": "source/v16.54/tests/test_task2.py",
+      "git_blob": "962e67e2d1d7549fbc85bd1a98032b5308af7a99",
+      "sha256": "79be5ff649375cd57330433ad48b56287fa09eee2f0f8af77247221d90ca759c"
+    },
+    {
+      "file": "source/v16.54/tests/test_task3.py",
+      "git_blob": "5ce7c032e30fe51827fecebbf5a8a8497bad130f",
+      "sha256": "1068eb43d68852e87c7b5c39cad99e8eac0117db5fe1b9dfaa2f9ce092648b55"
+    },
+    {
+      "file": "source/v16.53/producer.py",
+      "git_blob": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "sha256": "c134d1de7b9e16495a07ab2dc1e7a1ed3b4e7bc4661776ca20961e606732d4a8"
+    },
+    {
+      "file": "source/v16.53/feasibility.py",
+      "git_blob": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+      "sha256": "18c4757d7c01e610966f6f38babf1c555efd3d8b0579e655092d1eb9ad5fe015"
+    },
+    {
+      "file": "source/v16.53/cover.py",
+      "git_blob": "7680cbacb22eac984f5377ad0b679e95b4632785",
+      "sha256": "f670588f01946b0d7ed8b00ada88a3f490c929128187b8ecd6f6ae712d3f8d81"
+    },
+    {
+      "file": "source/v16.26/engine.py",
+      "git_blob": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+      "sha256": "6502835186740c437b636cb08a63a446614b196df5dc1ca50a0c7ba07e4f6260"
+    },
+    {
+      "file": "source/v16.26/verify.py",
+      "git_blob": "91cd1e507e955683e744fbdbb0745cac19d66cb3",
+      "sha256": "8aa98fa05f473a10b81439e06aba4c20f5e97138262ae472dd191591d06fd670"
+    }
+  ]
+}
