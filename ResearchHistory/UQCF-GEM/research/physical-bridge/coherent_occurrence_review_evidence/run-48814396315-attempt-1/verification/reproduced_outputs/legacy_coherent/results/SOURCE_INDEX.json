@@ -1,0 +1,320 @@
+[
+  {
+    "calls": [
+      "all",
+      "edges",
+      "itertools.permutations",
+      "s.index",
+      "tuple"
+    ],
+    "first_line": 37,
+    "function": "schedules",
+    "last_line": 39,
+    "parameters": [],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "calls": [
+      "ValueError",
+      "tuple"
+    ],
+    "first_line": 68,
+    "function": "missing",
+    "last_line": 70,
+    "parameters": [
+      "frame",
+      "event"
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "calls": [
+      "missing",
+      "tuple"
+    ],
+    "first_line": 73,
+    "function": "enabled",
+    "last_line": 74,
+    "parameters": [
+      "frame"
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "calls": [
+      "', '.join",
+      "MissingRecord",
+      "ValueError",
+      "any",
+      "base.event_unitary",
+      "base.tensor_word",
+      "base.unitary",
+      "isinstance",
+      "realized_reads.values",
+      "set",
+      "sorted",
+      "type"
+    ],
+    "first_line": 77,
+    "function": "instrument",
+    "last_line": 96,
+    "parameters": [
+      "event",
+      "realized_reads"
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "calls": [
+      "', '.join",
+      "ArithmeticError",
+      "EVENTS.index",
+      "MissingRecord",
+      "Snapshot",
+      "ValueError",
+      "_frozen",
+      "abs",
+      "base.apply_selected",
+      "base.projector",
+      "dict",
+      "float",
+      "instrument",
+      "k.conj",
+      "missing",
+      "np.eye",
+      "np.linalg.eigvalsh",
+      "np.linalg.eigvalsh(rho).min",
+      "np.linalg.norm",
+      "np.trace",
+      "reads.get",
+      "tuple",
+      "type"
+    ],
+    "first_line": 99,
+    "function": "advance",
+    "last_line": 117,
+    "parameters": [
+      "frame",
+      "event",
+      "outcome"
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "calls": [
+      "EVENTS.index",
+      "ValueError",
+      "advance",
+      "base.validate_records",
+      "frames.append",
+      "int",
+      "isinstance",
+      "len",
+      "set",
+      "start",
+      "tuple"
+    ],
+    "first_line": 120,
+    "function": "run",
+    "last_line": 129,
+    "parameters": [
+      "schedule",
+      "actual_records"
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "calls": [
+      "_pretime_unitary",
+      "_seed",
+      "u.conj"
+    ],
+    "first_line": 49,
+    "function": "initial_state",
+    "last_line": 51,
+    "parameters": [],
+    "source": "demos/v15.15-coherent-records/baseline/vendor/v1513.py"
+  },
+  {
+    "calls": [
+      "ValueError",
+      "lru_cache",
+      "np.eye",
+      "p.setflags",
+      "tensor_word",
+      "type"
+    ],
+    "first_line": 72,
+    "function": "projector",
+    "last_line": 78,
+    "parameters": [
+      "qubit",
+      "bit"
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/vendor/v1513.py"
+  },
+  {
+    "calls": [
+      "ValueError",
+      "lru_cache",
+      "tensor_word",
+      "u.setflags",
+      "unitary"
+    ],
+    "first_line": 82,
+    "function": "event_unitary",
+    "last_line": 90,
+    "parameters": [
+      "event"
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/vendor/v1513.py"
+  },
+  {
+    "calls": [
+      "itertools.permutations",
+      "s.index",
+      "tuple"
+    ],
+    "first_line": 107,
+    "function": "schedules",
+    "last_line": 109,
+    "parameters": [],
+    "source": "demos/v15.15-coherent-records/baseline/vendor/v1513.py"
+  },
+  {
+    "calls": [
+      "EVENTS.index",
+      "Snapshot",
+      "ValueError",
+      "apply_selected",
+      "distance",
+      "done.append",
+      "event_unitary",
+      "float",
+      "frames.append",
+      "initial_state",
+      "int",
+      "isinstance",
+      "k.conj",
+      "len",
+      "np.trace",
+      "projector",
+      "rho.copy",
+      "schedules",
+      "sorted",
+      "tensor_word",
+      "tuple",
+      "u.conj",
+      "unitary",
+      "validate_records"
+    ],
+    "first_line": 147,
+    "function": "run",
+    "last_line": 167,
+    "parameters": [
+      "schedule",
+      "records"
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/vendor/v1513.py"
+  },
+  {
+    "calls": [
+      "EVENTS.index",
+      "ValueError",
+      "_readonly",
+      "bit",
+      "lru_cache",
+      "np.zeros",
+      "prior.instrument",
+      "range",
+      "slice"
+    ],
+    "first_line": 48,
+    "function": "controller_gate",
+    "last_line": 59,
+    "parameters": [
+      "event",
+      "wrong"
+    ],
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "calls": [
+      "EVENTS.index",
+      "ValueError",
+      "_readonly",
+      "bit",
+      "itertools.product",
+      "lru_cache",
+      "np.zeros",
+      "range"
+    ],
+    "first_line": 63,
+    "function": "copy_gate",
+    "last_line": 70,
+    "parameters": [
+      "event"
+    ],
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "calls": [
+      "_readonly",
+      "controller_gate",
+      "copy_gate",
+      "lru_cache"
+    ],
+    "first_line": 74,
+    "function": "event_gate",
+    "last_line": 75,
+    "parameters": [
+      "event",
+      "wrong"
+    ],
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "calls": [
+      "ValueError",
+      "done.append",
+      "event_gate",
+      "isinstance",
+      "np.eye",
+      "out.append",
+      "prior.schedules",
+      "tuple",
+      "w.copy",
+      "w[:, :D].copy"
+    ],
+    "first_line": 78,
+    "function": "encoding",
+    "last_line": 89,
+    "parameters": [
+      "schedule",
+      "wrong"
+    ],
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "calls": [
+      "ValueError",
+      "abs",
+      "np.all",
+      "np.asarray",
+      "np.isfinite",
+      "np.linalg.eigvalsh",
+      "np.linalg.eigvalsh(rho).min",
+      "np.linalg.norm",
+      "np.trace",
+      "np.zeros",
+      "rho.conj"
+    ],
+    "first_line": 107,
+    "function": "initial_joint",
+    "last_line": 114,
+    "parameters": [
+      "rho"
+    ],
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  }
+]

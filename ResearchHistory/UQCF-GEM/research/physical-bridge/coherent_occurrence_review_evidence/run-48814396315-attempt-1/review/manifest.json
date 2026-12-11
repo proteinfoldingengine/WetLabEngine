@@ -1,0 +1,100 @@
+{
+  "artifact_hashes": {
+    "inherited_receipt.json": {
+      "bytes": 6972,
+      "sha256": "7594766928930fc6322f3589910d6f6068e049ca61fd48efc62a68ffc6891710"
+    },
+    "input_manifest.json": {
+      "bytes": 28702,
+      "sha256": "a49eff250000c8c51cd5e66d875dc243973e580952ec84b0627caf354a68b369"
+    },
+    "model_metadata.json": {
+      "bytes": 459,
+      "sha256": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438"
+    },
+    "prompt.txt": {
+      "bytes": 1038762,
+      "sha256": "a7b995bf79b47ea96fca34de816a9b0a770379c45d66207022bb00aebe9d89f0"
+    },
+    "request.json": {
+      "bytes": 1113058,
+      "sha256": "00de93417ad6b08d4fe9e53d3c8a01c293bab10d21ad373c5bbaf4b201c3c8b9"
+    },
+    "response.json": {
+      "bytes": 16867,
+      "sha256": "1a0b02bc6ab05d88852768c69fb6ecf0474cc06e5a34fa5e38bc4a9c144de8d8"
+    },
+    "review.txt": {
+      "bytes": 3119,
+      "sha256": "150699575f0ebec3e428deb224597aee366fb1bfed716e373fd5980cebcc221f"
+    },
+    "science_manifest.json": {
+      "bytes": 18544,
+      "sha256": "ce8de20d435ab991cfa7af13869613fe0bf82072b3d3e01bbb986dc3a45c413e"
+    },
+    "verdict.json": {
+      "bytes": 3120,
+      "sha256": "1d9108d330a629b77ec2e9e6099eb4d2286592eb7f73fa9a3592f4982796a826"
+    },
+    "verification_receipt.json": {
+      "bytes": 8405,
+      "sha256": "929285316de70f875f87a7d38f6e47716e2f13ed21da2463f1d8d278d3d4e156"
+    }
+  },
+  "existing_helpers": {
+    ".github/scripts/uqcf_preparability_integrity.py": {
+      "bytes": 8570,
+      "git_blob": "50b1043cda14b18b962f7930cf6a4391067a2a96",
+      "sha256": "4698601ef060de2bca10331f3f05fd35d01d4b7bee0336d309985195e306f18b"
+    },
+    ".github/scripts/uqcf_preparability_review.py": {
+      "bytes": 9903,
+      "git_blob": "4c8029da503ed57f404e4424ecc243eb3c609347",
+      "sha256": "5df876c5f878f069b4b1bcc31b0d7d0d651ab07feb8ef9b30f4613f06543e6a1"
+    }
+  },
+  "inherited_receipt": {
+    "bytes": 6972,
+    "sha256": "7594766928930fc6322f3589910d6f6068e049ca61fd48efc62a68ffc6891710"
+  },
+  "model_requested": "gemini-3.1-pro-preview",
+  "model_returned": "gemini-3.1-pro-preview",
+  "physical_status_automatically_promoted": false,
+  "prompt": {
+    "bytes": 1038762,
+    "sha256": "a7b995bf79b47ea96fca34de816a9b0a770379c45d66207022bb00aebe9d89f0"
+  },
+  "reviewer_native_bridge_status": "NOT_DERIVED",
+  "run_identity": {
+    "checkout_sha": "53226571eaf6e624aba15856560c25c6f7af20b6",
+    "event_name": "push",
+    "mode": "github_actions",
+    "ref": "refs/heads/research/coherent-occurrence-producer-20261211",
+    "repository": "proteinfoldingengine/WetLabEngine",
+    "run_attempt": "1",
+    "run_id": "48814396315",
+    "source_sha": "53226571eaf6e624aba15856560c25c6f7af20b6",
+    "workflow_file": {
+      "bytes": 5151,
+      "git_blob": "a4aecef3096771fa136876c5c862f7b5a1d0d2aa",
+      "sha256": "c0976196a4ba5b909d953c74ae4955767290e667171a1398eb539b9fc7630695"
+    },
+    "workflow_path": ".github/workflows/uqcf-coherent-occurrence-audit.yml",
+    "workflow_ref": "proteinfoldingengine/WetLabEngine/.github/workflows/uqcf-coherent-occurrence-audit.yml@refs/heads/research/coherent-occurrence-producer-20261211",
+    "workflow_sha": "53226571eaf6e624aba15856560c25c6f7af20b6"
+  },
+  "schema_version": 1,
+  "science_manifest": {
+    "bytes": 18544,
+    "file_count": 77,
+    "git_blob": "cb89b729fe18665a736736caaa4e303ad50e1dd9",
+    "sha256": "ce8de20d435ab991cfa7af13869613fe0bf82072b3d3e01bbb986dc3a45c413e"
+  },
+  "scope": "Bounded source audit and corrected PR281 bound; not whole-foundations certification",
+  "status": "ACCEPTED",
+  "verdict": "ACCEPTED",
+  "verification_receipt": {
+    "bytes": 8405,
+    "sha256": "929285316de70f875f87a7d38f6e47716e2f13ed21da2463f1d8d278d3d4e156"
+  }
+}

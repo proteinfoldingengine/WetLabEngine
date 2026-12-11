@@ -1,0 +1,76 @@
+{
+  "checks": {
+    "B2_consumes_actual_prior_A1_value_one": true,
+    "B2_controller_preserves_previous_record_projectors": true,
+    "all_four_original_W_updates_adopt_previous_W": true,
+    "all_original_source_bytes_unchanged_after_execution": true,
+    "coherent_controller_contains_both_prior_values": true,
+    "complete_current_state_changes_under_original_B2": true,
+    "definite_record1001_normalized_final_state_still_matches_wrong_control": true,
+    "earlier_actual_records_preserved_in_state_support": true,
+    "original_actual_record_sequence_completed": true,
+    "original_wrong_controller_changes_coherent_fixture": true,
+    "original_wrong_controller_changes_record1001_branch_map": true,
+    "original_wrong_controller_changes_record1001_mass": true,
+    "profile_observed_actual_instrument_reads": true,
+    "record1001_mass_matches_original_run_at_each_prefix": true,
+    "record1001_original_branch_operator_matches_coherent_block": true,
+    "record1001_state_matches_original_run_at_each_prefix": true,
+    "run_adopts_exact_returned_snapshot": true,
+    "wrong_control_prefix_identical_before_B2": true
+  },
+  "control_scope": "Original diagnostic wrong=True violates intended A1-to-B2 control association; not asserted admissible under the unchanged intended instrument.",
+  "counts": {
+    "adopted_classical_frames": 4,
+    "checks": 18,
+    "coherent_B2_original_instrument_calls": 16,
+    "coherent_stages": 5,
+    "profile_records": 320,
+    "verified_source_files": 12
+  },
+  "inputs": {
+    "actual_records": "1001",
+    "control": "unchanged v15.15 encoding(schedule, wrong=True)",
+    "initial_state": "unchanged v15.13 initial_state() fixture",
+    "schedule": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ]
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "novelty_scope": "Replays previously traced supplied architecture; not a new producer discovery.",
+  "quiet_scope": "Earlier record projectors/support preserved; no complete-state quiet family or qutrit quiet-family correspondence derived.",
+  "response_scope": "The definite record1001 normalized final system state matches under the wrong control; its branch weight/map and the full coherent fixture differ. B1 is a declared prerequisite; only A1's value chooses the additional rotation.",
+  "schema_version": 1,
+  "scope_commit": "32d2d52f3ffa2b9d2711aa32c2f7d9b62d43f220",
+  "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "status": "PASS",
+  "supplied_boundaries": {
+    "B2_strengths": [
+      0.6,
+      -0.6
+    ],
+    "carrier": "four system qubits and four diagnostic record qubits",
+    "dependencies": {
+      "A1": [],
+      "A2": [
+        "A1"
+      ],
+      "B1": [],
+      "B2": [
+        "A1",
+        "B1"
+      ]
+    },
+    "event_identity_and_qubit_slot": "EVENTS.index(event)",
+    "initial_state_and_blank_register": "source fixture and initial_joint",
+    "memory_slot": "same EVENTS index in copy_gate",
+    "schedule_and_invocation": "explicit caller inputs"
+  },
+  "tolerances": {
+    "positive_signal_min": 0.0001,
+    "zero_bound": 1e-11
+  }
+}

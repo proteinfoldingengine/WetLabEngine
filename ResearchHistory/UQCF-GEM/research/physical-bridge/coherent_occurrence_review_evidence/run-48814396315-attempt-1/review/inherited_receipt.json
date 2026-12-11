@@ -1,0 +1,186 @@
+{
+  "all_six_outputs_byte_identical": true,
+  "artifact_hashes": {
+    "input_manifest.json": {
+      "bytes": 9622,
+      "sha256": "8bf2cceebe5971501af9b78bd77a49c8fd1f1bf460a4dd802cbc001b20f5c161"
+    },
+    "logs/01_quantum_audit_check.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/01_quantum_audit_check.stdout": {
+      "bytes": 1628,
+      "sha256": "063d184fbb9a0998171588f75fa83cc821ad94a7f8b99243002929f03664c2b5"
+    },
+    "logs/02_producer_audit_check_upstream.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/02_producer_audit_check_upstream.stdout": {
+      "bytes": 991,
+      "sha256": "80a52d83313d4b4b4015ff758e739f908dbe34210af15d43d3c4924e6bc98335"
+    },
+    "logs/03_producer_audit_scan_current15.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/03_producer_audit_scan_current15.stdout": {
+      "bytes": 99,
+      "sha256": "782a273f398daf81faa6a421fa3d23ed5750c994057bfb065867374a31f01471"
+    },
+    "logs/04_binding_theory_check_separable_review.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/04_binding_theory_check_separable_review.stdout": {
+      "bytes": 929,
+      "sha256": "2b118759aeea80e33cab4a4d0cfb4ce657d9f4dab82f86baa05cad20a7b0e31f"
+    },
+    "logs/05_binding_theory_check_structural_review.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/05_binding_theory_check_structural_review.stdout": {
+      "bytes": 5341,
+      "sha256": "43e12c83e7e0a93eb4fc7d4f44317811ed5dce42103ec61300a1f9a7e4289e5f"
+    },
+    "reproduced_outputs/binding_theory/separable_review_results.json": {
+      "bytes": 929,
+      "sha256": "2b118759aeea80e33cab4a4d0cfb4ce657d9f4dab82f86baa05cad20a7b0e31f"
+    },
+    "reproduced_outputs/binding_theory/structural_review_results.json": {
+      "bytes": 5341,
+      "sha256": "43e12c83e7e0a93eb4fc7d4f44317811ed5dce42103ec61300a1f9a7e4289e5f"
+    },
+    "reproduced_outputs/producer_audit/arity4_results.json": {
+      "bytes": 32175,
+      "sha256": "e499b9ff7921b99c707c118e566c4c27516071e94055f2796a92a560618e3f3f"
+    },
+    "reproduced_outputs/producer_audit/current15_scan.json": {
+      "bytes": 4923,
+      "sha256": "93c91072eb32261ec9176ba7d191cff4e0bcf157dc6e78c9fb4e1663cc70f2f0"
+    },
+    "reproduced_outputs/producer_audit/results.json": {
+      "bytes": 185540,
+      "sha256": "8165dfd8fe991290c8c5620309cf38ef01e78b574549a8f8abee7dd722cfdc55"
+    },
+    "reproduced_outputs/quantum_audit/RESULT.json": {
+      "bytes": 1628,
+      "sha256": "063d184fbb9a0998171588f75fa83cc821ad94a7f8b99243002929f03664c2b5"
+    },
+    "science_manifest.json": {
+      "bytes": 15434,
+      "sha256": "3905b72d8b15237ae86bbfe0932c12cbfb87aedea4a8290df8c6f72863af47bb"
+    }
+  },
+  "commands": [
+    {
+      "returncode": 0,
+      "script": "quantum_audit/check.py",
+      "stderr": "logs/01_quantum_audit_check.stderr",
+      "stdout": "logs/01_quantum_audit_check.stdout"
+    },
+    {
+      "returncode": 0,
+      "script": "producer_audit/check_upstream.py",
+      "stderr": "logs/02_producer_audit_check_upstream.stderr",
+      "stdout": "logs/02_producer_audit_check_upstream.stdout"
+    },
+    {
+      "returncode": 0,
+      "script": "producer_audit/scan_current15.py",
+      "stderr": "logs/03_producer_audit_scan_current15.stderr",
+      "stdout": "logs/03_producer_audit_scan_current15.stdout"
+    },
+    {
+      "returncode": 0,
+      "script": "binding_theory/check_separable_review.py",
+      "stderr": "logs/04_binding_theory_check_separable_review.stderr",
+      "stdout": "logs/04_binding_theory_check_separable_review.stdout"
+    },
+    {
+      "returncode": 0,
+      "script": "binding_theory/check_structural_review.py",
+      "stderr": "logs/05_binding_theory_check_structural_review.stderr",
+      "stdout": "logs/05_binding_theory_check_structural_review.stdout"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "outputs": [
+    {
+      "byte_identical": true,
+      "bytes": 1628,
+      "freshly_generated": true,
+      "path": "quantum_audit/RESULT.json",
+      "sha256": "063d184fbb9a0998171588f75fa83cc821ad94a7f8b99243002929f03664c2b5"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 185540,
+      "freshly_generated": true,
+      "path": "producer_audit/results.json",
+      "sha256": "8165dfd8fe991290c8c5620309cf38ef01e78b574549a8f8abee7dd722cfdc55"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 32175,
+      "freshly_generated": true,
+      "path": "producer_audit/arity4_results.json",
+      "sha256": "e499b9ff7921b99c707c118e566c4c27516071e94055f2796a92a560618e3f3f"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 4923,
+      "freshly_generated": true,
+      "path": "producer_audit/current15_scan.json",
+      "sha256": "93c91072eb32261ec9176ba7d191cff4e0bcf157dc6e78c9fb4e1663cc70f2f0"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 929,
+      "freshly_generated": true,
+      "path": "binding_theory/separable_review_results.json",
+      "sha256": "2b118759aeea80e33cab4a4d0cfb4ce657d9f4dab82f86baa05cad20a7b0e31f"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 5341,
+      "freshly_generated": true,
+      "path": "binding_theory/structural_review_results.json",
+      "sha256": "43e12c83e7e0a93eb4fc7d4f44317811ed5dce42103ec61300a1f9a7e4289e5f"
+    }
+  ],
+  "run_identity": {
+    "checkout_sha": "53226571eaf6e624aba15856560c25c6f7af20b6",
+    "event_name": "push",
+    "mode": "github_actions",
+    "ref": "refs/heads/research/coherent-occurrence-producer-20261211",
+    "repository": "proteinfoldingengine/WetLabEngine",
+    "run_attempt": "1",
+    "run_id": "48814396315",
+    "source_sha": "53226571eaf6e624aba15856560c25c6f7af20b6",
+    "workflow_file": {
+      "bytes": 5151,
+      "git_blob": "a4aecef3096771fa136876c5c862f7b5a1d0d2aa",
+      "sha256": "c0976196a4ba5b909d953c74ae4955767290e667171a1398eb539b9fc7630695"
+    },
+    "workflow_path": ".github/workflows/uqcf-coherent-occurrence-audit.yml",
+    "workflow_ref": "proteinfoldingengine/WetLabEngine/.github/workflows/uqcf-coherent-occurrence-audit.yml@refs/heads/research/coherent-occurrence-producer-20261211",
+    "workflow_sha": "53226571eaf6e624aba15856560c25c6f7af20b6"
+  },
+  "runtime": {
+    "numpy": "2.3.5",
+    "python": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]",
+    "sympy": "1.14.0"
+  },
+  "schema_version": 1,
+  "science_manifest": {
+    "bytes": 15434,
+    "file_count": 65,
+    "sha256": "3905b72d8b15237ae86bbfe0932c12cbfb87aedea4a8290df8c6f72863af47bb"
+  },
+  "scope": "unnumbered retrospective source/math replay; no full foundational-stack certification",
+  "source_unchanged": true,
+  "status": "PASS"
+}
