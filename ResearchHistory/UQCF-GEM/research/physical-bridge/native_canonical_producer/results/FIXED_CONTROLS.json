@@ -1,0 +1,4921 @@
+{
+  "construct_rejections": [
+    {
+      "classification": {
+        "edges": [
+          {
+            "child": 1,
+            "parent": 0,
+            "restricted": [
+              true,
+              true
+            ],
+            "saturated": []
+          }
+        ],
+        "endpoint_full": false,
+        "sc": false
+      },
+      "exception_type": "ValueError",
+      "message": "outside sufficient condition",
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "profile": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rejected": true,
+      "state": [
+        1,
+        23,
+        43
+      ]
+    },
+    {
+      "classification": {
+        "edges": [
+          {
+            "child": 1,
+            "parent": 0,
+            "restricted": [
+              true,
+              true
+            ],
+            "saturated": []
+          }
+        ],
+        "endpoint_full": false,
+        "sc": false
+      },
+      "exception_type": "ValueError",
+      "message": "outside sufficient condition",
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "profile": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rejected": true,
+      "state": [
+        1,
+        43,
+        23
+      ]
+    },
+    {
+      "classification": {
+        "edges": [
+          {
+            "child": 1,
+            "parent": 0,
+            "restricted": [
+              true,
+              true
+            ],
+            "saturated": []
+          }
+        ],
+        "endpoint_full": false,
+        "sc": false
+      },
+      "exception_type": "ValueError",
+      "message": "outside sufficient condition",
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "profile": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rejected": true,
+      "state": [
+        23,
+        1,
+        43
+      ]
+    },
+    {
+      "classification": {
+        "edges": [
+          {
+            "child": 1,
+            "parent": 0,
+            "restricted": [
+              true,
+              true
+            ],
+            "saturated": []
+          }
+        ],
+        "endpoint_full": false,
+        "sc": false
+      },
+      "exception_type": "ValueError",
+      "message": "outside sufficient condition",
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "profile": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rejected": true,
+      "state": [
+        43,
+        1,
+        23
+      ]
+    },
+    {
+      "classification": {
+        "edges": [
+          {
+            "child": 1,
+            "parent": 0,
+            "restricted": [
+              true,
+              true
+            ],
+            "saturated": []
+          }
+        ],
+        "endpoint_full": false,
+        "sc": false
+      },
+      "exception_type": "ValueError",
+      "message": "outside sufficient condition",
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "profile": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rejected": true,
+      "state": [
+        23,
+        43,
+        1
+      ]
+    },
+    {
+      "classification": {
+        "edges": [
+          {
+            "child": 1,
+            "parent": 0,
+            "restricted": [
+              true,
+              true
+            ],
+            "saturated": []
+          }
+        ],
+        "endpoint_full": false,
+        "sc": false
+      },
+      "exception_type": "ValueError",
+      "message": "outside sufficient condition",
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "profile": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rejected": true,
+      "state": [
+        43,
+        23,
+        1
+      ]
+    }
+  ],
+  "parents": [
+    -1,
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "quiet_normalizations": [
+    {
+      "expected_end": [
+        23,
+        43,
+        1
+      ],
+      "expected_end_dfs": [
+        23,
+        43,
+        1
+      ],
+      "failure": null,
+      "first_post_event_move": {
+        "add": true,
+        "node": 1,
+        "view": 0
+      },
+      "first_receiver_change": {
+        "after": [
+          19,
+          7,
+          43
+        ],
+        "before": [
+          19,
+          23,
+          43
+        ],
+        "move": {
+          "add": false,
+          "node": 4,
+          "view": 1
+        },
+        "step": 4
+      },
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "path": [
+        [
+          5,
+          23,
+          43
+        ],
+        [
+          1,
+          23,
+          43
+        ],
+        [
+          3,
+          23,
+          43
+        ],
+        [
+          19,
+          23,
+          43
+        ],
+        [
+          19,
+          7,
+          43
+        ],
+        [
+          19,
+          5,
+          43
+        ],
+        [
+          19,
+          7,
+          43
+        ],
+        [
+          19,
+          39,
+          43
+        ],
+        [
+          19,
+          39,
+          11
+        ],
+        [
+          19,
+          39,
+          9
+        ],
+        [
+          23,
+          39,
+          9
+        ],
+        [
+          23,
+          35,
+          9
+        ],
+        [
+          23,
+          43,
+          9
+        ],
+        [
+          23,
+          43,
+          1
+        ]
+      ],
+      "path_check_failure": null,
+      "path_check_peaks": [
+        0,
+        0,
+        0
+      ],
+      "path_dfs": [
+        [
+          17,
+          23,
+          43
+        ],
+        [
+          1,
+          23,
+          43
+        ],
+        [
+          3,
+          23,
+          43
+        ],
+        [
+          7,
+          23,
+          43
+        ],
+        [
+          7,
+          19,
+          43
+        ],
+        [
+          7,
+          17,
+          43
+        ],
+        [
+          7,
+          19,
+          43
+        ],
+        [
+          7,
+          27,
+          43
+        ],
+        [
+          7,
+          27,
+          35
+        ],
+        [
+          7,
+          27,
+          33
+        ],
+        [
+          23,
+          27,
+          33
+        ],
+        [
+          23,
+          11,
+          33
+        ],
+        [
+          23,
+          43,
+          33
+        ],
+        [
+          23,
+          43,
+          1
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "profiles": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "quiet_event_step": 1,
+      "quiet_receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_quiet": false,
+      "receiver_view": 1,
+      "start": [
+        5,
+        23,
+        43
+      ],
+      "start_dfs": [
+        17,
+        23,
+        43
+      ],
+      "suffix_quiet": false,
+      "target_profile": [
+        2,
+        2
+      ],
+      "trace": [
+        {
+          "end": 0,
+          "kind": "anchor",
+          "label": 1,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        {
+          "child": 1,
+          "end": 0,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 4,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 5,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 1,
+          "kind": "role_transport"
+        },
+        {
+          "child": 4,
+          "kind": "role_transport"
+        },
+        {
+          "child": 5,
+          "kind": "role_transport"
+        },
+        {
+          "end": 13,
+          "kind": "transport_complete"
+        }
+      ],
+      "tree": [
+        [
+          [],
+          []
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "expected_end": [
+        23,
+        1,
+        43
+      ],
+      "expected_end_dfs": [
+        23,
+        1,
+        43
+      ],
+      "failure": null,
+      "first_post_event_move": {
+        "add": true,
+        "node": 1,
+        "view": 0
+      },
+      "first_receiver_change": {
+        "after": [
+          19,
+          43,
+          7
+        ],
+        "before": [
+          19,
+          43,
+          23
+        ],
+        "move": {
+          "add": false,
+          "node": 4,
+          "view": 2
+        },
+        "step": 4
+      },
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "path": [
+        [
+          5,
+          43,
+          23
+        ],
+        [
+          1,
+          43,
+          23
+        ],
+        [
+          3,
+          43,
+          23
+        ],
+        [
+          19,
+          43,
+          23
+        ],
+        [
+          19,
+          43,
+          7
+        ],
+        [
+          19,
+          43,
+          5
+        ],
+        [
+          19,
+          43,
+          7
+        ],
+        [
+          19,
+          43,
+          39
+        ],
+        [
+          19,
+          11,
+          39
+        ],
+        [
+          19,
+          9,
+          39
+        ],
+        [
+          23,
+          9,
+          39
+        ],
+        [
+          23,
+          9,
+          35
+        ],
+        [
+          23,
+          9,
+          43
+        ],
+        [
+          23,
+          1,
+          43
+        ]
+      ],
+      "path_check_failure": null,
+      "path_check_peaks": [
+        0,
+        0,
+        0
+      ],
+      "path_dfs": [
+        [
+          17,
+          43,
+          23
+        ],
+        [
+          1,
+          43,
+          23
+        ],
+        [
+          3,
+          43,
+          23
+        ],
+        [
+          7,
+          43,
+          23
+        ],
+        [
+          7,
+          43,
+          19
+        ],
+        [
+          7,
+          43,
+          17
+        ],
+        [
+          7,
+          43,
+          19
+        ],
+        [
+          7,
+          43,
+          27
+        ],
+        [
+          7,
+          35,
+          27
+        ],
+        [
+          7,
+          33,
+          27
+        ],
+        [
+          23,
+          33,
+          27
+        ],
+        [
+          23,
+          33,
+          11
+        ],
+        [
+          23,
+          33,
+          43
+        ],
+        [
+          23,
+          1,
+          43
+        ]
+      ],
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "profiles": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "quiet_event_step": 1,
+      "quiet_receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_quiet": false,
+      "receiver_view": 2,
+      "start": [
+        5,
+        43,
+        23
+      ],
+      "start_dfs": [
+        17,
+        43,
+        23
+      ],
+      "suffix_quiet": false,
+      "target_profile": [
+        2,
+        2
+      ],
+      "trace": [
+        {
+          "end": 0,
+          "kind": "anchor",
+          "label": 2,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        {
+          "child": 1,
+          "end": 0,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 4,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 5,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 1,
+          "kind": "role_transport"
+        },
+        {
+          "child": 4,
+          "kind": "role_transport"
+        },
+        {
+          "child": 5,
+          "kind": "role_transport"
+        },
+        {
+          "end": 13,
+          "kind": "transport_complete"
+        }
+      ],
+      "tree": [
+        [
+          [],
+          []
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "expected_end": [
+        43,
+        23,
+        1
+      ],
+      "expected_end_dfs": [
+        43,
+        23,
+        1
+      ],
+      "failure": null,
+      "first_post_event_move": {
+        "add": true,
+        "node": 1,
+        "view": 1
+      },
+      "first_receiver_change": {
+        "after": [
+          7,
+          19,
+          43
+        ],
+        "before": [
+          23,
+          19,
+          43
+        ],
+        "move": {
+          "add": false,
+          "node": 4,
+          "view": 0
+        },
+        "step": 4
+      },
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "path": [
+        [
+          23,
+          5,
+          43
+        ],
+        [
+          23,
+          1,
+          43
+        ],
+        [
+          23,
+          3,
+          43
+        ],
+        [
+          23,
+          19,
+          43
+        ],
+        [
+          7,
+          19,
+          43
+        ],
+        [
+          5,
+          19,
+          43
+        ],
+        [
+          7,
+          19,
+          43
+        ],
+        [
+          39,
+          19,
+          43
+        ],
+        [
+          39,
+          19,
+          11
+        ],
+        [
+          39,
+          19,
+          9
+        ],
+        [
+          39,
+          23,
+          9
+        ],
+        [
+          35,
+          23,
+          9
+        ],
+        [
+          43,
+          23,
+          9
+        ],
+        [
+          43,
+          23,
+          1
+        ]
+      ],
+      "path_check_failure": null,
+      "path_check_peaks": [
+        0,
+        0,
+        0
+      ],
+      "path_dfs": [
+        [
+          23,
+          17,
+          43
+        ],
+        [
+          23,
+          1,
+          43
+        ],
+        [
+          23,
+          3,
+          43
+        ],
+        [
+          23,
+          7,
+          43
+        ],
+        [
+          19,
+          7,
+          43
+        ],
+        [
+          17,
+          7,
+          43
+        ],
+        [
+          19,
+          7,
+          43
+        ],
+        [
+          27,
+          7,
+          43
+        ],
+        [
+          27,
+          7,
+          35
+        ],
+        [
+          27,
+          7,
+          33
+        ],
+        [
+          27,
+          23,
+          33
+        ],
+        [
+          11,
+          23,
+          33
+        ],
+        [
+          43,
+          23,
+          33
+        ],
+        [
+          43,
+          23,
+          1
+        ]
+      ],
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "profiles": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "quiet_event_step": 1,
+      "quiet_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_quiet": false,
+      "receiver_view": 0,
+      "start": [
+        23,
+        5,
+        43
+      ],
+      "start_dfs": [
+        23,
+        17,
+        43
+      ],
+      "suffix_quiet": false,
+      "target_profile": [
+        2,
+        2
+      ],
+      "trace": [
+        {
+          "end": 0,
+          "kind": "anchor",
+          "label": 0,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        {
+          "child": 1,
+          "end": 0,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 4,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 5,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 1,
+          "kind": "role_transport"
+        },
+        {
+          "child": 4,
+          "kind": "role_transport"
+        },
+        {
+          "child": 5,
+          "kind": "role_transport"
+        },
+        {
+          "end": 13,
+          "kind": "transport_complete"
+        }
+      ],
+      "tree": [
+        [
+          [],
+          []
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "expected_end": [
+        1,
+        23,
+        43
+      ],
+      "expected_end_dfs": [
+        1,
+        23,
+        43
+      ],
+      "failure": null,
+      "first_post_event_move": {
+        "add": true,
+        "node": 1,
+        "view": 1
+      },
+      "first_receiver_change": {
+        "after": [
+          43,
+          19,
+          7
+        ],
+        "before": [
+          43,
+          19,
+          23
+        ],
+        "move": {
+          "add": false,
+          "node": 4,
+          "view": 2
+        },
+        "step": 4
+      },
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "path": [
+        [
+          43,
+          5,
+          23
+        ],
+        [
+          43,
+          1,
+          23
+        ],
+        [
+          43,
+          3,
+          23
+        ],
+        [
+          43,
+          19,
+          23
+        ],
+        [
+          43,
+          19,
+          7
+        ],
+        [
+          43,
+          19,
+          5
+        ],
+        [
+          43,
+          19,
+          7
+        ],
+        [
+          43,
+          19,
+          39
+        ],
+        [
+          11,
+          19,
+          39
+        ],
+        [
+          9,
+          19,
+          39
+        ],
+        [
+          9,
+          23,
+          39
+        ],
+        [
+          9,
+          23,
+          35
+        ],
+        [
+          9,
+          23,
+          43
+        ],
+        [
+          1,
+          23,
+          43
+        ]
+      ],
+      "path_check_failure": null,
+      "path_check_peaks": [
+        0,
+        0,
+        0
+      ],
+      "path_dfs": [
+        [
+          43,
+          17,
+          23
+        ],
+        [
+          43,
+          1,
+          23
+        ],
+        [
+          43,
+          3,
+          23
+        ],
+        [
+          43,
+          7,
+          23
+        ],
+        [
+          43,
+          7,
+          19
+        ],
+        [
+          43,
+          7,
+          17
+        ],
+        [
+          43,
+          7,
+          19
+        ],
+        [
+          43,
+          7,
+          27
+        ],
+        [
+          35,
+          7,
+          27
+        ],
+        [
+          33,
+          7,
+          27
+        ],
+        [
+          33,
+          23,
+          27
+        ],
+        [
+          33,
+          23,
+          11
+        ],
+        [
+          33,
+          23,
+          43
+        ],
+        [
+          1,
+          23,
+          43
+        ]
+      ],
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "profiles": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "quiet_event_step": 1,
+      "quiet_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_quiet": false,
+      "receiver_view": 2,
+      "start": [
+        43,
+        5,
+        23
+      ],
+      "start_dfs": [
+        43,
+        17,
+        23
+      ],
+      "suffix_quiet": false,
+      "target_profile": [
+        2,
+        2
+      ],
+      "trace": [
+        {
+          "end": 0,
+          "kind": "anchor",
+          "label": 2,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        {
+          "child": 1,
+          "end": 0,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 4,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 5,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 1,
+          "kind": "role_transport"
+        },
+        {
+          "child": 4,
+          "kind": "role_transport"
+        },
+        {
+          "child": 5,
+          "kind": "role_transport"
+        },
+        {
+          "end": 13,
+          "kind": "transport_complete"
+        }
+      ],
+      "tree": [
+        [
+          [],
+          []
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "expected_end": [
+        43,
+        1,
+        23
+      ],
+      "expected_end_dfs": [
+        43,
+        1,
+        23
+      ],
+      "failure": null,
+      "first_post_event_move": {
+        "add": true,
+        "node": 1,
+        "view": 2
+      },
+      "first_receiver_change": {
+        "after": [
+          7,
+          43,
+          19
+        ],
+        "before": [
+          23,
+          43,
+          19
+        ],
+        "move": {
+          "add": false,
+          "node": 4,
+          "view": 0
+        },
+        "step": 4
+      },
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "path": [
+        [
+          23,
+          43,
+          5
+        ],
+        [
+          23,
+          43,
+          1
+        ],
+        [
+          23,
+          43,
+          3
+        ],
+        [
+          23,
+          43,
+          19
+        ],
+        [
+          7,
+          43,
+          19
+        ],
+        [
+          5,
+          43,
+          19
+        ],
+        [
+          7,
+          43,
+          19
+        ],
+        [
+          39,
+          43,
+          19
+        ],
+        [
+          39,
+          11,
+          19
+        ],
+        [
+          39,
+          9,
+          19
+        ],
+        [
+          39,
+          9,
+          23
+        ],
+        [
+          35,
+          9,
+          23
+        ],
+        [
+          43,
+          9,
+          23
+        ],
+        [
+          43,
+          1,
+          23
+        ]
+      ],
+      "path_check_failure": null,
+      "path_check_peaks": [
+        0,
+        0,
+        0
+      ],
+      "path_dfs": [
+        [
+          23,
+          43,
+          17
+        ],
+        [
+          23,
+          43,
+          1
+        ],
+        [
+          23,
+          43,
+          3
+        ],
+        [
+          23,
+          43,
+          7
+        ],
+        [
+          19,
+          43,
+          7
+        ],
+        [
+          17,
+          43,
+          7
+        ],
+        [
+          19,
+          43,
+          7
+        ],
+        [
+          27,
+          43,
+          7
+        ],
+        [
+          27,
+          35,
+          7
+        ],
+        [
+          27,
+          33,
+          7
+        ],
+        [
+          27,
+          33,
+          23
+        ],
+        [
+          11,
+          33,
+          23
+        ],
+        [
+          43,
+          33,
+          23
+        ],
+        [
+          43,
+          1,
+          23
+        ]
+      ],
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "profiles": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "quiet_event_step": 1,
+      "quiet_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_quiet": false,
+      "receiver_view": 0,
+      "start": [
+        23,
+        43,
+        5
+      ],
+      "start_dfs": [
+        23,
+        43,
+        17
+      ],
+      "suffix_quiet": false,
+      "target_profile": [
+        2,
+        2
+      ],
+      "trace": [
+        {
+          "end": 0,
+          "kind": "anchor",
+          "label": 0,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        {
+          "child": 1,
+          "end": 0,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 4,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 5,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 1,
+          "kind": "role_transport"
+        },
+        {
+          "child": 4,
+          "kind": "role_transport"
+        },
+        {
+          "child": 5,
+          "kind": "role_transport"
+        },
+        {
+          "end": 13,
+          "kind": "transport_complete"
+        }
+      ],
+      "tree": [
+        [
+          [],
+          []
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "expected_end": [
+        1,
+        43,
+        23
+      ],
+      "expected_end_dfs": [
+        1,
+        43,
+        23
+      ],
+      "failure": null,
+      "first_post_event_move": {
+        "add": true,
+        "node": 1,
+        "view": 2
+      },
+      "first_receiver_change": {
+        "after": [
+          43,
+          7,
+          19
+        ],
+        "before": [
+          43,
+          23,
+          19
+        ],
+        "move": {
+          "add": false,
+          "node": 4,
+          "view": 1
+        },
+        "step": 4
+      },
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "path": [
+        [
+          43,
+          23,
+          5
+        ],
+        [
+          43,
+          23,
+          1
+        ],
+        [
+          43,
+          23,
+          3
+        ],
+        [
+          43,
+          23,
+          19
+        ],
+        [
+          43,
+          7,
+          19
+        ],
+        [
+          43,
+          5,
+          19
+        ],
+        [
+          43,
+          7,
+          19
+        ],
+        [
+          43,
+          39,
+          19
+        ],
+        [
+          11,
+          39,
+          19
+        ],
+        [
+          9,
+          39,
+          19
+        ],
+        [
+          9,
+          39,
+          23
+        ],
+        [
+          9,
+          35,
+          23
+        ],
+        [
+          9,
+          43,
+          23
+        ],
+        [
+          1,
+          43,
+          23
+        ]
+      ],
+      "path_check_failure": null,
+      "path_check_peaks": [
+        0,
+        0,
+        0
+      ],
+      "path_dfs": [
+        [
+          43,
+          23,
+          17
+        ],
+        [
+          43,
+          23,
+          1
+        ],
+        [
+          43,
+          23,
+          3
+        ],
+        [
+          43,
+          23,
+          7
+        ],
+        [
+          43,
+          19,
+          7
+        ],
+        [
+          43,
+          17,
+          7
+        ],
+        [
+          43,
+          19,
+          7
+        ],
+        [
+          43,
+          27,
+          7
+        ],
+        [
+          35,
+          27,
+          7
+        ],
+        [
+          33,
+          27,
+          7
+        ],
+        [
+          33,
+          27,
+          23
+        ],
+        [
+          33,
+          11,
+          23
+        ],
+        [
+          33,
+          43,
+          23
+        ],
+        [
+          1,
+          43,
+          23
+        ]
+      ],
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "profiles": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "quiet_event_step": 1,
+      "quiet_receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_quiet": false,
+      "receiver_view": 1,
+      "start": [
+        43,
+        23,
+        5
+      ],
+      "start_dfs": [
+        43,
+        23,
+        17
+      ],
+      "suffix_quiet": false,
+      "target_profile": [
+        2,
+        2
+      ],
+      "trace": [
+        {
+          "end": 0,
+          "kind": "anchor",
+          "label": 1,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        {
+          "child": 1,
+          "end": 0,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 4,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 5,
+          "end": 1,
+          "kind": "child_normalization"
+        },
+        {
+          "child": 1,
+          "kind": "role_transport"
+        },
+        {
+          "child": 4,
+          "kind": "role_transport"
+        },
+        {
+          "child": 5,
+          "kind": "role_transport"
+        },
+        {
+          "end": 13,
+          "kind": "transport_complete"
+        }
+      ],
+      "tree": [
+        [
+          [],
+          []
+        ],
+        [],
+        []
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "arm": "active",
+      "before": [
+        1,
+        23,
+        47
+      ],
+      "factor": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receiver_view": 1,
+      "source_node": 2,
+      "source_view": 2
+    },
+    {
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "arm": "quiet",
+      "before": [
+        5,
+        23,
+        43
+      ],
+      "factor": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_view": 1,
+      "source_node": 2,
+      "source_view": 0
+    },
+    {
+      "after": [
+        1,
+        43,
+        23
+      ],
+      "arm": "active",
+      "before": [
+        1,
+        47,
+        23
+      ],
+      "factor": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receiver_view": 2,
+      "source_node": 2,
+      "source_view": 1
+    },
+    {
+      "after": [
+        1,
+        43,
+        23
+      ],
+      "arm": "quiet",
+      "before": [
+        5,
+        43,
+        23
+      ],
+      "factor": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_view": 2,
+      "source_node": 2,
+      "source_view": 0
+    },
+    {
+      "after": [
+        23,
+        1,
+        43
+      ],
+      "arm": "active",
+      "before": [
+        23,
+        1,
+        47
+      ],
+      "factor": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receiver_view": 0,
+      "source_node": 2,
+      "source_view": 2
+    },
+    {
+      "after": [
+        23,
+        1,
+        43
+      ],
+      "arm": "quiet",
+      "before": [
+        23,
+        5,
+        43
+      ],
+      "factor": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_view": 0,
+      "source_node": 2,
+      "source_view": 1
+    },
+    {
+      "after": [
+        43,
+        1,
+        23
+      ],
+      "arm": "active",
+      "before": [
+        47,
+        1,
+        23
+      ],
+      "factor": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receiver_view": 2,
+      "source_node": 2,
+      "source_view": 0
+    },
+    {
+      "after": [
+        43,
+        1,
+        23
+      ],
+      "arm": "quiet",
+      "before": [
+        43,
+        5,
+        23
+      ],
+      "factor": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_view": 2,
+      "source_node": 2,
+      "source_view": 1
+    },
+    {
+      "after": [
+        23,
+        43,
+        1
+      ],
+      "arm": "active",
+      "before": [
+        23,
+        47,
+        1
+      ],
+      "factor": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 1,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receiver_view": 0,
+      "source_node": 2,
+      "source_view": 1
+    },
+    {
+      "after": [
+        23,
+        43,
+        1
+      ],
+      "arm": "quiet",
+      "before": [
+        23,
+        43,
+        5
+      ],
+      "factor": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_view": 0,
+      "source_node": 2,
+      "source_view": 2
+    },
+    {
+      "after": [
+        43,
+        23,
+        1
+      ],
+      "arm": "active",
+      "before": [
+        47,
+        23,
+        1
+      ],
+      "factor": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                2,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 0,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 1,
+            "trigger": true,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 0,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 1,
+        "trigger": true,
+        "version": "16.26"
+      },
+      "receiver_view": 1,
+      "source_node": 2,
+      "source_view": 0
+    },
+    {
+      "after": [
+        43,
+        23,
+        1
+      ],
+      "arm": "quiet",
+      "before": [
+        43,
+        23,
+        5
+      ],
+      "factor": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "steps": [
+          {
+            "after": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                3,
+                5
+              ],
+              [
+                0,
+                1,
+                2,
+                4
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 2,
+            "leaf": 2,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          }
+        ],
+        "version": "16.26"
+      },
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "profile_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "receipt": {
+        "after": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "before": [
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "delta_h": 0,
+        "genesis": "v16.26-common-genesis",
+        "h_after": 2,
+        "h_before": 2,
+        "index": 2,
+        "leaf": 2,
+        "parent": 0,
+        "parents": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "tau_after": 2,
+        "tau_before": 2,
+        "trigger": false,
+        "version": "16.26"
+      },
+      "receiver_view": 1,
+      "source_node": 2,
+      "source_view": 2
+    }
+  ],
+  "schema_version": 1,
+  "vertex_map": [
+    0,
+    1,
+    4,
+    5,
+    2,
+    3
+  ]
+}

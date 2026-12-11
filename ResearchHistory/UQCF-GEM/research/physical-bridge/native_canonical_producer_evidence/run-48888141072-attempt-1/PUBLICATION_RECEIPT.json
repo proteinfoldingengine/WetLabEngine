@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "evidence_commit": "43c25b4d6af58f50821258d4ba7b9ae3a62797ec",
+  "verified_evidence_tree": "a5d9e062e3aa883fbdb172e2f184dccfaeec93a1",
+  "science_commit": "2909b98a3ba412bf2930360592584af0013bcea3",
+  "science_subtree_unchanged": "7614937c3ff7ce73bf89be427309f196a760870c",
+  "published_files_read_back": 62,
+  "all_published_blobs_match": true,
+  "exact_artifact_reconstructible": true,
+  "artifact_sha256": "026d79d3a98ca4ce317527a518291db808155b35e8c6374823e6e03c765cad69",
+  "artifact_parts": 43,
+  "run_id": 48888141072,
+  "run_attempt": 1,
+  "artifact_id": 16575396765,
+  "external_verdict": "ACCEPTED",
+  "native_bridge_status": "NOT_DERIVED",
+  "complete_native_example_qualified": false,
+  "full_stack_validation": false,
+  "merged": false
+}

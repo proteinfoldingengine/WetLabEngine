@@ -1,0 +1,55 @@
+{
+  "files": [
+    {
+      "bytes": 2475,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_response.py",
+      "git_blob": "937325efc761d988d3cf34eb3378035a610e0773",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_response.py",
+      "sha256": "8a0d73952bb2c61cf68ed2748968252f3b82f38dcf369371af5c6bd044719fd1",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 13575,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/PROOFS.md",
+      "git_blob": "a21acad73c80cb748f2e42c244f6db53146c2bf2",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/PROOFS.md",
+      "sha256": "d14ff5103268cd83521cf3e43821ecc080dd54b4a15af8899cafa6f09d7277ac",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 9516,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/TYPE_LEDGER.md",
+      "git_blob": "aa2d66adbfd552188dd3dec9270824fd605981d8",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/TYPE_LEDGER.md",
+      "sha256": "4a4d2868d22bdd468ba2688494091e5a620b39421e8d1e0e404665065866627a",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 2359,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/lineage.py",
+      "git_blob": "e95e3e978779164dd91f09b80e3389247e6320c2",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/lineage.py",
+      "sha256": "872977a8ef8bd5bd0c3d438ccf2c5309a7fb0600868200a28398aa57b9f4623c",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 5847,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "git_blob": "a056d636900db6ab8f9a7775dd75e7dd190e6fe8",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "sha256": "2af2a5170d22d64d7a11d38047a52044a96288b9831d8d672afc8dec601ffeee",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 6291,
+      "file": "source/ResearchHistory/UQCF-GEM/research/physical-bridge/P1_NATIVE_PRUNING_TYPING.md",
+      "git_blob": "230cd20e8db42b2538862b247a2b8383a98deaad",
+      "original_path": "ResearchHistory/UQCF-GEM/research/physical-bridge/P1_NATIVE_PRUNING_TYPING.md",
+      "sha256": "d5b3566b4951b21043f79f97c207b41cb64b49aa94dd5ce808b390f0fd0f9c77",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    }
+  ],
+  "scientific_execution": false,
+  "scope": "Minimal source appendix for native prefix-pruning typing, actual push-to-Jc-to-solve consumption, certificate-only adoption boundary, and fixed-six union/changed-view type comparison. Wider historical classifications in REPORT.md use the separately inventoried full53-source static screen.",
+  "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+}

@@ -1,0 +1,429 @@
+{
+  "files": [
+    {
+      "bytes": 2368,
+      "file": "source/ResearchHistory/UQCF-GEM/AGENTS.md",
+      "git_blob": "e5407215a81b914fc02f5c107333a2f0261634ee",
+      "original_path": "ResearchHistory/UQCF-GEM/AGENTS.md",
+      "sha256": "56d5ffb2d1f8f0d1a1660b6cc5b31ebae92b59fb48b547e7d47ea13f0bafdee0",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 17478,
+      "file": "source/ResearchHistory/UQCF-GEM/README.md",
+      "git_blob": "f75bd1620c441432c5ab5c8dca23e48866c628f6",
+      "original_path": "ResearchHistory/UQCF-GEM/README.md",
+      "sha256": "400e20fa711a20a29ac22b7a87fe3cc83362fd7103b04a468295b89084a9e90c",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 8487,
+      "file": "source/ResearchHistory/UQCF-GEM/V16_09-11_REPORT.md",
+      "git_blob": "206e74699bb198a572132c172698505e6251fd11",
+      "original_path": "ResearchHistory/UQCF-GEM/V16_09-11_REPORT.md",
+      "sha256": "e513f149e41b19da650f2211e620ce8e94e2752727b5a9043c460bc56eceafc1",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 3688,
+      "file": "source/ResearchHistory/UQCF-GEM/V16_21_REPORT.md",
+      "git_blob": "e7a271486e1706a05df4c5f5a992120b1a89fe61",
+      "original_path": "ResearchHistory/UQCF-GEM/V16_21_REPORT.md",
+      "sha256": "a84551bc5dcb6bf5454b23ffcb347aea470948d2d164941e99e96f01e660cb9d",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1093,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/ancestral_span.py",
+      "git_blob": "ffd6d619a6ee2ccc82d894a129ab526080a69b87",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/ancestral_span.py",
+      "sha256": "9d5a10c5772111c65420e00ba670693386e45caa92a648a480261795cc052e08",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1607,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/augmented_lineage.py",
+      "git_blob": "ae2ca6d30368df2199fdf5bae69a4e8232be73d4",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/augmented_lineage.py",
+      "sha256": "a7710d3f05e1fce43df2c8abaa00f00bf0c27dc89d7b0b8472641c38f609d7ef",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1111,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/genesis_base.py",
+      "git_blob": "ce58710ad17d8f7a48168d278b2d9337344a7652",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/genesis_base.py",
+      "sha256": "dcf363016d841f9060c49875ebefb06acabf3b7ff7b6cd5dcf5d8086cf1074e8",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1142,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/identity_correspondence.py",
+      "git_blob": "6bd870c7473adde0222c44275040bb7f897b1991",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/identity_correspondence.py",
+      "sha256": "6d2196061291b1a42f12592d0db0b1e916b0250efbfd9af1761bb9d587d19af4",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1463,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/intrinsic_defect_class.py",
+      "git_blob": "4a4b30e5a03a76d2942a9630323da6f1dbbc9682",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/intrinsic_defect_class.py",
+      "sha256": "943f765961e0747b1cbe9767f012e13d73496fda41120a451017f74d509f7391",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1268,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/ledger_address_equivalence.py",
+      "git_blob": "dabd3d4b0db96c59444509f64a2ff19a68c0ccbe",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/ledger_address_equivalence.py",
+      "sha256": "88b33a5895da4a770a0ed6faeb30901a9062b91033b1758e87d76758951d2a84",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1245,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/lineage_laplacian.py",
+      "git_blob": "997aaf513befa8bca2bbe20ca5716b4c8555191a",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/lineage_laplacian.py",
+      "sha256": "c96dbfa64e0f38c642c01bab34d41ef16c026525ef40a75e06dc01d1170c3ac0",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1411,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/lineage_schema.py",
+      "git_blob": "cd980f43344802cc612dd74cbc30faac474f4181",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/lineage_schema.py",
+      "sha256": "be34ef4991b5d95133cc504f0b45b692b54b7f8133d65eb9e7ea233cd4598203",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 92,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/print_pruning_response.py",
+      "git_blob": "63388c36d665d3edc45000f66ba8e6e24e889a33",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/print_pruning_response.py",
+      "sha256": "543b8fdc17f164330b11374e3d1414e7459b57b005faf999058f661113b689d5",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1421,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/product_identity.py",
+      "git_blob": "71789269bcf8324e4610e399a2f1601d88c0b968",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/product_identity.py",
+      "sha256": "b74f5f048a9c1f979ba40d420c329dc488c5ca055a3b6b6f11a878da5d36307f",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 9877,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_consistency_audit.py",
+      "git_blob": "94d946dfc5fb5aa150834a807eb35c29b3133604",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_consistency_audit.py",
+      "sha256": "9da44152981076bb1ea4b4f482a524cca6d01ae4d09081d13d92d18805c45820",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1495,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_defect_cocycle.py",
+      "git_blob": "e36f7fe7b7c7ed3964ce9a83eae9db60f152c700",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_defect_cocycle.py",
+      "sha256": "725c06c6f55392774fecce859345c8f8208782599f2c7c9fca3d4ec8c059cc9a",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1981,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_intertwining_theorem.py",
+      "git_blob": "a0cd3b52c201b3b0545419225ea65ab9e6ff89df",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_intertwining_theorem.py",
+      "sha256": "e36e09b8a62f050e54e8b963561bfb2052b132f60999315a4f5604a7369538e3",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 2046,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_measure_robustness.py",
+      "git_blob": "8d09262d0a7224c39ab1b04dc782f003a302551b",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_measure_robustness.py",
+      "sha256": "cb288763c9bb43981d6a57ed53eb29cae6a6298e19dae36a8f022d5c5112396b",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1516,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_morphism.py",
+      "git_blob": "2540fd6f2f286572a0a00b88db92eb71d6373706",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_morphism.py",
+      "sha256": "33cb785114645d114578766f4378d33c67e930b686fab98a09e6e3dcce6f331f",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 2475,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_response.py",
+      "git_blob": "937325efc761d988d3cf34eb3378035a610e0773",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_response.py",
+      "sha256": "8a0d73952bb2c61cf68ed2748968252f3b82f38dcf369371af5c6bd044719fd1",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1210,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/retained_amplitude.py",
+      "git_blob": "1cd7c0545f75b0cf0387550117e2028d1f7378d7",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/retained_amplitude.py",
+      "sha256": "77451fa3609e1fa3666aa7b325fbcc702ce06c334c3c4e5713d5838e1bd8d100",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1463,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/retained_incidence.py",
+      "git_blob": "79cdd8cb96eed570d0d06126b68b97657d4d9ec0",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/retained_incidence.py",
+      "sha256": "5c90c250618d9d2c300985f1bff69af7013a2b2a7279b6df7714a5efc9a81189",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1290,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/retained_morphism.py",
+      "git_blob": "41fcec6b4873c9588e3fc2ba4c8bf2cc2c9d5724",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/retained_morphism.py",
+      "sha256": "469faee4aff2bd4a898bfce5c48c909511335e7b6cf1caaedbba515945b4a48b",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1367,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/scalar_lineage_audit.py",
+      "git_blob": "ed61959b2c70a02e188e66372d26ae803e2d730d",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/scalar_lineage_audit.py",
+      "sha256": "79cdb939f69b54d597813aad3778623a26904d8952314977209ca8474d790b96",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1508,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/source_lineage_localization.py",
+      "git_blob": "7afbeaac8cdedcdfbcfc517b93e2bc45c8aef7f1",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/source_lineage_localization.py",
+      "sha256": "b8d02b13c1378e9fac7de9e5389cb58dba5f4bdef0e4c9de0e97e885f2b70a82",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1534,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/source_pushforward.py",
+      "git_blob": "0219c09bd304c06e99559e0eb6f630732cc54426",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/source_pushforward.py",
+      "sha256": "4aed61137281674cc4a0485b4148a0ca47753b6b989ef95f8c1817218cf3b490",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 834,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_product_identity.py",
+      "git_blob": "5374a5a6e6dfa2725d79891031f827f2ec3a9ef8",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_product_identity.py",
+      "sha256": "fa514515ff78d6277dbd52994da26d79d6e22de9f5a1d71dfc5c7d0f6666c8fc",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 5081,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_consistency_audit.py",
+      "git_blob": "c92710017c99f6a872b80078121ea924bceae115",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_consistency_audit.py",
+      "sha256": "2c73691854fa82c4f23cb60bdd8d482a1d41c30f8b8b25fd086aac636f587d58",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 699,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_response.py",
+      "git_blob": "2de311e462bce988cb6d3fd467624fe5a0edff01",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_response.py",
+      "sha256": "f4ac9ac354c192844de38416e1bacc8c14c6409fdf7c8b969d82ff653747aa22",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 639,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_source_pushforward.py",
+      "git_blob": "980ebc983a43272043ac426693f6a1c17883eff3",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_source_pushforward.py",
+      "sha256": "ce925e2a0accdbd0090c5a2bc5bfbc8d51853a3a208e8b1c1ff1d53d5785c61d",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 2591,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.13F-foundational-closure/PREREGISTRATION.md",
+      "git_blob": "911c3e3ebaf446e1659bfcf23d2dc80920e2991f",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.13F-foundational-closure/PREREGISTRATION.md",
+      "sha256": "68b4cbba1a15e3c1f5419d3c3eec80e9c33c3a11732056947c7b7e5e0693622a",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 2354,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.13F-foundational-closure/RESULTS.md",
+      "git_blob": "fd7ed2b191ee7d65a457b594cb03f18d3be34914",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.13F-foundational-closure/RESULTS.md",
+      "sha256": "3ca7f41004f1fbe40e1029abc10eea5836687756bf09995c28afd29ab7953fad",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 2550,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.13F-foundational-closure/gate.py",
+      "git_blob": "778bdef17b130bf48b2c943401c54d5b46a095ba",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.13F-foundational-closure/gate.py",
+      "sha256": "541a25ba67e729dcf9fb2218df2335fb3d1a9096ad0728fc5175d6e4ed691548",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 680,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.13F-foundational-closure/test_gate.py",
+      "git_blob": "8cb7a53f71229fdb0d7c45016effbe67fd850902",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.13F-foundational-closure/test_gate.py",
+      "sha256": "a3dce9185a8850f6f459f6ba2fced4e60288addb5f0bf02b15e28525df96c624",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1407,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.14F-obstruction-carrier-closure/PREREGISTRATION.md",
+      "git_blob": "471c70de42a04eef5fac8ee2b6f473687c5f8f31",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.14F-obstruction-carrier-closure/PREREGISTRATION.md",
+      "sha256": "b93bceaf1fc6298b4729a2993dc4df221729c5f40f445ebf386df58e4e3b3c54",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1905,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.14F-obstruction-carrier-closure/RESULTS.md",
+      "git_blob": "8ac1dff8da3c76eb57a4b16d2ad7cbb642972d20",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.14F-obstruction-carrier-closure/RESULTS.md",
+      "sha256": "262e8eb1d9cab21f5910b6363a0b4e12dd9cc7829eb533265b40e18bf07d213f",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 2163,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.14F-obstruction-carrier-closure/gate.py",
+      "git_blob": "66114a597f29096d70fb0a548056922245604065",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.14F-obstruction-carrier-closure/gate.py",
+      "sha256": "5a0e3be06479274dbc3dd38c414dd77b09ea386dbf85ad469ef3730e6f468a95",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 688,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.14F-obstruction-carrier-closure/test_gate.py",
+      "git_blob": "02eee7bb694716bdedf439b7c32bc886e1ba0b94",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.14F-obstruction-carrier-closure/test_gate.py",
+      "sha256": "872835cfb6d54639b94601ff26bf272659ff99cda86e08ef17e82df644332068",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1264,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/PREREGISTRATION.md",
+      "git_blob": "5a8d8143bee74e14b773427d1dd25d91f136b958",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/PREREGISTRATION.md",
+      "sha256": "9fa93c5470dbab646ca50f8edc4248cea0882819e0d8e72ee85dd67f0171bfa9",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1896,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/RESULTS.md",
+      "git_blob": "39c6112d87c7c20d2babf8c92f0f958a76f5189b",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/RESULTS.md",
+      "sha256": "46fa8e58886fb656b426d2e602ec16766f9fdeeebaf17dc74ec30c311ead1df4",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 2861,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/gate.py",
+      "git_blob": "8b0ebe14f073437f3f5f97c3e750aa09fc86531a",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/gate.py",
+      "sha256": "d81fe6c85cc753be486c7cf3e89a8b63eae9cb5669a827c8bc97f1e8a75ef45d",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 612,
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/test_gate.py",
+      "git_blob": "7dd431a54c28385cc60c16693fa615ec691308b5",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/test_gate.py",
+      "sha256": "f35be9c8e82be43840044c72082051ac596acfede39165e98ccec2fd6f4e8a26",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 13575,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/PROOFS.md",
+      "git_blob": "a21acad73c80cb748f2e42c244f6db53146c2bf2",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/PROOFS.md",
+      "sha256": "d14ff5103268cd83521cf3e43821ecc080dd54b4a15af8899cafa6f09d7277ac",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 16062,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/RESULTS.md",
+      "git_blob": "9b1055eaab7d0133feb9f4aa1a7d329d7cd85d4e",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/RESULTS.md",
+      "sha256": "b5fd92a8ab150cfebf5ef9e06cced634505f3ebd07ff866236e69d070ec13a13",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 9516,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/TYPE_LEDGER.md",
+      "git_blob": "aa2d66adbfd552188dd3dec9270824fd605981d8",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/TYPE_LEDGER.md",
+      "sha256": "4a4d2868d22bdd468ba2688494091e5a620b39421e8d1e0e404665065866627a",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 1469,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/enumerate_cases.py",
+      "git_blob": "6f2d77d0ceb706acb19cc9adbac0ac6ccded7e65",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/enumerate_cases.py",
+      "sha256": "775b2d884d0fb004a308a8a8c6aeade7d1e33ac4e7c2ad76648c13b269c7dc02",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 937,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/exact_algebra.py",
+      "git_blob": "e351c4179d3a7b09d24259e6ad51db05de61b32c",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/exact_algebra.py",
+      "sha256": "434a5b6c0189e4100c81b6125fb4895acdb64b981b9a88c5063bc9cbc45de144",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 2359,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/lineage.py",
+      "git_blob": "e95e3e978779164dd91f09b80e3389247e6320c2",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/lineage.py",
+      "sha256": "872977a8ef8bd5bd0c3d438ccf2c5309a7fb0600868200a28398aa57b9f4623c",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 5847,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "git_blob": "a056d636900db6ab8f9a7775dd75e7dd190e6fe8",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "sha256": "2af2a5170d22d64d7a11d38047a52044a96288b9831d8d672afc8dec601ffeee",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 25804,
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/verify_certificates.py",
+      "git_blob": "d6d928982a65c1f72b4b9d3fc7e93c30653fed5f",
+      "original_path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/verify_certificates.py",
+      "sha256": "b41f7a7ca946ebb2d68948f8526f3a42f8ab8e1e8fe1078296211dfc23ed048d",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 6291,
+      "file": "source/ResearchHistory/UQCF-GEM/research/physical-bridge/P1_NATIVE_PRUNING_TYPING.md",
+      "git_blob": "230cd20e8db42b2538862b247a2b8383a98deaad",
+      "original_path": "ResearchHistory/UQCF-GEM/research/physical-bridge/P1_NATIVE_PRUNING_TYPING.md",
+      "sha256": "d5b3566b4951b21043f79f97c207b41cb64b49aa94dd5ce808b390f0fd0f9c77",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 7465,
+      "file": "source/ResearchHistory/UQCF-GEM/v13/v13.26/REPORT.md",
+      "git_blob": "9917085b211ca0e1f4737082227f55097cc72b66",
+      "original_path": "ResearchHistory/UQCF-GEM/v13/v13.26/REPORT.md",
+      "sha256": "3677e07ab0ea9c40b5f9615673736027834d93260d149419605535aa14996858",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    },
+    {
+      "bytes": 14247,
+      "file": "source/ResearchHistory/UQCF-GEM/v14/v14.04/REPORT.md",
+      "git_blob": "e5d9566bfc86c801d2933e63453d1800f60a675b",
+      "original_path": "ResearchHistory/UQCF-GEM/v14/v14.04/REPORT.md",
+      "sha256": "f1d12294883dd51ab196b0e99a41eb7e4ca91f8229eed63d9d84257f2b9e5998",
+      "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+    }
+  ],
+  "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+}

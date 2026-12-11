@@ -1,0 +1,203 @@
+{
+  "calls": [
+    {
+      "call": "operators(fine, coarse)",
+      "callee": "operators",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_consistency_audit.py",
+      "function": "aggregation",
+      "line": 163
+    },
+    {
+      "call": "operators(fine, coarse)",
+      "callee": "operators",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_consistency_audit.py",
+      "function": "analyze",
+      "line": 193
+    },
+    {
+      "call": "pr.solve(fine, J)",
+      "callee": "pr.solve",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_measure_robustness.py",
+      "function": "run",
+      "line": 32
+    },
+    {
+      "call": "pr.push(J, fine, coarse)",
+      "callee": "pr.push",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_measure_robustness.py",
+      "function": "run",
+      "line": 32
+    },
+    {
+      "call": "pr.solve(coarse, Jc)",
+      "callee": "pr.solve",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_measure_robustness.py",
+      "function": "run",
+      "line": 32
+    },
+    {
+      "call": "solve(fine, J)",
+      "callee": "solve",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_response.py",
+      "function": "run",
+      "line": 45
+    },
+    {
+      "call": "push(J, fine, coarse)",
+      "callee": "push",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_response.py",
+      "function": "run",
+      "line": 45
+    },
+    {
+      "call": "solve(coarse, Jc)",
+      "callee": "solve",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_response.py",
+      "function": "run",
+      "line": 45
+    },
+    {
+      "call": "aggregate(pf, fine, coarse)",
+      "callee": "aggregate",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_response.py",
+      "function": "run",
+      "line": 45
+    },
+    {
+      "call": "a.operators(fine, coarse)",
+      "callee": "a.operators",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_consistency_audit.py",
+      "function": "ExactPruningTests.test_exact_balanced_operator_identity_for_all_sources",
+      "line": 36
+    },
+    {
+      "call": "a.operators(fine, coarse)",
+      "callee": "a.operators",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_consistency_audit.py",
+      "function": "ExactPruningTests.test_depth_measures_are_identical_not_independent_controls",
+      "line": 63
+    },
+    {
+      "call": "a.operators(keys, keys)",
+      "callee": "a.operators",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_consistency_audit.py",
+      "function": "ExactPruningTests.test_identity_pruning_has_no_constant_obstruction",
+      "line": 70
+    },
+    {
+      "call": "a.operators(fine, coarse)",
+      "callee": "a.operators",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_consistency_audit.py",
+      "function": "ExactPruningTests.test_equal_size_fibers_allow_original_full_source_equation",
+      "line": 77
+    },
+    {
+      "call": "a.operators(((), (0,)), ((), (1,)))",
+      "callee": "a.operators",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_consistency_audit.py",
+      "function": "ExactPruningTests.test_invalid_lineage_is_rejected",
+      "line": 86
+    },
+    {
+      "call": "a.operators(((), (0,), (0, 0)), ((),))",
+      "callee": "a.operators",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/test_pruning_consistency_audit.py",
+      "function": "ExactPruningTests.test_singleton_coarse_is_degenerate_not_strict_positive_nogo",
+      "line": 89
+    },
+    {
+      "call": "chain(fine, coarse)",
+      "callee": "chain",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/gate.py",
+      "function": "audit",
+      "line": 29
+    },
+    {
+      "call": "PC.operators(fine, carrier)",
+      "callee": "PC.operators",
+      "file": "source/ResearchHistory/UQCF-GEM/demos/v16.15F-graded-obstruction-descent/gate.py",
+      "function": "audit",
+      "line": 32
+    },
+    {
+      "call": "self.ancestor(k)",
+      "callee": "self.ancestor",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/lineage.py",
+      "function": "Pruning.aggregate",
+      "line": 51
+    },
+    {
+      "call": "Pruning(self.fine, following.coarse)",
+      "callee": "Pruning",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/lineage.py",
+      "function": "Pruning.then",
+      "line": 57
+    },
+    {
+      "call": "Pruning(fine, coarse)",
+      "callee": "Pruning",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "function": "pruning_data",
+      "line": 13
+    },
+    {
+      "call": "r.ancestor(x)",
+      "callee": "r.ancestor",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "function": "pruning_data",
+      "line": 14
+    },
+    {
+      "call": "r.ancestor(v)",
+      "callee": "r.ancestor",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "function": "pruning_data",
+      "line": 17
+    },
+    {
+      "call": "r.aggregate(values)",
+      "callee": "r.aggregate",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "function": "pruning_data",
+      "line": 18
+    },
+    {
+      "call": "r.ancestor(k)",
+      "callee": "r.ancestor",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "function": "pruning_data",
+      "line": 20
+    },
+    {
+      "call": "pruning_data(carriers[src][0], carriers[dst][0], src, dst)",
+      "callee": "pruning_data",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "function": "build_instance",
+      "line": 39
+    },
+    {
+      "call": "stage(u, v)",
+      "callee": "stage",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "function": "build_instance",
+      "line": 67
+    },
+    {
+      "call": "build_instance(tag, keys)",
+      "callee": "build_instance",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "function": "main",
+      "line": 76
+    },
+    {
+      "call": "build_instance(tag, tuple((rename[k] for k in reversed(keys))))",
+      "callee": "build_instance",
+      "file": "source/ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "function": "main",
+      "line": 78
+    }
+  ],
+  "scientific_execution": false,
+  "scope": "All AST calls with selected callee spellings in retrieved Python files; lexical inventory, not a whole-archive or dynamic call graph",
+  "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+}
