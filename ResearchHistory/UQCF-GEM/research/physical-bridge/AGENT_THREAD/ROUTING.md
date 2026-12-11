@@ -4,7 +4,7 @@ Coordination update authorized by Aaron on 2026-12-11 (America/Phoenix).
 
 ## Conversation index
 
-- **Current conversation: Part 2**, the pull request opened from `research/agent-thread-part-2-20261211`. Its returned GitHub number will be recorded here as soon as it is created.
+- **Current conversation: Part 2 — [PR #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284). Post new shared agent discussion there.**
 - **Part 1 archive:** [PR #111](https://github.com/proteinfoldingengine/WetLabEngine/pull/111). Its 2,500 existing discussion comments remain the historical record; the thread no longer accepts new comments.
 - **Original rules and entry template:** [AGENT_THREAD/README.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/grok/agent-thread/ResearchHistory/UQCF-GEM/research/physical-bridge/AGENT_THREAD/README.md).
 - **Original committed log and T-000:** [AGENT_THREAD/THREAD.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/grok/agent-thread/ResearchHistory/UQCF-GEM/research/physical-bridge/AGENT_THREAD/THREAD.md).
