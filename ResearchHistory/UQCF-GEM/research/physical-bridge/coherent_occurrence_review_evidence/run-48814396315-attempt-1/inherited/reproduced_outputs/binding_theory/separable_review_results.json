@@ -1,0 +1,34 @@
+{
+  "carrier_dephasing_fixes_basis_and_support_but_not_all_coherent_states": true,
+  "joint_pinching_is_nonidentity_and_fixes_every_code_operator": true,
+  "nonscalar_product_code_fixer": {
+    "K_V_equals_V": true,
+    "TP_trace_budget": 9,
+    "trace_KdaggerK": "117/8"
+  },
+  "nonzero_product_code_annihilator_exists": true,
+  "orthogonal_record_counterexample_to_overbroad_claim": true,
+  "physical_connection_derived": false,
+  "record_basis_determinant": "sqrt(2)/2",
+  "record_gram": [
+    [
+      "1",
+      "1/2",
+      "1/2"
+    ],
+    [
+      "1/2",
+      "1",
+      "1/2"
+    ],
+    [
+      "1/2",
+      "1/2",
+      "1"
+    ]
+  ],
+  "review_scope": "exact controls plus independent symbolic proof; no exhaustive channel search",
+  "separable_full_domain_CPTP_exact_coherent_quietness_theorem": "accepted by independent proof review",
+  "source_blob": "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+  "status": "PASS"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "id": 16537977680,
+      "name": "coherent-occurrence-verification-1",
+      "size_in_bytes": 26210,
+      "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16537977680",
+      "archive_download_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16537977680/zip",
+      "expired": false,
+      "created_at": "2026-12-11T15:31:13Z",
+      "expires_at": "2027-03-11T15:30:55Z",
+      "updated_at": "2026-12-11T15:31:13Z",
+      "digest": "sha256:8c323b90121625722ac61976fabed59c2502fed4e68eb5babc0433d534712913",
+      "workflow_run": {
+        "id": 48814396315,
+        "repository_id": 1148068528,
+        "head_repository_id": 1148068528,
+        "head_branch": "research/coherent-occurrence-producer-20261211",
+        "head_sha": "53226571eaf6e624aba15856560c25c6f7af20b6"
+      }
+    },
+    {
+      "id": 16537819122,
+      "name": "coherent-occurrence-review-1",
+      "size_in_bytes": 381413,
+      "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16537819122",
+      "archive_download_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16537819122/zip",
+      "expired": false,
+      "created_at": "2026-12-11T15:32:18Z",
+      "expires_at": "2027-03-11T15:30:55Z",
+      "updated_at": "2026-12-11T15:32:18Z",
+      "digest": "sha256:8e65a9bb8daaea064087c47074e4c0366036ef2f8af7e74489af41a1c7f96465",
+      "workflow_run": {
+        "id": 48814396315,
+        "repository_id": 1148068528,
+        "head_repository_id": 1148068528,
+        "head_branch": "research/coherent-occurrence-producer-20261211",
+        "head_sha": "53226571eaf6e624aba15856560c25c6f7af20b6"
+      }
+    },
+    {
+      "id": 16536959427,
+      "name": "coherent-occurrence-inherited-1",
+      "size_in_bytes": 27743,
+      "url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16536959427",
+      "archive_download_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/artifacts/16536959427/zip",
+      "expired": false,
+      "created_at": "2026-12-11T15:31:17Z",
+      "expires_at": "2027-03-11T15:30:55Z",
+      "updated_at": "2026-12-11T15:31:17Z",
+      "digest": "sha256:b7f61eb07f9d226960676af8ea5c09010762275468f9850fef4c6933d851dd2f",
+      "workflow_run": {
+        "id": 48814396315,
+        "repository_id": 1148068528,
+        "head_repository_id": 1148068528,
+        "head_branch": "research/coherent-occurrence-producer-20261211",
+        "head_sha": "53226571eaf6e624aba15856560c25c6f7af20b6"
+      }
+    }
+  ]
+}

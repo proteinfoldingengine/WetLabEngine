@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "scientific_commit": "53226571eaf6e624aba15856560c25c6f7af20b6",
+  "evidence_commit": "6f747e7c2226116e8d8d390c727176a6ff1bb752",
+  "review_run": 48814396315,
+  "run_attempt": 1,
+  "reviewed_science_subtree": "273c5006f9e992e5e0251d7b1420dc280fc40fb9",
+  "science_subtree_unchanged": true,
+  "evidence_files_verified": 36,
+  "evidence_git_blobs_match_local_archive_manifest": true,
+  "workflow_unchanged": true,
+  "workflow_blob": "a4aecef3096771fa136876c5c862f7b5a1d0d2aa",
+  "downloaded_zip_sha256_verified_against_github_digests": true,
+  "all_nine_new_and_six_inherited_outputs_equal_local_frozen_bytes": true,
+  "all_review_artifact_hashes_verified": true,
+  "model_requested": "gemini-3.1-pro-preview",
+  "model_returned": "gemini-3.1-pro-preview",
+  "published_review_verdict": "ACCEPTED",
+  "native_bridge_status": "NOT_DERIVED",
+  "raw_response_sha256": "1a0b02bc6ab05d88852768c69fb6ecf0474cc06e5a34fa5e38bc4a9c144de8d8",
+  "scope": "Bounded audit acceptance; not physical derivation, all PR279-280 claims, or full foundations.",
+  "self_reference_excluded": "This receipt is created after archive readback and is excluded from ARCHIVE_MANIFEST.json."
+}

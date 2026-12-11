@@ -1,0 +1,17 @@
+{
+  "native_event_to_consumer_binding": "NOT_DERIVED",
+  "production_modules_blob_verified": 27,
+  "status": "PASS",
+  "target_production_call_counts": {
+    "history_algebra.branch_amplitude": 1,
+    "history_algebra.branch_state": 0,
+    "predictive_consumer.event_readings": 1,
+    "process_phase.coherent_port": 0,
+    "process_phase.loop_amplitude": 0,
+    "record_dilation.isometry_from_kraus": 0,
+    "record_dilation.pointer_probabilities": 0,
+    "record_dilation.pointer_state": 0
+  },
+  "test_and_verifier_files_blob_verified": 7,
+  "unchanged_original_test_functions_passed": 24
+}

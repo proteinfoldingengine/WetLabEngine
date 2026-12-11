@@ -1,0 +1,56 @@
+{
+  "P0P2_all_outcome_populations": {
+    "E": "2/9",
+    "S": "2/3",
+    "T": "1/9"
+  },
+  "Q_matrix_units": 36,
+  "candidate": "minimal_face_path(V@V.conj().T,1) with both outcomes",
+  "checks_passed": 118,
+  "direct_calls": {
+    "active_event_projectors": [
+      {
+        "call": "active_event_projectors()",
+        "file": "predictive_consumer.py",
+        "line": 38
+      },
+      {
+        "call": "active_event_projectors()",
+        "file": "predictive_consumer.py",
+        "line": 70
+      }
+    ],
+    "global_writer": [
+      {
+        "call": "global_writer(1, 0)",
+        "file": "event_commutant_handoff.py",
+        "line": 293
+      },
+      {
+        "call": "global_writer(2, 1)",
+        "file": "event_commutant_handoff.py",
+        "line": 294
+      }
+    ],
+    "isometry_from_kraus": [],
+    "minimal_face_path": []
+  },
+  "limitations": [
+    "Candidate caller is new audit code, not inherited.",
+    "Quiet family is the whole coherent image of V.",
+    "Separable theorem has the same full 9D input/output domain.",
+    "No shared entangled resource, quantum communication or postselection is included in SEP scope.",
+    "No physical occurrence, factor binding or receiver availability derived."
+  ],
+  "matched_readouts": [
+    "3/4",
+    "1/4"
+  ],
+  "native_binding": "NOT_DERIVED",
+  "product_stabilizer_hilbert_schmidt_squared": "259/12",
+  "quiet_matrix_units": 9,
+  "scope": "unnumbered exploratory audit; theorem proved in theorem.md, finite supporting controls only",
+  "source_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "source_modules_verified": 27,
+  "status": "PASS"
+}

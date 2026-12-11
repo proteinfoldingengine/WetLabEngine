@@ -1,0 +1,120 @@
+name: UQCF coherent occurrence source audit and review
+on:
+  push:
+    branches: [research/coherent-occurrence-producer-20261211]
+    paths:
+      - 'ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_occurrence_audit/**'
+      - '.github/workflows/uqcf-coherent-occurrence-audit.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: uqcf-coherent-occurrence-producer-20261211
+  cancel-in-progress: false
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONHASHSEED: '0'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  UQCF_WORKFLOW_SHA: ${{ github.workflow_sha }}
+jobs:
+  verification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_occurrence_audit
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install pinned source and exact-arithmetic dependencies
+        run: python -m pip install -r ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_occurrence_audit/requirements.txt
+      - name: Replay frozen audit and compare every declared result byte
+        run: |
+          python ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_occurrence_audit/verify.py \
+            --output-dir "${GITHUB_WORKSPACE}/coherent_occurrence_verification"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: coherent-occurrence-verification-${{ github.run_attempt }}
+          path: coherent_occurrence_verification
+          if-no-files-found: error
+          retention-days: 90
+          include-hidden-files: true
+  inherited:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            ResearchHistory/UQCF-GEM/research/physical-bridge/native_producer_boundary
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install inherited pinned dependencies
+        run: python -m pip install -r ResearchHistory/UQCF-GEM/research/physical-bridge/native_producer_boundary/requirements.txt
+      - name: Replay unchanged PR272 five commands and six frozen outputs
+        run: |
+          python ResearchHistory/UQCF-GEM/research/physical-bridge/native_producer_boundary/reproduce.py \
+            --output-dir "${GITHUB_WORKSPACE}/coherent_occurrence_inherited"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: coherent-occurrence-inherited-${{ github.run_attempt }}
+          path: coherent_occurrence_inherited
+          if-no-files-found: error
+          retention-days: 90
+          include-hidden-files: true
+  review:
+    needs: [verification, inherited]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_occurrence_audit
+            ResearchHistory/UQCF-GEM/research/physical-bridge/native_producer_boundary
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: coherent-occurrence-verification-${{ github.run_attempt }}
+          path: coherent_occurrence_verification
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: coherent-occurrence-inherited-${{ github.run_attempt }}
+          path: coherent_occurrence_inherited
+      - name: Independent Gemini bounded source and proof review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_occurrence_audit/review_driver.py \
+            --verification-dir "${GITHUB_WORKSPACE}/coherent_occurrence_verification" \
+            --inherited-dir "${GITHUB_WORKSPACE}/coherent_occurrence_inherited" \
+            --output-dir "${GITHUB_WORKSPACE}/coherent_occurrence_review"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: coherent-occurrence-review-${{ github.run_attempt }}
+          path: coherent_occurrence_review
+          if-no-files-found: error
+          retention-days: 90
+          include-hidden-files: true

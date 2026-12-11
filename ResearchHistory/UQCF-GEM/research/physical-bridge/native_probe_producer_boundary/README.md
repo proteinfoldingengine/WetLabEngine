@@ -31,3 +31,4 @@ The two corrections above replace inaccurate source-attribution and probability 
 
 ## Replay
 Run python check.py with SymPy. Executed output: PASS 124 exact assertions; 9 first-branch inequalities; equality witness in each surviving plane. Includes all six label orderings of ideal fallback POVM, all nine conditional branch inequalities, exact saturation witnesses and instrument normalization. External independent review pending. Native binding NOT_DERIVED.
+

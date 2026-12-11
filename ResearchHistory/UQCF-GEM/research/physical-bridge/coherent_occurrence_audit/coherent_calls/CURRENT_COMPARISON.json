@@ -1,0 +1,18 @@
+{
+  "source_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "comparison_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "comparison_commit_exists": true,
+  "comparison_commit_title": "UQCF Track Q v148: blank-bit repair and ratio bound are classical-shadow; no witness",
+  "parent_directory_entry_count": 653,
+  "target_directory_listed": false,
+  "direct_target_directory_response": {
+    "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+    "error_code": "NOT_FOUND",
+    "error_data": {
+      "message": "Not Found",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "404"
+    }
+  },
+  "interpretation": "The pinned Genesis source directory is absent at the comparison commit. This is not an unchanged-tree comparison and does not establish absence of other producer implementations at that commit."
+}

@@ -1,0 +1,23 @@
+{
+  "constructive_analysis": [
+    "The legacy v15.14/v15.15 implementation contains a genuine retained-record continuation. In the classical route, `advance` returns an immutable snapshot that `run` adopts. In the coherent route, `encoding` accumulates the coherent operator `W = event_gate @ W`, adopting the previous coherent encoding into the next one.",
+    "The PR281 bound is mathematically correct for the fixed-frame first-resolved-event contract. The gap N_ij - T_ij/2 >= 0 holds (eigenvalues 0, 1/4 for i=j and 0, 5/8 for i!=j), enforcing the wrong-probability sum >= true-probability / 2.",
+    "The saturation at true probability 1/2 is exactly achievable for a single side outcome using B_i = (5/9) P_ker(Gap), yielding wrong probabilities 1/8 and an equal-prior posterior of 2/3. The three separate saturation witnesses are correctly kept distinct from a simultaneous multi-outcome instrument.",
+    "The original `atomic_actualization.minimal_face_path(P_j, 1/2)` constructor exactly realizes the required side effect J^dagger J = |s_j><s_j|/4 when the tetrahedral plane P_j is supplied.",
+    "The 27-module call census confirms no direct production caller invokes `process_phase.coherent_port` or `record_dilation.isometry_from_kraus` within the inspected corpus.",
+    "The documentation corrections are verified: the tetrahedral source was located, and the complete continuation has constant probabilities (2/3, 1/6, 1/6) on its declared accepted family, not uniform probabilities."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The native physical event-to-domain/operation binding remains NOT_DERIVED. The legacy coherent producer relies on supplied event identities, memory slots, dependencies (READS), carrier, initial state, B2 strengths, and schedule.",
+    "The PR281 bound applies only to the first resolved coordinate-plane instrument in the fixed frame; it does not exclude pre-rotations, extra correlated copies, coherent recombination of first outcomes, or joint access to the retained original pointer.",
+    "The 27-module call census is restricted to direct AST calls in the declared frozen files and does not constitute an archive-wide or dynamic-dispatch absence theorem.",
+    "The legacy coherent quiet family (256-dimensional joint space) does not automatically establish a correspondence with the 9-dimensional qutrit record-carrier quiet family.",
+    "The conditional source identity minimal_face_path(P_j, 1/2) supplies one side effect when its projector and strength are supplied; it does not establish a caller selecting those arguments, a joint instrument with both side effects, actual probe access, or carrier invocation."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Identify an inherited rule assigning the native admissible preparations to the existing record model's input states, with receiver ownership and event correspondence justified independently of the desired response, or produce/constrain the event-to-record ownership/access relation itself.",
+  "verdict": "ACCEPTED"
+}
