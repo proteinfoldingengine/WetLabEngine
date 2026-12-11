@@ -1,0 +1,137 @@
+[
+  {
+    "path": "v15.18-invariant-completion/baseline/baseline/baseline/baseline/adaptive.py",
+    "sha": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.18-invariant-completion/baseline/baseline/baseline/baseline/vendor/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.18-invariant-completion/baseline/baseline/baseline/baseline/vendor/v1513.py",
+    "sha": "95d0303d617422d74e61ae017f0354233ec9454b",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.18-invariant-completion/baseline/baseline/baseline/coherent_records.py",
+    "sha": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.18-invariant-completion/baseline/baseline/recoverability.py",
+    "sha": "0a01d2eea4f0114b119fbb7beaf4619775c0f9f6",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.18-invariant-completion/baseline/retained_motion.py",
+    "sha": "e3e8ac11cd5a856c66763faa071957fd9a220b42",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.18-invariant-completion/completion.py",
+    "sha": "f50d12b46c72d564a4e69ebab38d477f147becba",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/baseline/adaptive.py",
+    "sha": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/baseline/vendor/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/baseline/vendor/v1513.py",
+    "sha": "95d0303d617422d74e61ae017f0354233ec9454b",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/coherent_records.py",
+    "sha": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/recoverability.py",
+    "sha": "0a01d2eea4f0114b119fbb7beaf4619775c0f9f6",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/retained_motion.py",
+    "sha": "e3e8ac11cd5a856c66763faa071957fd9a220b42",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/baseline/baseline/baseline/completion.py",
+    "sha": "f50d12b46c72d564a4e69ebab38d477f147becba",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/baseline/baseline/linear_module.py",
+    "sha": "4676902ef109cd1fb13b5e4da8e167631aef82a8",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/baseline/physical_predictor.py",
+    "sha": "e48f19de7c74d9c7dcf917a66bf7b06138fd36eb",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.21-record-readout/record_readout.py",
+    "sha": "6aeb57075d20936ba7a248eabff83c86736ed5eb",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.22-event-sufficient-retention/baseline/adaptive.py",
+    "sha": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.22-event-sufficient-retention/baseline/vendor/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.22-event-sufficient-retention/baseline/vendor/v1513.py",
+    "sha": "95d0303d617422d74e61ae017f0354233ec9454b",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.22-event-sufficient-retention/event_sufficiency.py",
+    "sha": "0d6f625cc398ce1cd3e2edeac93156ad7b6c5f8e",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.24-composition-gate/baseline/baseline/baseline/adaptive.py",
+    "sha": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.24-composition-gate/baseline/baseline/baseline/vendor/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.24-composition-gate/baseline/baseline/baseline/vendor/v1513.py",
+    "sha": "95d0303d617422d74e61ae017f0354233ec9454b",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.24-composition-gate/baseline/baseline/event_sufficiency.py",
+    "sha": "0d6f625cc398ce1cd3e2edeac93156ad7b6c5f8e",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.24-composition-gate/baseline/retention_family.py",
+    "sha": "7c5a412c5f3925ad3656b08ccb035e9516ec108a",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  },
+  {
+    "path": "v15.24-composition-gate/composition_gate.py",
+    "sha": "30f677476e923696f66a60e4db5834de93d0a1e9",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+  }
+]

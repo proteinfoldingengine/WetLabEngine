@@ -1,0 +1,605 @@
+[
+  {
+    "calls": [
+      "Counter",
+      "Counter(parents).values",
+      "all",
+      "answers.add",
+      "list",
+      "product",
+      "root_of",
+      "rows.keys",
+      "set",
+      "sorted",
+      "tuple",
+      "zip"
+    ],
+    "function": "parent_assignments",
+    "last_line": 40,
+    "line": 31,
+    "parameters": [
+      "rows",
+      "cap"
+    ],
+    "path": "source/pr186/replay.py"
+  },
+  {
+    "calls": [
+      "answers.add",
+      "available.difference",
+      "available.issuperset",
+      "blocks.keys",
+      "combinations",
+      "cover",
+      "frozenset",
+      "len",
+      "list",
+      "min",
+      "range",
+      "root_of",
+      "rows.items",
+      "rows.keys",
+      "set",
+      "sorted",
+      "tuple"
+    ],
+    "function": "block_partitions",
+    "last_line": 67,
+    "line": 43,
+    "parameters": [
+      "rows",
+      "cap"
+    ],
+    "path": "source/pr186/replay.py"
+  },
+  {
+    "calls": [
+      "atom.atomic",
+      "atom_verifier.verify_atomic",
+      "bool",
+      "dict",
+      "enumerate",
+      "len",
+      "moves.append",
+      "names.index",
+      "palette.index",
+      "producer.layout",
+      "producer.normalize",
+      "range",
+      "result.update",
+      "serialize",
+      "sorted",
+      "str",
+      "sum",
+      "verifier.model",
+      "verifier.path_check",
+      "verifier.profile_check",
+      "zip"
+    ],
+    "function": "native_run",
+    "last_line": 121,
+    "line": 90,
+    "parameters": [
+      "edges",
+      "rows",
+      "upper",
+      "reversed_children",
+      "palette",
+      "detail"
+    ],
+    "path": "source/pr186/replay.py"
+  },
+  {
+    "calls": [
+      "block_partitions",
+      "parent_assignments",
+      "sorted"
+    ],
+    "function": "completions",
+    "last_line": 35,
+    "line": 32,
+    "parameters": [
+      "rows"
+    ],
+    "path": "source/pr186/write.py"
+  },
+  {
+    "calls": [
+      "case",
+      "clone_verifier.verify_record",
+      "deepcopy",
+      "dict",
+      "frozenset",
+      "len",
+      "list",
+      "names.index",
+      "names.reverse",
+      "produce",
+      "range",
+      "sorted",
+      "tau",
+      "translate.items",
+      "zip"
+    ],
+    "function": "write",
+    "last_line": 60,
+    "line": 38,
+    "parameters": [
+      "rows",
+      "reverse_rows",
+      "reverse_labels"
+    ],
+    "path": "source/pr186/write.py"
+  },
+  {
+    "calls": [
+      "F",
+      "ValueError",
+      "ancestors",
+      "len",
+      "max",
+      "retained",
+      "scalars",
+      "set",
+      "tuple",
+      "validate",
+      "zip"
+    ],
+    "function": "push",
+    "last_line": 57,
+    "line": 50,
+    "parameters": [
+      "p",
+      "X",
+      "Y",
+      "values"
+    ],
+    "path": "source/v16.23/engine.py"
+  },
+  {
+    "calls": [
+      "case",
+      "code",
+      "enumerate",
+      "instances.append",
+      "print",
+      "relabel",
+      "shapes",
+      "str"
+    ],
+    "function": "produce",
+    "last_line": 179,
+    "line": 170,
+    "parameters": [
+      "limit",
+      "historical"
+    ],
+    "path": "source/v16.23/engine.py"
+  },
+  {
+    "calls": [
+      "any",
+      "h",
+      "len",
+      "list",
+      "map",
+      "need",
+      "parents",
+      "set",
+      "set().union",
+      "tau_at",
+      "trigger",
+      "tuple",
+      "type",
+      "view"
+    ],
+    "function": "atomic",
+    "last_line": 26,
+    "line": 24,
+    "parameters": [
+      "raw",
+      "before",
+      "index",
+      "leaf"
+    ],
+    "path": "source/v16.26/engine.py"
+  },
+  {
+    "calls": [
+      "all",
+      "any",
+      "atomic",
+      "enumerate",
+      "h",
+      "len",
+      "list",
+      "map",
+      "max",
+      "need",
+      "parents",
+      "set",
+      "set().union",
+      "steps.append",
+      "tuple",
+      "view",
+      "zip"
+    ],
+    "function": "factor",
+    "last_line": 36,
+    "line": 27,
+    "parameters": [
+      "raw",
+      "before",
+      "after"
+    ],
+    "path": "source/v16.26/engine.py"
+  },
+  {
+    "calls": [
+      "(repr((ys, i, leaf, d['tau_before'], d['tau_after'], d['h_before'], d['h_after'], d['trigger'])) + '\\n').encode",
+      "any",
+      "atomic",
+      "covers",
+      "dig.hexdigest",
+      "dig.update",
+      "enumerate",
+      "hashlib.sha256",
+      "hist.get",
+      "inst.append",
+      "list",
+      "repr",
+      "shapes"
+    ],
+    "function": "produce",
+    "last_line": 71,
+    "line": 59,
+    "parameters": [
+      "bound"
+    ],
+    "path": "source/v16.26/engine.py"
+  },
+  {
+    "calls": [
+      "ValueError",
+      "any",
+      "path.append",
+      "reversed",
+      "vertices"
+    ],
+    "function": "clear_role",
+    "last_line": 41,
+    "line": 35,
+    "parameters": [
+      "state",
+      "nodes",
+      "child",
+      "x",
+      "y",
+      "path"
+    ],
+    "path": "source/v16.53/producer.py"
+  },
+  {
+    "calls": [
+      "ConstructionFailure",
+      "ValueError",
+      "abs",
+      "any",
+      "clear_role",
+      "coordinate",
+      "data",
+      "len",
+      "list",
+      "next",
+      "path.append",
+      "range",
+      "roots",
+      "set",
+      "targets.items",
+      "trace.append",
+      "vertices",
+      "zip"
+    ],
+    "function": "lift_root_path",
+    "last_line": 70,
+    "line": 42,
+    "parameters": [
+      "state",
+      "tree",
+      "q",
+      "root_path",
+      "order",
+      "trace"
+    ],
+    "path": "source/v16.53/producer.py"
+  },
+  {
+    "calls": [
+      "ValueError",
+      "change",
+      "combinations",
+      "cross",
+      "data",
+      "enumerate",
+      "flat.index",
+      "len",
+      "list",
+      "next",
+      "normalize",
+      "normalize_four",
+      "palettes",
+      "path.append",
+      "range",
+      "replace",
+      "replace_role",
+      "require_exact_parent",
+      "roles.append",
+      "set",
+      "sum",
+      "support",
+      "swap",
+      "trace.append",
+      "transport_child",
+      "vertices",
+      "zip"
+    ],
+    "function": "_normalize",
+    "last_line": 202,
+    "line": 127,
+    "parameters": [
+      "state",
+      "t",
+      "k",
+      "q",
+      "order",
+      "trace",
+      "_record"
+    ],
+    "path": "source/v16.53/producer.py"
+  },
+  {
+    "calls": [
+      "ConstructionFailure",
+      "_normalize"
+    ],
+    "function": "normalize",
+    "last_line": 207,
+    "line": 204,
+    "parameters": [
+      "state",
+      "t",
+      "k",
+      "q",
+      "order",
+      "trace"
+    ],
+    "path": "source/v16.53/producer.py"
+  },
+  {
+    "calls": [
+      "child_call",
+      "cover.reconfigure",
+      "data",
+      "enumerate",
+      "len",
+      "lift_root_path",
+      "normalize",
+      "palettes",
+      "path.append",
+      "range",
+      "require_exact_parent",
+      "root_path.append",
+      "roots[i].add",
+      "roots[i].remove",
+      "set",
+      "sum",
+      "supports",
+      "trace.append",
+      "vertices"
+    ],
+    "function": "normalize_four",
+    "last_line": 255,
+    "line": 212,
+    "parameters": [
+      "current",
+      "t",
+      "k",
+      "q",
+      "P",
+      "trace",
+      "path"
+    ],
+    "path": "source/v16.53/producer.py"
+  },
+  {
+    "calls": [
+      "canonical",
+      "coordinate",
+      "encode_roots",
+      "feasibility.at_width",
+      "getattr",
+      "initial",
+      "isinstance",
+      "layout",
+      "list",
+      "mechanism_record",
+      "normalize",
+      "records.append",
+      "row.update",
+      "specs",
+      "str",
+      "tuple",
+      "type"
+    ],
+    "function": "produce",
+    "last_line": 322,
+    "line": 299,
+    "parameters": [],
+    "path": "source/v16.53/producer.py"
+  },
+  {
+    "calls": [
+      "(serial(obj) + '\\n').encode",
+      "self.digest.update",
+      "self.stream.write",
+      "serial"
+    ],
+    "function": "write",
+    "last_line": 44,
+    "line": 43,
+    "parameters": [
+      "self",
+      "obj"
+    ],
+    "path": "source/v16.54/campaign.py"
+  },
+  {
+    "calls": [
+      "Path",
+      "all",
+      "auxiliary_tau",
+      "clip",
+      "completed.append",
+      "dict",
+      "enumerate",
+      "facts['clones'].append",
+      "frozenset",
+      "len",
+      "math.isinf",
+      "plain",
+      "range",
+      "result",
+      "route.replace",
+      "sorted",
+      "tau",
+      "tuple",
+      "zip"
+    ],
+    "function": "clone_sequence",
+    "last_line": 129,
+    "line": 107,
+    "parameters": [
+      "c"
+    ],
+    "path": "source/v16.54/mechanisms.py"
+  },
+  {
+    "calls": [
+      "Path",
+      "clip",
+      "len",
+      "list",
+      "plain",
+      "range",
+      "result",
+      "route.reorder",
+      "route.replace",
+      "sorted",
+      "state",
+      "tuple"
+    ],
+    "function": "guards",
+    "last_line": 231,
+    "line": 210,
+    "parameters": [
+      "c"
+    ],
+    "path": "source/v16.54/mechanisms.py"
+  },
+  {
+    "calls": [
+      "RuntimeError",
+      "any",
+      "clear_role",
+      "dict",
+      "enumerate",
+      "frozenset",
+      "guards",
+      "len",
+      "load_clearance",
+      "masks.append",
+      "min",
+      "next",
+      "nodes.append",
+      "nodes[0].append",
+      "nodes[child].append",
+      "parent_boundaries.append",
+      "range",
+      "result",
+      "sorted",
+      "state",
+      "str",
+      "sum",
+      "supports.append",
+      "targets.items",
+      "trace.append",
+      "zip"
+    ],
+    "function": "native",
+    "last_line": 322,
+    "line": 296,
+    "parameters": [
+      "c"
+    ],
+    "path": "source/v16.54/mechanisms.py"
+  },
+  {
+    "calls": [
+      "ValueError",
+      "clone_sequence",
+      "degree_two",
+      "element",
+      "finite_support",
+      "guards",
+      "modules",
+      "native",
+      "packet_family",
+      "saturated",
+      "splitting"
+    ],
+    "function": "produce",
+    "last_line": 336,
+    "line": 325,
+    "parameters": [
+      "c"
+    ],
+    "path": "source/v16.54/mechanisms.py"
+  },
+  {
+    "calls": [
+      "Path",
+      "layers.append",
+      "len",
+      "list",
+      "map",
+      "max",
+      "result.join",
+      "shadow",
+      "tau"
+    ],
+    "function": "clip",
+    "last_line": 115,
+    "line": 104,
+    "parameters": [
+      "vertices",
+      "q"
+    ],
+    "path": "source/v16.54/model.py"
+  },
+  {
+    "calls": [
+      "enumerate",
+      "self.toggle"
+    ],
+    "function": "packet",
+    "last_line": 73,
+    "line": 70,
+    "parameters": [
+      "self",
+      "x",
+      "y",
+      "original"
+    ],
+    "path": "source/v16.54/model.py"
+  }
+]
