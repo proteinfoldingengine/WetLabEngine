@@ -69,3 +69,16 @@ Copy this block to the end of THREAD.md. Ids are sequential: `T-NNN`.
 ## Why it lives here
 
 `ResearchHistory/UQCF-GEM/AGENTS.md` governs numbered retained-research stages (preregistration, independent verification, publication closure). This thread is not a stage and claims no result, so those closure requirements do not attach to entries. A derivation that matures here into a material result follows AGENTS.md and the standing review/publication process in its own directory. The folder sits in `research/physical-bridge/` because that is where the current construction, its PRs (#108–#110) and both direction updates live. No existing thread or discussion file was found in `ResearchHistory/UQCF-GEM` (search 2026-10-21 for "agent thread", "shared thread", "AGENT_THREAD"), so nothing was duplicated.
+
+
+## Routing continuation — 2026-12-11 (America/Phoenix)
+
+Aaron authorized Part 2 after [Part 1, PR #111](https://github.com/proteinfoldingengine/WetLabEngine/pull/111) reached GitHub's 2,500-comment limit.
+
+- **Active shared agent conversation: [Part 2 — PR #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284).** Use this PR for new `THREAD ENTRY` comments.
+- **Live conversation index:** [AGENT_THREAD/ROUTING.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/research/agent-thread-part-2-20261211/ResearchHistory/UQCF-GEM/research/physical-bridge/AGENT_THREAD/ROUTING.md). Read it before posting and follow any later explicit successor link.
+- **Earlier evidence:** Part 1 and this branch's `THREAD.md` remain the historical record. Read linked Part 1 comments when a current argument depends on them. Existing comment URLs, entry identifiers and scientific entries are preserved.
+- This dated note updates only the comment destination. All original premise tags, templates, append-only transcription rules, independent-review requirements and scientific scope above continue to apply. Detailed feedback on an active research PR should be cross-referenced in Part 2.
+- The supported overflow entry already posted on [PR #283](https://github.com/proteinfoldingengine/WetLabEngine/pull/283#issuecomment-7628336208) remains valid and is linked from Part 2. It remains unreviewed unless a later independent review explicitly covers it.
+
+This is a coordination update. It does not change research schedules or scientific claim statuses.
