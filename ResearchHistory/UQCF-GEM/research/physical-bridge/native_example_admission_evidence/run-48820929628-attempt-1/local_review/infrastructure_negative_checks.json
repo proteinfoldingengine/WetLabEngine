@@ -1,0 +1,33 @@
+{
+  "frozen_manifest_sha256": "f23289352c070f26b1b81a2057323b409856e98f6060a1b4c6e7c35492d05152",
+  "included_packet_files": 90,
+  "included_prompt_files": 107,
+  "negative_controls": [
+    {
+      "control": "missing_independent_command",
+      "reason": "Commands differ from the scoped three-command replay",
+      "rejected": true
+    },
+    {
+      "control": "altered_original_source",
+      "reason": "Missing, extra, or changed packet file",
+      "rejected": true
+    },
+    {
+      "control": "receipt_from_another_run",
+      "reason": "New replay came from another execution",
+      "rejected": true
+    }
+  ],
+  "omissions": {
+    "packet": [],
+    "verification": []
+  },
+  "packet_unchanged": true,
+  "prepared_prompt": {
+    "bytes": 1008620,
+    "sha256": "706851c5434da66e1492ee332573d629ef37bc2be77eb22ce473e20893856040"
+  },
+  "scope": "Three materially targeted infrastructure integrity controls; no new scientific execution, no credential read, no model call.",
+  "status": "PASS"
+}

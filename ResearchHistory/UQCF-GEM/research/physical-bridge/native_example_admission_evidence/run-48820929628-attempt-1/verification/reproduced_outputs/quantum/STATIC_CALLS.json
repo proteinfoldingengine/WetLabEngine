@@ -1,0 +1,1949 @@
+[
+  {
+    "assignments": [
+      {
+        "expression": "result = np.eye(projectors[0].shape[0], dtype=complex)",
+        "line": 51
+      },
+      {
+        "expression": "q = projectors[(index + 1) % len(projectors)]",
+        "line": 53
+      },
+      {
+        "expression": "result = direct_rotation(p, q) @ result",
+        "line": 54
+      }
+    ],
+    "calls": [
+      {
+        "expression": "len(projectors)",
+        "line": 49
+      },
+      {
+        "expression": "ValueError('a closed loop requires at least two records')",
+        "line": 50
+      },
+      {
+        "expression": "np.eye(projectors[0].shape[0], dtype=complex)",
+        "line": 51
+      },
+      {
+        "expression": "enumerate(projectors)",
+        "line": 52
+      },
+      {
+        "expression": "len(projectors)",
+        "line": 53
+      },
+      {
+        "expression": "direct_rotation(p, q)",
+        "line": 54
+      }
+    ],
+    "file": "source/closure/closure_descent.py",
+    "first_line": 47,
+    "function": "loop_holonomy",
+    "last_line": 55
+  },
+  {
+    "assignments": [
+      {
+        "expression": "normal = np.asarray(normal, dtype=complex)",
+        "line": 72
+      },
+      {
+        "expression": "values, vectors = np.linalg.eig(normal)",
+        "line": 75
+      },
+      {
+        "expression": "groups: list[list[int]] = []",
+        "line": 76
+      },
+      {
+        "expression": "representatives: list[complex] = []",
+        "line": 77
+      },
+      {
+        "expression": "projectors: list[np.ndarray] = []",
+        "line": 87
+      },
+      {
+        "expression": "columns = vectors[:, group]",
+        "line": 89
+      },
+      {
+        "expression": "q, _ = np.linalg.qr(columns)",
+        "line": 90
+      }
+    ],
+    "calls": [
+      {
+        "expression": "np.asarray(normal, dtype=complex)",
+        "line": 72
+      },
+      {
+        "expression": "np.linalg.norm(normal @ normal.conj().T - normal.conj().T @ normal)",
+        "line": 73
+      },
+      {
+        "expression": "normal.conj()",
+        "line": 73
+      },
+      {
+        "expression": "normal.conj()",
+        "line": 73
+      },
+      {
+        "expression": "ValueError('spectral pinching requires a normal operator')",
+        "line": 74
+      },
+      {
+        "expression": "np.linalg.eig(normal)",
+        "line": 75
+      },
+      {
+        "expression": "enumerate(values)",
+        "line": 78
+      },
+      {
+        "expression": "enumerate(representatives)",
+        "line": 79
+      },
+      {
+        "expression": "abs(value - representative)",
+        "line": 80
+      },
+      {
+        "expression": "groups[group_index].append(index)",
+        "line": 81
+      },
+      {
+        "expression": "representatives.append(value)",
+        "line": 84
+      },
+      {
+        "expression": "groups.append([index])",
+        "line": 85
+      },
+      {
+        "expression": "np.linalg.qr(columns)",
+        "line": 90
+      },
+      {
+        "expression": "projectors.append(q @ q.conj().T)",
+        "line": 91
+      },
+      {
+        "expression": "q.conj()",
+        "line": 91
+      }
+    ],
+    "file": "source/closure/closure_descent.py",
+    "first_line": 70,
+    "function": "_spectral_projectors",
+    "last_line": 92
+  },
+  {
+    "assignments": [
+      {
+        "expression": "matrix = np.asarray(matrix, dtype=complex)",
+        "line": 97
+      }
+    ],
+    "calls": [
+      {
+        "expression": "np.asarray(matrix, dtype=complex)",
+        "line": 97
+      },
+      {
+        "expression": "sum((r @ matrix @ r for r in _spectral_projectors(normal, tol)))",
+        "line": 98
+      },
+      {
+        "expression": "_spectral_projectors(normal, tol)",
+        "line": 98
+      }
+    ],
+    "file": "source/closure/closure_descent.py",
+    "first_line": 95,
+    "function": "spectral_pinching",
+    "last_line": 98
+  },
+  {
+    "assignments": [
+      {
+        "expression": "observable = np.asarray(observable, dtype=complex)",
+        "line": 73
+      },
+      {
+        "expression": "pinched = spectral_pinching(unitary, observable)",
+        "line": 74
+      }
+    ],
+    "calls": [
+      {
+        "expression": "ValueError('eta must lie in [0,1]')",
+        "line": 72
+      },
+      {
+        "expression": "np.asarray(observable, dtype=complex)",
+        "line": 73
+      },
+      {
+        "expression": "spectral_pinching(unitary, observable)",
+        "line": 74
+      }
+    ],
+    "file": "source/closure/soft_descent.py",
+    "first_line": 69,
+    "function": "soft_descent",
+    "last_line": 75
+  },
+  {
+    "assignments": [
+      {
+        "expression": "e0 = np.array([1.0, 0.0, 0.0], dtype=complex)",
+        "line": 27
+      },
+      {
+        "expression": "e1 = np.array([0.0, 1.0, 0.0], dtype=complex)",
+        "line": 28
+      },
+      {
+        "expression": "e2 = np.array([0.0, 0.0, 1.0], dtype=complex)",
+        "line": 29
+      },
+      {
+        "expression": "identity = np.eye(3, dtype=complex)",
+        "line": 30
+      },
+      {
+        "expression": "p0 = identity - projector(e0)",
+        "line": 31
+      },
+      {
+        "expression": "p1 = identity - projector((e0 + e1) / math.sqrt(2.0))",
+        "line": 32
+      },
+      {
+        "expression": "p2 = identity - projector((e0 + e1 + e2) / math.sqrt(3.0))",
+        "line": 33
+      },
+      {
+        "expression": "h2 = loop_holonomy([p0, p1])",
+        "line": 35
+      },
+      {
+        "expression": "h3 = loop_holonomy([p0, p1, p2])",
+        "line": 36
+      },
+      {
+        "expression": "h3_reverse = h3.conj().T",
+        "line": 37
+      },
+      {
+        "expression": "angle = hermitian_part(h3)",
+        "line": 38
+      },
+      {
+        "expression": "orientation = orientation_operator(h3)",
+        "line": 39
+      },
+      {
+        "expression": "p1_pinched = spectral_pinching(h3, p1)",
+        "line": 41
+      },
+      {
+        "expression": "p2_pinched = spectral_pinching(h3, p2)",
+        "line": 42
+      },
+      {
+        "expression": "p1_defect = float(np.linalg.norm(p1_pinched @ p1_pinched - p1_pinched))",
+        "line": 43
+      },
+      {
+        "expression": "p2_defect = float(np.linalg.norm(p2_pinched @ p2_pinched - p2_pinched))",
+        "line": 44
+      },
+      {
+        "expression": "checks = {'two_record_noncentrality': holonomy_noncentrality(h2, p0), 'three_record_noncentrality_error': abs(holonomy_noncentrality(h3, p0) - (math.sqrt(3.0) - 1.0) / 2.0), 'holonomy_pinching_idempotence': float(np.linalg.norm(spectral_pinching(h3, spectral_pinching(h3, p1)) - spectral_pinching(h3, p1))), 'holonomy_fixed': float(np.linalg.norm(spectral_pinching(h3, h3) - h3)), 'angle_orientation_blind': float(np.linalg.norm(hermitian_part(h3) - hermitian_part(h3_reverse))), 'orientation_reversal': float(np.linalg.norm(orientation_operator(h3_reverse) + orientation)), 'p1_defect_error': abs(p1_defect - math.sqrt(34.0) / 16.0), 'p2_defect_error': abs(p2_defect - 2.0 * math.sqrt(3.0) / 9.0)}",
+        "line": 46
+      },
+      {
+        "expression": "result = {'active_block_dimension': 5, 'angle_commutant_dimension': commutant_dimension(angle), 'dimension': 3, 'holonomy_commutant_dimension': commutant_dimension(h3), 'orientation_commutant_dimension': commutant_dimension(orientation), 'p1_pinched_projector_defect': rounded(p1_defect), 'p1_pinched_spectrum': [rounded(x) for x in np.linalg.eigvalsh(p1_pinched)], 'p2_pinched_projector_defect': rounded(p2_defect), 'p2_pinched_spectrum': [rounded(x) for x in np.linalg.eigvalsh(p2_pinched)], 'retained_rank': 2, 'status': 'PASS', 'three_record_noncentrality': rounded(holonomy_noncentrality(h3, p0)), 'two_record_noncentrality': rounded(holonomy_noncentrality(h2, p0))}",
+        "line": 70
+      }
+    ],
+    "calls": [
+      {
+        "expression": "np.array([1.0, 0.0, 0.0], dtype=complex)",
+        "line": 27
+      },
+      {
+        "expression": "np.array([0.0, 1.0, 0.0], dtype=complex)",
+        "line": 28
+      },
+      {
+        "expression": "np.array([0.0, 0.0, 1.0], dtype=complex)",
+        "line": 29
+      },
+      {
+        "expression": "np.eye(3, dtype=complex)",
+        "line": 30
+      },
+      {
+        "expression": "projector(e0)",
+        "line": 31
+      },
+      {
+        "expression": "projector((e0 + e1) / math.sqrt(2.0))",
+        "line": 32
+      },
+      {
+        "expression": "math.sqrt(2.0)",
+        "line": 32
+      },
+      {
+        "expression": "projector((e0 + e1 + e2) / math.sqrt(3.0))",
+        "line": 33
+      },
+      {
+        "expression": "math.sqrt(3.0)",
+        "line": 33
+      },
+      {
+        "expression": "loop_holonomy([p0, p1])",
+        "line": 35
+      },
+      {
+        "expression": "loop_holonomy([p0, p1, p2])",
+        "line": 36
+      },
+      {
+        "expression": "h3.conj()",
+        "line": 37
+      },
+      {
+        "expression": "hermitian_part(h3)",
+        "line": 38
+      },
+      {
+        "expression": "orientation_operator(h3)",
+        "line": 39
+      },
+      {
+        "expression": "spectral_pinching(h3, p1)",
+        "line": 41
+      },
+      {
+        "expression": "spectral_pinching(h3, p2)",
+        "line": 42
+      },
+      {
+        "expression": "float(np.linalg.norm(p1_pinched @ p1_pinched - p1_pinched))",
+        "line": 43
+      },
+      {
+        "expression": "np.linalg.norm(p1_pinched @ p1_pinched - p1_pinched)",
+        "line": 43
+      },
+      {
+        "expression": "float(np.linalg.norm(p2_pinched @ p2_pinched - p2_pinched))",
+        "line": 44
+      },
+      {
+        "expression": "np.linalg.norm(p2_pinched @ p2_pinched - p2_pinched)",
+        "line": 44
+      },
+      {
+        "expression": "holonomy_noncentrality(h2, p0)",
+        "line": 47
+      },
+      {
+        "expression": "abs(holonomy_noncentrality(h3, p0) - (math.sqrt(3.0) - 1.0) / 2.0)",
+        "line": 48
+      },
+      {
+        "expression": "holonomy_noncentrality(h3, p0)",
+        "line": 49
+      },
+      {
+        "expression": "math.sqrt(3.0)",
+        "line": 49
+      },
+      {
+        "expression": "float(np.linalg.norm(spectral_pinching(h3, spectral_pinching(h3, p1)) - spectral_pinching(h3, p1)))",
+        "line": 51
+      },
+      {
+        "expression": "np.linalg.norm(spectral_pinching(h3, spectral_pinching(h3, p1)) - spectral_pinching(h3, p1))",
+        "line": 52
+      },
+      {
+        "expression": "spectral_pinching(h3, spectral_pinching(h3, p1))",
+        "line": 53
+      },
+      {
+        "expression": "spectral_pinching(h3, p1)",
+        "line": 53
+      },
+      {
+        "expression": "spectral_pinching(h3, p1)",
+        "line": 54
+      },
+      {
+        "expression": "float(np.linalg.norm(spectral_pinching(h3, h3) - h3))",
+        "line": 57
+      },
+      {
+        "expression": "np.linalg.norm(spectral_pinching(h3, h3) - h3)",
+        "line": 57
+      },
+      {
+        "expression": "spectral_pinching(h3, h3)",
+        "line": 57
+      },
+      {
+        "expression": "float(np.linalg.norm(hermitian_part(h3) - hermitian_part(h3_reverse)))",
+        "line": 58
+      },
+      {
+        "expression": "np.linalg.norm(hermitian_part(h3) - hermitian_part(h3_reverse))",
+        "line": 59
+      },
+      {
+        "expression": "hermitian_part(h3)",
+        "line": 59
+      },
+      {
+        "expression": "hermitian_part(h3_reverse)",
+        "line": 59
+      },
+      {
+        "expression": "float(np.linalg.norm(orientation_operator(h3_reverse) + orientation))",
+        "line": 61
+      },
+      {
+        "expression": "np.linalg.norm(orientation_operator(h3_reverse) + orientation)",
+        "line": 62
+      },
+      {
+        "expression": "orientation_operator(h3_reverse)",
+        "line": 62
+      },
+      {
+        "expression": "abs(p1_defect - math.sqrt(34.0) / 16.0)",
+        "line": 64
+      },
+      {
+        "expression": "math.sqrt(34.0)",
+        "line": 64
+      },
+      {
+        "expression": "abs(p2_defect - 2.0 * math.sqrt(3.0) / 9.0)",
+        "line": 65
+      },
+      {
+        "expression": "math.sqrt(3.0)",
+        "line": 65
+      },
+      {
+        "expression": "checks.items()",
+        "line": 67
+      },
+      {
+        "expression": "commutant_dimension(angle)",
+        "line": 72
+      },
+      {
+        "expression": "commutant_dimension(h3)",
+        "line": 74
+      },
+      {
+        "expression": "commutant_dimension(orientation)",
+        "line": 75
+      },
+      {
+        "expression": "rounded(p1_defect)",
+        "line": 76
+      },
+      {
+        "expression": "rounded(x)",
+        "line": 77
+      },
+      {
+        "expression": "np.linalg.eigvalsh(p1_pinched)",
+        "line": 77
+      },
+      {
+        "expression": "rounded(p2_defect)",
+        "line": 78
+      },
+      {
+        "expression": "rounded(x)",
+        "line": 79
+      },
+      {
+        "expression": "np.linalg.eigvalsh(p2_pinched)",
+        "line": 79
+      },
+      {
+        "expression": "rounded(holonomy_noncentrality(h3, p0))",
+        "line": 82
+      },
+      {
+        "expression": "holonomy_noncentrality(h3, p0)",
+        "line": 82
+      },
+      {
+        "expression": "rounded(holonomy_noncentrality(h2, p0))",
+        "line": 83
+      },
+      {
+        "expression": "holonomy_noncentrality(h2, p0)",
+        "line": 83
+      },
+      {
+        "expression": "print(json.dumps(result, indent=2, sort_keys=True))",
+        "line": 85
+      },
+      {
+        "expression": "json.dumps(result, indent=2, sort_keys=True)",
+        "line": 85
+      }
+    ],
+    "file": "source/closure/verify_closure_descent.py",
+    "first_line": 26,
+    "function": "main",
+    "last_line": 85
+  },
+  {
+    "assignments": [
+      {
+        "expression": "d = sum((len(g) for g in initial)) if isinstance(initial, (list, tuple)) else 0",
+        "line": 107
+      },
+      {
+        "expression": "blocks = canonical(initial, d)",
+        "line": 108
+      },
+      {
+        "expression": "units = _unitaries(units, d)",
+        "line": 108
+      },
+      {
+        "expression": "directed = [x for u in units for x in (u, u.conj().T)]",
+        "line": 109
+      },
+      {
+        "expression": "supports, support_info = _supports(directed)",
+        "line": 110
+      },
+      {
+        "expression": "history = [blocks]",
+        "line": 111
+      },
+      {
+        "expression": "merges = []",
+        "line": 111
+      },
+      {
+        "expression": "parent = list(range(d))",
+        "line": 113
+      },
+      {
+        "expression": "parent[i] = parent[parent[i]]",
+        "line": 115
+      },
+      {
+        "expression": "i = parent[i]",
+        "line": 115
+      },
+      {
+        "expression": "roots = sorted({root(int(i)) for i in g})",
+        "line": 118
+      },
+      {
+        "expression": "parent[j] = roots[0]",
+        "line": 119
+      },
+      {
+        "expression": "union = np.flatnonzero(np.any(support[block, :], axis=0)).tolist()",
+        "line": 126
+      },
+      {
+        "expression": "next_blocks = canonical([[i for i in range(d) if root(i) == j] for j in sorted({root(i) for i in range(d)})], d)",
+        "line": 132
+      },
+      {
+        "expression": "blocks = next_blocks",
+        "line": 135
+      },
+      {
+        "expression": "normal = normalizer_error(blocks, units)",
+        "line": 137
+      },
+      {
+        "expression": "leak = superoperator_leakage(blocks, units)",
+        "line": 137
+      }
+    ],
+    "calls": [
+      {
+        "expression": "isinstance(initial, (list, tuple))",
+        "line": 107
+      },
+      {
+        "expression": "sum((len(g) for g in initial))",
+        "line": 107
+      },
+      {
+        "expression": "len(g)",
+        "line": 107
+      },
+      {
+        "expression": "canonical(initial, d)",
+        "line": 108
+      },
+      {
+        "expression": "_unitaries(units, d)",
+        "line": 108
+      },
+      {
+        "expression": "u.conj()",
+        "line": 109
+      },
+      {
+        "expression": "_supports(directed)",
+        "line": 110
+      },
+      {
+        "expression": "range(d + 1)",
+        "line": 112
+      },
+      {
+        "expression": "list(range(d))",
+        "line": 113
+      },
+      {
+        "expression": "range(d)",
+        "line": 113
+      },
+      {
+        "expression": "sorted({root(int(i)) for i in g})",
+        "line": 118
+      },
+      {
+        "expression": "root(int(i))",
+        "line": 118
+      },
+      {
+        "expression": "int(i)",
+        "line": 118
+      },
+      {
+        "expression": "len(roots)",
+        "line": 120
+      },
+      {
+        "expression": "join(g)",
+        "line": 121
+      },
+      {
+        "expression": "enumerate(supports)",
+        "line": 122
+      },
+      {
+        "expression": "np.flatnonzero(np.any(support[block, :], axis=0)).tolist()",
+        "line": 126
+      },
+      {
+        "expression": "np.flatnonzero(np.any(support[block, :], axis=0))",
+        "line": 126
+      },
+      {
+        "expression": "np.any(support[block, :], axis=0)",
+        "line": 126
+      },
+      {
+        "expression": "ArithmeticError('unitary block has empty support')",
+        "line": 127
+      },
+      {
+        "expression": "join(union)",
+        "line": 128
+      },
+      {
+        "expression": "merges.append({'round': round_id + 1, 'motion_index': index // 2, 'direction': 'U' if index % 2 == 0 else 'U_dagger', 'row_block': list(block), 'column_support': union})",
+        "line": 129
+      },
+      {
+        "expression": "list(block)",
+        "line": 131
+      },
+      {
+        "expression": "canonical([[i for i in range(d) if root(i) == j] for j in sorted({root(i) for i in range(d)})], d)",
+        "line": 132
+      },
+      {
+        "expression": "range(d)",
+        "line": 132
+      },
+      {
+        "expression": "root(i)",
+        "line": 132
+      },
+      {
+        "expression": "sorted({root(i) for i in range(d)})",
+        "line": 133
+      },
+      {
+        "expression": "root(i)",
+        "line": 133
+      },
+      {
+        "expression": "range(d)",
+        "line": 133
+      },
+      {
+        "expression": "history.append(blocks)",
+        "line": 135
+      },
+      {
+        "expression": "ArithmeticError('finite partition completion failed to stabilize')",
+        "line": 136
+      },
+      {
+        "expression": "normalizer_error(blocks, units)",
+        "line": 137
+      },
+      {
+        "expression": "superoperator_leakage(blocks, units)",
+        "line": 137
+      },
+      {
+        "expression": "max(normal, leak)",
+        "line": 138
+      },
+      {
+        "expression": "ArithmeticError('support completion fails independent operator closure')",
+        "line": 138
+      },
+      {
+        "expression": "dimension(history[0])",
+        "line": 140
+      },
+      {
+        "expression": "dimension(blocks)",
+        "line": 140
+      },
+      {
+        "expression": "dimension(p)",
+        "line": 141
+      },
+      {
+        "expression": "dimension(blocks)",
+        "line": 142
+      },
+      {
+        "expression": "dimension(history[0])",
+        "line": 142
+      },
+      {
+        "expression": "len(history)",
+        "line": 143
+      }
+    ],
+    "file": "source/v15.18-invariant-completion/completion.py",
+    "first_line": 106,
+    "function": "complete",
+    "last_line": 144
+  },
+  {
+    "assignments": [
+      {
+        "expression": "rho = np.asarray(rho, complex)",
+        "line": 171
+      },
+      {
+        "expression": "f = old.old.basis()",
+        "line": 173
+      }
+    ],
+    "calls": [
+      {
+        "expression": "np.asarray(rho, complex)",
+        "line": 171
+      },
+      {
+        "expression": "ValueError('finite 16x16 operator required')",
+        "line": 172
+      },
+      {
+        "expression": "np.all(np.isfinite(rho))",
+        "line": 172
+      },
+      {
+        "expression": "np.isfinite(rho)",
+        "line": 172
+      },
+      {
+        "expression": "old.old.basis()",
+        "line": 173
+      },
+      {
+        "expression": "f.conj()",
+        "line": 174
+      },
+      {
+        "expression": "keep(canonical(blocks, 16))",
+        "line": 174
+      },
+      {
+        "expression": "canonical(blocks, 16)",
+        "line": 174
+      },
+      {
+        "expression": "f.conj()",
+        "line": 174
+      }
+    ],
+    "file": "source/v15.18-invariant-completion/completion.py",
+    "first_line": 170,
+    "function": "retain",
+    "last_line": 174
+  },
+  {
+    "assignments": [
+      {
+        "expression": "inds = [r for r in range(16) if all((int(f'{r:04b}'[prior.EVENTS.index(e)]) == b for e, b in frame.records))]",
+        "line": 54
+      }
+    ],
+    "calls": [
+      {
+        "expression": "range(16)",
+        "line": 54
+      },
+      {
+        "expression": "all((int(f'{r:04b}'[prior.EVENTS.index(e)]) == b for e, b in frame.records))",
+        "line": 54
+      },
+      {
+        "expression": "int(f'{r:04b}'[prior.EVENTS.index(e)])",
+        "line": 54
+      },
+      {
+        "expression": "prior.EVENTS.index(e)",
+        "line": 54
+      },
+      {
+        "expression": "ValueError('empty realized record sector')",
+        "line": 55
+      },
+      {
+        "expression": "np.eye(16, dtype=complex)",
+        "line": 56
+      }
+    ],
+    "file": "source/v15.22-event-sufficient-retention/event_sufficiency.py",
+    "first_line": 52,
+    "function": "sector",
+    "last_line": 56
+  },
+  {
+    "assignments": [
+      {
+        "expression": "reads = {e: dict(frame.records)[e] for e in prior.READS[event]}",
+        "line": 61
+      },
+      {
+        "expression": "u = prior.instrument(event, reads)",
+        "line": 62
+      },
+      {
+        "expression": "w = sector(frame)",
+        "line": 62
+      }
+    ],
+    "calls": [
+      {
+        "expression": "prior.enabled(frame)",
+        "line": 60
+      },
+      {
+        "expression": "ValueError('event is not ready or is already realized')",
+        "line": 60
+      },
+      {
+        "expression": "dict(frame.records)",
+        "line": 61
+      },
+      {
+        "expression": "prior.instrument(event, reads)",
+        "line": 62
+      },
+      {
+        "expression": "sector(frame)",
+        "line": 62
+      },
+      {
+        "expression": "np.linalg.norm((np.eye(16) - w @ w.conj().T) @ u @ w)",
+        "line": 63
+      },
+      {
+        "expression": "np.eye(16)",
+        "line": 63
+      },
+      {
+        "expression": "w.conj()",
+        "line": 63
+      },
+      {
+        "expression": "ArithmeticError('supplied operation leaves the previous record sector')",
+        "line": 64
+      },
+      {
+        "expression": "tuple((w.conj().T @ prior.base.projector(prior.EVENTS.index(event), b) @ u @ w for b in (0, 1)))",
+        "line": 65
+      },
+      {
+        "expression": "prior.base.projector(prior.EVENTS.index(event), b)",
+        "line": 65
+      },
+      {
+        "expression": "w.conj()",
+        "line": 65
+      },
+      {
+        "expression": "prior.EVENTS.index(event)",
+        "line": 65
+      }
+    ],
+    "file": "source/v15.22-event-sufficient-retention/event_sufficiency.py",
+    "first_line": 59,
+    "function": "kraus",
+    "last_line": 65
+  },
+  {
+    "assignments": [],
+    "calls": [
+      {
+        "expression": "tuple((k.conj().T @ k for k in kraus(frame, event)))",
+        "line": 69
+      },
+      {
+        "expression": "kraus(frame, event)",
+        "line": 69
+      },
+      {
+        "expression": "k.conj()",
+        "line": 69
+      }
+    ],
+    "file": "source/v15.22-event-sufficient-retention/event_sufficiency.py",
+    "first_line": 68,
+    "function": "effects",
+    "last_line": 69
+  },
+  {
+    "assignments": [
+      {
+        "expression": "a = np.asarray(a, complex)",
+        "line": 73
+      },
+      {
+        "expression": "ps = tuple((np.asarray(p, complex) for p in ps))",
+        "line": 73
+      }
+    ],
+    "calls": [
+      {
+        "expression": "np.asarray(a, complex)",
+        "line": 73
+      },
+      {
+        "expression": "tuple((np.asarray(p, complex) for p in ps))",
+        "line": 73
+      },
+      {
+        "expression": "np.asarray(p, complex)",
+        "line": 73
+      },
+      {
+        "expression": "np.isfinite(a).all()",
+        "line": 74
+      },
+      {
+        "expression": "np.isfinite(a)",
+        "line": 74
+      },
+      {
+        "expression": "ValueError('finite square operator and complete projectors required')",
+        "line": 75
+      },
+      {
+        "expression": "any((p.shape != a.shape or not np.isfinite(p).all() for p in ps))",
+        "line": 76
+      },
+      {
+        "expression": "ValueError('projector shape or finiteness')",
+        "line": 76
+      },
+      {
+        "expression": "np.isfinite(p).all()",
+        "line": 76
+      },
+      {
+        "expression": "np.isfinite(p)",
+        "line": 76
+      },
+      {
+        "expression": "any((np.linalg.norm(p - p.conj().T) > TOL or np.linalg.norm(p @ p - p) > TOL for p in ps))",
+        "line": 77
+      },
+      {
+        "expression": "ValueError('orthogonal projections required')",
+        "line": 77
+      },
+      {
+        "expression": "np.linalg.norm(p - p.conj().T)",
+        "line": 77
+      },
+      {
+        "expression": "np.linalg.norm(p @ p - p)",
+        "line": 77
+      },
+      {
+        "expression": "p.conj()",
+        "line": 77
+      },
+      {
+        "expression": "any((np.linalg.norm(p @ q) > TOL for i, p in enumerate(ps) for q in ps[i + 1:]))",
+        "line": 78
+      },
+      {
+        "expression": "np.linalg.norm(sum(ps) - np.eye(len(a)))",
+        "line": 78
+      },
+      {
+        "expression": "sum(ps)",
+        "line": 78
+      },
+      {
+        "expression": "np.eye(len(a))",
+        "line": 78
+      },
+      {
+        "expression": "np.linalg.norm(p @ q)",
+        "line": 78
+      },
+      {
+        "expression": "enumerate(ps)",
+        "line": 78
+      },
+      {
+        "expression": "len(a)",
+        "line": 78
+      },
+      {
+        "expression": "ValueError('projectors must resolve identity without overlap')",
+        "line": 79
+      },
+      {
+        "expression": "sum((p @ a @ p for p in ps), np.zeros_like(a))",
+        "line": 80
+      },
+      {
+        "expression": "np.zeros_like(a)",
+        "line": 80
+      }
+    ],
+    "file": "source/v15.22-event-sufficient-retention/event_sufficiency.py",
+    "first_line": 72,
+    "function": "retain",
+    "last_line": 80
+  },
+  {
+    "assignments": [
+      {
+        "expression": "w = sector(frame)",
+        "line": 94
+      },
+      {
+        "expression": "ps = effects(frame, event)",
+        "line": 94
+      },
+      {
+        "expression": "rho = w @ retain(w.conj().T @ frame.rho @ w, ps) @ w.conj().T",
+        "line": 95
+      },
+      {
+        "expression": "tau = w @ retain(w.conj().T @ frame.tau @ w, ps) @ w.conj().T",
+        "line": 96
+      }
+    ],
+    "calls": [
+      {
+        "expression": "sector(frame)",
+        "line": 94
+      },
+      {
+        "expression": "effects(frame, event)",
+        "line": 94
+      },
+      {
+        "expression": "retain(w.conj().T @ frame.rho @ w, ps)",
+        "line": 95
+      },
+      {
+        "expression": "w.conj()",
+        "line": 95
+      },
+      {
+        "expression": "w.conj()",
+        "line": 95
+      },
+      {
+        "expression": "retain(w.conj().T @ frame.tau @ w, ps)",
+        "line": 96
+      },
+      {
+        "expression": "w.conj()",
+        "line": 96
+      },
+      {
+        "expression": "w.conj()",
+        "line": 96
+      },
+      {
+        "expression": "replace(frame, rho=prior._frozen(rho), tau=prior._frozen(tau))",
+        "line": 97
+      },
+      {
+        "expression": "prior._frozen(rho)",
+        "line": 97
+      },
+      {
+        "expression": "prior._frozen(tau)",
+        "line": 97
+      }
+    ],
+    "file": "source/v15.22-event-sufficient-retention/event_sufficiency.py",
+    "first_line": 92,
+    "function": "preprocess_frame",
+    "last_line": 97
+  },
+  {
+    "assignments": [
+      {
+        "expression": "se = me = ce = 0.0",
+        "line": 148
+      },
+      {
+        "expression": "steps = histories = 0",
+        "line": 148
+      },
+      {
+        "expression": "reference = prior.run(schedule, f'{r:04b}')",
+        "line": 151
+      },
+      {
+        "expression": "f = prior.start()",
+        "line": 151
+      },
+      {
+        "expression": "before = f",
+        "line": 153
+      },
+      {
+        "expression": "f = preprocess_frame(f, event)",
+        "line": 153
+      },
+      {
+        "expression": "f = prior.advance(f, event, int(f'{r:04b}'[prior.EVENTS.index(event)]))",
+        "line": 155
+      },
+      {
+        "expression": "g = reference[i]",
+        "line": 155
+      },
+      {
+        "expression": "se = max(se, prior.base.distance(f.rho, g.rho))",
+        "line": 156
+      },
+      {
+        "expression": "me = max(me, abs(f.mass - g.mass))",
+        "line": 156
+      },
+      {
+        "expression": "ce = max(ce, abs(f.conditional_weight - g.conditional_weight))",
+        "line": 157
+      },
+      {
+        "expression": "steps += 1",
+        "line": 157
+      },
+      {
+        "expression": "histories += 1",
+        "line": 158
+      }
+    ],
+    "calls": [
+      {
+        "expression": "prior.schedules()",
+        "line": 149
+      },
+      {
+        "expression": "range(16)",
+        "line": 150
+      },
+      {
+        "expression": "prior.run(schedule, f'{r:04b}')",
+        "line": 151
+      },
+      {
+        "expression": "prior.start()",
+        "line": 151
+      },
+      {
+        "expression": "enumerate(schedule, 1)",
+        "line": 152
+      },
+      {
+        "expression": "preprocess_frame(f, event)",
+        "line": 153
+      },
+      {
+        "expression": "ArithmeticError('preprocessing selected actuality')",
+        "line": 154
+      },
+      {
+        "expression": "prior.advance(f, event, int(f'{r:04b}'[prior.EVENTS.index(event)]))",
+        "line": 155
+      },
+      {
+        "expression": "int(f'{r:04b}'[prior.EVENTS.index(event)])",
+        "line": 155
+      },
+      {
+        "expression": "prior.EVENTS.index(event)",
+        "line": 155
+      },
+      {
+        "expression": "max(se, prior.base.distance(f.rho, g.rho))",
+        "line": 156
+      },
+      {
+        "expression": "max(me, abs(f.mass - g.mass))",
+        "line": 156
+      },
+      {
+        "expression": "prior.base.distance(f.rho, g.rho)",
+        "line": 156
+      },
+      {
+        "expression": "abs(f.mass - g.mass)",
+        "line": 156
+      },
+      {
+        "expression": "max(ce, abs(f.conditional_weight - g.conditional_weight))",
+        "line": 157
+      },
+      {
+        "expression": "abs(f.conditional_weight - g.conditional_weight)",
+        "line": 157
+      }
+    ],
+    "file": "source/v15.22-event-sufficient-retention/event_sufficiency.py",
+    "first_line": 147,
+    "function": "integration_control",
+    "last_line": 161
+  },
+  {
+    "assignments": [
+      {
+        "expression": "absent = set(READS[event]) - set(realized_reads)",
+        "line": 86
+      },
+      {
+        "expression": "u = base.event_unitary(event)",
+        "line": 92
+      },
+      {
+        "expression": "extent = 0.6 if realized_reads['A1'] == 0 else -0.6",
+        "line": 94
+      },
+      {
+        "expression": "u = base.unitary(base.tensor_word('IIIY'), extent) @ u",
+        "line": 95
+      }
+    ],
+    "calls": [
+      {
+        "expression": "ValueError('undeclared event')",
+        "line": 84
+      },
+      {
+        "expression": "isinstance(realized_reads, Mapping)",
+        "line": 85
+      },
+      {
+        "expression": "ValueError('realized read mapping required')",
+        "line": 85
+      },
+      {
+        "expression": "set(READS[event])",
+        "line": 86
+      },
+      {
+        "expression": "set(realized_reads)",
+        "line": 86
+      },
+      {
+        "expression": "MissingRecord(f\"{event} requires realized records: {', '.join(sorted(absent))}\")",
+        "line": 87
+      },
+      {
+        "expression": "', '.join(sorted(absent))",
+        "line": 87
+      },
+      {
+        "expression": "sorted(absent)",
+        "line": 87
+      },
+      {
+        "expression": "set(realized_reads)",
+        "line": 88
+      },
+      {
+        "expression": "set(READS[event])",
+        "line": 88
+      },
+      {
+        "expression": "ValueError('only declared realized read keys may be supplied')",
+        "line": 89
+      },
+      {
+        "expression": "any((type(v) is not int or v not in (0, 1) for v in realized_reads.values()))",
+        "line": 90
+      },
+      {
+        "expression": "realized_reads.values()",
+        "line": 90
+      },
+      {
+        "expression": "type(v)",
+        "line": 90
+      },
+      {
+        "expression": "ValueError('binary integer record values required')",
+        "line": 91
+      },
+      {
+        "expression": "base.event_unitary(event)",
+        "line": 92
+      },
+      {
+        "expression": "base.unitary(base.tensor_word('IIIY'), extent)",
+        "line": 95
+      },
+      {
+        "expression": "base.tensor_word('IIIY')",
+        "line": 95
+      }
+    ],
+    "file": "source/v15.22-event-sufficient-retention/baseline/adaptive.py",
+    "first_line": 77,
+    "function": "instrument",
+    "last_line": 96
+  },
+  {
+    "assignments": [
+      {
+        "expression": "record = dict(frame.records)",
+        "line": 105
+      },
+      {
+        "expression": "reads = {e: record[e] for e in READS[event]}",
+        "line": 106
+      },
+      {
+        "expression": "u = instrument(event, reads)",
+        "line": 107
+      },
+      {
+        "expression": "k = base.projector(EVENTS.index(event), outcome) @ u",
+        "line": 108
+      },
+      {
+        "expression": "rho, conditional = base.apply_selected(frame.rho, k)",
+        "line": 109
+      },
+      {
+        "expression": "tau = k @ frame.tau @ k.conj().T",
+        "line": 110
+      },
+      {
+        "expression": "mass = float(np.trace(tau).real)",
+        "line": 110
+      },
+      {
+        "expression": "record[event] = outcome",
+        "line": 111
+      },
+      {
+        "expression": "pairs = tuple(((e, record[e]) for e in EVENTS if e in record))",
+        "line": 112
+      },
+      {
+        "expression": "p = np.eye(16, dtype=complex)",
+        "line": 113
+      },
+      {
+        "expression": "p = p @ base.projector(EVENTS.index(e), b)",
+        "line": 114
+      }
+    ],
+    "calls": [
+      {
+        "expression": "ValueError('supply the actual binary record')",
+        "line": 100
+      },
+      {
+        "expression": "type(outcome)",
+        "line": 100
+      },
+      {
+        "expression": "ValueError('undeclared event')",
+        "line": 101
+      },
+      {
+        "expression": "ValueError('an actual record cannot be overwritten or repeated')",
+        "line": 102
+      },
+      {
+        "expression": "missing(frame, event)",
+        "line": 103
+      },
+      {
+        "expression": "MissingRecord(f\"{event} blocked: missing {', '.join(missing(frame, event))}\")",
+        "line": 104
+      },
+      {
+        "expression": "', '.join(missing(frame, event))",
+        "line": 104
+      },
+      {
+        "expression": "missing(frame, event)",
+        "line": 104
+      },
+      {
+        "expression": "dict(frame.records)",
+        "line": 105
+      },
+      {
+        "expression": "instrument(event, reads)",
+        "line": 107
+      },
+      {
+        "expression": "base.projector(EVENTS.index(event), outcome)",
+        "line": 108
+      },
+      {
+        "expression": "EVENTS.index(event)",
+        "line": 108
+      },
+      {
+        "expression": "base.apply_selected(frame.rho, k)",
+        "line": 109
+      },
+      {
+        "expression": "float(np.trace(tau).real)",
+        "line": 110
+      },
+      {
+        "expression": "k.conj()",
+        "line": 110
+      },
+      {
+        "expression": "np.trace(tau)",
+        "line": 110
+      },
+      {
+        "expression": "tuple(((e, record[e]) for e in EVENTS if e in record))",
+        "line": 112
+      },
+      {
+        "expression": "np.eye(16, dtype=complex)",
+        "line": 113
+      },
+      {
+        "expression": "base.projector(EVENTS.index(e), b)",
+        "line": 114
+      },
+      {
+        "expression": "EVENTS.index(e)",
+        "line": 114
+      },
+      {
+        "expression": "np.linalg.norm(p @ rho @ p - rho)",
+        "line": 115
+      },
+      {
+        "expression": "abs(np.trace(rho) - 1)",
+        "line": 115
+      },
+      {
+        "expression": "np.linalg.eigvalsh(rho).min()",
+        "line": 115
+      },
+      {
+        "expression": "np.trace(rho)",
+        "line": 115
+      },
+      {
+        "expression": "np.linalg.eigvalsh(rho)",
+        "line": 115
+      },
+      {
+        "expression": "ArithmeticError('state or retained-record invariant failed')",
+        "line": 116
+      },
+      {
+        "expression": "Snapshot(pairs, _frozen(rho), _frozen(tau), mass, conditional, event, reads.get('A1') if event == 'B2' else None)",
+        "line": 117
+      },
+      {
+        "expression": "_frozen(rho)",
+        "line": 117
+      },
+      {
+        "expression": "_frozen(tau)",
+        "line": 117
+      },
+      {
+        "expression": "reads.get('A1')",
+        "line": 117
+      }
+    ],
+    "file": "source/v15.22-event-sufficient-retention/baseline/adaptive.py",
+    "first_line": 99,
+    "function": "advance",
+    "last_line": 117
+  },
+  {
+    "assignments": [
+      {
+        "expression": "f = start()",
+        "line": 124
+      },
+      {
+        "expression": "frames = [f]",
+        "line": 124
+      },
+      {
+        "expression": "f = advance(f, event, int(actual_records[EVENTS.index(event)]))",
+        "line": 128
+      }
+    ],
+    "calls": [
+      {
+        "expression": "base.validate_records(actual_records)",
+        "line": 121
+      },
+      {
+        "expression": "isinstance(schedule, (list, tuple))",
+        "line": 122
+      },
+      {
+        "expression": "len(schedule)",
+        "line": 122
+      },
+      {
+        "expression": "set(schedule)",
+        "line": 122
+      },
+      {
+        "expression": "set(EVENTS)",
+        "line": 122
+      },
+      {
+        "expression": "ValueError('each of the four declared events must appear exactly once')",
+        "line": 123
+      },
+      {
+        "expression": "start()",
+        "line": 124
+      },
+      {
+        "expression": "advance(f, event, int(actual_records[EVENTS.index(event)]))",
+        "line": 128
+      },
+      {
+        "expression": "frames.append(f)",
+        "line": 128
+      },
+      {
+        "expression": "int(actual_records[EVENTS.index(event)])",
+        "line": 128
+      },
+      {
+        "expression": "EVENTS.index(event)",
+        "line": 128
+      },
+      {
+        "expression": "tuple(frames)",
+        "line": 129
+      }
+    ],
+    "file": "source/v15.22-event-sufficient-retention/baseline/adaptive.py",
+    "first_line": 120,
+    "function": "run",
+    "last_line": 129
+  },
+  {
+    "assignments": [
+      {
+        "expression": "ready = P.enabled(frame)",
+        "line": 86
+      },
+      {
+        "expression": "da = 2 ** (2 - sum((e.startswith('A') for e in frame.done)))",
+        "line": 89
+      },
+      {
+        "expression": "db = 2 ** (2 - sum((e.startswith('B') for e in frame.done)))",
+        "line": 90
+      },
+      {
+        "expression": "ea, eb = (E.effects(frame, e) for e in ready)",
+        "line": 91
+      },
+      {
+        "expression": "aa = tuple((partial(a, da, db, 'A') / db for a in ea))",
+        "line": 92
+      },
+      {
+        "expression": "bb = tuple((partial(b, da, db, 'B') / da for b in eb))",
+        "line": 93
+      }
+    ],
+    "calls": [
+      {
+        "expression": "P.enabled(frame)",
+        "line": 86
+      },
+      {
+        "expression": "len(ready)",
+        "line": 87
+      },
+      {
+        "expression": "ready[0].startswith('A')",
+        "line": 87
+      },
+      {
+        "expression": "ready[1].startswith('B')",
+        "line": 87
+      },
+      {
+        "expression": "ValueError('requires one ready event on each inherited stream')",
+        "line": 88
+      },
+      {
+        "expression": "sum((e.startswith('A') for e in frame.done))",
+        "line": 89
+      },
+      {
+        "expression": "e.startswith('A')",
+        "line": 89
+      },
+      {
+        "expression": "sum((e.startswith('B') for e in frame.done))",
+        "line": 90
+      },
+      {
+        "expression": "e.startswith('B')",
+        "line": 90
+      },
+      {
+        "expression": "E.effects(frame, e)",
+        "line": 91
+      },
+      {
+        "expression": "tuple((partial(a, da, db, 'A') / db for a in ea))",
+        "line": 92
+      },
+      {
+        "expression": "partial(a, da, db, 'A')",
+        "line": 92
+      },
+      {
+        "expression": "tuple((partial(b, da, db, 'B') / da for b in eb))",
+        "line": 93
+      },
+      {
+        "expression": "partial(b, da, db, 'B')",
+        "line": 93
+      },
+      {
+        "expression": "old.projectors_checked(aa)",
+        "line": 94
+      },
+      {
+        "expression": "old.projectors_checked(bb)",
+        "line": 94
+      },
+      {
+        "expression": "max(*(np.linalg.norm(x - np.kron(a, np.eye(db))) for x, a in zip(ea, aa)), *(np.linalg.norm(y - np.kron(np.eye(da), b)) for y, b in zip(eb, bb)))",
+        "line": 95
+      },
+      {
+        "expression": "np.linalg.norm(x - np.kron(a, np.eye(db)))",
+        "line": 95
+      },
+      {
+        "expression": "zip(ea, aa)",
+        "line": 95
+      },
+      {
+        "expression": "np.kron(a, np.eye(db))",
+        "line": 95
+      },
+      {
+        "expression": "np.eye(db)",
+        "line": 95
+      },
+      {
+        "expression": "np.linalg.norm(y - np.kron(np.eye(da), b))",
+        "line": 96
+      },
+      {
+        "expression": "zip(eb, bb)",
+        "line": 96
+      },
+      {
+        "expression": "np.kron(np.eye(da), b)",
+        "line": 96
+      },
+      {
+        "expression": "np.eye(da)",
+        "line": 96
+      },
+      {
+        "expression": "ArithmeticError('inherited local-factor structure failed')",
+        "line": 97
+      }
+    ],
+    "file": "source/v15.24-composition-gate/composition_gate.py",
+    "first_line": 85,
+    "function": "local_effects",
+    "last_line": 98
+  },
+  {
+    "assignments": [
+      {
+        "expression": "se = me = pe = 0.0",
+        "line": 190
+      },
+      {
+        "expression": "count = applications = 0",
+        "line": 190
+      },
+      {
+        "expression": "script = f'{r:04b}'",
+        "line": 194
+      },
+      {
+        "expression": "reference = P.run(schedule, script)",
+        "line": 194
+      },
+      {
+        "expression": "f = P.start()",
+        "line": 194
+      },
+      {
+        "expression": "i = 0",
+        "line": 194
+      },
+      {
+        "expression": "ready = P.enabled(f)",
+        "line": 196
+      },
+      {
+        "expression": "batch_ready = len(ready) == 2 and set(schedule[i:i + 2]) == set(ready)",
+        "line": 196
+      },
+      {
+        "expression": "width = 2 if batch_ready else 1",
+        "line": 197
+      },
+      {
+        "expression": "w = E.sector(f)",
+        "line": 199
+      },
+      {
+        "expression": "ps, _ = old.batch(f)",
+        "line": 199
+      },
+      {
+        "expression": "transform = lambda a: w @ old.apply(w.conj().T @ a @ w, ps, c) @ w.conj().T",
+        "line": 200
+      },
+      {
+        "expression": "f = replace(f, rho=P._frozen(transform(f.rho)), tau=P._frozen(transform(f.tau)))",
+        "line": 201
+      },
+      {
+        "expression": "applications += 1",
+        "line": 201
+      },
+      {
+        "expression": "f = P.advance(f, e, int(script[P.EVENTS.index(e)]))",
+        "line": 202
+      },
+      {
+        "expression": "i += width",
+        "line": 203
+      },
+      {
+        "expression": "pe = max(pe, P.base.distance(f.rho, reference[i].rho))",
+        "line": 204
+      },
+      {
+        "expression": "se = max(se, P.base.distance(f.rho, reference[-1].rho))",
+        "line": 205
+      },
+      {
+        "expression": "me = max(me, abs(f.mass - reference[-1].mass))",
+        "line": 205
+      },
+      {
+        "expression": "count += 1",
+        "line": 205
+      }
+    ],
+    "calls": [
+      {
+        "expression": "lru_cache(None)",
+        "line": 188
+      },
+      {
+        "expression": "partitions()",
+        "line": 191
+      },
+      {
+        "expression": "P.schedules()",
+        "line": 192
+      },
+      {
+        "expression": "range(16)",
+        "line": 193
+      },
+      {
+        "expression": "P.run(schedule, script)",
+        "line": 194
+      },
+      {
+        "expression": "P.start()",
+        "line": 194
+      },
+      {
+        "expression": "P.enabled(f)",
+        "line": 196
+      },
+      {
+        "expression": "len(ready)",
+        "line": 196
+      },
+      {
+        "expression": "set(schedule[i:i + 2])",
+        "line": 196
+      },
+      {
+        "expression": "set(ready)",
+        "line": 196
+      },
+      {
+        "expression": "E.sector(f)",
+        "line": 199
+      },
+      {
+        "expression": "old.batch(f)",
+        "line": 199
+      },
+      {
+        "expression": "old.apply(w.conj().T @ a @ w, ps, c)",
+        "line": 200
+      },
+      {
+        "expression": "w.conj()",
+        "line": 200
+      },
+      {
+        "expression": "w.conj()",
+        "line": 200
+      },
+      {
+        "expression": "replace(f, rho=P._frozen(transform(f.rho)), tau=P._frozen(transform(f.tau)))",
+        "line": 201
+      },
+      {
+        "expression": "P._frozen(transform(f.rho))",
+        "line": 201
+      },
+      {
+        "expression": "P._frozen(transform(f.tau))",
+        "line": 201
+      },
+      {
+        "expression": "transform(f.rho)",
+        "line": 201
+      },
+      {
+        "expression": "transform(f.tau)",
+        "line": 201
+      },
+      {
+        "expression": "P.advance(f, e, int(script[P.EVENTS.index(e)]))",
+        "line": 202
+      },
+      {
+        "expression": "int(script[P.EVENTS.index(e)])",
+        "line": 202
+      },
+      {
+        "expression": "P.EVENTS.index(e)",
+        "line": 202
+      },
+      {
+        "expression": "max(pe, P.base.distance(f.rho, reference[i].rho))",
+        "line": 204
+      },
+      {
+        "expression": "P.base.distance(f.rho, reference[i].rho)",
+        "line": 204
+      },
+      {
+        "expression": "max(se, P.base.distance(f.rho, reference[-1].rho))",
+        "line": 205
+      },
+      {
+        "expression": "max(me, abs(f.mass - reference[-1].mass))",
+        "line": 205
+      },
+      {
+        "expression": "P.base.distance(f.rho, reference[-1].rho)",
+        "line": 205
+      },
+      {
+        "expression": "abs(f.mass - reference[-1].mass)",
+        "line": 205
+      }
+    ],
+    "file": "source/v15.24-composition-gate/composition_gate.py",
+    "first_line": 189,
+    "function": "integration",
+    "last_line": 208
+  }
+]

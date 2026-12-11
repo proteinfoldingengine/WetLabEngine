@@ -1,0 +1,93 @@
+{
+  "artifact_hashes": {
+    "input_manifest.json": {
+      "bytes": 25901,
+      "sha256": "1a030f6fc528deeac1b9a5d188fe458e31121550b516849c461af6d5e89ddb2a"
+    },
+    "model_metadata.json": {
+      "bytes": 459,
+      "sha256": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438"
+    },
+    "prompt.txt": {
+      "bytes": 1009889,
+      "sha256": "e6200c044495a054ddfbef62eecfe9fcf0afc781d4ac541dbe4c01b4186baaf0"
+    },
+    "request.json": {
+      "bytes": 1048625,
+      "sha256": "89f36046763d489be1d28827b051d2d6725d9293cee0e36a34aa4677f98f2e86"
+    },
+    "response.json": {
+      "bytes": 16787,
+      "sha256": "f8710193c7d825be487cc7fbf458f24154cca638d9302fa0feec440578394585"
+    },
+    "review.txt": {
+      "bytes": 1818,
+      "sha256": "79fb057c3d91c9ec06513b279359e8a22b6cea511fb1b6c56e858d40c8cee8e3"
+    },
+    "science_manifest.json": {
+      "bytes": 21757,
+      "sha256": "f23289352c070f26b1b81a2057323b409856e98f6060a1b4c6e7c35492d05152"
+    },
+    "verdict.json": {
+      "bytes": 1819,
+      "sha256": "5df9ab6ae089a4b7953c456ce9bfe73ce53fdaa9a7284942ae94a87288671606"
+    },
+    "verification_receipt.json": {
+      "bytes": 6427,
+      "sha256": "9e2de66b2b81546d11ec3efffe15f57e782b0225d2a201306c270610d0c298a5"
+    }
+  },
+  "existing_helpers": {
+    ".github/scripts/uqcf_preparability_integrity.py": {
+      "bytes": 8570,
+      "git_blob": "50b1043cda14b18b962f7930cf6a4391067a2a96",
+      "sha256": "4698601ef060de2bca10331f3f05fd35d01d4b7bee0336d309985195e306f18b"
+    },
+    ".github/scripts/uqcf_preparability_review.py": {
+      "bytes": 9903,
+      "git_blob": "4c8029da503ed57f404e4424ecc243eb3c609347",
+      "sha256": "5df876c5f878f069b4b1bcc31b0d7d0d651ab07feb8ef9b30f4613f06543e6a1"
+    }
+  },
+  "model_requested": "gemini-3.1-pro-preview",
+  "model_returned": "gemini-3.1-pro-preview",
+  "physical_status_automatically_promoted": false,
+  "prompt": {
+    "bytes": 1009889,
+    "sha256": "e6200c044495a054ddfbef62eecfe9fcf0afc781d4ac541dbe4c01b4186baaf0"
+  },
+  "reviewer_complete_native_example_qualified": false,
+  "reviewer_native_bridge_status": "NOT_DERIVED",
+  "run_identity": {
+    "checkout_sha": "78618963e7d1830699525bb05281ebbf8c671645",
+    "event_name": "push",
+    "mode": "github_actions",
+    "ref": "refs/heads/research/native-example-admission-20261211",
+    "repository": "proteinfoldingengine/WetLabEngine",
+    "run_attempt": "1",
+    "run_id": "48820929628",
+    "source_sha": "78618963e7d1830699525bb05281ebbf8c671645",
+    "workflow_file": {
+      "bytes": 3268,
+      "git_blob": "4dfec81f3271eaf94db32f9030a1a3c15f67e3e5",
+      "sha256": "5653b64c764e34e9a6bb6c6cb603be2995dd8b4595f36f4b842d1075c6b2bbaf"
+    },
+    "workflow_path": ".github/workflows/uqcf-native-example-admission.yml",
+    "workflow_ref": "proteinfoldingengine/WetLabEngine/.github/workflows/uqcf-native-example-admission.yml@refs/heads/research/native-example-admission-20261211",
+    "workflow_sha": "78618963e7d1830699525bb05281ebbf8c671645"
+  },
+  "schema_version": 1,
+  "science_manifest": {
+    "bytes": 21757,
+    "file_count": 89,
+    "git_blob": "198db6516b94d311603dcdaf1b0e0fd35f4eef8e",
+    "sha256": "f23289352c070f26b1b81a2057323b409856e98f6060a1b4c6e7c35492d05152"
+  },
+  "scope": "Bounded source admission and two-arm receipt diagnostic; not full-stack certification",
+  "status": "ACCEPTED",
+  "verdict": "ACCEPTED",
+  "verification_receipt": {
+    "bytes": 6427,
+    "sha256": "9e2de66b2b81546d11ec3efffe15f57e782b0225d2a201306c270610d0c298a5"
+  }
+}

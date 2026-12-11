@@ -1,0 +1,62 @@
+{
+  "artifact_hashes": {
+    "input_manifest.json": {
+      "bytes": 25901,
+      "sha256": "130b4377a1323e30d0277ac3dce9fbe4de69ac695e88cff6e337ff05f7454be9"
+    },
+    "prompt.txt": {
+      "bytes": 1008620,
+      "sha256": "706851c5434da66e1492ee332573d629ef37bc2be77eb22ce473e20893856040"
+    },
+    "science_manifest.json": {
+      "bytes": 21757,
+      "sha256": "f23289352c070f26b1b81a2057323b409856e98f6060a1b4c6e7c35492d05152"
+    },
+    "verification_receipt.json": {
+      "bytes": 5786,
+      "sha256": "3ed4755663132528f2d4e99a0d53df0a4ed567ee31924c0251518242e28eebe9"
+    }
+  },
+  "existing_helpers": {
+    ".github/scripts/uqcf_preparability_integrity.py": {
+      "bytes": 8570,
+      "git_blob": "50b1043cda14b18b962f7930cf6a4391067a2a96",
+      "sha256": "4698601ef060de2bca10331f3f05fd35d01d4b7bee0336d309985195e306f18b"
+    },
+    ".github/scripts/uqcf_preparability_review.py": {
+      "bytes": 9903,
+      "git_blob": "4c8029da503ed57f404e4424ecc243eb3c609347",
+      "sha256": "5df876c5f878f069b4b1bcc31b0d7d0d651ab07feb8ef9b30f4613f06543e6a1"
+    }
+  },
+  "model_requested": "gemini-3.1-pro-preview",
+  "model_returned": null,
+  "physical_status_automatically_promoted": false,
+  "prompt": {
+    "bytes": 1008620,
+    "sha256": "706851c5434da66e1492ee332573d629ef37bc2be77eb22ce473e20893856040"
+  },
+  "run_identity": {
+    "checkout_sha": null,
+    "local_run_is_not_github_execution": true,
+    "mode": "local",
+    "repository": null,
+    "run_attempt": null,
+    "run_id": null,
+    "source_sha": null,
+    "workflow_sha": null
+  },
+  "schema_version": 1,
+  "science_manifest": {
+    "bytes": 21757,
+    "file_count": 89,
+    "git_blob": "198db6516b94d311603dcdaf1b0e0fd35f4eef8e",
+    "sha256": "f23289352c070f26b1b81a2057323b409856e98f6060a1b4c6e7c35492d05152"
+  },
+  "scope": "Bounded source admission and two-arm receipt diagnostic; not full-stack certification",
+  "status": "PREPARED_ONLY_NO_MODEL_CALL",
+  "verification_receipt": {
+    "bytes": 5786,
+    "sha256": "3ed4755663132528f2d4e99a0d53df0a4ed567ee31924c0251518242e28eebe9"
+  }
+}
