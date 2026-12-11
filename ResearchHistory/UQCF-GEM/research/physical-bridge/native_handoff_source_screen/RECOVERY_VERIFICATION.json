@@ -1,0 +1,15 @@
+{
+  "distinct_git_blobs": 103,
+  "kind": "post-restart static recovery verification",
+  "lost_manuscript_hashes_reused": false,
+  "original_source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "scientific_modules_executed": false,
+  "scope": "Original source identities only; reconstructed manuscripts receive their own frozen manifest and external review",
+  "scope_commit": "58cc031ac0d3ddaec7187a61c48ac55322179d73",
+  "source_bytes": 430728,
+  "source_identity_errors": [],
+  "source_manifest_git_blob": "9254b716e0fac693254a9a1dcd1e7941039cab30",
+  "source_manifest_sha256": "8a825d19f4046d6f872770e0f37b517dae8aa49194819fb290b0d1c32e693bcb",
+  "source_paths_checked": 118,
+  "source_recovery": "Immutable GitHub blob reads plus byte-count/SHA-256/Git-blob verification"
+}
