@@ -1,0 +1,187 @@
+{
+  "checks": 310,
+  "full_joint_units": 216,
+  "label_permutations": 6,
+  "pointer_outcomes": 3,
+  "outcome_probabilities": [
+    "2/3",
+    "1/6",
+    "1/6"
+  ],
+  "effects_spectra": [
+    [
+      "1",
+      "1/2",
+      "1/2"
+    ],
+    [
+      "1/2",
+      "0",
+      "0"
+    ],
+    [
+      "1/2",
+      "0",
+      "0"
+    ]
+  ],
+  "binary_obstruction_witnesses": [
+    {
+      "carrier_pair": [
+        0,
+        1
+      ],
+      "zero_unit": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "nonzero_unit": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "carrier_pair": [
+        0,
+        2
+      ],
+      "zero_unit": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "nonzero_unit": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "carrier_pair": [
+        1,
+        0
+      ],
+      "zero_unit": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "nonzero_unit": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "carrier_pair": [
+        1,
+        2
+      ],
+      "zero_unit": [
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "nonzero_unit": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "carrier_pair": [
+        2,
+        0
+      ],
+      "zero_unit": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "nonzero_unit": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "carrier_pair": [
+        2,
+        1
+      ],
+      "zero_unit": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "nonzero_unit": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "native_binding": "NOT_DERIVED"
+}
