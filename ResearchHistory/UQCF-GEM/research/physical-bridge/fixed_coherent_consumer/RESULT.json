@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "explicit_local_branch_matrix": 108,
+    "new_complete_channel": 42,
+    "new_local_feedforward": 36,
+    "new_receiver_panel": 42,
+    "no_feedforward_refusal": 6,
+    "partitions": 21,
+    "postmix_offset": 36,
+    "premix_offset_collision": 18,
+    "prior_choi_rank": 1,
+    "prior_encoded_channel": 37,
+    "prior_full_joint_identity": 432,
+    "quiet_scope": 6,
+    "three_outcome_sufficiency": 4
+  },
+  "native_binding": "NOT_DERIVED",
+  "scope": "Exact source-definition transcription; new protocol is supplied; no original caller, external review, or CI.",
+  "status": "PASS",
+  "total": 789
+}
