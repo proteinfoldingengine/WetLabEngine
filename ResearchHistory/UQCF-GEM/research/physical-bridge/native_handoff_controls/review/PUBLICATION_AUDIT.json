@@ -1,0 +1,248 @@
+{
+  "science_commit": "6890e952021813b0f2c603d2936b67e1f9c01f4d",
+  "pr_number": 274,
+  "observed_files": 58,
+  "expected_files": 58,
+  "missing_or_mismatched": [],
+  "unexpected": [],
+  "all_blob_identities_exact": true,
+  "entries": [
+    {
+      "path": "MANIFEST.json",
+      "sha": "bd03a465c0410ed1408c426a6ad0ad08892c2c01"
+    },
+    {
+      "path": "PROSPECTIVE_CONTRACT.md",
+      "sha": "4705d02da64bcca514d5bd0da26a7ef5af824253"
+    },
+    {
+      "path": "README.md",
+      "sha": "d42bea1c31df55f10c3d3980852eaf90e4214396"
+    },
+    {
+      "path": "REGISTRATION_RECEIPT.json",
+      "sha": "d897c70dbfb65e733651dde856e03623c3d5bac9"
+    },
+    {
+      "path": "STATUS.md",
+      "sha": "44ae8f9c84ea163a399fbc490d947cf72c21b949"
+    },
+    {
+      "path": "reproduce.py",
+      "sha": "d73f780f879507044213e4d1523ce678b9dcbda4"
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "1ca5fd06160543f8bd736f1b51db6f42372c66f4"
+    },
+    {
+      "path": "independent/COMPARISON.json",
+      "sha": "29405a3fdeba975122cc5ac61741a17fc5b341c4"
+    },
+    {
+      "path": "independent/INDEPENDENT_REVIEW.md",
+      "sha": "3e3d4880bb2a3c08f3e85b0e2bafd343a41c0664"
+    },
+    {
+      "path": "independent/RESULT.json",
+      "sha": "58660d6504f1c0af2663407645c9d417eac25ee1"
+    },
+    {
+      "path": "independent/check_independent.py",
+      "sha": "ec464fdf0d08fce8b0b1e03134a1833208843734"
+    },
+    {
+      "path": "independent/compare_results.py",
+      "sha": "2477a16e38abc3a20cfe0d88f538b8963a866250"
+    },
+    {
+      "path": "independent/comparison.log",
+      "sha": "7dbedcaf6cfda0171ad7f74d4201d4cc7b0c10fe"
+    },
+    {
+      "path": "independent/replay.log",
+      "sha": "35b34dafc94987580df9a3eb3f79ae50d5beb778"
+    },
+    {
+      "path": "independent/replay_full_matrices.log",
+      "sha": "35b34dafc94987580df9a3eb3f79ae50d5beb778"
+    },
+    {
+      "path": "quantum/EXTERNAL_SOURCE_INVENTORY.json",
+      "sha": "5e83d7d5da8ede4b347cbc807625e0481fa4d84f"
+    },
+    {
+      "path": "quantum/INSPECTED_SOURCE_MANIFEST.json",
+      "sha": "b13a2d49c743bea332a031258593f68cd6b10c26"
+    },
+    {
+      "path": "quantum/PACKED_SOURCE_ARTIFACTS.json",
+      "sha": "e68f0e3b6d1dcccae4b7a33efe2158fae277fdac"
+    },
+    {
+      "path": "quantum/QUANTUM_SOURCE_LIFECYCLE.md",
+      "sha": "5d92f8f96e690a887443e43e535a3dd9fff37aa6"
+    },
+    {
+      "path": "quantum/RECEIVER_CONTROLS_REPORT.md",
+      "sha": "98150cffb9b5c13d06ab892fdf6f03e2f54cb194"
+    },
+    {
+      "path": "quantum/RECEIVER_CONTROLS_RESULT.json",
+      "sha": "e9820acf279053b734ae101dfb25a7f531290a5d"
+    },
+    {
+      "path": "quantum/STATIC_VERIFICATION.json",
+      "sha": "d42f44c63c1d562d708b0b7720eb372e7ae63696"
+    },
+    {
+      "path": "quantum/check_receiver_controls.py",
+      "sha": "b2ca9d9065dee34accef3b33c97de6f67df3acfe"
+    },
+    {
+      "path": "quantum/receiver_controls.log",
+      "sha": "afeeb919e636e4d416a02180d843632545568db2"
+    },
+    {
+      "path": "quantum/source/atomic_actualization.py",
+      "sha": "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c"
+    },
+    {
+      "path": "quantum/source/branch_weight_access.py",
+      "sha": "d1b46ee89d6319690190a765bac222d4d7f02bda"
+    },
+    {
+      "path": "quantum/source/carrier_succession.py",
+      "sha": "cb16883e459987cd47a10f3f36f1d896e5f70883"
+    },
+    {
+      "path": "quantum/source/defect_handoff.py",
+      "sha": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad"
+    },
+    {
+      "path": "quantum/source/internal_access_state.py",
+      "sha": "c550f9e8c5bf28d6ea201c3eb6450d6bef9d26a3"
+    },
+    {
+      "path": "quantum/source/julia_recurrence.py",
+      "sha": "77aad0be9d03cfa8e6284a7ded3904852e60922d"
+    },
+    {
+      "path": "quantum/source/predictive_consumer.py",
+      "sha": "9ecbd92ccde7c8e60b245d5939551ed02e384ae0"
+    },
+    {
+      "path": "quantum/source/record_dilation.py",
+      "sha": "2b722dc944b0c36361265fcdc6e37bc2d841067b"
+    },
+    {
+      "path": "quantum/source/shift_history.py",
+      "sha": "f18caabac70571a0b8d410c96c0daccccd78b5ae"
+    },
+    {
+      "path": "quantum/source/test_record_dilation.py",
+      "sha": "64b653e18db587b5970b8c3506aba561bc9df1fb"
+    },
+    {
+      "path": "quantum/source/test_writer_gauge.py",
+      "sha": "ba5d6fbc97821e803a80e37b82e344a80fac762c"
+    },
+    {
+      "path": "quantum/source/verify_record_dilation.py",
+      "sha": "5f4a84a7ec9ea9be98ce194fb13be51e335b6c93"
+    },
+    {
+      "path": "quantum/source/writer_gauge.py",
+      "sha": "1c1e00c499c292e7aff38e2e41c748c9d9daeb7f"
+    },
+    {
+      "path": "quantum/static_fetch/batch_000.json.gz",
+      "sha": "0fbebf6f3299b824fe26bc54cc9b6c473ea89da9"
+    },
+    {
+      "path": "quantum/static_fetch/batch_060.json.gz",
+      "sha": "f55664ede5b709001ee5bb7fdc0072c2dce6ae51"
+    },
+    {
+      "path": "quantum/static_fetch/batch_120.json.gz",
+      "sha": "b52014569b7887ccf6c99677b480ea5c0be9ead2"
+    },
+    {
+      "path": "quantum/static_fetch/batch_180.json.gz",
+      "sha": "54f256ceb62b1d4f92b4f6219e8b382e83cde05e"
+    },
+    {
+      "path": "quantum/static_fetch/batch_240.json.gz",
+      "sha": "c1389973e989840d2064e751886931521f91b707"
+    },
+    {
+      "path": "quantum/verify_static_inventory.py",
+      "sha": "d6bfeb1656c65ca75dbe5a5f28d47d2e4e6876b0"
+    },
+    {
+      "path": "review/PARENT_REPLAY.json",
+      "sha": "bd0139321bd3484197c3a2ac4c3463933b260c1e"
+    },
+    {
+      "path": "structural/ARCHIVE_TRACE.json.gz",
+      "sha": "934c94fa7140be61d4a98d66beaa75a89a1511b2"
+    },
+    {
+      "path": "structural/CASES.json.gz",
+      "sha": "2e2a6c51665795637373b6b75d55b78bdca88238"
+    },
+    {
+      "path": "structural/COVARIANCE.json.gz",
+      "sha": "3ca80539e749754caf1cc6595465a0a532803ce3"
+    },
+    {
+      "path": "structural/PACKED_ARTIFACTS.json",
+      "sha": "e5bb582efacf62ab535ef1e3808334f5cb435da2"
+    },
+    {
+      "path": "structural/SOURCE_MANIFEST.json",
+      "sha": "925da1a7132bc135d07e0b2544d2a2c72048456e"
+    },
+    {
+      "path": "structural/STRUCTURAL_REPORT.md",
+      "sha": "b06e6cb69efd9568d472a50d3a5603d885e81b4d"
+    },
+    {
+      "path": "structural/STRUCTURAL_RESULT.json",
+      "sha": "47f105fae4795d8938108f35b49e6cc5066e44a5"
+    },
+    {
+      "path": "structural/check_handoff.py",
+      "sha": "94756c303439ec96960a31557c1f376b55fbf509"
+    },
+    {
+      "path": "structural/primary_run_001.log",
+      "sha": "b51c59bc3e585afb5430d69002da493e806da841"
+    },
+    {
+      "path": "structural/primary_run_002.log",
+      "sha": "1e08f3d36d5cd37b774036c8ef49ccb971c547eb"
+    },
+    {
+      "path": "structural/source/mechanisms.py",
+      "sha": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f"
+    },
+    {
+      "path": "structural/source/model.py",
+      "sha": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8"
+    },
+    {
+      "path": "structural/source/universe.py",
+      "sha": "517ab8e20bc364c106e9a9b3ffaac23dc3a3b258"
+    },
+    {
+      "path": "structural/source/verifier.py",
+      "sha": "e19999dfd46cd134d8191a59da7b8bf2cdb74b43"
+    }
+  ],
+  "verified_at_utc": "2026-12-11 00:29:24 UTC",
+  "verification_method": "Compare every published Git tree blob ID with the locally computed Git blob ID; create_blob returned those same IDs. Six key text artifacts were also fetched by immutable science commit. The preregistration was fetched by branch before execution.",
+  "parent_replay": "review/PARENT_REPLAY.json",
+  "manifest_sha256": "e7ba9615c9b69d2aba723303df4494b1d73d0d56b3fd5aced5a702c7f08a1666",
+  "native_binding": "NOT_DERIVED"
+}
