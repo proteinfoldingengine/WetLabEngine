@@ -1,0 +1,60 @@
+{
+  "full_stack_validation": false,
+  "original_source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "scientific_execution": true,
+  "scope_commit": "825cdafb406033d87854eaa812cab05424d459db",
+  "scripts": {
+    "independent_verify.py": {
+      "bytes": 40166,
+      "sha256": "a4bc305bd472134eeb41e42fa597237e791b8f50d84e97643793622c4b773495"
+    },
+    "primary.py": {
+      "bytes": 19915,
+      "sha256": "3500b17d7f7c4527092010d8ce3d36f979594ad402fc4c35bbb5cfba15c2e692"
+    },
+    "rejecting_controls.py": {
+      "bytes": 24083,
+      "sha256": "6fcc87a28308cd01b419609cd016875222905882c69ea02d15ffe684099d4c6a"
+    }
+  },
+  "status": "PASS",
+  "steps": [
+    {
+      "exit_code": 0,
+      "name": "primary",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "independent",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 140,
+        "sha256": "3a5d91b4d406366f26c71b6ac1ee7b558b3bb0b3b87ed8ccb3ecc88e0101a0cf"
+      }
+    },
+    {
+      "exit_code": 0,
+      "name": "rejecting_controls",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 114,
+        "sha256": "45fca25e58c9ebf17dbd7605e25fb5536bff143bf0995c99e61901edcd703a91"
+      }
+    }
+  ],
+  "timeout_seconds": 120
+}

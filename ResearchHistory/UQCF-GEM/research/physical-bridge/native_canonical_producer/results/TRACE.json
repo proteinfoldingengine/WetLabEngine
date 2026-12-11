@@ -1,0 +1,5689 @@
+{
+  "calls": [
+    {
+      "call_id": 1,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O1",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O2"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 2,
+          "working_token": "O2"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 2,
+          "state": [
+            3,
+            13,
+            9
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O2"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 2,
+          "state": [
+            3,
+            13,
+            13
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O2"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 2,
+          "state": [
+            3,
+            9,
+            13
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O2"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 2,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O2"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            3,
+            9,
+            5
+          ],
+          "working_token": "O2"
+        }
+      ],
+      "input_token": "O1",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          9,
+          5
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7"
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "target": [
+        3,
+        9,
+        5
+      ],
+      "working_token": "O2"
+    },
+    {
+      "call_id": 2,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O1",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O8"
+        },
+        {
+          "donor_leaf": 2,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 1,
+          "working_token": "O8"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            7,
+            5,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O8"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            7,
+            7,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O8"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            5,
+            7,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O8"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O8"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            5,
+            3,
+            9
+          ],
+          "working_token": "O8"
+        }
+      ],
+      "input_token": "O1",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O9",
+        "O10",
+        "O11",
+        "O12",
+        "O13"
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "target": [
+        5,
+        3,
+        9
+      ],
+      "working_token": "O8"
+    },
+    {
+      "call_id": 3,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O1",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O14"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 2,
+          "working_token": "O14"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            11,
+            5,
+            9
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O14"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            11,
+            5,
+            11
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O14"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            9,
+            5,
+            11
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O14"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            9,
+            5,
+            3
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O14"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            9,
+            5,
+            3
+          ],
+          "target_label": 0,
+          "working_token": "O14"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 5,
+          "source_leaf": 2,
+          "state": [
+            9,
+            13,
+            3
+          ],
+          "target_label": 0,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O14"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 6,
+          "source_leaf": 2,
+          "state": [
+            13,
+            13,
+            3
+          ],
+          "target_label": 0,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O14"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 7,
+          "source_leaf": 2,
+          "state": [
+            13,
+            9,
+            3
+          ],
+          "target_label": 0,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O14"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 8,
+          "source_leaf": 2,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 0,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O14"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            5,
+            9,
+            3
+          ],
+          "working_token": "O14"
+        }
+      ],
+      "input_token": "O1",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O15",
+        "O16",
+        "O17",
+        "O18",
+        "O19",
+        "O20",
+        "O21",
+        "O22",
+        "O23"
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "target": [
+        5,
+        9,
+        3
+      ],
+      "working_token": "O14"
+    },
+    {
+      "call_id": 4,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O1",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O24"
+        },
+        {
+          "donor_leaf": 2,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 1,
+          "working_token": "O24"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            7,
+            5,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O24"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            7,
+            7,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O24"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            5,
+            7,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O24"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O24"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 2,
+          "working_token": "O24"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 5,
+          "source_leaf": 2,
+          "state": [
+            13,
+            3,
+            9
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O24"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 6,
+          "source_leaf": 2,
+          "state": [
+            13,
+            3,
+            13
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O24"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 7,
+          "source_leaf": 2,
+          "state": [
+            9,
+            3,
+            13
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O24"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 8,
+          "source_leaf": 2,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O24"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            9,
+            3,
+            5
+          ],
+          "working_token": "O24"
+        }
+      ],
+      "input_token": "O1",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O25",
+        "O26",
+        "O27",
+        "O28",
+        "O29",
+        "O30",
+        "O31",
+        "O32",
+        "O33"
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "target": [
+        9,
+        3,
+        5
+      ],
+      "working_token": "O24"
+    },
+    {
+      "call_id": 5,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O1",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O34"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 2,
+          "working_token": "O34"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            11,
+            5,
+            9
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O34"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            11,
+            5,
+            11
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O34"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            9,
+            5,
+            11
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O34"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            9,
+            5,
+            3
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O34"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            9,
+            5,
+            3
+          ],
+          "working_token": "O34"
+        }
+      ],
+      "input_token": "O1",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O35",
+        "O36",
+        "O37",
+        "O38",
+        "O39"
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "target": [
+        9,
+        5,
+        3
+      ],
+      "working_token": "O34"
+    },
+    {
+      "call_id": 6,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O40",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "working_token": "O41"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 1,
+          "working_token": "O41"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            11,
+            9,
+            5
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O41"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            11,
+            11,
+            5
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O41"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            9,
+            11,
+            5
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O41"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O41"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "target_label": 0,
+          "working_token": "O41"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 5,
+          "source_leaf": 2,
+          "state": [
+            9,
+            3,
+            13
+          ],
+          "target_label": 0,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O41"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 6,
+          "source_leaf": 2,
+          "state": [
+            13,
+            3,
+            13
+          ],
+          "target_label": 0,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O41"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 7,
+          "source_leaf": 2,
+          "state": [
+            13,
+            3,
+            9
+          ],
+          "target_label": 0,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O41"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 8,
+          "source_leaf": 2,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 0,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O41"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            5,
+            3,
+            9
+          ],
+          "working_token": "O41"
+        }
+      ],
+      "input_token": "O40",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O42",
+        "O43",
+        "O44",
+        "O45",
+        "O46",
+        "O47",
+        "O48",
+        "O49",
+        "O50"
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "target": [
+        5,
+        3,
+        9
+      ],
+      "working_token": "O41"
+    },
+    {
+      "call_id": 7,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O40",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "working_token": "O51"
+        },
+        {
+          "donor_leaf": 2,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 2,
+          "working_token": "O51"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            7,
+            9,
+            5
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O51"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            7,
+            9,
+            7
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O51"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            7
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O51"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O51"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            5,
+            9,
+            3
+          ],
+          "working_token": "O51"
+        }
+      ],
+      "input_token": "O40",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O52",
+        "O53",
+        "O54",
+        "O55",
+        "O56"
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "target": [
+        5,
+        9,
+        3
+      ],
+      "working_token": "O51"
+    },
+    {
+      "call_id": 8,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O40",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "working_token": "O57"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 1,
+          "working_token": "O57"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            11,
+            9,
+            5
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O57"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            11,
+            11,
+            5
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O57"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            9,
+            11,
+            5
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O57"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O57"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            9,
+            3,
+            5
+          ],
+          "working_token": "O57"
+        }
+      ],
+      "input_token": "O40",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O58",
+        "O59",
+        "O60",
+        "O61",
+        "O62"
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "target": [
+        9,
+        3,
+        5
+      ],
+      "working_token": "O57"
+    },
+    {
+      "call_id": 9,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O40",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "working_token": "O63"
+        },
+        {
+          "donor_leaf": 2,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 2,
+          "working_token": "O63"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            7,
+            9,
+            5
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O63"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            7,
+            9,
+            7
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O63"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            7
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O63"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O63"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 1,
+          "working_token": "O63"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 5,
+          "source_leaf": 2,
+          "state": [
+            13,
+            9,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O63"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 6,
+          "source_leaf": 2,
+          "state": [
+            13,
+            13,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O63"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 7,
+          "source_leaf": 2,
+          "state": [
+            9,
+            13,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O63"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 8,
+          "source_leaf": 2,
+          "state": [
+            9,
+            5,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O63"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            9,
+            5,
+            3
+          ],
+          "working_token": "O63"
+        }
+      ],
+      "input_token": "O40",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O64",
+        "O65",
+        "O66",
+        "O67",
+        "O68",
+        "O69",
+        "O70",
+        "O71",
+        "O72"
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "target": [
+        9,
+        5,
+        3
+      ],
+      "working_token": "O63"
+    },
+    {
+      "call_id": 10,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O73",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "working_token": "O74"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 2,
+          "working_token": "O74"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            5,
+            11,
+            9
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O74"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            5,
+            11,
+            11
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O74"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            11
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O74"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O74"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            5,
+            9,
+            3
+          ],
+          "working_token": "O74"
+        }
+      ],
+      "input_token": "O73",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          11,
+          9
+        ],
+        [
+          5,
+          11,
+          11
+        ],
+        [
+          5,
+          9,
+          11
+        ],
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O75",
+        "O76",
+        "O77",
+        "O78",
+        "O79"
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "target": [
+        5,
+        9,
+        3
+      ],
+      "working_token": "O74"
+    },
+    {
+      "call_id": 11,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O73",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "working_token": "O80"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 2,
+          "working_token": "O80"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 2,
+          "state": [
+            13,
+            3,
+            9
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O80"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 2,
+          "state": [
+            13,
+            3,
+            13
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O80"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 2,
+          "state": [
+            9,
+            3,
+            13
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O80"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 2,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O80"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            9,
+            3,
+            5
+          ],
+          "working_token": "O80"
+        }
+      ],
+      "input_token": "O73",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O81",
+        "O82",
+        "O83",
+        "O84",
+        "O85"
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "target": [
+        9,
+        3,
+        5
+      ],
+      "working_token": "O80"
+    },
+    {
+      "call_id": 12,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O73",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "working_token": "O86"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 2,
+          "working_token": "O86"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            5,
+            11,
+            9
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O86"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            5,
+            11,
+            11
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O86"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            11
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O86"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O86"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 1,
+          "working_token": "O86"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 5,
+          "source_leaf": 2,
+          "state": [
+            13,
+            9,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O86"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 6,
+          "source_leaf": 2,
+          "state": [
+            13,
+            13,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O86"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 7,
+          "source_leaf": 2,
+          "state": [
+            9,
+            13,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O86"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 8,
+          "source_leaf": 2,
+          "state": [
+            9,
+            5,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O86"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            9,
+            5,
+            3
+          ],
+          "working_token": "O86"
+        }
+      ],
+      "input_token": "O73",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          11,
+          9
+        ],
+        [
+          5,
+          11,
+          11
+        ],
+        [
+          5,
+          9,
+          11
+        ],
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O87",
+        "O88",
+        "O89",
+        "O90",
+        "O91",
+        "O92",
+        "O93",
+        "O94",
+        "O95"
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "target": [
+        9,
+        5,
+        3
+      ],
+      "working_token": "O86"
+    },
+    {
+      "call_id": 13,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O96",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "working_token": "O97"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 1,
+          "working_token": "O97"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            11
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O97"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            5,
+            11,
+            11
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O97"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            5,
+            11,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O97"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O97"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 2,
+          "working_token": "O97"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 5,
+          "source_leaf": 2,
+          "state": [
+            13,
+            3,
+            9
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O97"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 6,
+          "source_leaf": 2,
+          "state": [
+            13,
+            3,
+            13
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O97"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 7,
+          "source_leaf": 2,
+          "state": [
+            9,
+            3,
+            13
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O97"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 8,
+          "source_leaf": 2,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "target_label": 2,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O97"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            9,
+            3,
+            5
+          ],
+          "working_token": "O97"
+        }
+      ],
+      "input_token": "O96",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          11
+        ],
+        [
+          5,
+          11,
+          11
+        ],
+        [
+          5,
+          11,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O98",
+        "O99",
+        "O100",
+        "O101",
+        "O102",
+        "O103",
+        "O104",
+        "O105",
+        "O106"
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ],
+      "target": [
+        9,
+        3,
+        5
+      ],
+      "working_token": "O97"
+    },
+    {
+      "call_id": 14,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O96",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "working_token": "O107"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 1,
+          "working_token": "O107"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 2,
+          "state": [
+            13,
+            9,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O107"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 2,
+          "state": [
+            13,
+            13,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O107"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 2,
+          "state": [
+            9,
+            13,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O107"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 2,
+          "state": [
+            9,
+            5,
+            3
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O107"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            9,
+            5,
+            3
+          ],
+          "working_token": "O107"
+        }
+      ],
+      "input_token": "O96",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O108",
+        "O109",
+        "O110",
+        "O111",
+        "O112"
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ],
+      "target": [
+        9,
+        5,
+        3
+      ],
+      "working_token": "O107"
+    },
+    {
+      "call_id": 15,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+        "function": "build",
+        "line": 114
+      },
+      "events": [
+        {
+          "input_token": "O113",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "working_token": "O114"
+        },
+        {
+          "donor_leaf": 2,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "target_label": 2,
+          "working_token": "O114"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            9,
+            7,
+            5
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O114"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            9,
+            7,
+            7
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O114"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            9,
+            5,
+            7
+          ],
+          "target_label": 2,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O114"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            9,
+            5,
+            3
+          ],
+          "target_label": 2,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O114"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            9,
+            5,
+            3
+          ],
+          "working_token": "O114"
+        }
+      ],
+      "input_token": "O113",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+          "function": "build",
+          "line": 114
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 45
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          7,
+          5
+        ],
+        [
+          9,
+          7,
+          7
+        ],
+        [
+          9,
+          5,
+          7
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "role": "graph_component_pair",
+      "snapshot_tokens": [
+        "O115",
+        "O116",
+        "O117",
+        "O118",
+        "O119"
+      ],
+      "start": [
+        9,
+        3,
+        5
+      ],
+      "target": [
+        9,
+        5,
+        3
+      ],
+      "working_token": "O114"
+    },
+    {
+      "call_id": 16,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "normalize",
+        "line": 40
+      },
+      "events": [
+        {
+          "input_token": "O120",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O121"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O121"
+        }
+      ],
+      "input_token": "O120",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "normalize",
+          "line": 40
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 48
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "role": "state_normalization",
+      "snapshot_tokens": [
+        "O122"
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "target": [
+        3,
+        5,
+        9
+      ],
+      "working_token": "O121"
+    },
+    {
+      "call_id": 17,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "normalize",
+        "line": 40
+      },
+      "events": [
+        {
+          "input_token": "O123",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "working_token": "O124"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 1,
+          "working_token": "O124"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 2,
+          "state": [
+            3,
+            9,
+            13
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O124"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 2,
+          "state": [
+            3,
+            13,
+            13
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O124"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 2,
+          "state": [
+            3,
+            13,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O124"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 2,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O124"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O124"
+        }
+      ],
+      "input_token": "O123",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "normalize",
+          "line": 40
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 48
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "role": "state_normalization",
+      "snapshot_tokens": [
+        "O125",
+        "O126",
+        "O127",
+        "O128",
+        "O129"
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "target": [
+        3,
+        5,
+        9
+      ],
+      "working_token": "O124"
+    },
+    {
+      "call_id": 18,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "normalize",
+        "line": 40
+      },
+      "events": [
+        {
+          "input_token": "O130",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "working_token": "O131"
+        },
+        {
+          "donor_leaf": 2,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            5,
+            3,
+            9
+          ],
+          "target_label": 0,
+          "working_token": "O131"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            5,
+            7,
+            9
+          ],
+          "target_label": 0,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O131"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            7,
+            7,
+            9
+          ],
+          "target_label": 0,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O131"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            7,
+            5,
+            9
+          ],
+          "target_label": 0,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O131"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 0,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O131"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O131"
+        }
+      ],
+      "input_token": "O130",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "normalize",
+          "line": 40
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 48
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "role": "state_normalization",
+      "snapshot_tokens": [
+        "O132",
+        "O133",
+        "O134",
+        "O135",
+        "O136"
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "target": [
+        3,
+        5,
+        9
+      ],
+      "working_token": "O131"
+    },
+    {
+      "call_id": 19,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "normalize",
+        "line": 40
+      },
+      "events": [
+        {
+          "input_token": "O137",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "working_token": "O138"
+        },
+        {
+          "donor_leaf": 2,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            3
+          ],
+          "target_label": 0,
+          "working_token": "O138"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            5,
+            9,
+            7
+          ],
+          "target_label": 0,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O138"
+        },
+        {
+          "add": true,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            7,
+            9,
+            7
+          ],
+          "target_label": 0,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O138"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            7,
+            9,
+            5
+          ],
+          "target_label": 0,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O138"
+        },
+        {
+          "add": false,
+          "donor_leaf": 2,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 0
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 0,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O138"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 1,
+          "working_token": "O138"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 5,
+          "source_leaf": 2,
+          "state": [
+            3,
+            9,
+            13
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O138"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 6,
+          "source_leaf": 2,
+          "state": [
+            3,
+            13,
+            13
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O138"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 7,
+          "source_leaf": 2,
+          "state": [
+            3,
+            13,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O138"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 8,
+          "source_leaf": 2,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O138"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O138"
+        }
+      ],
+      "input_token": "O137",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "normalize",
+          "line": 40
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 48
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "role": "state_normalization",
+      "snapshot_tokens": [
+        "O139",
+        "O140",
+        "O141",
+        "O142",
+        "O143",
+        "O144",
+        "O145",
+        "O146",
+        "O147"
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ],
+      "target": [
+        3,
+        5,
+        9
+      ],
+      "working_token": "O138"
+    },
+    {
+      "call_id": 20,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "normalize",
+        "line": 40
+      },
+      "events": [
+        {
+          "input_token": "O148",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "working_token": "O149"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            9,
+            3,
+            5
+          ],
+          "target_label": 0,
+          "working_token": "O149"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            9,
+            11,
+            5
+          ],
+          "target_label": 0,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O149"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            11,
+            11,
+            5
+          ],
+          "target_label": 0,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O149"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 1
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            11,
+            9,
+            5
+          ],
+          "target_label": 0,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O149"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 0,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O149"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 1,
+          "working_token": "O149"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 5,
+          "source_leaf": 2,
+          "state": [
+            3,
+            9,
+            13
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O149"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 2,
+            "view": 1
+          },
+          "path_length_before_append": 6,
+          "source_leaf": 2,
+          "state": [
+            3,
+            13,
+            13
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O149"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 2,
+            "view": 2
+          },
+          "path_length_before_append": 7,
+          "source_leaf": 2,
+          "state": [
+            3,
+            13,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 2,
+          "vertices": [
+            2
+          ],
+          "working_token": "O149"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 1,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 1
+          },
+          "path_length_before_append": 8,
+          "source_leaf": 2,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 1,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O149"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O149"
+        }
+      ],
+      "input_token": "O148",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "normalize",
+          "line": 40
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 48
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "role": "state_normalization",
+      "snapshot_tokens": [
+        "O150",
+        "O151",
+        "O152",
+        "O153",
+        "O154",
+        "O155",
+        "O156",
+        "O157",
+        "O158"
+      ],
+      "start": [
+        9,
+        3,
+        5
+      ],
+      "target": [
+        3,
+        5,
+        9
+      ],
+      "working_token": "O149"
+    },
+    {
+      "call_id": 21,
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "normalize",
+        "line": 40
+      },
+      "events": [
+        {
+          "input_token": "O159",
+          "kind": "working_created",
+          "line": 28,
+          "same_object": false,
+          "state": [
+            9,
+            5,
+            3
+          ],
+          "working_token": "O160"
+        },
+        {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 1,
+          "state": [
+            9,
+            5,
+            3
+          ],
+          "target_label": 0,
+          "working_token": "O160"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 3,
+            "view": 2
+          },
+          "path_length_before_append": 1,
+          "source_leaf": 1,
+          "state": [
+            9,
+            5,
+            11
+          ],
+          "target_label": 0,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O160"
+        },
+        {
+          "add": true,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": true,
+            "node": 1,
+            "view": 0
+          },
+          "path_length_before_append": 2,
+          "source_leaf": 1,
+          "state": [
+            11,
+            5,
+            11
+          ],
+          "target_label": 0,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O160"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 2,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 2
+          },
+          "path_length_before_append": 3,
+          "source_leaf": 1,
+          "state": [
+            11,
+            5,
+            9
+          ],
+          "target_label": 0,
+          "vertex": 1,
+          "vertices": [
+            1
+          ],
+          "working_token": "O160"
+        },
+        {
+          "add": false,
+          "donor_leaf": 3,
+          "kind": "write",
+          "label": 0,
+          "line": 43,
+          "move": {
+            "add": false,
+            "node": 3,
+            "view": 0
+          },
+          "path_length_before_append": 4,
+          "source_leaf": 1,
+          "state": [
+            3,
+            5,
+            9
+          ],
+          "target_label": 0,
+          "vertex": 3,
+          "vertices": [
+            3
+          ],
+          "working_token": "O160"
+        },
+        {
+          "kind": "return",
+          "line": 45,
+          "working_state": [
+            3,
+            5,
+            9
+          ],
+          "working_token": "O160"
+        }
+      ],
+      "input_token": "O159",
+      "input_unchanged": true,
+      "native_call_chain": [
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "normalize",
+          "line": 40
+        },
+        {
+          "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+          "function": "produce",
+          "line": 48
+        }
+      ],
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "returned_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "role": "state_normalization",
+      "snapshot_tokens": [
+        "O161",
+        "O162",
+        "O163",
+        "O164",
+        "O165"
+      ],
+      "start": [
+        9,
+        5,
+        3
+      ],
+      "target": [
+        3,
+        5,
+        9
+      ],
+      "working_token": "O160"
+    }
+  ],
+  "document_equal_ordinary": true,
+  "normalizations": [
+    {
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "produce",
+        "line": 48
+      },
+      "k": 3,
+      "m": 3,
+      "proof_call_id": 16,
+      "q": 3,
+      "return_path": [
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "produce",
+        "line": 48
+      },
+      "k": 3,
+      "m": 3,
+      "proof_call_id": 17,
+      "q": 3,
+      "return_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ]
+    },
+    {
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "produce",
+        "line": 48
+      },
+      "k": 3,
+      "m": 3,
+      "proof_call_id": 18,
+      "q": 3,
+      "return_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ]
+    },
+    {
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "produce",
+        "line": 48
+      },
+      "k": 3,
+      "m": 3,
+      "proof_call_id": 19,
+      "q": 3,
+      "return_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ]
+    },
+    {
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "produce",
+        "line": 48
+      },
+      "k": 3,
+      "m": 3,
+      "proof_call_id": 20,
+      "q": 3,
+      "return_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "start": [
+        9,
+        3,
+        5
+      ]
+    },
+    {
+      "caller": {
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "function": "produce",
+        "line": 48
+      },
+      "k": 3,
+      "m": 3,
+      "proof_call_id": 21,
+      "q": 3,
+      "return_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "start": [
+        9,
+        5,
+        3
+      ]
+    }
+  ],
+  "observer": "sys.settrace read-only",
+  "produce_entries": [
+    {
+      "domain": [
+        [
+          3,
+          3
+        ]
+      ],
+      "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+      "function": "produce"
+    }
+  ],
+  "schema_version": 1
+}
