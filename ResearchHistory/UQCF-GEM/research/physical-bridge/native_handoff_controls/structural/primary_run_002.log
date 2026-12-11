@@ -1,0 +1,48 @@
+{
+  "archive": {
+    "all_reuse_current_state": true,
+    "all_reuse_previous_output": true,
+    "by_k": {
+      "4": 32,
+      "5": 80,
+      "6": 192
+    },
+    "cases": 304,
+    "exact_first_occurrence_survives_emitted_path_count": 0,
+    "input_present_emitted_path_count": 0,
+    "multi_packet_cases": 272
+  },
+  "case_count": 1762,
+  "checks": {
+    "all_archive_pair_schedules_match": true,
+    "all_malformed_certificates_reject": true,
+    "all_observed_outputs_match_uninstrumented": true,
+    "all_original_certificates_accept": true,
+    "archived_case_count_is_304": true,
+    "case_count_is_1762": true,
+    "same_first_local_occurrence_all_diagnostics": true,
+    "source_bytes_verified": true
+  },
+  "covariance": {
+    "label_permutation": {
+      "cases": 1440,
+      "covariant_counts": {
+        "full_emitted_path": 5,
+        "full_emitted_path_up_to_reversal": 5,
+        "ordered_endpoints": 12,
+        "unordered_endpoints": 24
+      }
+    },
+    "row_rotation": {
+      "cases": 14,
+      "covariant_counts": {
+        "full_emitted_path": 6,
+        "full_emitted_path_up_to_reversal": 6,
+        "ordered_endpoints": 14,
+        "unordered_endpoints": 14
+      }
+    }
+  },
+  "native_binding": "NOT_DERIVED",
+  "status": "PASS_BOUNDED_REPLAY_AND_REJECTING_CONTROLS"
+}

@@ -1,0 +1,108 @@
+{
+  "byte_exact_results": [
+    {
+      "byte_exact": true,
+      "path": "quantum/STATIC_VERIFICATION.json",
+      "sha256": "5b9bcf630c2550080b2cbceae5fa7929902b89ed3b3e2b32b6ec6782a43b4842"
+    },
+    {
+      "byte_exact": true,
+      "path": "structural/STRUCTURAL_RESULT.json",
+      "sha256": "de2bf9570ad1aa52d20f02a15dcb9a6ab5b240af6f168364f3bf0b442c567299"
+    },
+    {
+      "byte_exact": true,
+      "path": "structural/CASES.json.gz",
+      "sha256": "6ffbd23cb844327fb71d84a48bbf448194ed7c81d23b2b9f250615e2f7bc379f"
+    },
+    {
+      "byte_exact": true,
+      "path": "structural/ARCHIVE_TRACE.json.gz",
+      "sha256": "f29681d8046ffba969c8c71cc750dd5593cf3358128ce44d6bcb9dc14f19ae86"
+    },
+    {
+      "byte_exact": true,
+      "path": "structural/COVARIANCE.json.gz",
+      "sha256": "2c131343b80f9205dbcf19126b145ae811d384f514a9ed388bca8c25cea84aa4"
+    },
+    {
+      "byte_exact": true,
+      "path": "structural/PACKED_ARTIFACTS.json",
+      "sha256": "6d358f1faeae8c660c7b3cdab633b8e49a3a28a2e0b4c6e54bc6b288034a7bb0"
+    },
+    {
+      "byte_exact": true,
+      "path": "quantum/RECEIVER_CONTROLS_RESULT.json",
+      "sha256": "5f59fe017977857388d4cc4a461489f43291d250ee716755da1c1061cf8d7c62"
+    },
+    {
+      "byte_exact": true,
+      "path": "independent/RESULT.json",
+      "sha256": "5c3c12b38a4318c2f6bc2ccee66a6473a54ab07bf1dbc48293be17641f1bc49f"
+    },
+    {
+      "byte_exact": true,
+      "path": "independent/COMPARISON.json",
+      "sha256": "192a98d6dcbb3447c460345b66313958ed2122c3ae58e277972aa08e9aa6600f"
+    }
+  ],
+  "contract_commit": "4d51835b3b789c8746f3453617562a76365f9dd5",
+  "executions": [
+    {
+      "command": [
+        "python",
+        "quantum/verify_static_inventory.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\n  \"status\": \"PASS_STATIC_SOURCE_BYTES_AND_LEXICAL_CENSUS\",\n  \"external_paths\": 433,\n  \"unique_blobs\": 293,\n  \"inspected_originals\": 13,\n  \"lexical_hits\": 0,\n  \"scientific_modules_executed\": []\n}\n"
+    },
+    {
+      "command": [
+        "python",
+        "structural/check_handoff.py",
+        "--authorization-commit",
+        "4d51835b3b789c8746f3453617562a76365f9dd5"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\n  \"archive\": {\n    \"all_reuse_current_state\": true,\n    \"all_reuse_previous_output\": true,\n    \"by_k\": {\n      \"4\": 32,\n      \"5\": 80,\n      \"6\": 192\n    },\n    \"cases\": 304,\n    \"exact_first_occurrence_survives_emitted_path_count\": 0,\n    \"input_present_emitted_path_count\": 0,\n    \"multi_packet_cases\": 272\n  },\n  \"case_count\": 1762,\n  \"checks\": {\n    \"all_archive_pair_schedules_match\": true,\n    \"all_malformed_certificates_reject\": true,\n    \"all_observed_outputs_match_uninstrumented\": true,\n    \"all_original_certificates_accept\": true,\n    \"archived_case_count_is_304\": true,\n    \"case_count_is_1762\": true,\n    \"same_first_local_occurrence_all_diagnostics\": true,\n    \"source_bytes_verified\": true\n  },\n  \"covariance\": {\n    \"label_permutation\": {\n      \"cases\": 1440,\n      \"covariant_counts\": {\n        \"full_emitted_path\": 5,\n        \"full_emitted_path_up_to_reversal\": 5,\n        \"ordered_endpoints\": 12,\n        \"unordered_endpoints\": 24\n      }\n    },\n    \"row_rotation\": {\n      \"cases\": 14,\n      \"covariant_counts\": {\n        \"full_emitted_path\": 6,\n        \"full_emitted_path_up_to_reversal\": 6,\n        \"ordered_endpoints\": 14,\n        \"unordered_endpoints\": 14\n      }\n    }\n  },\n  \"native_binding\": \"NOT_DERIVED\",\n  \"status\": \"PASS_BOUNDED_REPLAY_AND_REJECTING_CONTROLS\"\n}\n"
+    },
+    {
+      "command": [
+        "python",
+        "quantum/check_receiver_controls.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"checks\": 78, \"native_binding\": \"NOT_DERIVED\", \"status\": \"PASS_EXACT_RECEIVER_AND_MASK_CONTROLS\"}\n"
+    },
+    {
+      "command": [
+        "python",
+        "independent/check_independent.py",
+        "--cases",
+        "structural/CASES.json.gz"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"quantum_basis\": 9, \"status\": \"PASS\", \"structural_cases\": 1762}\n"
+    },
+    {
+      "command": [
+        "python",
+        "independent/compare_results.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"comparisons\": 53, \"status\": \"PASS_PRIMARY_INDEPENDENT_AGREEMENT\"}\n"
+    }
+  ],
+  "manifest_members_checked": 56,
+  "manifest_sha256": "e7ba9615c9b69d2aba723303df4494b1d73d0d56b3fd5aced5a702c7f08a1666",
+  "native_binding": "NOT_DERIVED",
+  "python_version": "3.12.16",
+  "scope": "Bounded local reproduction; not full inherited-stack CI, external review or integration.",
+  "status": "PASS_FRESH_PROCESS_REPLAY_AND_BYTE_EXACT_RESULTS",
+  "sympy_version": "1.14.0"
+}

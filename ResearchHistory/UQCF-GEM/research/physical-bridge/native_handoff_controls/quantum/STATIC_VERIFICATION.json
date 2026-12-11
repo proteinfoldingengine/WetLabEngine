@@ -1,0 +1,95 @@
+{
+  "external_exact_bytes": 1753552,
+  "external_python_paths": 433,
+  "external_unique_blobs": 293,
+  "fetch_failures": 0,
+  "inspected_original_files": [
+    {
+      "bytes": 3488,
+      "path": "genesis_covariant_actualization/atomic_actualization.py",
+      "sha": "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+      "sha256": "c96aeaca970842648e673939b2073365bb45b0caa4adba0579d1caf109e95a0a"
+    },
+    {
+      "bytes": 4456,
+      "path": "genesis_covariant_actualization/branch_weight_access.py",
+      "sha": "d1b46ee89d6319690190a765bac222d4d7f02bda",
+      "sha256": "72b113b47a5ad1018f6312e51e5c931d9c65539059396551bf493f20cce78846"
+    },
+    {
+      "bytes": 2572,
+      "path": "genesis_covariant_actualization/carrier_succession.py",
+      "sha": "cb16883e459987cd47a10f3f36f1d896e5f70883",
+      "sha256": "f7928405c64bc736c3e17aceff41e472a16e5330e8303318d3a2a2dc2f951298"
+    },
+    {
+      "bytes": 8244,
+      "path": "genesis_covariant_actualization/defect_handoff.py",
+      "sha": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad",
+      "sha256": "146578f7c8e536ba0d634ea1914c82f4c40c6ac2aa0196a73cfcf42ad91a93c6"
+    },
+    {
+      "bytes": 8617,
+      "path": "genesis_covariant_actualization/internal_access_state.py",
+      "sha": "c550f9e8c5bf28d6ea201c3eb6450d6bef9d26a3",
+      "sha256": "547dc43bf4213fbc00ce052330f7f727387f964d913ed008d10ff403950c5339"
+    },
+    {
+      "bytes": 5056,
+      "path": "genesis_covariant_actualization/julia_recurrence.py",
+      "sha": "77aad0be9d03cfa8e6284a7ded3904852e60922d",
+      "sha256": "12e1a35212a39e6a07433aa9fbde4c10848ff34324d5151efee96f062ac9e419"
+    },
+    {
+      "bytes": 8284,
+      "path": "genesis_covariant_actualization/predictive_consumer.py",
+      "sha": "9ecbd92ccde7c8e60b245d5939551ed02e384ae0",
+      "sha256": "1d9f0a0467e2f0eef7b03843910bfa8a38a32712e9b6db535a77e7a1b005d736"
+    },
+    {
+      "bytes": 3326,
+      "path": "genesis_covariant_actualization/record_dilation.py",
+      "sha": "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+      "sha256": "de926a541e06dc097a76198cfe672df14530cbc9dfe65e36807b60f8976d47c5"
+    },
+    {
+      "bytes": 10044,
+      "path": "genesis_covariant_actualization/shift_history.py",
+      "sha": "f18caabac70571a0b8d410c96c0daccccd78b5ae",
+      "sha256": "c92424dbe12f5da59e028ed4ce4d4ce0e4396787abc8cfeaae65ce3645e1a187"
+    },
+    {
+      "bytes": 3474,
+      "path": "genesis_covariant_actualization/test_record_dilation.py",
+      "sha": "64b653e18db587b5970b8c3506aba561bc9df1fb",
+      "sha256": "6f3fed0056f69b593c5d908437b257323abaf11b685c64e2c94066ef0f3976dd"
+    },
+    {
+      "bytes": 3106,
+      "path": "genesis_covariant_actualization/test_writer_gauge.py",
+      "sha": "ba5d6fbc97821e803a80e37b82e344a80fac762c",
+      "sha256": "ded85bc9bc1b0eff404d7a030684314b4fd8b1ac75f9f12fc9100240067085b7"
+    },
+    {
+      "bytes": 1831,
+      "path": "genesis_covariant_actualization/verify_record_dilation.py",
+      "sha": "5f4a84a7ec9ea9be98ce194fb13be51e335b6c93",
+      "sha256": "9e591edb3e5af2bea9f0c93e9329ee0a5580a538420dcb813ec4d1cc0d838730"
+    },
+    {
+      "bytes": 3746,
+      "path": "genesis_covariant_actualization/writer_gauge.py",
+      "sha": "1c1e00c499c292e7aff38e2e41c748c9d9daeb7f",
+      "sha256": "395b581ad751865ad1aef61669527791f8d96ed8a6d4db80cb90d42cb0be6edc"
+    }
+  ],
+  "lexical_hits": [],
+  "limitations": [
+    "Lexical direct-reference census only; not semantic equivalence, dynamic aliases, non-Python files, other repository subtrees, other commits, or archive-wide absence."
+  ],
+  "native_binding": "NOT_DERIVED",
+  "scientific_modules_executed": [],
+  "source_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "status": "PASS_STATIC_SOURCE_BYTES_AND_LEXICAL_CENSUS",
+  "tree_sha": "bf5a7046ac091eb1a93454f5a3a422b4867ee530"
+}
