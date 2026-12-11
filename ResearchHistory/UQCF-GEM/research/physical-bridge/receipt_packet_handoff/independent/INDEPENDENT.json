@@ -1,0 +1,217 @@
+{
+  "active_forward": 3,
+  "active_live_input_absent": 6,
+  "active_reverse": 3,
+  "compensated_loss_changes_typed_receipt": 6,
+  "complete_canonical_identities": [
+    {
+      "arm": "active",
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "arm": "quiet",
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "arm": "active",
+      "permutation": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "arm": "quiet",
+      "permutation": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "arm": "active",
+      "permutation": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "arm": "quiet",
+      "permutation": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "arm": "active",
+      "permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "arm": "quiet",
+      "permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "arm": "active",
+      "permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "arm": "quiet",
+      "permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "arm": "active",
+      "permutation": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "arm": "quiet",
+      "permutation": [
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "full_scientific_record_sha256": "ea7ec14c0c1504aa1e19014f634eb5e9f3683a899a83836e3fe3fba4e9018c80",
+  "method": "exhaustive bit-mask occurrence covers and closed-form three-root route; exact full-object equality",
+  "minimal_route_certificates_malformed": 12,
+  "original_or_primary_modules_imported": false,
+  "original_source_identity_count": 20,
+  "primary_sha256": "b199316d4f39201d09db273d38eab00a67ad4648e0cf9e3326734a8911b0e1a0",
+  "quiet_singletons": 6,
+  "record_count": 12,
+  "rejection_controls": [
+    {
+      "name": "missing identity",
+      "reason": "$.records: list lengths differ",
+      "rejected": true
+    },
+    {
+      "name": "duplicate replacing last identity",
+      "reason": "$.records[11].key.arm: value differs",
+      "rejected": true
+    },
+    {
+      "name": "quiet receipt substituted into active identity",
+      "reason": "$.records[0].receipt.before[0]: list lengths differ",
+      "rejected": true
+    },
+    {
+      "name": "wrong source address",
+      "reason": "$.records[0].receipt.index: value differs",
+      "rejected": true
+    },
+    {
+      "name": "false local trigger",
+      "reason": "$.records[0].receipt.trigger: value differs",
+      "rejected": true
+    },
+    {
+      "name": "wrong retained old cap",
+      "reason": "$.records[0].receipt.tau_before: value differs",
+      "rejected": true
+    },
+    {
+      "name": "unbound constructor cap",
+      "reason": "$.records[0].case_validation.identity[1].q: value differs",
+      "rejected": true
+    },
+    {
+      "name": "changed receiver path",
+      "reason": "$.records[0].output_minimal.path[0][2]: list lengths differ",
+      "rejected": true
+    },
+    {
+      "name": "inverse route promoted as native orientation",
+      "reason": "$.records[0].audit_analysis.native_orientation_performed: value differs",
+      "rejected": true
+    },
+    {
+      "name": "false native full-state adoption",
+      "reason": "$.records[0].audit_analysis.native_full_state_adoption_performed: value differs",
+      "rejected": true
+    },
+    {
+      "name": "new diagnostic claimed as old campaign",
+      "reason": "$.scope.original_campaign_reproduced: value differs",
+      "rejected": true
+    },
+    {
+      "name": "complete example falsely qualified",
+      "reason": "$.scope.complete_native_example_qualified: value differs",
+      "rejected": true
+    },
+    {
+      "name": "false source provenance",
+      "reason": "$.source_identities[5].git_blob: value differs",
+      "rejected": true
+    },
+    {
+      "name": "minimal malformed case promoted to verified",
+      "reason": "$.records[0].minimal_route_verifier_errors: list lengths differ",
+      "rejected": true
+    },
+    {
+      "name": "compensated loss substituted for authentic receipt",
+      "reason": "$.records[0].controls.compensated_loss.same_typed_receipt: value differs",
+      "rejected": true
+    },
+    {
+      "name": "swapped cap falsely authenticated",
+      "reason": "$.records[0].controls.swapped_cap.cap_matches_receipt: value differs",
+      "rejected": true
+    },
+    {
+      "name": "integer substituted for boolean claim",
+      "reason": "$.records[0].input_case_unchanged: type int != bool",
+      "rejected": true
+    }
+  ],
+  "rejection_count": 17,
+  "schema": "receipt-packet-route-independent/v1",
+  "scope": {
+    "complete_native_example_qualified": false,
+    "earlier_quiet_families_recertified": false,
+    "endpoint_free_conditional_route_construction": true,
+    "native_bridge_status": "NOT_DERIVED",
+    "native_full_state_adoption_derived": false,
+    "native_invocation_derived": false,
+    "native_orientation_derived": false,
+    "source_trace_independently_reexecuted": false
+  },
+  "scope_commit": "254bc28d54d5913bb3c35545c6708d0ea477841a",
+  "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "source_scope": "full",
+  "status": "PASS",
+  "swapped_cap_diagnostics": 12,
+  "validation_route_certificates_accepted": 12
+}
