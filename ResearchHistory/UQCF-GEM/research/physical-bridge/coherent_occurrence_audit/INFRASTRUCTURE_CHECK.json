@@ -1,0 +1,10 @@
+{
+  "positive_fixture": "PASS",
+  "full_prompt_bytes": 346108,
+  "tampered_artifact_rejected": true,
+  "cross_run_evidence_rejected": true,
+  "changed_source_rejected": true,
+  "credential_read": false,
+  "model_called": false,
+  "inherited_pr272_replay": "six frozen results byte-identical"
+}

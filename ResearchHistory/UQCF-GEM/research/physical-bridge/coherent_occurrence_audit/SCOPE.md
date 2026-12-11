@@ -20,3 +20,4 @@ Verify untouched source hashes; reproduce the 27-module direct-name/import-aware
 
 ## Verification and publication
 Freeze all files and deterministic outputs in one manifest; replay in GitHub Actions with exact source/workflow identity; reproduce the inherited PR272 six-output packet separately; request Gemini through the existing Actions helper and secret, passing complete new arguments and sources rather than a favorable summary. Preserve raw response, model/run/source identity, logs, archive hashes, and byte-for-byte output comparisons. Same-model agents are internal checks. Keep the PR draft and native bridge NOT_DERIVED unless a separately reviewed source result actually earns otherwise. No default-branch merge is authorized by this packet.
+

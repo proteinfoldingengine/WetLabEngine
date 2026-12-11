@@ -1,0 +1,4266 @@
+[
+  {
+    "caller": {
+      "function": "run",
+      "source": "audit.py"
+    },
+    "function": "run",
+    "kind": "call",
+    "phase": "classical_original",
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "function": "start",
+    "kind": "call",
+    "phase": "classical_original",
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "function": "start",
+    "kind": "return",
+    "phase": "classical_original",
+    "returned_records": [],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "A1",
+    "function": "advance",
+    "input_records": [],
+    "kind": "call",
+    "outcome": 1,
+    "phase": "classical_original",
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "advance",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "classical_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "advance",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "classical_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "A1",
+    "function": "advance",
+    "input_records": [],
+    "kind": "return",
+    "outcome": 1,
+    "phase": "classical_original",
+    "returned_records": [
+      [
+        "A1",
+        1
+      ]
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "A2",
+    "function": "advance",
+    "input_records": [
+      [
+        "A1",
+        1
+      ]
+    ],
+    "kind": "call",
+    "outcome": 0,
+    "phase": "classical_original",
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "advance",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "classical_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "advance",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "classical_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "A2",
+    "function": "advance",
+    "input_records": [
+      [
+        "A1",
+        1
+      ]
+    ],
+    "kind": "return",
+    "outcome": 0,
+    "phase": "classical_original",
+    "returned_records": [
+      [
+        "A1",
+        1
+      ],
+      [
+        "A2",
+        0
+      ]
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "B1",
+    "function": "advance",
+    "input_records": [
+      [
+        "A1",
+        1
+      ],
+      [
+        "A2",
+        0
+      ]
+    ],
+    "kind": "call",
+    "outcome": 0,
+    "phase": "classical_original",
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "advance",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "classical_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "advance",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "classical_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "B1",
+    "function": "advance",
+    "input_records": [
+      [
+        "A1",
+        1
+      ],
+      [
+        "A2",
+        0
+      ]
+    ],
+    "kind": "return",
+    "outcome": 0,
+    "phase": "classical_original",
+    "returned_records": [
+      [
+        "A1",
+        1
+      ],
+      [
+        "A2",
+        0
+      ],
+      [
+        "B1",
+        0
+      ]
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "B2",
+    "function": "advance",
+    "input_records": [
+      [
+        "A1",
+        1
+      ],
+      [
+        "A2",
+        0
+      ],
+      [
+        "B1",
+        0
+      ]
+    ],
+    "kind": "call",
+    "outcome": 1,
+    "phase": "classical_original",
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "advance",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "classical_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "advance",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "classical_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+    },
+    "event": "B2",
+    "function": "advance",
+    "input_records": [
+      [
+        "A1",
+        1
+      ],
+      [
+        "A2",
+        0
+      ],
+      [
+        "B1",
+        0
+      ]
+    ],
+    "kind": "return",
+    "outcome": 1,
+    "phase": "classical_original",
+    "returned_records": [
+      [
+        "A1",
+        1
+      ],
+      [
+        "A2",
+        0
+      ],
+      [
+        "B1",
+        0
+      ],
+      [
+        "B2",
+        1
+      ]
+    ],
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "audit.py"
+    },
+    "event": "B2",
+    "function": "run",
+    "kind": "return",
+    "phase": "classical_original",
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "audit.py"
+    },
+    "function": "encoding",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "event_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "copy_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "copy_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "controller_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "controller_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "event_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "event_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "copy_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "copy_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "controller_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "controller_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "event_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "event_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "copy_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "copy_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "controller_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "controller_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "event_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "event_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "copy_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "copy_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "controller_gate",
+    "kind": "call",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "controller_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "event_gate",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "audit.py"
+    },
+    "event": "B2",
+    "function": "encoding",
+    "kind": "return",
+    "phase": "coherent_original",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": false
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "audit.py"
+    },
+    "function": "encoding",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "event_gate",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "controller_gate",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "controller_gate",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A1",
+    "function": "event_gate",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "event_gate",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "controller_gate",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "controller_gate",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "A2",
+    "function": "event_gate",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "event_gate",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "controller_gate",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {},
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "controller_gate",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B1",
+    "function": "event_gate",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "event_gate",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "controller_gate",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 1,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 0
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "call",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "controller_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "instrument",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "realized_reads": {
+      "A1": 0,
+      "B1": 1
+    },
+    "source": "demos/v15.15-coherent-records/baseline/adaptive.py"
+  },
+  {
+    "caller": {
+      "function": "event_gate",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "controller_gate",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "encoding",
+      "source": "demos/v15.15-coherent-records/coherent_records.py"
+    },
+    "event": "B2",
+    "function": "event_gate",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  },
+  {
+    "caller": {
+      "function": "run",
+      "source": "audit.py"
+    },
+    "event": "B2",
+    "function": "encoding",
+    "kind": "return",
+    "phase": "coherent_original_wrong_controller",
+    "source": "demos/v15.15-coherent-records/coherent_records.py",
+    "wrong": true
+  }
+]

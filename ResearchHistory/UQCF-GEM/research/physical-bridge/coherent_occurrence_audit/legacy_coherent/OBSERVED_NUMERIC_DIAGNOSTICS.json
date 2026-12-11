@@ -1,0 +1,19 @@
+{
+  "numpy_version": "2.3.5",
+  "python_version": "3.12.16",
+  "scope": "Diagnostic floating values; logical RESULT uses fixed inequalities.",
+  "values": {
+    "B2_controller_preserves_previous_record_projectors": 0.0,
+    "all_four_original_W_updates_adopt_previous_W": 0.0,
+    "complete_current_state_changes_under_original_B2": 0.5320026952258543,
+    "definite_record1001_normalized_final_state_still_matches_wrong_control": 0.0,
+    "earlier_actual_records_preserved_in_state_support": 0.0,
+    "original_wrong_controller_changes_coherent_fixture": 1.1862487011301988,
+    "original_wrong_controller_changes_record1001_branch_map": 0.08238139475229196,
+    "original_wrong_controller_changes_record1001_mass": 0.05445790041881535,
+    "record1001_mass_matches_original_run_at_each_prefix": 4.440892098500626e-16,
+    "record1001_original_branch_operator_matches_coherent_block": 0.0,
+    "record1001_state_matches_original_run_at_each_prefix": 2.3893993835317704e-16,
+    "wrong_control_prefix_identical_before_B2": 0.0
+  }
+}

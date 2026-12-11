@@ -1,0 +1,36 @@
+{
+  "review": "same-model independent local review; not Gemini or CI",
+  "resolved_first_bound": "accepted under stated fixed-frame contract",
+  "exact_saturation_at_true_probability_half": [
+    {
+      "selected_program": 0,
+      "probabilities": [
+        "1/2",
+        "1/8",
+        "1/8"
+      ],
+      "posterior_equal_priors": "2/3"
+    },
+    {
+      "selected_program": 1,
+      "probabilities": [
+        "1/8",
+        "1/2",
+        "1/8"
+      ],
+      "posterior_equal_priors": "2/3"
+    },
+    {
+      "selected_program": 2,
+      "probabilities": [
+        "1/8",
+        "1/8",
+        "1/2"
+      ],
+      "posterior_equal_priors": "2/3"
+    }
+  ],
+  "original_constructor_identity": "J = minimal_face_path(tetrahedral_projectors()[j+1], 1/2)[1]; J^* J = |s_j><s_j|/4",
+  "original_source_numeric_error_below_2e_minus_15": true,
+  "native_binding": "NOT_DERIVED"
+}

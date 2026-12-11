@@ -1,0 +1,281 @@
+{
+  "native_event_to_consumer_binding": "NOT_DERIVED",
+  "production_modules_blob_verified": 27,
+  "production_target_calls": [
+    {
+      "callee": "history_algebra.branch_amplitude",
+      "caller": "branch_unnormalized_state",
+      "expression": "branch_amplitude(projectors, word, weight)",
+      "file": "history_algebra.py",
+      "line": 62
+    },
+    {
+      "callee": "predictive_consumer.event_readings",
+      "caller": "result_packet",
+      "expression": "event_readings(lifted)",
+      "file": "predictive_consumer.py",
+      "line": 175
+    }
+  ],
+  "scope": "Direct calls in 27 original production modules, plus seven selected original test/verifier files. No whole-archive absence or dynamic-dispatch exclusion is claimed.",
+  "source_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "status": "PASS",
+  "target_production_call_counts": {
+    "history_algebra.branch_amplitude": 1,
+    "history_algebra.branch_state": 0,
+    "predictive_consumer.event_readings": 1,
+    "process_phase.coherent_port": 0,
+    "process_phase.loop_amplitude": 0,
+    "record_dilation.isometry_from_kraus": 0,
+    "record_dilation.pointer_probabilities": 0,
+    "record_dilation.pointer_state": 0
+  },
+  "test_and_verifier_files_blob_verified": 7,
+  "test_and_verifier_target_calls": [
+    {
+      "callee": "process_phase.loop_amplitude",
+      "caller": "test_opposite_holonomy_loops_define_same_actualized_cp_map",
+      "expression": "loop_amplitude(p, q, r_plus)",
+      "file": "test_process_phase.py",
+      "line": 43
+    },
+    {
+      "callee": "process_phase.loop_amplitude",
+      "caller": "test_opposite_holonomy_loops_define_same_actualized_cp_map",
+      "expression": "loop_amplitude(p, q, r_minus)",
+      "file": "test_process_phase.py",
+      "line": 44
+    },
+    {
+      "callee": "process_phase.loop_amplitude",
+      "caller": "test_coherent_recombination_exposes_erased_process_phase",
+      "expression": "loop_amplitude(p, q, r_plus)",
+      "file": "test_process_phase.py",
+      "line": 58
+    },
+    {
+      "callee": "process_phase.loop_amplitude",
+      "caller": "test_coherent_recombination_exposes_erased_process_phase",
+      "expression": "loop_amplitude(p, q, r_minus)",
+      "file": "test_process_phase.py",
+      "line": 59
+    },
+    {
+      "callee": "process_phase.coherent_port",
+      "caller": "test_coherent_recombination_exposes_erased_process_phase",
+      "expression": "coherent_port(m_plus, m_minus, math.pi / 2)",
+      "file": "test_process_phase.py",
+      "line": 60
+    },
+    {
+      "callee": "process_phase.coherent_port",
+      "caller": "test_coherent_recombination_exposes_erased_process_phase",
+      "expression": "coherent_port(m_plus, m_minus, -math.pi / 2)",
+      "file": "test_process_phase.py",
+      "line": 61
+    },
+    {
+      "callee": "process_phase.loop_amplitude",
+      "caller": "test_phase_rotation_never_changes_a_single_branch_cp_map",
+      "expression": "loop_amplitude(p, q, r_plus)",
+      "file": "test_process_phase.py",
+      "line": 69
+    },
+    {
+      "callee": "record_dilation.isometry_from_kraus",
+      "caller": "test_coordinate_plane_instrument_is_normalized_and_has_minimal_pointer_rank_three",
+      "expression": "isometry_from_kraus(kraus)",
+      "file": "test_record_dilation.py",
+      "line": 25
+    },
+    {
+      "callee": "record_dilation.pointer_state",
+      "caller": "test_symmetric_pin_pointer_state_has_exact_overlap_pattern",
+      "expression": "pointer_state(kraus, rho)",
+      "file": "test_record_dilation.py",
+      "line": 34
+    },
+    {
+      "callee": "record_dilation.pointer_state",
+      "caller": "test_fourier_readout_detects_coherence_destroyed_by_record_dephasing",
+      "expression": "pointer_state(kraus, rho)",
+      "file": "test_record_dilation.py",
+      "line": 50
+    },
+    {
+      "callee": "record_dilation.pointer_probabilities",
+      "caller": "test_fourier_readout_detects_coherence_destroyed_by_record_dephasing",
+      "expression": "pointer_probabilities(pointer, fourier)",
+      "file": "test_record_dilation.py",
+      "line": 53
+    },
+    {
+      "callee": "record_dilation.pointer_probabilities",
+      "caller": "test_fourier_readout_detects_coherence_destroyed_by_record_dephasing",
+      "expression": "pointer_probabilities(dephase_pointer(pointer), fourier)",
+      "file": "test_record_dilation.py",
+      "line": 54
+    },
+    {
+      "callee": "record_dilation.pointer_state",
+      "caller": "test_symmetric_pointer_witness_is_orientation_blind",
+      "expression": "pointer_state(kraus, rho)",
+      "file": "test_record_dilation.py",
+      "line": 101
+    },
+    {
+      "callee": "record_dilation.pointer_probabilities",
+      "caller": "test_symmetric_pointer_witness_is_orientation_blind",
+      "expression": "pointer_probabilities(pointer, fourier_matrix(3))",
+      "file": "test_record_dilation.py",
+      "line": 105
+    },
+    {
+      "callee": "record_dilation.pointer_probabilities",
+      "caller": "test_symmetric_pointer_witness_is_orientation_blind",
+      "expression": "pointer_probabilities(reversal @ pointer @ reversal.conj().T, fourier_matrix(3))",
+      "file": "test_record_dilation.py",
+      "line": 106
+    },
+    {
+      "callee": "history_algebra.branch_state",
+      "caller": "test_noncommuting_history_order_survives_inside_branch_fibers",
+      "expression": "branch_state(rho0, projectors, forward, weight)",
+      "file": "test_history_algebra.py",
+      "line": 67
+    },
+    {
+      "callee": "history_algebra.branch_state",
+      "caller": "test_noncommuting_history_order_survives_inside_branch_fibers",
+      "expression": "branch_state(rho0, projectors, reverse, weight)",
+      "file": "test_history_algebra.py",
+      "line": 68
+    },
+    {
+      "callee": "history_algebra.branch_amplitude",
+      "caller": "test_noncommuting_history_order_survives_inside_branch_fibers",
+      "expression": "branch_amplitude(projectors, forward, weight)",
+      "file": "test_history_algebra.py",
+      "line": 73
+    },
+    {
+      "callee": "history_algebra.branch_amplitude",
+      "caller": "test_noncommuting_history_order_survives_inside_branch_fibers",
+      "expression": "branch_amplitude(projectors, reverse, weight)",
+      "file": "test_history_algebra.py",
+      "line": 74
+    },
+    {
+      "callee": "process_phase.loop_amplitude",
+      "caller": "main",
+      "expression": "loop_amplitude(p, q, r_plus)",
+      "file": "verify_process_phase.py",
+      "line": 43
+    },
+    {
+      "callee": "process_phase.loop_amplitude",
+      "caller": "main",
+      "expression": "loop_amplitude(p, q, r_minus)",
+      "file": "verify_process_phase.py",
+      "line": 44
+    },
+    {
+      "callee": "process_phase.coherent_port",
+      "caller": "main",
+      "expression": "coherent_port(m_plus, m_minus, math.pi / 2)",
+      "file": "verify_process_phase.py",
+      "line": 55
+    },
+    {
+      "callee": "process_phase.coherent_port",
+      "caller": "main",
+      "expression": "coherent_port(m_plus, m_minus, -math.pi / 2)",
+      "file": "verify_process_phase.py",
+      "line": 56
+    },
+    {
+      "callee": "record_dilation.pointer_state",
+      "caller": "<module>",
+      "expression": "pointer_state(kraus, rho)",
+      "file": "verify_record_dilation.py",
+      "line": 22
+    },
+    {
+      "callee": "record_dilation.pointer_probabilities",
+      "caller": "<module>",
+      "expression": "pointer_probabilities(pointer, fourier)",
+      "file": "verify_record_dilation.py",
+      "line": 24
+    },
+    {
+      "callee": "record_dilation.pointer_probabilities",
+      "caller": "<module>",
+      "expression": "pointer_probabilities(dephase_pointer(pointer), fourier)",
+      "file": "verify_record_dilation.py",
+      "line": 25
+    },
+    {
+      "callee": "record_dilation.isometry_from_kraus",
+      "caller": "<module>",
+      "expression": "isometry_from_kraus(kraus)",
+      "file": "verify_record_dilation.py",
+      "line": 31
+    },
+    {
+      "callee": "history_algebra.branch_state",
+      "caller": "main",
+      "expression": "branch_state(rho0, projectors, forward, weight)",
+      "file": "verify_history_algebra.py",
+      "line": 49
+    },
+    {
+      "callee": "history_algebra.branch_state",
+      "caller": "main",
+      "expression": "branch_state(rho0, projectors, reverse, weight)",
+      "file": "verify_history_algebra.py",
+      "line": 50
+    },
+    {
+      "callee": "history_algebra.branch_amplitude",
+      "caller": "main",
+      "expression": "branch_amplitude(projectors, forward, weight)",
+      "file": "verify_history_algebra.py",
+      "line": 54
+    },
+    {
+      "callee": "history_algebra.branch_amplitude",
+      "caller": "main",
+      "expression": "branch_amplitude(projectors, reverse, weight)",
+      "file": "verify_history_algebra.py",
+      "line": 55
+    }
+  ],
+  "tests": [
+    "test_process_phase.py::test_coherent_recombination_exposes_erased_process_phase",
+    "test_process_phase.py::test_equal_metric_triangles_have_opposite_bargmann_phases",
+    "test_process_phase.py::test_generated_algebra_saturates_before_face_orientation_appears",
+    "test_process_phase.py::test_opposite_holonomy_loops_define_same_actualized_cp_map",
+    "test_process_phase.py::test_phase_rotation_never_changes_a_single_branch_cp_map",
+    "test_record_dilation.py::test_coordinate_plane_instrument_is_normalized_and_has_minimal_pointer_rank_three",
+    "test_record_dilation.py::test_exact_classical_record_requires_direct_sum_capacity",
+    "test_record_dilation.py::test_fourier_readout_detects_coherence_destroyed_by_record_dephasing",
+    "test_record_dilation.py::test_record_preserving_pointer_operations_cannot_recombine_outcomes",
+    "test_record_dilation.py::test_symmetric_pin_pointer_state_has_exact_overlap_pattern",
+    "test_record_dilation.py::test_symmetric_pointer_witness_is_orientation_blind",
+    "test_record_dilation.py::test_system_channel_preserves_populations_and_halves_coherences",
+    "test_history_algebra.py::test_direct_sum_history_algebra_is_minimal_for_exact_records_and_full_continuation",
+    "test_history_algebra.py::test_exact_transition_kernel_matches_tetrahedral_symmetry",
+    "test_history_algebra.py::test_history_distribution_is_normalized_and_prefix_consistent",
+    "test_history_algebra.py::test_noncommuting_history_order_survives_inside_branch_fibers",
+    "test_history_algebra.py::test_prefix_refinement_generates_a_rooted_tree_without_supplied_adjacency",
+    "test_history_algebra.py::test_tetrahedral_instrument_is_normalized_and_uniform_from_symmetric_pin",
+    "test_writer_gauge.py::test_closure_concurrence_has_exact_first_step_and_decays",
+    "test_writer_gauge.py::test_closure_power_formula_and_survival_weight",
+    "test_writer_gauge.py::test_generic_phase_gauge_changes_fixed_coherent_readout_continuously",
+    "test_writer_gauge.py::test_phase_gauge_leaves_every_branch_map_and_classical_record_probability_unchanged",
+    "test_writer_gauge.py::test_repeated_qutrit_closure_consumes_inherited_entanglement_monotonically",
+    "test_writer_gauge.py::test_same_instrument_moves_the_bright_fourier_mode_under_phase_gauge"
+  ],
+  "unchanged_original_test_functions_passed": 24,
+  "verdict": "Constructors and conditional consumers exist; no direct production caller in this corpus invokes the coherent-port or record-dilation constructors. Existing examples supply words, branches, phases or readout bases and report states or probabilities."
+}
