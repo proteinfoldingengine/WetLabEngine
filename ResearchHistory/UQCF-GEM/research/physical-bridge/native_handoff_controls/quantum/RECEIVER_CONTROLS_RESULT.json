@@ -1,0 +1,1509 @@
+{
+  "cases": {
+    "mixed_uniform": {
+      "H": [
+        [
+          "1/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/3"
+        ]
+      ],
+      "carrier": [
+        [
+          "1/3",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/3",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/3"
+        ]
+      ],
+      "masks": {
+        "product_marginals": {
+          "complete_guard_changes_state": true,
+          "event_probabilities_K_i": [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          "guard_carrier_output": [
+            [
+              "1/3",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/3",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/3"
+            ]
+          ],
+          "guard_output": [
+            [
+              "1/9",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/18",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/9",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/9"
+            ]
+          ],
+          "guard_response_norm_squared": "1/27",
+          "in_Q": false,
+          "in_intact_writer_image": false,
+          "masked_record_marginal": [
+            [
+              "1/3",
+              "1/6",
+              "1/6"
+            ],
+            [
+              "1/6",
+              "1/3",
+              "1/6"
+            ],
+            [
+              "1/6",
+              "1/6",
+              "1/3"
+            ]
+          ],
+          "outside_Q_weight": "1/3",
+          "record_marginal_change_norm_squared": "0",
+          "same_complete_carrier_marginal": true,
+          "same_record_marginal": true,
+          "spectrum": {
+            "1/18": 6,
+            "2/9": 3
+          },
+          "state": [
+            [
+              "1/9",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/18",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/18"
+            ],
+            [
+              "1/18",
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "1/18",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0",
+              "1/18"
+            ],
+            [
+              "1/18",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/9",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/9",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/18",
+              "0",
+              "0",
+              "1/9"
+            ]
+          ],
+          "trace": "1"
+        },
+        "record_dephase": {
+          "complete_guard_changes_state": false,
+          "event_probabilities_K_i": [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          "guard_carrier_output": [
+            [
+              "1/3",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/3",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/3"
+            ]
+          ],
+          "guard_output": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "guard_response_norm_squared": "0",
+          "in_Q": true,
+          "in_intact_writer_image": false,
+          "masked_record_marginal": [
+            [
+              "1/3",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/3",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/3"
+            ]
+          ],
+          "outside_Q_weight": "0",
+          "record_marginal_change_norm_squared": "1/6",
+          "same_complete_carrier_marginal": true,
+          "same_record_marginal": false,
+          "spectrum": {
+            "0": 3,
+            "1/6": 6
+          },
+          "state": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "trace": "1"
+        }
+      },
+      "pointer": [
+        [
+          "1/3",
+          "1/6",
+          "1/6"
+        ],
+        [
+          "1/6",
+          "1/3",
+          "1/6"
+        ],
+        [
+          "1/6",
+          "1/6",
+          "1/3"
+        ]
+      ],
+      "writer_state": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/6",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/6",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/6",
+          "0",
+          "0",
+          "1/6",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/6",
+          "0",
+          "0",
+          "1/6",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1/6",
+          "0",
+          "0",
+          "1/6",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1/6",
+          "0",
+          "0",
+          "1/6",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/6",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/6",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "writer_state_quiet": true
+    },
+    "pure_uniform": {
+      "H": [
+        [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        [
+          "1/3",
+          "1/3",
+          "1/3"
+        ]
+      ],
+      "carrier": [
+        [
+          "1/3",
+          "1/6",
+          "1/6"
+        ],
+        [
+          "1/6",
+          "1/3",
+          "1/6"
+        ],
+        [
+          "1/6",
+          "1/6",
+          "1/3"
+        ]
+      ],
+      "masks": {
+        "product_marginals": {
+          "complete_guard_changes_state": true,
+          "event_probabilities_K_i": [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          "guard_carrier_output": [
+            [
+              "1/3",
+              "5/72",
+              "5/72"
+            ],
+            [
+              "5/72",
+              "1/3",
+              "5/72"
+            ],
+            [
+              "5/72",
+              "5/72",
+              "1/3"
+            ]
+          ],
+          "guard_output": [
+            [
+              "1/9",
+              "1/72",
+              "1/72",
+              "0",
+              "1/36",
+              "-1/72",
+              "0",
+              "-1/72",
+              "1/36"
+            ],
+            [
+              "1/72",
+              "1/9",
+              "1/24",
+              "1/24",
+              "0",
+              "1/36",
+              "1/36",
+              "1/18",
+              "-1/72"
+            ],
+            [
+              "1/72",
+              "1/24",
+              "1/9",
+              "1/36",
+              "-1/72",
+              "1/18",
+              "1/24",
+              "1/36",
+              "0"
+            ],
+            [
+              "0",
+              "1/24",
+              "1/36",
+              "1/9",
+              "1/72",
+              "1/24",
+              "1/18",
+              "1/36",
+              "-1/72"
+            ],
+            [
+              "1/36",
+              "0",
+              "-1/72",
+              "1/72",
+              "1/9",
+              "1/72",
+              "-1/72",
+              "0",
+              "1/36"
+            ],
+            [
+              "-1/72",
+              "1/36",
+              "1/18",
+              "1/24",
+              "1/72",
+              "1/9",
+              "1/36",
+              "1/24",
+              "0"
+            ],
+            [
+              "0",
+              "1/36",
+              "1/24",
+              "1/18",
+              "-1/72",
+              "1/36",
+              "1/9",
+              "1/24",
+              "1/72"
+            ],
+            [
+              "-1/72",
+              "1/18",
+              "1/36",
+              "1/36",
+              "0",
+              "1/24",
+              "1/24",
+              "1/9",
+              "1/72"
+            ],
+            [
+              "1/36",
+              "-1/72",
+              "0",
+              "-1/72",
+              "1/36",
+              "0",
+              "1/72",
+              "1/72",
+              "1/9"
+            ]
+          ],
+          "guard_response_norm_squared": "35/432",
+          "in_Q": false,
+          "in_intact_writer_image": false,
+          "masked_record_marginal": [
+            [
+              "1/3",
+              "1/6",
+              "1/6"
+            ],
+            [
+              "1/6",
+              "1/3",
+              "1/6"
+            ],
+            [
+              "1/6",
+              "1/6",
+              "1/3"
+            ]
+          ],
+          "outside_Q_weight": "1/3",
+          "record_marginal_change_norm_squared": "0",
+          "same_complete_carrier_marginal": true,
+          "same_record_marginal": true,
+          "spectrum": {
+            "1/36": 4,
+            "1/9": 4,
+            "4/9": 1
+          },
+          "state": [
+            [
+              "1/9",
+              "1/18",
+              "1/18",
+              "1/18",
+              "1/36",
+              "1/36",
+              "1/18",
+              "1/36",
+              "1/36"
+            ],
+            [
+              "1/18",
+              "1/9",
+              "1/18",
+              "1/36",
+              "1/18",
+              "1/36",
+              "1/36",
+              "1/18",
+              "1/36"
+            ],
+            [
+              "1/18",
+              "1/18",
+              "1/9",
+              "1/36",
+              "1/36",
+              "1/18",
+              "1/36",
+              "1/36",
+              "1/18"
+            ],
+            [
+              "1/18",
+              "1/36",
+              "1/36",
+              "1/9",
+              "1/18",
+              "1/18",
+              "1/18",
+              "1/36",
+              "1/36"
+            ],
+            [
+              "1/36",
+              "1/18",
+              "1/36",
+              "1/18",
+              "1/9",
+              "1/18",
+              "1/36",
+              "1/18",
+              "1/36"
+            ],
+            [
+              "1/36",
+              "1/36",
+              "1/18",
+              "1/18",
+              "1/18",
+              "1/9",
+              "1/36",
+              "1/36",
+              "1/18"
+            ],
+            [
+              "1/18",
+              "1/36",
+              "1/36",
+              "1/18",
+              "1/36",
+              "1/36",
+              "1/9",
+              "1/18",
+              "1/18"
+            ],
+            [
+              "1/36",
+              "1/18",
+              "1/36",
+              "1/36",
+              "1/18",
+              "1/36",
+              "1/18",
+              "1/9",
+              "1/18"
+            ],
+            [
+              "1/36",
+              "1/36",
+              "1/18",
+              "1/36",
+              "1/36",
+              "1/18",
+              "1/18",
+              "1/18",
+              "1/9"
+            ]
+          ],
+          "trace": "1"
+        },
+        "record_dephase": {
+          "complete_guard_changes_state": true,
+          "event_probabilities_K_i": [
+            "1/3",
+            "1/3",
+            "1/3"
+          ],
+          "guard_carrier_output": [
+            [
+              "1/3",
+              "1/12",
+              "1/12"
+            ],
+            [
+              "1/12",
+              "1/3",
+              "1/12"
+            ],
+            [
+              "1/12",
+              "1/12",
+              "1/3"
+            ]
+          ],
+          "guard_output": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/6",
+              "1/12",
+              "1/12",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/12",
+              "1/6",
+              "0",
+              "0",
+              "0",
+              "1/12",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/12",
+              "0",
+              "1/6",
+              "0",
+              "1/12",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/12",
+              "0",
+              "1/6",
+              "0",
+              "1/12",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/12",
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "1/12",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/12",
+              "1/12",
+              "1/6",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "guard_response_norm_squared": "1/12",
+          "in_Q": true,
+          "in_intact_writer_image": false,
+          "masked_record_marginal": [
+            [
+              "1/3",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/3",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/3"
+            ]
+          ],
+          "outside_Q_weight": "0",
+          "record_marginal_change_norm_squared": "1/6",
+          "same_complete_carrier_marginal": true,
+          "same_record_marginal": false,
+          "spectrum": {
+            "0": 6,
+            "1/3": 3
+          },
+          "state": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/6",
+              "1/6",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1/6",
+              "1/6",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "0",
+              "1/6",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "1/6",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "1/6",
+              "1/6",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "trace": "1"
+        }
+      },
+      "pointer": [
+        [
+          "1/3",
+          "1/6",
+          "1/6"
+        ],
+        [
+          "1/6",
+          "1/3",
+          "1/6"
+        ],
+        [
+          "1/6",
+          "1/6",
+          "1/3"
+        ]
+      ],
+      "writer_state": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0"
+        ],
+        [
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0"
+        ],
+        [
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0"
+        ],
+        [
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0"
+        ],
+        [
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0",
+          "1/6",
+          "1/6",
+          "1/6",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "writer_state_quiet": true
+    }
+  },
+  "check_names": [
+    "source_identity:record_dilation.py",
+    "source_identity:atomic_actualization.py",
+    "source_identity:writer_gauge.py",
+    "writer_isometry",
+    "writer_projector",
+    "writer_range_within_exclusion_domain",
+    "complete_guard_trace_preserving",
+    "writer_and_exclusion_ranks",
+    "nine_hermitian_basis_elements",
+    "carrier_identity:diagonal_0",
+    "inverse_identity:diagonal_0",
+    "quiet_writer_operator:diagonal_0",
+    "carrier_identity:diagonal_1",
+    "inverse_identity:diagonal_1",
+    "quiet_writer_operator:diagonal_1",
+    "carrier_identity:diagonal_2",
+    "inverse_identity:diagonal_2",
+    "quiet_writer_operator:diagonal_2",
+    "carrier_identity:real_01",
+    "inverse_identity:real_01",
+    "quiet_writer_operator:real_01",
+    "carrier_identity:imaginary_01",
+    "inverse_identity:imaginary_01",
+    "quiet_writer_operator:imaginary_01",
+    "carrier_identity:real_02",
+    "inverse_identity:real_02",
+    "quiet_writer_operator:real_02",
+    "carrier_identity:imaginary_02",
+    "inverse_identity:imaginary_02",
+    "quiet_writer_operator:imaginary_02",
+    "carrier_identity:real_12",
+    "inverse_identity:real_12",
+    "quiet_writer_operator:real_12",
+    "carrier_identity:imaginary_12",
+    "inverse_identity:imaginary_12",
+    "quiet_writer_operator:imaginary_12",
+    "hermitian_writer_state:mixed_uniform",
+    "normalized_writer_state:mixed_uniform",
+    "positive_writer_state:mixed_uniform",
+    "writer_domain:mixed_uniform",
+    "writer_quiet:mixed_uniform",
+    "normalized_mask:mixed_uniform:record_dephase",
+    "positive_mask:mixed_uniform:record_dephase",
+    "same_complete_carrier:mixed_uniform:record_dephase",
+    "same_admissible_coordinate_events:mixed_uniform:record_dephase",
+    "record_dephase_valid_Q:mixed_uniform",
+    "record_dephase_leaves_intact_image:mixed_uniform",
+    "record_dephase_changes_record_marginal:mixed_uniform",
+    "normalized_mask:mixed_uniform:product_marginals",
+    "positive_mask:mixed_uniform:product_marginals",
+    "same_complete_carrier:mixed_uniform:product_marginals",
+    "same_admissible_coordinate_events:mixed_uniform:product_marginals",
+    "product_mask_rejects_Q:mixed_uniform",
+    "product_mask_preserves_record_marginal:mixed_uniform",
+    "hermitian_writer_state:pure_uniform",
+    "normalized_writer_state:pure_uniform",
+    "positive_writer_state:pure_uniform",
+    "writer_domain:pure_uniform",
+    "writer_quiet:pure_uniform",
+    "normalized_mask:pure_uniform:record_dephase",
+    "positive_mask:pure_uniform:record_dephase",
+    "same_complete_carrier:pure_uniform:record_dephase",
+    "same_admissible_coordinate_events:pure_uniform:record_dephase",
+    "record_dephase_valid_Q:pure_uniform",
+    "record_dephase_leaves_intact_image:pure_uniform",
+    "record_dephase_changes_record_marginal:pure_uniform",
+    "normalized_mask:pure_uniform:product_marginals",
+    "positive_mask:pure_uniform:product_marginals",
+    "same_complete_carrier:pure_uniform:product_marginals",
+    "same_admissible_coordinate_events:pure_uniform:product_marginals",
+    "product_mask_rejects_Q:pure_uniform",
+    "product_mask_preserves_record_marginal:pure_uniform",
+    "H_only_population_control_equal",
+    "H_only_pointer_control_equal",
+    "H_only_complete_carrier_control_rejects_equality",
+    "dephased_mixed_state_Q_over_six",
+    "valid_record_mask_can_remain_quiet",
+    "valid_record_mask_can_create_guard_response"
+  ],
+  "checks": 78,
+  "declared_receiver": "Carrier C only; the record marginal is separately reported and is not held fixed by record dephasing.",
+  "fixed_writer_theorem": {
+    "basis": [
+      {
+        "carrier_identity": true,
+        "guard_fixes_writer_operator": true,
+        "inverse_identity": true,
+        "name": "diagonal_0"
+      },
+      {
+        "carrier_identity": true,
+        "guard_fixes_writer_operator": true,
+        "inverse_identity": true,
+        "name": "diagonal_1"
+      },
+      {
+        "carrier_identity": true,
+        "guard_fixes_writer_operator": true,
+        "inverse_identity": true,
+        "name": "diagonal_2"
+      },
+      {
+        "carrier_identity": true,
+        "guard_fixes_writer_operator": true,
+        "inverse_identity": true,
+        "name": "real_01"
+      },
+      {
+        "carrier_identity": true,
+        "guard_fixes_writer_operator": true,
+        "inverse_identity": true,
+        "name": "imaginary_01"
+      },
+      {
+        "carrier_identity": true,
+        "guard_fixes_writer_operator": true,
+        "inverse_identity": true,
+        "name": "real_02"
+      },
+      {
+        "carrier_identity": true,
+        "guard_fixes_writer_operator": true,
+        "inverse_identity": true,
+        "name": "imaginary_02"
+      },
+      {
+        "carrier_identity": true,
+        "guard_fixes_writer_operator": true,
+        "inverse_identity": true,
+        "name": "real_12"
+      },
+      {
+        "carrier_identity": true,
+        "guard_fixes_writer_operator": true,
+        "inverse_identity": true,
+        "name": "imaginary_12"
+      }
+    ],
+    "carrier_map": "L(H) = (H + diag(H))/2",
+    "inverse": "H = 2*L(H) - diag(L(H))",
+    "scope": "Intact outputs VHV\u2020 of one fixed V and the complete carrier marginal. Does not exclude record-only operations, varying V, or narrower receiver access."
+  },
+  "implementation": "Independent exact SymPy transcription of source-defined matrices; no other checker imported.",
+  "interpretation": {
+    "guard": "Complete supplied C_S pinching, both outcomes included. Its response is a conditional calculation, not native activation.",
+    "phase_gauge": "Original phase_gauge requires a caller-supplied phase tuple; its existence does not bind a future operation.",
+    "product_marginals": "Rejected as Q-domain mask despite preserving complete carrier and coordinate-event probabilities.",
+    "record_dephase": "Declared control preserving Q, complete carrier, and coordinate-event probabilities, but changing the record marginal; not an inherited producer or native invocation."
+  },
+  "matrix_order": "record-first; coordinate index 3*i+j",
+  "native_binding": "NOT_DERIVED",
+  "population_only_adverse_control": {
+    "carrier_difference_norm_squared": "1/6",
+    "same_carrier_diagonal": true,
+    "same_complete_carrier": false,
+    "same_pointer": true
+  },
+  "source_blobs": {
+    "atomic_actualization.py": "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+    "record_dilation.py": "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+    "writer_gauge.py": "1c1e00c499c292e7aff38e2e41c748c9d9daeb7f"
+  },
+  "source_commit": "33710b92f7d89e6bdc73c31d49f0fe50c6010c38",
+  "source_scientific_modules_executed": [],
+  "status": "PASS_EXACT_RECEIVER_AND_MASK_CONTROLS"
+}
