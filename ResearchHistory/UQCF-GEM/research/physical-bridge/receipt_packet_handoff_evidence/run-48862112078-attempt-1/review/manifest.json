@@ -1,0 +1,93 @@
+{
+  "artifact_hashes": {
+    "input_manifest.json": {
+      "bytes": 11378,
+      "sha256": "b01a5784b0bf117678fb548e6ead310451802fd01a1c59b8644db1b9e7845ecb"
+    },
+    "model_metadata.json": {
+      "bytes": 459,
+      "sha256": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438"
+    },
+    "prompt.txt": {
+      "bytes": 1351766,
+      "sha256": "31a2c391c5cea865a850d4a76a947b30ee4a34c8da486d865103681353d654b8"
+    },
+    "request.json": {
+      "bytes": 1448043,
+      "sha256": "f8de6a5c32cbe3956468e3ac342be34698f526c42bd92f3cce3c4a34b52495e7"
+    },
+    "response.json": {
+      "bytes": 9872,
+      "sha256": "a167395e814b1d9b8c7defeb6f5ba5a607f211097d7df798384250fda439c6cc"
+    },
+    "review.txt": {
+      "bytes": 2277,
+      "sha256": "20092192c9db58727681af4d7fb15177cd4ac23602828f4a101456018b46fa59"
+    },
+    "science_manifest.json": {
+      "bytes": 8488,
+      "sha256": "3eade2386ae2926d5638cf6f6fad22f326c72c08b8b765079e21305f42da2a9a"
+    },
+    "verdict.json": {
+      "bytes": 2278,
+      "sha256": "1ba0a8bf4358e8f571cd357b6f6c6d21d5d7eac4ba57d31cc40984c925e504a3"
+    },
+    "verification_receipt.json": {
+      "bytes": 4833,
+      "sha256": "f9a4d54f36ca9666214e435c4841e755d3dc93095077511bf9ab51d53adfda80"
+    }
+  },
+  "existing_helpers": {
+    ".github/scripts/uqcf_preparability_integrity.py": {
+      "bytes": 8570,
+      "git_blob": "50b1043cda14b18b962f7930cf6a4391067a2a96",
+      "sha256": "4698601ef060de2bca10331f3f05fd35d01d4b7bee0336d309985195e306f18b"
+    },
+    ".github/scripts/uqcf_preparability_review.py": {
+      "bytes": 9903,
+      "git_blob": "4c8029da503ed57f404e4424ecc243eb3c609347",
+      "sha256": "5df876c5f878f069b4b1bcc31b0d7d0d651ab07feb8ef9b30f4613f06543e6a1"
+    }
+  },
+  "model_requested": "gemini-3.1-pro-preview",
+  "model_returned": "gemini-3.1-pro-preview",
+  "physical_status_automatically_promoted": false,
+  "prompt": {
+    "bytes": 1351766,
+    "sha256": "31a2c391c5cea865a850d4a76a947b30ee4a34c8da486d865103681353d654b8"
+  },
+  "reviewer_complete_native_example_qualified": false,
+  "reviewer_native_bridge_status": "NOT_DERIVED",
+  "run_identity": {
+    "checkout_sha": "b58c10c8fb4564553656d5d6225ec0d06908f660",
+    "event_name": "push",
+    "mode": "github_actions",
+    "ref": "refs/heads/research/receipt-packet-handoff-20261211",
+    "repository": "proteinfoldingengine/WetLabEngine",
+    "run_attempt": "1",
+    "run_id": "48862112078",
+    "source_sha": "b58c10c8fb4564553656d5d6225ec0d06908f660",
+    "workflow_file": {
+      "bytes": 3223,
+      "git_blob": "3958c2ec132bf8a1428f6bac3e77fc5ea5443124",
+      "sha256": "e6a337a705b3b3dee07cd920a33c08ec5e5a276fe892e858d1a6b72c28c922a3"
+    },
+    "workflow_path": ".github/workflows/uqcf-receipt-packet-handoff.yml",
+    "workflow_ref": "proteinfoldingengine/WetLabEngine/.github/workflows/uqcf-receipt-packet-handoff.yml@refs/heads/research/receipt-packet-handoff-20261211",
+    "workflow_sha": "b58c10c8fb4564553656d5d6225ec0d06908f660"
+  },
+  "schema_version": 1,
+  "science_manifest": {
+    "bytes": 8488,
+    "file_count": 36,
+    "git_blob": "aea6faf38567fddfe13c0f2029474a26c2d9eca4",
+    "sha256": "3eade2386ae2926d5638cf6f6fad22f326c72c08b8b765079e21305f42da2a9a"
+  },
+  "scope": "Bounded twelve-identity receipt-to-packet handoff; not full-stack certification",
+  "status": "ACCEPTED",
+  "verdict": "ACCEPTED",
+  "verification_receipt": {
+    "bytes": 4833,
+    "sha256": "f9a4d54f36ca9666214e435c4841e755d3dc93095077511bf9ab51d53adfda80"
+  }
+}

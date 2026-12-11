@@ -1,0 +1,22 @@
+{
+  "verdict": "ACCEPTED",
+  "findings": [],
+  "missing_assumptions": [],
+  "counterexamples": [],
+  "limitations": [
+    "The returned cap-preserving route describes a different full transition history from the actual accepted loss (local cover 1->1 and trigger=false, versus authentic local cover 1->2 and trigger=true).",
+    "The original M1 consumer does not compare the generated endpoints to the authentic prior projection to orient the route.",
+    "The original M1 consumer does not adopt the resulting endpoint into the actual full continuing receiver state.",
+    "The actual active current state Z (cover 2) is absent from the returned cap-1 path, as an active terminating layers call with input cover above q cannot return that input.",
+    "No original enclosing transition is identified in the inspected call chain that accepts a pending loss request, derives the compensation, and actually performs both steps in order."
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "complete_native_example_qualified": false,
+  "constructive_analysis": [
+    "The original M1/layers construction is a substantive inherited conditional producer. It internally computes both lower endpoints from the adopted root projection and the supplied cap, bypassing the direct clip refusal.",
+    "The authentic old root projection uniquely identifies the correct orientation among the generated endpoints on this fixture, demonstrating mathematical sufficiency for orientation even though the original code does not perform the comparison.",
+    "The independent checker successfully reconstructs all twelve canonical occurrence identities using exhaustive bit-mask covers and a closed-form route calculation, without importing the original producer.",
+    "All seventeen deliberate certificate corruptions are correctly rejected by the independent checker, validating the integrity controls of the bounded diagnostic."
+  ],
+  "next_native_obligation": "Identify an unchanged operation that consumes the authentic accepted-loss record and adopts a receiver effect from Z, or natively retains a pending loss and actually executes compensation before accepting its narrower receipt. Trace cap, relation, invocation, orientation and adoption while preserving the declared quiet family."
+}
