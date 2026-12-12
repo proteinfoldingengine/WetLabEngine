@@ -1,0 +1,89 @@
+{
+  "source_blob": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8",
+  "executed_audit_blob": "cba87b01fe7f8892222f3a7d16e1870c8858d35b",
+  "full_stdout_blob": "501dbf3e29aa9dfaac5ff22563ccd3ca9ae30641",
+  "counts": {
+    "events": 11571,
+    "presentations": 69426,
+    "quiet_closed_route_unchanged": 52884,
+    "raw_rising_state_removed": 16542,
+    "rise_deletion_removed": 6372,
+    "rise_deletion_rewritten": 10170,
+    "supplied_return_clipped": 16542,
+    "terminal_quiet_unchanged": 52884,
+    "terminal_rise_rejected": 16542
+  },
+  "transition_presentations": {
+    "1->1": 40104,
+    "1->2": 16326,
+    "2->2": 12780,
+    "2->3": 216
+  },
+  "fixed": {
+    "active": {
+      "before": [
+        1,
+        23,
+        47
+      ],
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "source": 2,
+      "child": 2,
+      "presentations": 6,
+      "terminal_rejected": 6,
+      "closed_original_loss_erased": 3,
+      "closed_original_loss_rewritten": 3,
+      "rewritten_example": [
+        [
+          1,
+          23,
+          47
+        ],
+        [
+          1,
+          31,
+          47
+        ],
+        [
+          1,
+          31,
+          43
+        ],
+        [
+          1,
+          31,
+          47
+        ],
+        [
+          1,
+          23,
+          47
+        ]
+      ]
+    },
+    "quiet": {
+      "before": [
+        5,
+        23,
+        43
+      ],
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "source": 0,
+      "child": 2,
+      "presentations": 6,
+      "terminal_unchanged": 6,
+      "closed_unchanged": 6
+    }
+  },
+  "scope": "Original clip executed. Leaf admission independently reconstructed. Return edge supplied as counterfactual diagnostic. Target q is initial root cover, not full profile. Full stdout reproducible from audit; this is a transcribed summary.",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
