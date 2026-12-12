@@ -1,0 +1,926 @@
+{
+  "counts": {
+    "states": 6253,
+    "events": 29177,
+    "triggers": 6323,
+    "masked_triggers": 1218,
+    "cover_queries": 1889313,
+    "two_step_sequences": 19356,
+    "two_step_strict": 4212,
+    "record_unchanged": 7919,
+    "strict_address_ambiguous_pairs": 255,
+    "strict_receiver_menu_ambiguous_pairs": 168,
+    "strict_menu_existence_ambiguous_pairs": 48,
+    "max_record_size": 3
+  },
+  "domainResults": [
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "k": 3,
+      "counts": {
+        "states": 343,
+        "events": 1323,
+        "triggers": 333,
+        "masked_triggers": 0,
+        "cover_queries": 156996,
+        "two_step_sequences": 4284,
+        "two_step_strict": 1116,
+        "record_unchanged": 531,
+        "strict_address_ambiguous_pairs": 45,
+        "strict_receiver_menu_ambiguous_pairs": 36,
+        "strict_menu_existence_ambiguous_pairs": 0,
+        "max_record_size": 3
+      }
+    },
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        2
+      ],
+      "k": 3,
+      "counts": {
+        "states": 133,
+        "events": 381,
+        "triggers": 48,
+        "masked_triggers": 0,
+        "cover_queries": 36624,
+        "two_step_sequences": 927,
+        "two_step_strict": 147,
+        "record_unchanged": 54,
+        "strict_address_ambiguous_pairs": 0,
+        "strict_receiver_menu_ambiguous_pairs": 0,
+        "strict_menu_existence_ambiguous_pairs": 0,
+        "max_record_size": 2
+      }
+    },
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "k": 3,
+      "counts": {
+        "states": 931,
+        "events": 3864,
+        "triggers": 759,
+        "masked_triggers": 0,
+        "cover_queries": 630315,
+        "two_step_sequences": 14145,
+        "two_step_strict": 2949,
+        "record_unchanged": 1137,
+        "strict_address_ambiguous_pairs": 69,
+        "strict_receiver_menu_ambiguous_pairs": 48,
+        "strict_menu_existence_ambiguous_pairs": 24,
+        "max_record_size": 3
+      }
+    },
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "k": 3,
+      "counts": {
+        "states": 3871,
+        "events": 19509,
+        "triggers": 4815,
+        "masked_triggers": 1218,
+        "cover_queries": 819378,
+        "two_step_sequences": 0,
+        "two_step_strict": 0,
+        "record_unchanged": 5733,
+        "strict_address_ambiguous_pairs": 141,
+        "strict_receiver_menu_ambiguous_pairs": 84,
+        "strict_menu_existence_ambiguous_pairs": 24,
+        "max_record_size": 3
+      }
+    },
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        2
+      ],
+      "k": 4,
+      "counts": {
+        "states": 975,
+        "events": 4100,
+        "triggers": 368,
+        "masked_triggers": 0,
+        "cover_queries": 246000,
+        "two_step_sequences": 0,
+        "two_step_strict": 0,
+        "record_unchanged": 464,
+        "strict_address_ambiguous_pairs": 0,
+        "strict_receiver_menu_ambiguous_pairs": 0,
+        "strict_menu_existence_ambiguous_pairs": 0,
+        "max_record_size": 2
+      }
+    }
+  ],
+  "explicit": {
+    "unmasked": [
+      {
+        "p": [
+          -1,
+          0,
+          0,
+          0,
+          2
+        ],
+        "z": [
+          15,
+          23
+        ],
+        "w": [
+          13,
+          23
+        ],
+        "s": 0,
+        "c": 1,
+        "v": 0,
+        "D": [
+          1,
+          0,
+          0
+        ],
+        "T": 2,
+        "old": [
+          [
+            2
+          ],
+          [],
+          [
+            1
+          ],
+          [],
+          []
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [],
+          [
+            1
+          ],
+          [],
+          []
+        ],
+        "q0": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "q1": [
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "trig": true,
+        "menuLoss": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "p": [
+          -1,
+          0,
+          0,
+          0,
+          2
+        ],
+        "z": [
+          15,
+          23
+        ],
+        "w": [
+          11,
+          23
+        ],
+        "s": 0,
+        "c": 2,
+        "v": 0,
+        "D": [
+          1,
+          0,
+          0
+        ],
+        "T": 2,
+        "old": [
+          [
+            2
+          ],
+          [],
+          [
+            1
+          ],
+          [],
+          []
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [],
+          [
+            1
+          ],
+          [],
+          []
+        ],
+        "q0": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "q1": [
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "trig": true,
+        "menuLoss": []
+      }
+    ],
+    "masked": [
+      {
+        "p": [
+          -1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          5,
+          5
+        ],
+        "z": [
+          111,
+          183
+        ],
+        "w": [
+          109,
+          183
+        ],
+        "s": 0,
+        "c": 1,
+        "v": 0,
+        "D": [
+          1,
+          0,
+          0
+        ],
+        "T": 2,
+        "old": [
+          [
+            2
+          ],
+          [],
+          [
+            1
+          ],
+          [],
+          [],
+          [
+            1,
+            2
+          ],
+          [],
+          []
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [],
+          [
+            1
+          ],
+          [],
+          [],
+          [
+            1,
+            2
+          ],
+          [],
+          []
+        ],
+        "q0": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "q1": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "trig": true,
+        "menuLoss": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "p": [
+          -1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          5,
+          5
+        ],
+        "z": [
+          111,
+          183
+        ],
+        "w": [
+          107,
+          183
+        ],
+        "s": 0,
+        "c": 2,
+        "v": 0,
+        "D": [
+          1,
+          0,
+          0
+        ],
+        "T": 2,
+        "old": [
+          [
+            2
+          ],
+          [],
+          [
+            1
+          ],
+          [],
+          [],
+          [
+            1,
+            2
+          ],
+          [],
+          []
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [],
+          [
+            1
+          ],
+          [],
+          [],
+          [
+            1,
+            2
+          ],
+          [],
+          []
+        ],
+        "q0": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "q1": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "trig": true,
+        "menuLoss": []
+      }
+    ]
+  },
+  "fixed": [
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": [
+        1,
+        23,
+        47
+      ],
+      "w": [
+        1,
+        23,
+        43
+      ],
+      "s": 2,
+      "c": 2,
+      "v": 0,
+      "D": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "T": 2,
+      "old": [
+        [
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "R": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "q0": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q1": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trig": true,
+      "menuLoss": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": [
+        5,
+        23,
+        43
+      ],
+      "w": [
+        1,
+        23,
+        43
+      ],
+      "s": 0,
+      "c": 2,
+      "v": 0,
+      "D": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "T": 2,
+      "old": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "R": [
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "q0": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q1": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trig": false,
+      "menuLoss": [
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "witnesses": {
+    "address": [
+      {
+        "p": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          7,
+          15
+        ],
+        "w": [
+          1,
+          7,
+          13
+        ],
+        "s": 2,
+        "c": 1,
+        "v": 0,
+        "D": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "T": 2,
+        "old": [
+          [
+            3
+          ],
+          [],
+          [],
+          []
+        ],
+        "R": [
+          [
+            3,
+            5
+          ],
+          [],
+          [],
+          []
+        ],
+        "q0": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "q1": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "trig": true,
+        "menuLoss": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "p": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "z": [
+          1,
+          7,
+          15
+        ],
+        "w": [
+          1,
+          7,
+          11
+        ],
+        "s": 2,
+        "c": 2,
+        "v": 0,
+        "D": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "T": 2,
+        "old": [
+          [
+            3
+          ],
+          [],
+          [],
+          []
+        ],
+        "R": [
+          [
+            3,
+            5
+          ],
+          [],
+          [],
+          []
+        ],
+        "q0": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "q1": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "trig": true,
+        "menuLoss": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    ],
+    "existence": [
+      {
+        "p": [
+          -1,
+          0,
+          0,
+          0,
+          2
+        ],
+        "z": [
+          1,
+          15,
+          23
+        ],
+        "w": [
+          1,
+          13,
+          23
+        ],
+        "s": 1,
+        "c": 1,
+        "v": 0,
+        "D": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "T": 4,
+        "old": [
+          [
+            5
+          ],
+          [],
+          [
+            3
+          ],
+          [],
+          []
+        ],
+        "R": [
+          [
+            3,
+            5
+          ],
+          [],
+          [
+            3
+          ],
+          [],
+          []
+        ],
+        "q0": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "q1": [
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "trig": true,
+        "menuLoss": [
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "p": [
+          -1,
+          0,
+          0,
+          0,
+          2
+        ],
+        "z": [
+          1,
+          15,
+          23
+        ],
+        "w": [
+          1,
+          11,
+          23
+        ],
+        "s": 1,
+        "c": 2,
+        "v": 0,
+        "D": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "T": 4,
+        "old": [
+          [
+            5
+          ],
+          [],
+          [
+            3
+          ],
+          [],
+          []
+        ],
+        "R": [
+          [
+            3,
+            5
+          ],
+          [],
+          [
+            3
+          ],
+          [],
+          []
+        ],
+        "q0": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "q1": [
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "trig": true,
+        "menuLoss": []
+      }
+    ]
+  },
+  "addControl": {
+    "beforeA": [
+      1,
+      3
+    ],
+    "beforeB": [
+      1,
+      1
+    ],
+    "k": 2,
+    "afterA": [
+      3,
+      3
+    ],
+    "afterB": [
+      3,
+      1
+    ]
+  },
+  "scope": "Independent exact JS reconstruction of v16.26 leaf admission and cover trigger, October miss_event decode, and moving_cover.maxima; no original Python executed. Initialized antichain, named parent and actual low-order miss differences supplied. Record updated without indexed current state; actual event validation uses full table only in audit. No inherited live caller, physical access, or quiet pass.",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
