@@ -1,0 +1,55 @@
+{
+  "initial": [
+    63,
+    87,
+    129
+  ],
+  "after_remove1": {
+    "anchor": 0,
+    "receiver_stage_edits": 2,
+    "deep_rank_trace": [
+      2,
+      2,
+      2
+    ],
+    "presentations": 6
+  },
+  "after_remove0": {
+    "anchor": 1,
+    "receiver_stage_edits": 6,
+    "deep_rank_trace": [
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "presentations": 6
+  },
+  "profiles": [
+    2,
+    1,
+    2
+  ],
+  "orders": 6,
+  "pre_loss_rank_dip": 3,
+  "pre_loss_no_dip": 3,
+  "already_at_poststate_matches": 12,
+  "fixed_original_quiet": {
+    "identical_paths": 6,
+    "receiver_modified": 4,
+    "total_path_edits": [
+      12,
+      6,
+      6,
+      0,
+      12,
+      16
+    ]
+  },
+  "executed_audit_blob": "480875374a7950f5dc6e9179f7cf29ffb7c6e3b8",
+  "full_stdout_blob": "5036dd9448e3242942e3761c02bb35c74cdc28dc",
+  "native_bridge_status": "NOT_DERIVED"
+}
