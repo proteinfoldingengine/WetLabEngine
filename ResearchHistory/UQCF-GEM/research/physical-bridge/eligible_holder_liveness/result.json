@@ -1,0 +1,212 @@
+{
+  "counts": {
+    "covered_states": 6664,
+    "initially_enabled_child_families": 15652,
+    "step_checks": 53550,
+    "optional_families": 8706,
+    "maximal_paths": 43281,
+    "trigger_paths": 14829,
+    "unprotected_families": 14182,
+    "never_families": 6604,
+    "protected_families": 1470,
+    "forced_families": 342
+  },
+  "byTree": [
+    {
+      "p": [
+        -1,
+        0,
+        0
+      ],
+      "covered_states": 49,
+      "initially_enabled_child_families": 56,
+      "step_checks": 210,
+      "optional_families": 36,
+      "maximal_paths": 168,
+      "trigger_paths": 60,
+      "unprotected_families": 56,
+      "never_families": 20
+    },
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "covered_states": 343,
+      "initially_enabled_child_families": 588,
+      "step_checks": 2205,
+      "optional_families": 378,
+      "maximal_paths": 1764,
+      "trigger_paths": 666,
+      "unprotected_families": 588,
+      "never_families": 210
+    },
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "covered_states": 2401,
+      "initially_enabled_child_families": 5488,
+      "step_checks": 20580,
+      "optional_families": 3096,
+      "maximal_paths": 16464,
+      "trigger_paths": 5304,
+      "unprotected_families": 5488,
+      "never_families": 2392
+    },
+    {
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "covered_states": 3871,
+      "initially_enabled_child_families": 9520,
+      "step_checks": 30555,
+      "never_families": 3982,
+      "maximal_paths": 24885,
+      "trigger_paths": 8799,
+      "protected_families": 1470,
+      "optional_families": 5196,
+      "unprotected_families": 8050,
+      "forced_families": 342
+    }
+  ],
+  "witnesses": {
+    "optional": {
+      "p": [
+        -1,
+        0,
+        0
+      ],
+      "z": [
+        1,
+        3,
+        7
+      ],
+      "c": 1,
+      "H": 6,
+      "F": 0,
+      "E": 4,
+      "A": 4,
+      "paths": 2,
+      "triggerPaths": 1,
+      "terminalCounts": {
+        "4:0": 1,
+        "2:1": 1
+      },
+      "examplePaths": {
+        "0": {
+          "seq": [
+            1
+          ],
+          "trigs": [],
+          "terminal": [
+            1,
+            1,
+            7
+          ]
+        },
+        "1": {
+          "seq": [
+            2
+          ],
+          "trigs": [
+            2
+          ],
+          "terminal": [
+            1,
+            3,
+            5
+          ]
+        }
+      }
+    },
+    "never": {
+      "p": [
+        -1,
+        0,
+        0
+      ],
+      "z": [
+        1,
+        7,
+        7
+      ],
+      "c": 1,
+      "H": 6,
+      "F": 0,
+      "E": 6,
+      "A": 6,
+      "paths": 2,
+      "triggerPaths": 0,
+      "terminalCounts": {
+        "4:0": 1,
+        "2:0": 1
+      },
+      "examplePaths": {
+        "0": {
+          "seq": [
+            1
+          ],
+          "trigs": [],
+          "terminal": [
+            1,
+            5,
+            7
+          ]
+        }
+      }
+    },
+    "forced": {
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": [
+        1,
+        15,
+        51
+      ],
+      "c": 1,
+      "H": 6,
+      "F": 4,
+      "E": 2,
+      "A": 2,
+      "paths": 1,
+      "triggerPaths": 1,
+      "terminalCounts": {
+        "4:1": 1
+      },
+      "examplePaths": {
+        "1": {
+          "seq": [
+            1
+          ],
+          "trigs": [
+            1
+          ],
+          "terminal": [
+            1,
+            13,
+            51
+          ]
+        }
+      }
+    }
+  },
+  "scope": "All covered ordered triples on four specified rooted carriers; each initially enabled child; only repeated losses of that child, all other incidences frozen; exact independent reconstruction of v16.26 admission and minimum-cover trigger; no original Python execution; maximality imposed for analysis, not derived."
+}
