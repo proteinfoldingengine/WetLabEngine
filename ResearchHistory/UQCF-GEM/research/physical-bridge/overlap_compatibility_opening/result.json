@@ -1,0 +1,260 @@
+{
+  "counts": {
+    "pair_arrows": 800,
+    "unshared_arrows": 408,
+    "grade_pair_checks": 94383,
+    "initially_compatible": 19571,
+    "initial_positive_preserved": 17153,
+    "shared_arrows": 392,
+    "compatible_shared_unchanged_glue": 8844,
+    "newly_compatible": 8929,
+    "newly_positive": 7198,
+    "compatible_signed_becomes_positive": 942,
+    "newly_compatible_signed_only": 1731,
+    "incompatible_both": 65883,
+    "signed_basis_checks": 8008
+  },
+  "witnesses": {
+    "new_positive": {
+      "A": 3,
+      "B": 3,
+      "A1": 1,
+      "c": 1,
+      "x": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "D": [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "D1": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "g1": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "new_signed": {
+      "A": 7,
+      "B": 3,
+      "A1": 5,
+      "c": 1,
+      "x": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "D": [
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "D1": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "g1": [
+        -1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "fixed": [
+    {
+      "name": "active",
+      "z": [
+        1,
+        23,
+        47
+      ],
+      "z1": [
+        1,
+        23,
+        43
+      ],
+      "s": 2,
+      "r": 1,
+      "root_cover": [
+        1,
+        2
+      ],
+      "A": 47,
+      "B": 23,
+      "A1": 43,
+      "overlap_before": 7,
+      "overlap_after": 3,
+      "glued_grade_before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "glued_grade_after": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "receiver_grade": [
+        2,
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "quiet",
+      "z": [
+        5,
+        23,
+        43
+      ],
+      "z1": [
+        1,
+        23,
+        43
+      ],
+      "s": 0,
+      "r": 1,
+      "root_cover": [
+        2,
+        2
+      ],
+      "A": 5,
+      "B": 23,
+      "A1": 1,
+      "overlap_before": 5,
+      "overlap_after": 1,
+      "glued_grade_before": [
+        2,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "glued_grade_after": [
+        2,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "receiver_grade": [
+        2,
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "same_source_quiet",
+      "z": [
+        15,
+        23,
+        47
+      ],
+      "z1": [
+        15,
+        23,
+        43
+      ],
+      "s": 2,
+      "r": 1,
+      "root_cover": [
+        1,
+        1
+      ],
+      "A": 47,
+      "B": 23,
+      "A1": 43,
+      "overlap_before": 7,
+      "overlap_after": 3,
+      "glued_grade_before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "glued_grade_after": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "receiver_grade": [
+        2,
+        2,
+        1,
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "scope": "all ordered prefix-view pairs on fixed six-vertex tree, each source-local leaf deletion; independent local nonnegative integer grade pairs with equal total 0,1,2; signed common-grade basis controls; exact reconstruction of v16.23 push/glue formulas; pair-only diagnostic, no physical receiver or source-module execution",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
