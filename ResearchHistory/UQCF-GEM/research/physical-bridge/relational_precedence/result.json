@@ -1,0 +1,295 @@
+{
+  "source_pins": {
+    "archive": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+    "v1626": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+    "v1634": "2de7a5016f93ca8b664921e1a7f44486396e18a5"
+  },
+  "counts": {
+    "quiet1_events": 6684,
+    "quiet1_plans": 18420,
+    "quiet1_all_orderings": 47676,
+    "quiet1_legal_orderings": 47676,
+    "quiet1_all_orders_legal_plans": 18420,
+    "active_events": 2721,
+    "active_plans": 19680,
+    "active_all_orderings": 178257,
+    "active_legal_orderings": 94143,
+    "active_all_orders_legal_plans": 7557,
+    "active_order_sensitive_plans": 12123,
+    "single_completion_plans": 9402,
+    "disjunctive_plans": 2721,
+    "disjunctive_legal_orderings": 44796,
+    "disjunctive_all_orderings": 84312,
+    "quiet2_events": 2130,
+    "quiet2_plans": 11808,
+    "quiet2_all_orderings": 59562,
+    "quiet2_legal_orderings": 5850,
+    "quiet2_all_orders_legal_plans": 3774,
+    "quiet2_impossible_plans": 8034,
+    "excluded_2to3_events": 36
+  },
+  "deficitHist": {
+    "2,3": 18,
+    "1,3": 132,
+    "2,2": 165,
+    "1,2": 1182,
+    "1,1": 1224
+  },
+  "witnesses": {
+    "single_completion": {
+      "pre": [
+        1,
+        5,
+        63
+      ],
+      "post": [
+        1,
+        5,
+        59
+      ],
+      "s": 2,
+      "v": 2,
+      "gains": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "d": [
+        3,
+        0
+      ],
+      "actual": 6,
+      "all": 24,
+      "final": [
+        15,
+        5,
+        59
+      ]
+    },
+    "disjunctive": {
+      "pre": [
+        1,
+        5,
+        63
+      ],
+      "post": [
+        1,
+        5,
+        59
+      ],
+      "s": 2,
+      "v": 2,
+      "gains": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "d": [
+        3,
+        2
+      ],
+      "actual": 300,
+      "all": 720,
+      "final": [
+        15,
+        15,
+        59
+      ]
+    },
+    "minimal_disjunction": {
+      "pre": [
+        7,
+        7,
+        63
+      ],
+      "post": [
+        7,
+        7,
+        59
+      ],
+      "s": 2,
+      "v": 2,
+      "gains": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "legal_orders": [
+        [
+          "G0",
+          "G1",
+          "L"
+        ],
+        [
+          "G0",
+          "L",
+          "G1"
+        ],
+        [
+          "G1",
+          "G0",
+          "L"
+        ],
+        [
+          "G1",
+          "L",
+          "G0"
+        ]
+      ],
+      "final": [
+        15,
+        15,
+        59
+      ]
+    }
+  },
+  "fixed": [
+    {
+      "pre": [
+        1,
+        23,
+        47
+      ],
+      "post": [
+        1,
+        23,
+        43
+      ],
+      "s": 2,
+      "v": 2,
+      "j": 1,
+      "w": 3,
+      "loss_first_gain_legal": false,
+      "gain_first_gain_legal": true,
+      "gain_first_loss_legal": true,
+      "gain_first_final": [
+        1,
+        31,
+        43
+      ],
+      "q_pre": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q_raw_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q_gain_first_intermediate": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q_gain_first_final": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "pre": [
+        5,
+        23,
+        43
+      ],
+      "post": [
+        1,
+        23,
+        43
+      ],
+      "s": 0,
+      "v": 2,
+      "j": 1,
+      "w": 3,
+      "loss_first_gain_legal": false,
+      "gain_first_gain_legal": false,
+      "gain_first_loss_legal": true,
+      "gain_first_final": [
+        1,
+        31,
+        43
+      ],
+      "q_pre": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q_raw_after": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q_gain_first_intermediate": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q_gain_first_final": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "all covered ordered three-view states on fixed tree; root-child source loss and subsets of missing root-child gains at nonsource views; gain steps preserve instantaneous full q; source deletion uses bare inherited admission; exclude 2->3",
+  "execution": "independent exact source-formula JavaScript audit; original Python modules not executed",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
