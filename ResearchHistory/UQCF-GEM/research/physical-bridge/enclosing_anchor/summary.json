@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "attempts": 276,
+    "completed": 276,
+    "stock_refusals": 0,
+    "root_boundaries": 4212,
+    "lift_frames": 5100,
+    "receiver_clearances": 108,
+    "changed_roles": 96,
+    "transient_changed_frames": 780,
+    "first_to_second_overlap_changed": 126,
+    "after_first_to_second_overlap_changed": 0
+  },
+  "embedded_PR317": {
+    "additional_runs": 18,
+    "anchor_chosen_before_loss": 18,
+    "loss_of_other_shared_role": 18,
+    "overlap_before": [
+      2,
+      0,
+      0
+    ],
+    "overlap_immediately_after_loss": [
+      1,
+      0,
+      0
+    ],
+    "overlap_after_first_normalizer": [
+      1,
+      0,
+      1
+    ],
+    "second_call_overlap": [
+      1,
+      0,
+      1
+    ]
+  },
+  "executed_audit_blob": "e4313be406afe4162e839a159721926c0fc6445a",
+  "full_stdout_blob": "643523a705e454572548960f0adad9074fc137bf",
+  "native_bridge_status": "NOT_DERIVED"
+}
