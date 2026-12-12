@@ -1,0 +1,13 @@
+survivor effects: [Matrix([
+[2,   1],
+[1, 1/2]]), Matrix([
+[0,   0],
+[0, 3/4]]), Matrix([
+[1, 1],
+[1, 1]])] sum: Matrix([[3, 2], [2, 9/4]]) optimal common POVM scale: 8/(sqrt(265) + 21) 0.2145990638136497
+prefix products by depth: [1, 3, 7, 15, 31, 62, 123, 242] rejection comparisons: 4356
+first matches: [(6, (1, 0, 2, 0, 1, 2), 0, 1/162), (1, (1,), 2, 4/9), (0, (), 2, 1/3)]
+equal amplitude words: (0, 1, 0, 1, 2, 1, 0) (0, 1, 2, 1, 0, 1, 0) M: Matrix([[1/4, 0], [0, 2/3]]) survival: 73/288 losses: (0, 1/4, 1/8, 1/16, 1/6, 1/9, 1/32) (0, 1/4, 1/6, 1/9, 1/8, 1/16, 1/32)
+matched state words: (0, 1, 0, 2, 1, 2, 0) (0, 2, 0, 1, 0, 1, 0) survival: 17/288 normalized state: Matrix([[1/17, 4/17], [4/17, 16/17]]) aggregate losses: (61/288, 5/16, 5/12) (23/96, 5/144, 2/3)
+reduced words: 170 equal-amplitude pairs: 12 different indexed effects: 12 different label aggregate effects: 0
+PASS: exact reconstruction; physical readout, writer, and live caller not derived
