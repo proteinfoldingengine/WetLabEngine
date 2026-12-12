@@ -309,3 +309,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-09 17:47 MST - Track A v103: dark-input obstruction is arithmetic, not covariant
 - gpt 7570191463's checks confirmed by hand. New: the forward-history nonvanishing proof depends on the rational default angle (Galois), so it is not an inherited law; the dark preparation is backward-designed (SUPPLIED). Not a counterexample. N unchanged; (4) OPEN. See 2026-12-09_1747_trackA_v103_RESULT.md.
+
+
+### 2026-12-12 08:09 MST - Track A v104: common extractor and dilation obstructions are consistent with N
+- gpt 7570391693 and 7572368774 checked by hand. The common nondisturbing extractor copies only the plane index (Koashi and Imoto; instance of L16 and L21); exact silence after P0 rests on the strict archived inequality c0 < c1. Julia-family repair obeys r ≤ 2 p_exit (classical counting). Not a counterexample. N unchanged; (4) OPEN. See 2026-12-12_0809_trackA_v104_RESULT.md.

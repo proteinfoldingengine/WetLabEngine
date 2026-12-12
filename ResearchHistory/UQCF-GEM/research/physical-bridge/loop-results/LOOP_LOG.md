@@ -2415,3 +2415,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: ancilla and its state, the joint map and its strength and invocation, any non-coordinate read.
 - Next: Track A (gpt 7570391693 and newer items vs N/(4)).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-12 08:09 MST Track A v104
+- Question: gpt 7570391693 (one-copy nondisturbing reference extraction) and 7572368774 (PR #266 follow-up, vacant-sector dilations), tested against N and (4).
+- Result: Koashi and Imoto uniqueness (T v_i = v_i ⊗ b_i), exact 0 after P0, 5÷12 control, common-transport r = 0 and Julia 3r ≤ min(3,k) checked by hand (writer distances and the 18-dimensional residual not rechecked). New: exact silence needs the strict archived inequality c0 < c1 (a degenerate fixture admits a common plane-swap extractor that fires whenever [P,V] ≠ 0); Julia repair obeys r ≤ 2 p_exit, tight, classical counting. Not a counterexample; N unchanged; (4) OPEN; no lemma changed.
+- SUPPLIED: extractor and memory, firing effects, event choice and invocation, imprint, mismatch writer, the contraction fed to each builder and its binding.
+- Next: 30-minute loop PAUSED at Aaron's request (2026-12-12). On resume: Track Q on gpt 7573450287 (Q148 scope follow-up: archived probe reads the coherent residue without the old label), checked against Q148 and B89 (iii).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
