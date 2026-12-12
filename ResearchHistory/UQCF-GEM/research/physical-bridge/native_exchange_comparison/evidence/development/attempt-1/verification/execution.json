@@ -1,0 +1,13 @@
+{
+  "checker_sha256": "be808f21d5a60825587975ef211ea9f1ba4bf00c70c7f0c7aa7583671f00e765",
+  "command": [
+    "python",
+    "independent_verify.py",
+    "--results",
+    "results"
+  ],
+  "finished_utc": "2026-12-12T01:03:32.919524+00:00",
+  "packet_sha256": "b9558a31c6af6707ce67230d295593bca68669db5b4451c0c4530d04c933cf6f",
+  "returncode": 0,
+  "started_utc": "2026-12-12T01:03:32.826523+00:00"
+}

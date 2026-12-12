@@ -1,0 +1,609 @@
+{
+  "baseline_restored_and_verified": true,
+  "baseline_restored_sha256": "b9558a31c6af6707ce67230d295593bca68669db5b4451c0c4530d04c933cf6f",
+  "baseline_sha256": "b9558a31c6af6707ce67230d295593bca68669db5b4451c0c4530d04c933cf6f",
+  "baseline_verification_status": "PASS",
+  "controls": [
+    {
+      "description": "Replace the evidence schema identity.",
+      "expected_guard": "packet.schema",
+      "mutated_packet_sha256": "87888b75567007d4b1a3ba8b09146f47a5031bc4a4edf4a2807255bf10312e5a",
+      "name": "schema_substitution",
+      "observed_guard": "packet.schema",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/schema",
+          "value": "native-exchange-comparison/v2"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Attribute the same paths to a different source archive.",
+      "expected_guard": "packet.source_commit",
+      "mutated_packet_sha256": "c5c314a07532e05635584c968f295cf80cd78a81cbf9e3717d97a14685cb2dd8",
+      "name": "source_commit_substitution",
+      "observed_guard": "packet.source_commit",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/source_commit",
+          "value": "0000000000000000000000000000000000000000"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Falsely claim that the complete public producer campaigns were executed.",
+      "expected_guard": "packet.scope",
+      "mutated_packet_sha256": "be877738e8b56926f886f8d74f844e4f9689073af3acd2537decfe4054eae7f7",
+      "name": "producer_execution_overclaim",
+      "observed_guard": "packet.scope",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/scope/public_producer_executed",
+          "value": true
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Falsely claim that the source indexed target has an earned physical identification.",
+      "expected_guard": "packet.scope",
+      "mutated_packet_sha256": "63ccfec72e554194cfb1b1c7fc9806f897fe3c9e24931f2e9491c85cab528e07",
+      "name": "physical_identification_overclaim",
+      "observed_guard": "packet.scope",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/scope/physical_identification",
+          "value": true
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Omit one member of the exact 24-start universe.",
+      "expected_guard": "packed.complete_universe",
+      "mutated_packet_sha256": "328da3cac20d3824b6c487bc1dfe9448000627d9530e050277326c8b35c00513",
+      "name": "packed_missing_start",
+      "observed_guard": "packed.complete_universe",
+      "patch": [
+        {
+          "op": "remove",
+          "path": "/packed_cases/0"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Duplicate a valid start rather than reconstruct the exact universe.",
+      "expected_guard": "packed.duplicate_start",
+      "mutated_packet_sha256": "32c5f9c20eb46c72d55119c5b0829cd93eee18ee023a1f76c2620c50bf6d6a79",
+      "name": "packed_duplicate_start",
+      "observed_guard": "packed.duplicate_start",
+      "patch": [
+        {
+          "from": "/packed_cases/0",
+          "op": "copy",
+          "path": "/packed_cases/-"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Replace one packed permutation by a root-only first row.",
+      "expected_guard": "packed.complete_universe",
+      "mutated_packet_sha256": "c97050ad3fa44c0af9ab22122cb3cd401974a3087f7945f4ec50960e76dfdd5b",
+      "name": "packed_start_substitution",
+      "observed_guard": "packed.complete_universe",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/0/start/0",
+          "value": 1
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Preserve all identities but violate the frozen lexicographic order.",
+      "expected_guard": "packed.lexicographic_order",
+      "mutated_packet_sha256": "97c11b1984421604cc3f78210620f3f286af181f2125faa2113070e0b9884db4",
+      "name": "packed_order_changed",
+      "observed_guard": "packed.lexicographic_order",
+      "patch": [
+        {
+          "from": "/packed_cases/0",
+          "op": "copy",
+          "path": "/packed_cases/2"
+        },
+        {
+          "op": "remove",
+          "path": "/packed_cases/0"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Replace the internally indexed canonical target by a different packed endpoint.",
+      "expected_guard": "packed.target",
+      "mutated_packet_sha256": "bb8798af5bac1d278bb155fd58e0c86fa45cda6b33cd60c68893233ca4a34cf8",
+      "name": "target_substitution",
+      "observed_guard": "packed.target",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/0/target",
+          "value": [
+            3,
+            5,
+            17,
+            9
+          ]
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Delete the final adopted state of a nontrivial original path.",
+      "expected_guard": "v1643.full_path",
+      "mutated_packet_sha256": "82cd571b3b2eb6392cc07f00f520c8a465dcd22ed3a204b70ff247e6eb878595",
+      "name": "v1643_path_truncated",
+      "observed_guard": "v1643.full_path",
+      "patch": [
+        {
+          "op": "remove",
+          "path": "/packed_cases/3/v1643/path/8"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Hide the first adopted intermediate state, presenting a two-write aggregate as one step.",
+      "expected_guard": "v1653.full_path",
+      "mutated_packet_sha256": "64e5979b7abd86d27c85b26b348f3f1e62858125b6ba4d4d243b96733398d9be",
+      "name": "v1653_aggregate_for_primitive",
+      "observed_guard": "v1653.full_path",
+      "patch": [
+        {
+          "op": "remove",
+          "path": "/packed_cases/3/v1653/path/1"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Replace the v16.53 path by the v16.43 path while retaining the same start and endpoint.",
+      "expected_guard": "v1653.full_path",
+      "mutated_packet_sha256": "3fc7eb31c4b345e3f599591cbfd18cebf32bdb66d462b3b27cd33dca21ee0ef4",
+      "name": "false_identical_prior_history",
+      "observed_guard": "v1653.full_path",
+      "patch": [
+        {
+          "from": "/packed_cases/3/v1643/path",
+          "op": "copy",
+          "path": "/packed_cases/3/v1653/path"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Omit an authentic strict closing loss receipt.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "ab9de1207b7d29e7897b360b12394ec2278f4b670ca38f4693ff0936e5d5b95f",
+      "name": "strict_receipt_omitted",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "remove",
+          "path": "/packed_cases/3/v1643/receipts/0"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Duplicate an authentic receipt without an extra transition.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "c549605355069953108862dcc5bfc547e90e40f8c253aac23b0fb7c5c8ef42d5",
+      "name": "strict_receipt_duplicated",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "from": "/packed_cases/3/v1643/receipts/0",
+          "op": "copy",
+          "path": "/packed_cases/3/v1643/receipts/-"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Bind the complete receipt to the wrong after-state index.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "03b92e4fa8f5ce200ffde098f9a7e70254d49405ac8ad9c0e58c3727919faa8b",
+      "name": "receipt_wrong_step",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/step",
+          "value": 3
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Change the source row in a complete loss receipt.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "56bc8962dc102c4dba9afa78b771eeb6931467d023eeeeef205cfb10c22633a3",
+      "name": "receipt_wrong_source",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/receipt/index",
+          "value": 2
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Change which leaf was lost while retaining the recorded states.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "c307d498f32a5491f3af7866d96ef11e838bab97aed9f1391cda616a9de733a9",
+      "name": "receipt_wrong_loss",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/receipt/leaf",
+          "value": 4
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Erase one source row from the complete pre-loss holding table.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "861fc95472adc8985b6a1a7fb79ecfcb6162fd09aeba8e07d13594ac1d652b35",
+      "name": "receipt_wrong_before",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/receipt/before/0",
+          "value": [
+            0
+          ]
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Insert a leaf in the complete adopted holding table.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "83fbdbbbb6606dcc8e618c21e02072cd27f7d67b7eab4115a84f45bcccfda8c1",
+      "name": "receipt_wrong_after",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/receipt/after/0",
+          "value": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Substitute the receipt genesis identity.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "b2bd2a3798ba13a9398c9900ff7f07b7d6e58c512f35063ef92546d5210052d6",
+      "name": "receipt_wrong_provenance",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/receipt/genesis",
+          "value": "unrelated-genesis"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Attribute the receipt contract to a different version.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "26c9d07b1c5f788f4e401f6ef7cc3dad7cc88d59ac0253ef19245448ba74a152",
+      "name": "receipt_wrong_version",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/receipt/version",
+          "value": "16.27"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Turn an independently reconstructed active local trigger off.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "35b8f54dca933b211bd58e596030c73ead9655dda46d16d51760f38ebe4421a9",
+      "name": "receipt_trigger_suppressed",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/receipt/trigger",
+          "value": false
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Replace tau_before=3 by 4 at a strict closing loss.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "3b374c715ba0ca5f0d3d758acd19c3e0a5867455fb7cd03a38f4ab030d3a85e5",
+      "name": "receipt_wrong_local_cover",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/receipt/tau_before",
+          "value": 4
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Replace h_after=4 by 3 while leaving the adopted state unchanged.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "a7e9655645ff69b1cbdd75dafb13f8c68eab0a0fa6f50246c3d38e972552c45a",
+      "name": "receipt_wrong_global_cover",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/receipt/h_after",
+          "value": 3
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Redirect the reported next primitive to a different row.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "0feb9a636571928e7ffb0d1aa01816a86a86956eb5cbe3dca08ccb0c10248e18",
+      "name": "next_write_wrong_receiver",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/next_write/index",
+          "value": 0
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Declare a continuing strict receipt terminal.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "eec2818a3e383e5aa0e18c36e90d0b568d492468dbea4e72a14d598fa0db0ec8",
+      "name": "continuation_falsely_terminal",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/next_write",
+          "value": null
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Alter a holding inside the independently reconstructed restart suffix.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "d617633d70e293ed270d3fd09af3144375530c2fda8a644895489f8cf4fb2a1c",
+      "name": "restarted_suffix_corrupted",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/packed_cases/3/v1643/receipts/0/restart_path/1/0",
+          "value": 1
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Add an extra adopted state after the canonical endpoint.",
+      "expected_guard": "v1643.complete_receipts_and_restarts",
+      "mutated_packet_sha256": "ff5036c34801d59b974b830768167f5f8e61866858d64efd03e2d7b086c5a59c",
+      "name": "terminal_suffix_extended",
+      "observed_guard": "v1643.complete_receipts_and_restarts",
+      "patch": [
+        {
+          "from": "/packed_cases/1/v1643/receipts/0/restart_path/0",
+          "op": "copy",
+          "path": "/packed_cases/1/v1643/receipts/0/restart_path/-"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Omit one of the six transported fixed quiet controls.",
+      "expected_guard": "quiet.complete_universe",
+      "mutated_packet_sha256": "c36457ab62f718f39294737d15ec228da8a578ced8f70a6a03d694aec9226612",
+      "name": "quiet_missing_presentation",
+      "observed_guard": "quiet.complete_universe",
+      "patch": [
+        {
+          "op": "remove",
+          "path": "/quiet_cases/0"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Duplicate a quiet presentation instead of covering the exact six permutations.",
+      "expected_guard": "quiet.duplicate_presentation",
+      "mutated_packet_sha256": "b61082486fb1ffa7fd6e9f4ae2d6e0b97f178db32e2a65be5189901ee86973b7",
+      "name": "quiet_duplicate_presentation",
+      "observed_guard": "quiet.duplicate_presentation",
+      "patch": [
+        {
+          "from": "/quiet_cases/0",
+          "op": "copy",
+          "path": "/quiet_cases/-"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Preserve all quiet identities but violate their frozen ordering.",
+      "expected_guard": "quiet.lexicographic_order",
+      "mutated_packet_sha256": "1c14dedbc58e43c642b4d5250369565972c32af81cded11851612997bf53606a",
+      "name": "quiet_order_changed",
+      "observed_guard": "quiet.lexicographic_order",
+      "patch": [
+        {
+          "from": "/quiet_cases/0",
+          "op": "copy",
+          "path": "/quiet_cases/2"
+        },
+        {
+          "op": "remove",
+          "path": "/quiet_cases/0"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Use the identity-palette path in a nonidentity view presentation.",
+      "expected_guard": "quiet.exact_control",
+      "mutated_packet_sha256": "dcd081f68a614397b5aee2b362a58d4cc43ab93b5908b2a166be96920b02a006",
+      "name": "quiet_palette_not_transported",
+      "observed_guard": "quiet.exact_control",
+      "patch": [
+        {
+          "from": "/quiet_cases/0/path",
+          "op": "copy",
+          "path": "/quiet_cases/1/path"
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Replace the fixed quiet start by the active start.",
+      "expected_guard": "quiet.exact_control",
+      "mutated_packet_sha256": "b723af4cef2c604eacb32eea4d788f1d8a3a235ed8a80a2a82df738f91029031",
+      "name": "quiet_family_substituted",
+      "observed_guard": "quiet.exact_control",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/quiet_cases/0/start",
+          "value": [
+            1,
+            23,
+            47
+          ]
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Falsely classify the receiver as unchanged after the quiet loss.",
+      "expected_guard": "quiet.exact_control",
+      "mutated_packet_sha256": "741dfca2622a338aee2e3975aec6b18478a7a19fe2e1647047171ef5418037a6",
+      "name": "quiet_receiver_falsely_idle",
+      "observed_guard": "quiet.exact_control",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/quiet_cases/0/quiet_receiver_unchanged",
+          "value": true
+        },
+        {
+          "op": "replace",
+          "path": "/quiet_cases/0/receiver_first_change",
+          "value": null
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Change the fixed quiet receipt's trigger from false to true.",
+      "expected_guard": "quiet.exact_control",
+      "mutated_packet_sha256": "37b517901bf2ca22fb63ffde61a6ee3ade62935b18c18b8cbaf3941edba98796",
+      "name": "quiet_trigger_falsely_active",
+      "observed_guard": "quiet.exact_control",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/quiet_cases/0/receipt/trigger",
+          "value": true
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Change the paired active receipt's trigger from true to false.",
+      "expected_guard": "quiet.exact_control",
+      "mutated_packet_sha256": "d7c3f555879382e7ad8d1b100d15e5a51b5579b51a351ecd47d200b1f198c40c",
+      "name": "active_trigger_falsely_quiet",
+      "observed_guard": "quiet.exact_control",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/quiet_cases/0/active_receipt/trigger",
+          "value": false
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Reparent leaf4 and thereby replace the prescribed six-vertex family.",
+      "expected_guard": "quiet.exact_control",
+      "mutated_packet_sha256": "5c5b6537f7654009540f58ce3e34f0fc8fcb6f0d1f944cadf7a3396a40287433",
+      "name": "quiet_topology_substituted",
+      "observed_guard": "quiet.exact_control",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/quiet_cases/0/parents/4",
+          "value": 0
+        }
+      ],
+      "rejected_as_intended": true
+    },
+    {
+      "description": "Nominate the quiet source as receiver in place of the fixed receiver.",
+      "expected_guard": "quiet.exact_control",
+      "mutated_packet_sha256": "2e88c8c652d452d6d6e20ef46985dd7b5cf63c2f7b612a7efedfdb265a73bffc",
+      "name": "quiet_receiver_substituted",
+      "observed_guard": "quiet.exact_control",
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/quiet_cases/0/receiver",
+          "value": 0
+        }
+      ],
+      "rejected_as_intended": true
+    }
+  ],
+  "controls_count": 38,
+  "distinct_observed_guards": 14,
+  "patch_semantics": "RFC6902 replace, remove and copy, applied in listed order to the baseline PACKET.json; copies into arrays insert.",
+  "rejected_as_intended": 38,
+  "schema": "native-exchange-rejecting-controls/v1",
+  "status": "PASS"
+}
