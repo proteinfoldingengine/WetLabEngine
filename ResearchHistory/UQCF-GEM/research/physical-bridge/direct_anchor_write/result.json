@@ -1,0 +1,103 @@
+{
+  "counts": {
+    "active_output_equality_iff_checks": 485,
+    "arbitrary_input_pairs": 384,
+    "common_suffix_calls": 768,
+    "matched_pairs": 96,
+    "quiet_pairs": 24,
+    "stock_closure_calls": 192,
+    "stock_primitive_calls": 576
+  },
+  "eigenvalues": [
+    0.17668304727639297,
+    0.6288725082791625
+  ],
+  "focus": [
+    {
+      "active_trace_distance": 2.1677797545656837e-16,
+      "anchor_weights": [
+        0.8233169527236076,
+        0.17668304727639295
+      ],
+      "closure_weights": [
+        0.03724665103760703,
+        0.17356390272956088
+      ],
+      "eigenvalue": 0.17668304727639297,
+      "full_trace_distance": 0.6466339054472148,
+      "primitive_reads": [
+        {
+          "conditional_distance": 2.1677797545656837e-16,
+          "projector": 0,
+          "weights": [
+            0.1766830472763926,
+            0.8233169527236074
+          ]
+        },
+        {
+          "conditional_distance": 0.48388993990072715,
+          "projector": 1,
+          "weights": [
+            0.5360305968314061,
+            0.6678972694060479
+          ]
+        },
+        {
+          "conditional_distance": 0.09612961592080096,
+          "projector": 2,
+          "weights": [
+            0.6087810489764107,
+            0.3969282220454823
+          ]
+        }
+      ]
+    },
+    {
+      "active_trace_distance": 7.850462293418875e-17,
+      "anchor_weights": [
+        0.3711274917208372,
+        0.6288725082791625
+      ],
+      "closure_weights": [
+        0.3740187810611586,
+        0.2207262207272291
+      ],
+      "eigenvalue": 0.6288725082791625,
+      "full_trace_distance": 0.25774501655832566,
+      "primitive_reads": [
+        {
+          "conditional_distance": 7.850462293418875e-17,
+          "projector": 0,
+          "weights": [
+            0.6288725082791631,
+            0.37112749172083714
+          ]
+        },
+        {
+          "conditional_distance": 0.2114268259097859,
+          "projector": 1,
+          "weights": [
+            0.6861916253908165,
+            0.6098805083717299
+          ]
+        },
+        {
+          "conditional_distance": 0.24800193461347075,
+          "projector": 2,
+          "weights": [
+            0.8727004325050712,
+            0.7882569631397026
+          ]
+        }
+      ]
+    }
+  ],
+  "gemini_called": false,
+  "max_residual": 3.9968028886505635e-15,
+  "native_bridge_status": "NOT_DERIVED",
+  "pins": {
+    "branch_order.py": "6f089b7ff2e64a78abed41bf78af42c6307a8f82",
+    "defect_handoff.py": "c29f3de8ad63371c5e7f3616d2cfabc00993a9ad"
+  },
+  "scope": "Both stock modules imported unchanged. Complementary channel calls with M and derived N, same input and fixed P0 anchor supplied; open-system CPTP completions are alternative supplied operations, NOT two selected outcomes of one native event. Stock branch reader supplied same selected suffix, not an inherited live caller. No distinct receiver, original fixed quiet pass, event-derived channel selection or recurrence."
+}
