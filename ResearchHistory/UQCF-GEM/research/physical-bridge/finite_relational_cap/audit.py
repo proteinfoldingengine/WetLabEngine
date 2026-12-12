@@ -52,11 +52,13 @@ def quadrature(rho,U,i,eta,lo,hi):
             counts['stock_quadrature_calls']+=1
             out+=weight*wv*density*sigma
     return out
+
 def formulas(d,alpha,eta,s):
     A=1+(d-1)*eta; B=1-eta; b=np.sqrt(B); c=np.sqrt(A)-b
     p=(1-s)**(d-1)*(1+eta*(d*alpha-1)*s)
     C=s*(1-s)**(d-1)*(2*b*c*alpha+c*c/d+c*c*(alpha-1/d)*s)
     return p,C,c
+
 def main():
     focus=exact(); rng=np.random.default_rng(335)
     for d in (2,3,4):
