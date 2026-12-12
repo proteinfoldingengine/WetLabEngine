@@ -1,0 +1,85 @@
+{
+  "source_pins": {
+    "adaptive.py": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+    "v1513.py": "95d0303d617422d74e61ae017f0354233ec9454b"
+  },
+  "contexts": 45,
+  "branch_edges": 72,
+  "B2_opening_edges": 16,
+  "B2_opening_by_event": {
+    "A1": 4,
+    "B1": 12
+  },
+  "terminal_contexts": 16,
+  "cases": [
+    {
+      "B1": 0,
+      "A1_weights": [
+        0.1927609097918403,
+        0.8072390902081591
+      ],
+      "B2_zero_probability": [
+        0.14998398860947115,
+        0.7351792225199492
+      ],
+      "effect_operator_norm": 0.9320390859672253,
+      "old_ready": [
+        "A1"
+      ],
+      "new_ready": [
+        [
+          "A2",
+          "B2"
+        ],
+        [
+          "A2",
+          "B2"
+        ]
+      ],
+      "nonselective_receiver_distance": 4.454537412779863e-16,
+      "product_preparation_B2_zero_probability": [
+        0.10546884989141363,
+        0.7290090700095446
+      ],
+      "product_preparation_receiver_distance": 2.8637109937247846e-16,
+      "receiver_conditional_distance": 0.056693417063113594
+    },
+    {
+      "B1": 1,
+      "A1_weights": [
+        0.24637418861985946,
+        0.7536258113801388
+      ],
+      "B2_zero_probability": [
+        0.19589367303900249,
+        0.7313309373468673
+      ],
+      "effect_operator_norm": 0.9320390859672253,
+      "old_ready": [
+        "A1"
+      ],
+      "new_ready": [
+        [
+          "A2",
+          "B2"
+        ],
+        [
+          "A2",
+          "B2"
+        ]
+      ],
+      "nonselective_receiver_distance": 8.348332302123289e-16,
+      "product_preparation_B2_zero_probability": [
+        0.12473264725060992,
+        0.7178272296989191
+      ],
+      "product_preparation_receiver_distance": 3.1070969934082283e-16,
+      "receiver_conditional_distance": 0.09707636869316355
+    }
+  ],
+  "executed_audit_blob": "fe4b47bca6a8716dee184a365879addcd7440e6f",
+  "executed_full_stdout_blob": "292b3da30167739a82426ad8e2fb30aabf426a62",
+  "scope": "Compact transcribed result of independent source-formula numerical reconstruction; original full Python modules not imported. No future schedule/endpoint, but event/outcome, READS and rotation are supplied. No P1-to-quantum typing or native access established.",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
