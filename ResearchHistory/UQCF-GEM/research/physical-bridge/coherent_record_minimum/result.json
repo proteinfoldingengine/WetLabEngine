@@ -1,0 +1,79 @@
+{
+  "B1_B2_commutator": 2.3747202143442574,
+  "across_A1_blocks": 4.517139787160281,
+  "cases": [
+    {
+      "B1": 0,
+      "blank_memory_receiver_distance": 3.138387409824023e-16,
+      "branches": [
+        {
+          "blank_A1_memory_p0": 0.10546884989141365,
+          "erase_B1_memory_p0": 0.10546884989141365,
+          "erase_source_system_A1_p0": 0.10546884989141365,
+          "h": 0,
+          "normal_p0": 0.10546884989141365,
+          "weight": 0.1927609097918403
+        },
+        {
+          "blank_A1_memory_p0": 0.10546884989141368,
+          "erase_B1_memory_p0": 0.7290090700095446,
+          "erase_source_system_A1_p0": 0.7290090700095446,
+          "h": 1,
+          "normal_p0": 0.7290090700095446,
+          "weight": 0.8072390902081591
+        }
+      ],
+      "coherent_vs_dephased_receiver_distance": 0,
+      "initial_receiver_distance": 2.8637109937247846e-16,
+      "post_receiver_distance": 0.7550256083342259
+    },
+    {
+      "B1": 1,
+      "blank_memory_receiver_distance": 3.072969397862981e-16,
+      "branches": [
+        {
+          "blank_A1_memory_p0": 0.1247326472506099,
+          "erase_B1_memory_p0": 0.1247326472506099,
+          "erase_source_system_A1_p0": 0.1247326472506099,
+          "h": 0,
+          "normal_p0": 0.1247326472506099,
+          "weight": 0.24637418861985952
+        },
+        {
+          "blank_A1_memory_p0": 0.1247326472506099,
+          "erase_B1_memory_p0": 0.717827229698919,
+          "erase_source_system_A1_p0": 0.717827229698919,
+          "h": 1,
+          "normal_p0": 0.717827229698919,
+          "weight": 0.753625811380139
+        }
+      ],
+      "coherent_vs_dephased_receiver_distance": 0,
+      "initial_receiver_distance": 3.1070969934082283e-16,
+      "post_receiver_distance": 0.7181599253179385
+    }
+  ],
+  "factor_residual": 4.432383802955844e-15,
+  "factor_support": [
+    0,
+    3,
+    6,
+    7
+  ],
+  "gemini_called": false,
+  "native_bridge_status": "NOT_DERIVED",
+  "omission_residuals": {
+    "0": 9.034279574320554,
+    "3": 11.313708498984761,
+    "6": 1.4321229912281743,
+    "7": 13.162303705834141
+  },
+  "scope": "Independent reconstruction of inherited coherent gates; supplied memory, calibration and event call. Erasures are diagnostic alternative inputs only. Original full modules not executed. No P1 typing or physical acquisition.",
+  "source_blobs": {
+    "adaptive.py": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+    "coherent_records.py": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+    "pr314_baseline": "6f39b584fe5d6d7bb07538ad6695e059c15b043a",
+    "v1513.py": "95d0303d617422d74e61ae017f0354233ec9454b"
+  },
+  "within_A1_blocks": 0
+}
