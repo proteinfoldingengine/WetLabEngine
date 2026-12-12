@@ -1,0 +1,531 @@
+{
+  "counts": {
+    "events": 19509,
+    "receiver_comparisons": 39018,
+    "remote_relation_checks": 507234,
+    "positive_remote_increments": 58296,
+    "visible_remote_increments": 50778,
+    "hidden_nonzero_remote_increments": 39606,
+    "zero_remote_increments": 416850,
+    "root_lap_checks": 507234,
+    "trigger_receiver_comparisons": 9630,
+    "quiet_receiver_comparisons": 29388
+  },
+  "fixtures": [
+    {
+      "name": "original_fixed_active",
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": [
+        1,
+        23,
+        47
+      ],
+      "s": 2,
+      "c": 2,
+      "r": 1,
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "local": [
+        1,
+        2
+      ],
+      "height": [
+        2,
+        2
+      ],
+      "rows": [
+        {
+          "j": 0,
+          "overlap_before": 1,
+          "overlap_after": 1,
+          "shared": false,
+          "present": true,
+          "h": 1,
+          "d": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ownedMass": 1
+        },
+        {
+          "j": 1,
+          "overlap_before": 7,
+          "overlap_after": 3,
+          "shared": true,
+          "present": true,
+          "h": 1,
+          "d": [
+            1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            -1,
+            0
+          ],
+          "ownedMass": 1
+        }
+      ]
+    },
+    {
+      "name": "original_fixed_quiet",
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "z": [
+        5,
+        23,
+        43
+      ],
+      "s": 0,
+      "c": 2,
+      "r": 1,
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "local": [
+        2,
+        2
+      ],
+      "height": [
+        2,
+        2
+      ],
+      "rows": [
+        {
+          "j": 1,
+          "overlap_before": 5,
+          "overlap_after": 1,
+          "shared": true,
+          "present": true,
+          "h": 1,
+          "d": [
+            1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            -1,
+            0
+          ],
+          "ownedMass": 1
+        },
+        {
+          "j": 2,
+          "overlap_before": 1,
+          "overlap_after": 1,
+          "shared": false,
+          "present": true,
+          "h": 1,
+          "d": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "ownedMass": 1
+        }
+      ]
+    },
+    {
+      "name": "same_source_masked_active",
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        5,
+        5,
+        5
+      ],
+      "z": [
+        187,
+        309,
+        613,
+        41
+      ],
+      "s": 0,
+      "c": 3,
+      "r": 2,
+      "after": [
+        179,
+        309,
+        613,
+        41
+      ],
+      "local": [
+        2,
+        3
+      ],
+      "height": [
+        3,
+        3
+      ],
+      "rows": [
+        {
+          "j": 1,
+          "overlap_before": 49,
+          "overlap_after": 49,
+          "shared": false,
+          "present": false,
+          "h": 1,
+          "d": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ownedMass": 0
+        },
+        {
+          "j": 2,
+          "overlap_before": 33,
+          "overlap_after": 33,
+          "shared": false,
+          "present": false,
+          "h": 1,
+          "d": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ownedMass": 0
+        },
+        {
+          "j": 3,
+          "overlap_before": 41,
+          "overlap_after": 33,
+          "shared": true,
+          "present": false,
+          "h": 1,
+          "d": [
+            1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ownedMass": 0
+        }
+      ]
+    },
+    {
+      "name": "same_source_masked_quiet",
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        5,
+        5,
+        5
+      ],
+      "z": [
+        187,
+        301,
+        613,
+        49
+      ],
+      "s": 0,
+      "c": 3,
+      "r": 2,
+      "after": [
+        179,
+        301,
+        613,
+        49
+      ],
+      "local": [
+        2,
+        2
+      ],
+      "height": [
+        3,
+        3
+      ],
+      "rows": [
+        {
+          "j": 1,
+          "overlap_before": 41,
+          "overlap_after": 33,
+          "shared": true,
+          "present": false,
+          "h": 1,
+          "d": [
+            1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ownedMass": 0
+        },
+        {
+          "j": 2,
+          "overlap_before": 33,
+          "overlap_after": 33,
+          "shared": false,
+          "present": false,
+          "h": 1,
+          "d": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ownedMass": 0
+        },
+        {
+          "j": 3,
+          "overlap_before": 49,
+          "overlap_after": 49,
+          "shared": false,
+          "present": false,
+          "h": 1,
+          "d": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "u": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "restricted": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "ownedMass": 0
+        }
+      ]
+    }
+  ],
+  "scope": "Independent exact integer grounded Laplacian solution, inherited v16.23 P1 and v15.56 unweighted tree Laplacian/Green diagnostic. Common fine grade probes; all globally union-preserving source leaf deletions on ordered triples of fixed six-vertex views, all distinct receiver/remote-rival choices; no original Python import, no physical readout granted.",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
