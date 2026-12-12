@@ -1,0 +1,535 @@
+{
+  "counts": {
+    "events": 11571,
+    "observations": 23142,
+    "trigger_observations": 5514,
+    "quiet_observations": 17628,
+    "intersection_checks": 92568
+  },
+  "variants": [
+    {
+      "variant": 0,
+      "groups": 9750,
+      "mixed": 1698,
+      "instances": 9834,
+      "witness": {
+        "active": {
+          "z": [
+            1,
+            15,
+            51
+          ],
+          "w": [
+            1,
+            13,
+            51
+          ],
+          "s": 1,
+          "v": 1,
+          "r": 0,
+          "tr": true,
+          "old": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "now": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "q": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "qq": [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "quiet": {
+          "z": [
+            1,
+            3,
+            63
+          ],
+          "w": [
+            1,
+            1,
+            63
+          ],
+          "s": 1,
+          "v": 1,
+          "r": 0,
+          "tr": false,
+          "old": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "now": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "q": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "qq": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "variant": 1,
+      "groups": 15336,
+      "mixed": 1236,
+      "instances": 3648,
+      "witness": {
+        "active": {
+          "z": [
+            1,
+            5,
+            63
+          ],
+          "w": [
+            1,
+            5,
+            59
+          ],
+          "s": 2,
+          "v": 2,
+          "r": 0,
+          "tr": true,
+          "old": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "now": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "q": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "qq": [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "quiet": {
+          "z": [
+            1,
+            15,
+            63
+          ],
+          "w": [
+            1,
+            15,
+            59
+          ],
+          "s": 2,
+          "v": 2,
+          "r": 0,
+          "tr": false,
+          "old": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "now": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "q": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "qq": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "variant": 2,
+      "groups": 18216,
+      "mixed": 324,
+      "instances": 768,
+      "witness": {
+        "active": {
+          "z": [
+            1,
+            23,
+            47
+          ],
+          "w": [
+            1,
+            23,
+            43
+          ],
+          "s": 2,
+          "v": 2,
+          "r": 0,
+          "tr": true,
+          "old": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "now": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "q": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "qq": [
+            2,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "quiet": {
+          "z": [
+            1,
+            31,
+            47
+          ],
+          "w": [
+            1,
+            31,
+            43
+          ],
+          "s": 2,
+          "v": 2,
+          "r": 0,
+          "tr": false,
+          "old": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "now": [
+            1,
+            null,
+            1,
+            1
+          ],
+          "q": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "qq": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "controls": [
+    {
+      "name": "original_fixed",
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "A": [
+        1,
+        23,
+        47
+      ],
+      "Q": [
+        5,
+        23,
+        43
+      ],
+      "sa": 2,
+      "sq": 0,
+      "c": 2,
+      "r": 1,
+      "afterA": [
+        1,
+        23,
+        43
+      ],
+      "afterQ": [
+        1,
+        23,
+        43
+      ],
+      "oldA": [
+        23,
+        1,
+        null,
+        7
+      ],
+      "oldQ": [
+        23,
+        5,
+        null,
+        3
+      ],
+      "newA": [
+        23,
+        1,
+        null,
+        3
+      ],
+      "newQ": [
+        23,
+        1,
+        null,
+        3
+      ],
+      "local": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "global": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "initialStarEqual": false,
+      "finalStarEqual": true
+    },
+    {
+      "name": "same_source_quiet",
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "A": [
+        1,
+        23,
+        47
+      ],
+      "Q": [
+        15,
+        23,
+        47
+      ],
+      "sa": 2,
+      "sq": 2,
+      "c": 2,
+      "r": 1,
+      "afterA": [
+        1,
+        23,
+        43
+      ],
+      "afterQ": [
+        15,
+        23,
+        43
+      ],
+      "oldA": [
+        23,
+        1,
+        null,
+        7
+      ],
+      "oldQ": [
+        23,
+        7,
+        null,
+        7
+      ],
+      "newA": [
+        23,
+        1,
+        null,
+        3
+      ],
+      "newQ": [
+        23,
+        7,
+        null,
+        3
+      ],
+      "local": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "global": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "initialStarEqual": false,
+      "finalStarEqual": false
+    },
+    {
+      "name": "same_named_source_masked",
+      "p": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        5,
+        5,
+        5
+      ],
+      "A": [
+        187,
+        309,
+        613,
+        41
+      ],
+      "Q": [
+        187,
+        301,
+        613,
+        49
+      ],
+      "sa": 0,
+      "sq": 0,
+      "c": 3,
+      "r": 2,
+      "afterA": [
+        179,
+        309,
+        613,
+        41
+      ],
+      "afterQ": [
+        179,
+        301,
+        613,
+        49
+      ],
+      "oldA": [
+        613,
+        33,
+        37,
+        null,
+        33
+      ],
+      "oldQ": [
+        613,
+        33,
+        37,
+        null,
+        33
+      ],
+      "newA": [
+        613,
+        33,
+        37,
+        null,
+        33
+      ],
+      "newQ": [
+        613,
+        33,
+        37,
+        null,
+        33
+      ],
+      "local": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "global": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "initialStarEqual": true,
+      "finalStarEqual": true
+    }
+  ],
+  "scope": "Independent reconstruction of v16.26 named deletion, v16.23 nearest-ancestor push. Complete fixed receiver star and every anchored intersection; common unit fine grade diagnostic. Original modules not imported. No native access or event occurrence derived.",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
