@@ -1,0 +1,37 @@
+{
+  "source_status": "READ_INSPECTED_ORIGINAL_CALLERS; INDEPENDENT_REIMPLEMENTATION",
+  "legal_masks": 20,
+  "counts": {
+    "admitted_root_rises": 2721,
+    "m9_clear_role_would_write_zero_descendants": 2721,
+    "child_has_no_proper_descendants": 2406,
+    "child_has_descendants_but_source_has_none": 315,
+    "prewrite_cannot_change_root_child_support": 2721,
+    "matched_post_state_history_collision": 1
+  },
+  "m9_original_case_root_arities": [
+    6,
+    12,
+    8,
+    20
+  ],
+  "fixed_active_before": [
+    1,
+    23,
+    47
+  ],
+  "fixed_quiet_before": [
+    5,
+    23,
+    43
+  ],
+  "identical_after": [
+    1,
+    23,
+    43
+  ],
+  "lower_bound": "At least two receiver-accessible provenance classes (one classical bit) required for deterministic active-versus-quiet response, assuming identical other receiver inputs.",
+  "source_footprint": "v16.53 clear_role writes proper descendants only; admitted v16.26 deletion source holds none. M9 cannot supply sibling-root-child compensation through that helper.",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
