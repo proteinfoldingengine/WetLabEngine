@@ -1,0 +1,143 @@
+{
+  "pins": {
+    "engine25.py": "e9c576a2590c8e16812f1b3fa0436111e3648f1c",
+    "verify25.py": "bbb47439b66d7a1af5f099858d0cc968c234a057"
+  },
+  "counts": {
+    "actual_midpoint_substitutions_accepted": 5242,
+    "different_local_trigger_attribution": 460,
+    "different_view_squares": 1930,
+    "endpoint_certificates_verified": 5242,
+    "inconsistent_per_basis_midpoints_accepted": 2621,
+    "initial_states": 521,
+    "one_step_certificates_verified": 10484,
+    "same_view_squares": 691,
+    "squares": 2621,
+    "stock_mid_matches_exactly_one_history": 691,
+    "stock_mid_skips_both_actual_first_steps": 1930
+  },
+  "masked_witness": {
+    "parents": [
+      -1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      5,
+      5
+    ],
+    "start": [
+      111,
+      183
+    ],
+    "first_events": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "intermediates": [
+      [
+        109,
+        183
+      ],
+      [
+        107,
+        183
+      ]
+    ],
+    "end": [
+      105,
+      183
+    ],
+    "stock_mid": [
+      107,
+      183
+    ],
+    "profiles": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    ],
+    "triggers": [
+      [
+        true,
+        false
+      ],
+      [
+        true,
+        false
+      ]
+    ],
+    "mixed_midpoints_accepted": 1,
+    "invalid_controls_rejected": 2
+  },
+  "fixed_controls": {
+    "active": [
+      1,
+      23,
+      47
+    ],
+    "quiet": [
+      5,
+      23,
+      43
+    ],
+    "after": [
+      1,
+      23,
+      43
+    ],
+    "certificates_differ": true,
+    "global_strict": [
+      false,
+      false
+    ]
+  },
+  "executed_audit_blob": "7f3e7213da6332f7e97df5a5f6aeeb6179f49f1a",
+  "full_stdout_blob": "5cb78faa40c420a4232402a074aacd7a730acc9e",
+  "scope": "Compact transcription of executed results; full stock v16.25 producer and verifier; source-loss admission and local rank attribution independent; no native receiver action.",
+  "native_bridge_status": "NOT_DERIVED"
+}
