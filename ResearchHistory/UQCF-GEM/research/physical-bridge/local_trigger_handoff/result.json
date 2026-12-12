@@ -1,0 +1,84 @@
+{
+  "counts": {
+    "actual_receipts": 11571,
+    "atomic_trigger_flip_rejected": 11571,
+    "atomic_trigger_omission_rejected": 11571,
+    "exact_factor_single_step": 11571,
+    "factor_trigger_flip_rejected": 11571,
+    "original_path_single_step": 11571,
+    "path_delta_flip_rejected": 11571,
+    "path_trigger_flip_accepted": 11571,
+    "path_trigger_omission_accepted": 11571,
+    "unchanged_nonsource_views": 11571
+  },
+  "fixed": [
+    {
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "before": [
+        1,
+        23,
+        47
+      ],
+      "delta_h": 0,
+      "event_map_value": 0,
+      "factor_steps": 1,
+      "factor_valid": true,
+      "leaf": 2,
+      "local_cover": [
+        1,
+        2
+      ],
+      "name": "active",
+      "receiver1": 23,
+      "source": 2,
+      "trigger": true
+    },
+    {
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "before": [
+        5,
+        23,
+        43
+      ],
+      "delta_h": 0,
+      "event_map_value": 0,
+      "factor_steps": 1,
+      "factor_valid": true,
+      "leaf": 2,
+      "local_cover": [
+        2,
+        2
+      ],
+      "name": "quiet",
+      "receiver1": 23,
+      "source": 0,
+      "trigger": false
+    }
+  ],
+  "gemini_called": false,
+  "masked_local_trigger": {
+    "1->2": 606
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scope": "fixed six-vertex tree; all covered ordered triples and admitted root-child losses; original modules executed, supplied raw endpoint; local trigger is checked by v16.26, outside v16.27 path-verification contract",
+  "source_pins": {
+    "v16.26-consistency-increment-law/engine.py": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+    "v16.26-consistency-increment-law/verify.py": "91cd1e507e955683e744fbdbb0745cac19d66cb3",
+    "v16.27-increment-attribution-closure/engine.py": "48f132d141167d9cd85ff79ec41720b5dca4f8bb",
+    "v16.27-increment-attribution-closure/verify.py": "f87d85f5882408af2e6725f0cc8802747e69a4a4"
+  },
+  "transitions": {
+    "1->1": 6684,
+    "1->2": 2721,
+    "2->2": 2130,
+    "2->3": 36
+  }
+}
