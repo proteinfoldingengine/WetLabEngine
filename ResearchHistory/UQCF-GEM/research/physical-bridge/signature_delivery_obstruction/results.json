@@ -1,0 +1,79 @@
+{
+  "active_original_semantics_events": 2721,
+  "receiver_cases": 5442,
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false,
+  "original_pins": {
+    "v1626": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+    "v1634": "2de7a5016f93ca8b664921e1a7f44486396e18a5"
+  },
+  "policy": "NEW_CONDITIONAL_PR292_ALL_TIED_RESPONSE_NOT_INHERITED",
+  "results": {
+    "receiver_only": {
+      "groups": 96,
+      "conflicts": 36,
+      "affected_instances": 1530
+    },
+    "root_full_M_E_P": {
+      "groups": 756,
+      "conflicts": 36,
+      "affected_instances": 294
+    },
+    "all_parents_full_M_E_P": {
+      "groups": 2592,
+      "conflicts": 54,
+      "affected_instances": 222
+    },
+    "all_signatures_plus_lost_child": {
+      "groups": 2730,
+      "conflicts": 54,
+      "affected_instances": 222
+    },
+    "relative_deficit_bit": {
+      "groups": 132,
+      "conflicts": 0,
+      "affected_instances": 0
+    }
+  },
+  "witness": {
+    "first": {
+      "before": [
+        3,
+        15,
+        51
+      ],
+      "after": [
+        3,
+        13,
+        51
+      ],
+      "source": 1,
+      "leaf": 1,
+      "receiver": 0,
+      "own": 3,
+      "gain": [
+        2,
+        3
+      ]
+    },
+    "second": {
+      "before": [
+        3,
+        15,
+        55
+      ],
+      "after": [
+        3,
+        13,
+        55
+      ],
+      "source": 1,
+      "leaf": 1,
+      "receiver": 0,
+      "own": 3,
+      "gain": []
+    },
+    "equal_observation": "complete v16.34 per-parent (M,E,P) signature, source, lost child, receiver own row"
+  },
+  "caveat": "New eligibility comparison bit computed from another nonsource view; no inherited producer, native delivery, or receiver use shown."
+}
