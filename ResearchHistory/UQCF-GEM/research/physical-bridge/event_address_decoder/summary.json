@@ -1,0 +1,115 @@
+{
+  "counts": {
+    "actual_receiver_menu_loss": 16410,
+    "ambiguous_address": 4526,
+    "ambiguous_existence": 210,
+    "ambiguous_menu": 2724,
+    "candidate_checks": 32041,
+    "events": 27389,
+    "trigger": 5960,
+    "trigger_invariant": 27389,
+    "unique_address": 22863
+  },
+  "explicit_same_record_collision": {
+    "parents": [
+      -1,
+      0,
+      0,
+      2
+    ],
+    "beforeA": [
+      3,
+      15
+    ],
+    "beforeB": [
+      5,
+      15
+    ],
+    "after": [
+      1,
+      15
+    ],
+    "source": 0,
+    "parent": 0,
+    "lostA": 1,
+    "lostB": 2,
+    "delta": [
+      1,
+      0,
+      0
+    ],
+    "decoded": {
+      "label": 0,
+      "direction": "delete",
+      "before": 3,
+      "after": 2
+    },
+    "receiver_menu_lossesA": [
+      [
+        1,
+        1
+      ]
+    ],
+    "receiver_menu_lossesB": [],
+    "trigger": [
+      false,
+      false
+    ]
+  },
+  "fixed_active_quiet": {
+    "parents": [
+      -1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "beforeA": [
+      1,
+      23,
+      47
+    ],
+    "beforeB": [
+      5,
+      23,
+      43
+    ],
+    "after": [
+      1,
+      23,
+      43
+    ],
+    "decodedA": {
+      "label": 2,
+      "direction": "delete",
+      "before": 6,
+      "after": 2
+    },
+    "decodedB": {
+      "label": 0,
+      "direction": "delete",
+      "before": 3,
+      "after": 2
+    },
+    "receiver_menu_lossesA": [
+      [
+        1,
+        2
+      ]
+    ],
+    "receiver_menu_lossesB": [
+      [
+        1,
+        2
+      ]
+    ],
+    "trigger": [
+      true,
+      false
+    ]
+  },
+  "executed_audit_blob": "a307ab9e95fbe6312bfb11b4367ce07ae90a16b2",
+  "full_stdout_blob": "0ed9b399675f03d798dfaf667f56c0ebdd7f79db",
+  "native_bridge_status": "NOT_DERIVED"
+}
