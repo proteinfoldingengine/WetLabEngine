@@ -1,0 +1,1896 @@
+{
+  "runs": 108,
+  "counts": {
+    "keep": 36,
+    "C": 36,
+    "D": 36
+  },
+  "witness": [
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "PKT",
+      "prefix": [
+        [
+          113,
+          15,
+          897,
+          7169
+        ],
+        [
+          115,
+          15,
+          897,
+          7169
+        ],
+        [
+          119,
+          15,
+          897,
+          7169
+        ],
+        [
+          127,
+          15,
+          897,
+          7169
+        ],
+        [
+          127,
+          7,
+          897,
+          7169
+        ],
+        [
+          127,
+          3,
+          897,
+          7169
+        ],
+        [
+          127,
+          1,
+          897,
+          7169
+        ],
+        [
+          127,
+          17,
+          897,
+          7169
+        ],
+        [
+          127,
+          49,
+          897,
+          7169
+        ],
+        [
+          127,
+          113,
+          897,
+          7169
+        ],
+        [
+          63,
+          113,
+          897,
+          7169
+        ],
+        [
+          31,
+          113,
+          897,
+          7169
+        ],
+        [
+          15,
+          113,
+          897,
+          7169
+        ]
+      ],
+      "exchanges": [
+        [
+          "A",
+          1,
+          0,
+          0,
+          6
+        ],
+        [
+          "B",
+          0,
+          1,
+          6,
+          12
+        ]
+      ],
+      "global_edits": 81,
+      "local_edits": 12
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "PKT",
+      "prefix": [
+        [
+          113,
+          15,
+          897,
+          7169
+        ],
+        [
+          115,
+          15,
+          897,
+          7169
+        ],
+        [
+          119,
+          15,
+          897,
+          7169
+        ],
+        [
+          127,
+          15,
+          897,
+          7169
+        ],
+        [
+          127,
+          7,
+          897,
+          7169
+        ],
+        [
+          127,
+          3,
+          897,
+          7169
+        ],
+        [
+          127,
+          1,
+          897,
+          7169
+        ],
+        [
+          127,
+          17,
+          897,
+          7169
+        ],
+        [
+          127,
+          49,
+          897,
+          7169
+        ],
+        [
+          127,
+          113,
+          897,
+          7169
+        ],
+        [
+          63,
+          113,
+          897,
+          7169
+        ],
+        [
+          31,
+          113,
+          897,
+          7169
+        ],
+        [
+          15,
+          113,
+          897,
+          7169
+        ]
+      ],
+      "exchanges": [
+        [
+          "A",
+          1,
+          0,
+          0,
+          6
+        ],
+        [
+          "B",
+          0,
+          1,
+          6,
+          12
+        ],
+        [
+          "B",
+          1,
+          2,
+          12,
+          18
+        ],
+        [
+          "C",
+          2,
+          1,
+          18,
+          24
+        ]
+      ],
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "PKT",
+      "prefix": [
+        [
+          113,
+          15,
+          897,
+          7169
+        ],
+        [
+          115,
+          15,
+          897,
+          7169
+        ],
+        [
+          119,
+          15,
+          897,
+          7169
+        ],
+        [
+          127,
+          15,
+          897,
+          7169
+        ],
+        [
+          127,
+          7,
+          897,
+          7169
+        ],
+        [
+          127,
+          3,
+          897,
+          7169
+        ],
+        [
+          127,
+          1,
+          897,
+          7169
+        ],
+        [
+          127,
+          17,
+          897,
+          7169
+        ],
+        [
+          127,
+          49,
+          897,
+          7169
+        ],
+        [
+          127,
+          113,
+          897,
+          7169
+        ],
+        [
+          63,
+          113,
+          897,
+          7169
+        ],
+        [
+          31,
+          113,
+          897,
+          7169
+        ],
+        [
+          15,
+          113,
+          897,
+          7169
+        ]
+      ],
+      "exchanges": [
+        [
+          "A",
+          1,
+          0,
+          0,
+          6
+        ],
+        [
+          "B",
+          0,
+          1,
+          6,
+          12
+        ],
+        [
+          "B",
+          1,
+          3,
+          12,
+          18
+        ],
+        [
+          "D",
+          3,
+          1,
+          18,
+          24
+        ],
+        [
+          "C",
+          2,
+          1,
+          24,
+          30
+        ],
+        [
+          "D",
+          1,
+          2,
+          30,
+          36
+        ]
+      ],
+      "global_edits": 145,
+      "local_edits": 36
+    }
+  ],
+  "all_inputs": [
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "PKT",
+      "global_edits": 81,
+      "local_edits": 12
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "PKT",
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "PKT",
+      "global_edits": 145,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "PTK",
+      "global_edits": 81,
+      "local_edits": 12
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "PTK",
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "PTK",
+      "global_edits": 145,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "KPT",
+      "global_edits": 81,
+      "local_edits": 12
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "KPT",
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "KPT",
+      "global_edits": 145,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "KTP",
+      "global_edits": 79,
+      "local_edits": 12
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "KTP",
+      "global_edits": 101,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "KTP",
+      "global_edits": 143,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "TPK",
+      "global_edits": 79,
+      "local_edits": 12
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "TPK",
+      "global_edits": 101,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "TPK",
+      "global_edits": 143,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "TKP",
+      "global_edits": 79,
+      "local_edits": 12
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "TKP",
+      "global_edits": 101,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "order": "TKP",
+      "global_edits": 143,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "PKT",
+      "global_edits": 93,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "PKT",
+      "global_edits": 115,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "PKT",
+      "global_edits": 133,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "PTK",
+      "global_edits": 93,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "PTK",
+      "global_edits": 115,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "PTK",
+      "global_edits": 133,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "KPT",
+      "global_edits": 93,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "KPT",
+      "global_edits": 115,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "KPT",
+      "global_edits": 133,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "KTP",
+      "global_edits": 91,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "KTP",
+      "global_edits": 113,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "KTP",
+      "global_edits": 131,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "TPK",
+      "global_edits": 91,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "TPK",
+      "global_edits": 113,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "TPK",
+      "global_edits": 131,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 1,
+      "peer": null,
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "TKP",
+      "global_edits": 91,
+      "local_edits": 24
+    },
+    {
+      "payload": 1,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "TKP",
+      "global_edits": 113,
+      "local_edits": 36
+    },
+    {
+      "payload": 1,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "order": "TKP",
+      "global_edits": 131,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "PKT",
+      "global_edits": 93,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "PKT",
+      "global_edits": 91,
+      "local_edits": 12
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "PKT",
+      "global_edits": 133,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "PTK",
+      "global_edits": 93,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "PTK",
+      "global_edits": 91,
+      "local_edits": 12
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "PTK",
+      "global_edits": 133,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "KPT",
+      "global_edits": 93,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "KPT",
+      "global_edits": 91,
+      "local_edits": 12
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "KPT",
+      "global_edits": 133,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "KTP",
+      "global_edits": 91,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "KTP",
+      "global_edits": 89,
+      "local_edits": 12
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "KTP",
+      "global_edits": 131,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "TPK",
+      "global_edits": 91,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "TPK",
+      "global_edits": 89,
+      "local_edits": 12
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "TPK",
+      "global_edits": 131,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "TKP",
+      "global_edits": 91,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "TKP",
+      "global_edits": 89,
+      "local_edits": 12
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "order": "TKP",
+      "global_edits": 131,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "PKT",
+      "global_edits": 105,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "PKT",
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "PKT",
+      "global_edits": 145,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "PTK",
+      "global_edits": 105,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "PTK",
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "PTK",
+      "global_edits": 145,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "KPT",
+      "global_edits": 105,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "KPT",
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "KPT",
+      "global_edits": 145,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "KTP",
+      "global_edits": 103,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "KTP",
+      "global_edits": 101,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "KTP",
+      "global_edits": 143,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "TPK",
+      "global_edits": 103,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "TPK",
+      "global_edits": 101,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "TPK",
+      "global_edits": 143,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "TKP",
+      "global_edits": 103,
+      "local_edits": 36
+    },
+    {
+      "payload": 2,
+      "anchor": 2,
+      "peer": null,
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "TKP",
+      "global_edits": 101,
+      "local_edits": 24
+    },
+    {
+      "payload": 2,
+      "anchor": 3,
+      "peer": "C",
+      "roles": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "order": "TKP",
+      "global_edits": 143,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "PKT",
+      "global_edits": 105,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "PKT",
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "PKT",
+      "global_edits": 121,
+      "local_edits": 12
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "PTK",
+      "global_edits": 105,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "PTK",
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "PTK",
+      "global_edits": 121,
+      "local_edits": 12
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "KPT",
+      "global_edits": 105,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "KPT",
+      "global_edits": 103,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "KPT",
+      "global_edits": 121,
+      "local_edits": 12
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "KTP",
+      "global_edits": 103,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "KTP",
+      "global_edits": 101,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "KTP",
+      "global_edits": 119,
+      "local_edits": 12
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "TPK",
+      "global_edits": 103,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "TPK",
+      "global_edits": 101,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "TPK",
+      "global_edits": 119,
+      "local_edits": 12
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "TKP",
+      "global_edits": 103,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "TKP",
+      "global_edits": 101,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "order": "TKP",
+      "global_edits": 119,
+      "local_edits": 12
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "PKT",
+      "global_edits": 93,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "PKT",
+      "global_edits": 115,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "PKT",
+      "global_edits": 133,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "PTK",
+      "global_edits": 93,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "PTK",
+      "global_edits": 115,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "PTK",
+      "global_edits": 133,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "KPT",
+      "global_edits": 93,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "KPT",
+      "global_edits": 115,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "KPT",
+      "global_edits": 133,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "KTP",
+      "global_edits": 91,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "KTP",
+      "global_edits": 113,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "KTP",
+      "global_edits": 131,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "TPK",
+      "global_edits": 91,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "TPK",
+      "global_edits": 113,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "TPK",
+      "global_edits": 131,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 1,
+      "peer": "D",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "TKP",
+      "global_edits": 91,
+      "local_edits": 24
+    },
+    {
+      "payload": 3,
+      "anchor": 2,
+      "peer": "C",
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "TKP",
+      "global_edits": 113,
+      "local_edits": 36
+    },
+    {
+      "payload": 3,
+      "anchor": 3,
+      "peer": null,
+      "roles": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "order": "TKP",
+      "global_edits": 131,
+      "local_edits": 24
+    }
+  ]
+}

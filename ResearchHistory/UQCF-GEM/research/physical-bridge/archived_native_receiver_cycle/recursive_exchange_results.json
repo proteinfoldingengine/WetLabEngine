@@ -1,0 +1,5920 @@
+{
+  "scaling": [
+    {
+      "depth": 1,
+      "selector": 4,
+      "nodes": 30,
+      "edits": 221,
+      "simultaneous_exclusive_frames": [
+        [
+          81,
+          138
+        ]
+      ],
+      "cells": {
+        "K0": {
+          "entry": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "sender": "K0C",
+          "receiver": "K0A",
+          "gain_gain_gain_release_acquire": [
+            9,
+            13,
+            17,
+            22,
+            23
+          ],
+          "leaf_writes": [
+            24,
+            25
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1": {
+          "entry": [
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "sender": "K1C",
+          "receiver": "K1A",
+          "gain_gain_gain_release_acquire": [
+            63,
+            67,
+            71,
+            76,
+            77
+          ],
+          "leaf_writes": [
+            78,
+            79
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 1,
+      "selector": 5,
+      "nodes": 30,
+      "edits": 221,
+      "simultaneous_exclusive_frames": [
+        [
+          81,
+          138
+        ]
+      ],
+      "cells": {
+        "K0": {
+          "entry": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "sender": "K0C",
+          "receiver": "K0A",
+          "gain_gain_gain_release_acquire": [
+            9,
+            13,
+            17,
+            22,
+            23
+          ],
+          "leaf_writes": [
+            24,
+            25
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1": {
+          "entry": [
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "sender": "K1C",
+          "receiver": "K1A",
+          "gain_gain_gain_release_acquire": [
+            63,
+            67,
+            71,
+            76,
+            77
+          ],
+          "leaf_writes": [
+            78,
+            79
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "selector": 4,
+      "nodes": 58,
+      "edits": 455,
+      "simultaneous_exclusive_frames": [
+        [
+          200,
+          281
+        ]
+      ],
+      "cells": {
+        "K00": {
+          "entry": [
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "sender": "K00C",
+          "receiver": "K00A",
+          "gain_gain_gain_release_acquire": [
+            13,
+            17,
+            21,
+            26,
+            27
+          ],
+          "leaf_writes": [
+            28,
+            29
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01": {
+          "entry": [
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "sender": "K01C",
+          "receiver": "K01A",
+          "gain_gain_gain_release_acquire": [
+            67,
+            71,
+            75,
+            80,
+            81
+          ],
+          "leaf_writes": [
+            82,
+            83
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10": {
+          "entry": [
+            [
+              120,
+              4
+            ],
+            [
+              121,
+              5
+            ]
+          ],
+          "sender": "K10C",
+          "receiver": "K10A",
+          "gain_gain_gain_release_acquire": [
+            128,
+            132,
+            136,
+            141,
+            142
+          ],
+          "leaf_writes": [
+            143,
+            144
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11": {
+          "entry": [
+            [
+              122,
+              4
+            ],
+            [
+              123,
+              5
+            ]
+          ],
+          "sender": "K11C",
+          "receiver": "K11A",
+          "gain_gain_gain_release_acquire": [
+            182,
+            186,
+            190,
+            195,
+            196
+          ],
+          "leaf_writes": [
+            197,
+            198
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 2,
+      "selector": 5,
+      "nodes": 58,
+      "edits": 455,
+      "simultaneous_exclusive_frames": [
+        [
+          200,
+          281
+        ]
+      ],
+      "cells": {
+        "K00": {
+          "entry": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "sender": "K00C",
+          "receiver": "K00A",
+          "gain_gain_gain_release_acquire": [
+            13,
+            17,
+            21,
+            26,
+            27
+          ],
+          "leaf_writes": [
+            28,
+            29
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01": {
+          "entry": [
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          "sender": "K01C",
+          "receiver": "K01A",
+          "gain_gain_gain_release_acquire": [
+            67,
+            71,
+            75,
+            80,
+            81
+          ],
+          "leaf_writes": [
+            82,
+            83
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10": {
+          "entry": [
+            [
+              120,
+              5
+            ],
+            [
+              121,
+              4
+            ]
+          ],
+          "sender": "K10C",
+          "receiver": "K10A",
+          "gain_gain_gain_release_acquire": [
+            128,
+            132,
+            136,
+            141,
+            142
+          ],
+          "leaf_writes": [
+            143,
+            144
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11": {
+          "entry": [
+            [
+              122,
+              5
+            ],
+            [
+              123,
+              4
+            ]
+          ],
+          "sender": "K11C",
+          "receiver": "K11A",
+          "gain_gain_gain_release_acquire": [
+            182,
+            186,
+            190,
+            195,
+            196
+          ],
+          "leaf_writes": [
+            197,
+            198
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 3,
+      "selector": 4,
+      "nodes": 114,
+      "edits": 923,
+      "simultaneous_exclusive_frames": [
+        [
+          441,
+          566
+        ]
+      ],
+      "cells": {
+        "K000": {
+          "entry": [
+            [
+              9,
+              4
+            ],
+            [
+              10,
+              5
+            ]
+          ],
+          "sender": "K000C",
+          "receiver": "K000A",
+          "gain_gain_gain_release_acquire": [
+            17,
+            21,
+            25,
+            30,
+            31
+          ],
+          "leaf_writes": [
+            32,
+            33
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K001": {
+          "entry": [
+            [
+              11,
+              4
+            ],
+            [
+              12,
+              5
+            ]
+          ],
+          "sender": "K001C",
+          "receiver": "K001A",
+          "gain_gain_gain_release_acquire": [
+            71,
+            75,
+            79,
+            84,
+            85
+          ],
+          "leaf_writes": [
+            86,
+            87
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K010": {
+          "entry": [
+            [
+              124,
+              4
+            ],
+            [
+              125,
+              5
+            ]
+          ],
+          "sender": "K010C",
+          "receiver": "K010A",
+          "gain_gain_gain_release_acquire": [
+            132,
+            136,
+            140,
+            145,
+            146
+          ],
+          "leaf_writes": [
+            147,
+            148
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K011": {
+          "entry": [
+            [
+              126,
+              4
+            ],
+            [
+              127,
+              5
+            ]
+          ],
+          "sender": "K011C",
+          "receiver": "K011A",
+          "gain_gain_gain_release_acquire": [
+            186,
+            190,
+            194,
+            199,
+            200
+          ],
+          "leaf_writes": [
+            201,
+            202
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K100": {
+          "entry": [
+            [
+              246,
+              4
+            ],
+            [
+              247,
+              5
+            ]
+          ],
+          "sender": "K100C",
+          "receiver": "K100A",
+          "gain_gain_gain_release_acquire": [
+            254,
+            258,
+            262,
+            267,
+            268
+          ],
+          "leaf_writes": [
+            269,
+            270
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K101": {
+          "entry": [
+            [
+              248,
+              4
+            ],
+            [
+              249,
+              5
+            ]
+          ],
+          "sender": "K101C",
+          "receiver": "K101A",
+          "gain_gain_gain_release_acquire": [
+            308,
+            312,
+            316,
+            321,
+            322
+          ],
+          "leaf_writes": [
+            323,
+            324
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K110": {
+          "entry": [
+            [
+              361,
+              4
+            ],
+            [
+              362,
+              5
+            ]
+          ],
+          "sender": "K110C",
+          "receiver": "K110A",
+          "gain_gain_gain_release_acquire": [
+            369,
+            373,
+            377,
+            382,
+            383
+          ],
+          "leaf_writes": [
+            384,
+            385
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K111": {
+          "entry": [
+            [
+              363,
+              4
+            ],
+            [
+              364,
+              5
+            ]
+          ],
+          "sender": "K111C",
+          "receiver": "K111A",
+          "gain_gain_gain_release_acquire": [
+            423,
+            427,
+            431,
+            436,
+            437
+          ],
+          "leaf_writes": [
+            438,
+            439
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 3,
+      "selector": 5,
+      "nodes": 114,
+      "edits": 923,
+      "simultaneous_exclusive_frames": [
+        [
+          441,
+          566
+        ]
+      ],
+      "cells": {
+        "K000": {
+          "entry": [
+            [
+              9,
+              5
+            ],
+            [
+              10,
+              4
+            ]
+          ],
+          "sender": "K000C",
+          "receiver": "K000A",
+          "gain_gain_gain_release_acquire": [
+            17,
+            21,
+            25,
+            30,
+            31
+          ],
+          "leaf_writes": [
+            32,
+            33
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K001": {
+          "entry": [
+            [
+              11,
+              5
+            ],
+            [
+              12,
+              4
+            ]
+          ],
+          "sender": "K001C",
+          "receiver": "K001A",
+          "gain_gain_gain_release_acquire": [
+            71,
+            75,
+            79,
+            84,
+            85
+          ],
+          "leaf_writes": [
+            86,
+            87
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K010": {
+          "entry": [
+            [
+              124,
+              5
+            ],
+            [
+              125,
+              4
+            ]
+          ],
+          "sender": "K010C",
+          "receiver": "K010A",
+          "gain_gain_gain_release_acquire": [
+            132,
+            136,
+            140,
+            145,
+            146
+          ],
+          "leaf_writes": [
+            147,
+            148
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K011": {
+          "entry": [
+            [
+              126,
+              5
+            ],
+            [
+              127,
+              4
+            ]
+          ],
+          "sender": "K011C",
+          "receiver": "K011A",
+          "gain_gain_gain_release_acquire": [
+            186,
+            190,
+            194,
+            199,
+            200
+          ],
+          "leaf_writes": [
+            201,
+            202
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K100": {
+          "entry": [
+            [
+              246,
+              5
+            ],
+            [
+              247,
+              4
+            ]
+          ],
+          "sender": "K100C",
+          "receiver": "K100A",
+          "gain_gain_gain_release_acquire": [
+            254,
+            258,
+            262,
+            267,
+            268
+          ],
+          "leaf_writes": [
+            269,
+            270
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K101": {
+          "entry": [
+            [
+              248,
+              5
+            ],
+            [
+              249,
+              4
+            ]
+          ],
+          "sender": "K101C",
+          "receiver": "K101A",
+          "gain_gain_gain_release_acquire": [
+            308,
+            312,
+            316,
+            321,
+            322
+          ],
+          "leaf_writes": [
+            323,
+            324
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K110": {
+          "entry": [
+            [
+              361,
+              5
+            ],
+            [
+              362,
+              4
+            ]
+          ],
+          "sender": "K110C",
+          "receiver": "K110A",
+          "gain_gain_gain_release_acquire": [
+            369,
+            373,
+            377,
+            382,
+            383
+          ],
+          "leaf_writes": [
+            384,
+            385
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K111": {
+          "entry": [
+            [
+              363,
+              5
+            ],
+            [
+              364,
+              4
+            ]
+          ],
+          "sender": "K111C",
+          "receiver": "K111A",
+          "gain_gain_gain_release_acquire": [
+            423,
+            427,
+            431,
+            436,
+            437
+          ],
+          "leaf_writes": [
+            438,
+            439
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 4,
+      "selector": 4,
+      "nodes": 226,
+      "edits": 1859,
+      "simultaneous_exclusive_frames": [
+        [
+          926,
+          1135
+        ]
+      ],
+      "cells": {
+        "K0000": {
+          "entry": [
+            [
+              13,
+              4
+            ],
+            [
+              14,
+              5
+            ]
+          ],
+          "sender": "K0000C",
+          "receiver": "K0000A",
+          "gain_gain_gain_release_acquire": [
+            21,
+            25,
+            29,
+            34,
+            35
+          ],
+          "leaf_writes": [
+            36,
+            37
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0001": {
+          "entry": [
+            [
+              15,
+              4
+            ],
+            [
+              16,
+              5
+            ]
+          ],
+          "sender": "K0001C",
+          "receiver": "K0001A",
+          "gain_gain_gain_release_acquire": [
+            75,
+            79,
+            83,
+            88,
+            89
+          ],
+          "leaf_writes": [
+            90,
+            91
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0010": {
+          "entry": [
+            [
+              128,
+              4
+            ],
+            [
+              129,
+              5
+            ]
+          ],
+          "sender": "K0010C",
+          "receiver": "K0010A",
+          "gain_gain_gain_release_acquire": [
+            136,
+            140,
+            144,
+            149,
+            150
+          ],
+          "leaf_writes": [
+            151,
+            152
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0011": {
+          "entry": [
+            [
+              130,
+              4
+            ],
+            [
+              131,
+              5
+            ]
+          ],
+          "sender": "K0011C",
+          "receiver": "K0011A",
+          "gain_gain_gain_release_acquire": [
+            190,
+            194,
+            198,
+            203,
+            204
+          ],
+          "leaf_writes": [
+            205,
+            206
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0100": {
+          "entry": [
+            [
+              250,
+              4
+            ],
+            [
+              251,
+              5
+            ]
+          ],
+          "sender": "K0100C",
+          "receiver": "K0100A",
+          "gain_gain_gain_release_acquire": [
+            258,
+            262,
+            266,
+            271,
+            272
+          ],
+          "leaf_writes": [
+            273,
+            274
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0101": {
+          "entry": [
+            [
+              252,
+              4
+            ],
+            [
+              253,
+              5
+            ]
+          ],
+          "sender": "K0101C",
+          "receiver": "K0101A",
+          "gain_gain_gain_release_acquire": [
+            312,
+            316,
+            320,
+            325,
+            326
+          ],
+          "leaf_writes": [
+            327,
+            328
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0110": {
+          "entry": [
+            [
+              365,
+              4
+            ],
+            [
+              366,
+              5
+            ]
+          ],
+          "sender": "K0110C",
+          "receiver": "K0110A",
+          "gain_gain_gain_release_acquire": [
+            373,
+            377,
+            381,
+            386,
+            387
+          ],
+          "leaf_writes": [
+            388,
+            389
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0111": {
+          "entry": [
+            [
+              367,
+              4
+            ],
+            [
+              368,
+              5
+            ]
+          ],
+          "sender": "K0111C",
+          "receiver": "K0111A",
+          "gain_gain_gain_release_acquire": [
+            427,
+            431,
+            435,
+            440,
+            441
+          ],
+          "leaf_writes": [
+            442,
+            443
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1000": {
+          "entry": [
+            [
+              494,
+              4
+            ],
+            [
+              495,
+              5
+            ]
+          ],
+          "sender": "K1000C",
+          "receiver": "K1000A",
+          "gain_gain_gain_release_acquire": [
+            502,
+            506,
+            510,
+            515,
+            516
+          ],
+          "leaf_writes": [
+            517,
+            518
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1001": {
+          "entry": [
+            [
+              496,
+              4
+            ],
+            [
+              497,
+              5
+            ]
+          ],
+          "sender": "K1001C",
+          "receiver": "K1001A",
+          "gain_gain_gain_release_acquire": [
+            556,
+            560,
+            564,
+            569,
+            570
+          ],
+          "leaf_writes": [
+            571,
+            572
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1010": {
+          "entry": [
+            [
+              609,
+              4
+            ],
+            [
+              610,
+              5
+            ]
+          ],
+          "sender": "K1010C",
+          "receiver": "K1010A",
+          "gain_gain_gain_release_acquire": [
+            617,
+            621,
+            625,
+            630,
+            631
+          ],
+          "leaf_writes": [
+            632,
+            633
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1011": {
+          "entry": [
+            [
+              611,
+              4
+            ],
+            [
+              612,
+              5
+            ]
+          ],
+          "sender": "K1011C",
+          "receiver": "K1011A",
+          "gain_gain_gain_release_acquire": [
+            671,
+            675,
+            679,
+            684,
+            685
+          ],
+          "leaf_writes": [
+            686,
+            687
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1100": {
+          "entry": [
+            [
+              731,
+              4
+            ],
+            [
+              732,
+              5
+            ]
+          ],
+          "sender": "K1100C",
+          "receiver": "K1100A",
+          "gain_gain_gain_release_acquire": [
+            739,
+            743,
+            747,
+            752,
+            753
+          ],
+          "leaf_writes": [
+            754,
+            755
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1101": {
+          "entry": [
+            [
+              733,
+              4
+            ],
+            [
+              734,
+              5
+            ]
+          ],
+          "sender": "K1101C",
+          "receiver": "K1101A",
+          "gain_gain_gain_release_acquire": [
+            793,
+            797,
+            801,
+            806,
+            807
+          ],
+          "leaf_writes": [
+            808,
+            809
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1110": {
+          "entry": [
+            [
+              846,
+              4
+            ],
+            [
+              847,
+              5
+            ]
+          ],
+          "sender": "K1110C",
+          "receiver": "K1110A",
+          "gain_gain_gain_release_acquire": [
+            854,
+            858,
+            862,
+            867,
+            868
+          ],
+          "leaf_writes": [
+            869,
+            870
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1111": {
+          "entry": [
+            [
+              848,
+              4
+            ],
+            [
+              849,
+              5
+            ]
+          ],
+          "sender": "K1111C",
+          "receiver": "K1111A",
+          "gain_gain_gain_release_acquire": [
+            908,
+            912,
+            916,
+            921,
+            922
+          ],
+          "leaf_writes": [
+            923,
+            924
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 4,
+      "selector": 5,
+      "nodes": 226,
+      "edits": 1859,
+      "simultaneous_exclusive_frames": [
+        [
+          926,
+          1135
+        ]
+      ],
+      "cells": {
+        "K0000": {
+          "entry": [
+            [
+              13,
+              5
+            ],
+            [
+              14,
+              4
+            ]
+          ],
+          "sender": "K0000C",
+          "receiver": "K0000A",
+          "gain_gain_gain_release_acquire": [
+            21,
+            25,
+            29,
+            34,
+            35
+          ],
+          "leaf_writes": [
+            36,
+            37
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0001": {
+          "entry": [
+            [
+              15,
+              5
+            ],
+            [
+              16,
+              4
+            ]
+          ],
+          "sender": "K0001C",
+          "receiver": "K0001A",
+          "gain_gain_gain_release_acquire": [
+            75,
+            79,
+            83,
+            88,
+            89
+          ],
+          "leaf_writes": [
+            90,
+            91
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0010": {
+          "entry": [
+            [
+              128,
+              5
+            ],
+            [
+              129,
+              4
+            ]
+          ],
+          "sender": "K0010C",
+          "receiver": "K0010A",
+          "gain_gain_gain_release_acquire": [
+            136,
+            140,
+            144,
+            149,
+            150
+          ],
+          "leaf_writes": [
+            151,
+            152
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0011": {
+          "entry": [
+            [
+              130,
+              5
+            ],
+            [
+              131,
+              4
+            ]
+          ],
+          "sender": "K0011C",
+          "receiver": "K0011A",
+          "gain_gain_gain_release_acquire": [
+            190,
+            194,
+            198,
+            203,
+            204
+          ],
+          "leaf_writes": [
+            205,
+            206
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0100": {
+          "entry": [
+            [
+              250,
+              5
+            ],
+            [
+              251,
+              4
+            ]
+          ],
+          "sender": "K0100C",
+          "receiver": "K0100A",
+          "gain_gain_gain_release_acquire": [
+            258,
+            262,
+            266,
+            271,
+            272
+          ],
+          "leaf_writes": [
+            273,
+            274
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0101": {
+          "entry": [
+            [
+              252,
+              5
+            ],
+            [
+              253,
+              4
+            ]
+          ],
+          "sender": "K0101C",
+          "receiver": "K0101A",
+          "gain_gain_gain_release_acquire": [
+            312,
+            316,
+            320,
+            325,
+            326
+          ],
+          "leaf_writes": [
+            327,
+            328
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0110": {
+          "entry": [
+            [
+              365,
+              5
+            ],
+            [
+              366,
+              4
+            ]
+          ],
+          "sender": "K0110C",
+          "receiver": "K0110A",
+          "gain_gain_gain_release_acquire": [
+            373,
+            377,
+            381,
+            386,
+            387
+          ],
+          "leaf_writes": [
+            388,
+            389
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K0111": {
+          "entry": [
+            [
+              367,
+              5
+            ],
+            [
+              368,
+              4
+            ]
+          ],
+          "sender": "K0111C",
+          "receiver": "K0111A",
+          "gain_gain_gain_release_acquire": [
+            427,
+            431,
+            435,
+            440,
+            441
+          ],
+          "leaf_writes": [
+            442,
+            443
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1000": {
+          "entry": [
+            [
+              494,
+              5
+            ],
+            [
+              495,
+              4
+            ]
+          ],
+          "sender": "K1000C",
+          "receiver": "K1000A",
+          "gain_gain_gain_release_acquire": [
+            502,
+            506,
+            510,
+            515,
+            516
+          ],
+          "leaf_writes": [
+            517,
+            518
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1001": {
+          "entry": [
+            [
+              496,
+              5
+            ],
+            [
+              497,
+              4
+            ]
+          ],
+          "sender": "K1001C",
+          "receiver": "K1001A",
+          "gain_gain_gain_release_acquire": [
+            556,
+            560,
+            564,
+            569,
+            570
+          ],
+          "leaf_writes": [
+            571,
+            572
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1010": {
+          "entry": [
+            [
+              609,
+              5
+            ],
+            [
+              610,
+              4
+            ]
+          ],
+          "sender": "K1010C",
+          "receiver": "K1010A",
+          "gain_gain_gain_release_acquire": [
+            617,
+            621,
+            625,
+            630,
+            631
+          ],
+          "leaf_writes": [
+            632,
+            633
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1011": {
+          "entry": [
+            [
+              611,
+              5
+            ],
+            [
+              612,
+              4
+            ]
+          ],
+          "sender": "K1011C",
+          "receiver": "K1011A",
+          "gain_gain_gain_release_acquire": [
+            671,
+            675,
+            679,
+            684,
+            685
+          ],
+          "leaf_writes": [
+            686,
+            687
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1100": {
+          "entry": [
+            [
+              731,
+              5
+            ],
+            [
+              732,
+              4
+            ]
+          ],
+          "sender": "K1100C",
+          "receiver": "K1100A",
+          "gain_gain_gain_release_acquire": [
+            739,
+            743,
+            747,
+            752,
+            753
+          ],
+          "leaf_writes": [
+            754,
+            755
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1101": {
+          "entry": [
+            [
+              733,
+              5
+            ],
+            [
+              734,
+              4
+            ]
+          ],
+          "sender": "K1101C",
+          "receiver": "K1101A",
+          "gain_gain_gain_release_acquire": [
+            793,
+            797,
+            801,
+            806,
+            807
+          ],
+          "leaf_writes": [
+            808,
+            809
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1110": {
+          "entry": [
+            [
+              846,
+              5
+            ],
+            [
+              847,
+              4
+            ]
+          ],
+          "sender": "K1110C",
+          "receiver": "K1110A",
+          "gain_gain_gain_release_acquire": [
+            854,
+            858,
+            862,
+            867,
+            868
+          ],
+          "leaf_writes": [
+            869,
+            870
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K1111": {
+          "entry": [
+            [
+              848,
+              5
+            ],
+            [
+              849,
+              4
+            ]
+          ],
+          "sender": "K1111C",
+          "receiver": "K1111A",
+          "gain_gain_gain_release_acquire": [
+            908,
+            912,
+            916,
+            921,
+            922
+          ],
+          "leaf_writes": [
+            923,
+            924
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 5,
+      "selector": 4,
+      "nodes": 450,
+      "edits": 3731,
+      "simultaneous_exclusive_frames": [
+        [
+          1899,
+          2272
+        ]
+      ],
+      "cells": {
+        "K00000": {
+          "entry": [
+            [
+              17,
+              4
+            ],
+            [
+              18,
+              5
+            ]
+          ],
+          "sender": "K00000C",
+          "receiver": "K00000A",
+          "gain_gain_gain_release_acquire": [
+            25,
+            29,
+            33,
+            38,
+            39
+          ],
+          "leaf_writes": [
+            40,
+            41
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00001": {
+          "entry": [
+            [
+              19,
+              4
+            ],
+            [
+              20,
+              5
+            ]
+          ],
+          "sender": "K00001C",
+          "receiver": "K00001A",
+          "gain_gain_gain_release_acquire": [
+            79,
+            83,
+            87,
+            92,
+            93
+          ],
+          "leaf_writes": [
+            94,
+            95
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00010": {
+          "entry": [
+            [
+              132,
+              4
+            ],
+            [
+              133,
+              5
+            ]
+          ],
+          "sender": "K00010C",
+          "receiver": "K00010A",
+          "gain_gain_gain_release_acquire": [
+            140,
+            144,
+            148,
+            153,
+            154
+          ],
+          "leaf_writes": [
+            155,
+            156
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00011": {
+          "entry": [
+            [
+              134,
+              4
+            ],
+            [
+              135,
+              5
+            ]
+          ],
+          "sender": "K00011C",
+          "receiver": "K00011A",
+          "gain_gain_gain_release_acquire": [
+            194,
+            198,
+            202,
+            207,
+            208
+          ],
+          "leaf_writes": [
+            209,
+            210
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00100": {
+          "entry": [
+            [
+              254,
+              4
+            ],
+            [
+              255,
+              5
+            ]
+          ],
+          "sender": "K00100C",
+          "receiver": "K00100A",
+          "gain_gain_gain_release_acquire": [
+            262,
+            266,
+            270,
+            275,
+            276
+          ],
+          "leaf_writes": [
+            277,
+            278
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00101": {
+          "entry": [
+            [
+              256,
+              4
+            ],
+            [
+              257,
+              5
+            ]
+          ],
+          "sender": "K00101C",
+          "receiver": "K00101A",
+          "gain_gain_gain_release_acquire": [
+            316,
+            320,
+            324,
+            329,
+            330
+          ],
+          "leaf_writes": [
+            331,
+            332
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00110": {
+          "entry": [
+            [
+              369,
+              4
+            ],
+            [
+              370,
+              5
+            ]
+          ],
+          "sender": "K00110C",
+          "receiver": "K00110A",
+          "gain_gain_gain_release_acquire": [
+            377,
+            381,
+            385,
+            390,
+            391
+          ],
+          "leaf_writes": [
+            392,
+            393
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00111": {
+          "entry": [
+            [
+              371,
+              4
+            ],
+            [
+              372,
+              5
+            ]
+          ],
+          "sender": "K00111C",
+          "receiver": "K00111A",
+          "gain_gain_gain_release_acquire": [
+            431,
+            435,
+            439,
+            444,
+            445
+          ],
+          "leaf_writes": [
+            446,
+            447
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01000": {
+          "entry": [
+            [
+              498,
+              4
+            ],
+            [
+              499,
+              5
+            ]
+          ],
+          "sender": "K01000C",
+          "receiver": "K01000A",
+          "gain_gain_gain_release_acquire": [
+            506,
+            510,
+            514,
+            519,
+            520
+          ],
+          "leaf_writes": [
+            521,
+            522
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01001": {
+          "entry": [
+            [
+              500,
+              4
+            ],
+            [
+              501,
+              5
+            ]
+          ],
+          "sender": "K01001C",
+          "receiver": "K01001A",
+          "gain_gain_gain_release_acquire": [
+            560,
+            564,
+            568,
+            573,
+            574
+          ],
+          "leaf_writes": [
+            575,
+            576
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01010": {
+          "entry": [
+            [
+              613,
+              4
+            ],
+            [
+              614,
+              5
+            ]
+          ],
+          "sender": "K01010C",
+          "receiver": "K01010A",
+          "gain_gain_gain_release_acquire": [
+            621,
+            625,
+            629,
+            634,
+            635
+          ],
+          "leaf_writes": [
+            636,
+            637
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01011": {
+          "entry": [
+            [
+              615,
+              4
+            ],
+            [
+              616,
+              5
+            ]
+          ],
+          "sender": "K01011C",
+          "receiver": "K01011A",
+          "gain_gain_gain_release_acquire": [
+            675,
+            679,
+            683,
+            688,
+            689
+          ],
+          "leaf_writes": [
+            690,
+            691
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01100": {
+          "entry": [
+            [
+              735,
+              4
+            ],
+            [
+              736,
+              5
+            ]
+          ],
+          "sender": "K01100C",
+          "receiver": "K01100A",
+          "gain_gain_gain_release_acquire": [
+            743,
+            747,
+            751,
+            756,
+            757
+          ],
+          "leaf_writes": [
+            758,
+            759
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01101": {
+          "entry": [
+            [
+              737,
+              4
+            ],
+            [
+              738,
+              5
+            ]
+          ],
+          "sender": "K01101C",
+          "receiver": "K01101A",
+          "gain_gain_gain_release_acquire": [
+            797,
+            801,
+            805,
+            810,
+            811
+          ],
+          "leaf_writes": [
+            812,
+            813
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01110": {
+          "entry": [
+            [
+              850,
+              4
+            ],
+            [
+              851,
+              5
+            ]
+          ],
+          "sender": "K01110C",
+          "receiver": "K01110A",
+          "gain_gain_gain_release_acquire": [
+            858,
+            862,
+            866,
+            871,
+            872
+          ],
+          "leaf_writes": [
+            873,
+            874
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01111": {
+          "entry": [
+            [
+              852,
+              4
+            ],
+            [
+              853,
+              5
+            ]
+          ],
+          "sender": "K01111C",
+          "receiver": "K01111A",
+          "gain_gain_gain_release_acquire": [
+            912,
+            916,
+            920,
+            925,
+            926
+          ],
+          "leaf_writes": [
+            927,
+            928
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10000": {
+          "entry": [
+            [
+              986,
+              4
+            ],
+            [
+              987,
+              5
+            ]
+          ],
+          "sender": "K10000C",
+          "receiver": "K10000A",
+          "gain_gain_gain_release_acquire": [
+            994,
+            998,
+            1002,
+            1007,
+            1008
+          ],
+          "leaf_writes": [
+            1009,
+            1010
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10001": {
+          "entry": [
+            [
+              988,
+              4
+            ],
+            [
+              989,
+              5
+            ]
+          ],
+          "sender": "K10001C",
+          "receiver": "K10001A",
+          "gain_gain_gain_release_acquire": [
+            1048,
+            1052,
+            1056,
+            1061,
+            1062
+          ],
+          "leaf_writes": [
+            1063,
+            1064
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10010": {
+          "entry": [
+            [
+              1101,
+              4
+            ],
+            [
+              1102,
+              5
+            ]
+          ],
+          "sender": "K10010C",
+          "receiver": "K10010A",
+          "gain_gain_gain_release_acquire": [
+            1109,
+            1113,
+            1117,
+            1122,
+            1123
+          ],
+          "leaf_writes": [
+            1124,
+            1125
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10011": {
+          "entry": [
+            [
+              1103,
+              4
+            ],
+            [
+              1104,
+              5
+            ]
+          ],
+          "sender": "K10011C",
+          "receiver": "K10011A",
+          "gain_gain_gain_release_acquire": [
+            1163,
+            1167,
+            1171,
+            1176,
+            1177
+          ],
+          "leaf_writes": [
+            1178,
+            1179
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10100": {
+          "entry": [
+            [
+              1223,
+              4
+            ],
+            [
+              1224,
+              5
+            ]
+          ],
+          "sender": "K10100C",
+          "receiver": "K10100A",
+          "gain_gain_gain_release_acquire": [
+            1231,
+            1235,
+            1239,
+            1244,
+            1245
+          ],
+          "leaf_writes": [
+            1246,
+            1247
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10101": {
+          "entry": [
+            [
+              1225,
+              4
+            ],
+            [
+              1226,
+              5
+            ]
+          ],
+          "sender": "K10101C",
+          "receiver": "K10101A",
+          "gain_gain_gain_release_acquire": [
+            1285,
+            1289,
+            1293,
+            1298,
+            1299
+          ],
+          "leaf_writes": [
+            1300,
+            1301
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10110": {
+          "entry": [
+            [
+              1338,
+              4
+            ],
+            [
+              1339,
+              5
+            ]
+          ],
+          "sender": "K10110C",
+          "receiver": "K10110A",
+          "gain_gain_gain_release_acquire": [
+            1346,
+            1350,
+            1354,
+            1359,
+            1360
+          ],
+          "leaf_writes": [
+            1361,
+            1362
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10111": {
+          "entry": [
+            [
+              1340,
+              4
+            ],
+            [
+              1341,
+              5
+            ]
+          ],
+          "sender": "K10111C",
+          "receiver": "K10111A",
+          "gain_gain_gain_release_acquire": [
+            1400,
+            1404,
+            1408,
+            1413,
+            1414
+          ],
+          "leaf_writes": [
+            1415,
+            1416
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11000": {
+          "entry": [
+            [
+              1467,
+              4
+            ],
+            [
+              1468,
+              5
+            ]
+          ],
+          "sender": "K11000C",
+          "receiver": "K11000A",
+          "gain_gain_gain_release_acquire": [
+            1475,
+            1479,
+            1483,
+            1488,
+            1489
+          ],
+          "leaf_writes": [
+            1490,
+            1491
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11001": {
+          "entry": [
+            [
+              1469,
+              4
+            ],
+            [
+              1470,
+              5
+            ]
+          ],
+          "sender": "K11001C",
+          "receiver": "K11001A",
+          "gain_gain_gain_release_acquire": [
+            1529,
+            1533,
+            1537,
+            1542,
+            1543
+          ],
+          "leaf_writes": [
+            1544,
+            1545
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11010": {
+          "entry": [
+            [
+              1582,
+              4
+            ],
+            [
+              1583,
+              5
+            ]
+          ],
+          "sender": "K11010C",
+          "receiver": "K11010A",
+          "gain_gain_gain_release_acquire": [
+            1590,
+            1594,
+            1598,
+            1603,
+            1604
+          ],
+          "leaf_writes": [
+            1605,
+            1606
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11011": {
+          "entry": [
+            [
+              1584,
+              4
+            ],
+            [
+              1585,
+              5
+            ]
+          ],
+          "sender": "K11011C",
+          "receiver": "K11011A",
+          "gain_gain_gain_release_acquire": [
+            1644,
+            1648,
+            1652,
+            1657,
+            1658
+          ],
+          "leaf_writes": [
+            1659,
+            1660
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11100": {
+          "entry": [
+            [
+              1704,
+              4
+            ],
+            [
+              1705,
+              5
+            ]
+          ],
+          "sender": "K11100C",
+          "receiver": "K11100A",
+          "gain_gain_gain_release_acquire": [
+            1712,
+            1716,
+            1720,
+            1725,
+            1726
+          ],
+          "leaf_writes": [
+            1727,
+            1728
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11101": {
+          "entry": [
+            [
+              1706,
+              4
+            ],
+            [
+              1707,
+              5
+            ]
+          ],
+          "sender": "K11101C",
+          "receiver": "K11101A",
+          "gain_gain_gain_release_acquire": [
+            1766,
+            1770,
+            1774,
+            1779,
+            1780
+          ],
+          "leaf_writes": [
+            1781,
+            1782
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11110": {
+          "entry": [
+            [
+              1819,
+              4
+            ],
+            [
+              1820,
+              5
+            ]
+          ],
+          "sender": "K11110C",
+          "receiver": "K11110A",
+          "gain_gain_gain_release_acquire": [
+            1827,
+            1831,
+            1835,
+            1840,
+            1841
+          ],
+          "leaf_writes": [
+            1842,
+            1843
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11111": {
+          "entry": [
+            [
+              1821,
+              4
+            ],
+            [
+              1822,
+              5
+            ]
+          ],
+          "sender": "K11111C",
+          "receiver": "K11111A",
+          "gain_gain_gain_release_acquire": [
+            1881,
+            1885,
+            1889,
+            1894,
+            1895
+          ],
+          "leaf_writes": [
+            1896,
+            1897
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 5,
+      "selector": 5,
+      "nodes": 450,
+      "edits": 3731,
+      "simultaneous_exclusive_frames": [
+        [
+          1899,
+          2272
+        ]
+      ],
+      "cells": {
+        "K00000": {
+          "entry": [
+            [
+              17,
+              5
+            ],
+            [
+              18,
+              4
+            ]
+          ],
+          "sender": "K00000C",
+          "receiver": "K00000A",
+          "gain_gain_gain_release_acquire": [
+            25,
+            29,
+            33,
+            38,
+            39
+          ],
+          "leaf_writes": [
+            40,
+            41
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00001": {
+          "entry": [
+            [
+              19,
+              5
+            ],
+            [
+              20,
+              4
+            ]
+          ],
+          "sender": "K00001C",
+          "receiver": "K00001A",
+          "gain_gain_gain_release_acquire": [
+            79,
+            83,
+            87,
+            92,
+            93
+          ],
+          "leaf_writes": [
+            94,
+            95
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00010": {
+          "entry": [
+            [
+              132,
+              5
+            ],
+            [
+              133,
+              4
+            ]
+          ],
+          "sender": "K00010C",
+          "receiver": "K00010A",
+          "gain_gain_gain_release_acquire": [
+            140,
+            144,
+            148,
+            153,
+            154
+          ],
+          "leaf_writes": [
+            155,
+            156
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00011": {
+          "entry": [
+            [
+              134,
+              5
+            ],
+            [
+              135,
+              4
+            ]
+          ],
+          "sender": "K00011C",
+          "receiver": "K00011A",
+          "gain_gain_gain_release_acquire": [
+            194,
+            198,
+            202,
+            207,
+            208
+          ],
+          "leaf_writes": [
+            209,
+            210
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00100": {
+          "entry": [
+            [
+              254,
+              5
+            ],
+            [
+              255,
+              4
+            ]
+          ],
+          "sender": "K00100C",
+          "receiver": "K00100A",
+          "gain_gain_gain_release_acquire": [
+            262,
+            266,
+            270,
+            275,
+            276
+          ],
+          "leaf_writes": [
+            277,
+            278
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00101": {
+          "entry": [
+            [
+              256,
+              5
+            ],
+            [
+              257,
+              4
+            ]
+          ],
+          "sender": "K00101C",
+          "receiver": "K00101A",
+          "gain_gain_gain_release_acquire": [
+            316,
+            320,
+            324,
+            329,
+            330
+          ],
+          "leaf_writes": [
+            331,
+            332
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00110": {
+          "entry": [
+            [
+              369,
+              5
+            ],
+            [
+              370,
+              4
+            ]
+          ],
+          "sender": "K00110C",
+          "receiver": "K00110A",
+          "gain_gain_gain_release_acquire": [
+            377,
+            381,
+            385,
+            390,
+            391
+          ],
+          "leaf_writes": [
+            392,
+            393
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K00111": {
+          "entry": [
+            [
+              371,
+              5
+            ],
+            [
+              372,
+              4
+            ]
+          ],
+          "sender": "K00111C",
+          "receiver": "K00111A",
+          "gain_gain_gain_release_acquire": [
+            431,
+            435,
+            439,
+            444,
+            445
+          ],
+          "leaf_writes": [
+            446,
+            447
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01000": {
+          "entry": [
+            [
+              498,
+              5
+            ],
+            [
+              499,
+              4
+            ]
+          ],
+          "sender": "K01000C",
+          "receiver": "K01000A",
+          "gain_gain_gain_release_acquire": [
+            506,
+            510,
+            514,
+            519,
+            520
+          ],
+          "leaf_writes": [
+            521,
+            522
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01001": {
+          "entry": [
+            [
+              500,
+              5
+            ],
+            [
+              501,
+              4
+            ]
+          ],
+          "sender": "K01001C",
+          "receiver": "K01001A",
+          "gain_gain_gain_release_acquire": [
+            560,
+            564,
+            568,
+            573,
+            574
+          ],
+          "leaf_writes": [
+            575,
+            576
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01010": {
+          "entry": [
+            [
+              613,
+              5
+            ],
+            [
+              614,
+              4
+            ]
+          ],
+          "sender": "K01010C",
+          "receiver": "K01010A",
+          "gain_gain_gain_release_acquire": [
+            621,
+            625,
+            629,
+            634,
+            635
+          ],
+          "leaf_writes": [
+            636,
+            637
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01011": {
+          "entry": [
+            [
+              615,
+              5
+            ],
+            [
+              616,
+              4
+            ]
+          ],
+          "sender": "K01011C",
+          "receiver": "K01011A",
+          "gain_gain_gain_release_acquire": [
+            675,
+            679,
+            683,
+            688,
+            689
+          ],
+          "leaf_writes": [
+            690,
+            691
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01100": {
+          "entry": [
+            [
+              735,
+              5
+            ],
+            [
+              736,
+              4
+            ]
+          ],
+          "sender": "K01100C",
+          "receiver": "K01100A",
+          "gain_gain_gain_release_acquire": [
+            743,
+            747,
+            751,
+            756,
+            757
+          ],
+          "leaf_writes": [
+            758,
+            759
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01101": {
+          "entry": [
+            [
+              737,
+              5
+            ],
+            [
+              738,
+              4
+            ]
+          ],
+          "sender": "K01101C",
+          "receiver": "K01101A",
+          "gain_gain_gain_release_acquire": [
+            797,
+            801,
+            805,
+            810,
+            811
+          ],
+          "leaf_writes": [
+            812,
+            813
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01110": {
+          "entry": [
+            [
+              850,
+              5
+            ],
+            [
+              851,
+              4
+            ]
+          ],
+          "sender": "K01110C",
+          "receiver": "K01110A",
+          "gain_gain_gain_release_acquire": [
+            858,
+            862,
+            866,
+            871,
+            872
+          ],
+          "leaf_writes": [
+            873,
+            874
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K01111": {
+          "entry": [
+            [
+              852,
+              5
+            ],
+            [
+              853,
+              4
+            ]
+          ],
+          "sender": "K01111C",
+          "receiver": "K01111A",
+          "gain_gain_gain_release_acquire": [
+            912,
+            916,
+            920,
+            925,
+            926
+          ],
+          "leaf_writes": [
+            927,
+            928
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10000": {
+          "entry": [
+            [
+              986,
+              5
+            ],
+            [
+              987,
+              4
+            ]
+          ],
+          "sender": "K10000C",
+          "receiver": "K10000A",
+          "gain_gain_gain_release_acquire": [
+            994,
+            998,
+            1002,
+            1007,
+            1008
+          ],
+          "leaf_writes": [
+            1009,
+            1010
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10001": {
+          "entry": [
+            [
+              988,
+              5
+            ],
+            [
+              989,
+              4
+            ]
+          ],
+          "sender": "K10001C",
+          "receiver": "K10001A",
+          "gain_gain_gain_release_acquire": [
+            1048,
+            1052,
+            1056,
+            1061,
+            1062
+          ],
+          "leaf_writes": [
+            1063,
+            1064
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10010": {
+          "entry": [
+            [
+              1101,
+              5
+            ],
+            [
+              1102,
+              4
+            ]
+          ],
+          "sender": "K10010C",
+          "receiver": "K10010A",
+          "gain_gain_gain_release_acquire": [
+            1109,
+            1113,
+            1117,
+            1122,
+            1123
+          ],
+          "leaf_writes": [
+            1124,
+            1125
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10011": {
+          "entry": [
+            [
+              1103,
+              5
+            ],
+            [
+              1104,
+              4
+            ]
+          ],
+          "sender": "K10011C",
+          "receiver": "K10011A",
+          "gain_gain_gain_release_acquire": [
+            1163,
+            1167,
+            1171,
+            1176,
+            1177
+          ],
+          "leaf_writes": [
+            1178,
+            1179
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10100": {
+          "entry": [
+            [
+              1223,
+              5
+            ],
+            [
+              1224,
+              4
+            ]
+          ],
+          "sender": "K10100C",
+          "receiver": "K10100A",
+          "gain_gain_gain_release_acquire": [
+            1231,
+            1235,
+            1239,
+            1244,
+            1245
+          ],
+          "leaf_writes": [
+            1246,
+            1247
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10101": {
+          "entry": [
+            [
+              1225,
+              5
+            ],
+            [
+              1226,
+              4
+            ]
+          ],
+          "sender": "K10101C",
+          "receiver": "K10101A",
+          "gain_gain_gain_release_acquire": [
+            1285,
+            1289,
+            1293,
+            1298,
+            1299
+          ],
+          "leaf_writes": [
+            1300,
+            1301
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10110": {
+          "entry": [
+            [
+              1338,
+              5
+            ],
+            [
+              1339,
+              4
+            ]
+          ],
+          "sender": "K10110C",
+          "receiver": "K10110A",
+          "gain_gain_gain_release_acquire": [
+            1346,
+            1350,
+            1354,
+            1359,
+            1360
+          ],
+          "leaf_writes": [
+            1361,
+            1362
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K10111": {
+          "entry": [
+            [
+              1340,
+              5
+            ],
+            [
+              1341,
+              4
+            ]
+          ],
+          "sender": "K10111C",
+          "receiver": "K10111A",
+          "gain_gain_gain_release_acquire": [
+            1400,
+            1404,
+            1408,
+            1413,
+            1414
+          ],
+          "leaf_writes": [
+            1415,
+            1416
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11000": {
+          "entry": [
+            [
+              1467,
+              5
+            ],
+            [
+              1468,
+              4
+            ]
+          ],
+          "sender": "K11000C",
+          "receiver": "K11000A",
+          "gain_gain_gain_release_acquire": [
+            1475,
+            1479,
+            1483,
+            1488,
+            1489
+          ],
+          "leaf_writes": [
+            1490,
+            1491
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11001": {
+          "entry": [
+            [
+              1469,
+              5
+            ],
+            [
+              1470,
+              4
+            ]
+          ],
+          "sender": "K11001C",
+          "receiver": "K11001A",
+          "gain_gain_gain_release_acquire": [
+            1529,
+            1533,
+            1537,
+            1542,
+            1543
+          ],
+          "leaf_writes": [
+            1544,
+            1545
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11010": {
+          "entry": [
+            [
+              1582,
+              5
+            ],
+            [
+              1583,
+              4
+            ]
+          ],
+          "sender": "K11010C",
+          "receiver": "K11010A",
+          "gain_gain_gain_release_acquire": [
+            1590,
+            1594,
+            1598,
+            1603,
+            1604
+          ],
+          "leaf_writes": [
+            1605,
+            1606
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11011": {
+          "entry": [
+            [
+              1584,
+              5
+            ],
+            [
+              1585,
+              4
+            ]
+          ],
+          "sender": "K11011C",
+          "receiver": "K11011A",
+          "gain_gain_gain_release_acquire": [
+            1644,
+            1648,
+            1652,
+            1657,
+            1658
+          ],
+          "leaf_writes": [
+            1659,
+            1660
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11100": {
+          "entry": [
+            [
+              1704,
+              5
+            ],
+            [
+              1705,
+              4
+            ]
+          ],
+          "sender": "K11100C",
+          "receiver": "K11100A",
+          "gain_gain_gain_release_acquire": [
+            1712,
+            1716,
+            1720,
+            1725,
+            1726
+          ],
+          "leaf_writes": [
+            1727,
+            1728
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11101": {
+          "entry": [
+            [
+              1706,
+              5
+            ],
+            [
+              1707,
+              4
+            ]
+          ],
+          "sender": "K11101C",
+          "receiver": "K11101A",
+          "gain_gain_gain_release_acquire": [
+            1766,
+            1770,
+            1774,
+            1779,
+            1780
+          ],
+          "leaf_writes": [
+            1781,
+            1782
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11110": {
+          "entry": [
+            [
+              1819,
+              5
+            ],
+            [
+              1820,
+              4
+            ]
+          ],
+          "sender": "K11110C",
+          "receiver": "K11110A",
+          "gain_gain_gain_release_acquire": [
+            1827,
+            1831,
+            1835,
+            1840,
+            1841
+          ],
+          "leaf_writes": [
+            1842,
+            1843
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "K11111": {
+          "entry": [
+            [
+              1821,
+              5
+            ],
+            [
+              1822,
+              4
+            ]
+          ],
+          "sender": "K11111C",
+          "receiver": "K11111A",
+          "gain_gain_gain_release_acquire": [
+            1881,
+            1885,
+            1889,
+            1894,
+            1895
+          ],
+          "leaf_writes": [
+            1896,
+            1897
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "order_panel": {
+    "runs": 144,
+    "control_cells": 96,
+    "selected_cells": 192,
+    "floor_crossings": 48
+  },
+  "mixed_orders": [
+    {
+      "depth": 3,
+      "selector": 4,
+      "nodes": 114,
+      "edits": 675,
+      "simultaneous_exclusive_frames": [
+        [
+          433,
+          474
+        ]
+      ],
+      "cells": {
+        "K111": {
+          "entry": [
+            [
+              9,
+              4
+            ],
+            [
+              10,
+              5
+            ]
+          ],
+          "sender": "K111F",
+          "receiver": "K111B",
+          "gain_gain_gain_release_acquire": [
+            17,
+            21,
+            26,
+            30,
+            31
+          ],
+          "leaf_writes": [
+            33,
+            32
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K110": {
+          "entry": [
+            [
+              11,
+              4
+            ],
+            [
+              12,
+              5
+            ]
+          ],
+          "sender": "K110C",
+          "receiver": "K110B",
+          "gain_gain_gain_release_acquire": [
+            71,
+            75,
+            79,
+            84,
+            85
+          ],
+          "leaf_writes": [
+            87,
+            86
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K101": {
+          "entry": [
+            [
+              120,
+              4
+            ],
+            [
+              121,
+              5
+            ]
+          ],
+          "sender": "K101C",
+          "receiver": "K101A",
+          "gain_gain_gain_release_acquire": [
+            128,
+            132,
+            136,
+            141,
+            142
+          ],
+          "leaf_writes": [
+            144,
+            143
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K100": {
+          "entry": [
+            [
+              122,
+              4
+            ],
+            [
+              123,
+              5
+            ]
+          ],
+          "sender": "K100B",
+          "receiver": "K100A",
+          "gain_gain_gain_release_acquire": [
+            182,
+            186,
+            191,
+            195,
+            196
+          ],
+          "leaf_writes": [
+            198,
+            197
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K011": {
+          "entry": [
+            [
+              242,
+              4
+            ],
+            [
+              243,
+              5
+            ]
+          ],
+          "sender": "K011F",
+          "receiver": "K011A",
+          "gain_gain_gain_release_acquire": [
+            250,
+            253,
+            258,
+            263,
+            264
+          ],
+          "leaf_writes": [
+            266,
+            265
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K010": {
+          "entry": [
+            [
+              244,
+              4
+            ],
+            [
+              245,
+              5
+            ]
+          ],
+          "sender": "K010B",
+          "receiver": "K010A",
+          "gain_gain_gain_release_acquire": [
+            304,
+            307,
+            312,
+            317,
+            318
+          ],
+          "leaf_writes": [
+            320,
+            319
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K001": {
+          "entry": [
+            [
+              353,
+              4
+            ],
+            [
+              354,
+              5
+            ]
+          ],
+          "sender": "K001F",
+          "receiver": "K001A",
+          "gain_gain_gain_release_acquire": [
+            361,
+            365,
+            370,
+            374,
+            375
+          ],
+          "leaf_writes": [
+            377,
+            376
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K000": {
+          "entry": [
+            [
+              355,
+              4
+            ],
+            [
+              356,
+              5
+            ]
+          ],
+          "sender": "K000C",
+          "receiver": "K000A",
+          "gain_gain_gain_release_acquire": [
+            415,
+            419,
+            423,
+            428,
+            429
+          ],
+          "leaf_writes": [
+            431,
+            430
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "depth": 3,
+      "selector": 5,
+      "nodes": 114,
+      "edits": 751,
+      "simultaneous_exclusive_frames": [
+        [
+          433,
+          474
+        ]
+      ],
+      "cells": {
+        "K111": {
+          "entry": [
+            [
+              9,
+              5
+            ],
+            [
+              10,
+              4
+            ]
+          ],
+          "sender": "K111F",
+          "receiver": "K111B",
+          "gain_gain_gain_release_acquire": [
+            17,
+            21,
+            26,
+            30,
+            31
+          ],
+          "leaf_writes": [
+            33,
+            32
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K110": {
+          "entry": [
+            [
+              11,
+              5
+            ],
+            [
+              12,
+              4
+            ]
+          ],
+          "sender": "K110C",
+          "receiver": "K110B",
+          "gain_gain_gain_release_acquire": [
+            71,
+            75,
+            79,
+            84,
+            85
+          ],
+          "leaf_writes": [
+            87,
+            86
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K101": {
+          "entry": [
+            [
+              120,
+              5
+            ],
+            [
+              121,
+              4
+            ]
+          ],
+          "sender": "K101C",
+          "receiver": "K101A",
+          "gain_gain_gain_release_acquire": [
+            128,
+            132,
+            136,
+            141,
+            142
+          ],
+          "leaf_writes": [
+            144,
+            143
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K100": {
+          "entry": [
+            [
+              122,
+              5
+            ],
+            [
+              123,
+              4
+            ]
+          ],
+          "sender": "K100B",
+          "receiver": "K100A",
+          "gain_gain_gain_release_acquire": [
+            182,
+            186,
+            191,
+            195,
+            196
+          ],
+          "leaf_writes": [
+            198,
+            197
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K011": {
+          "entry": [
+            [
+              242,
+              5
+            ],
+            [
+              243,
+              4
+            ]
+          ],
+          "sender": "K011F",
+          "receiver": "K011A",
+          "gain_gain_gain_release_acquire": [
+            250,
+            253,
+            258,
+            263,
+            264
+          ],
+          "leaf_writes": [
+            266,
+            265
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K010": {
+          "entry": [
+            [
+              244,
+              5
+            ],
+            [
+              245,
+              4
+            ]
+          ],
+          "sender": "K010B",
+          "receiver": "K010A",
+          "gain_gain_gain_release_acquire": [
+            304,
+            307,
+            312,
+            317,
+            318
+          ],
+          "leaf_writes": [
+            320,
+            319
+          ],
+          "floor": [
+            0,
+            0
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K001": {
+          "entry": [
+            [
+              353,
+              5
+            ],
+            [
+              354,
+              4
+            ]
+          ],
+          "sender": "K001F",
+          "receiver": "K001A",
+          "gain_gain_gain_release_acquire": [
+            361,
+            365,
+            370,
+            374,
+            375
+          ],
+          "leaf_writes": [
+            377,
+            376
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        "K000": {
+          "entry": [
+            [
+              355,
+              5
+            ],
+            [
+              356,
+              4
+            ]
+          ],
+          "sender": "K000C",
+          "receiver": "K000A",
+          "gain_gain_gain_release_acquire": [
+            415,
+            419,
+            423,
+            428,
+            429
+          ],
+          "leaf_writes": [
+            431,
+            430
+          ],
+          "floor": [
+            0,
+            1
+          ],
+          "rank": [
+            3,
+            3
+          ],
+          "full_exit_leaf_holdings": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}
