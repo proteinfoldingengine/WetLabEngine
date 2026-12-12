@@ -1,0 +1,45 @@
+{
+  "scientific_sha": "c0737c33eb97437aeba238a1bc4b64ee18fd1fb1",
+  "workflow_sha": "92083f3d0e9f494f7d038b4eef674614ce6d2a11",
+  "run_id": 46479632892,
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "replay",
+      "id": 142063111393,
+      "conclusion": "success"
+    },
+    {
+      "name": "independent-review",
+      "id": 142063306868,
+      "conclusion": "success"
+    },
+    {
+      "name": "publication",
+      "id": 142063685520,
+      "conclusion": "success"
+    }
+  ],
+  "downloaded_artifacts": [
+    {
+      "name": "preanchor-replay",
+      "artifact_id": 15407206817,
+      "bytes": 2095,
+      "digest": "sha256:d33e4278e3e106c8d484dcd534004ec0f6b3265e8a2cc09f92a14735a5218282"
+    },
+    {
+      "name": "preanchor-review",
+      "artifact_id": 15406968910,
+      "bytes": 65324,
+      "digest": "sha256:d4cfbe2c8315927508353df4f71136030fc09529327de231dd5f6223e2b469fe"
+    },
+    {
+      "name": "preanchor-publication",
+      "artifact_id": 15406063714,
+      "bytes": 66175,
+      "digest": "sha256:e9a4f5ad5852cf3bbaa4cd213fdd603eb6ed32eb8b135ec04bae7dd03fe429b2"
+    }
+  ],
+  "raw_response_sha256": "3678be773a8fd50c50c6cb8ad072baca8f1ed7c13372068e3fd8f654438a47a5",
+  "validated": "Download sizes and SHA-256, each file in the publication artifact manifest, equality across overlapping ZIP members, the three frozen JSON outputs, reviewer and workflow identities, substantive objection arrays and bridge status."
+}
