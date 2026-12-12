@@ -65,6 +65,7 @@ def comp(r):
         if n>1e-10:b.append(v/n)
     assert len(b)==len(r)-1
     return b
+
 def stock_slice(r,s,e,t):
     v=0.
     for q in comp(r):
