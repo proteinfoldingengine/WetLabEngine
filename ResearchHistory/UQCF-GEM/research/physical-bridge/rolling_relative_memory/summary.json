@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "derivative_checks": 192,
+    "exact_future_ratios": 13104,
+    "exact_words": 4368,
+    "gap_factorizations": 2028,
+    "neutral_resets": 480
+  },
+  "external_review": false,
+  "focus": [
+    {
+      "alpha": "428/537",
+      "tail": "98/179",
+      "word": "1/5,3/4"
+    },
+    {
+      "alpha": "1684/1911",
+      "tail": "1082/1911",
+      "word": "4/5,3/4"
+    }
+  ],
+  "focus_stock_words": 10,
+  "focus_tail_gap": "6400/342069",
+  "focus_tail_gap_decimal": 0.018709675533298838,
+  "github_execution": false,
+  "max_numeric_residual": 2.4868995751603507e-14,
+  "native_bridge_status": "NOT_DERIVED",
+  "scope_commit": "f079a518a8d69608bef48606e0be6b48d07c787a",
+  "source_git_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+  "status": "PASS",
+  "stock_branch_calls": 25039,
+  "stock_words": 360
+}
