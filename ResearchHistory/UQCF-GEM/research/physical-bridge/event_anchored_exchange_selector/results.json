@@ -1,0 +1,93 @@
+{
+  "3": {
+    "counts": {
+      "continuing": 2,
+      "covariance_checks": 24,
+      "match_stock": 2,
+      "packed_starts": 6,
+      "primitive_moves": 28,
+      "same_adopted_and_goal_distinct_pairs": 0,
+      "strict_rise_losses": 7,
+      "terminal": 5
+    },
+    "first_ambiguity": null,
+    "m": 3,
+    "reasons": {
+      "loss_child": 2
+    },
+    "status": "RETROSPECTIVE_SELECTOR_NOT_INHERITED_OR_INDEPENDENTLY_REVIEWED"
+  },
+  "4": {
+    "counts": {
+      "continuing": 23,
+      "covariance_checks": 1104,
+      "different_stock": 4,
+      "match_stock": 19,
+      "packed_starts": 24,
+      "primitive_moves": 184,
+      "same_adopted_and_goal_distinct_pairs": 2,
+      "strict_rise_losses": 46,
+      "terminal": 23
+    },
+    "first_ambiguity": null,
+    "m": 4,
+    "reasons": {
+      "loss_child": 20,
+      "unique_pair": 3
+    },
+    "status": "RETROSPECTIVE_SELECTOR_NOT_INHERITED_OR_INDEPENDENTLY_REVIEWED"
+  },
+  "5": {
+    "counts": {
+      "continuing": 207,
+      "covariance_checks": 49680,
+      "different_stock": 60,
+      "match_stock": 139,
+      "packed_starts": 120,
+      "primitive_moves": 1304,
+      "same_adopted_and_goal_distinct_pairs": 17,
+      "strict_rise_losses": 326,
+      "terminal": 119,
+      "unselected": 8
+    },
+    "first_ambiguity": {
+      "after": [
+        3,
+        5,
+        17,
+        33,
+        9
+      ],
+      "before": [
+        7,
+        5,
+        17,
+        33,
+        9
+      ],
+      "goal": [
+        3,
+        5,
+        9,
+        17,
+        33
+      ],
+      "lost_child": 2,
+      "source": 0,
+      "start": [
+        5,
+        3,
+        17,
+        33,
+        9
+      ]
+    },
+    "m": 5,
+    "reasons": {
+      "ambiguous": 8,
+      "loss_child": 172,
+      "unique_pair": 27
+    },
+    "status": "RETROSPECTIVE_SELECTOR_NOT_INHERITED_OR_INDEPENDENTLY_REVIEWED"
+  }
+}
