@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "bytes": 1951,
+      "git_blob_sha1": "ffd513619d182abea2b31bd90c38e12784557bf3",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.43-star-fiber-classification/producer.py",
+      "original_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v16.43-star-fiber-classification/producer.py",
+      "path": "source/ResearchHistory/UQCF-GEM/demos/v16.43-star-fiber-classification/producer.py",
+      "sha256": "e6a0338a682220a59918ccc7e4e4ff42e4ab55f86b6822ec32e771c219cb7376"
+    },
+    {
+      "bytes": 6403,
+      "git_blob_sha1": "6c8eca570cda82b64c0d06775672f33977be430a",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.43-star-fiber-classification/graph_producer.py",
+      "original_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v16.43-star-fiber-classification/graph_producer.py",
+      "path": "source/ResearchHistory/UQCF-GEM/demos/v16.43-star-fiber-classification/graph_producer.py",
+      "sha256": "54eba8cccdf6ae3d1d61a97b0ed74cee971c11e4d427d1b3ebd19e0b9796e20e"
+    },
+    {
+      "bytes": 16406,
+      "git_blob_sha1": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/producer.py",
+      "original_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/producer.py",
+      "path": "source/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/producer.py",
+      "sha256": "c134d1de7b9e16495a07ab2dc1e7a1ed3b4e7bc4661776ca20961e606732d4a8"
+    },
+    {
+      "bytes": 1952,
+      "git_blob_sha1": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/feasibility.py",
+      "original_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/feasibility.py",
+      "path": "source/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/feasibility.py",
+      "sha256": "18c4757d7c01e610966f6f38babf1c555efd3d8b0579e655092d1eb9ad5fe015"
+    },
+    {
+      "bytes": 1854,
+      "git_blob_sha1": "7680cbacb22eac984f5377ad0b679e95b4632785",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/cover.py",
+      "original_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/cover.py",
+      "path": "source/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/cover.py",
+      "sha256": "f670588f01946b0d7ed8b00ada88a3f490c929128187b8ecd6f6ae712d3f8d81"
+    },
+    {
+      "bytes": 4677,
+      "git_blob_sha1": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/engine.py",
+      "original_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/engine.py",
+      "path": "source/ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/engine.py",
+      "sha256": "6502835186740c437b636cb08a63a446614b196df5dc1ca50a0c7ba07e4f6260"
+    },
+    {
+      "bytes": 4579,
+      "git_blob_sha1": "91cd1e507e955683e744fbdbb0745cac19d66cb3",
+      "original_path": "ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/verify.py",
+      "original_url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/verify.py",
+      "path": "source/ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/verify.py",
+      "sha256": "8aa98fa05f473a10b81439e06aba4c20f5e97138262ae472dd191591d06fd670"
+    }
+  ],
+  "repository": "proteinfoldingengine/WetLabEngine",
+  "schema": 1,
+  "scope": "Exact source closure for unchanged v16.43 normalize/proof_path, v16.53 normalize, and v16.26 atomic/verify_atomic. Full public campaigns are not executed by this bounded packet. cover.py is retained as a conditional import dependency although the selected packed and generic quiet paths do not enter normalize_four.",
+  "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8"
+}
