@@ -1,0 +1,120 @@
+{
+  "status": "CONDITIONAL_MATHEMATICAL_RESULT_NOT_INHERITED_NOT_GEMINI_REVIEWED",
+  "source_parent": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "source_blobs": {
+    "v1626": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+    "v1634": "2de7a5016f93ca8b664921e1a7f44486396e18a5"
+  },
+  "domain": {
+    "tree": [
+      -1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "views": 3,
+    "legal_view_masks": 20,
+    "admitted_root_1_to_2_losses": 2721
+  },
+  "symmetry": {
+    "two_one_gain_candidates": 1224,
+    "swapped_by_full_receipt_stabilizer": 120,
+    "without_candidate_swapping_stabilizer": 1104,
+    "stabilizers_nontrivial": 336,
+    "stabilizers_trivial": 888,
+    "distinct_one_or_two_gain_orders_legal": 3762,
+    "example": {
+      "before": [
+        7,
+        7,
+        63
+      ],
+      "after": [
+        7,
+        7,
+        59
+      ],
+      "source": 2,
+      "lost_child": 2,
+      "candidates": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "symmetry": "swap views 0 and 1"
+    }
+  },
+  "saturation": {
+    "deficit_1_one_minimizer": 1314,
+    "deficit_1_two_minimizers": 1224,
+    "deficit_2_one_minimizer": 18,
+    "deficit_2_two_minimizers": 165,
+    "all_admitted_events_covered": 2721,
+    "distinct_precommit_orders_tested": 7758,
+    "view_and_sibling_relabeling_checks": 65304,
+    "max_added_incidences": 4,
+    "example": {
+      "before": [
+        3,
+        5,
+        63
+      ],
+      "after": [
+        3,
+        5,
+        59
+      ],
+      "source": 2,
+      "lost_child": 2,
+      "unordered_gains": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "compensated_end": [
+        15,
+        15,
+        59
+      ]
+    }
+  },
+  "fixed_quiet": {
+    "before": [
+      5,
+      23,
+      43
+    ],
+    "after": [
+      1,
+      23,
+      43
+    ],
+    "selected_new_compensation": false
+  },
+  "admission": {
+    "complete_native_example_qualified": false,
+    "native_bridge_status": "NOT_DERIVED",
+    "external_review": "NOT_REQUESTED",
+    "original_runtime_modules_imported": false
+  }
+}
