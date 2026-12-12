@@ -1,0 +1,108 @@
+{
+  "scope": "Independent exact specialization of the pinned original v16.53 four-leaf q=1/2 normalize_four branch, not execution of original Python modules.",
+  "source": {
+    "archive": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+    "producer": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+    "feasibility": "9e995e21c9a477034a2fd4be615e28a2551b0bf9"
+  },
+  "counts": {
+    "covered_states": 81,
+    "legal_source_loss_histories": 216,
+    "active": 56,
+    "quiet": 160,
+    "adopted_tables": 80,
+    "matched_active_quiet_tables": 32,
+    "histories_in_matched_tables": 104,
+    "source_grade_and_leaf_fibers": 32,
+    "source_grade_and_leaf_gate_collisions": 4
+  },
+  "fixed_source": {
+    "source_losses": 108,
+    "rises": 28,
+    "no_rises": 80,
+    "quiet_path_violations": 80,
+    "quiet_endpoint_violations": 48,
+    "active_path_receiver_changed": 28,
+    "active_endpoint_receiver_changed": 28,
+    "relabeled_active_checks": 168,
+    "relabeled_active_endpoint_contrast": 112,
+    "relabeled_quiet_checks": 480,
+    "relabeled_quiet_path_violations": 480,
+    "relabeled_quiet_endpoint_violations": 256
+  },
+  "canonical": {
+    "1": [
+      31,
+      1,
+      1
+    ],
+    "2": [
+      15,
+      17,
+      1
+    ]
+  },
+  "matched_witness": {
+    "active": {
+      "before": [
+        3,
+        1,
+        31
+      ],
+      "after": [
+        3,
+        1,
+        29
+      ],
+      "source": 2,
+      "leaf": 1
+    },
+    "quiet": {
+      "before": [
+        7,
+        1,
+        29
+      ],
+      "after": [
+        3,
+        1,
+        29
+      ],
+      "source": 0,
+      "leaf": 2
+    }
+  },
+  "same_p1_record_witness": {
+    "active": {
+      "before": [
+        3,
+        1,
+        31
+      ],
+      "after": [
+        3,
+        1,
+        29
+      ],
+      "source": 2,
+      "leaf": 1
+    },
+    "quiet": {
+      "before": [
+        31,
+        1,
+        31
+      ],
+      "after": [
+        31,
+        1,
+        29
+      ],
+      "source": 2,
+      "leaf": 1
+    }
+  },
+  "execution_note": "Counts and witnesses recorded from actual JavaScript tool calculations. Published standalone replay consolidates those calculations; original Python modules and exact fixed six-vertex/coherent quantum controls were not executed here. No CI or independent review.",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
