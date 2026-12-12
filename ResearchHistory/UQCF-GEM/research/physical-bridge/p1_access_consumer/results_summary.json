@@ -1,0 +1,268 @@
+{
+  "original_blob": "937325efc761d988d3cf34eb3378035a610e0773",
+  "executed_script_git_blob": "169129e83c428d172d02dd77461cdb984c6a7796",
+  "full_stdout_git_blob_local": "2e000188a0f0938bdf918c0446c258e1630f4d59",
+  "historical_run": {
+    "case_count": 4,
+    "verdict": "SYSTEMATIC_MISMATCH",
+    "max_source_pushforward_error": 0,
+    "per_case_projective_mismatch": [
+      0.06702061843354655,
+      0.24785662045906803,
+      0.21951049458484548,
+      0.08380894550612024
+    ]
+  },
+  "counts": {
+    "cross_fiber_ordered": 18,
+    "initial_receiver_grade_equal": 30,
+    "nonzero_nullity_tests": 6,
+    "nullspace_basis_vectors": 8,
+    "numeric_column_checks": 81,
+    "owner_rank_tests": 8,
+    "pre_response_distinguishes": 30,
+    "same_fiber_ordered": 8,
+    "single_source": 12
+  },
+  "rank_certificates": [
+    {
+      "case": 1,
+      "owner": [
+        0
+      ],
+      "row": [
+        "22/49",
+        "22/49",
+        "-27/49",
+        "-27/49"
+      ],
+      "coefficients": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "27/49",
+          "1"
+        ],
+        [
+          "22/49",
+          "-1"
+        ]
+      ],
+      "nullity": 2
+    },
+    {
+      "case": 1,
+      "owner": [
+        1
+      ],
+      "row": [
+        "-27/49",
+        "-27/49",
+        "22/49",
+        "22/49"
+      ],
+      "coefficients": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "22/49",
+          "-1"
+        ],
+        [
+          "27/49",
+          "1"
+        ]
+      ],
+      "nullity": 2
+    },
+    {
+      "case": 2,
+      "owner": [
+        0
+      ],
+      "row": [
+        "7/36",
+        "-11/36",
+        "-11/36"
+      ],
+      "coefficients": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "11/18",
+          "2"
+        ],
+        [
+          "7/18",
+          "-2"
+        ]
+      ],
+      "nullity": 1
+    },
+    {
+      "case": 2,
+      "owner": [
+        0,
+        0
+      ],
+      "row": [
+        "-11/36",
+        "7/36",
+        "7/36"
+      ],
+      "coefficients": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "7/18",
+          "-2"
+        ],
+        [
+          "11/18",
+          "2"
+        ]
+      ],
+      "nullity": 1
+    },
+    {
+      "case": 3,
+      "owner": [
+        1
+      ],
+      "row": [
+        "17/49",
+        "17/49",
+        "-25/49"
+      ],
+      "coefficients": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "25/42",
+          "7/6"
+        ],
+        [
+          "17/42",
+          "-7/6"
+        ]
+      ],
+      "nullity": 1
+    },
+    {
+      "case": 3,
+      "owner": [
+        2
+      ],
+      "row": [
+        "-25/49",
+        "-25/49",
+        "31/49"
+      ],
+      "coefficients": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "31/56",
+          "-7/8"
+        ],
+        [
+          "25/56",
+          "7/8"
+        ]
+      ],
+      "nullity": 1
+    },
+    {
+      "case": 4,
+      "owner": [
+        0,
+        0
+      ],
+      "row": [
+        "1",
+        "-1"
+      ],
+      "coefficients": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "-1/2"
+        ]
+      ],
+      "nullity": 0
+    },
+    {
+      "case": 4,
+      "owner": [
+        1,
+        0
+      ],
+      "row": [
+        "-1",
+        "1"
+      ],
+      "coefficients": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "nullity": 0
+    }
+  ],
+  "certificate_definition": "For each coarse coordinate in original case order, coefficients (alpha,beta) give its P1 row restricted to removed addresses as alpha*ones+beta*pre_response_row. All constraint and stacked ranks are 2. This is a compact transcription of locally executed output, not its byte-identical stdout.",
+  "scope": "Four original Task 30 fixtures, fixed equal-total contrasts supported on removed addresses, conditioned on initial owner-coordinate response access; no derived physical receiver association or occurrence.",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
