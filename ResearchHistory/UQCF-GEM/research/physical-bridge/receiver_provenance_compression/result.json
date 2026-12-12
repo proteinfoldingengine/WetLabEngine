@@ -1,0 +1,295 @@
+{
+  "active_global_height_unchanged": 606,
+  "field_audit_given_full_after": {
+    "global_delta": {
+      "conflicting_groups": 1095,
+      "events_in_conflicting_groups": 2988,
+      "groups": 4482
+    },
+    "leaf": {
+      "conflicting_groups": 1533,
+      "events_in_conflicting_groups": 3066,
+      "groups": 8088
+    },
+    "none": {
+      "conflicting_groups": 1248,
+      "events_in_conflicting_groups": 4851,
+      "groups": 3816
+    },
+    "old_profile": {
+      "conflicting_groups": 1065,
+      "events_in_conflicting_groups": 2538,
+      "groups": 4656
+    },
+    "source": {
+      "conflicting_groups": 0,
+      "events_in_conflicting_groups": 0,
+      "groups": 8331
+    },
+    "trigger": {
+      "conflicting_groups": 1065,
+      "events_in_conflicting_groups": 2538,
+      "groups": 4656
+    },
+    "trigger+leaf": {
+      "conflicting_groups": 411,
+      "events_in_conflicting_groups": 822,
+      "groups": 9210
+    },
+    "trigger+source": {
+      "conflicting_groups": 0,
+      "events_in_conflicting_groups": 0,
+      "groups": 8331
+    }
+  },
+  "gemini_called": false,
+  "legal_view_masks": 20,
+  "native_bridge_status": "NOT_DERIVED",
+  "original_atomic_admitted_events": 11571,
+  "original_engine_blob": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+  "policy": "CONDITIONAL_PR292_PRECOMMIT_ACTION_SET_NOT_INHERITED",
+  "policy_scope_events": 11535,
+  "receiver_local_field_audit": {
+    "none": {
+      "conflicting_groups": 45,
+      "events_in_conflicting_groups": 25776,
+      "groups": 60
+    },
+    "source": {
+      "conflicting_groups": 90,
+      "events_in_conflicting_groups": 15132,
+      "groups": 168
+    },
+    "source+trigger": {
+      "conflicting_groups": 36,
+      "events_in_conflicting_groups": 1530,
+      "groups": 291
+    },
+    "source+trigger+leaf": {
+      "conflicting_groups": 108,
+      "events_in_conflicting_groups": 1530,
+      "groups": 747
+    }
+  },
+  "receiver_local_witness": [
+    {
+      "active": true,
+      "after": [
+        1,
+        5,
+        59
+      ],
+      "before": [
+        1,
+        5,
+        63
+      ],
+      "global_delta": 1,
+      "leaf": 2,
+      "old_height": 1,
+      "old_profile": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "own": 5,
+      "receiver": 1,
+      "response": 10,
+      "source": 2,
+      "trigger": true
+    },
+    {
+      "active": true,
+      "after": [
+        7,
+        5,
+        59
+      ],
+      "before": [
+        7,
+        5,
+        63
+      ],
+      "global_delta": 1,
+      "leaf": 2,
+      "old_height": 1,
+      "old_profile": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "own": 5,
+      "receiver": 1,
+      "response": 0,
+      "source": 2,
+      "trigger": true
+    }
+  ],
+  "relabeling_checks": 276840,
+  "response_class_histogram": {
+    "1": 2568,
+    "2": 183,
+    "3": 1065
+  },
+  "reverse_identity_check": true,
+  "root_transitions": {
+    "1->1": 6684,
+    "1->2": 2721,
+    "2->2": 2130,
+    "2->3": 36
+  },
+  "scope_excluded_2_to_3": 36,
+  "three_class_witness": [
+    {
+      "active": true,
+      "after": [
+        1,
+        7,
+        59
+      ],
+      "before": [
+        1,
+        7,
+        63
+      ],
+      "global_delta": 1,
+      "leaf": 2,
+      "old_height": 1,
+      "old_profile": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "response": [
+        [
+          1,
+          8
+        ]
+      ],
+      "source": 2,
+      "trigger": true
+    },
+    {
+      "active": true,
+      "after": [
+        1,
+        7,
+        59
+      ],
+      "before": [
+        1,
+        15,
+        59
+      ],
+      "global_delta": 1,
+      "leaf": 3,
+      "old_height": 1,
+      "old_profile": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "response": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": 1,
+      "trigger": true
+    },
+    {
+      "active": false,
+      "after": [
+        1,
+        7,
+        59
+      ],
+      "before": [
+        3,
+        7,
+        59
+      ],
+      "global_delta": 0,
+      "leaf": 1,
+      "old_height": 2,
+      "old_profile": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "response": [],
+      "source": 0,
+      "trigger": false
+    },
+    {
+      "active": false,
+      "after": [
+        1,
+        7,
+        59
+      ],
+      "before": [
+        5,
+        7,
+        59
+      ],
+      "global_delta": 0,
+      "leaf": 2,
+      "old_height": 2,
+      "old_profile": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "response": [],
+      "source": 0,
+      "trigger": false
+    },
+    {
+      "active": false,
+      "after": [
+        1,
+        7,
+        59
+      ],
+      "before": [
+        9,
+        7,
+        59
+      ],
+      "global_delta": 0,
+      "leaf": 3,
+      "old_height": 2,
+      "old_profile": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "response": [],
+      "source": 0,
+      "trigger": false
+    }
+  ]
+}
