@@ -1,0 +1,69 @@
+{
+  "presentations": 120,
+  "different_clearance_trace": 16,
+  "strong_matches": 4,
+  "anchor_subset_checks": 2048,
+  "stock_clearance_relation_checks": 8,
+  "anchor": 5,
+  "other_separating_site": 6,
+  "bit_U": [
+    1,
+    0
+  ],
+  "bit_V_before": [
+    0,
+    0
+  ],
+  "bit_V_after": [
+    0,
+    1
+  ],
+  "reference_pre_cut": [
+    [
+      2239,
+      2913,
+      2305,
+      2049,
+      3329
+    ],
+    [
+      2239,
+      2401,
+      2817,
+      2049,
+      3329
+    ]
+  ],
+  "orders": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      3,
+      2,
+      4
+    ],
+    [
+      4,
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      4,
+      1,
+      3,
+      2,
+      0
+    ]
+  ],
+  "full_stdout_blob": "29921f4612e57c58409c862ee344e25a138d87b3",
+  "native_bridge_status": "NOT_DERIVED"
+}
