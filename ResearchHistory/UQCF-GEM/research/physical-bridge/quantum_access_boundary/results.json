@@ -1,0 +1,52 @@
+{
+  "input_receiver_marginals": "I/2 for both quiet and active",
+  "input_source_marginals": "I/2 for both quiet and active",
+  "joint_correlation_X_tensor_X": {
+    "quiet": 1,
+    "active": -1
+  },
+  "receiver_only_CPTP_controls": 3,
+  "source_only_nonselective_CPTP_controls": 3,
+  "joint_unitary_family": [
+    {
+      "theta": "identity",
+      "receiver_trace_distance": 0,
+      "quiet_full_state_error": 0,
+      "unitarity_error": 0
+    },
+    {
+      "theta": "pi_over_six",
+      "receiver_trace_distance": 0.330718913883,
+      "quiet_full_state_error": 0,
+      "unitarity_error": 0
+    },
+    {
+      "theta": "pi_over_four",
+      "receiver_trace_distance": 0.433012701892,
+      "quiet_full_state_error": 0,
+      "unitarity_error": 0
+    },
+    {
+      "theta": "pi_over_two",
+      "receiver_trace_distance": 0.5,
+      "quiet_full_state_error": 0,
+      "unitarity_error": 0
+    }
+  ],
+  "verdict": "LOCAL_ACCESS_INSUFFICIENT_JOINT_ACCESS_CONDITIONALLY_SUFFICIENT",
+  "status": "NEW_TWO_QUBIT_WITNESS_NOT_NATIVE_GENESIS_NOT_PHYSICALLY_DERIVED",
+  "supplied": [
+    "tensor factorization",
+    "quiet and active preparation",
+    "joint coupling generator",
+    "coupling parameter theta",
+    "invocation"
+  ],
+  "not_supplied_by_inherited_genesis": [
+    "native source-to-receiver coupling",
+    "event-owned quantum encoding",
+    "physical transition probability or rate"
+  ],
+  "gemini_called": false,
+  "native_bridge_status": "NOT_DERIVED"
+}
