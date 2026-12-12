@@ -1,0 +1,131 @@
+{
+  "averaged_decay_checks": 12,
+  "common_suffix_counts": {
+    "1": 3,
+    "2": 9,
+    "3": 27,
+    "4": 81,
+    "5": 243,
+    "6": 729,
+    "7": 2187
+  },
+  "gemini_called": false,
+  "haar_joint_density": "225/128",
+  "native_bridge_status": "NOT_DERIVED",
+  "next_Haar_density_at_existing_rays": [
+    [
+      "3/2",
+      "123/100",
+      "1"
+    ],
+    [
+      "3/2",
+      "63/50",
+      "7/5"
+    ]
+  ],
+  "orthogonal_erasure": {
+    "same_state": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "weights": [
+      "16/25",
+      "17/25"
+    ]
+  },
+  "purities": [
+    "337/625",
+    "553/625"
+  ],
+  "same_multiset_repeat_controls": [
+    [
+      0,
+      0,
+      1,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      2,
+      0
+    ]
+  ],
+  "scope": "Original branch_update hash-verified and executed, exact rational independent calculation. Historical three projectors and fixed selected outcome words supplied; no recurrence law, no distinct receiver/access or P1 correspondence. Whole-law TV assumes common outcome manifold identification, not a frame-free single-copy readout. No native quiet pass.",
+  "source_blob": "6f089b7ff2e64a78abed41bf78af42c6307a8f82",
+  "states": [
+    [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "9/25",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "16/25"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "8/25",
+        "-2/5"
+      ],
+      [
+        "0",
+        "-2/5",
+        "17/25"
+      ]
+    ]
+  ],
+  "stock_common_one_step_calls": 6558,
+  "total_common_suffixes": 3279,
+  "trace_distance_squared": "101/625",
+  "unweighted_joint_branch_weight": "25/108",
+  "whole_next_Haar_TV": 0.1004987562112089,
+  "words": [
+    [
+      0,
+      1,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      2,
+      0
+    ]
+  ]
+}
