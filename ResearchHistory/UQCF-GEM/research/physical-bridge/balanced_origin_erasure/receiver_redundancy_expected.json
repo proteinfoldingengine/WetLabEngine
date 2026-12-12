@@ -1,0 +1,83 @@
+{
+  "cases": [
+    {
+      "final_aut": 6,
+      "final_mover_orbit": 3,
+      "first_aut": 2,
+      "first_mover_orbit": 2,
+      "h": 2,
+      "m": 2,
+      "min_original_degree": 1,
+      "receiver_edges_first": 2,
+      "source_degree": 1
+    },
+    {
+      "final_aut": 24,
+      "final_mover_orbit": 4,
+      "first_aut": 2,
+      "first_mover_orbit": 1,
+      "h": 2,
+      "m": 3,
+      "min_original_degree": 2,
+      "receiver_edges_first": 4,
+      "source_degree": 1
+    },
+    {
+      "final_aut": 24,
+      "final_mover_orbit": 4,
+      "first_aut": 4,
+      "first_mover_orbit": 2,
+      "h": 3,
+      "m": 3,
+      "min_original_degree": 1,
+      "receiver_edges_first": 2,
+      "source_degree": 1
+    },
+    {
+      "final_aut": 120,
+      "final_mover_orbit": 5,
+      "first_aut": 4,
+      "first_mover_orbit": 1,
+      "h": 3,
+      "m": 4,
+      "min_original_degree": 3,
+      "receiver_edges_first": 5,
+      "source_degree": 1
+    },
+    {
+      "final_aut": 720,
+      "final_mover_orbit": 6,
+      "first_aut": 12,
+      "first_mover_orbit": 1,
+      "h": 3,
+      "m": 5,
+      "min_original_degree": 6,
+      "receiver_edges_first": 11,
+      "source_degree": 1
+    },
+    {
+      "final_aut": 120,
+      "final_mover_orbit": 5,
+      "first_aut": 12,
+      "first_mover_orbit": 2,
+      "h": 4,
+      "m": 4,
+      "min_original_degree": 1,
+      "receiver_edges_first": 2,
+      "source_degree": 1
+    },
+    {
+      "final_aut": 720,
+      "final_mover_orbit": 6,
+      "first_aut": 12,
+      "first_mover_orbit": 1,
+      "h": 4,
+      "m": 5,
+      "min_original_degree": 4,
+      "receiver_edges_first": 6,
+      "source_degree": 1
+    }
+  ],
+  "scope": "uncolored receiver-local complete h-uniform family, not actual receiving-row ownership",
+  "status": "PASS"
+}

@@ -1,0 +1,293 @@
+{
+  "cases": [
+    {
+      "counts_by_old_edge_number": {
+        "0": {
+          "mover_orbit_size_histogram": {
+            "2": 1
+          },
+          "tested": 1,
+          "unique": 0
+        },
+        "1": {
+          "mover_orbit_size_histogram": {
+            "2": 2,
+            "4": 1
+          },
+          "tested": 3,
+          "unique": 0
+        },
+        "2": {
+          "mover_orbit_size_histogram": {
+            "2": 2,
+            "3": 1
+          },
+          "tested": 3,
+          "unique": 0
+        },
+        "3": {
+          "mover_orbit_size_histogram": {
+            "1": 1
+          },
+          "tested": 1,
+          "unique": 1
+        }
+      },
+      "explicit_automorphism_order": 2,
+      "explicit_witness_new_edge": [
+        0,
+        3
+      ],
+      "explicit_witness_old_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "h": 2,
+      "initial_receiver_size": 3,
+      "min_current_edges_total": 4,
+      "min_old_edges_needed": 3,
+      "new_source": 3,
+      "source_orbit_full_receiver": 1
+    },
+    {
+      "counts_by_old_edge_number": {
+        "0": {
+          "mover_orbit_size_histogram": {
+            "3": 1
+          },
+          "tested": 1,
+          "unique": 0
+        },
+        "1": {
+          "mover_orbit_size_histogram": {
+            "2": 2,
+            "4": 2
+          },
+          "tested": 4,
+          "unique": 0
+        },
+        "2": {
+          "mover_orbit_size_histogram": {
+            "1": 1,
+            "2": 4,
+            "3": 1
+          },
+          "tested": 6,
+          "unique": 1
+        },
+        "3": {
+          "mover_orbit_size_histogram": {
+            "1": 4
+          },
+          "tested": 4,
+          "unique": 4
+        },
+        "4": {
+          "mover_orbit_size_histogram": {
+            "1": 1
+          },
+          "tested": 1,
+          "unique": 1
+        }
+      },
+      "explicit_automorphism_order": 4,
+      "explicit_witness_new_edge": [
+        0,
+        1,
+        4
+      ],
+      "explicit_witness_old_edges": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "h": 3,
+      "initial_receiver_size": 4,
+      "min_current_edges_total": 3,
+      "min_old_edges_needed": 2,
+      "new_source": 4,
+      "source_orbit_full_receiver": 1
+    },
+    {
+      "counts_by_old_edge_number": {
+        "0": {
+          "mover_orbit_size_histogram": {
+            "4": 1
+          },
+          "tested": 1,
+          "unique": 0
+        },
+        "1": {
+          "mover_orbit_size_histogram": {
+            "2": 2,
+            "4": 3
+          },
+          "tested": 5,
+          "unique": 0
+        },
+        "2": {
+          "mover_orbit_size_histogram": {
+            "1": 3,
+            "2": 6,
+            "3": 1
+          },
+          "tested": 10,
+          "unique": 3
+        },
+        "3": {
+          "mover_orbit_size_histogram": {
+            "1": 10
+          },
+          "tested": 10,
+          "unique": 10
+        },
+        "4": {
+          "mover_orbit_size_histogram": {
+            "1": 5
+          },
+          "tested": 5,
+          "unique": 5
+        },
+        "5": {
+          "mover_orbit_size_histogram": {
+            "1": 1
+          },
+          "tested": 1,
+          "unique": 1
+        }
+      },
+      "explicit_automorphism_order": 4,
+      "explicit_witness_new_edge": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "explicit_witness_old_edges": [
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "h": 4,
+      "initial_receiver_size": 5,
+      "min_current_edges_total": 3,
+      "min_old_edges_needed": 2,
+      "new_source": 5,
+      "source_orbit_full_receiver": 1
+    },
+    {
+      "counts_by_old_edge_number": {
+        "0": {
+          "mover_orbit_size_histogram": {
+            "5": 1
+          },
+          "tested": 1,
+          "unique": 0
+        },
+        "1": {
+          "mover_orbit_size_histogram": {
+            "2": 2,
+            "4": 4
+          },
+          "tested": 6,
+          "unique": 0
+        },
+        "2": {
+          "mover_orbit_size_histogram": {
+            "1": 6,
+            "2": 8,
+            "3": 1
+          },
+          "tested": 15,
+          "unique": 6
+        },
+        "3": {
+          "mover_orbit_size_histogram": {
+            "1": 20
+          },
+          "tested": 20,
+          "unique": 20
+        },
+        "4": {
+          "mover_orbit_size_histogram": {
+            "1": 15
+          },
+          "tested": 15,
+          "unique": 15
+        },
+        "5": {
+          "mover_orbit_size_histogram": {
+            "1": 6
+          },
+          "tested": 6,
+          "unique": 6
+        },
+        "6": {
+          "mover_orbit_size_histogram": {
+            "1": 1
+          },
+          "tested": 1,
+          "unique": 1
+        }
+      },
+      "explicit_automorphism_order": 8,
+      "explicit_witness_new_edge": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "explicit_witness_old_edges": [
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "h": 5,
+      "initial_receiver_size": 6,
+      "min_current_edges_total": 3,
+      "min_old_edges_needed": 2,
+      "new_source": 6,
+      "source_orbit_full_receiver": 1
+    }
+  ],
+  "scope": "first positive edge only; observer accesses uncolored current hyperedges on their visible support",
+  "status": "PASS"
+}

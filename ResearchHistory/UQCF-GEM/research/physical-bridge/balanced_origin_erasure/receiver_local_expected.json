@@ -1,0 +1,169 @@
+{
+  "cases": [
+    {
+      "automorphisms": 2,
+      "edge_count": 2,
+      "h": 2,
+      "k": 1,
+      "labels": 3,
+      "marked_automorphisms": 1,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 2
+    },
+    {
+      "automorphisms": 6,
+      "edge_count": 3,
+      "h": 2,
+      "k": 2,
+      "labels": 3,
+      "marked_automorphisms": 2,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 3
+    },
+    {
+      "automorphisms": 4,
+      "edge_count": 2,
+      "h": 3,
+      "k": 1,
+      "labels": 4,
+      "marked_automorphisms": 2,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 2
+    },
+    {
+      "automorphisms": 6,
+      "edge_count": 3,
+      "h": 3,
+      "k": 2,
+      "labels": 4,
+      "marked_automorphisms": 2,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 3
+    },
+    {
+      "automorphisms": 24,
+      "edge_count": 4,
+      "h": 3,
+      "k": 3,
+      "labels": 4,
+      "marked_automorphisms": 6,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 4
+    },
+    {
+      "automorphisms": 12,
+      "edge_count": 2,
+      "h": 4,
+      "k": 1,
+      "labels": 5,
+      "marked_automorphisms": 6,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 2
+    },
+    {
+      "automorphisms": 12,
+      "edge_count": 3,
+      "h": 4,
+      "k": 2,
+      "labels": 5,
+      "marked_automorphisms": 4,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 3
+    },
+    {
+      "automorphisms": 24,
+      "edge_count": 4,
+      "h": 4,
+      "k": 3,
+      "labels": 5,
+      "marked_automorphisms": 6,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 4
+    },
+    {
+      "automorphisms": 120,
+      "edge_count": 5,
+      "h": 4,
+      "k": 4,
+      "labels": 5,
+      "marked_automorphisms": 24,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 5
+    },
+    {
+      "automorphisms": 48,
+      "edge_count": 2,
+      "h": 5,
+      "k": 1,
+      "labels": 6,
+      "marked_automorphisms": 24,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 2
+    },
+    {
+      "automorphisms": 36,
+      "edge_count": 3,
+      "h": 5,
+      "k": 2,
+      "labels": 6,
+      "marked_automorphisms": 12,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 3
+    },
+    {
+      "automorphisms": 48,
+      "edge_count": 4,
+      "h": 5,
+      "k": 3,
+      "labels": 6,
+      "marked_automorphisms": 12,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 4
+    },
+    {
+      "automorphisms": 120,
+      "edge_count": 5,
+      "h": 5,
+      "k": 4,
+      "labels": 6,
+      "marked_automorphisms": 24,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 5
+    },
+    {
+      "automorphisms": 720,
+      "edge_count": 6,
+      "h": 5,
+      "k": 5,
+      "labels": 6,
+      "marked_automorphisms": 120,
+      "marked_mover_orbit_size": 1,
+      "mover_orbit_size": 6
+    }
+  ],
+  "declared_h": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "h3_orbits": [
+    {
+      "automorphisms": 4,
+      "k": 1,
+      "mover_orbit_size": 2
+    },
+    {
+      "automorphisms": 6,
+      "k": 2,
+      "mover_orbit_size": 3
+    },
+    {
+      "automorphisms": 24,
+      "k": 3,
+      "mover_orbit_size": 4
+    }
+  ],
+  "kind": "all label permutations, receiver-local h-uniform edge sets only",
+  "status": "PASS"
+}
