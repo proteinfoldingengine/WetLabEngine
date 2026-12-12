@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "cap_complement_pairs": 216,
+    "matched_history_controls": 144,
+    "stock_history_calls": 576,
+    "stock_quadrature_calls": 195264,
+    "zero_strength_controls": 72
+  },
+  "focus": {
+    "C": "s*(1-s)^2*(5*s+43)/66",
+    "delta": "s*(5*s+43)/(3*(5*s+22))",
+    "half_C": "91/1056",
+    "half_delta": "13/42",
+    "half_p": "49/176",
+    "optimal_C": 0.10030875814063447,
+    "optimal_delta": 0.2147994129476276,
+    "optimal_p": 0.4669880460292122,
+    "optimal_s": 0.34171901131223353,
+    "p": "(1-s)^2*(5*s+22)/22"
+  },
+  "max_residual": 8.935290837543893e-15,
+  "scope": "Analytic cap and complementary grouping of supplied Haar outcomes. Original weak branch_update unchanged; no occurrence-owned read, gate, callback, or physical activation derived.",
+  "source_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+}
