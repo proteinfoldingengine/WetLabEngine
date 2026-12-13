@@ -1,0 +1,158 @@
+{
+  "cdf_focus": [
+    {
+      "angle_deg": 0.01947122063449069,
+      "probability": 1.1548909187863998e-06
+    },
+    {
+      "angle_deg": 0.19471220634490694,
+      "probability": 0.0001154858128799563
+    },
+    {
+      "angle_deg": 0.9735610317245347,
+      "probability": 0.002885158895093498
+    },
+    {
+      "angle_deg": 3.8942441268981387,
+      "probability": 0.045669391849299856
+    },
+    {
+      "angle_deg": 9.735610317245346,
+      "probability": 0.2689579251990214
+    },
+    {
+      "angle_deg": 17.524098571041623,
+      "probability": 0.7612477114985345
+    }
+  ],
+  "counts": {
+    "actual_cumulative_state": 864,
+    "actual_path_support": 864,
+    "closed_comparison_polar": 864,
+    "equal_weight_actual_output": 2,
+    "equal_weight_first_support": 1,
+    "equal_weight_likelihood": 2,
+    "equal_weight_polar_angle": 2,
+    "equal_weight_support_path": 2,
+    "internal_rotation_formula": 864,
+    "loop_returns_initial": 216,
+    "loss_support": 1,
+    "open_not_closed": 216,
+    "open_transport": 216,
+    "path_polar_product": 864,
+    "return_neighborhood_cdf": 72,
+    "same_first_support": 216,
+    "same_path_distinct_polar": 216,
+    "same_second_support": 216,
+    "stock_branch_calls": 3600,
+    "stock_direct_calls": 650,
+    "stock_kraus_calls": 868,
+    "stock_loop_calls": 216,
+    "stock_sequential_calls": 2,
+    "support_angle": 2304,
+    "virtual_closing_edge": 216
+  },
+  "focus": {
+    "branch_density_products": [
+      0.4420000000000003,
+      0.5950000000000002,
+      0.6175000000000002,
+      0.8312499999999997
+    ],
+    "logical_polar_angles_deg": [
+      0.7837786497280304,
+      1.5084806549079957,
+      1.5084806549079957,
+      2.9019378821367017
+    ],
+    "logical_polar_angles_rad": [
+      0.013679518044589488,
+      0.026327954130784884,
+      0.026327954130784884,
+      0.05064837073163658
+    ],
+    "matched_weight": {
+      "conditional_output_trace_distance": 0.11292552846616108,
+      "fine_words": [
+        [
+          0.2,
+          0.42857142857142855
+        ],
+        [
+          0.5,
+          0.25
+        ]
+      ],
+      "initial_logical_diagonal": [
+        0.24875621890547264,
+        0.7512437810945274
+      ],
+      "logical_polar_angles_deg": [
+        1.365349064701939,
+        1.7924984146161846
+      ],
+      "next_full_weak_law_TV": 0.02823138211654027,
+      "total_likelihood": [
+        0.47201492537313466,
+        0.47201492537313444
+      ]
+    },
+    "near_return_examples": [
+      {
+        "angle_deg": 0.1,
+        "probability": 3.0461511546509e-05
+      },
+      {
+        "angle_deg": 1,
+        "probability": 0.0030438709229003713
+      },
+      {
+        "angle_deg": 5,
+        "probability": 0.07473076311151544
+      },
+      {
+        "angle_deg": 10,
+        "probability": 0.28267729498276145
+      },
+      {
+        "angle_deg": 18,
+        "probability": 0.7990373369253334
+      }
+    ],
+    "open_support_frobenius_gap": 0.7902900994110689,
+    "t1_roots": [
+      0.2,
+      0.5
+    ],
+    "t2_roots": [
+      0.2,
+      0.5
+    ],
+    "virtual_closure_noncentrality": 0.05364810315762565
+  },
+  "max_errors": {
+    "actual_cumulative_state": 7.970534669615943e-16,
+    "actual_path_support": 5.8861706193813365e-15,
+    "closed_comparison_polar": 9.082010358244242e-15,
+    "equal_weight_actual_output": 1.8518528578762737e-16,
+    "equal_weight_first_support": 3.347971367310914e-16,
+    "equal_weight_likelihood": 3.3306690738754696e-16,
+    "equal_weight_polar_angle": 1.1796119636642288e-16,
+    "equal_weight_support_path": 7.573582971882579e-16,
+    "internal_rotation_formula": 3.655860610661191e-15,
+    "loop_returns_initial": 1.6716829291792688e-14,
+    "loss_support": 2.9893669801409083e-16,
+    "open_transport": 6.084275117374796e-15,
+    "path_polar_product": 3.877763158781847e-15,
+    "return_neighborhood_cdf": 7.771561172376096e-16,
+    "same_first_support": 1.8982662947933617e-15,
+    "same_second_support": 3.341386508861395e-15,
+    "support_angle": 8.465450562766819e-16,
+    "virtual_closing_edge": 0.0
+  },
+  "pins": {
+    "subspace_holonomy.py": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5",
+    "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+  },
+  "scope": "Pinned original weak branch and subspace direct rotation/loop helpers. Supplied ray words, reconstructed raw loss plane, no actual closing event or native descent invocation. CDF integrates full Haar law over a diagnostic neighborhood, not a threshold rule."
+}
