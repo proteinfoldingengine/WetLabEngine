@@ -1,0 +1,92 @@
+{
+  "counts": {
+    "binary_cross_obstruction": 240,
+    "blind_carrier": 126,
+    "blind_negativity": 126,
+    "blind_success_full_rank": 126,
+    "both_outcomes": 126,
+    "compact_cases": 120,
+    "complement": 126,
+    "complement_positivity_pt": 126,
+    "conditional_mass": 57,
+    "entanglement_correct_flag": 126,
+    "face_success": 120,
+    "face_sum": 120,
+    "flag_overlap": 3,
+    "isometry": 126,
+    "local_bit_entanglement": 57,
+    "local_scalar": 3,
+    "other_results_ppt": 57,
+    "record_spectrum": 126,
+    "reference_recovered": 126,
+    "same_frequency": 252,
+    "split_choi": 1,
+    "two_recoverable": 2,
+    "unread_choi": 126,
+    "word_span": 3
+  },
+  "dimension_boundary": 0.625,
+  "focus": {
+    "10": {
+      "all_scalar": 0.30794614765743855,
+      "collective_code": 0.385896313469857,
+      "collective_full": 0.34495606770118076,
+      "one_local_accepted": 0.30065780133008957,
+      "one_local_flag_negativity": 0.030019437825238277,
+      "unread": 0.2630755761638284
+    },
+    "11": {
+      "all_scalar": 0.27372990902883426,
+      "collective_code": 0.3584926076194582,
+      "collective_full": 0.3157254481274221,
+      "one_local_accepted": 0.2630755761638284,
+      "one_local_flag_negativity": 0.007748489578564964,
+      "unread": 0.23019112914334983
+    },
+    "12": {
+      "all_scalar": 0.24331547469229708,
+      "collective_code": 0.33451436500035925,
+      "collective_full": 0.2901486560003832,
+      "one_local_accepted": 0.23019112914334983,
+      "one_local_flag_negativity": -0.0,
+      "unread": 0.2014172380004311
+    },
+    "20": {
+      "all_scalar": 0.09483082985705694,
+      "collective_code": 0.22434063231160856,
+      "collective_full": 0.17263000779904913,
+      "one_local_accepted": 0.07909572431306316,
+      "one_local_flag_negativity": -0.0,
+      "unread": 0.06920875877393026
+    }
+  },
+  "max_error": 1.1472968319721622e-12,
+  "pins": {
+    "atomic_actualization.py": "3861dcad6b21d5f29a2888603fa94bb32e6d3c2c",
+    "record_dilation.py": "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+    "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+  },
+  "raw": [
+    {
+      "code": 0.8958333333333334,
+      "depth": 1,
+      "full": 0.8888888888888888,
+      "local": 0.8888888888888888,
+      "words": 12
+    },
+    {
+      "code": 0.8046875,
+      "depth": 2,
+      "full": 0.7916666666666666,
+      "local": 0.7901234567901234,
+      "words": 144
+    },
+    {
+      "code": 0.7249348958333334,
+      "depth": 3,
+      "full": 0.7065972222222222,
+      "local": 0.7023319615912207,
+      "words": 1728
+    }
+  ]
+}
