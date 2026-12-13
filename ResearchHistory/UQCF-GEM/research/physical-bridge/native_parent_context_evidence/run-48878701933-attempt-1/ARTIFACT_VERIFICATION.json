@@ -1,0 +1,30 @@
+{
+  "actual_request_matches_reconstructed_prompt": true,
+  "all_seven_result_bytes_match": true,
+  "complete_native_example_qualified": false,
+  "complete_prompt_input_files": 96,
+  "full_stack_validation": false,
+  "native_bridge_status": "NOT_DERIVED",
+  "omitted_files": [],
+  "original_source_files": 59,
+  "packet_files": 91,
+  "prompt": {
+    "bytes": 1158614,
+    "git_blob": "17bed57940de96cac466f2cbc012df20b26c09d4",
+    "sha256": "fcb71af164583135080dec82df64c96c3b603d838feadfdff90421d4f43a87bc"
+  },
+  "raw_response": {
+    "bytes": 13486,
+    "git_blob": "1678ff2c3f7d25dd94343166ecf50a33df121f55",
+    "sha256": "86ff5460291fe5d91e48b245da8fae3a93669da41740eeb1f63d452623ef1d05"
+  },
+  "returned_model": "gemini-3.1-pro-preview",
+  "review_artifact_identities_verified": 10,
+  "run_attempt": 1,
+  "run_id": 48878701933,
+  "science_commit": "064e5c6fd590cb0e9491089b3883c0bc18e6d250",
+  "scope_commit": "498137240ec2ee525bacf4093a9ff6c5e370e4f3",
+  "status": "PASS",
+  "verdict": "ACCEPTED",
+  "workflow_sha": "064e5c6fd590cb0e9491089b3883c0bc18e6d250"
+}

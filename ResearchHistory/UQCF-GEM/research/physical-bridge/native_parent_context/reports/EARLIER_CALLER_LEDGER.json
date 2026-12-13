@@ -1,0 +1,332 @@
+{
+  "calls": [
+    {
+      "callee": "root_laplacian",
+      "enclosing": "produce",
+      "file": "source/v16.22-response-selection-closure/engine.py",
+      "line": 155,
+      "source_line": "    green=[root_laplacian(p).inv() if len(p)>1 else sp.zeros(0) for p in trees]"
+    },
+    {
+      "callee": "candidate",
+      "enclosing": "produce",
+      "file": "source/v16.22-response-selection-closure/engine.py",
+      "line": 162,
+      "source_line": "        'families':{'unit':[encode(candidate(p)) for p in trees],"
+    },
+    {
+      "callee": "candidate",
+      "enclosing": "produce",
+      "file": "source/v16.22-response-selection-closure/engine.py",
+      "line": 163,
+      "source_line": "                    'depth':[encode(candidate(p,True)) for p in trees]},"
+    },
+    {
+      "callee": "e.root_laplacian",
+      "enclosing": "Tests.test_nonproportional_witness_is_not_new_inverse",
+      "file": "source/v16.22-response-selection-closure/test_gate.py",
+      "line": 73,
+      "source_line": "        self.assertEqual(e.root_laplacian((-1,0,1))*a,e.sp.eye(2))"
+    },
+    {
+      "callee": "e.root_laplacian",
+      "enclosing": "Tests.test_nonproportional_witness_is_not_new_inverse",
+      "file": "source/v16.22-response-selection-closure/test_gate.py",
+      "line": 74,
+      "source_line": "        self.assertNotEqual(e.root_laplacian((-1,0,1))*b,e.sp.eye(2))"
+    },
+    {
+      "callee": "glue",
+      "enclosing": "glue_many",
+      "file": "source/v16.23-overlap-descent/engine.py",
+      "line": 78,
+      "source_line": "        x=glue(p,current,V,x,y);current=tuple(sorted(set(current)|set(V)))"
+    },
+    {
+      "callee": "glue",
+      "enclosing": "cone_summary",
+      "file": "source/v16.23-overlap-descent/engine.py",
+      "line": 146,
+      "source_line": "                compatible+=1;raw=glue(p,Y,Z,y,z);by=dict(zip(sorted(U),raw));g=tuple(by[u] for u in U)"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_actual_signed_and_positive_pair_witness",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 31,
+      "source_line": "        self.assertEqual(e.glue(p,(0,1),(0,2),(0,1),(0,1)),(F(-1),F(1),F(1)))"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_actual_signed_and_positive_pair_witness",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 33,
+      "source_line": "            e.glue(p,(0,1),(0,2),(0,1),(0,1),positive=True)"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_pairwise_positive_is_not_global",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 38,
+      "source_line": "            for j in range(i):self.assertEqual(e.glue(p,ys[i],ys[j],xs[i],xs[j],positive=True),(0,1,1))"
+    },
+    {
+      "callee": "e.glue_many",
+      "enclosing": "Tests.test_pairwise_positive_is_not_global",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 39,
+      "source_line": "        self.assertEqual(e.glue_many(p,ys,xs),(-1,1,1,1))"
+    },
+    {
+      "callee": "e.glue_many",
+      "enclosing": "Tests.test_pairwise_positive_is_not_global",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 40,
+      "source_line": "        with self.assertRaisesRegex(ValueError,'nonnegative'):e.glue_many(p,ys,xs,positive=True)"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_feasible_nonnegative_control",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 43,
+      "source_line": "        e,_=self.modules();self.assertEqual(e.glue((-1,0,0),(0,1),(0,2),(1,1),(1,1),positive=True),(0,1,1))"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_identity_root_and_repeated_views",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 47,
+      "source_line": "        self.assertEqual(e.glue(p,(0,),(0,),(3,),(3,)),(3,))"
+    },
+    {
+      "callee": "e.glue_many",
+      "enclosing": "Tests.test_identity_root_and_repeated_views",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 48,
+      "source_line": "        self.assertEqual(e.glue_many(p,[(0,1)]*3,[(2,3)]*3),(2,3))"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_identity_root_and_repeated_views",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 49,
+      "source_line": "        self.assertEqual(e.glue(p,(0,1),(0,1,2),(1,2),(1,1,1)),(1,1,1))"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_incompatible_overlap_rejected",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 53,
+      "source_line": "        with self.assertRaisesRegex(ValueError,'compatible'):e.glue((-1,0,0),(0,1),(0,2),(0,1),(0,2))"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_source_shift_is_not_potential_gauge",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 57,
+      "source_line": "        x=e.glue(p,(0,1),(0,2),(0,1),(0,1))"
+    },
+    {
+      "callee": "e.glue_response",
+      "enclosing": "Tests.test_response_representative_independence",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 62,
+      "source_line": "        a=e.glue_response(p,(0,1),(0,2),(4,6),(-3,2))"
+    },
+    {
+      "callee": "e.glue_response",
+      "enclosing": "Tests.test_response_representative_independence",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 63,
+      "source_line": "        b=e.glue_response(p,(0,1),(0,2),(11,13),(5,10))"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_nonnegative_false_input_rejected",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 68,
+      "source_line": "        with self.assertRaisesRegex(ValueError,'nonnegative'):e.glue((-1,0),(0,1),(0,1),(-1,2),(-1,2),positive=True)"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_exact_scalars_and_lengths",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 82,
+      "source_line": "            with self.assertRaises(ValueError):e.glue((-1,0),(0,1),(0,1),vals,vals)"
+    },
+    {
+      "callee": "e.glue",
+      "enclosing": "Tests.test_exact_scalars_and_lengths",
+      "file": "source/v16.23-overlap-descent/test_gate.py",
+      "line": 84,
+      "source_line": "        self.assertEqual(e.glue((-1,0),(0,1),(0,1),vals,vals),vals)"
+    },
+    {
+      "callee": "child_covers",
+      "enclosing": "threshold",
+      "file": "source/v16.24-consistency-order/engine.py",
+      "line": 101,
+      "source_line": "    return max([1] + [r['tau'] for r in child_covers(p, ys)])"
+    },
+    {
+      "callee": "child_covers",
+      "enclosing": "certify",
+      "file": "source/v16.24-consistency-order/engine.py",
+      "line": 135,
+      "source_line": "    rows = child_covers(p, ys)"
+    },
+    {
+      "callee": "sharp_witness",
+      "enclosing": "certify",
+      "file": "source/v16.24-consistency-order/engine.py",
+      "line": 146,
+      "source_line": "            'witness': sharp_witness(p, ys, rows, h), 'samples': samples}"
+    },
+    {
+      "callee": "push_between",
+      "enclosing": "push",
+      "file": "source/v16.25-pruning-refinement-closure/engine.py",
+      "line": 30,
+      "source_line": " p=parents(raw);return push_between(p,tuple(range(len(p))),keep,source)"
+    },
+    {
+      "callee": "push_between",
+      "enclosing": "composition_records",
+      "file": "source/v16.25-pruning-refinement-closure/engine.py",
+      "line": 52,
+      "source_line": "   x=[0]*len(y);x[j]=1;direct=push_between(p,y,z,x);staged=push_between(p,m,z,push_between(p,y,m,x))"
+    },
+    {
+      "callee": "push_between",
+      "enclosing": "composition_records",
+      "file": "source/v16.25-pruning-refinement-closure/engine.py",
+      "line": 52,
+      "source_line": "   x=[0]*len(y);x[j]=1;direct=push_between(p,y,z,x);staged=push_between(p,m,z,push_between(p,y,m,x))"
+    },
+    {
+      "callee": "push_between",
+      "enclosing": "composition_records",
+      "file": "source/v16.25-pruning-refinement-closure/engine.py",
+      "line": 52,
+      "source_line": "   x=[0]*len(y);x[j]=1;direct=push_between(p,y,z,x);staged=push_between(p,m,z,push_between(p,y,m,x))"
+    },
+    {
+      "callee": "composition_records",
+      "enclosing": "certify_refinement",
+      "file": "source/v16.25-pruning-refinement-closure/engine.py",
+      "line": 57,
+      "source_line": " return {'version':'16.25','genesis':GENESIS,'parents':list(p),'before':[list(y) for y in ys],'after':[list(z) for z in zs],'h_before':hb,'h_after':ha,'strict':ha>hb,'composition':composition_records(p,ys,zs)}"
+    },
+    {
+      "callee": "e.certify_refinement",
+      "enclosing": "Tests.test_monotonic_refinement_and_strict_example",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 11,
+      "source_line": "  d=e.certify_refinement(p,coarse,fine)"
+    },
+    {
+      "callee": "e.certify_refinement",
+      "enclosing": "Tests.test_identity_refinement",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 15,
+      "source_line": "  d=e.certify_refinement(p,ys,ys);self.assertEqual(d['h_before'],d['h_after']);v.verify_case(d)"
+    },
+    {
+      "callee": "e.push_between",
+      "enclosing": "Tests.test_direct_equals_staged_pushforward_exactly",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 18,
+      "source_line": "  self.assertEqual(e.push(p,(0,1),x),e.push_between(p,(0,1,2,3),(0,1),e.push(p,(0,1,2,3),x)))"
+    },
+    {
+      "callee": "e.push_between",
+      "enclosing": "Tests.test_direct_equals_staged_pushforward_exactly",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 20,
+      "source_line": "  self.assertEqual(e.push(p,(0,1),x),e.push_between(p,(0,1,2),(0,1),z))"
+    },
+    {
+      "callee": "e.push_between",
+      "enclosing": "Tests.test_two_factorizations_same_final",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 24,
+      "source_line": "  a=e.push_between(p,(0,1,2,3,4),(0,1,2),x)"
+    },
+    {
+      "callee": "e.push_between",
+      "enclosing": "Tests.test_two_factorizations_same_final",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 25,
+      "source_line": "  a=e.push_between(p,(0,1,2),(0,1),a)"
+    },
+    {
+      "callee": "e.push_between",
+      "enclosing": "Tests.test_two_factorizations_same_final",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 26,
+      "source_line": "  b=e.push_between(p,(0,1,2,3,4),(0,1,3),x)"
+    },
+    {
+      "callee": "e.push_between",
+      "enclosing": "Tests.test_two_factorizations_same_final",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 27,
+      "source_line": "  b=e.push_between(p,(0,1,3),(0,1),b)"
+    },
+    {
+      "callee": "e.certify_refinement",
+      "enclosing": "Tests.test_illegal_nonprefix_refinement_rejected",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 31,
+      "source_line": "  with self.assertRaises(ValueError):e.certify_refinement((-1,0,1),[(0,1,2)],[(0,2)])"
+    },
+    {
+      "callee": "e.certify_refinement",
+      "enclosing": "Tests.test_changed_union_not_comparable",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 34,
+      "source_line": "  with self.assertRaisesRegex(ValueError,'same union'):e.certify_refinement((-1,0,0),[(0,1,2)],[(0,1)])"
+    },
+    {
+      "callee": "e.certify_refinement",
+      "enclosing": "Tests.test_not_componentwise_subview_rejected",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 37,
+      "source_line": "  with self.assertRaises(ValueError):e.certify_refinement((-1,0,0),[(0,1),(0,2)],[(0,2),(0,1)])"
+    },
+    {
+      "callee": "e.certify_refinement",
+      "enclosing": "Tests.test_verifier_rejects_false_lower_after",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 39,
+      "source_line": "  e,v=self.modules();d=e.certify_refinement((-1,0,0,0),[(0,1,2),(0,2,3),(0,1,3)],[(0,1),(0,2),(0,3)])"
+    },
+    {
+      "callee": "e.certify_refinement",
+      "enclosing": "Tests.test_verifier_rejects_corrupt_composition",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 43,
+      "source_line": "  e,v=self.modules();d=e.certify_refinement((-1,0,1),[(0,1,2)],[(0,1,2)])"
+    },
+    {
+      "callee": "e.certify_refinement",
+      "enclosing": "Tests.test_verifier_rejects_nonprefix_intermediate",
+      "file": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "line": 48,
+      "source_line": "  d=e.certify_refinement(p,[full,full],[(0,),full])"
+    }
+  ],
+  "scope": "all syntactically visible calls matching the listed function names in 18 root-level Python files; not dynamic or archive-wide call resolution",
+  "target_names": [
+    "candidate",
+    "certify_refinement",
+    "child_covers",
+    "composition_records",
+    "glue",
+    "glue_many",
+    "glue_response",
+    "push_between",
+    "root_laplacian",
+    "sharp_witness"
+  ]
+}

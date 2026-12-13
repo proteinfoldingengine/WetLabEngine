@@ -1,0 +1,709 @@
+{
+  "science_commit": "064e5c6fd590cb0e9491089b3883c0bc18e6d250",
+  "packet_tree": "19995e5f9f72c7f34e72fa97f59959f6f40369bb",
+  "files": [
+    {
+      "path": "ASSEMBLY_CORRECTION.md",
+      "expected": "ee9ab688e6385b4c510f5bdb92bcebfbb5541dee",
+      "actual": "ee9ab688e6385b4c510f5bdb92bcebfbb5541dee",
+      "match": true
+    },
+    {
+      "path": "PROOF.md",
+      "expected": "1f43da5d5dc528fc8908dcc7fa81fcd2325b4a35",
+      "actual": "1f43da5d5dc528fc8908dcc7fa81fcd2325b4a35",
+      "match": true
+    },
+    {
+      "path": "README.md",
+      "expected": "6fb80963ff2408b249e5c1b569de878ffacac7d2",
+      "actual": "6fb80963ff2408b249e5c1b569de878ffacac7d2",
+      "match": true
+    },
+    {
+      "path": "REVIEW_PROMPT.txt",
+      "expected": "d5d826eab160f6c25c3c4b937ba6bbf6f789eaa7",
+      "actual": "d5d826eab160f6c25c3c4b937ba6bbf6f789eaa7",
+      "match": true
+    },
+    {
+      "path": "SAME_MODEL_REVIEW.md",
+      "expected": "baff588c3860b9d12e2c47df1f36a4a2abba1fc0",
+      "actual": "baff588c3860b9d12e2c47df1f36a4a2abba1fc0",
+      "match": true
+    },
+    {
+      "path": "SCOPE.md",
+      "expected": "ede0adc4d0eb32935abcd5239993af7da8ea8e1b",
+      "actual": "ede0adc4d0eb32935abcd5239993af7da8ea8e1b",
+      "match": true
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "expected": "487a9f0ffe5d03ce6db2736a86979eba0b115fd6",
+      "actual": "487a9f0ffe5d03ce6db2736a86979eba0b115fd6",
+      "match": true
+    },
+    {
+      "path": "audit_integrity.py",
+      "expected": "bdf2668ca43c060c4a780b80a4e3ba47fe602a4d",
+      "actual": "bdf2668ca43c060c4a780b80a4e3ba47fe602a4d",
+      "match": true
+    },
+    {
+      "path": "evidence/development/VERIFICATION_INITIAL_WITHOUT_TRACE.json",
+      "expected": "e96126c57a42011a96d5ac30f162cf0b78fc90aa",
+      "actual": "e96126c57a42011a96d5ac30f162cf0b78fc90aa",
+      "match": true
+    },
+    {
+      "path": "evidence/development/primary-first-run/metadata.json",
+      "expected": "c538b13a6e8610093ea992b2b5e63d4e958a96da",
+      "actual": "c538b13a6e8610093ea992b2b5e63d4e958a96da",
+      "match": true
+    },
+    {
+      "path": "evidence/development/primary-first-run/stderr.log",
+      "expected": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "match": true
+    },
+    {
+      "path": "evidence/development/primary-first-run/stdout.log",
+      "expected": "770c9f9a2ef0fdb5c2c18b43b3432d32e1d4bff3",
+      "actual": "770c9f9a2ef0fdb5c2c18b43b3432d32e1d4bff3",
+      "match": true
+    },
+    {
+      "path": "execution_driver.py",
+      "expected": "344a0d5dc81e837941cfb12b7d2f6d16bcc64ec6",
+      "actual": "344a0d5dc81e837941cfb12b7d2f6d16bcc64ec6",
+      "match": true
+    },
+    {
+      "path": "independent_verify.py",
+      "expected": "772df228b03bc3ed52fe37411d380a3667138272",
+      "actual": "772df228b03bc3ed52fe37411d380a3667138272",
+      "match": true
+    },
+    {
+      "path": "primary.py",
+      "expected": "ddfda48326c3a135925f7154cb22d3465ebc24d6",
+      "actual": "ddfda48326c3a135925f7154cb22d3465ebc24d6",
+      "match": true
+    },
+    {
+      "path": "rejecting_controls.py",
+      "expected": "15f868daa27fd4cb57d92937ed5c32132205937a",
+      "actual": "15f868daa27fd4cb57d92937ed5c32132205937a",
+      "match": true
+    },
+    {
+      "path": "reports/COMMENTS_READ_BEFORE_SCOPE.json",
+      "expected": "04cbb8c06f4148f382ca99bd21235959ff0ca0c0",
+      "actual": "04cbb8c06f4148f382ca99bd21235959ff0ca0c0",
+      "match": true
+    },
+    {
+      "path": "reports/EARLIER_BINDING.md",
+      "expected": "d0137466f7ab92556f10eeacd1016b62d70d516a",
+      "actual": "d0137466f7ab92556f10eeacd1016b62d70d516a",
+      "match": true
+    },
+    {
+      "path": "reports/EARLIER_CALLER_LEDGER.json",
+      "expected": "1c3578fa51c84709d92105c144b8ed680442dae5",
+      "actual": "1c3578fa51c84709d92105c144b8ed680442dae5",
+      "match": true
+    },
+    {
+      "path": "reports/INDEPENDENT_PIPELINE_REVIEW.md",
+      "expected": "37c5616f944225d13c977a77387da597ab0be4fe",
+      "actual": "37c5616f944225d13c977a77387da597ab0be4fe",
+      "match": true
+    },
+    {
+      "path": "reports/INDEPENDENT_SOURCE_REVIEW.md",
+      "expected": "744ce581391bad194c18589c8e96e6b994f5b0e5",
+      "actual": "744ce581391bad194c18589c8e96e6b994f5b0e5",
+      "match": true
+    },
+    {
+      "path": "reports/ONE_GAIN_AND_COMPLEMENT.md",
+      "expected": "26b5cd2ec4ef697ec51317a2703b62cfa28bbba4",
+      "actual": "26b5cd2ec4ef697ec51317a2703b62cfa28bbba4",
+      "match": true
+    },
+    {
+      "path": "reports/SOURCE_AUDIT.md",
+      "expected": "9f818eb5e3eda288ababa7b41ebfd1e277c03a3f",
+      "actual": "9f818eb5e3eda288ababa7b41ebfd1e277c03a3f",
+      "match": true
+    },
+    {
+      "path": "results/DIAGNOSTICS.json",
+      "expected": "8668e7923a1b4c2f36eb2e34c18017e0ac97f9a0",
+      "actual": "8668e7923a1b4c2f36eb2e34c18017e0ac97f9a0",
+      "match": true
+    },
+    {
+      "path": "results/FIXED_CONTROLS.json",
+      "expected": "f3598bda4886002c73b356c60b8ba0b544621d7c",
+      "actual": "f3598bda4886002c73b356c60b8ba0b544621d7c",
+      "match": true
+    },
+    {
+      "path": "results/ORIGINAL_BASE.json",
+      "expected": "1740846d102c921a35aac07fcb2dddcc6aa36db4",
+      "actual": "1740846d102c921a35aac07fcb2dddcc6aa36db4",
+      "match": true
+    },
+    {
+      "path": "results/ORIGINAL_CAMPAIGN.json",
+      "expected": "e2a179ac71bedd7fa0af7f2d4e0ca18155a5fe7a",
+      "actual": "e2a179ac71bedd7fa0af7f2d4e0ca18155a5fe7a",
+      "match": true
+    },
+    {
+      "path": "results/REJECTING_CONTROLS.json",
+      "expected": "cebd5bb890b7db9a595f7d8eeb62e66ebd5bcdf5",
+      "actual": "cebd5bb890b7db9a595f7d8eeb62e66ebd5bcdf5",
+      "match": true
+    },
+    {
+      "path": "results/TRACE.json",
+      "expected": "09176ba23f737499e422216baa7d0c0f97a75c16",
+      "actual": "09176ba23f737499e422216baa7d0c0f97a75c16",
+      "match": true
+    },
+    {
+      "path": "results/VERIFICATION.json",
+      "expected": "41fee672ee8d75d6abc9e02c0b06a721039bb3cc",
+      "actual": "41fee672ee8d75d6abc9e02c0b06a721039bb3cc",
+      "match": true
+    },
+    {
+      "path": "review_driver.py",
+      "expected": "409368c0857798dc02d753655a4b599d0f60f626",
+      "actual": "409368c0857798dc02d753655a4b599d0f60f626",
+      "match": true
+    },
+    {
+      "path": "source/v16.22-response-selection-closure/PROOFS.md",
+      "expected": "fd92415cc08e83858d4368047721c2bb27f9e500",
+      "actual": "fd92415cc08e83858d4368047721c2bb27f9e500",
+      "match": true
+    },
+    {
+      "path": "source/v16.22-response-selection-closure/TYPE_LEDGER.md",
+      "expected": "8c39eb1e4441e64d60751452386f7a3f79c9beb0",
+      "actual": "8c39eb1e4441e64d60751452386f7a3f79c9beb0",
+      "match": true
+    },
+    {
+      "path": "source/v16.22-response-selection-closure/engine.py",
+      "expected": "9b71ce47bbef83132f00270f8a9a19e7721864d6",
+      "actual": "9b71ce47bbef83132f00270f8a9a19e7721864d6",
+      "match": true
+    },
+    {
+      "path": "source/v16.22-response-selection-closure/publish.py",
+      "expected": "c3e006dcc894c82e079f5ea6d8675810184a2e75",
+      "actual": "c3e006dcc894c82e079f5ea6d8675810184a2e75",
+      "match": true
+    },
+    {
+      "path": "source/v16.22-response-selection-closure/test_gate.py",
+      "expected": "2257745fa1bcea69eb349a23f15bb07dec31972e",
+      "actual": "2257745fa1bcea69eb349a23f15bb07dec31972e",
+      "match": true
+    },
+    {
+      "path": "source/v16.22-response-selection-closure/test_schema.py",
+      "expected": "c572bb1f5eea93e6584e1ed04fbbb40afa9c2a1f",
+      "actual": "c572bb1f5eea93e6584e1ed04fbbb40afa9c2a1f",
+      "match": true
+    },
+    {
+      "path": "source/v16.22-response-selection-closure/verify.py",
+      "expected": "8686cf8ddefb38dcf3f1f09a976ddf11090a79c0",
+      "actual": "8686cf8ddefb38dcf3f1f09a976ddf11090a79c0",
+      "match": true
+    },
+    {
+      "path": "source/v16.23-overlap-descent/PROOFS.md",
+      "expected": "0c8223367caf4d81dd1fe5a33a4e94d092f1aac4",
+      "actual": "0c8223367caf4d81dd1fe5a33a4e94d092f1aac4",
+      "match": true
+    },
+    {
+      "path": "source/v16.23-overlap-descent/TYPE_LEDGER.md",
+      "expected": "526957b42523cce5e1df67107ab9cb251b8ebb56",
+      "actual": "526957b42523cce5e1df67107ab9cb251b8ebb56",
+      "match": true
+    },
+    {
+      "path": "source/v16.23-overlap-descent/engine.py",
+      "expected": "b18f52109ccff9c7dc77542d3b8f3e5d5989102a",
+      "actual": "b18f52109ccff9c7dc77542d3b8f3e5d5989102a",
+      "match": true
+    },
+    {
+      "path": "source/v16.23-overlap-descent/publish.py",
+      "expected": "87ffb84434381683f9027eb36539d70fb793f53e",
+      "actual": "87ffb84434381683f9027eb36539d70fb793f53e",
+      "match": true
+    },
+    {
+      "path": "source/v16.23-overlap-descent/test_gate.py",
+      "expected": "d3d762736290e3192333b12cf4277248010f2e32",
+      "actual": "d3d762736290e3192333b12cf4277248010f2e32",
+      "match": true
+    },
+    {
+      "path": "source/v16.23-overlap-descent/test_publication.py",
+      "expected": "170242c3e36f2810e1b519c359af80ed11a6a7c6",
+      "actual": "170242c3e36f2810e1b519c359af80ed11a6a7c6",
+      "match": true
+    },
+    {
+      "path": "source/v16.23-overlap-descent/test_schema.py",
+      "expected": "fa863425b45ef2819d3d61749168615c06610692",
+      "actual": "fa863425b45ef2819d3d61749168615c06610692",
+      "match": true
+    },
+    {
+      "path": "source/v16.23-overlap-descent/verify.py",
+      "expected": "71ae5cd88f1045ee89d276cedbe99daa2645e99d",
+      "actual": "71ae5cd88f1045ee89d276cedbe99daa2645e99d",
+      "match": true
+    },
+    {
+      "path": "source/v16.24-consistency-order/TYPE_AND_PROOF.md",
+      "expected": "8c25e9501994bdc337e5cbbc8a4fc50a373d5140",
+      "actual": "8c25e9501994bdc337e5cbbc8a4fc50a373d5140",
+      "match": true
+    },
+    {
+      "path": "source/v16.24-consistency-order/engine.py",
+      "expected": "666617d33bf8925699d0dc440565588a5e40e57e",
+      "actual": "666617d33bf8925699d0dc440565588a5e40e57e",
+      "match": true
+    },
+    {
+      "path": "source/v16.24-consistency-order/test_gate.py",
+      "expected": "a78b78a499f687ff7adeb71cfffef902ca48c3de",
+      "actual": "a78b78a499f687ff7adeb71cfffef902ca48c3de",
+      "match": true
+    },
+    {
+      "path": "source/v16.24-consistency-order/test_validation.py",
+      "expected": "370880e0de0601d0cf092544efca8717190a881c",
+      "actual": "370880e0de0601d0cf092544efca8717190a881c",
+      "match": true
+    },
+    {
+      "path": "source/v16.24-consistency-order/verify.py",
+      "expected": "f3d0cd6e54731e13771c9d1e2c2fa3f0db8a33a3",
+      "actual": "f3d0cd6e54731e13771c9d1e2c2fa3f0db8a33a3",
+      "match": true
+    },
+    {
+      "path": "source/v16.25-pruning-refinement-closure/TYPE_AND_PROOF.md",
+      "expected": "9dce6e323a1a7c27e057379f8c2032978b701fd5",
+      "actual": "9dce6e323a1a7c27e057379f8c2032978b701fd5",
+      "match": true
+    },
+    {
+      "path": "source/v16.25-pruning-refinement-closure/engine.py",
+      "expected": "e9c576a2590c8e16812f1b3fa0436111e3648f1c",
+      "actual": "e9c576a2590c8e16812f1b3fa0436111e3648f1c",
+      "match": true
+    },
+    {
+      "path": "source/v16.25-pruning-refinement-closure/test_gate.py",
+      "expected": "d7f2037f6ea86c24a85d6a93efd53cadc01f0d0b",
+      "actual": "d7f2037f6ea86c24a85d6a93efd53cadc01f0d0b",
+      "match": true
+    },
+    {
+      "path": "source/v16.25-pruning-refinement-closure/verify.py",
+      "expected": "bbb47439b66d7a1af5f099858d0cc968c234a057",
+      "actual": "bbb47439b66d7a1af5f099858d0cc968c234a057",
+      "match": true
+    },
+    {
+      "path": "source/v16.26-consistency-increment-law/engine.py",
+      "expected": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+      "actual": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+      "match": true
+    },
+    {
+      "path": "source/v16.34-fiber-component-invariant/producer.py",
+      "expected": "2de7a5016f93ca8b664921e1a7f44486396e18a5",
+      "actual": "2de7a5016f93ca8b664921e1a7f44486396e18a5",
+      "match": true
+    },
+    {
+      "path": "source/v16.35-fiber-barrier-closure/producer.py",
+      "expected": "0b48cf143524b45b87b410b5442d8fc01fdfb5ce",
+      "actual": "0b48cf143524b45b87b410b5442d8fc01fdfb5ce",
+      "match": true
+    },
+    {
+      "path": "source/v16.36-barrier-law-closure/producer.py",
+      "expected": "2ec192b7a01a4ade55f8d919a04475b9a57012f6",
+      "actual": "2ec192b7a01a4ade55f8d919a04475b9a57012f6",
+      "match": true
+    },
+    {
+      "path": "source/v16.37-certified-closure/PREREGISTRATION.md",
+      "expected": "f0e0faed38dd6ee060edef60b4e75fd28e1bec29",
+      "actual": "f0e0faed38dd6ee060edef60b4e75fd28e1bec29",
+      "match": true
+    },
+    {
+      "path": "source/v16.37-certified-closure/PROOFS.md",
+      "expected": "561a1dd5e59bd459451eda4d755110c465b18178",
+      "actual": "561a1dd5e59bd459451eda4d755110c465b18178",
+      "match": true
+    },
+    {
+      "path": "source/v16.37-certified-closure/producer.py",
+      "expected": "fde9b35255109fbd747be56a829c61877029c4fb",
+      "actual": "fde9b35255109fbd747be56a829c61877029c4fb",
+      "match": true
+    },
+    {
+      "path": "source/v16.37-certified-closure/run_campaign.py",
+      "expected": "518a650349d1cf6ad40abcac0153d333eb0d0752",
+      "actual": "518a650349d1cf6ad40abcac0153d333eb0d0752",
+      "match": true
+    },
+    {
+      "path": "source/v16.37-certified-closure/verifier.py",
+      "expected": "c6e37b0cdcc5828a825c5b9cfc67a5e38bf49311",
+      "actual": "c6e37b0cdcc5828a825c5b9cfc67a5e38bf49311",
+      "match": true
+    },
+    {
+      "path": "source/v16.38-six-vertex-barriers/run_campaign.py",
+      "expected": "b3062e11df594a14aa2046698fbd17c81bae2346",
+      "actual": "b3062e11df594a14aa2046698fbd17c81bae2346",
+      "match": true
+    },
+    {
+      "path": "source/v16.39-theorem-validation/OBSTRUCTION_EXAMPLE.md",
+      "expected": "8326b76aff64387888e6480ec4a2bd20be2f09fb",
+      "actual": "8326b76aff64387888e6480ec4a2bd20be2f09fb",
+      "match": true
+    },
+    {
+      "path": "source/v16.39-theorem-validation/STRUCTURAL_THEOREM.md",
+      "expected": "68e249a22ed5b9620907ebd2cfb94de1729de577",
+      "actual": "68e249a22ed5b9620907ebd2cfb94de1729de577",
+      "match": true
+    },
+    {
+      "path": "source/v16.39-theorem-validation/campaign.py",
+      "expected": "a75bfcf8c2e68c021ff0388f5401be9eb39018e8",
+      "actual": "a75bfcf8c2e68c021ff0388f5401be9eb39018e8",
+      "match": true
+    },
+    {
+      "path": "source/v16.39-theorem-validation/check.py",
+      "expected": "d4acda0e79a35b6c42ef0984ad362ba5e3bfb684",
+      "actual": "d4acda0e79a35b6c42ef0984ad362ba5e3bfb684",
+      "match": true
+    },
+    {
+      "path": "source/v16.39-theorem-validation/construct.py",
+      "expected": "284b8cc9305c14f3ff6f3693c67a2c61ea00e93e",
+      "actual": "284b8cc9305c14f3ff6f3693c67a2c61ea00e93e",
+      "match": true
+    },
+    {
+      "path": "source/v16.39-theorem-validation/run_campaign.py",
+      "expected": "97e654bdf99825c2717736e7747f259ba2e189e8",
+      "actual": "97e654bdf99825c2717736e7747f259ba2e189e8",
+      "match": true
+    },
+    {
+      "path": "source/v16.39-theorem-validation/test_gate.py",
+      "expected": "6e18c4a068676a58252b0a2660178b4c8f730a60",
+      "actual": "6e18c4a068676a58252b0a2660178b4c8f730a60",
+      "match": true
+    },
+    {
+      "path": "source/v16.40-coordinate-obstruction/producer.py",
+      "expected": "f9231c40b8b2bf702534be7f0ed42ca1c81a93c0",
+      "actual": "f9231c40b8b2bf702534be7f0ed42ca1c81a93c0",
+      "match": true
+    },
+    {
+      "path": "source/v16.40-coordinate-obstruction/run.py",
+      "expected": "31af589ff4a6a6dd69c1c19fde79fa5159d8a6f7",
+      "actual": "31af589ff4a6a6dd69c1c19fde79fa5159d8a6f7",
+      "match": true
+    },
+    {
+      "path": "source/v16.40-coordinate-obstruction/run_campaign.py",
+      "expected": "c12f1cbe52513f302175428165ab3badf2a0945e",
+      "actual": "c12f1cbe52513f302175428165ab3badf2a0945e",
+      "match": true
+    },
+    {
+      "path": "source/v16.41-unit-barrier-dichotomy/ADDENDUM.md",
+      "expected": "ad43a55fe8ca7a2efb701309a9455ac037c826ee",
+      "actual": "ad43a55fe8ca7a2efb701309a9455ac037c826ee",
+      "match": true
+    },
+    {
+      "path": "source/v16.41-unit-barrier-dichotomy/README.md",
+      "expected": "a1bdd9fbb2d7ed7f5a8362de7d9df7d17a656922",
+      "actual": "a1bdd9fbb2d7ed7f5a8362de7d9df7d17a656922",
+      "match": true
+    },
+    {
+      "path": "source/v16.41-unit-barrier-dichotomy/THEOREM.md",
+      "expected": "1ae970d22c98ef01960bc2d345724085c364cc74",
+      "actual": "1ae970d22c98ef01960bc2d345724085c364cc74",
+      "match": true
+    },
+    {
+      "path": "source/v16.41-unit-barrier-dichotomy/producer.py",
+      "expected": "0ba44accc8f47359a8e5adfa9b6a5265dc3eb45d",
+      "actual": "0ba44accc8f47359a8e5adfa9b6a5265dc3eb45d",
+      "match": true
+    },
+    {
+      "path": "source/v16.41-unit-barrier-dichotomy/run.py",
+      "expected": "3bec400df52ff709466c865c544cf1515daf3cfc",
+      "actual": "3bec400df52ff709466c865c544cf1515daf3cfc",
+      "match": true
+    },
+    {
+      "path": "source/v16.41-unit-barrier-dichotomy/run_campaign.py",
+      "expected": "f3d4c2e5296ef20d495978e87444fa84861dec25",
+      "actual": "f3d4c2e5296ef20d495978e87444fa84861dec25",
+      "match": true
+    },
+    {
+      "path": "source/v16.41-unit-barrier-dichotomy/test_gate.py",
+      "expected": "3d710cfbe13393b8321602f956dbec147654b661",
+      "actual": "3d710cfbe13393b8321602f956dbec147654b661",
+      "match": true
+    },
+    {
+      "path": "source/v16.41-unit-barrier-dichotomy/verifier.py",
+      "expected": "079b2189d4d06e583eeafd25860c2dba33ede673",
+      "actual": "079b2189d4d06e583eeafd25860c2dba33ede673",
+      "match": true
+    },
+    {
+      "path": "source/v16.53-four-child-boundary/cover.py",
+      "expected": "7680cbacb22eac984f5377ad0b679e95b4632785",
+      "actual": "7680cbacb22eac984f5377ad0b679e95b4632785",
+      "match": true
+    },
+    {
+      "path": "source/v16.53-four-child-boundary/feasibility.py",
+      "expected": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+      "actual": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+      "match": true
+    },
+    {
+      "path": "source/v16.53-four-child-boundary/producer.py",
+      "expected": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "actual": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "match": true
+    },
+    {
+      "path": "source/v16.54-parent-support-connectivity/inherited_binding.py",
+      "expected": "528d40b034d670b1ace3c4d75d84d62df3cef923",
+      "actual": "528d40b034d670b1ace3c4d75d84d62df3cef923",
+      "match": true
+    },
+    {
+      "path": "source/v16.54-parent-support-connectivity/mechanisms.py",
+      "expected": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+      "actual": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+      "match": true
+    },
+    {
+      "path": "source/v16.54-parent-support-connectivity/model.py",
+      "expected": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8",
+      "actual": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8",
+      "match": true
+    },
+    {
+      "path": "source/v16.54-parent-support-connectivity/verifier.py",
+      "expected": "e19999dfd46cd134d8191a59da7b8bf2cdb74b43",
+      "actual": "e19999dfd46cd134d8191a59da7b8bf2cdb74b43",
+      "match": true
+    }
+  ],
+  "exact_non_source_readbacks": [
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/ASSEMBLY_CORRECTION.md",
+      "sha": "ee9ab688e6385b4c510f5bdb92bcebfbb5541dee",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/PROOF.md",
+      "sha": "1f43da5d5dc528fc8908dcc7fa81fcd2325b4a35",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/README.md",
+      "sha": "6fb80963ff2408b249e5c1b569de878ffacac7d2",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/REVIEW_PROMPT.txt",
+      "sha": "d5d826eab160f6c25c3c4b937ba6bbf6f789eaa7",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/SAME_MODEL_REVIEW.md",
+      "sha": "baff588c3860b9d12e2c47df1f36a4a2abba1fc0",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/SCOPE.md",
+      "sha": "ede0adc4d0eb32935abcd5239993af7da8ea8e1b",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/SOURCE_MANIFEST.json",
+      "sha": "487a9f0ffe5d03ce6db2736a86979eba0b115fd6",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/audit_integrity.py",
+      "sha": "bdf2668ca43c060c4a780b80a4e3ba47fe602a4d",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/evidence/development/VERIFICATION_INITIAL_WITHOUT_TRACE.json",
+      "sha": "e96126c57a42011a96d5ac30f162cf0b78fc90aa",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/evidence/development/primary-first-run/metadata.json",
+      "sha": "c538b13a6e8610093ea992b2b5e63d4e958a96da",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/evidence/development/primary-first-run/stderr.log",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/evidence/development/primary-first-run/stdout.log",
+      "sha": "770c9f9a2ef0fdb5c2c18b43b3432d32e1d4bff3",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/execution_driver.py",
+      "sha": "344a0d5dc81e837941cfb12b7d2f6d16bcc64ec6",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/independent_verify.py",
+      "sha": "772df228b03bc3ed52fe37411d380a3667138272",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/manifest.json",
+      "sha": "25760fd96189c72fe10ba3db0cd5a4f64dd5fa37",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/primary.py",
+      "sha": "ddfda48326c3a135925f7154cb22d3465ebc24d6",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/rejecting_controls.py",
+      "sha": "15f868daa27fd4cb57d92937ed5c32132205937a",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/reports/COMMENTS_READ_BEFORE_SCOPE.json",
+      "sha": "04cbb8c06f4148f382ca99bd21235959ff0ca0c0",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/reports/EARLIER_BINDING.md",
+      "sha": "d0137466f7ab92556f10eeacd1016b62d70d516a",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/reports/EARLIER_CALLER_LEDGER.json",
+      "sha": "1c3578fa51c84709d92105c144b8ed680442dae5",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/reports/INDEPENDENT_PIPELINE_REVIEW.md",
+      "sha": "37c5616f944225d13c977a77387da597ab0be4fe",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/reports/INDEPENDENT_SOURCE_REVIEW.md",
+      "sha": "744ce581391bad194c18589c8e96e6b994f5b0e5",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/reports/ONE_GAIN_AND_COMPLEMENT.md",
+      "sha": "26b5cd2ec4ef697ec51317a2703b62cfa28bbba4",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/reports/SOURCE_AUDIT.md",
+      "sha": "9f818eb5e3eda288ababa7b41ebfd1e277c03a3f",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/results/FIXED_CONTROLS.json",
+      "sha": "f3598bda4886002c73b356c60b8ba0b544621d7c",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/results/ORIGINAL_BASE.json",
+      "sha": "1740846d102c921a35aac07fcb2dddcc6aa36db4",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/results/ORIGINAL_CAMPAIGN.json",
+      "sha": "e2a179ac71bedd7fa0af7f2d4e0ca18155a5fe7a",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/results/REJECTING_CONTROLS.json",
+      "sha": "cebd5bb890b7db9a595f7d8eeb62e66ebd5bcdf5",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/results/TRACE.json",
+      "sha": "09176ba23f737499e422216baa7d0c0f97a75c16",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/results/VERIFICATION.json",
+      "sha": "41fee672ee8d75d6abc9e02c0b06a721039bb3cc",
+      "exact_content": true
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/native_parent_context/review_driver.py",
+      "sha": "409368c0857798dc02d753655a4b599d0f60f626",
+      "exact_content": true
+    },
+    {
+      "path": ".github/workflows/uqcf-native-parent-context.yml",
+      "sha": "1e08cad63d91503e7679f261fca08d65af7455e8",
+      "exact_content": true
+    }
+  ],
+  "status": "PASS"
+}
