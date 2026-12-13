@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "admitted_full": 192,
+    "admitted_tail": 377,
+    "covariance_checks": 4,
+    "exact_grid": 392,
+    "full_matrix_checks": 132,
+    "matrix_cases": 144,
+    "mixed_grid": 112,
+    "mixed_stock_cases": 48,
+    "negative_full_interior": 304,
+    "negative_matrix_checks": 116,
+    "negative_tail": 26,
+    "normalization_checks": 1238,
+    "stock_branches": 1776,
+    "symmetry_expectations": 144,
+    "tail_matrix_checks": 128,
+    "threshold_checks": 191
+  },
+  "external_review": false,
+  "focus": [
+    [
+      "26/63",
+      "34/63"
+    ],
+    [
+      "26/63",
+      "34/63"
+    ]
+  ],
+  "focus_tail_gap": "8/63",
+  "github_execution": false,
+  "max_residual": 2.220446049250313e-15,
+  "native_bridge_status": "NOT_DERIVED",
+  "qutrit_half_strength_min_full_copies": 3,
+  "qutrit_half_strength_min_tail_copies": 1,
+  "scope_commit": "55e598f36ef02c54739f944065d14666e205919d",
+  "status": "PASS",
+  "stock_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+}
