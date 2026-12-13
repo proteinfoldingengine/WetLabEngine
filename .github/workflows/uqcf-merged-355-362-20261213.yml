@@ -1,0 +1,39 @@
+name: Genesis Pin 355–362 post-merge audit
+on:
+  push:
+    branches: [review/uqcf-pr-355-362-20261213]
+    paths: ['.github/workflows/uqcf-merged-355-362-20261213.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.event.before == '2050ec5878109dac4e341f68500576404a9c0e9d'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_355_362_20261213/
+      - name: Fetch the frozen research and manuscript histories
+        run: |
+          git fetch --depth=43 --filter=blob:none --no-tags origin dd597c9b561dfc1edab30e74d1b545b8f88d6362 e76bd712784c8e5d6b8bd3d69cc3f6c5f024c1a7
+          git rev-parse HEAD
+          git rev-parse a7ba21025c6de10b4e628f7d3475c09b57780c1a^{commit}
+          git rev-parse f78fe801e94d51c4c645af3ae18111a05edbff26^{commit}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce seven studies and check revision 18
+        run: |
+          python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 sympy==1.14.0 mpmath==1.3.0
+          python -B ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_355_362_20261213/postmerge.py replay_output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: postmerge-355-362
+          path: replay_output/
+          if-no-files-found: error
