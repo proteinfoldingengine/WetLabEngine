@@ -1,0 +1,20 @@
+{
+  "constructive_analysis": [
+    "Audited the prospective contracts. The first contract correctly specifies a counterfactual omission of a single deletion (edit 6) to test receiver-only differences and conditional clearance. The second contract specifies a stock-program sweep over initial palettes at U to test history identification.",
+    "Reconstructed the factual pre-anchor cut and single-deletion omission. In the factual run, edit 3 adds physical 1 at S and edit 6 removes it. The omission suppresses edit 6. At the second visit to U, the only differences across the entire object are at receiving tips 10 and 11.",
+    "Verified the conditional clearance. The factual run holds {2} at the tips and the guard clears 2 into 1. The omission holds {1} at the tips and skips the clearance. Exact ranks and canonical endpoints are maintained in both arms, with a peak rank excursion of exactly one.",
+    "Confirmed the passive two-edit control (suppressing both the addition and deletion) and the initially present control (starting with 1 at S) behave as claimed. This proves causal dependence on the intervention while establishing the boundary that the receiver state alone does not uniquely identify the history without the stock program constraint.",
+    "Independently derived the four input-palette cases for A: {a,b}, {a,c}, {b,c}, {a,b,c}. Under the stock program, A contains {a,b} if and only if b is cut early, which occurs if and only if c is cleared into b late. The 48 stock runs (24 early_and_clear, 24 neither) perfectly match this equivalence.",
+    "The local minimal-edit argument is corroborated by the BFS in `independent.py`, which confirms distances 5 and 1, and path counts 4 and 1 for the factual and omission cases respectively, matching the exact topological requirements for maintaining rank one at S."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The receiver state alone cannot certify that the early cut occurred if arbitrary admissible paths are allowed beyond the unmodified program, as demonstrated by the passive two-edit control.",
+    "The initial invocation, shape, ranks, and presentation still enter from outside. Priority-free selection and endogenous activation of this whole interaction remain open."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Demonstrate priority-free selection and endogenous activation of the interaction without externally supplied global priorities or initial invocations.",
+  "verdict": "ACCEPTED"
+}
