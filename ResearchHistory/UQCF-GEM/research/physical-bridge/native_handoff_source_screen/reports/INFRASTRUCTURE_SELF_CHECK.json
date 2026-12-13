@@ -1,0 +1,17 @@
+{
+  "always_upload": true,
+  "final_packet_integrity_and_local_prompt_preparation": "ROOT_WILL_RUN_AFTER_FINAL_ASSEMBLY",
+  "kind": "infrastructure syntax and frozen helper identity check only",
+  "model_call": false,
+  "python_files_parsed": 2,
+  "receipt_source_identities_rechecked": 19,
+  "reconstructed_after_workspace_loss": true,
+  "scientific_execution": false,
+  "status": "PASS",
+  "timeout_minutes": 20,
+  "unchanged_helpers": {
+    "uqcf_preparability_integrity.py": "4698601ef060de2bca10331f3f05fd35d01d4b7bee0336d309985195e306f18b",
+    "uqcf_preparability_review.py": "5df876c5f878f069b4b1bcc31b0d7d0d651ab07feb8ef9b30f4613f06543e6a1"
+  },
+  "workflow_jobs": 1
+}
