@@ -1,0 +1,70 @@
+name: Preserve existing 299–307 review artifacts and validate schema aliases (no model call)
+on:
+  push:
+    branches: [review/uqcf-pr-299-307-20261213]
+    paths: ['.github/workflows/uqcf-publish-review-299-307-20261213.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    if: github.event.before == '9dce2cd1a04b00e4f200b25a5d333be8be317ae3' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/
+      - name: Fetch two immutable artifacts from existing review run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/durable/"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16694359094/zip" > "ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/durable/review.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16694323725/zip" > "ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/durable/replay.zip"
+          printf '%s  %s\n' 'dc08448dea0a2cf0d519745f9223495d014d768165f37c21046d557d6c9c6bb2' 'ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/durable/review.zip' '446c6943e29758aa7a0c4e76fad6e67a4c733088bfbd484e7242d071cf27f6ab' 'ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/durable/replay.zip' | sha256sum --check --strict
+      - name: Validate exact original response and replay artifacts without retrying Gemini
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          p=pathlib.Path('ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/durable')
+          S=lambda b:hashlib.sha256(b).hexdigest()
+          with zipfile.ZipFile(p/'review.zip') as a,zipfile.ZipFile(p/'replay.zip') as b:
+              assert a.testzip() is None and b.testzip() is None
+              raw=a.read('response.json');ver=a.read('verdicts.json');packet=a.read('packet.txt')
+              m=json.loads(a.read('manifest.json'));replay=json.loads(b.read('manifest.json'));s=b.read('status.json');status=json.loads(s)
+              assert S(raw)=='ffb932570894a9ba993b7099fa696215307a6e4f66ad6bb532e58c4f77359fcb'
+              assert S(ver)=='a6d0715f7503011d147d6e1dd6e82998c3f7dae958ef984a6fdb1dfa2c24c4f0'
+              assert S(packet)==m['packet_sha256']=='60af9c88a7ccd189858705135537af592097045809861442641a868a966e9326' and len(packet)==m['packet_bytes']
+              assert m['workflow_sha']=='9dce2cd1a04b00e4f200b25a5d333be8be317ae3' and m['run']=='49158232906'
+              assert S(s)==m['replay_status_sha256'] and m['files']==replay['files'] and m['pins']==replay['pins']
+              response=json.loads(raw)
+              assert response['modelVersion']==m['model']=='gemini-3.1-pro-preview'
+              text='\n'.join(q.get('text','') for c in response['candidates'] for q in c['content']['parts'] if not q.get('thought'))
+              assert text.encode()==ver
+              rows=json.loads(ver);ids=list(range(299,308))
+              assert [x['pr'] for x in rows]==[x['pr'] for x in status]==ids
+              normalized=[]
+              for x,y in zip(rows,status):
+                  assert x['verdict'] in ('ACCEPTED','REVISE','FAIL')
+                  assert isinstance(x['substantive_derivation'],str) and x['substantive_derivation'].strip()
+                  assert isinstance(x['precise_scope'],str) and x['precise_scope'].strip()
+                  assert isinstance(x['assumptions'],list) and isinstance(x['objections'],list)
+                  assert y['exit']==0 and y['comparison']=='MATCH'
+                  assert S(b.read(str(y['pr'])+'/stdout.json'))==y['stdout_sha256']
+                  normalized.append(dict(pr=x['pr'],verdict=x['verdict'],derivation=x['substantive_derivation'],assumptions=x['assumptions'],objections=x['objections'],scope=x['precise_scope']))
+              receipt=dict(source_run=49158232906,workflow_sha=m['workflow_sha'],raw_response_sha256=S(raw),packet_sha256=S(packet),verdicts_sha256=S(ver),replay_status_sha256=S(s),model=response['modelVersion'],schema_mapping={'substantive_derivation':'derivation','precise_scope':'scope'},no_new_model_request=True,verdicts=normalized,replay=status,limitations='Only bounded frozen claims; PR305 precedence iff is conditional on a proposed receiver completion; no native bridge or authoritative promotion.')
+              (p/'VALIDATED.json').write_text(json.dumps(receipt,indent=2,ensure_ascii=False)+'\n')
+              print([(x['pr'],x['verdict']) for x in normalized])
+          PY
+      - name: Publish original ZIPs and validated receipt only on isolated review branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- 'ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/durable/review.zip' 'ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/durable/replay.zip' 'ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_299_307_20261213/durable/VALIDATED.json'
+          git diff --cached --stat
+          git commit -m 'Preserve existing nine-study review and validate field-name aliases without new Gemini call'
+          git push origin "HEAD:refs/heads/review/uqcf-pr-299-307-20261213"
