@@ -1,0 +1,10 @@
+# Audited review of live parent-support loss and child delivery
+
+**ACCEPTED for the finite software finding.** [GitHub Actions](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47986065343) ran the [frozen scientific package](https://github.com/proteinfoldingengine/WetLabEngine/tree/87a7f6793764ed8e57cabb8879b0657f495f20e6/ResearchHistory/UQCF-GEM/research/physical-bridge/eight_site_live_support_read) on Python 3.12. Gemini reviewed the contract, report, replay code, both pinned archived sources and actual output. A separate runner repeated the calculation, reconstructed the original request and checked the returned verdict and evidence manifest. Both jobs succeeded. See the [exact verdict](review/verdict.json), [model and run identity](review/identity.json), and [audit manifest](review/publication.json).
+
+The child still acquired the label after parent loss at each of 1,164 live windows. Preloading the child made the same attempted addition redundant in every case. Across 13,968 comparisons with the existing double-packet caller, 2,328 had an actual later parent restoration on the same path and the same final holdings as the sham. All 2,328 restorations occurred after the first child gain. The caller began the supplied second pass in both arms. An autonomous, timely response to parent loss during the pending delivery remains open.
+
+The review and audit archives were downloaded and checked against their GitHub SHA-256 digests. The nine files in the original review archive matched the separate runner's audit manifest. Runner result SHA-256 was `4595680066333a912220858a75b8f5c9e019b3e657e71b5fbd816d1184f9753d`, matching the frozen file byte for byte.
+
+- [live-support-read-audit](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47986065343/artifacts/16135930030), `sha256:0a9f80782e6425d6facdd978e3bc7b05cd750fcb115cb89ab295528cf62e5bf3`.
+- [live-support-read-review](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/47986065343/artifacts/16135470181), `sha256:357bea91112ec317bf8d36e16fe458612f8f8b9d255a39bb08cd0ca68342db13`.

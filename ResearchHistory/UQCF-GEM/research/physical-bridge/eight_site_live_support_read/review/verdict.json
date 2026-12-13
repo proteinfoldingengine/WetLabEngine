@@ -1,0 +1,17 @@
+{
+  "counterexamples": [],
+  "findings": [
+    "The eligibility denominator correctly enumerates 840 valid topological sorts across two mirrors (marked 3 and 4), yielding 1,164 first-pass windows.",
+    "The sys.setprofile hook deterministically intercepts execution to inject observer edits (loss and preload) exactly at the specified cut, cleanly separating them from producer edits.",
+    "Both passes in the double-packet caller operate on the same Path object and are explicitly supplied the same entry snapshot 'a', ensuring identical routing logic.",
+    "The matched sham comparison confirms that the attempt schedule (pass, site, label) remains identical regardless of the imposed loss.",
+    "The preload control successfully demonstrates the distinction between an attempted write and a successful gain, as the preloaded child receives an attempt but no new edit is emitted.",
+    "The suffix oracle perfectly predicts the remaining events by modeling the packet's reliance on the immutable entry snapshot, matching all 31,428 continuations.",
+    "The endpoint comparison correctly identifies that a second pass (e.g., pairs (0,1) or (0,3)) can restore the parent and erase the endpoint difference, but this restoration occurs temporally after the child has already gained the label.",
+    "The second pass reacts locally to the missing label by writing it during its scheduled visit, but its execution is unconditionally supplied at entry and not caused by the loss.",
+    "The claims are strictly bounded to the tested M1 callers and finite fixtures, explicitly disclaiming broader physical laws or autonomous events."
+  ],
+  "limitations": [],
+  "missing_assumptions": [],
+  "verdict": "ACCEPTED"
+}
