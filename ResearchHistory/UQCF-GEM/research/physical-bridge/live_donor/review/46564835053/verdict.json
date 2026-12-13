@@ -1,0 +1,25 @@
+{
+  "constructive_analysis": [
+    "The full finite domain of 8,640 presentations is correctly derived from the product of 6 outer orders, 2 binary orders, 6 ternary orders, and 120 palette orders.",
+    "The 2,160 pre-anchor trims are correctly identified by the independent conditions of source-before-anchor (2 before 5) and 0-before-1 in the palette.",
+    "The 72 retained source returns are correctly isolated by the strict requirement of outer order (1,2,5) and palette prefix (0,1).",
+    "The physical source trim is confirmed to occur at edit 5, strictly prior to the first ternary anchor read.",
+    "At the guard (frame 17), same-child donor uniqueness is established, as the support uniquely determines the operand conditional on the chosen child, removing within-child ambiguity.",
+    "The four legal whole-object alternatives are correctly derived and their footprints match the exact alternatives: child 1 (donor 0, site 1), child 2 (donor 2, sites 2,3,4), child 5 (donor 3, sites 5,6,8), and child 5 (donor 4, sites 5,7).",
+    "The cover-preservation proof is logically sound: preorder addition and reverse-order deletion ensure that the minimum cover size is invariant at every step, preserving the fixed root rank and all internal ranks.",
+    "The paired one-site intervention (changing leaf 1 from {2} to {5} with 6 labels) successfully demonstrates that the remote preparation is distinguished at the replacement guard while the two tips share identical starting holdings and agree at return.",
+    "The 72 cancellation controls confirm that retaining the source bit continuously from deletion to restoration yields valid paths accepted by the historical verifier, with identical joint observations at all non-source sites.",
+    "The analysis successfully distinguishes the physical records of a remote preparation (consumed by an inherited operation) from the identifiability of the source contraction, proving that the early source contraction is unidentifiable from the receiver histories alone."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The strict bridge requires a priority-free continuation with receiver access to a contraction-specific distinction, which remains open.",
+    "The uniqueness of the incoming vacancy applies only to the five-label preparation.",
+    "Choosing to apply the operation at the source still depends on the outer child and palette order, rather than being internally determined by the contraction itself."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Demonstrate a receiver distinction attributable to the contraction itself under an internally determined continuation.",
+  "verdict": "ACCEPTED"
+}
