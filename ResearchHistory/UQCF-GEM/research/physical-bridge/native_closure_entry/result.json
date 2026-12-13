@@ -1,0 +1,111 @@
+{
+  "counts": {
+    "active_rank": 1,
+    "all_outcomes": 1224,
+    "archived_false_click": 1,
+    "complete_instrument": 1,
+    "conditional_formula": 816,
+    "first_hit_depth": 768,
+    "first_hit_total": 48,
+    "focus_archived": 1,
+    "focus_sharp": 1,
+    "local_effect": 1224,
+    "native_receiver_effect": 1,
+    "no_weak_call": 11,
+    "occupied_span": 1,
+    "quiet_bound": 816,
+    "quiet_rank": 1,
+    "reverse_local_dark": 1122,
+    "second_outcomes": 1,
+    "trace_balance": 48,
+    "transport_twice_baseline": 1,
+    "unitary": 4,
+    "unread_formula": 8,
+    "unread_map": 3,
+    "unread_sharp": 1,
+    "witness_orthogonal": 1
+  },
+  "max_residual": 1.5453101465234117e-15,
+  "mispaired_quiet": 0.005408328826392646,
+  "results": {
+    "adjusted": {
+      "focus": {
+        "archived": 0.009090909090909094,
+        "idle": 8.610750024134904e-33,
+        "optimal": 0.018181818181818184,
+        "partial": 0.009090909090909097
+      },
+      "quiet_inside": {
+        "archived": 0.015803547892066703,
+        "idle": 9.062316044869791e-33,
+        "optimal": 9.062316044869791e-33,
+        "partial": 9.062316044869791e-33
+      },
+      "quiet_perp": {
+        "archived": 5.260440159514917e-34,
+        "idle": 4.136884464097321e-33,
+        "optimal": 4.136884464097321e-33,
+        "partial": 4.136884464097321e-33
+      },
+      "unread": {
+        "archived": 0.007605820105820114,
+        "idle": 5.600813044004725e-33,
+        "optimal": 0.005952380952380957,
+        "partial": 0.0029761904761904804
+      }
+    },
+    "original": {
+      "focus": {
+        "archived": 0.009090909090909092,
+        "idle": 8.406666855723631e-33,
+        "optimal": 0.018181818181818184,
+        "partial": 0.009090909090909096
+      },
+      "quiet_inside": {
+        "archived": 0.013409961685823767,
+        "idle": 6.266012002982013e-33,
+        "optimal": 6.266012002982013e-33,
+        "partial": 6.266012002982013e-33
+      },
+      "quiet_perp": {
+        "archived": 6.8975477909023085e-34,
+        "idle": 4.153109172733782e-33,
+        "optimal": 4.153109172733782e-33,
+        "partial": 4.153109172733782e-33
+      },
+      "unread": {
+        "archived": 0.007605820105820119,
+        "idle": 5.5768688682096e-33,
+        "optimal": 0.005952380952380959,
+        "partial": 0.002976190476190481
+      }
+    },
+    "settled": {
+      "focus": {
+        "archived": 0.08181818181818193,
+        "idle": 0.0,
+        "optimal": 0.0,
+        "partial": 0.0
+      },
+      "quiet_inside": {
+        "archived": 0.073616753146489,
+        "idle": 0.0,
+        "optimal": 0.0,
+        "partial": 0.0
+      },
+      "quiet_perp": {
+        "archived": 0.04651162790697681,
+        "idle": 0.0,
+        "optimal": 0.0,
+        "partial": 0.0
+      },
+      "unread": {
+        "archived": 0.06712962962962973,
+        "idle": 0.0,
+        "optimal": 0.0,
+        "partial": 0.0
+      }
+    }
+  },
+  "source_replay_residual": 1.7763568394002505e-15
+}
