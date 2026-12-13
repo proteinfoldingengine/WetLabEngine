@@ -1,0 +1,3056 @@
+{
+  "baseline_status": "PASS",
+  "checker_sha256": "a4bc305bd472134eeb41e42fa597237e791b8f50d84e97643793622c4b773495",
+  "control_count": 56,
+  "controls": [
+    {
+      "actual_rejection": {
+        "message": "original Git blob: source/demos/v16.43-star-fiber-classification/producer.py: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "original Git blob: source/demos/v16.43-star-fiber-classification/producer.py: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "source_byte_identity",
+      "mutation": {
+        "after_sha256": "ee0f1738b40dd998bb1b49cddf2ac6b124ada03c1085eddb4281c362a8734291",
+        "before_sha256": "e6a0338a682220a59918ccc7e4e4ff42e4ab55f86b6822ec32e771c219cb7376",
+        "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "operation": "append_bytes",
+        "suffix": "\n# isolated rejecting-control mutation\n"
+      },
+      "purpose": "Harmless textual source alteration cannot retain an immutable original identity.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "source manifest immutable identity",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "source manifest immutable identity",
+        "type": "VerificationError"
+      },
+      "id": "manifest_immutable_identity",
+      "mutation": {
+        "after_sha256": "67084ccc38a6261df49fdc074b8cc7840dfa6abdab2f5834b1e12531cca1f119",
+        "before_sha256": "3cedfaef55dd224802d95291e26677fcf839a6f5b87ce6220f67a741ef5d8bb1",
+        "file": "SOURCE_MANIFEST.json",
+        "operation": "append_bytes",
+        "suffix": "\n"
+      },
+      "purpose": "Equivalent parsed inventory cannot replace frozen manifest bytes.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "prospective scope immutable identity",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "prospective scope immutable identity",
+        "type": "VerificationError"
+      },
+      "id": "scope_immutable_identity",
+      "mutation": {
+        "after_sha256": "ef6fa2e05a98e3ea7f23dde7a3344bbeefdc6f03e77f9d3553ff80126e34bd76",
+        "before_sha256": "ef6875872575574f584fc1300de4392b3ceb547f30a72f823a5632389a9dec1d",
+        "file": "SCOPE.md",
+        "operation": "append_bytes",
+        "suffix": "\n"
+      },
+      "purpose": "The prospective scope retains its exact committed bytes.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "prospective knowledge identity: PRIOR_KNOWLEDGE_UPDATE.md",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "prospective knowledge identity: PRIOR_KNOWLEDGE_UPDATE.md",
+        "type": "VerificationError"
+      },
+      "id": "prospective_knowledge_identity",
+      "mutation": {
+        "after_sha256": "1fa2ba7239d7878e8416caa25d7968a464f16446a2d5d4adeda28995981d08e8",
+        "before_sha256": "5ba88dd51110d483001f56aaec869f0ae724d48bd6fc9d0a73d33f548cd6a777",
+        "file": "PRIOR_KNOWLEDGE_UPDATE.md",
+        "operation": "append_bytes",
+        "suffix": "\n"
+      },
+      "purpose": "The pre-execution prior-knowledge amendment must retain its committed bytes.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "prospective knowledge identity: reports/COMMENT_7636290569.json",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "prospective knowledge identity: reports/COMMENT_7636290569.json",
+        "type": "VerificationError"
+      },
+      "id": "prior_comment_identity",
+      "mutation": {
+        "after_sha256": "ff1600016dac51eea602f248e7ac59bd10f76cca58c16e7e13d3f8138e0b351f",
+        "before_sha256": "4d15d82400db7e541529d3e2051bc4d8ee5683606985ad33731ebf820b4f46c4",
+        "file": "reports/COMMENT_7636290569.json",
+        "operation": "append_bytes",
+        "suffix": "\n"
+      },
+      "purpose": "The exact prior discussion evidence must remain available for the novelty boundary.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "original source provenance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "original source provenance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "claimed_source_commit",
+      "mutation": {
+        "before": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "source_commit"
+        ],
+        "value": "0000000000000000000000000000000000000000"
+      },
+      "purpose": "Results must identify the actual immutable original source revision.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "original scope provenance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "original scope provenance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "claimed_pre_amendment_scope",
+      "mutation": {
+        "before": "825cdafb406033d87854eaa812cab05424d459db",
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "scope_commit"
+        ],
+        "value": "52a49611b3f43ec1910dcca659a309de1fda9825"
+      },
+      "purpose": "Results must identify the final pre-execution knowledge pin.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete admitted state identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete admitted state identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "missing_admitted_state",
+      "mutation": {
+        "before": [
+          1,
+          1,
+          15
+        ],
+        "file": "ORIGINAL.json",
+        "operation": "remove",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "graph",
+          "states",
+          0
+        ]
+      },
+      "purpose": "The graph must contain every one of the 343 exact state identities.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete admitted state identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete admitted state identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "same_count_duplicate_state",
+      "mutation": {
+        "before": [
+          1,
+          1,
+          15
+        ],
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "graph",
+          "states",
+          0
+        ],
+        "value": [
+          1,
+          3,
+          13
+        ]
+      },
+      "purpose": "A repeated state cannot substitute for another admitted identity.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete primitive edges: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete primitive edges: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "missing_primitive_edge",
+      "mutation": {
+        "before": 63,
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "graph",
+          "forward_moves",
+          0
+        ],
+        "value": 62
+      },
+      "purpose": "One omitted legal forward incidence invalidates complete graph coverage.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "state profile assignment: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "state profile assignment: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "wrong_profile_assignment",
+      "mutation": {
+        "before": 0,
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "graph",
+          "profile_ids",
+          0
+        ],
+        "value": 1
+      },
+      "purpose": "A graph state cannot borrow another cover class.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete component-pair identities",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete component-pair identities",
+        "type": "VerificationError"
+      },
+      "id": "missing_component_pair",
+      "mutation": {
+        "before": {
+          "LEX": [
+            1,
+            1,
+            1
+          ],
+          "components": [
+            0,
+            1
+          ],
+          "construction": [
+            31,
+            51,
+            53,
+            41,
+            39
+          ],
+          "endpoints": [
+            31,
+            39
+          ],
+          "primary_bounds": {
+            "B1": [
+              1,
+              1
+            ],
+            "Binf": [
+              1,
+              1
+            ],
+            "Bs": [
+              1,
+              1
+            ]
+          },
+          "unit_cut": null,
+          "unit_path": [
+            31,
+            33,
+            27,
+            41,
+            39
+          ],
+          "unrestricted_path": null
+        },
+        "file": "ORIGINAL.json",
+        "operation": "remove",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "graph",
+          "profiles",
+          2,
+          "pairs",
+          0
+        ]
+      },
+      "purpose": "All fifteen distinct packed component pairs must be present.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "component-pair indices: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "component-pair indices: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "same_count_duplicate_component_pair",
+      "mutation": {
+        "before": {
+          "LEX": [
+            1,
+            1,
+            1
+          ],
+          "components": [
+            0,
+            1
+          ],
+          "construction": [
+            31,
+            51,
+            53,
+            41,
+            39
+          ],
+          "endpoints": [
+            31,
+            39
+          ],
+          "primary_bounds": {
+            "B1": [
+              1,
+              1
+            ],
+            "Binf": [
+              1,
+              1
+            ],
+            "Bs": [
+              1,
+              1
+            ]
+          },
+          "unit_cut": null,
+          "unit_path": [
+            31,
+            33,
+            27,
+            41,
+            39
+          ],
+          "unrestricted_path": null
+        },
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "graph",
+          "profiles",
+          2,
+          "pairs",
+          0
+        ],
+        "value": {
+          "LEX": [
+            1,
+            1,
+            1
+          ],
+          "components": [
+            0,
+            2
+          ],
+          "construction": [
+            31,
+            107,
+            111,
+            71,
+            65
+          ],
+          "endpoints": [
+            31,
+            65
+          ],
+          "primary_bounds": {
+            "B1": [
+              1,
+              1
+            ],
+            "Binf": [
+              1,
+              1
+            ],
+            "Bs": [
+              1,
+              1
+            ]
+          },
+          "unit_cut": null,
+          "unit_path": [
+            31,
+            35,
+            5,
+            71,
+            65
+          ],
+          "unrestricted_path": null
+        }
+      },
+      "purpose": "Pair counts alone cannot establish component-pair identity coverage.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "component representative endpoints: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "component representative endpoints: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "wrong_component_representative",
+      "mutation": {
+        "before": [
+          31,
+          39
+        ],
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "graph",
+          "profiles",
+          2,
+          "pairs",
+          0,
+          "endpoints"
+        ],
+        "value": [
+          39,
+          31
+        ]
+      },
+      "purpose": "A legal pair may not be attributed to reversed component representatives.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "independent scalar barriers: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "independent scalar barriers: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "false_zero_barrier",
+      "mutation": {
+        "before": [
+          1,
+          1
+        ],
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "graph",
+          "profiles",
+          2,
+          "pairs",
+          0,
+          "primary_bounds",
+          "B1"
+        ],
+        "value": [
+          0,
+          0
+        ]
+      },
+      "purpose": "Exact-profile isolation forces a nonzero scalar barrier.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete normalization identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete normalization identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "missing_normalization",
+      "mutation": {
+        "before": {
+          "path": [
+            0,
+            28,
+            102,
+            286,
+            285,
+            283,
+            279
+          ],
+          "q": 1,
+          "state": 0
+        },
+        "file": "ORIGINAL.json",
+        "operation": "remove",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "normalizations",
+          0
+        ]
+      },
+      "purpose": "Every admitted state must own one normalization record.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete normalization identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete normalization identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "same_count_duplicate_normalization",
+      "mutation": {
+        "before": {
+          "path": [
+            0,
+            28,
+            102,
+            286,
+            285,
+            283,
+            279
+          ],
+          "q": 1,
+          "state": 0
+        },
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "normalizations",
+          0
+        ],
+        "value": {
+          "path": [
+            1,
+            67,
+            241,
+            239,
+            235,
+            247,
+            157,
+            199,
+            191
+          ],
+          "q": 2,
+          "state": 1
+        }
+      },
+      "purpose": "Duplicate normalization identities cannot replace missing inputs.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "normalization target profile: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "normalization target profile: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "wrong_native_parent_profile",
+      "mutation": {
+        "before": 3,
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "normalizations",
+          149,
+          "q"
+        ],
+        "value": 2
+      },
+      "purpose": "The normalizer target profile must come from its actual input state.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "canonical normalization: canonical endpoint: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "canonical normalization: canonical endpoint: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "canonical_endpoint_replaced_by_start",
+      "mutation": {
+        "before": 31,
+        "file": "ORIGINAL.json",
+        "operation": "replace",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "normalizations",
+          149,
+          "path",
+          8
+        ],
+        "value": 149
+      },
+      "purpose": "A legal input state cannot replace the derived canonical endpoint.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "single native incidence move",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "single native incidence move",
+        "type": "VerificationError"
+      },
+      "id": "two_incidence_jump",
+      "mutation": {
+        "before": 167,
+        "file": "ORIGINAL.json",
+        "operation": "remove",
+        "path": [
+          "document",
+          "entries",
+          0,
+          "normalizations",
+          149,
+          "path",
+          1
+        ]
+      },
+      "purpose": "Deleting an intermediate gain creates an illegal compound jump despite correct endpoints.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete packed path identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete packed path identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "missing_packed_case",
+      "mutation": {
+        "before": {
+          "losses": [],
+          "path": [
+            [
+              3,
+              5,
+              9
+            ]
+          ],
+          "q": 3,
+          "start": [
+            3,
+            5,
+            9
+          ],
+          "state_id": 31
+        },
+        "file": "PACKED.json",
+        "operation": "remove",
+        "path": [
+          "cases",
+          0
+        ]
+      },
+      "purpose": "All six packed starts are required.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete packed path identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete packed path identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "same_count_duplicate_packed_case",
+      "mutation": {
+        "before": {
+          "losses": [],
+          "path": [
+            [
+              3,
+              5,
+              9
+            ]
+          ],
+          "q": 3,
+          "start": [
+            3,
+            5,
+            9
+          ],
+          "state_id": 31
+        },
+        "file": "PACKED.json",
+        "operation": "replace",
+        "path": [
+          "cases",
+          0
+        ],
+        "value": {
+          "losses": [
+            {
+              "after": [
+                3,
+                13,
+                9
+              ],
+              "before": [
+                3,
+                13,
+                13
+              ],
+              "factor": {
+                "after": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2,
+                    3
+                  ],
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "before": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2,
+                    3
+                  ],
+                  [
+                    0,
+                    2,
+                    3
+                  ]
+                ],
+                "genesis": "v16.26-common-genesis",
+                "h_after": 2,
+                "h_before": 2,
+                "parents": [
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "steps": [
+                  {
+                    "after": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2,
+                        3
+                      ],
+                      [
+                        0,
+                        3
+                      ]
+                    ],
+                    "before": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2,
+                        3
+                      ],
+                      [
+                        0,
+                        2,
+                        3
+                      ]
+                    ],
+                    "delta_h": 0,
+                    "genesis": "v16.26-common-genesis",
+                    "h_after": 2,
+                    "h_before": 2,
+                    "index": 2,
+                    "leaf": 2,
+                    "parent": 0,
+                    "parents": [
+                      -1,
+                      0,
+                      0,
+                      0
+                    ],
+                    "tau_after": 2,
+                    "tau_before": 2,
+                    "trigger": false,
+                    "version": "16.26"
+                  }
+                ],
+                "version": "16.26"
+              },
+              "move": {
+                "add": false,
+                "node": 2,
+                "view": 2
+              },
+              "next_move": {
+                "add": false,
+                "node": 3,
+                "view": 1
+              },
+              "receipt": {
+                "after": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2,
+                    3
+                  ],
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "before": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2,
+                    3
+                  ],
+                  [
+                    0,
+                    2,
+                    3
+                  ]
+                ],
+                "delta_h": 0,
+                "genesis": "v16.26-common-genesis",
+                "h_after": 2,
+                "h_before": 2,
+                "index": 2,
+                "leaf": 2,
+                "parent": 0,
+                "parents": [
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "tau_after": 2,
+                "tau_before": 2,
+                "trigger": false,
+                "version": "16.26"
+              },
+              "step": 3
+            },
+            {
+              "after": [
+                3,
+                5,
+                9
+              ],
+              "before": [
+                3,
+                13,
+                9
+              ],
+              "factor": {
+                "after": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "before": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2,
+                    3
+                  ],
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "genesis": "v16.26-common-genesis",
+                "h_after": 3,
+                "h_before": 2,
+                "parents": [
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "steps": [
+                  {
+                    "after": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        0,
+                        3
+                      ]
+                    ],
+                    "before": [
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2,
+                        3
+                      ],
+                      [
+                        0,
+                        3
+                      ]
+                    ],
+                    "delta_h": 1,
+                    "genesis": "v16.26-common-genesis",
+                    "h_after": 3,
+                    "h_before": 2,
+                    "index": 1,
+                    "leaf": 3,
+                    "parent": 0,
+                    "parents": [
+                      -1,
+                      0,
+                      0,
+                      0
+                    ],
+                    "tau_after": 3,
+                    "tau_before": 2,
+                    "trigger": true,
+                    "version": "16.26"
+                  }
+                ],
+                "version": "16.26"
+              },
+              "move": {
+                "add": false,
+                "node": 3,
+                "view": 1
+              },
+              "next_move": null,
+              "receipt": {
+                "after": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "before": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2,
+                    3
+                  ],
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "delta_h": 1,
+                "genesis": "v16.26-common-genesis",
+                "h_after": 3,
+                "h_before": 2,
+                "index": 1,
+                "leaf": 3,
+                "parent": 0,
+                "parents": [
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "tau_after": 3,
+                "tau_before": 2,
+                "trigger": true,
+                "version": "16.26"
+              },
+              "step": 4
+            }
+          ],
+          "path": [
+            [
+              3,
+              9,
+              5
+            ],
+            [
+              3,
+              9,
+              13
+            ],
+            [
+              3,
+              13,
+              13
+            ],
+            [
+              3,
+              13,
+              9
+            ],
+            [
+              3,
+              5,
+              9
+            ]
+          ],
+          "q": 3,
+          "start": [
+            3,
+            9,
+            5
+          ],
+          "state_id": 39
+        }
+      },
+      "purpose": "A repeated packed start cannot stand in for a different permutation.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete packed path identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete packed path identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "same_count_substituted_nonpacked_identity",
+      "mutation": {
+        "before": 31,
+        "file": "PACKED.json",
+        "operation": "replace",
+        "path": [
+          "cases",
+          0,
+          "state_id"
+        ],
+        "value": 0
+      },
+      "purpose": "An admitted nonpacked state cannot substitute for a packed identity.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete packed loss identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete packed loss identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "missing_authentic_loss",
+      "mutation": {
+        "before": {
+          "after": [
+            11,
+            9,
+            5
+          ],
+          "before": [
+            11,
+            11,
+            5
+          ],
+          "factor": {
+            "after": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "parents": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "steps": [
+              {
+                "after": [
+                  [
+                    0,
+                    1,
+                    3
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "before": [
+                  [
+                    0,
+                    1,
+                    3
+                  ],
+                  [
+                    0,
+                    1,
+                    3
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "delta_h": 0,
+                "genesis": "v16.26-common-genesis",
+                "h_after": 2,
+                "h_before": 2,
+                "index": 1,
+                "leaf": 1,
+                "parent": 0,
+                "parents": [
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "tau_after": 2,
+                "tau_before": 2,
+                "trigger": false,
+                "version": "16.26"
+              }
+            ],
+            "version": "16.26"
+          },
+          "move": {
+            "add": false,
+            "node": 1,
+            "view": 1
+          },
+          "next_move": {
+            "add": false,
+            "node": 3,
+            "view": 0
+          },
+          "receipt": {
+            "after": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "before": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "delta_h": 0,
+            "genesis": "v16.26-common-genesis",
+            "h_after": 2,
+            "h_before": 2,
+            "index": 1,
+            "leaf": 1,
+            "parent": 0,
+            "parents": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "tau_after": 2,
+            "tau_before": 2,
+            "trigger": false,
+            "version": "16.26"
+          },
+          "step": 3
+        },
+        "file": "PACKED.json",
+        "operation": "remove",
+        "path": [
+          "cases",
+          4,
+          "losses",
+          0
+        ]
+      },
+      "purpose": "Loss coverage includes every deletion rather than only successful continuations.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete authentic loss receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete authentic loss receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "wrong_receipt_source",
+      "mutation": {
+        "before": 0,
+        "file": "PACKED.json",
+        "operation": "replace",
+        "path": [
+          "cases",
+          4,
+          "losses",
+          1,
+          "receipt",
+          "index"
+        ],
+        "value": 1
+      },
+      "purpose": "Indexed source is part of the complete authentic occurrence.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete authentic loss receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete authentic loss receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "parent_q_substituted_for_receipt_tau",
+      "mutation": {
+        "before": 2,
+        "file": "PACKED.json",
+        "operation": "replace",
+        "path": [
+          "cases",
+          4,
+          "losses",
+          1,
+          "receipt",
+          "tau_before"
+        ],
+        "value": 3
+      },
+      "purpose": "The retained parent target cannot replace the primitive pre-event cover.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "complete authentic loss receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "complete authentic loss receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "authentic_strict_trigger_erased",
+      "mutation": {
+        "before": true,
+        "file": "PACKED.json",
+        "operation": "replace",
+        "path": [
+          "cases",
+          4,
+          "losses",
+          1,
+          "receipt",
+          "trigger"
+        ],
+        "value": false
+      },
+      "purpose": "The strict original loss must keep its authenticated trigger.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "factor exact adoption and stop: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "factor exact adoption and stop: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "factor_forged_adoption",
+      "mutation": {
+        "before": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "file": "PACKED.json",
+        "operation": "replace",
+        "path": [
+          "cases",
+          4,
+          "losses",
+          1,
+          "factor",
+          "after"
+        ],
+        "value": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "purpose": "The standalone factor must adopt the exact occurrence post-state.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "packed actual next consumer or stop: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "packed actual next consumer or stop: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "terminal_loss_invented_continuation",
+      "mutation": {
+        "before": null,
+        "file": "PACKED.json",
+        "operation": "replace",
+        "path": [
+          "cases",
+          4,
+          "losses",
+          3,
+          "next_move"
+        ],
+        "value": {
+          "add": true,
+          "node": 1,
+          "view": 0
+        }
+      },
+      "purpose": "A terminal authentic loss does not require another consumer.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "presentation exact comparison coverage: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "presentation exact comparison coverage: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "missing_presentation_comparison",
+      "mutation": {
+        "before": {
+          "actual_endpoint": [
+            3,
+            5,
+            9
+          ],
+          "actual_path": [
+            [
+              3,
+              5,
+              9
+            ]
+          ],
+          "actual_state_id": 31,
+          "endpoint_equal": true,
+          "path_equal": true,
+          "permutation": [
+            0,
+            1,
+            2
+          ],
+          "start": [
+            3,
+            5,
+            9
+          ],
+          "state_id": 31,
+          "transported_endpoint": [
+            3,
+            5,
+            9
+          ],
+          "transported_path": [
+            [
+              3,
+              5,
+              9
+            ]
+          ],
+          "transported_start": [
+            3,
+            5,
+            9
+          ]
+        },
+        "file": "PRESENTATION.json",
+        "operation": "remove",
+        "path": [
+          "comparisons",
+          0
+        ]
+      },
+      "purpose": "All six starts by six label permutations must be compared.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "presentation exact comparison coverage: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "presentation exact comparison coverage: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "same_count_duplicate_presentation",
+      "mutation": {
+        "before": {
+          "actual_endpoint": [
+            3,
+            5,
+            9
+          ],
+          "actual_path": [
+            [
+              3,
+              5,
+              9
+            ]
+          ],
+          "actual_state_id": 31,
+          "endpoint_equal": true,
+          "path_equal": true,
+          "permutation": [
+            0,
+            1,
+            2
+          ],
+          "start": [
+            3,
+            5,
+            9
+          ],
+          "state_id": 31,
+          "transported_endpoint": [
+            3,
+            5,
+            9
+          ],
+          "transported_path": [
+            [
+              3,
+              5,
+              9
+            ]
+          ],
+          "transported_start": [
+            3,
+            5,
+            9
+          ]
+        },
+        "file": "PRESENTATION.json",
+        "operation": "replace",
+        "path": [
+          "comparisons",
+          0
+        ],
+        "value": {
+          "actual_endpoint": [
+            3,
+            5,
+            9
+          ],
+          "actual_path": [
+            [
+              3,
+              9,
+              5
+            ],
+            [
+              3,
+              9,
+              13
+            ],
+            [
+              3,
+              13,
+              13
+            ],
+            [
+              3,
+              13,
+              9
+            ],
+            [
+              3,
+              5,
+              9
+            ]
+          ],
+          "actual_state_id": 39,
+          "endpoint_equal": false,
+          "path_equal": false,
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "start": [
+            3,
+            5,
+            9
+          ],
+          "state_id": 31,
+          "transported_endpoint": [
+            3,
+            9,
+            5
+          ],
+          "transported_path": [
+            [
+              3,
+              9,
+              5
+            ]
+          ],
+          "transported_start": [
+            3,
+            9,
+            5
+          ]
+        }
+      },
+      "purpose": "A repeated comparison cannot satisfy transported identity coverage.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "presentation endpoint covariance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "presentation endpoint covariance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "false_endpoint_covariance",
+      "mutation": {
+        "before": false,
+        "file": "PRESENTATION.json",
+        "operation": "replace",
+        "path": [
+          "comparisons",
+          1,
+          "endpoint_equal"
+        ],
+        "value": true
+      },
+      "purpose": "Unequal indexed canonical endpoints cannot be labelled equivariant.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "presentation path covariance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "presentation path covariance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "false_path_covariance",
+      "mutation": {
+        "before": false,
+        "file": "PRESENTATION.json",
+        "operation": "replace",
+        "path": [
+          "comparisons",
+          1,
+          "path_equal"
+        ],
+        "value": true
+      },
+      "purpose": "A transported route cannot be declared equal to an unchanged indexed normalization.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "fixed authentic active receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "fixed authentic active receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "fixed_active_trigger_erased",
+      "mutation": {
+        "before": true,
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "receipts",
+          0,
+          "receipt",
+          "trigger"
+        ],
+        "value": false
+      },
+      "purpose": "The approved six-vertex active occurrence keeps its original trigger.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "fixed authentic quiet receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "fixed authentic quiet receipt: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "fixed_quiet_source_replaced",
+      "mutation": {
+        "before": 0,
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "receipts",
+          1,
+          "receipt",
+          "index"
+        ],
+        "value": 2
+      },
+      "purpose": "The quiet occurrence cannot borrow the active event source.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "fixed receiver_view: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "fixed receiver_view: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "fixed_receiver_relabelled",
+      "mutation": {
+        "before": 1,
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "receipts",
+          0,
+          "receiver_view"
+        ],
+        "value": 0
+      },
+      "purpose": "The tested receiver is part of the transported fixed fixture.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "fixed structural exclusion: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "fixed structural exclusion: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "fixed_constructor_admission_forged",
+      "mutation": {
+        "before": false,
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "construct_rejections",
+          0,
+          "classification",
+          "sc"
+        ],
+        "value": true
+      },
+      "purpose": "The original sufficient constructor must reject the actual fixed post-state.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "fixed domain and coordinate transport: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "fixed domain and coordinate transport: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "wrong_vertex_coordinate_map",
+      "mutation": {
+        "before": [
+          0,
+          1,
+          4,
+          5,
+          2,
+          3
+        ],
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "vertex_map"
+        ],
+        "value": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "purpose": "The supplied representation isomorphism must preserve its declared vertex correspondence.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "quiet transported palette order: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "quiet transported palette order: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "quiet_palette_order_reset",
+      "mutation": {
+        "before": [
+          0,
+          2,
+          1
+        ],
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "quiet_normalizations",
+          1,
+          "order"
+        ],
+        "value": [
+          0,
+          1,
+          2
+        ]
+      },
+      "purpose": "Resetting numerical order after label transport changes the declared native context.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "quiet authentic event binding: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "quiet authentic event binding: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "quiet_occurrence_elided",
+      "mutation": {
+        "before": 1,
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "quiet_normalizations",
+          0,
+          "quiet_event_step"
+        ],
+        "value": null
+      },
+      "purpose": "A later route is not evidence unless it contains the exact approved quiet occurrence.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "quiet nominated receiver response: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "quiet nominated receiver response: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "quiet_receiver_change_erased",
+      "mutation": {
+        "before": {
+          "after": [
+            19,
+            7,
+            43
+          ],
+          "before": [
+            19,
+            23,
+            43
+          ],
+          "move": {
+            "add": false,
+            "node": 4,
+            "view": 1
+          },
+          "step": 4
+        },
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "quiet_normalizations",
+          0,
+          "first_receiver_change"
+        ],
+        "value": null
+      },
+      "purpose": "The first subsequent change must be located on the nominated receiver.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "quiet receiver preservation verdict: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "quiet receiver preservation verdict: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "quiet_receiver_preservation_forged",
+      "mutation": {
+        "before": false,
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "quiet_normalizations",
+          0,
+          "receiver_quiet"
+        ],
+        "value": true
+      },
+      "purpose": "Native continuation ownership cannot turn a changing receiver into a quiet one.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "quiet suffix termination verdict: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "quiet suffix termination verdict: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "quiet_suffix_stop_forged",
+      "mutation": {
+        "before": false,
+        "file": "FIXED_CONTROLS.json",
+        "operation": "replace",
+        "path": [
+          "quiet_normalizations",
+          0,
+          "suffix_quiet"
+        ],
+        "value": true
+      },
+      "purpose": "The suffix must remain nonempty after the authentic quiet event.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace complete native call identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace complete native call identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "missing_native_proof_call",
+      "mutation": {
+        "before": {
+          "call_id": 1,
+          "caller": {
+            "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+            "function": "build",
+            "line": 114
+          },
+          "events": [
+            {
+              "input_token": "O1",
+              "kind": "working_created",
+              "line": 28,
+              "same_object": false,
+              "state": [
+                3,
+                5,
+                9
+              ],
+              "working_token": "O2"
+            },
+            {
+              "donor_leaf": 3,
+              "kind": "donor_selected",
+              "line": 37,
+              "source_leaf": 2,
+              "state": [
+                3,
+                5,
+                9
+              ],
+              "target_label": 2,
+              "working_token": "O2"
+            },
+            {
+              "add": true,
+              "donor_leaf": 3,
+              "kind": "write",
+              "label": 1,
+              "line": 43,
+              "move": {
+                "add": true,
+                "node": 3,
+                "view": 1
+              },
+              "path_length_before_append": 1,
+              "source_leaf": 2,
+              "state": [
+                3,
+                13,
+                9
+              ],
+              "target_label": 2,
+              "vertex": 3,
+              "vertices": [
+                3
+              ],
+              "working_token": "O2"
+            },
+            {
+              "add": true,
+              "donor_leaf": 3,
+              "kind": "write",
+              "label": 2,
+              "line": 43,
+              "move": {
+                "add": true,
+                "node": 2,
+                "view": 2
+              },
+              "path_length_before_append": 2,
+              "source_leaf": 2,
+              "state": [
+                3,
+                13,
+                13
+              ],
+              "target_label": 2,
+              "vertex": 2,
+              "vertices": [
+                2
+              ],
+              "working_token": "O2"
+            },
+            {
+              "add": false,
+              "donor_leaf": 3,
+              "kind": "write",
+              "label": 1,
+              "line": 43,
+              "move": {
+                "add": false,
+                "node": 2,
+                "view": 1
+              },
+              "path_length_before_append": 3,
+              "source_leaf": 2,
+              "state": [
+                3,
+                9,
+                13
+              ],
+              "target_label": 2,
+              "vertex": 2,
+              "vertices": [
+                2
+              ],
+              "working_token": "O2"
+            },
+            {
+              "add": false,
+              "donor_leaf": 3,
+              "kind": "write",
+              "label": 2,
+              "line": 43,
+              "move": {
+                "add": false,
+                "node": 3,
+                "view": 2
+              },
+              "path_length_before_append": 4,
+              "source_leaf": 2,
+              "state": [
+                3,
+                9,
+                5
+              ],
+              "target_label": 2,
+              "vertex": 3,
+              "vertices": [
+                3
+              ],
+              "working_token": "O2"
+            },
+            {
+              "kind": "return",
+              "line": 45,
+              "working_state": [
+                3,
+                9,
+                5
+              ],
+              "working_token": "O2"
+            }
+          ],
+          "input_token": "O1",
+          "input_unchanged": true,
+          "native_call_chain": [
+            {
+              "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+              "function": "build",
+              "line": 114
+            },
+            {
+              "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+              "function": "produce",
+              "line": 45
+            }
+          ],
+          "parents": [
+            -1,
+            0,
+            0,
+            0
+          ],
+          "returned_path": [
+            [
+              3,
+              5,
+              9
+            ],
+            [
+              3,
+              13,
+              9
+            ],
+            [
+              3,
+              13,
+              13
+            ],
+            [
+              3,
+              9,
+              13
+            ],
+            [
+              3,
+              9,
+              5
+            ]
+          ],
+          "role": "graph_component_pair",
+          "snapshot_tokens": [
+            "O3",
+            "O4",
+            "O5",
+            "O6",
+            "O7"
+          ],
+          "start": [
+            3,
+            5,
+            9
+          ],
+          "target": [
+            3,
+            9,
+            5
+          ],
+          "working_token": "O2"
+        },
+        "file": "TRACE.json",
+        "operation": "remove",
+        "path": [
+          "calls",
+          0
+        ]
+      },
+      "purpose": "The trace must cover all fifteen pair-owned and six normalization-owned calls.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace complete native call identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace complete native call identities: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "same_count_duplicate_native_call",
+      "mutation": {
+        "before": {
+          "call_id": 1,
+          "caller": {
+            "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+            "function": "build",
+            "line": 114
+          },
+          "events": [
+            {
+              "input_token": "O1",
+              "kind": "working_created",
+              "line": 28,
+              "same_object": false,
+              "state": [
+                3,
+                5,
+                9
+              ],
+              "working_token": "O2"
+            },
+            {
+              "donor_leaf": 3,
+              "kind": "donor_selected",
+              "line": 37,
+              "source_leaf": 2,
+              "state": [
+                3,
+                5,
+                9
+              ],
+              "target_label": 2,
+              "working_token": "O2"
+            },
+            {
+              "add": true,
+              "donor_leaf": 3,
+              "kind": "write",
+              "label": 1,
+              "line": 43,
+              "move": {
+                "add": true,
+                "node": 3,
+                "view": 1
+              },
+              "path_length_before_append": 1,
+              "source_leaf": 2,
+              "state": [
+                3,
+                13,
+                9
+              ],
+              "target_label": 2,
+              "vertex": 3,
+              "vertices": [
+                3
+              ],
+              "working_token": "O2"
+            },
+            {
+              "add": true,
+              "donor_leaf": 3,
+              "kind": "write",
+              "label": 2,
+              "line": 43,
+              "move": {
+                "add": true,
+                "node": 2,
+                "view": 2
+              },
+              "path_length_before_append": 2,
+              "source_leaf": 2,
+              "state": [
+                3,
+                13,
+                13
+              ],
+              "target_label": 2,
+              "vertex": 2,
+              "vertices": [
+                2
+              ],
+              "working_token": "O2"
+            },
+            {
+              "add": false,
+              "donor_leaf": 3,
+              "kind": "write",
+              "label": 1,
+              "line": 43,
+              "move": {
+                "add": false,
+                "node": 2,
+                "view": 1
+              },
+              "path_length_before_append": 3,
+              "source_leaf": 2,
+              "state": [
+                3,
+                9,
+                13
+              ],
+              "target_label": 2,
+              "vertex": 2,
+              "vertices": [
+                2
+              ],
+              "working_token": "O2"
+            },
+            {
+              "add": false,
+              "donor_leaf": 3,
+              "kind": "write",
+              "label": 2,
+              "line": 43,
+              "move": {
+                "add": false,
+                "node": 3,
+                "view": 2
+              },
+              "path_length_before_append": 4,
+              "source_leaf": 2,
+              "state": [
+                3,
+                9,
+                5
+              ],
+              "target_label": 2,
+              "vertex": 3,
+              "vertices": [
+                3
+              ],
+              "working_token": "O2"
+            },
+            {
+              "kind": "return",
+              "line": 45,
+              "working_state": [
+                3,
+                9,
+                5
+              ],
+              "working_token": "O2"
+            }
+          ],
+          "input_token": "O1",
+          "input_unchanged": true,
+          "native_call_chain": [
+            {
+              "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+              "function": "build",
+              "line": 114
+            },
+            {
+              "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+              "function": "produce",
+              "line": 45
+            }
+          ],
+          "parents": [
+            -1,
+            0,
+            0,
+            0
+          ],
+          "returned_path": [
+            [
+              3,
+              5,
+              9
+            ],
+            [
+              3,
+              13,
+              9
+            ],
+            [
+              3,
+              13,
+              13
+            ],
+            [
+              3,
+              9,
+              13
+            ],
+            [
+              3,
+              9,
+              5
+            ]
+          ],
+          "role": "graph_component_pair",
+          "snapshot_tokens": [
+            "O3",
+            "O4",
+            "O5",
+            "O6",
+            "O7"
+          ],
+          "start": [
+            3,
+            5,
+            9
+          ],
+          "target": [
+            3,
+            9,
+            5
+          ],
+          "working_token": "O2"
+        },
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          0
+        ],
+        "value": {
+          "call_id": 2,
+          "caller": {
+            "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+            "function": "build",
+            "line": 114
+          },
+          "events": [
+            {
+              "input_token": "O1",
+              "kind": "working_created",
+              "line": 28,
+              "same_object": false,
+              "state": [
+                3,
+                5,
+                9
+              ],
+              "working_token": "O8"
+            },
+            {
+              "donor_leaf": 2,
+              "kind": "donor_selected",
+              "line": 37,
+              "source_leaf": 1,
+              "state": [
+                3,
+                5,
+                9
+              ],
+              "target_label": 1,
+              "working_token": "O8"
+            },
+            {
+              "add": true,
+              "donor_leaf": 2,
+              "kind": "write",
+              "label": 0,
+              "line": 43,
+              "move": {
+                "add": true,
+                "node": 2,
+                "view": 0
+              },
+              "path_length_before_append": 1,
+              "source_leaf": 1,
+              "state": [
+                7,
+                5,
+                9
+              ],
+              "target_label": 1,
+              "vertex": 2,
+              "vertices": [
+                2
+              ],
+              "working_token": "O8"
+            },
+            {
+              "add": true,
+              "donor_leaf": 2,
+              "kind": "write",
+              "label": 1,
+              "line": 43,
+              "move": {
+                "add": true,
+                "node": 1,
+                "view": 1
+              },
+              "path_length_before_append": 2,
+              "source_leaf": 1,
+              "state": [
+                7,
+                7,
+                9
+              ],
+              "target_label": 1,
+              "vertex": 1,
+              "vertices": [
+                1
+              ],
+              "working_token": "O8"
+            },
+            {
+              "add": false,
+              "donor_leaf": 2,
+              "kind": "write",
+              "label": 0,
+              "line": 43,
+              "move": {
+                "add": false,
+                "node": 1,
+                "view": 0
+              },
+              "path_length_before_append": 3,
+              "source_leaf": 1,
+              "state": [
+                5,
+                7,
+                9
+              ],
+              "target_label": 1,
+              "vertex": 1,
+              "vertices": [
+                1
+              ],
+              "working_token": "O8"
+            },
+            {
+              "add": false,
+              "donor_leaf": 2,
+              "kind": "write",
+              "label": 1,
+              "line": 43,
+              "move": {
+                "add": false,
+                "node": 2,
+                "view": 1
+              },
+              "path_length_before_append": 4,
+              "source_leaf": 1,
+              "state": [
+                5,
+                3,
+                9
+              ],
+              "target_label": 1,
+              "vertex": 2,
+              "vertices": [
+                2
+              ],
+              "working_token": "O8"
+            },
+            {
+              "kind": "return",
+              "line": 45,
+              "working_state": [
+                5,
+                3,
+                9
+              ],
+              "working_token": "O8"
+            }
+          ],
+          "input_token": "O1",
+          "input_unchanged": true,
+          "native_call_chain": [
+            {
+              "file": "source/demos/v16.43-star-fiber-classification/graph_producer.py",
+              "function": "build",
+              "line": 114
+            },
+            {
+              "file": "source/demos/v16.43-star-fiber-classification/producer.py",
+              "function": "produce",
+              "line": 45
+            }
+          ],
+          "parents": [
+            -1,
+            0,
+            0,
+            0
+          ],
+          "returned_path": [
+            [
+              3,
+              5,
+              9
+            ],
+            [
+              7,
+              5,
+              9
+            ],
+            [
+              7,
+              7,
+              9
+            ],
+            [
+              5,
+              7,
+              9
+            ],
+            [
+              5,
+              3,
+              9
+            ]
+          ],
+          "role": "graph_component_pair",
+          "snapshot_tokens": [
+            "O9",
+            "O10",
+            "O11",
+            "O12",
+            "O13"
+          ],
+          "start": [
+            3,
+            5,
+            9
+          ],
+          "target": [
+            5,
+            3,
+            9
+          ],
+          "working_token": "O8"
+        }
+      },
+      "purpose": "Repeated call tokens cannot satisfy exact original call coverage.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace native call role: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace native call role: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "pair_construction_relabelled_normalization",
+      "mutation": {
+        "before": "graph_component_pair",
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          0,
+          "role"
+        ],
+        "value": "state_normalization"
+      },
+      "purpose": "A graph pair certificate cannot be presented as normalization ownership.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace authentic caller provenance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace authentic caller provenance: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "native_caller_relabelled_as_harness",
+      "mutation": {
+        "before": "source/demos/v16.43-star-fiber-classification/producer.py",
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          19,
+          "caller",
+          "file"
+        ],
+        "value": "primary.py"
+      },
+      "purpose": "The witnessed continuation must belong to its actual original caller.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace original producer ownership chain: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace original producer ownership chain: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "producer_ownership_chain_broken",
+      "mutation": {
+        "before": "produce",
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          19,
+          "native_call_chain",
+          1,
+          "function"
+        ],
+        "value": "run"
+      },
+      "purpose": "Matching immediate caller is insufficient when the enclosing producer is misidentified.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace distinct input and adopted working object",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace distinct input and adopted working object",
+        "type": "VerificationError"
+      },
+      "id": "input_working_alias_forged",
+      "mutation": {
+        "before": "O149",
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          19,
+          "working_token"
+        ],
+        "value": "O148"
+      },
+      "purpose": "The local adopted list must remain distinct from its unchanged caller input.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace copied snapshot and working object separation",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace copied snapshot and working object separation",
+        "type": "VerificationError"
+      },
+      "id": "snapshot_working_alias_forged",
+      "mutation": {
+        "before": "O150",
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          19,
+          "snapshot_tokens",
+          0
+        ],
+        "value": "O149"
+      },
+      "purpose": "A copied path snapshot cannot share the mutable working-list identity.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace adopted working-object creation: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace adopted working-object creation: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "working_copy_creation_forged",
+      "mutation": {
+        "before": false,
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          19,
+          "events",
+          0,
+          "same_object"
+        ],
+        "value": true
+      },
+      "purpose": "The observer must identify an actual copy rather than invented in-place adoption.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace state-derived next donor selection: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace state-derived next donor selection: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "later_donor_reads_unadopted_input",
+      "mutation": {
+        "before": [
+          3,
+          9,
+          5
+        ],
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          19,
+          "events",
+          6,
+          "state"
+        ],
+        "value": [
+          9,
+          3,
+          5
+        ]
+      },
+      "purpose": "The second donor selection must read the changed full working state.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace native writes and same working-object adoption: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace native writes and same working-object adoption: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "write_owned_by_input_instead_of_working_copy",
+      "mutation": {
+        "before": "O149",
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          19,
+          "events",
+          2,
+          "working_token"
+        ],
+        "value": "O148"
+      },
+      "purpose": "An incidence write must retain the same adopted working-list owner.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace terminal adoption and return: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace terminal adoption and return: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "terminal_working_adoption_forged",
+      "mutation": {
+        "before": [
+          3,
+          5,
+          9
+        ],
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "calls",
+          19,
+          "events",
+          11,
+          "working_state"
+        ],
+        "value": [
+          9,
+          3,
+          5
+        ]
+      },
+      "purpose": "The completed consumer must return the independently reconstructed adopted endpoint.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace chronological consumer ordering: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace chronological consumer ordering: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "next_consumer_before_preceding_loss_adoption",
+      "mutation": {
+        "before": {
+          "donor_leaf": 3,
+          "kind": "donor_selected",
+          "line": 37,
+          "source_leaf": 2,
+          "state": [
+            3,
+            9,
+            5
+          ],
+          "target_label": 1,
+          "working_token": "O149"
+        },
+        "destination": [
+          "calls",
+          19,
+          "events",
+          5
+        ],
+        "file": "TRACE.json",
+        "operation": "move",
+        "path": [
+          "calls",
+          19,
+          "events",
+          6
+        ]
+      },
+      "purpose": "Correct event subsequences do not permit the later read to precede the source loss.",
+      "rejected_by_intended_guard": true
+    },
+    {
+      "actual_rejection": {
+        "message": "trace producer-normalizer-consumer binding: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "expected_rejection": {
+        "message": "trace producer-normalizer-consumer binding: exact value mismatch",
+        "type": "VerificationError"
+      },
+      "id": "normalization_bound_to_pair_certificate",
+      "mutation": {
+        "before": 20,
+        "file": "TRACE.json",
+        "operation": "replace",
+        "path": [
+          "normalizations",
+          4,
+          "proof_call_id"
+        ],
+        "value": 1
+      },
+      "purpose": "The outer normalization must consume its own original proof call.",
+      "rejected_by_intended_guard": true
+    }
+  ],
+  "distinct_exact_rejection_messages": 48,
+  "input_sha256": {
+    "FIXED_CONTROLS.json": "424e2348c53ce58b47d0a528e202b2b968cd3c7906a44262e6ece909f7161fb0",
+    "ORIGINAL.json": "9fdfe3a589c8d88340965a10c32ad5df6adff8a8ef7883578068a1c4c2f0669c",
+    "PACKED.json": "060927da5b9505eac3cb8ccc6a372d7f444b9d82d2a56658b4b272936580f43c",
+    "PRESENTATION.json": "3e8df400a14bd499f17cda42c424b67ba88e5001c48e1a6e94e0166e5453a7b9",
+    "TRACE.json": "a5ae0e8ea59ea4d91db34616ba671bd68354d2f6347d67a64d073d0bdf0b7d96"
+  },
+  "method": {
+    "accepts_unexpected_exception_as_success": false,
+    "api": "independent_verify.verify_directory(path)",
+    "execution_timestamps_or_temporary_paths_recorded": false,
+    "original_scientific_modules_imported": false,
+    "primary_imported": false,
+    "source_mutations_isolated": true
+  },
+  "rejected_by_intended_guard_count": 56,
+  "restored_baseline_identical": true,
+  "schema": "canonical-producer-rejecting-controls-v1",
+  "scope_commit": "825cdafb406033d87854eaa812cab05424d459db",
+  "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "source_manifest_sha256": "3cedfaef55dd224802d95291e26677fcf839a6f5b87ce6220f67a741ef5d8bb1",
+  "status": "PASS"
+}

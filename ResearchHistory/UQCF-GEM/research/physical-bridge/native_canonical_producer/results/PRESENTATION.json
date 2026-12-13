@@ -1,0 +1,3306 @@
+{
+  "comparisons": [
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 31,
+      "endpoint_equal": true,
+      "path_equal": true,
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "state_id": 31,
+      "transported_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "transported_path": [
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "transported_start": [
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 39,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "state_id": 31,
+      "transported_endpoint": [
+        3,
+        9,
+        5
+      ],
+      "transported_path": [
+        [
+          3,
+          9,
+          5
+        ]
+      ],
+      "transported_start": [
+        3,
+        9,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 65,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "state_id": 31,
+      "transported_endpoint": [
+        5,
+        3,
+        9
+      ],
+      "transported_path": [
+        [
+          5,
+          3,
+          9
+        ]
+      ],
+      "transported_start": [
+        5,
+        3,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 149,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "state_id": 31,
+      "transported_endpoint": [
+        9,
+        3,
+        5
+      ],
+      "transported_path": [
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "transported_start": [
+        9,
+        3,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 75,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "state_id": 31,
+      "transported_endpoint": [
+        5,
+        9,
+        3
+      ],
+      "transported_path": [
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "transported_start": [
+        5,
+        9,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 153,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "start": [
+        3,
+        5,
+        9
+      ],
+      "state_id": 31,
+      "transported_endpoint": [
+        9,
+        5,
+        3
+      ],
+      "transported_path": [
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "transported_start": [
+        9,
+        5,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 39,
+      "endpoint_equal": true,
+      "path_equal": true,
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "state_id": 39,
+      "transported_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "transported_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "transported_start": [
+        3,
+        9,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 31,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "state_id": 39,
+      "transported_endpoint": [
+        3,
+        9,
+        5
+      ],
+      "transported_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          9,
+          5
+        ]
+      ],
+      "transported_start": [
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 149,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "state_id": 39,
+      "transported_endpoint": [
+        5,
+        3,
+        9
+      ],
+      "transported_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ]
+      ],
+      "transported_start": [
+        9,
+        3,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 65,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "state_id": 39,
+      "transported_endpoint": [
+        9,
+        3,
+        5
+      ],
+      "transported_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "transported_start": [
+        5,
+        3,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 153,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "state_id": 39,
+      "transported_endpoint": [
+        5,
+        9,
+        3
+      ],
+      "transported_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "transported_start": [
+        9,
+        5,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 75,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "start": [
+        3,
+        9,
+        5
+      ],
+      "state_id": 39,
+      "transported_endpoint": [
+        9,
+        5,
+        3
+      ],
+      "transported_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "transported_start": [
+        5,
+        9,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 65,
+      "endpoint_equal": true,
+      "path_equal": true,
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "state_id": 65,
+      "transported_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "transported_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "transported_start": [
+        5,
+        3,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 75,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "state_id": 65,
+      "transported_endpoint": [
+        3,
+        9,
+        5
+      ],
+      "transported_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ]
+      ],
+      "transported_start": [
+        5,
+        9,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 31,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "state_id": 65,
+      "transported_endpoint": [
+        5,
+        3,
+        9
+      ],
+      "transported_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ]
+      ],
+      "transported_start": [
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 153,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "state_id": 65,
+      "transported_endpoint": [
+        9,
+        3,
+        5
+      ],
+      "transported_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          7
+        ],
+        [
+          9,
+          7,
+          7
+        ],
+        [
+          9,
+          7,
+          5
+        ],
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "transported_start": [
+        9,
+        5,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 39,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "state_id": 65,
+      "transported_endpoint": [
+        5,
+        9,
+        3
+      ],
+      "transported_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "transported_start": [
+        3,
+        9,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 149,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "start": [
+        5,
+        3,
+        9
+      ],
+      "state_id": 65,
+      "transported_endpoint": [
+        9,
+        5,
+        3
+      ],
+      "transported_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          7,
+          5
+        ],
+        [
+          9,
+          7,
+          7
+        ],
+        [
+          9,
+          5,
+          7
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "transported_start": [
+        9,
+        3,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 75,
+      "endpoint_equal": true,
+      "path_equal": true,
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ],
+      "state_id": 75,
+      "transported_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "transported_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "transported_start": [
+        5,
+        9,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 65,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ],
+      "state_id": 75,
+      "transported_endpoint": [
+        3,
+        9,
+        5
+      ],
+      "transported_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          9,
+          5
+        ]
+      ],
+      "transported_start": [
+        5,
+        3,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 153,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ],
+      "state_id": 75,
+      "transported_endpoint": [
+        5,
+        3,
+        9
+      ],
+      "transported_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          7
+        ],
+        [
+          9,
+          7,
+          7
+        ],
+        [
+          9,
+          7,
+          5
+        ],
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ]
+      ],
+      "transported_start": [
+        9,
+        5,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 31,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ],
+      "state_id": 75,
+      "transported_endpoint": [
+        9,
+        3,
+        5
+      ],
+      "transported_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "transported_start": [
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 149,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ],
+      "state_id": 75,
+      "transported_endpoint": [
+        5,
+        9,
+        3
+      ],
+      "transported_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          7,
+          5
+        ],
+        [
+          9,
+          7,
+          7
+        ],
+        [
+          9,
+          5,
+          7
+        ],
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "transported_start": [
+        9,
+        3,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 39,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "start": [
+        5,
+        9,
+        3
+      ],
+      "state_id": 75,
+      "transported_endpoint": [
+        9,
+        5,
+        3
+      ],
+      "transported_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "transported_start": [
+        3,
+        9,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 149,
+      "endpoint_equal": true,
+      "path_equal": true,
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "start": [
+        9,
+        3,
+        5
+      ],
+      "state_id": 149,
+      "transported_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "transported_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "transported_start": [
+        9,
+        3,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 153,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "start": [
+        9,
+        3,
+        5
+      ],
+      "state_id": 149,
+      "transported_endpoint": [
+        3,
+        9,
+        5
+      ],
+      "transported_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          9,
+          5
+        ]
+      ],
+      "transported_start": [
+        9,
+        5,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 39,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "start": [
+        9,
+        3,
+        5
+      ],
+      "state_id": 149,
+      "transported_endpoint": [
+        5,
+        3,
+        9
+      ],
+      "transported_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ]
+      ],
+      "transported_start": [
+        3,
+        9,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 75,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "start": [
+        9,
+        3,
+        5
+      ],
+      "state_id": 149,
+      "transported_endpoint": [
+        9,
+        3,
+        5
+      ],
+      "transported_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          11
+        ],
+        [
+          5,
+          11,
+          11
+        ],
+        [
+          5,
+          11,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          9
+        ],
+        [
+          13,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          13
+        ],
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "transported_start": [
+        5,
+        9,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 31,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "start": [
+        9,
+        3,
+        5
+      ],
+      "state_id": 149,
+      "transported_endpoint": [
+        5,
+        9,
+        3
+      ],
+      "transported_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "transported_start": [
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 65,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "start": [
+        9,
+        3,
+        5
+      ],
+      "state_id": 149,
+      "transported_endpoint": [
+        9,
+        5,
+        3
+      ],
+      "transported_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          11,
+          9
+        ],
+        [
+          5,
+          11,
+          11
+        ],
+        [
+          5,
+          9,
+          11
+        ],
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          13,
+          9,
+          3
+        ],
+        [
+          13,
+          13,
+          3
+        ],
+        [
+          9,
+          13,
+          3
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "transported_start": [
+        5,
+        3,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 153,
+      "endpoint_equal": true,
+      "path_equal": true,
+      "permutation": [
+        0,
+        1,
+        2
+      ],
+      "start": [
+        9,
+        5,
+        3
+      ],
+      "state_id": 153,
+      "transported_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "transported_path": [
+        [
+          9,
+          5,
+          3
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "transported_start": [
+        9,
+        5,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 149,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        0,
+        2,
+        1
+      ],
+      "start": [
+        9,
+        5,
+        3
+      ],
+      "state_id": 153,
+      "transported_endpoint": [
+        3,
+        9,
+        5
+      ],
+      "transported_path": [
+        [
+          9,
+          3,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ]
+      ],
+      "transported_start": [
+        9,
+        3,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          7
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 75,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "start": [
+        9,
+        5,
+        3
+      ],
+      "state_id": 153,
+      "transported_endpoint": [
+        5,
+        3,
+        9
+      ],
+      "transported_path": [
+        [
+          5,
+          9,
+          3
+        ],
+        [
+          5,
+          9,
+          11
+        ],
+        [
+          5,
+          11,
+          11
+        ],
+        [
+          5,
+          11,
+          9
+        ],
+        [
+          5,
+          3,
+          9
+        ]
+      ],
+      "transported_start": [
+        5,
+        9,
+        3
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          9,
+          13
+        ],
+        [
+          3,
+          13,
+          13
+        ],
+        [
+          3,
+          13,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 39,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "start": [
+        9,
+        5,
+        3
+      ],
+      "state_id": 153,
+      "transported_endpoint": [
+        9,
+        3,
+        5
+      ],
+      "transported_path": [
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          11,
+          9,
+          5
+        ],
+        [
+          11,
+          11,
+          5
+        ],
+        [
+          9,
+          11,
+          5
+        ],
+        [
+          9,
+          3,
+          5
+        ]
+      ],
+      "transported_start": [
+        3,
+        9,
+        5
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          7,
+          5,
+          9
+        ],
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 65,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        0,
+        1
+      ],
+      "start": [
+        9,
+        5,
+        3
+      ],
+      "state_id": 153,
+      "transported_endpoint": [
+        5,
+        9,
+        3
+      ],
+      "transported_path": [
+        [
+          5,
+          3,
+          9
+        ],
+        [
+          5,
+          11,
+          9
+        ],
+        [
+          5,
+          11,
+          11
+        ],
+        [
+          5,
+          9,
+          11
+        ],
+        [
+          5,
+          9,
+          3
+        ]
+      ],
+      "transported_start": [
+        5,
+        3,
+        9
+      ]
+    },
+    {
+      "actual_endpoint": [
+        3,
+        5,
+        9
+      ],
+      "actual_path": [
+        [
+          3,
+          5,
+          9
+        ]
+      ],
+      "actual_state_id": 31,
+      "endpoint_equal": false,
+      "path_equal": false,
+      "permutation": [
+        2,
+        1,
+        0
+      ],
+      "start": [
+        9,
+        5,
+        3
+      ],
+      "state_id": 153,
+      "transported_endpoint": [
+        9,
+        5,
+        3
+      ],
+      "transported_path": [
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          11,
+          5,
+          9
+        ],
+        [
+          11,
+          5,
+          11
+        ],
+        [
+          9,
+          5,
+          11
+        ],
+        [
+          9,
+          5,
+          3
+        ]
+      ],
+      "transported_start": [
+        3,
+        5,
+        9
+      ]
+    }
+  ],
+  "convention": "output[pi(j)]=input[j]",
+  "schema_version": 1
+}
