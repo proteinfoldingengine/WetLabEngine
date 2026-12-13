@@ -1,0 +1,93 @@
+{
+  "asymmetric_tradeoff": [
+    [
+      0.0,
+      0.17668304727639272
+    ],
+    [
+      0.0176683047276393,
+      0.16187479576810881
+    ],
+    [
+      0.0353366094552786,
+      0.1465241028181854
+    ],
+    [
+      0.053004914182917896,
+      0.13060060706309096
+    ],
+    [
+      0.0706732189105572,
+      0.11407163822564215
+    ],
+    [
+      0.0883415236381965,
+      0.09690199337666972
+    ],
+    [
+      0.10600982836583579,
+      0.07905368666567125
+    ],
+    [
+      0.12367813309347508,
+      0.06048566877604977
+    ],
+    [
+      0.1413464378211144,
+      0.04115351174414217
+    ],
+    [
+      0.1590147425487537,
+      0.021009054048326536
+    ],
+    [
+      0.17668304727639297,
+      0.0
+    ]
+  ],
+  "checks": 2107,
+  "cross_gram_singular_values": [
+    0.907368146191835,
+    0.609202340541168
+  ],
+  "flag_overlap_controls": [
+    {
+      "common_exact_conclusive_success": 1.0,
+      "input_flag_overlap": 0.0
+    },
+    {
+      "common_exact_conclusive_success": 0.9092631853808165,
+      "input_flag_overlap": 0.1
+    },
+    {
+      "common_exact_conclusive_success": 0.7731579634520412,
+      "input_flag_overlap": 0.25
+    },
+    {
+      "common_exact_conclusive_success": 0.5463159269040825,
+      "input_flag_overlap": 0.5
+    },
+    {
+      "common_exact_conclusive_success": 0.3194738903561237,
+      "input_flag_overlap": 0.75
+    },
+    {
+      "common_exact_conclusive_success": 0.09263185380816497,
+      "input_flag_overlap": 1.0
+    }
+  ],
+  "idle_best_scalar": 0.7291094206395408,
+  "idle_cross_gram_residual": 0.3622752405475574,
+  "max_residual": 1.9984014443252818e-15,
+  "next_target_best_scalar": 0.8562547844543404,
+  "next_target_cross_gram_residual": 0.24879657407671227,
+  "non_normality_frobenius": 0.17568209223157663,
+  "one_sided_uniform_success": 0.17668304727639297,
+  "reference_tests": 256,
+  "source_scope": "reconstructed pinned direct-sum writer equations; supplied target and authored guard",
+  "transfer_eigenvalues": [
+    0.17668304727639297,
+    0.6288725082791626
+  ],
+  "two_sided_uniform_success": 0.09263185380816508
+}
