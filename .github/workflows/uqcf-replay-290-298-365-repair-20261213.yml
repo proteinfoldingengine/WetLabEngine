@@ -1,0 +1,35 @@
+name: Repair replay for Genesis Pin 290–298 and 365
+on:
+  push:
+    branches: [review/uqcf-pr-290-298-365-20261213]
+    paths: ['.github/workflows/uqcf-replay-290-298-365-repair-20261213.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.event.before == '1b8b58dee0bcded5ca376aeb6f913cc71933e2e6'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_290_298_365_20261213/
+      - name: Fetch frozen research heads
+        run: git fetch --depth=220 --filter=blob:none --no-tags origin 517515951412848d056215e1651f042129ec9f34 87941a0879b0368db96c88dc8dd2020c71f373b5 3c2b497ecf03b5fc38f9e1d7999601164193d000 104acad9b29357312545f363097e4f700abfac6c 96ce4af2ea09f9ac75330151d66ba6eb812516e7 dac7910805632540618ae3a15f18112ddcade29f 0c557b12015ccc1c72f8628acaad30420bfb7541 e6c98adea45940f00cd521d2781dc25bde770fd7 7fa34e23213160dc09d56ea4432b077a66e30685 728d6aabd37a9768fd86a9e9d2c706f96b7740ac
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay with pinned dependencies and declared arguments
+        run: |
+          python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 sympy==1.14.0 mpmath==1.3.0
+          python -B ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_290_298_365_20261213/batch.py replay
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: replay-290-298-365-repair
+          path: replay_evidence/
+          if-no-files-found: error
