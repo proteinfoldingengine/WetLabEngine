@@ -1,0 +1,50 @@
+{
+  "http_status": 429,
+  "inputs": {
+    "pr331_rolling_relative_memory": {
+      "bytes": 7015,
+      "commit": "71e95de7de93e7a49d08fc2c488b8ab2bc0fa4f1",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/rolling_relative_memory/README.md",
+      "sha256": "1d4ac3c880491421da38d3306586a98604b8c3357fc839bb5f54ef6b109fe11e"
+    },
+    "pr333_event_likelihood_memory": {
+      "bytes": 8264,
+      "commit": "21a5a71458489d8e6bb28aefea916cc150f57d2e",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/event_likelihood_memory/README.md",
+      "sha256": "511323f0de2c3689c9951915306d634669fe020b51dddca0ce15d4ecde554cc1"
+    },
+    "pr335_quantum_reference_capacity": {
+      "bytes": 10537,
+      "commit": "f10f40d859240f319f4b0f184ea97958bdcb4f60",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/quantum_reference_capacity/README.md",
+      "sha256": "32c7bb2d48652e011910e53b5366189434d3a95df49812a8110cf35b6b14dd3d"
+    },
+    "pr338_minimal_weak_event_pointer": {
+      "bytes": 11580,
+      "commit": "80a2a6ea579a990256c93c355962ecb9451696de",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/minimal_weak_event_pointer/README.md",
+      "sha256": "d59f588487b4efe944dd1b4185a610f7b2d264cd5759c5ef09ddac75eb67bfd9"
+    },
+    "pr339_pointer_adjoint_handoff": {
+      "bytes": 10769,
+      "commit": "b97dcea44ab33a846e5e228bd9417d2e83a5ce0b",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/pointer_adjoint_handoff/README.md",
+      "sha256": "1bd47c9cbdad7f622358864e48a77a3e4c8430b104dd79c923472b6006713e4c"
+    },
+    "revision16_manuscript": {
+      "bytes": 49706,
+      "commit": "937363a5709afeeb679131495417665045fca63d",
+      "path": "ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md",
+      "sha256": "fb7780c75f18e58ff5589adf508323d87bedfccf6b3e102528f21b859d2603c1"
+    }
+  },
+  "model_requested": "gemini-3.1-pro-preview",
+  "packet_path": "ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_17_CANDIDATE_REVIEW_PACKET.md",
+  "packet_sha256": "a18005c422bb5b3b18051e2413839dd574e0aed1cde47dc941b6360e74c152ab",
+  "request_sha256": "906e05b475e235fe1724ba823dc852443f66eaa335cd9773ac007f1f60f7115b",
+  "service_error_sha256": "1d39adf90f11cd108a95342492039d217d9265d1d7f1ad8b757eeee8f1c34d7e",
+  "status": "SERVICE_ERROR",
+  "workflow_commit": "bb9187773c2c7f9b6155a3cc0f3c8beba19cec07",
+  "workflow_run_attempt": "1",
+  "workflow_run_id": "49044713753"
+}
