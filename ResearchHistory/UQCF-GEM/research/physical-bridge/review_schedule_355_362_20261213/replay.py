@@ -24,11 +24,17 @@ def sha(data):
 def git(*args):
     return subprocess.check_output(['git','-C',str(HERE),*args])
 
-def same(a,b):
+def same(a,b,field=''):
+    # A metric produced by max(0, float_error) can serialize as integer 0.
+    # Only continuous residuals have this exception. Counts stay type-exact.
+    if field=='max_errors' and type(a) is dict and type(b) is dict:
+        return a.keys()==b.keys() and all(
+            type(a[k]) in (int,float) and type(b[k]) in (int,float) and
+            0 <= a[k] and 0 <= b[k] and same(float(a[k]),float(b[k])) for k in a)
     if type(a) is not type(b):
         return False
     if type(a) is dict:
-        return a.keys()==b.keys() and all(same(v,b[k]) for k,v in a.items())
+        return a.keys()==b.keys() and all(same(v,b[k],k) for k,v in a.items())
     if type(a) is list:
         return len(a)==len(b) and all(same(x,y) for x,y in zip(a,b))
     if type(a) is float:
@@ -110,6 +116,12 @@ def controls(data):
     eq(data['362/endpoints']['endpoint_full_probabilities']['11'],data['362/cut']['qutrit_depth_11']['success'])
     for bad in [{},{'x':1,'y':0},{'x':1.1},{'x':float('nan')},{'x':True},{'x':[1.0]}]:
         assert not same({'x':1.0},bad)
+    def error(x):
+        return {'max_errors':{'raw_phase_pair_distance':x}}
+    assert same(error(0),error(3.3306690738754696e-16))
+    for value in (1.1e-9, -1e-12, False, float('nan'), '0'):
+        assert not same(error(0),error(value))
+    assert not same({'counts':{'x':0}},{'counts':{'x':0.0}})
     assert not same([1,2],[1,2,2]) and not same([1,2],[2,1])
 
 def main():

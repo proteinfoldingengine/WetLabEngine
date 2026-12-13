@@ -1,4 +1,4 @@
-name: Genesis Pin 355–362 post-merge audit
+name: Genesis Pin 355–362 portable post-merge audit
 on:
   push:
     branches: [review/uqcf-pr-355-362-20261213]
@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   replay:
-    if: github.event.before == '2050ec5878109dac4e341f68500576404a9c0e9d'
+    if: github.event.before == 'f34a57cfe28362ad4f21f508c3f22b21acab7648'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -34,6 +34,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: postmerge-355-362
+          name: checked-merges-355-362
           path: replay_output/
           if-no-files-found: error
