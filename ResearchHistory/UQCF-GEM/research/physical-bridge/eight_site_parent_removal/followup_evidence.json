@@ -1,0 +1,809 @@
+{
+  "adjacent_numbering_control": [
+    {
+      "actual_calls": [
+        {
+          "after": [
+            15,
+            10,
+            7,
+            8,
+            10,
+            3,
+            1,
+            4
+          ],
+          "before": [
+            15,
+            11,
+            7,
+            8,
+            10,
+            3,
+            1,
+            4
+          ],
+          "call_stack": [
+            "toggle",
+            "join",
+            "clip",
+            "packet_family"
+          ]
+        }
+      ],
+      "numbering": [
+        0,
+        2,
+        5,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "returned_exact_edge_indices": [
+        1
+      ],
+      "returned_path_in_original_sites": [
+        [
+          15,
+          11,
+          7,
+          8,
+          11,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          11,
+          7,
+          8,
+          10,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          10,
+          7,
+          8,
+          10,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          11,
+          7,
+          8,
+          10,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          11,
+          7,
+          8,
+          11,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          11,
+          15,
+          8,
+          11,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          11,
+          15,
+          8,
+          11,
+          3,
+          1,
+          12
+        ],
+        [
+          15,
+          11,
+          15,
+          8,
+          11,
+          2,
+          1,
+          12
+        ],
+        [
+          15,
+          10,
+          15,
+          8,
+          11,
+          2,
+          1,
+          12
+        ],
+        [
+          15,
+          10,
+          15,
+          8,
+          10,
+          2,
+          1,
+          12
+        ]
+      ]
+    },
+    {
+      "actual_calls": [],
+      "numbering": [
+        0,
+        2,
+        1,
+        5,
+        3,
+        4,
+        6,
+        7
+      ],
+      "returned_exact_edge_indices": [],
+      "returned_path_in_original_sites": [
+        [
+          15,
+          11,
+          7,
+          8,
+          11,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          11,
+          7,
+          8,
+          10,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          11,
+          7,
+          8,
+          11,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          11,
+          15,
+          8,
+          11,
+          3,
+          1,
+          4
+        ],
+        [
+          15,
+          11,
+          15,
+          8,
+          11,
+          3,
+          1,
+          12
+        ],
+        [
+          15,
+          10,
+          15,
+          8,
+          11,
+          3,
+          1,
+          12
+        ],
+        [
+          15,
+          10,
+          15,
+          8,
+          11,
+          2,
+          1,
+          12
+        ],
+        [
+          15,
+          10,
+          15,
+          8,
+          10,
+          2,
+          1,
+          12
+        ]
+      ]
+    }
+  ],
+  "archived_sha256": {
+    "compare.py": "d7f8736ef29acd45051964a1be06dcade2c0faff72255caed06e187263f707c9",
+    "engine.py": "6502835186740c437b636cb08a63a446614b196df5dc1ca50a0c7ba07e4f6260",
+    "mechanisms.py": "6a54d4fbb6d26b7f07e08e62e42afabaeb45b12995a5686ec25d13942f85dbdb",
+    "model.py": "3c01f1f348d1d9bc4a4b4ad6b501d41db24b02e54cfe8cd394eeac80152bbee7",
+    "verifier.py": "19f3cb383e3976a72285ad30a0cd5a52a74b4b7f2e9a86653a2f8ecfbaaac150",
+    "verify.py": "8aa98fa05f473a10b81439e06aba4c20f5e97138262ae472dd191591d06fd670"
+  },
+  "by_target": {
+    "1": {
+      "raw_histories_all_frames_rooted": 840,
+      "raw_histories_exact_forward_window_deletion": 840,
+      "raw_histories_rooted_hull_matched_deletion": 840,
+      "raw_histories_with_reversed_forward_window": 840,
+      "raw_parent_deletions": 840,
+      "raw_parent_deletions_with_child_still_holding": 0,
+      "raw_rooted_hull_matched_deletions": 840,
+      "returned_histories_all_frames_rooted": 0,
+      "returned_histories_exact_forward_window_deletion": 0,
+      "returned_histories_rooted_hull_matched_deletion": 0,
+      "returned_parent_deletions": 840,
+      "returned_parent_deletions_with_child_still_holding": 840,
+      "returned_rooted_hull_matched_deletions": 0,
+      "runs": 840
+    },
+    "2": {
+      "raw_histories_all_frames_rooted": 840,
+      "raw_histories_exact_forward_window_deletion": 840,
+      "raw_histories_rooted_hull_matched_deletion": 840,
+      "raw_histories_with_reversed_forward_window": 840,
+      "raw_parent_deletions": 840,
+      "raw_parent_deletions_with_child_still_holding": 0,
+      "raw_rooted_hull_matched_deletions": 840,
+      "returned_histories_all_frames_rooted": 0,
+      "returned_histories_exact_forward_window_deletion": 0,
+      "returned_histories_rooted_hull_matched_deletion": 120,
+      "returned_parent_deletions": 1680,
+      "returned_parent_deletions_with_child_still_holding": 1560,
+      "returned_rooted_hull_matched_deletions": 120,
+      "runs": 840
+    },
+    "3": {
+      "raw_histories_all_frames_rooted": 840,
+      "raw_histories_exact_forward_window_deletion": 840,
+      "raw_histories_rooted_hull_matched_deletion": 840,
+      "raw_histories_with_reversed_forward_window": 840,
+      "raw_parent_deletions": 840,
+      "raw_parent_deletions_with_child_still_holding": 0,
+      "raw_rooted_hull_matched_deletions": 840,
+      "returned_histories_all_frames_rooted": 0,
+      "returned_histories_exact_forward_window_deletion": 120,
+      "returned_histories_rooted_hull_matched_deletion": 120,
+      "returned_parent_deletions": 960,
+      "returned_parent_deletions_with_child_still_holding": 840,
+      "returned_rooted_hull_matched_deletions": 120,
+      "runs": 840
+    },
+    "4": {
+      "raw_histories_all_frames_rooted": 840,
+      "raw_histories_exact_forward_window_deletion": 0,
+      "raw_histories_rooted_hull_matched_deletion": 0,
+      "raw_parent_deletions": 0,
+      "raw_parent_deletions_with_child_still_holding": 0,
+      "raw_rooted_hull_matched_deletions": 0,
+      "returned_histories_all_frames_rooted": 840,
+      "returned_histories_exact_forward_window_deletion": 0,
+      "returned_histories_rooted_hull_matched_deletion": 0,
+      "returned_parent_deletions": 0,
+      "returned_parent_deletions_with_child_still_holding": 0,
+      "returned_rooted_hull_matched_deletions": 0,
+      "runs": 840
+    }
+  },
+  "canonical_profiles": {
+    "child3_q1": {
+      "packet_calls": [
+        [
+          "packet_family",
+          0,
+          1
+        ],
+        [
+          "packet_family",
+          0,
+          2
+        ],
+        [
+          "packet_family",
+          0,
+          3
+        ],
+        [
+          "packet_family",
+          3,
+          2
+        ],
+        [
+          "packet_family",
+          3,
+          1
+        ],
+        [
+          "packet_family",
+          3,
+          0
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ]
+      ],
+      "removal_calls": {
+        "deletion_requested_by_join": 17
+      }
+    },
+    "child3_q2": {
+      "packet_calls": [
+        [
+          "packet_family",
+          0,
+          1
+        ],
+        [
+          "packet_family",
+          0,
+          2
+        ],
+        [
+          "packet_family",
+          3,
+          2
+        ],
+        [
+          "packet_family",
+          3,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ]
+      ],
+      "removal_calls": {
+        "deletion_requested_by_join": 10
+      }
+    },
+    "child3_q3": {
+      "packet_calls": [
+        [
+          "packet_family",
+          0,
+          1
+        ],
+        [
+          "packet_family",
+          3,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ]
+      ],
+      "removal_calls": {
+        "deletion_requested_by_join": 3
+      }
+    },
+    "child3_q4": {
+      "packet_calls": [],
+      "removal_calls": {}
+    },
+    "child4_q1": {
+      "packet_calls": [
+        [
+          "packet_family",
+          0,
+          1
+        ],
+        [
+          "packet_family",
+          0,
+          2
+        ],
+        [
+          "packet_family",
+          0,
+          3
+        ],
+        [
+          "packet_family",
+          3,
+          2
+        ],
+        [
+          "packet_family",
+          3,
+          1
+        ],
+        [
+          "packet_family",
+          3,
+          0
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ],
+        [
+          "shadow",
+          0,
+          3
+        ]
+      ],
+      "removal_calls": {
+        "deletion_requested_by_join": 17
+      }
+    },
+    "child4_q2": {
+      "packet_calls": [
+        [
+          "packet_family",
+          0,
+          1
+        ],
+        [
+          "packet_family",
+          0,
+          2
+        ],
+        [
+          "packet_family",
+          3,
+          2
+        ],
+        [
+          "packet_family",
+          3,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ]
+      ],
+      "removal_calls": {
+        "deletion_requested_by_join": 10
+      }
+    },
+    "child4_q3": {
+      "packet_calls": [
+        [
+          "packet_family",
+          0,
+          1
+        ],
+        [
+          "packet_family",
+          3,
+          2
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ],
+        [
+          "shadow",
+          0,
+          1
+        ]
+      ],
+      "removal_calls": {
+        "deletion_requested_by_join": 3
+      }
+    },
+    "child4_q4": {
+      "packet_calls": [],
+      "removal_calls": {}
+    }
+  },
+  "intervention": {
+    "fixed_pair_presentations": 840,
+    "inserted_prune_windows_with_orphan": 1164,
+    "unmodified_suffix_windows_rooted": 1164
+  },
+  "q3_order_counts": [
+    {
+      "offsite_precedes_parent": false,
+      "returned_exact_deletion": false,
+      "runs": 720
+    },
+    {
+      "offsite_precedes_parent": true,
+      "returned_exact_deletion": true,
+      "runs": 120
+    }
+  ]
+}
