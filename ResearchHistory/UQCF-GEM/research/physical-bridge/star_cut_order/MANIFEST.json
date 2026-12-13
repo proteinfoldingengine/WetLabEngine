@@ -1,0 +1,49 @@
+{
+  "dependencies": [
+    {
+      "bytes": 6403,
+      "git_blob": "6c8eca570cda82b64c0d06775672f33977be430a",
+      "path": "v16.43-star-fiber-classification/graph_producer.py",
+      "sha256": "54eba8cccdf6ae3d1d61a97b0ed74cee971c11e4d427d1b3ebd19e0b9796e20e"
+    },
+    {
+      "bytes": 1951,
+      "git_blob": "ffd513619d182abea2b31bd90c38e12784557bf3",
+      "path": "v16.43-star-fiber-classification/producer.py",
+      "sha256": "e6a0338a682220a59918ccc7e4e4ff42e4ab55f86b6822ec32e771c219cb7376"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 5352,
+      "git_blob": "45166332f09b06bc9fe2b877b0d27d1b16e04609",
+      "path": "RESULT.md",
+      "sha256": "8c8cbd8bd5caee2d55c0fdbdba09a330b750951dc922a1321ea8d7653fdf0e57"
+    },
+    {
+      "bytes": 2443,
+      "git_blob": "66985ce73ad61b86d43e877864f574ad5719b23c",
+      "path": "independent.py",
+      "sha256": "62265ca66d31d41aebc443fb9542bccb24f849ae19dc82e034a78f6c0c9df756"
+    },
+    {
+      "bytes": 7562,
+      "git_blob": "2d67ccfa0b48bb45c21d6feec76b6ab814826ffa",
+      "path": "paths.json",
+      "sha256": "ad181361c99abbf5f1a387c6938f2e1c931b5780c71f0e2cfa8d85b064c4574b"
+    },
+    {
+      "bytes": 1873,
+      "git_blob": "df75f3f773218bf45af7a9395eaa304e24ae4985",
+      "path": "replay.py",
+      "sha256": "41fec446ab2dcd978dee2d8dea4291eb55feb039cdacf30d6e629cd0ee834b40"
+    },
+    {
+      "bytes": 214,
+      "git_blob": "57520046b5a2818994b5269af54aced9072a872b",
+      "path": "results.json",
+      "sha256": "29e9e1005ff396a277c6d234d3548891b3d537ef2f509999204f50b05e202248"
+    }
+  ],
+  "parent": "5ec0c38891cbd412e439cc7c7c2056bdee33190e"
+}
