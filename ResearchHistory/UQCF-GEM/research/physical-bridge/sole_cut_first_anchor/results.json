@@ -1,0 +1,40 @@
+{
+  "controls": {
+    "duplicated": "presentation identities",
+    "invented_alias": "all initializer aliases",
+    "missing": "presentation identities",
+    "precursor_as_post": "cut full physical path",
+    "protected_b": "receipt and physical identity",
+    "receiver_path": "cut full physical path",
+    "substituted": "presentation identities",
+    "wrong_anchor_label": "cut anchor and profile",
+    "wrong_source_label": "receipt and physical identity"
+  },
+  "outcomes": [
+    {
+      "compact_alias": false,
+      "cut_retains_a": false,
+      "direct_retains_a": false,
+      "presentations": 8
+    },
+    {
+      "compact_alias": true,
+      "cut_retains_a": false,
+      "direct_retains_a": true,
+      "presentations": 4
+    },
+    {
+      "compact_alias": true,
+      "cut_retains_a": true,
+      "direct_retains_a": false,
+      "presentations": 4
+    },
+    {
+      "compact_alias": false,
+      "cut_retains_a": true,
+      "direct_retains_a": true,
+      "presentations": 8
+    }
+  ],
+  "presentations": 24
+}

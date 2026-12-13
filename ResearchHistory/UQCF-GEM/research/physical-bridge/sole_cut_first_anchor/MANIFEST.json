@@ -1,0 +1,116 @@
+{
+  "contract": "e54dff84f31683652e241e4c472c329ce692488a",
+  "dependencies": [
+    {
+      "bytes": 4677,
+      "git_blob": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+      "path": "v16.26-consistency-increment-law/engine.py",
+      "sha256": "6502835186740c437b636cb08a63a446614b196df5dc1ca50a0c7ba07e4f6260"
+    },
+    {
+      "bytes": 4579,
+      "git_blob": "91cd1e507e955683e744fbdbb0745cac19d66cb3",
+      "path": "v16.26-consistency-increment-law/verify.py",
+      "sha256": "8aa98fa05f473a10b81439e06aba4c20f5e97138262ae472dd191591d06fd670"
+    },
+    {
+      "bytes": 7925,
+      "git_blob": "1fe52278ce24fe01756eac666add9681e88318d5",
+      "path": "v16.51-ternary-interface/producer.py",
+      "sha256": "84078ff2bae228dbb3a5df553f238bf42622f7a2d05f6db51555000956278fd5"
+    },
+    {
+      "bytes": 1421,
+      "git_blob": "d580719b134032e33399d882b3936174229c2724",
+      "path": "v16.51-ternary-interface/run_campaign.py",
+      "sha256": "27d725f5d63ece7ec71c4204bfea066410b45498cda725bacffff5ef0286fb46"
+    },
+    {
+      "bytes": 251,
+      "git_blob": "973244d0eb8a48bcb2464870377139cf4e9870c6",
+      "path": "v16.52-recursive-ternary-composition/coverage.py",
+      "sha256": "af32c777264d094f044727d581fafe90d37b2888f69e68e42ad9499b18244c67"
+    },
+    {
+      "bytes": 8564,
+      "git_blob": "90108c926299ca7cb66dca6acc4530bafcdb4a7e",
+      "path": "v16.52-recursive-ternary-composition/producer.py",
+      "sha256": "be2e9d565127a97a5c40b8dc90b4c7e317001e738e240edfaf994f08b2adbc17"
+    },
+    {
+      "bytes": 1469,
+      "git_blob": "ec19bbe6686fd9500135d01a0c58dc1af5bedd85",
+      "path": "v16.52-recursive-ternary-composition/run_campaign.py",
+      "sha256": "e6a656f05ce2ba46c5f210ef30b45af4b3645ec18965f50629b68c7914759dff"
+    },
+    {
+      "bytes": 7498,
+      "git_blob": "93fb1a7f40e304fc8fd05767a086b912cf4288a6",
+      "path": "v16.52-recursive-ternary-composition/verifier.py",
+      "sha256": "c470ae1fc854465d088157c2ea95e81d9a5ade25fd18122ef224e61cb314b6bc"
+    },
+    {
+      "bytes": 16406,
+      "git_blob": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "path": "v16.53-four-child-boundary/producer.py",
+      "sha256": "c134d1de7b9e16495a07ab2dc1e7a1ed3b4e7bc4661776ca20961e606732d4a8"
+    },
+    {
+      "bytes": 1650,
+      "git_blob": "6d09f058232fcda6166b303abb0559bc3d9d9f5b",
+      "path": "v16.53-four-child-boundary/run_campaign.py",
+      "sha256": "48ca7cf4698a8d74c5d1d5e867b5010de7539f5bfd4f5b46d378bbcf51a11344"
+    },
+    {
+      "bytes": 1515,
+      "git_blob": "528d40b034d670b1ace3c4d75d84d62df3cef923",
+      "path": "v16.54-parent-support-connectivity/inherited_binding.py",
+      "sha256": "5d95155c79cf5fc3a9126a9b21d6805188a4fad9ceb9423903a28674d777ea43"
+    },
+    {
+      "bytes": 18707,
+      "git_blob": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+      "path": "v16.54-parent-support-connectivity/mechanisms.py",
+      "sha256": "6a54d4fbb6d26b7f07e08e62e42afabaeb45b12995a5686ec25d13942f85dbdb"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 3093,
+      "git_blob": "2d1c7852e398c68cd3d3c16bfd698f7fe8c7186b",
+      "path": "CONTRACT.md",
+      "sha256": "5c9f7b9d962b6ae7665b2f899435c506b46492c94e66bffcf47cbd3c329bddfe"
+    },
+    {
+      "bytes": 9393,
+      "git_blob": "0ea1f6f177891daa05da6497af6f330886f10624",
+      "path": "RESULT.md",
+      "sha256": "f7495a97d667f2285a7701afea1359e9daf07991aa5fe3e012b32a0f2150fa09"
+    },
+    {
+      "bytes": 7064,
+      "git_blob": "5ee8b4abe7162a9945a098ae9fb4b550ef426279",
+      "path": "independent.py",
+      "sha256": "a4eef9e76bf17fc3678a8aaec8c7d820835a237728d89a7b10e62716d8185517"
+    },
+    {
+      "bytes": 16302,
+      "git_blob": "74e0e85a24422d4592ffd2f7cbc8f8a3eb1fbd38",
+      "path": "paths.json",
+      "sha256": "aedab5467b6c82452dd5cf645f2457035fac2aa56299168b5fafe5f2f90a727b"
+    },
+    {
+      "bytes": 3757,
+      "git_blob": "c80c1296ee9cb945c506d31de42acc0a895dc8dd",
+      "path": "replay.py",
+      "sha256": "dedbc1ddfa0f25dd3c2d020ee650e2faf29497a114d7304190832be3fd73a276"
+    },
+    {
+      "bytes": 1027,
+      "git_blob": "8c1d296be95d5802a199d2921999247793880eb7",
+      "path": "results.json",
+      "sha256": "5bb95a53788f00c7eaf2b8a7d05f8b612c84984bfe5b2e8500eda47ae9ea9173"
+    }
+  ],
+  "parent": "ff082f72c75b3dd9a2aefaa9e5d746d743a9c252"
+}
