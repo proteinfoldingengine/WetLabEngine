@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "averaged_full_rank": 13,
+    "averaged_replacement_mixed": 12,
+    "averaged_replacement_ppt": 12,
+    "common_rotation": 13,
+    "full_entanglement": 13,
+    "identity_for_all_inputs": 13,
+    "nonpositive_partial_transpose_effect": 13,
+    "trace": 13
+  },
+  "max_error": 3.552713678800501e-14,
+  "qutrit_depth_11": {
+    "averaged_choi_minimum": 0.11065539989281198,
+    "averaged_pt_minimum": 0.11099718330653632,
+    "averaged_weight": 0.002192315908327991,
+    "effect_pt_minimum": -0.4094406298635909,
+    "success": 0.0021203833756773807
+  },
+  "qutrit_replacement": {
+    "averaged_choi_minimum": 0.11111111111111104,
+    "averaged_pt_minimum": 0.11111111111111105,
+    "averaged_weight": 0.0021923159083279916,
+    "effect_pt_minimum": -0.4094406298635909,
+    "success": 0.0021923159083279925
+  }
+}
