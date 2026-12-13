@@ -1,0 +1,39 @@
+# Native record recontact obstruction: reciprocal writer and indistinguishable first-call completions
+
+December 13, 2026. Continuation of Aaron's first-record physical exclusion objective, PR365–367, first-missing-record frontier (601dd876fe30336300d11df332edc89bcb05daca) and the record-frame thread entry 7681230346. Author research, independent review pending; native bridge NOT_DERIVED.
+
+## 1. Test the archived active/record writer rather than inventing an inverse
+
+Pinned source: event_commutant_handoff.py at 33710b92f7d89e6bdc73c31d49f0fe50c6010c38, Git blob 69d7dda4c9807cb82458e47257eb152f951479e3. Inspect local_writer_fixed_order, global_writer(record_blocks,target_block), record_projector and result_packet. The source preserves a previously occupied block when another block is supplied as target. It does not forbid reusing the earlier target.
+
+General finite-dimensional unitary block identity on a direct sum of record and active sectors: U=[[A,B],[C,D]]. Unitarity gives BB†=I-AA† and C†C=I-A†A. Since A is square these have identical eigenvalues, hence the two cross-transfer blocks share nonzero singular values. If either vanishes, both vanish. This is ordinary unitary linear algebra, not a new fundamental theorem or a statement about arbitrary open-system tensor-factor channels. In particular a unitary that preserves a specified record subspace for every input cannot simultaneously transfer active amplitude into it.
+
+The original local writer in the fixed record/active order is W=[[sqrt(I-MM†),M],[-Q M†,Q sqrt(I-M†M)]], where M=[[1/2,-1/3],[0,2/3]] and Q=M(M†M)^(-1/2). This follows by multiplying the source's oriented_handoff_unitary by its swap. Thus B=M and C=-Q M†. M has determinant 1/3. Both cross-transfer squared singular values are exactly (29 +/- sqrt(265))/72. The reverse transfer of any normalized state supported entirely on the old record has probability between 0.17668304727639297 and 0.6288725082791626 when measured in the active sector after the unchanged local writer. For an arbitrary unknown record qubit (including reference), active-sector projection followed by the success filter F=sqrt(lambda_min) C^(-1) produces the exact identity map with uniform success lambda_min. No filter or sector projection is claimed to be invoked natively. This success is optimal under the specified one-transfer filter interface since F†F<=I requires p<=lambda_min. The old-record projector commutator with W has Frobenius norm sqrt(29/18), not zero.
+
+For two record blocks, the inherited global writer with target 1 acts as identity on old block 0; the writer with target 0 does not. These writers are related by swapping the two block labels. Both target values are accepted by the source. A first write from active followed by a different-target write preserves the first block exactly, while the same-target call can reuse it. The exact positive transfer bounds above concern inputs confined to the old record, not arbitrary superpositions with residual active amplitude where interference can cancel. Target availability, target selection, and enactment remain supplied.
+
+## 2. Exact full-stopped-instrument completion countermodel (not the same model as the direct-sum writer)
+
+Use PR365's five original stopped Kraus matrices from its frozen native_closure_entry/receiver.py at 728d6aabd37a9768fd86a9e9d2c706f96b7740ac. V stacks all five on the 5x3 record/carrier space. J maps a qutrit input to the blank record |0> tensor input. V†V=J†J=I and J†V=K0=P_z. Write E=J restricted to span(x,u), H=V restricted to span(x,u). Their columns are orthonormal and mutually orthogonal. Vz=Jz.
+
+The following unitary extension is exact on the entire qutrit, preserving the complete five-label instrument and its coherent dilation:
+    U2=I-EE†-HH†+EH†+HE†.
+It is an involution, U2 J=V and U2^2=I. A second application of the SAME unitary on the SAME record restores the full input, including any untouched reference. No inverse gate added. This is an authored unitary completion compatible with the archived first-call isometry; the archive does not implement or invoke it.
+
+There is a different extension of exactly the same first-call V. Let Z embed the five-dimensional record with carrier fixed at z. Choose two orthonormal columns G in the range of Z orthogonal to J and V. Such a G exists: the only restrictions on the five record coordinates are orthogonality to tag 0 and at most two other anchor components from Vx,Vu. Then
+    U3=I-EE†-HH†-GG†+HE†+GH†+EG†.
+It cycles E->H->G->E, fixes Jz, satisfies U3 J=V and U3^3=I. Both extensions give identical first-call labelled effects, conditional output states and coherent correlations for all inputs, not just identical reduced channels. But after a second use, U2 returns the state to its carrier, while U3 anchors the carrier and keeps the state entirely in coherent record modes. After a third U3 use it returns.
+
+For logical phase partners (z+x)/sqrt(2) and (z-x)/sqrt(2), the carrier trace distances at calls 0,1,2,3,4 are (1,0,1,0,1) for U2 and (1,0,0,1,0) for U3. All joint reference states are preserved by each full completion. These countermodels show that even specifying the entire first instrument does not determine the subsequent connectivity. They do not show that either completion is physically enacted.
+
+## 3. Why finite reversible recurrence matters
+
+For any fixed finite-dimensional unitary, diagonalization and simultaneous approximation of its eigenphases imply that positive powers come arbitrarily close to identity. Hence if the same closed finite writer can recur on the same record, a strictly positive separation from an earlier global state cannot persist on every future iteration. More generally a fixed menu of repeatable finite-dimensional unitary operations contains approximate inverses in its forward-word closure, by approximating each inverse with positive powers. A supplied physical restriction on menus, unbounded new factors, loss of local access, or nonunitary full-state dynamics can evade that premise. This is the standard finite-dimensional unitary recurrence argument, not a new physical arrow or a claim of exact finite recurrence for generic unitaries. For the original W, scanning 100000 positive powers found W^91992 within 0.006663024657185509 operator norm of identity. This is just a finite numerical control; the general approximation statement follows independently from compactness.
+
+## Evidence and limits
+
+Local NumPy execution: 2330 numerical assertions, maximum residual 3.3306690738754696e-16, 256 random complex input tests in each of the direct-sum and qutrit/reference families; recurrence scan as above. Source equations independently reconstructed from the pinned source and explicit stopped Kraus formulas; no unchanged stock runtime import or hash-verified local source claim. Run OPENBLAS_NUM_THREADS=1 python audit.py. The output is result.json. The stopped completions are authored countermodels, not inherited operators. No independent acceptance, new PR, CI, merge or physical experiment. Gemini review credit blocker unchanged in latest inspected thread.
+
+## Scientific consequence
+
+The missing physical rule is not another record writer: both first-record preservation and first-record recontact are consistent with the inherited reversible writer and the same initial event. A source-derived interaction domain must constrain which target or record can participate, and why that restriction remains stable under every permitted continuation. Test whether an existing occurrence-generated relation supplies a native restriction before target selection, rather than introducing a fresh-block convention or assuming records are classical. A candidate must withstand both the reciprocal transfer control and the indistinguishable first-call completions. Native bridge NOT_DERIVED.
