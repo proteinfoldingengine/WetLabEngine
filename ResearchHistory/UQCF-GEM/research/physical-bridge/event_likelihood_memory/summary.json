@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "different_alpha_pairs": 586,
+    "equal_alpha_pairs": 170,
+    "events": 10668,
+    "focus_frame_checks": 2,
+    "fresh_action_comparisons": 756,
+    "future_word_checks": 600,
+    "general_cases": 96,
+    "groups": 702,
+    "inverse_reconstructions": 192,
+    "kraus_word_products": 2944,
+    "last_pair_checks": 756,
+    "multilast_groups": 486,
+    "quadrature_branch_calls": 12768,
+    "sequential_calls": 2944,
+    "words": 2940
+  },
+  "external_review": false,
+  "focus": [
+    {
+      "alpha": "4/21",
+      "frame": "identity",
+      "last_density": "7/12",
+      "tail": "26/63",
+      "weight": "7/8",
+      "word": "001"
+    },
+    {
+      "alpha": "16/21",
+      "frame": "identity",
+      "last_density": "7/6",
+      "tail": "34/63",
+      "weight": "7/8",
+      "word": "010"
+    },
+    {
+      "alpha": "4/21",
+      "frame": "complex",
+      "last_density": "7/12",
+      "tail": "26/63",
+      "weight": "7/8",
+      "word": "001"
+    },
+    {
+      "alpha": "16/21",
+      "frame": "complex",
+      "last_density": "7/6",
+      "tail": "34/63",
+      "weight": "7/8",
+      "word": "010"
+    }
+  ],
+  "focus_gap": "8/63",
+  "github_execution": false,
+  "maximum_residual": 1.4210854715202004e-14,
+  "native_bridge_status": "NOT_DERIVED",
+  "result_bytes": 354305,
+  "result_git_blob": "6bc8030ca4e3b2eac5b85c98d3fc8c5452266332",
+  "result_sha256": "37433d8cc68199644a4d1b0757c58dd038c449f103a0387cbea759d6c275f7f4",
+  "scope_commit": "7d2098b67bee7f18ccfb17d6ff71e3421e6d8b1a",
+  "source_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+  "status": "PASS"
+}
