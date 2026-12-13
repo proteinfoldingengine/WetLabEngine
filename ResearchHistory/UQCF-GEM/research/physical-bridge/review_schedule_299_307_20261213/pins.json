@@ -1,0 +1,288 @@
+{
+  "archive": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "source_files": [
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/pruning_response.py",
+      "blob": "937325efc761d988d3cf34eb3378035a610e0773",
+      "stage": [
+        {
+          "pr": 299,
+          "path": "pruning_response.py"
+        }
+      ]
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/producer.py",
+      "blob": "0501a1b32c0a660646ff95ecbb8a37a8f2e04b80",
+      "stage": []
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/feasibility.py",
+      "blob": "9e995e21c9a477034a2fd4be615e28a2551b0bf9",
+      "stage": []
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/lineage.py",
+      "blob": "e95e3e978779164dd91f09b80e3389247e6320c2",
+      "stage": [
+        {
+          "pr": 301,
+          "path": "lineage.py"
+        }
+      ]
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/enumerate_cases.py",
+      "blob": "6f2d77d0ceb706acb19cc9adbac0ac6ccded7e65",
+      "stage": [
+        {
+          "pr": 301,
+          "path": "enumerate_cases.py"
+        }
+      ]
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/produce_certificates.py",
+      "blob": "a056d636900db6ab8f9a7775dd75e7dd190e6fe8",
+      "stage": []
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/foundational-closure-verification/verify_certificates.py",
+      "blob": "d6d928982a65c1f72b4b9d3fc7e93c30653fed5f",
+      "stage": []
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/engine.py",
+      "blob": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+      "stage": [
+        {
+          "pr": 306,
+          "path": "v16.26-consistency-increment-law/engine.py"
+        }
+      ]
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.26-consistency-increment-law/verify.py",
+      "blob": "91cd1e507e955683e744fbdbb0745cac19d66cb3",
+      "stage": [
+        {
+          "pr": 306,
+          "path": "v16.26-consistency-increment-law/verify.py"
+        }
+      ]
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.27-increment-attribution-closure/engine.py",
+      "blob": "48f132d141167d9cd85ff79ec41720b5dca4f8bb",
+      "stage": [
+        {
+          "pr": 306,
+          "path": "v16.27-increment-attribution-closure/engine.py"
+        }
+      ]
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.27-increment-attribution-closure/verify.py",
+      "blob": "f87d85f5882408af2e6725f0cc8802747e69a4a4",
+      "stage": [
+        {
+          "pr": 306,
+          "path": "v16.27-increment-attribution-closure/verify.py"
+        }
+      ]
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.34-fiber-component-invariant/producer.py",
+      "blob": "2de7a5016f93ca8b664921e1a7f44486396e18a5",
+      "stage": []
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.28-diamond-attribution-closure/producer.py",
+      "blob": "36c894db328c0865007df3ca273ddb059475fe4a",
+      "stage": []
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.30-interaction-component-closure/producer.py",
+      "blob": "6eb31eeb51386e7c92c64cd8ad48372eadcfa61d",
+      "stage": []
+    },
+    {
+      "path": "ResearchHistory/UQCF-GEM/demos/v16.31-global-component-factorization/producer.py",
+      "blob": "92535851f622fbfa106ea732610e0247c7b0e506",
+      "stage": []
+    }
+  ],
+  "pins": [
+    {
+      "pr": 299,
+      "head": "3a3804ed4cff9df0421566e1d8afeb3181b0193f",
+      "base": "7fa34e23213160dc09d56ea4432b077a66e30685",
+      "dir": "p1_access_consumer",
+      "program": "access_audit.py",
+      "result": "results_summary.json",
+      "files": {
+        "README.md": null,
+        "access_audit.py": "169129e83c428d172d02dd77461cdb984c6a7796",
+        "results_summary.json": "cc39e1aecf9776123712e25233e49a3a70c6de41"
+      },
+      "compare_keys": [
+        "counts"
+      ],
+      "args": [
+        "pruning_response.py"
+      ]
+    },
+    {
+      "pr": 300,
+      "head": "b1a2c4418d4d72e041a5d0df5263322c45c1a13f",
+      "base": "3a3804ed4cff9df0421566e1d8afeb3181b0193f",
+      "dir": "p1_consumer_event_memory",
+      "program": "replay.js",
+      "result": "results_summary.json",
+      "files": {
+        "README.md": null,
+        "replay.js": "9ba9b9ee7a8e98910358108494bce2f013cef1ac",
+        "results_summary.json": "3ae9aaca823f0a27d9115eb7df3c58a948c4aa53"
+      },
+      "compare_keys": [
+        "counts"
+      ],
+      "args": []
+    },
+    {
+      "pr": 301,
+      "head": "8843a354ca7df7b63ed13ba03aaef3f43105ef56",
+      "base": "b1a2c4418d4d72e041a5d0df5263322c45c1a13f",
+      "dir": "p1_record_continuity",
+      "program": "audit.py",
+      "result": "results_summary.json",
+      "files": {
+        "README.md": null,
+        "audit.py": "40e5e3d001a58a349978d3a5a674da2466c18865",
+        "results_summary.json": "4f0cc8d273557e0e2ea3e85b64f16a730bc9285e"
+      },
+      "compare_keys": [
+        "original_counts",
+        "original_instances",
+        "relabeled_instances"
+      ],
+      "args": []
+    },
+    {
+      "pr": 302,
+      "head": "9bc27189b8ca32de94b993af464cd08e95908c0d",
+      "base": "8843a354ca7df7b63ed13ba03aaef3f43105ef56",
+      "dir": "relational_access_rank",
+      "program": "access_rank.py",
+      "result": "result.json",
+      "files": {
+        "README.md": null,
+        "access_rank.py": "83c801ff4ed0189004670d77e4cfbfbf028eb8e5",
+        "result.json": "021cc8eedb0b7de6eaa3aada046e0a2762a25756"
+      },
+      "compare_keys": [
+        "counts",
+        "gain_rank_histogram"
+      ],
+      "args": []
+    },
+    {
+      "pr": 303,
+      "head": "06cdc3faa78a84407eefb8116d83c97625443f1c",
+      "base": "9bc27189b8ca32de94b993af464cd08e95908c0d",
+      "dir": "relational_operation_access",
+      "program": "audit.js",
+      "result": "results_summary.json",
+      "files": {
+        "README.md": null,
+        "audit.js": "e8498b39bb6eb46e519df4e67dbf42c6ac0ae735",
+        "results_summary.json": "1b0cf9bb73074eca59c25c1f10f1b23043098d05"
+      },
+      "compare_keys": [
+        "counts",
+        "receiver_pair_checks",
+        "transport_checks"
+      ],
+      "args": []
+    },
+    {
+      "pr": 304,
+      "head": "2e77bb6a1e566310d0f50a2bfc8e63683be60a3c",
+      "base": "06cdc3faa78a84407eefb8116d83c97625443f1c",
+      "dir": "completion_access",
+      "program": "audit.js",
+      "result": "result.json",
+      "files": {
+        "README.md": null,
+        "audit.js": "a7ff52a93848daf44c6c7d22f1b1699fcf5a984d",
+        "result.json": "fe1ab04fb05407a6805e2a4520d720d6c1a7251a"
+      },
+      "compare_keys": [
+        "stats",
+        "comparisons",
+        "transports",
+        "star_controls"
+      ],
+      "args": []
+    },
+    {
+      "pr": 305,
+      "head": "6a42c07f092350fbdfada1c86d2a865b8066822f",
+      "base": "2e77bb6a1e566310d0f50a2bfc8e63683be60a3c",
+      "dir": "relational_precedence",
+      "program": "audit.js",
+      "result": "result.json",
+      "files": {
+        "README.md": null,
+        "audit.js": "ffa540c154753556c09815d4bac2992d51627b19",
+        "result.json": "8c08d8e295c4b0002f9b4c4da26daef3b4e79fab"
+      },
+      "compare_keys": [
+        "counts",
+        "deficitHist"
+      ],
+      "args": []
+    },
+    {
+      "pr": 306,
+      "head": "614811f2ebe06ec372fb39a1de882976c325e8d4",
+      "base": "6a42c07f092350fbdfada1c86d2a865b8066822f",
+      "dir": "local_trigger_handoff",
+      "program": "audit.py",
+      "result": "result.json",
+      "files": {
+        "README.md": null,
+        "audit.py": "ce6410578719e9a1548810f1728c345b5100cfd5",
+        "result.json": "7b2b64188bda6e8c00907072489619597a77391d"
+      },
+      "compare_keys": [
+        "counts",
+        "transitions",
+        "masked_local_trigger",
+        "fixed"
+      ],
+      "args": []
+    },
+    {
+      "pr": 307,
+      "head": "2d4ce6a8e1208be2864f7041cc7dd040d658254e",
+      "base": "614811f2ebe06ec372fb39a1de882976c325e8d4",
+      "dir": "collective_event_frontier",
+      "program": "audit.js",
+      "result": "result.json",
+      "files": {
+        "README.md": null,
+        "audit.js": "657227de4b3bff6fd0c9c4e1158568d36cd1235b",
+        "result.json": "120c6e8455a798770b2aeb8634c119ef3edf9369"
+      },
+      "compare_keys": [
+        "counts",
+        "hyper",
+        "minimal_witnesses",
+        "fixed"
+      ],
+      "args": []
+    }
+  ],
+  "notes": "PR308 excluded: explicit no-Gemini/draft-unmerged hold at https://github.com/proteinfoldingengine/WetLabEngine/pull/308#issuecomment-7649714848. No physical promotion. Compare declared result fields for summary-only publications."
+}
