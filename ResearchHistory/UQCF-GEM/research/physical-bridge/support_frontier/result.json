@@ -1,0 +1,274 @@
+{
+  "counts": {
+    "actual_loss_plane": 1,
+    "actual_state_support": 400,
+    "algebra_dimension": 480,
+    "common_line": 1200,
+    "commutant_dimension": 480,
+    "generic_prefixes": 480,
+    "interior_target_pairs": 600,
+    "new_line_phase_gap": 1,
+    "new_support_line": 1,
+    "outside_tilt_rejections": 120,
+    "pair_phase_blind": 5,
+    "phase_sensitive_density_gap": 1,
+    "principal_angle": 1200,
+    "reachable_target": 1200,
+    "reconvergent_preparation": 2,
+    "restricted_algebra": 24,
+    "restricted_common_line": 24,
+    "restricted_prefixes": 24,
+    "same_current_density": 32,
+    "same_current_output": 32,
+    "same_next_support": 32,
+    "sharp_bound_attained": 120,
+    "single_direction_change": 1200,
+    "stock_algebra_calls": 10,
+    "stock_algebra_dimension": 9,
+    "stock_branch_calls": 1813,
+    "stock_intersection_calls": 1201,
+    "stock_kraus_calls": 1747,
+    "stock_state_update": 1745,
+    "third_full_algebra": 1,
+    "third_support_agrees": 1,
+    "third_support_effect_gap": 1,
+    "two_direction_rejections": 96,
+    "union_dimension": 480
+  },
+  "focus": {
+    "distinct_previous_support_gap": 0.26018760961511483,
+    "max_angle_degrees": 19.47122063449069,
+    "max_sin": 0.3333333333333333,
+    "new_line_phase_gap": 0.7999999999999988,
+    "pair_algebra": 5,
+    "phase_sensitive_density_gap": 0.5999999999999993,
+    "t_at_max": 0.3333333333333333,
+    "third_support_effect_gap": -0.08000000000000027,
+    "third_support_output_distance": 0.7400555041628125,
+    "triple_algebra": 9
+  },
+  "max_errors": {
+    "actual_loss_plane": 2.9893669801409083e-16,
+    "actual_state_support": 5.462831123207318e-15,
+    "algebra_dimension": 0,
+    "common_line": 1.3216540945756625e-10,
+    "commutant_dimension": 0,
+    "new_line_phase_gap": 1.2212465839821472e-15,
+    "new_support_line": 1.2870920824865567e-14,
+    "pair_phase_blind": 5.551115123125783e-17,
+    "phase_sensitive_density_gap": 7.771561172376096e-16,
+    "principal_angle": 7.625844400394044e-15,
+    "reachable_target": 1.941584784406973e-14,
+    "reconvergent_preparation": 6.681087278591544e-16,
+    "restricted_algebra": 0,
+    "restricted_common_line": 5.109656776488146e-16,
+    "same_current_density": 5.551115123125783e-16,
+    "same_current_output": 6.086481946107166e-16,
+    "same_next_support": 4.202765112678135e-15,
+    "sharp_bound_attained": 5.551115123125783e-16,
+    "single_direction_change": 0,
+    "stock_algebra_dimension": 0,
+    "stock_state_update": 6.060709833292631e-16,
+    "third_full_algebra": 0,
+    "third_support_agrees": 1.1542866931282166e-15,
+    "third_support_effect_gap": 2.651347637902923e-16,
+    "union_dimension": 0
+  },
+  "pins": {
+    "subspace_holonomy.py": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5",
+    "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+  },
+  "profiles": {
+    "3": [
+      [
+        0,
+        2,
+        2,
+        5
+      ],
+      [
+        1,
+        3,
+        5,
+        2
+      ],
+      [
+        2,
+        3,
+        9,
+        1
+      ],
+      [
+        3,
+        3,
+        9,
+        1
+      ]
+    ],
+    "4": [
+      [
+        0,
+        2,
+        2,
+        8
+      ],
+      [
+        1,
+        3,
+        6,
+        3
+      ],
+      [
+        2,
+        4,
+        16,
+        1
+      ],
+      [
+        3,
+        4,
+        16,
+        1
+      ],
+      [
+        4,
+        4,
+        16,
+        1
+      ]
+    ],
+    "5": [
+      [
+        0,
+        2,
+        2,
+        13
+      ],
+      [
+        1,
+        3,
+        6,
+        6
+      ],
+      [
+        2,
+        4,
+        17,
+        2
+      ],
+      [
+        3,
+        5,
+        25,
+        1
+      ],
+      [
+        4,
+        5,
+        25,
+        1
+      ],
+      [
+        5,
+        5,
+        25,
+        1
+      ]
+    ],
+    "6": [
+      [
+        0,
+        2,
+        2,
+        20
+      ],
+      [
+        1,
+        3,
+        6,
+        11
+      ],
+      [
+        2,
+        4,
+        17,
+        5
+      ],
+      [
+        3,
+        5,
+        26,
+        2
+      ],
+      [
+        4,
+        6,
+        36,
+        1
+      ],
+      [
+        5,
+        6,
+        36,
+        1
+      ],
+      [
+        6,
+        6,
+        36,
+        1
+      ]
+    ],
+    "7": [
+      [
+        0,
+        2,
+        2,
+        29
+      ],
+      [
+        1,
+        3,
+        6,
+        18
+      ],
+      [
+        2,
+        4,
+        17,
+        10
+      ],
+      [
+        3,
+        5,
+        26,
+        5
+      ],
+      [
+        4,
+        6,
+        37,
+        2
+      ],
+      [
+        5,
+        7,
+        49,
+        1
+      ],
+      [
+        6,
+        7,
+        49,
+        1
+      ],
+      [
+        7,
+        7,
+        49,
+        1
+      ]
+    ]
+  },
+  "scope": "Conditional support-image frontier and generated-algebra dimensions. Mathematical history retention and every weak call are supplied. No native caller, physical availability, new participant or ambient dimension derived."
+}
