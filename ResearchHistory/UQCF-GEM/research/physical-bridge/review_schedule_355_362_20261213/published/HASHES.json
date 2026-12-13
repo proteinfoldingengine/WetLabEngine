@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "review_artifact_zip": "15ea8abd689c953de36eeade692a82e16a23bc29b63eea38ea5e3a80d189b40d",
+    "replay_artifact_zip": "8358dba48f1aa75a8b53bd9888277439d4890468051ab81710aca5b79b221ac9",
+    "review_manifest": "7e02e7136b656e0be8479dfa3100795bd4ae46a9b18db6adcef651951eda9d77",
+    "normalized_verdicts": "3dcb1f9f494817333b1d02ac6d45c73238282f1790324bc18b74649e70ad5b41",
+    "raw_response": "9ddb1e76677933a12569267b1e16b05b4e94d1d8f890f81b3fff16fff6b0f289",
+    "review_packet": "bc1e52fae028432cc382e840841100f2df256368fc5de69ff8ae9c0543bf4767",
+    "replay_report": "8ec3feaffc1e8350408d2c6e29d7f8553972634c3c2c6a4b0e190d22db67f4b3"
+  },
+  "workflow_run": 49138546487,
+  "workflow_commit": "ec9c4b2ff8ebd9440b6edcee2841bcb598637e01",
+  "review_job": 151158096001,
+  "replay_job": 151157867924,
+  "review_artifact": 16686611197,
+  "replay_artifact": 16686173927,
+  "model": "gemini-3.1-pro-preview"
+}
