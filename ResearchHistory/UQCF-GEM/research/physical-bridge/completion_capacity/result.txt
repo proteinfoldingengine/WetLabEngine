@@ -1,0 +1,20 @@
+full unread input diagonal [1, 0, 0] readings [11/18, 11/18, 17/27] extra active weight 11/18
+full unread input diagonal [0, 1, 0] readings [11/18, 11/18, 17/27] extra active weight 13/36
+full unread input diagonal [0, 1/2, 1/2] readings [25/36, 25/36, 37/54] extra active weight 7/24
+full unread input diagonal [1/3, 1/3, 1/3] readings [2/3, 2/3, 2/3] extra active weight 43/108
+length 2 counts {'below_1': 1} examples {'below_1': ((0, 0), '0')}
+length 3 counts {'below_1': 3} examples {'below_1': ((0, 0, 0), '0')}
+length 4 counts {'below_1': 7, 'above_1': 2} examples {'below_1': ((0, 0, 0, 0), '0'), 'above_1': ((0, 1, 2, 0), '43/36')}
+length 5 counts {'below_1': 15, 'above_1': 12} examples {'below_1': ((0, 0, 0, 0, 0), '0'), 'above_1': ((0, 0, 1, 2, 0), '43/36')}
+length 6 counts {'below_1': 31, 'above_1': 50} examples {'below_1': ((0, 0, 0, 0, 0, 0), '0'), 'above_1': ((0, 0, 0, 1, 2, 0), '43/36')}
+length 7 counts {'below_1': 63, 'above_1': 180} examples {'below_1': ((0, 0, 0, 0, 0, 0, 0), '0'), 'above_1': ((0, 0, 0, 0, 1, 2, 0), '43/36')}
+length 8 counts {'below_1': 127, 'above_1': 602} examples {'below_1': ((0, 0, 0, 0, 0, 0, 0, 0), '0'), 'above_1': ((0, 0, 0, 0, 0, 1, 2, 0), '43/36')}
+completion fixture 2 1 (43/36, 7/36)
+completion fixture 2 2 (43/36, 0)
+completion fixture 2 1 (3/4, 0)
+completion fixture 2 1 (0, 0)
+completion fixture 2 1 (2, 1)
+completion fixture 2 2 (2, 0)
+completion fixture 3 1 (251/144, 107/144)
+completion fixture 3 2 (251/144, 0)
+PASS: exact rational audit; no native completion derived.
