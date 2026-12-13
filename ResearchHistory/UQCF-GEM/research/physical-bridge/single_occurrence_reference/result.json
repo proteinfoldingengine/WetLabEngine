@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "basis_isometry": 1,
+    "conditional_tag": 131,
+    "constant_anchor": 9,
+    "constant_reference": 9,
+    "convex_posterior": 64,
+    "convex_weights": 64,
+    "disturbance": 16,
+    "focus_mixture": 1,
+    "intact_pair": 16,
+    "one_selected_slot": 1,
+    "original_fourth": 9,
+    "original_high_modes": 9,
+    "pair_with_prior_tag": 131,
+    "prior_marginal": 1,
+    "quiet_false_positive": 4,
+    "reference_channel": 16,
+    "reference_distance": 4,
+    "retained_channel": 16,
+    "second_operand_fifth": 9
+  },
+  "fifth_harmonic": 0.0036450740219987655,
+  "focus_tag_shift": 0.15013908208829374,
+  "full_swap_pair_distance": 0.7212752122485487,
+  "inherited_replay_max_residual": 7.105427357601002e-15,
+  "max_residual": 3.195306985882381e-15,
+  "quiet_guard_probability": {
+    "0.0": 0.0,
+    "0.1": 0.005511463844797178,
+    "0.5": 0.027557319223985893,
+    "1.0": 0.05511463844797177
+  },
+  "source_blob": "22344bc87078f992bade8ed5ead9e297a0d144b9"
+}

@@ -1,0 +1,67 @@
+{
+  "altered_input_eigenvalues": [
+    0.14874975582558908,
+    0.8512502441744109
+  ],
+  "cases": {
+    "before_transport_altered": {
+      "actual_closure_weights": [
+        0.10119047619047611,
+        0.12878787878787865
+      ],
+      "old_carrier_shift": 0.14315199795486094,
+      "original_readings_after": [
+        0.5454545454545452,
+        0.36363636363636365,
+        0.12121212121212088
+      ],
+      "original_readings_before": [
+        0.42857142857142855,
+        0.39285714285714296,
+        0.2380952380952378
+      ],
+      "preparation_weight": 0.867217076903551,
+      "prior_distance": 7.850462293418875e-17
+    },
+    "before_transport_original": {
+      "actual_closure_weights": [
+        0.10119047619047615,
+        0.12878787878787867
+      ],
+      "old_carrier_shift": 0.14315199795486094,
+      "original_readings_after": [
+        0.5454545454545453,
+        0.3636363636363636,
+        0.12121212121212074
+      ],
+      "original_readings_before": [
+        0.42857142857142866,
+        0.392857142857143,
+        0.23809523809523775
+      ],
+      "preparation_weight": 0.6363636363636365,
+      "prior_distance": 0.1045786867955539
+    },
+    "settled_original": {
+      "actual_closure_weights": [
+        0.0,
+        0.0
+      ],
+      "old_carrier_shift": 3.3306690738754696e-16,
+      "original_readings_after": [
+        0.0,
+        0.4999999999999998,
+        0.6666666666666661
+      ],
+      "original_readings_before": [
+        0.0,
+        0.5000000000000001,
+        0.6666666666666665
+      ],
+      "preparation_weight": 0.6363636363636364,
+      "prior_distance": 3.925231146709437e-17
+    }
+  },
+  "comparisons": 36,
+  "max_residual": 1.7763568394002505e-15
+}
