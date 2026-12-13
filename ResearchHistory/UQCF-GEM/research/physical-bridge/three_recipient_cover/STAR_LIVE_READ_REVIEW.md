@@ -1,0 +1,9 @@
+# Independent review of the original star live-read experiment
+
+[Scientific commit](https://github.com/proteinfoldingengine/WetLabEngine/commit/39b0670c59b49ef1c42ec851f551b19cc876929b) · [Successful review on frozen material](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46755320742) · [First review and classification conflict](review/46754749047/REVIEW_STATUS.md)
+
+The first replay was byte-exact and the reviewer corroborated the experiment. Its written limitations and its field for the full Genesis Pin claim conflicted. The first independent-review job failed on that disagreement and its publication job skipped. Both original ZIPs, both job logs and the unedited response are preserved under [run 46754749047](review/46754749047/).
+
+The second prompt gave separate fields to the within-call result and the full claim. The scientific SHA stayed fixed. The reviewer returned `ACCEPTED`, `within_call_status=SUPPORTED` and `native_bridge_status=NOT_DERIVED`, with empty findings, missing assumptions and counterexamples. It confirmed the forced source deletion, common state 23773, distinct pivot recipients, both read transplants and the rejected four-label omission. Leaf 2 or leaf 3 receives label 1 on the first pivot. Leaf 4 records a later difference in its holdings. An autonomous invocation and original ternary anchor remain open.
+
+Model `gemini-3.1-pro-preview`. Raw response SHA-256 `abd941b8da6f291df4b88adcb8a899cb9c79cc15ae53c3672da359e2476295d4`. The replay, independent review and publication jobs all passed. We retrieved all three original ZIPs and original job logs, checked the ZIP digests against GitHub, checked shared files across artifacts, and verified the raw response, prompt, request, run identity and byte-equal scientific output. [Full receipts](review/46755320742/) · [Reviewer’s response](review/46755320742/verdict.json).

@@ -1,0 +1,280 @@
+{
+  "counts": {
+    "archived_trim_suffixes": 6860,
+    "calls_with_trim": 2320,
+    "forced_inputs": 168,
+    "inputs_accepted_delayed_remote": 0,
+    "omit_accepted": 0,
+    "omit_accepted_remote": 0,
+    "omit_all_frames_admissible": 98,
+    "omit_changed_pivot_record": 3,
+    "omit_exception": 0,
+    "omit_excursion_or_invalid_state": 2,
+    "omit_nonprimitive": 68,
+    "omit_remote": 0,
+    "omit_wrong_endpoint": 100
+  },
+  "delays": {
+    "accepted": 848,
+    "exception": 188,
+    "executed": 1179
+  },
+  "examples": {},
+  "graphs": {
+    "(3, 3, 1, 4)": {
+      "edges": 4,
+      "maximal_words": 2,
+      "terminals": 1,
+      "vertices": 4
+    },
+    "(3, 3, 2, 4)": {
+      "edges": 4,
+      "maximal_words": 2,
+      "terminals": 1,
+      "vertices": 4
+    },
+    "(3, 3, 3, 4)": {
+      "edges": 24,
+      "maximal_words": 12,
+      "terminals": 2,
+      "vertices": 15
+    },
+    "(3, 3, 4, 4)": {
+      "edges": 8,
+      "maximal_words": 4,
+      "terminals": 2,
+      "vertices": 7
+    }
+  },
+  "pairs": {
+    "controls": {
+      "0,0": {
+        "exact": true,
+        "ids": [
+          309,
+          197,
+          5,
+          197,
+          309,
+          305,
+          297,
+          317,
+          389,
+          385,
+          377,
+          409,
+          157,
+          661,
+          613,
+          1873,
+          1777
+        ],
+        "rank": 2,
+        "unit": true
+      },
+      "0,1": {
+        "exact": false,
+        "ids": [
+          309,
+          197,
+          191,
+          197,
+          309,
+          305,
+          297,
+          317,
+          389,
+          385,
+          377,
+          409,
+          157,
+          661,
+          613,
+          1873,
+          1777
+        ],
+        "rank": 3,
+        "unit": true
+      },
+      "1,0": {
+        "exact": false,
+        "ids": [
+          309,
+          305,
+          85,
+          305,
+          309,
+          305,
+          297,
+          317,
+          389,
+          385,
+          377,
+          409,
+          157,
+          661,
+          613,
+          1873,
+          1777
+        ],
+        "rank": 3,
+        "unit": true
+      },
+      "1,1": {
+        "exact": true,
+        "ids": [
+          309,
+          305,
+          297,
+          305,
+          309,
+          305,
+          297,
+          317,
+          389,
+          385,
+          377,
+          409,
+          157,
+          661,
+          613,
+          1873,
+          1777
+        ],
+        "rank": 2,
+        "unit": true
+      }
+    },
+    "groups": {
+      "single_a": {
+        "mask": {
+          "complete_accepted": 0,
+          "same_first_receiver_edit": 144
+        },
+        "orientations": {
+          "(1, 1)": 72,
+          "(2, 1)": 72
+        }
+      },
+      "single_b": {
+        "mask": {
+          "complete_accepted": 0,
+          "same_first_receiver_edit": 144
+        },
+        "orientations": {
+          "(1, 0)": 72,
+          "(2, 0)": 72
+        }
+      },
+      "unfixed": {
+        "mask": {
+          "complete_accepted": 0,
+          "same_first_receiver_edit": 144
+        },
+        "orientations": {
+          "(1, 0)": 36,
+          "(1, 1)": 36,
+          "(2, 0)": 36,
+          "(2, 1)": 36
+        }
+      }
+    }
+  },
+  "three": {
+    "block_counts": {
+      "(0, (1, 2, 3))": 12,
+      "(0, (1, 3, 2))": 12,
+      "(0, (2, 1, 3))": 12,
+      "(0, (2, 3, 1))": 12,
+      "(0, (3, 1, 2))": 12,
+      "(0, (3, 2, 1))": 12,
+      "(1, (1, 2, 3))": 12,
+      "(1, (1, 3, 2))": 12,
+      "(1, (2, 1, 3))": 12,
+      "(1, (2, 3, 1))": 12,
+      "(1, (3, 1, 2))": 12,
+      "(1, (3, 2, 1))": 12
+    },
+    "checks": {
+      "inverted_source_holding_old_cover_failed_on_second": 144,
+      "leaf_3_first": 48,
+      "same_presentation_both_receivers_switch": 144
+    },
+    "examples": {
+      "0": {
+        "first_three": [
+          [
+            0,
+            3,
+            false
+          ],
+          [
+            0,
+            1,
+            false
+          ],
+          [
+            0,
+            2,
+            false
+          ]
+        ],
+        "ids": [
+          893,
+          885,
+          869,
+          837
+        ],
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "palette": [
+          1,
+          0,
+          2
+        ],
+        "start": 893
+      },
+      "1": {
+        "first_three": [
+          [
+            1,
+            3,
+            false
+          ],
+          [
+            1,
+            1,
+            false
+          ],
+          [
+            1,
+            2,
+            false
+          ]
+        ],
+        "ids": [
+          893,
+          885,
+          869,
+          837
+        ],
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "palette": [
+          0,
+          1,
+          2
+        ],
+        "start": 893
+      }
+    }
+  }
+}

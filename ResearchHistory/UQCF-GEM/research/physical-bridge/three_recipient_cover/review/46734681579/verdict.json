@@ -1,0 +1,21 @@
+{
+  "constructive_analysis": [
+    "The M=5 and preceding-rank criterion correctly predicts the next exact restoration for all 59,904 rank-two boundaries, with 5,184 immediate restorations and 54,720 deferrals.",
+    "The unconditional-on-next-restoration positive-original corollary is verified: all 1,728 visits with M=5 and a continuously held original candidate take the restoring cut next.",
+    "The ambiguity fork with initial Q leaves (0,0,1,2) and palette (0,2,1) is confirmed. Presenting children as (2,3,5,4) reaches the state after 9 edits and removes 2 at site 4. Presenting as (2,4,3,5) reaches it after 1 edit and adds 2 at site 3. The physical endpoints differ.",
+    "The rank-report intervention confirms that changing the returned rank from 2 to 3 yields the identical byte-for-byte physical word, while returning 1 causes rejection. This proves the rank value is used for the excursion check, not causally for edit selection.",
+    "The signed control with identical past and final endpoint is verified. It reaches exact rank while retaining the original 2 at site 5, retraces the detour, and ends with the original cut, passing the unmodified verifier with peak excursion one. This distinguishes conditioned native executions from arbitrary admissible paths.",
+    "The goal and original-custody comparisons are verified. The restoring edit is taken exactly when its output equals the physical target (5,184 True/True, 7,776 False/False).",
+    "The distinction between the previous physical state at the first edit and an immediately prior lift measurement is correct. The exact-parent check evaluates the input rank before the lift, while the lift evaluates rank after its first edit."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The initial call and its class of allowed native continuations remain hypotheses.",
+    "A derivation of autonomous initiation remains open."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Derive autonomous initiation and the initial call without relying on supplied structure or ordered plans.",
+  "verdict": "ACCEPTED"
+}

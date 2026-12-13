@@ -1,0 +1,22 @@
+{
+  "constructive_analysis": [
+    "The reconstruction of indexed source 11165 is confirmed by the `mediation` and `accepted_delays` records in the JSON. The paths share the exact start (11165) and canonical endpoint (26689), and physically reconverge at state 23773 before the next write is chosen. The causal sequence is established by the delayed cut altering the read from `[1, 2, 2, 0]` to `[1, 2, 0, 0]`.",
+    "Both directions of the one-component read transplant are verified by the `crossovers` array. Substituting only the read value at `post0` successfully swaps the entire subsequent physical history (including the complex leaf 4 trajectory of gaining, losing, and regaining label 0) while maintaining exact rank validity (`accepted: true`).",
+    "The forced first loss across presentations is corroborated by the singleton structure of the rows `[2, 4, 5, 8]` ({1}, {2}, {0,2}, {3}). The singletons force the minimum cover H={1,2,3}, uniquely requiring the retention of label 2 at leaf 3, thus forcing the cut -0@3.",
+    "The rejected four-label omission example `[2, 4, 8, 5]` correctly shows a pivot change from leaf 2 to leaf 3 (`[0, 2, 1, 3]` vs `[0, 3, 1, 2]`), but the control violates rank at its third edit (`first_bad: 3`), confirming it is not an admissible remote effect.",
+    "The denominators match the JSON counts exactly: 144 inputs for the three-label cohort (144 accepted, 14 changed remote words), 912 inputs for the four-label omission (0 accepted), and 7,810 executed delays (5,428 accepted, 2 changed remote words at inputs 11165 and 11869).",
+    "The independent archive prediction is verified by the `dot` object, confirming that indexed states 1778, 1781, and 1785 lose physical label 2 at leaves 1, 3, and 4 respectively, and all transition directly to state 1777, which has no further edits.",
+    "The text explicitly and accurately disclaims any implication of an autonomous call, a ternary anchor, a receiver-owned controller, or an enduring source-specific endpoint record, aligning with the evidence that the intervention operates strictly within the inherited reader of a single native star call."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The demonstrated effect is a transient local difference within a single call, not an enduring source-specific endpoint record.",
+    "The factual run relies on the existing native scan and pivot search; it does not establish an autonomous call, a ternary anchor, or a receiver-owned controller.",
+    "The successful remote differences in the four-label delay search are rare (2 out of 5,428 accepted controls) and bounded by the specific release points listed in the code."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "DERIVED_FROM_SOURCES",
+  "next_native_obligation": "Establish whether the transient local difference caused by the live read can be propagated into a lasting receiver difference at the common endpoint, or if it can trigger a distinct autonomous operation.",
+  "verdict": "ACCEPTED"
+}

@@ -1,0 +1,63 @@
+{
+  "certificate_sha256": "f2de35e7f7fea13621c332cae71dbdc69da63cf8dd806827601fa90b07145a25",
+  "counts": {
+    "exact_deletions_realized": 9696,
+    "forced_tables": 168,
+    "identical_tails": 24192,
+    "silent_quiet_arm": 1584,
+    "source_present_at_return": 8064,
+    "source_reacquired": 11520,
+    "tables": 2401
+  },
+  "focal": {
+    "four_child_word": "0d170f190711090c160e18101a081c",
+    "live_rank": 2,
+    "outer_worker": {
+      "calls": 144,
+      "first_edits": [
+        9,
+        11,
+        25,
+        27,
+        29,
+        45,
+        47
+      ],
+      "peaks": [
+        1
+      ]
+    },
+    "rows": [
+      1,
+      1,
+      4,
+      6
+    ],
+    "star_word": "1211131a1c0f0407100912"
+  },
+  "forced_by_live_rank": {
+    "1": 24,
+    "2": 144
+  },
+  "historical_outcome": "STAR_CLASSIFICATION_VALIDATED",
+  "matched_quiet": {
+    "after": 1777,
+    "archived_path": [
+      1785,
+      1777
+    ],
+    "detour": [
+      1785,
+      1789,
+      1785,
+      1777
+    ],
+    "detour_accepted": true,
+    "input": 1785,
+    "quiet_path": [
+      1777
+    ],
+    "quiet_path_as_active_accepted": false
+  },
+  "presentations": 345744
+}

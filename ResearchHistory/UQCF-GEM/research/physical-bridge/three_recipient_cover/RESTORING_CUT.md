@@ -1,0 +1,40 @@
+# Current holdings identify a particular source cut when exact restoration is required
+
+At a certain state of the original ten-site worker, the only single edit that returns the four-child node Q to rank three is to remove physical label 2 from site 5. Site 5 has held that incidence continuously from the start. The unmodified worker makes exactly this deletion before the original ternary anchor, and the existing exact-parent guard on the same Q table then admits its recursive calls. The alternative signed path below preserves that source through exact restoration and passes the same guard. The state identifies a direct restoring cut. It gives no independent instruction that restoration must happen next.
+
+## A named cut and its consumer
+
+The physical Q leaves, sites 2–5, start at (0,0,1,2). The ordered Q palette for this run is (0,2,1) and the children are in physical order. After nine edits their rows are ({0},{0},{2},{1,2}). With only three labels, rank three requires each label to appear as a singleton somewhere. Otherwise its two complementary labels meet every row. The only possible singleton witness for 1 obtainable by deletion is site 5. Deleting its original 2 gives ({0},{0},{2},{1}). This is also the only viable first move on *any deletion-only route* to rank three from this state. The only other nonempty deletion would discard the last occurrence of 1.
+
+Stock edit 10 makes that cut. Q's physical lift checks its rank and the second sweep checks exact parent rank before each child call. Evaluated on the actual Q columns, that same guard rejects the pre-cut table and accepts the post-cut table. The subsequent ternary sibling reads its shared physical label 3 on sites 7 and 9. It emits no edits. Reversing the outer blocks yields the identical physical word with that silent read first. The source cut is the final trimming edit of the original cover plan. This recipient of the rank information is the enclosing worker; the scalar guard accepts restored rank without identifying who provided it. [Original lift and exact-parent guard](https://github.com/proteinfoldingengine/WetLabEngine/blob/463cc0a7f1e0b285ab67b0f0372117d6702b3be5/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/producer.py#L209) · [Original cover plan](https://github.com/proteinfoldingengine/WetLabEngine/blob/463cc0a7f1e0b285ab67b0f0372117d6702b3be5/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/cover.py).
+
+**Same-prefix signed control.** Instead add 1 at site 4, remove 2 at site 4, and remove 1 at site 5. The exact table becomes ({0},{0},{1},{2}). The same guard accepts it and site 5 has retained 2 throughout. This is a verified alternative path with a different canonical endpoint and verifier palette. To hold the stock endpoint and verifier presentation fixed as well, reverse those three edits and then execute the original cut. That completed control restores exact rank once before the source cut and again at the stock endpoint. The unchanged full verifier accepted both controls with peak excursion one. The controls do not alter the factual worker or claim that it selects either alternative.
+
+## What the rank tells us before a cut
+
+For four nonempty rows drawn from three labels, exact rank three is equivalent to the presence of singleton rows for all three labels. A rank-two table admits a direct restoring edit exactly when **one** label y lacks a singleton and some pair row is {x,y}. Each such row gives one candidate, deleting its x. Additions cannot raise cover rank. One deletion can create only one new singleton. A sole missing singleton without a suitable pair does not suffice.
+
+There is also an order-free characterization for arbitrary deletion-only restoration. Assign each of the three labels to a different row already containing it. Reduce each chosen row to its assigned singleton and leave all unused rows alone. Throughout, rows stay nonempty and deleting incidences cannot lower rank. Conversely, any exact endpoint supplies such an assignment by its singleton witnesses. When at least one assignment exists, an occupied incidence (i,x) can survive some deletion-only restoration exactly when at least one assignment leaves row i unused or assigns x to i. If every assignment uses i for a different label then that particular deletion is necessary by restoration, independent of path length and endpoint choice within this class.
+
+**Signed edits change the conclusion for every individual bit in this flat domain.** Start at any rank-two table and choose any occupied x at row i to preserve. Trim i to {x}. Some other row already lacks x, since x is not universal. Choose two distinct other rows and give them the other two labels, one to each, then trim each to its designated singleton. No step adds x; the earlier row lacking x still lacks it. Neither other label becomes universal because row i stays {x}. Rank therefore remains at least two, and cannot exceed three. This produces exact rank three while continuously retaining the specified bit. The choices construct existence proofs, not a proposed native selector. The result allows changing the physical exact endpoint. It treats a flat Q table, three labels, four nonempty rows, and the inherited one-unit rank excursion.
+
+## Counts and scope
+
+All 5,184 original Q-first calls in the frozen #221 family passed the original full verifier and matched the independent physical reconstruction. The counts below are visits, including repeated physical tables across presentations.
+
+| Rank-two visits, classified by number of direct restorations | Visits |
+|---|---:|
+| No candidate | 44,352 |
+| Exactly one | 12,960 |
+| Exactly two | 2,592 |
+| Total | 59,904 |
+
+The worker takes the unique restoring edit immediately on 5,184 visits and defers it on 7,776. All 5,184 taken are the last physical edit, after the cover-owner transfers have finished. On 1,728 taken visits the deleted incidence is original and has been held continuously. There are 2,592 unique-candidate visits with such an intact original. Grouping by initial physical table, pre-cut table and candidate, no group has both a taken and a deferred case with an intact original in both. Thus the illustrative stock deferral uses another state. In that example at frame 3 the rows are ({0,2},{0},{1},{0,1,2}); the unique one-step restoration cuts 0 at site 2, while the next stock operation adds 1 at site 3. The specified source is untouched by that immediate operation.
+
+Across all 1,548 rank-two physical tables in the full finite flat domain, 162 have no deletion-only route to rank three. In 612 at least one particular incidence is forced on every deletion-only restoration that reaches exact rank. The assignment characterization matched exhaustive nonempty exact subtables. Separately, a graph search preserving each designated incidence confirmed signed access to rank three in **10,140 of 10,140** occupied-table/incidence pairs.
+
+For Genesis Pin the restored constraint can identify a named change and the original worker can execute it. The consumer checks the resulting rank. The call, the target rank, the ordered cover plan and the placing of Q before the anchor remain part of the prepared execution. These data do not yet derive a launch or a native consumer that can distinguish the source history from every other way to recover exact rank.
+
+Run `python3 -B restoring_cut.py` beside the frozen scripts and compare stdout with `restoring_cut.json`. The JSON includes the focal signed word, both verified controls, and the stock deferral witness. The general signed-preservation construction and complete finite-domain search are supplemental to the registered direct and monotone tests.
+
+[Direct-restoration registration](https://github.com/proteinfoldingengine/WetLabEngine/pull/221#issuecomment-7322334958) · [Deletion-only registration](https://github.com/proteinfoldingengine/WetLabEngine/pull/221#issuecomment-7322343574) · [Earlier retained-receipt bound](LAUNCH_COMPLETION.md) · [Independent agent controls on continuous custody](https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7321241139)

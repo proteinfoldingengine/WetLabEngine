@@ -1,0 +1,37 @@
+{
+  "run": 46754749047,
+  "scientific_sha": "39b0670c59b49ef1c42ec851f551b19cc876929b",
+  "workflow_sha": "3fc12dc8b330b3ab67dcb6f214be9372d86e08ed",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "name": "replay",
+      "id": 143027146084,
+      "conclusion": "success"
+    },
+    {
+      "name": "independent-review",
+      "id": 143027321148,
+      "conclusion": "failure"
+    },
+    {
+      "name": "publication",
+      "id": 143027844182,
+      "conclusion": "skipped"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "star-live-read-replay",
+      "id": 15545087414,
+      "bytes": 2808,
+      "digest": "sha256:3b29fc001046ec5539b18a7a164083e91e017a87bdde6459f979a43496a5f2cb"
+    },
+    {
+      "name": "star-live-read-review",
+      "id": 15544072542,
+      "bytes": 110769,
+      "digest": "sha256:84066437c62395357b14cbfef479244b41a82b859312ae2d2c6c74b25b6b8e59"
+    }
+  ]
+}
