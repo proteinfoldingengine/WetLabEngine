@@ -1,0 +1,112 @@
+[
+  {
+    "pr": 347,
+    "dir": "coherent_first_loss_memory",
+    "head": "83fefb666a51faf4698cc8174ad300c2259317f5",
+    "base": "ded07ad5762380f2569c1958f8131f6e117520e8",
+    "files": [
+      "EXECUTED.tar.xz",
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "julia_recurrence.py",
+      "predictive_consumer.py",
+      "record_dilation.py"
+    ]
+  },
+  {
+    "pr": 348,
+    "dir": "defect_custody_transport",
+    "head": "723cf0df4e45890e206925fec0a52c5abb59d8b7",
+    "base": "83fefb666a51faf4698cc8174ad300c2259317f5",
+    "files": [
+      "EXECUTED.tar.xz",
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "event_geometry.py",
+      "julia_recurrence.py",
+      "predictive_consumer.py",
+      "record_dilation.py"
+    ]
+  },
+  {
+    "pr": 349,
+    "dir": "successor_coordinate_consumption",
+    "head": "bbb9182c527fec7b2dbb207311c47d77253b11bf",
+    "base": "723cf0df4e45890e206925fec0a52c5abb59d8b7",
+    "files": [
+      "EXECUTED_PACKED.tar.xz",
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "closed_process_selection.py",
+      "event_geometry.py",
+      "julia_recurrence.py",
+      "predictive_consumer.py",
+      "record_dilation.py"
+    ]
+  },
+  {
+    "pr": 350,
+    "dir": "successor_unitary_retention",
+    "head": "6c527218173c588d7466836e184cfd758938d6d0",
+    "base": "bbb9182c527fec7b2dbb207311c47d77253b11bf",
+    "files": [
+      "README.md",
+      "SCOPE.md",
+      "audit.js",
+      "certificate_commuting.json",
+      "certificate_fourier.json",
+      "certificate_support_mixer.json",
+      "result.json"
+    ]
+  },
+  {
+    "pr": 351,
+    "dir": "weak_successor_transfer",
+    "head": "dc1797b7c7c63dd827e3f05807366610e5f29e4d",
+    "base": "6c527218173c588d7466836e184cfd758938d6d0",
+    "files": [
+      "README.md",
+      "audit.py",
+      "conditional.py",
+      "summary.json"
+    ]
+  },
+  {
+    "pr": 352,
+    "dir": "support_pair_transfer",
+    "head": "321461201f52832ae28cd9390fe829be2d73bbd3",
+    "base": "dc1797b7c7c63dd827e3f05807366610e5f29e4d",
+    "files": [
+      "README.md",
+      "audit.py",
+      "result.json",
+      "subspace_holonomy.py",
+      "weak_ray.py"
+    ]
+  },
+  {
+    "pr": 353,
+    "dir": "support_frontier",
+    "head": "e63b71d2bf5c5368a9d8eded5b81bdcd771c5690",
+    "base": "321461201f52832ae28cd9390fe829be2d73bbd3",
+    "files": [
+      "README.md",
+      "audit.py",
+      "result.json"
+    ]
+  },
+  {
+    "pr": 354,
+    "dir": "actual_closure_boundary",
+    "head": "a7ba21025c6de10b4e628f7d3475c09b57780c1a",
+    "base": "e63b71d2bf5c5368a9d8eded5b81bdcd771c5690",
+    "files": [
+      "README.md",
+      "audit.py",
+      "result.json"
+    ]
+  }
+]
