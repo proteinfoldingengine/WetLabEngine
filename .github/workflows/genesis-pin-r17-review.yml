@@ -1,0 +1,33 @@
+name: Genesis Pin candidate revision 17 independent review
+
+on:
+  push:
+    branches:
+      - review/genesis-pin-thesis-r17-candidate-20261212
+    paths:
+      - ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_17_CANDIDATE_REVIEW_PACKET.md
+      - .github/scripts/genesis_pin_r17_review.py
+      - .github/workflows/genesis-pin-r17-review.yml
+
+permissions:
+  contents: read
+
+jobs:
+  independent-claim-scope-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Independent Gemini analytical and claim-scope review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 .github/scripts/genesis_pin_r17_review.py
+      - name: Preserve exact response and manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: genesis-pin-r17-independent-review-${{ github.run_id }}
+          path: genesis_pin_r17_review
+          if-no-files-found: error
