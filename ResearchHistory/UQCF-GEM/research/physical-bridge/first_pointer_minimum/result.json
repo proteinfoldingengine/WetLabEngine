@@ -1,0 +1,221 @@
+{
+  "counts": {
+    "current_state_controls": 2832,
+    "different_relation": 2064,
+    "exact_first_pointer_reads": 2832,
+    "exact_probability_rank_checks": 36,
+    "first_writer_checks": 72,
+    "isometries": 36,
+    "qubit_binary_tail_compression_cases": 9,
+    "same_relation": 768,
+    "selected_histories": 2832,
+    "unresolved_first_controls": 72
+  },
+  "deterministic_coarsenings_rejected": {
+    "2": 1,
+    "3": 8,
+    "4": 81,
+    "5": 1024,
+    "6": 15625
+  },
+  "focus": [
+    {
+      "current_diagonal": [
+        "2/3",
+        "1/6",
+        "1/6"
+      ],
+      "finite_probability": "1/162",
+      "overlap_tail": "14/27",
+      "pointer_probabilities": [
+        0.9999999999999999,
+        0.0,
+        0.0
+      ],
+      "same_first_last": true,
+      "word": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "current_diagonal": [
+        "2/3",
+        "1/6",
+        "1/6"
+      ],
+      "finite_probability": "1/162",
+      "overlap_tail": "11/27",
+      "pointer_probabilities": [
+        0.0,
+        1.0000000000000002,
+        0.0
+      ],
+      "same_first_last": false,
+      "word": [
+        1,
+        0,
+        2,
+        0
+      ]
+    }
+  ],
+  "gemini_called": false,
+  "max_numerical_residual": 1.1592175244409842e-14,
+  "native_bridge_status": "NOT_DERIVED",
+  "pins": {
+    "record_dilation.py": "2b722dc944b0c36361265fcdc6e37bc2d841067b",
+    "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+  },
+  "qubit_diagnostic_compression": [
+    {
+      "binary_tail_exact": true,
+      "d": 2,
+      "distinct_code_overlap": "0",
+      "eta": "1/8",
+      "full_law_this_construction_positive": true
+    },
+    {
+      "binary_tail_exact": true,
+      "d": 2,
+      "distinct_code_overlap": "0",
+      "eta": "1/2",
+      "full_law_this_construction_positive": true
+    },
+    {
+      "binary_tail_exact": true,
+      "d": 2,
+      "distinct_code_overlap": "0",
+      "eta": "7/8",
+      "full_law_this_construction_positive": true
+    },
+    {
+      "binary_tail_exact": true,
+      "d": 3,
+      "distinct_code_overlap": "1/4",
+      "eta": "1/8",
+      "full_law_this_construction_positive": true
+    },
+    {
+      "binary_tail_exact": true,
+      "d": 3,
+      "distinct_code_overlap": "1/4",
+      "eta": "1/2",
+      "full_law_this_construction_positive": true
+    },
+    {
+      "binary_tail_exact": true,
+      "d": 3,
+      "distinct_code_overlap": "1/4",
+      "eta": "7/8",
+      "full_law_this_construction_positive": false
+    },
+    {
+      "binary_tail_exact": true,
+      "d": 4,
+      "distinct_code_overlap": "1/3",
+      "eta": "1/8",
+      "full_law_this_construction_positive": true
+    },
+    {
+      "binary_tail_exact": true,
+      "d": 4,
+      "distinct_code_overlap": "1/3",
+      "eta": "1/2",
+      "full_law_this_construction_positive": true
+    },
+    {
+      "binary_tail_exact": true,
+      "d": 4,
+      "distinct_code_overlap": "1/3",
+      "eta": "7/8",
+      "full_law_this_construction_positive": false
+    }
+  ],
+  "scope": "Original weak_ray and record_dilation source executed unchanged. Finite orthogonal weak instrument, first outcome selection and subsequent system-only branch adapter supplied. Single retained first pointer is conditionally sufficient, not derived native reference custody or a receiver. Exact classical probability rank and deterministic equality bounds, no universal d-dimensional quantum lower bound for statistical reproduction. No original fixed quiet pass.",
+  "tail_matrix_cases": [
+    {
+      "classical_rank": 2,
+      "d": 2,
+      "different_tail": "127/256",
+      "eta": "1/8",
+      "gap": "1/128",
+      "quantum_dimension_lower_bound": 2,
+      "same_tail": "129/256"
+    },
+    {
+      "classical_rank": 2,
+      "d": 2,
+      "different_tail": "7/16",
+      "eta": "1/2",
+      "gap": "1/8",
+      "quantum_dimension_lower_bound": 2,
+      "same_tail": "9/16"
+    },
+    {
+      "classical_rank": 2,
+      "d": 2,
+      "different_tail": "79/256",
+      "eta": "7/8",
+      "gap": "49/128",
+      "quantum_dimension_lower_bound": 2,
+      "same_tail": "177/256"
+    },
+    {
+      "classical_rank": 3,
+      "d": 3,
+      "different_tail": "191/432",
+      "eta": "1/8",
+      "gap": "1/144",
+      "quantum_dimension_lower_bound": 2,
+      "same_tail": "97/216"
+    },
+    {
+      "classical_rank": 3,
+      "d": 3,
+      "different_tail": "11/27",
+      "eta": "1/2",
+      "gap": "1/9",
+      "quantum_dimension_lower_bound": 2,
+      "same_tail": "14/27"
+    },
+    {
+      "classical_rank": 3,
+      "d": 3,
+      "different_tail": "143/432",
+      "eta": "7/8",
+      "gap": "49/144",
+      "quantum_dimension_lower_bound": 2,
+      "same_tail": "145/216"
+    },
+    {
+      "classical_rank": 4,
+      "d": 4,
+      "different_tail": "6885/16384",
+      "eta": "1/8",
+      "gap": "27/4096",
+      "quantum_dimension_lower_bound": 2,
+      "same_tail": "6993/16384"
+    },
+    {
+      "classical_rank": 4,
+      "d": 4,
+      "different_tail": "405/1024",
+      "eta": "1/2",
+      "gap": "27/256",
+      "quantum_dimension_lower_bound": 2,
+      "same_tail": "513/1024"
+    },
+    {
+      "classical_rank": 4,
+      "d": 4,
+      "different_tail": "5589/16384",
+      "eta": "7/8",
+      "gap": "1323/4096",
+      "quantum_dimension_lower_bound": 2,
+      "same_tail": "10881/16384"
+    }
+  ]
+}
