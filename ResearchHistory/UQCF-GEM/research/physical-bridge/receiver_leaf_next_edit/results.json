@@ -1,0 +1,267 @@
+{
+  "presentations": {
+    "MOS": {
+      "anchor": [
+        2,
+        [
+          7,
+          4
+        ]
+      ],
+      "control_edits": 47,
+      "cut_frame": 15,
+      "factual_edits": 43,
+      "factual_receiver_words": {
+        "5": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "6": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "lift_edits": 18,
+      "reread_frame": 33,
+      "restored_anchor": [
+        2,
+        [
+          7,
+          4
+        ]
+      ],
+      "restored_receiver_words": {
+        "5": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "6": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    "MSO": {
+      "eligible": false
+    },
+    "OMS": {
+      "anchor": [
+        2,
+        [
+          8,
+          4
+        ]
+      ],
+      "control_edits": 37,
+      "cut_frame": 5,
+      "factual_edits": 33,
+      "factual_receiver_words": {
+        "5": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "6": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "lift_edits": 18,
+      "reread_frame": 23,
+      "restored_anchor": [
+        2,
+        [
+          8,
+          4
+        ]
+      ],
+      "restored_receiver_words": {
+        "5": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "6": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    "OSM": {
+      "eligible": false
+    },
+    "SMO": {
+      "anchor": [
+        2,
+        [
+          4,
+          8
+        ]
+      ],
+      "control_edits": 37,
+      "cut_frame": 11,
+      "factual_edits": 39,
+      "factual_receiver_words": {
+        "5": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "6": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      "lift_edits": 18,
+      "reread_frame": 29,
+      "restored_anchor": [
+        1,
+        [
+          4,
+          7
+        ]
+      ],
+      "restored_receiver_words": {
+        "5": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "6": [
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    "SOM": {
+      "eligible": false
+    }
+  },
+  "rejected": [
+    "missing presentation",
+    "duplicate replaces a presentation",
+    "wrong physical order identification",
+    "wrong contraction boundary",
+    "substituted receiving leaf edit"
+  ]
+}
