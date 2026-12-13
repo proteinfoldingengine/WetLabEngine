@@ -1,0 +1,172 @@
+[
+  {
+    "pr": 322,
+    "dir": "conditional_history_memory",
+    "head": "126d0203beb91ba3a15cb22def4f8ffd2ef8cfee",
+    "base": "ea2e7ef61aebeb6f62a725c739d9645f76f0beca",
+    "files": [
+      "README.md",
+      "audit.py",
+      "branch_order.py",
+      "result.json"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 323,
+    "dir": "relational_history_read",
+    "head": "f6b8807404cd26854e932d981d19838009ccb31b",
+    "base": "126d0203beb91ba3a15cb22def4f8ffd2ef8cfee",
+    "files": [
+      "README.md",
+      "audit.py",
+      "branch_order.py",
+      "event_geometry.py",
+      "summary.json"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 324,
+    "dir": "weak_reference_erasure",
+    "head": "9a63ec9fe13d5be0a87bd4f1ed9beaf907cf7a57",
+    "base": "f6b8807404cd26854e932d981d19838009ccb31b",
+    "files": [
+      "README.md",
+      "audit.py",
+      "result.json",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 325,
+    "dir": "first_pointer_minimum",
+    "head": "544bf9d9288eb5c4966322f832f587954292e0e0",
+    "base": "9a63ec9fe13d5be0a87bd4f1ed9beaf907cf7a57",
+    "files": [
+      "README.md",
+      "audit.py",
+      "record_dilation.py",
+      "result.json",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 326,
+    "dir": "unresolved_pointer_bound",
+    "head": "5b0ab4c0699918558410b7e5c8352ece7b34fbbd",
+    "base": "544bf9d9288eb5c4966322f832f587954292e0e0",
+    "files": [
+      "README.md",
+      "audit.py",
+      "record_dilation.py",
+      "result.json",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 328,
+    "dir": "weak_last_ray_memory",
+    "head": "04e2d2d82ee335dd4e6e27b5998937b91cd8c3a5",
+    "base": "5b0ab4c0699918558410b7e5c8352ece7b34fbbd",
+    "files": [
+      "ARTIFACT.zip",
+      "README.md",
+      "SCOPE.md",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 331,
+    "dir": "rolling_relative_memory",
+    "head": "71e95de7de93e7a49d08fc2c488b8ab2bc0fa4f1",
+    "base": "04e2d2d82ee335dd4e6e27b5998937b91cd8c3a5",
+    "files": [
+      "README.md",
+      "SCOPE.md",
+      "audit.py",
+      "restore_result.py",
+      "result_compact.json",
+      "summary.json",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 333,
+    "dir": "event_likelihood_memory",
+    "head": "21a5a71458489d8e6bb28aefea916cc150f57d2e",
+    "base": "71e95de7de93e7a49d08fc2c488b8ab2bc0fa4f1",
+    "files": [
+      "README.md",
+      "SCOPE.md",
+      "audit.py",
+      "summary.json",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 334,
+    "dir": "last_relation_direction",
+    "head": "cf704592130f92a37fe93e03c6b5edd715f91226",
+    "base": "21a5a71458489d8e6bb28aefea916cc150f57d2e",
+    "files": [
+      "audit.py",
+      "result.json",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 336,
+    "dir": "finite_relational_cap",
+    "head": "f2b9c6ed2f4676b36d15bd333192c06f8d196a39",
+    "base": "cf704592130f92a37fe93e03c6b5edd715f91226",
+    "files": [
+      "audit.py",
+      "result.json",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 337,
+    "dir": "relational_transport_consumer",
+    "head": "cd6c98576ea6e9bb5898f98f13ad25f3baebc92d",
+    "base": "f2b9c6ed2f4676b36d15bd333192c06f8d196a39",
+    "files": [
+      "audit.py",
+      "event_geometry.py",
+      "result.json",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  }
+]
