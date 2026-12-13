@@ -1,0 +1,25 @@
+{
+  "constructive_analysis": [
+    "Reconstruction of nested parent maps for the nine fixed rows with no unary sites yields exactly one valid topology [-1, 0, 0, 2, 2, 0, 5, 5, 5] under the upper arity bound of three.",
+    "Removing the arity bound while continuing to forbid unary sites yields exactly 10 valid parent maps (2 valid attachment configurations for sites 3 and 4, independent of 5 valid attachment configurations for sites 6, 7, and 8).",
+    "The first-edit cohort size is independently verified as 4,320 (51,840 total presentations divided by 12, requiring the binary branch to precede the ternary branch and a specific local label ordering).",
+    "Terminal recipient counts in the cohort show exactly 72 positive receivers that retain label 2 continuously from first acquisition through outer return, split symmetrically with 36 for leaf 3 and 36 for leaf 4.",
+    "The simultaneous exchange of physical sites 3,4 and physical labels 0,1 is an exact symmetry of the unoriented input, cut, and unique anchor. This proves that the selection of a single physical receiver is not equivariant under these data; only the pair can be structurally identified.",
+    "The paired traces for the identity presentation and its symmetry mate both pass the independent verifier with 43 edits and a peak excursion of (1,1,1).",
+    "Data corruption controls correctly reject substituted endpoints and cohort counts, corroborating the exact pairing and retention counts."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The tree reconstruction relies on fixed site identities, a designated root, a strict nesting law, and an inherited bounded arity.",
+    "The result derives no physical access or geometry beyond the finite tree adjacency.",
+    "The invocation, ordering of transport, and actual choice of a receiving tip remain open.",
+    "There is no claim of a new stock caller, endogenous invocation, probability measure, or physical meaning.",
+    "The admissible cancellation reproduces the focal receiver holding history but adds no event-specific history reader.",
+    "If extra physical information distinguishes the two labels, that constitutes a different input."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Derive endogenous initiation, a contraction-specific first-anchor read, and an accessible event-specific history reader to bridge the structural relation to physical geometry.",
+  "verdict": "ACCEPTED"
+}
