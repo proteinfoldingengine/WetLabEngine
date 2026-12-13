@@ -1,0 +1,202 @@
+{
+  "source_pins": {
+    "archive": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+    "v1626": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+    "v1634": "2de7a5016f93ca8b664921e1a7f44486396e18a5"
+  },
+  "source_execution": "independent exact JavaScript reconstruction; original Python inspected, not executed",
+  "scope": "root-child additions only, fixed exterior, full union and exact initial q profile; admissible root-child source losses",
+  "stats": {
+    "quiet_events": 8814,
+    "quiet_unchanged": 17628,
+    "quiet_events_any_graph_change": 0,
+    "active_events": 2721,
+    "active_completion_lost": 5442,
+    "active_reachable_shrinks_some": 5442,
+    "active_deficit_3": 150,
+    "active_deficit_2": 1530,
+    "active_events_any_graph_change": 2721,
+    "active_deficit_1": 3762,
+    "active_immediate_completion_lost": 3762,
+    "other_events": 36,
+    "other_reachable_shrinks_some": 72,
+    "other_events_any_graph_change": 36
+  },
+  "comparisons": 23142,
+  "transports": 555408,
+  "fixed": [
+    {
+      "before": [
+        1,
+        23,
+        47
+      ],
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "s": 2,
+      "qbefore": "1,2,0,0,0,0",
+      "qafter": "2,2,0,0,0,0",
+      "receiver": 1,
+      "before_gain_graph": {
+        "rows": [
+          23,
+          31
+        ],
+        "complete": true
+      },
+      "after_gain_graph": {
+        "rows": [
+          23
+        ],
+        "complete": false
+      }
+    },
+    {
+      "before": [
+        5,
+        23,
+        43
+      ],
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "s": 0,
+      "qbefore": "2,2,0,0,0,0",
+      "qafter": "2,2,0,0,0,0",
+      "receiver": 1,
+      "before_gain_graph": {
+        "rows": [
+          23
+        ],
+        "complete": false
+      },
+      "after_gain_graph": {
+        "rows": [
+          23
+        ],
+        "complete": false
+      }
+    }
+  ],
+  "star_controls": [
+    {
+      "k": 3,
+      "stats": {
+        "1->1_events": 540,
+        "1->1_same": 1080,
+        "1->2_events": 297,
+        "1->2_lost": 594,
+        "2->2_events": 450,
+        "2->2_same": 900,
+        "2->3_events": 36,
+        "2->3_lost": 72
+      },
+      "witness": null
+    },
+    {
+      "k": 4,
+      "stats": {
+        "1->1_events": 2976,
+        "1->1_same": 5952,
+        "1->2_events": 1932,
+        "1->2_lost": 3864,
+        "2->2_events": 6504,
+        "2->2_same": 13008,
+        "2->3_events": 720,
+        "2->3_lost": 1440,
+        "3->3_events": 216,
+        "3->3_gained": 144,
+        "3->3_same": 288
+      },
+      "witness": {
+        "k": 4,
+        "z": [
+          1,
+          6,
+          10
+        ],
+        "zz": [
+          1,
+          4,
+          10
+        ],
+        "s": 1,
+        "l": 1,
+        "j": 0,
+        "t": 3,
+        "old": [
+          1,
+          3
+        ],
+        "now": [
+          1,
+          3,
+          9
+        ],
+        "gained": [
+          9
+        ]
+      }
+    },
+    {
+      "k": 5,
+      "stats": {
+        "1->1_events": 15120,
+        "1->1_same": 30240,
+        "1->2_events": 10575,
+        "1->2_lost": 21150,
+        "2->2_events": 67350,
+        "2->2_same": 134700,
+        "2->3_events": 9060,
+        "2->3_lost": 18120,
+        "3->3_events": 5940,
+        "3->3_gained": 3960,
+        "3->3_same": 7920
+      },
+      "witness": {
+        "k": 5,
+        "z": [
+          1,
+          6,
+          26
+        ],
+        "zz": [
+          1,
+          4,
+          26
+        ],
+        "s": 1,
+        "l": 1,
+        "j": 0,
+        "t": 3,
+        "old": [
+          1,
+          3,
+          9,
+          11,
+          17,
+          19
+        ],
+        "now": [
+          1,
+          3,
+          9,
+          11,
+          17,
+          19,
+          25
+        ],
+        "gained": [
+          25
+        ]
+      }
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
