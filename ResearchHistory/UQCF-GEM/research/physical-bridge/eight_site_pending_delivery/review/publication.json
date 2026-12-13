@@ -1,0 +1,22 @@
+{
+  "archive_sha": "63bdb1e6c38b13385213e3003b1415374914afb4",
+  "artifact_sha256": {
+    "cross_version.json": "d3f0a8e60c814f29d8b9e5d138d39397588c6c25f57898187cf47864d9247a12",
+    "identity.json": "c654c50e4bda41666c6d986e174840a7f1c3fb29c9c53627b8738d976a6aa432",
+    "model_metadata.json": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438",
+    "prompt.txt": "3cf06327211b88cf1bd3c0ec44b982d9e614c4a2c01d70b1b5a10baed7a2e3f7",
+    "python311.json": "8a8fad83996448c7fdaf1f9c345eb39c26a90191d74bc05ba0d842ea5a7f8855",
+    "replay.json": "1c51ea06188e26340cc014052874cce7f9aeeae24eec1f31196431a476946816",
+    "request.json": "bcc9e30819e2dfb3ff28faa0879c8228c31a497f1f2011b029991d54667610d1",
+    "response.json": "8add899bb8452553349a5d6fdf5cd88d1ea5c443cc09356ab8f3f099f957cf08",
+    "result.json": "19c3bba2296512c02f492e9ea0588ad5be4bef65f6ee15f0229fd79d32a07360",
+    "review.txt": "9dc4f801e96e31ad17befdb8ce10d8c5ece98d291e0fa6d0c7626b51c94a1488",
+    "verdict.json": "e1ffe024ff37d6e57be6a7bce158432d73add93528a50ec8e5cd1e375ae8c177"
+  },
+  "head_sha": "353759f628c251275afbaa6a7095a65f942c666e",
+  "run_attempt": "1",
+  "run_id": "47984442014",
+  "science_sha": "321af0e5969b8ce3cec090cfb25cc96d27ca2d0f",
+  "verdict": "ACCEPTED",
+  "workflow_sha": "353759f628c251275afbaa6a7095a65f942c666e"
+}
