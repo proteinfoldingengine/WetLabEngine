@@ -1,0 +1,57 @@
+{
+  "scope": "Independent reconstruction from inspected weak-ray formula; source transcription hash did not match and was not executed. PR348/349 raw normalized loss isometry reconstructed from original loss rows. No live caller, actual event selector, or physical decoder derived.",
+  "seeded_scrambles": 4,
+  "samples_per_scramble": 32768,
+  "total_histories": 1179648,
+  "histories_depth": 4,
+  "exact_d3_eta_half_gamma": "116/135",
+  "exact_first_step_relation": "p_recovery + 2 TV = 1",
+  "all_depth_relation": "p_recovery(n) + 2 TV(n) = 1 by U(2) invariance of full Haar-history law",
+  "independent_full_matrix_first_step_comparisons": 2304,
+  "note": "QMC rows are estimates with across-scramble sample standard deviation; not exact finite equality claims or physical trials.",
+  "max_trace_normalization_error": 0.0048552240733246155,
+  "max_tradeoff_quadrature_error": 0.0032904191079727863,
+  "max_concurrence_quadrature_error": 0.00030336803041375315,
+  "qutrit_half_strength": [
+    {
+      "n": 1,
+      "p_recovery": 0.5,
+      "tv_y": 0.24992322685930382,
+      "G": 0.8592518594941272,
+      "G_exact": 0.8592592592592592,
+      "unread_TD": 0.875
+    },
+    {
+      "n": 2,
+      "p_recovery": 0.3571301273203301,
+      "tv_y": 0.32149181215403466,
+      "G": 0.7383154994738552,
+      "G_exact": 0.7383264746227708,
+      "unread_TD": 0.765625
+    },
+    {
+      "n": 3,
+      "p_recovery": 0.2623261704716258,
+      "tv_y": 0.3693064984504283,
+      "G": 0.6344271391968859,
+      "G_exact": 0.6344138596758622,
+      "unread_TD": 0.669921875
+    },
+    {
+      "n": 4,
+      "p_recovery": 0.19717551545975154,
+      "tv_y": 0.40175622578348297,
+      "G": 0.5450755446373249,
+      "G_exact": 0.5451259831288889,
+      "unread_TD": 0.586181640625
+    }
+  ],
+  "conditional": {
+    "conditional_formula_checks": 648,
+    "maximum_formula_residual": 8.451572774959004e-15,
+    "next_law_qmc_checks": 648,
+    "rays_per_check": 16384,
+    "max_next_law_quadrature_error": 0.0013747889975208316,
+    "scope": "Selected common histories are mathematical diagnostics; normalized phase-pair differences remain positive for all finite histories by invertibility. QMC integrates the entire next-ray law."
+  }
+}
