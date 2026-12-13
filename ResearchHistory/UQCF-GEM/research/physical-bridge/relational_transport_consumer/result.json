@@ -1,0 +1,176 @@
+{
+  "counts": {
+    "aligned_difference": 40,
+    "aligned_other_population": 80,
+    "aligned_own_population": 80,
+    "aligned_trace_distance": 40,
+    "history_branch_calls": 416,
+    "isotropic_forward": 48,
+    "isotropic_forward_difference": 24,
+    "isotropic_inverse": 48,
+    "matched_history_state": 80,
+    "matched_history_weight": 40,
+    "matched_last_density": 40,
+    "matched_pairs": 40,
+    "normalized_integral": 240,
+    "orientation_inverse": 28928,
+    "quadrature_branch_calls": 28928,
+    "stock_sequential_calls": 80,
+    "stock_sequential_mass": 80,
+    "stock_sequential_replay": 80,
+    "transport_calls": 57856,
+    "transport_forward_mapping": 28928,
+    "transport_inverse_mapping": 28928,
+    "unitarity": 28928,
+    "unread_cancellation": 40,
+    "unread_channel": 80,
+    "zero_strength_forward": 10,
+    "zero_strength_inverse": 10
+  },
+  "focus": {
+    "2": {
+      "common_state": [
+        0.48484848484848486,
+        0.48484848484848486,
+        0.030303030303030304
+      ],
+      "forward_distance": 0.1774891774891775,
+      "forward_outputs": [
+        [
+          0.30303030303030337,
+          0.48051948051948085,
+          0.2164502164502165
+        ],
+        [
+          0.4805194805194809,
+          0.30303030303030337,
+          0.2164502164502165
+        ]
+      ],
+      "h": 0.2666666666666664,
+      "inverse_distance": 0.4343434343434346,
+      "inverse_outputs": [
+        [
+          0.6666666666666675,
+          0.23232323232323215,
+          0.10101010101010087
+        ],
+        [
+          0.2323232323232321,
+          0.6666666666666659,
+          0.10101010101010091
+        ]
+      ],
+      "last_density": 0.7857142857142857,
+      "total_density": 0.6875000000000003,
+      "unread": [
+        0.46590909090909055,
+        0.465909090909091,
+        0.06818181818181818
+      ],
+      "unread_distance": 5.273559366969494e-16,
+      "words": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "3": {
+      "common_state": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "forward_distance": 5.552925841769042e-16,
+      "forward_outputs": [
+        [
+          0.33333333333333304,
+          0.3333333333333336,
+          0.3333333333333336
+        ],
+        [
+          0.3333333333333336,
+          0.33333333333333304,
+          0.3333333333333336
+        ]
+      ],
+      "h": 0.2666666666666664,
+      "inverse_distance": 0.49999999999999867,
+      "inverse_outputs": [
+        [
+          0.6666666666666649,
+          0.1666666666666662,
+          0.1666666666666662
+        ],
+        [
+          0.1666666666666662,
+          0.6666666666666649,
+          0.1666666666666662
+        ]
+      ],
+      "last_density": 0.6666666666666666,
+      "total_density": 0.2500000000000001,
+      "unread": [
+        0.33333333333333265,
+        0.33333333333333404,
+        0.33333333333333404
+      ],
+      "unread_distance": 1.360025321733664e-15,
+      "words": [
+        [
+          0,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "max_errors": {
+    "aligned_difference": 9.107523133432247e-15,
+    "aligned_other_population": 2.2482200712855617e-15,
+    "aligned_own_population": 5.440092820663267e-15,
+    "aligned_trace_distance": 5.384581669432009e-15,
+    "isotropic_forward": 3.653864055944594e-15,
+    "isotropic_forward_difference": 5.927180985482965e-15,
+    "isotropic_inverse": 5.447101444027984e-15,
+    "matched_history_state": 9.898677182742282e-15,
+    "matched_history_weight": 4.440892098500626e-16,
+    "matched_last_density": 7.771561172376096e-16,
+    "normalized_integral": 7.993605777301127e-15,
+    "orientation_inverse": 5.810409668539578e-14,
+    "stock_sequential_mass": 0,
+    "stock_sequential_replay": 0,
+    "transport_forward_mapping": 2.285594382648313e-13,
+    "transport_inverse_mapping": 2.154027443310127e-13,
+    "unitarity": 3.239361351619724e-13,
+    "unread_cancellation": 6.982036484774281e-15,
+    "unread_channel": 6.0962055080536795e-15,
+    "zero_strength_forward": 2.484330270085157e-16,
+    "zero_strength_inverse": 2.4942867883490424e-16
+  },
+  "pins": {
+    "event_geometry.py": "c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f",
+    "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+  },
+  "scope": "Unchanged modules executed; relational alignment or forward transport supplied by the audit; no live occurrence-to-transport caller or physical gate established."
+}
