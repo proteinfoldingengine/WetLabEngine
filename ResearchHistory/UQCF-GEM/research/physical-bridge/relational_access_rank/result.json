@@ -1,0 +1,109 @@
+{
+  "by_number_of_pre_cut_reads": {
+    "0": {
+      "cases": 197,
+      "positive": 57
+    },
+    "1": {
+      "cases": 894,
+      "positive": 145
+    },
+    "2": {
+      "cases": 1743,
+      "positive": 130
+    },
+    "3": {
+      "cases": 1881,
+      "positive": 37
+    },
+    "4": {
+      "cases": 1202,
+      "positive": 0
+    },
+    "5": {
+      "cases": 437,
+      "positive": 0
+    },
+    "6": {
+      "cases": 71,
+      "positive": 0
+    }
+  },
+  "counts": {
+    "all_cut_controls": 197,
+    "at_most_one_owner_controls": 3505,
+    "cases": 6425,
+    "graph_rank_agreement": 6425,
+    "identity_controls": 411,
+    "no_cut_controls": 197,
+    "positive_gain": 369,
+    "relabeling_checks": 6425,
+    "unit_pair_witnesses": 606,
+    "zero_gain": 6056
+  },
+  "fixed_six_vertex_control": {
+    "active_before": [
+      1,
+      23,
+      47
+    ],
+    "active_root_cover": [
+      1,
+      2
+    ],
+    "both_source_unit_grade_changes": "same +1 to root upon deleting child2; no claimed native receiver acquisition",
+    "quiet_before": [
+      5,
+      23,
+      43
+    ],
+    "quiet_root_cover": [
+      2,
+      2
+    ],
+    "shared_after": [
+      1,
+      23,
+      43
+    ]
+  },
+  "gain_rank_histogram": {
+    "0": 6056,
+    "1": 362,
+    "2": 7
+  },
+  "gemini_called": false,
+  "instances": 21,
+  "native_bridge_status": "NOT_DERIVED",
+  "scope": "21 original-shape/historical carriers; all prefix-retained subsets and all pre-cut sets; fixed retained grades and equal total; post-access to full retained grade assumed",
+  "two_owner_witness": {
+    "coarse": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "fine": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "no_cut_gain_rank": 1,
+    "one_separating_cut_gain_rank": 0
+  }
+}
