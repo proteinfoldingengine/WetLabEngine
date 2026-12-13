@@ -1,0 +1,102 @@
+{
+  "counts": {
+    "constructive_openings": 312,
+    "density_support": 2971,
+    "exact_P1_squared_singular_values": 1,
+    "exact_P1_weight": 1,
+    "exact_Q0_weight": 1,
+    "exact_qutrit_weak_density": 1,
+    "explicit_stock_kraus_calls": 2971,
+    "forbidden_branch_weight": 153,
+    "initial_P0_weight": 1,
+    "initial_rank_cases": 531,
+    "no_motion_controls": 531,
+    "random_paths": 531,
+    "rank_frontier_checks": 2655,
+    "rank_one_P1_before": 1,
+    "rotation_admissions": 565,
+    "rotation_intertwining": 565,
+    "rotation_rejections": 137,
+    "rotation_unitarity": 565,
+    "sharp_branch_weight": 2502,
+    "sharp_output": 2502,
+    "stock_projection_calls": 2505,
+    "stock_rotation_calls": 702,
+    "stock_weak_calls": 2971,
+    "stock_zero_branch_rejections": 1,
+    "two_step_squared_singular_values": 1,
+    "weak_state": 2971
+  },
+  "focus_qutrit": {
+    "P0_probability": 0.6363636363636365,
+    "P1_rank_after": 2,
+    "P1_rank_before": 1,
+    "P1_restricted_squared_singular_values": [
+      1.0,
+      0.0999999999999999
+    ],
+    "P1_sharp_probability_after": 0.26363636363636367,
+    "P1_sharp_probability_before": 0.3571428571428572,
+    "direct_rotation_after_q01": [
+      true,
+      true,
+      false
+    ],
+    "direct_rotation_after_q012": [
+      true,
+      true,
+      true
+    ],
+    "direct_rotation_before": [
+      true,
+      false,
+      false
+    ],
+    "input": "PR348 raw normalized loss plane, stock selected P0",
+    "old_complement_after": 0.08181818181818179,
+    "old_complement_before": 0.0,
+    "weak_density": 0.9821428571428571
+  },
+  "max_errors": {
+    "density_support": 2.744662558657935e-15,
+    "exact_P1_squared_singular_values": 1.1102230246251565e-16,
+    "exact_P1_weight": 5.551115123125783e-17,
+    "exact_Q0_weight": 2.7755575615628914e-17,
+    "exact_qutrit_weak_density": 0,
+    "forbidden_branch_weight": 7.976697387562557e-17,
+    "initial_P0_weight": 1.1102230246251565e-16,
+    "rank_one_P1_before": 0,
+    "rotation_intertwining": 6.189462193274752e-12,
+    "rotation_unitarity": 1.4638747066829315e-11,
+    "sharp_branch_weight": 0,
+    "sharp_output": 0,
+    "two_step_squared_singular_values": 1.5700924586837752e-16,
+    "weak_state": 8.540506269485421e-16
+  },
+  "min_positive_tested_probability": 0.00046222599242869947,
+  "orthogonal_four_dimensional_control": [
+    {
+      "direct_rotation_admitted": false,
+      "restricted_rank": 0,
+      "sharp_probability": 0.0,
+      "weak_occurrences": 0
+    },
+    {
+      "direct_rotation_admitted": false,
+      "restricted_rank": 1,
+      "sharp_probability": 0.07142857142857138,
+      "weak_occurrences": 1
+    },
+    {
+      "direct_rotation_admitted": true,
+      "restricted_rank": 2,
+      "sharp_probability": 0.09999999999999996,
+      "weak_occurrences": 2
+    }
+  ],
+  "pins": {
+    "subspace_holonomy.py": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5",
+    "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+  },
+  "scope": "Stock weak_ray and subspace_holonomy only. Fixed targets, prescribed weak calls, selected rays and subsequent operation invocation supplied. No endogenous selector or physical interaction claim. Random histories are base-measure tests."
+}
