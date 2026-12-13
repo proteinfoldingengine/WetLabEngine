@@ -1,0 +1,60 @@
+{
+  "cases": {
+    "altered_raw": {
+      "focus": {
+        "closure": 0.012878787878787866,
+        "closure_independent": 0.010537190082644617,
+        "p0": 0.05454545454545453,
+        "p0_independent": 0.044628099173553704
+      },
+      "quiet_independent_control": {
+        "closure": 0.0,
+        "closure_independent": 0.0038308995853614516,
+        "p0": 0.0,
+        "p0_independent": 0.01622498647917792
+      }
+    },
+    "original_raw": {
+      "focus": {
+        "closure": 0.012878787878787865,
+        "closure_independent": 0.010537190082644617,
+        "p0": 0.05454545454545452,
+        "p0_independent": 0.04462809917355371
+      },
+      "quiet_independent_control": {
+        "closure": 0.0,
+        "closure_independent": 0.0038308995853614525,
+        "p0": 0.0,
+        "p0_independent": 0.01622498647917793
+      }
+    },
+    "transported": {
+      "focus": {
+        "closure": 0.0,
+        "closure_independent": 0.0,
+        "p0": 0.0,
+        "p0_independent": 0.0
+      },
+      "quiet_independent_control": {
+        "closure": 0.0,
+        "closure_independent": 0.0,
+        "p0": 0.0,
+        "p0_independent": 0.0
+      }
+    }
+  },
+  "counts": {
+    "detects_opening_closure": 108,
+    "detects_opening_p0": 108,
+    "focus_closure": 3,
+    "focus_p0": 3,
+    "initial_label": 3,
+    "joint_closure": 162,
+    "joint_p0": 162,
+    "reversed_closure": 162,
+    "reversed_p0": 162,
+    "same_selected_pair": 162,
+    "stock_rank": 162
+  },
+  "max_residual": 2.5377296346932092e-15
+}
