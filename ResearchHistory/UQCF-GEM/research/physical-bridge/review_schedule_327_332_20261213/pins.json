@@ -1,0 +1,73 @@
+[
+  {
+    "pr": 327,
+    "dir": "direct_anchor_write",
+    "head": "1f85e0319a4fb083cf0b230278fea4e4ad8f0248",
+    "base": "5b0ab4c0699918558410b7e5c8352ece7b34fbbd",
+    "files": [
+      "README.md",
+      "audit.py",
+      "branch_order.py",
+      "defect_handoff.py",
+      "result.json"
+    ],
+    "programs": [
+      "audit.py"
+    ],
+    "expected_blobs": {
+      "audit.py": "81f2432a91e1f99732fe4e56d0b6c7297b9fd121",
+      "result.json": "4499a17d61f10901bd51b10765b58b7d90e85830"
+    }
+  },
+  {
+    "pr": 329,
+    "dir": "completion_capacity",
+    "head": "eac23cd26ef60900b552808c933740b2e0fbb954",
+    "base": "1f85e0319a4fb083cf0b230278fea4e4ad8f0248",
+    "files": [
+      "audit.py",
+      "result.txt"
+    ],
+    "programs": [
+      "audit.py"
+    ],
+    "expected_blobs": {
+      "audit.py": "ae53920d01fd26091f969ec34f43fec696fc00d9",
+      "result.txt": "c8aa09c1140053907dc43769c673a0daa515923b"
+    }
+  },
+  {
+    "pr": 330,
+    "dir": "prefix_defect_space",
+    "head": "ebb98c608533a531fd937dc142b18d4138d4a88b",
+    "base": "eac23cd26ef60900b552808c933740b2e0fbb954",
+    "files": [
+      "audit.py",
+      "result.txt"
+    ],
+    "programs": [
+      "audit.py"
+    ],
+    "expected_blobs": {
+      "audit.py": "9f9a96f284484720f744cc1a36e31f7adb5f2452",
+      "result.txt": "0a026b32d5527fa753be184f45d56973cb55e0da"
+    }
+  },
+  {
+    "pr": 332,
+    "dir": "survivor_provenance",
+    "head": "c3a1b0eb8d8eb0008b754024fb415dd519c68e79",
+    "base": "ebb98c608533a531fd937dc142b18d4138d4a88b",
+    "files": [
+      "audit.py",
+      "result.txt"
+    ],
+    "programs": [
+      "audit.py"
+    ],
+    "expected_blobs": {
+      "audit.py": "c48cdf52a06e1c39c7949a122108c135ea4fccf9",
+      "result.txt": "6aa588febfd92e0734d0a2819372800d5c3f4992"
+    }
+  }
+]
