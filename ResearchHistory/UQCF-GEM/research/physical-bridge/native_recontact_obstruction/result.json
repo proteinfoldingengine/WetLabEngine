@@ -1,0 +1,37 @@
+{
+  "checks": 2330,
+  "commutator_frobenius": 1.2692955176439846,
+  "forward_reverse_transfer_singular_values": [
+    0.4203368259817274,
+    0.7930148222316924
+  ],
+  "max_residual": 3.3306690738754696e-16,
+  "random_trials_each_family": 256,
+  "record_fresh_target_commutator": 0.0,
+  "record_to_active_probability_bounds": [
+    0.17668304727639297,
+    0.6288725082791626
+  ],
+  "same_writer_best_recurrence": {
+    "calls": 91992,
+    "max_calls": 100000,
+    "operator_norm_error": 0.006663024657185509
+  },
+  "source_scope": "reconstructed pinned equations, not original runtime",
+  "stopped_completion_three_call_carrier_phase_distance": [
+    0.9999999999999998,
+    0.0,
+    1.6024689053196362e-17,
+    0.9999999999999998,
+    3.1417178366276914e-17
+  ],
+  "stopped_completion_two_call_carrier_phase_distance": [
+    0.9999999999999998,
+    0.0,
+    0.9999999999999998,
+    4.176166376894799e-17,
+    0.9999999999999998
+  ],
+  "stopped_first_call_matches_full_isometry": true,
+  "uniform_exact_recovery_success": 0.17668304727639297
+}
