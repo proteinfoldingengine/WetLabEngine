@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "center_attainment_checks": 1800,
+    "common_future_controls": 1260,
+    "common_reader_pairs": 2520,
+    "matched_pairs": 2520,
+    "selected_histories": 1800,
+    "stock_branch_calls": 19080
+  },
+  "focus": {
+    "alpha": 0.48484848484848486,
+    "common_reader_densities": [
+      1.6851851851851853,
+      0.7962962962962964
+    ],
+    "common_reader_gap": 0.888888888888889,
+    "initial_state": [
+      0.48484848484848486,
+      0.48484848484848486,
+      0.030303030303030304
+    ],
+    "initial_total_density": 0.6875000000000003,
+    "last_density": 0.7857142857142857,
+    "minimax_radius": 0.2962962962962963,
+    "repeat_density": 1.2272727272727273,
+    "repeat_outputs": [
+      [
+        0.7901234567901234,
+        0.19753086419753085,
+        0.012345679012345678
+      ],
+      [
+        0.19753086419753085,
+        0.7901234567901234,
+        0.012345679012345678
+      ]
+    ],
+    "trace_distance": 0.5925925925925926,
+    "words": [
+      "0110",
+      "0011"
+    ]
+  },
+  "max_residual": 3.472666598725027e-12,
+  "scope": "Supplied selected orthogonal words, last-ray reuse, and common read; no native invocation, new physical event, or record custody derived.",
+  "source_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+}
