@@ -1,0 +1,25 @@
+# Can a fixed receiver settle its existing stopped record permanently?
+
+The archived stopped writer maps quiet basis states to s = |0,z> and v = (A+B)/sqrt(2). Here A = (|1>−|3>)⊗z/sqrt(2), B = (|1>+|4>)⊗x/sqrt(2), and x and z are orthogonal. The three allowed anchored outputs for v span L = span{|1,z>, |3,z>, |4,z>}. Its initial anchored amplitude is c = ||P_L v|| = 1/sqrt(2). We grant a fixed channel acting on the same finite cell on every invocation, a known frame, and a stationary pure vacuum s. The desired output preserves an arbitrary logical qubit coherently in the existing record, including its entanglement with a reference. Slot 2 stays protected. New accessible records, persistent device memory outside the cell, changing the operation between calls, and the source of invocation are outside this model.
+
+## Finite number of exact uses
+
+Let W be a Stinespring isometry of the fixed channel. Purity gives Ws = s⊗e. The contraction T = (I⊗<e|)W fixes s and its adjoint fixes s. The cross operator |v><s| evolves on the jth call to |t_j><s| with t_j = T^j v. Opposite logical phases (s±v)/sqrt(2) therefore have trace distance ||t_j||. If the channel output on v is supported in L then t_j lies in L, by the Kraus decomposition of that output. Exact retention in the cell and anchoring means ||t_j|| = 1 with t_j in L. Equality leaves no amplitude in an orthogonal environment, which proves sufficiency as well.
+
+Suppose calls 1 through N are exact. Equality of the norms gives T†T = I on E_N = span(t_0,...,t_{N−1}) by positivity of I−T†T. The vectors t_1,...,t_N are linearly independent. Otherwise apply T† repeatedly to a dependence until its first nonzero coefficient multiplies t_0. The remaining terms lie in L, contradicting t_0 outside L. Thus N ≤ m = dim L.
+
+At N = m, T maps E_m isometrically onto L, and T(E_m perpendicular) is orthogonal to L. Hence ||P_L t_{m+1}|| = ||P_{E_m} t_m||. For the Gram matrix of t_0,...,t_m, the two principal minors deleting the first or last vector have equal determinants by that isometry. The squared distance of an endpoint to the span of the others is the full Gram determinant divided by its corresponding minor. Thus dist(t_m,E_m) = dist(t_0,L). The squared anchored coherent amplitude on call m+1 is exactly c². This is a coherent cross-term bound. It gives an anchored population directly for a unitary channel on the stated sector. For a dissipative channel the anchored population can remain one.
+
+## Constructions and long-time bound
+
+Take orthonormal D,F in L perpendicular to A. A unitary can send v,D,F to D,F,A respectively because both triples are orthonormal. Extend in span(A,B,D,F) and use identity elsewhere. This realizes three exact calls. The fourth has anchored population one half. Arbitrary phases on the complementary line work. The replay also tests nonorthogonal successive outputs with identical input and output Gram matrices.
+
+Damping B to D after every such unitary permanently anchors the carrier and preserves the entire logical state for the first three uses. The phase distance subsequently equals c^floor((j−1)/3). Pure damping of B to A with identity on L instead gives constant phase distance c and permanently anchored carrier after the first use. The native direct rotation itself already returns half the x population to an unanchored carrier on its second use.
+
+More generally, permanent anchoring implies lim ||T^j v|| ≤ c. A finite contraction splits into the reducing span of its unit-modulus eigenvectors and a remainder of spectral radius less than one. Indeed norm equality makes every such eigenvector an adjoint eigenvector, and contraction excludes nontrivial peripheral Jordan blocks. On a subsequence all the finitely many peripheral phases jointly approach one, while the remainder tends to zero. Consequently the peripheral projection v_p of v is a limit of t_j in L. Now ||v_p||² = <v_p,v> ≤ ||v_p|| c, and the limit of the norms is ||v_p||. The pure damping example saturates the bound. In particular an idempotent correction that anchors the carrier immediately cannot preserve greater phase contrast on this cell. Unobserved environments may retain information.
+
+## Reproduce and interpret
+
+Run `OPENBLAS_NUM_THREADS=1 python continuation.py` in this directory with Python and NumPy and the sibling research directories from the same commit. The executable uses the original stopped writer and direct rotation and checks all logical matrix units in its three-use dissipative example. The supplied extensions test attainability. They introduce no evidence for a native trigger. A discriminating next test is whether an inherited process leaves its first use recorded in a distinct accessible sector that its own subsequent action reads. Such a mechanism would change the fixed-cell assumptions and must be traced on the actual object.
+
+Prospective scope and original sources appear in the parent commit. This is an author derivation and numerical replay, pending independent review.

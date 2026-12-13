@@ -1,0 +1,11 @@
+{
+  "checks": 867,
+  "max_residual": 6.5503158452884236e-15,
+  "unitary_completions": 64,
+  "nonorthogonal_completions": 32,
+  "exact_consecutive_calls": 3,
+  "fourth_anchored_coherent_weight": 0.5,
+  "permanent_contrast_sharp": 0.7071067811865475,
+  "stock_second_anchored_weight": 0.5,
+  "dissipative_calls_per_control": 24
+}
