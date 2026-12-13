@@ -1,0 +1,53 @@
+{
+  "source_pins": {
+    "lineage.py": "e95e3e978779164dd91f09b80e3389247e6320c2",
+    "enumerate_cases.py": "6f2d77d0ceb706acb19cc9adbac0ac6ccded7e65",
+    "produce_certificates.py": "a056d636900db6ab8f9a7775dd75e7dd190e6fe8",
+    "verify_certificates.py": "d6d928982a65c1f72b4b9d3fc7e93c30653fed5f"
+  },
+  "executed_script_git_blob": "40e5e3d001a58a349978d3a5a674da2466c18865",
+  "full_local_stdout_git_blob": "38ddecea30e28971675e4f62469d44c4db47c400",
+  "original_instances": 21,
+  "relabeled_instances": 21,
+  "original_counts": {
+    "adjacent_arrow_pairs": 8676,
+    "both_arrows_strict_probe_mismatch": 4585,
+    "carrier_records": 197,
+    "chain_records": 5049,
+    "continuous_operator_composition_pass": 8676,
+    "distinct_adjacent_arrow_triples": 3824,
+    "distinct_strict_first_triples": 2796,
+    "identity_first_probe_matches": 2253,
+    "pruning_records": 1028,
+    "reset_final_vs_direct_mismatch": 6423,
+    "strict_first_probe_mismatch": 6423
+  },
+  "relabeled_counts_identical": true,
+  "witness": {
+    "fine_probe": [
+      "1/2",
+      "2/3",
+      "3/4"
+    ],
+    "first_retained": [
+      "1/2",
+      "17/12"
+    ],
+    "second_independent_probe": [
+      "1/2",
+      "2/3"
+    ],
+    "second_independent_output": [
+      "7/6"
+    ],
+    "continuous_output": [
+      "23/12"
+    ],
+    "direct_output": [
+      "23/12"
+    ]
+  },
+  "scope": "Original exact lineage and enumeration modules actually executed; certificate producer probe assignment reproduced literally. Full original producer and verifier inspected, not executed. Independent diagnostic grade inputs are appropriate for operator certification; they are not an authenticated continuous physical grade history.",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
