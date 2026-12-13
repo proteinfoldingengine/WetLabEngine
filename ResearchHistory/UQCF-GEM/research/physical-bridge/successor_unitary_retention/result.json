@@ -1,0 +1,329 @@
+{
+  "seed": 349350,
+  "checks": 61548,
+  "inequalities": 29932,
+  "maxResidual": 2.6478819137309983e-14,
+  "orthogonalPairs": 6,
+  "enumeratedWordRecords": 29523,
+  "verifiedWordRecords": 29523,
+  "rejected": 7,
+  "randomUnitaryFrames": 256,
+  "gaugeCases": 24,
+  "adaptive": [
+    {
+      "depth": 1,
+      "G": 0.8511457069592819,
+      "mass": 1,
+      "upper": 0.8660254037844386
+    },
+    {
+      "depth": 2,
+      "G": 0.7052568572642426,
+      "mass": 1,
+      "upper": 0.7499999999999999
+    },
+    {
+      "depth": 3,
+      "G": 0.5638407475175226,
+      "mass": 1.0000000000000002,
+      "upper": 0.6495190528383289
+    },
+    {
+      "depth": 4,
+      "G": 0.4647099708797543,
+      "mass": 1.0000000000000007,
+      "upper": 0.5624999999999999
+    },
+    {
+      "depth": 5,
+      "G": 0.38427703312802525,
+      "mass": 1.000000000000001,
+      "upper": 0.4871392896287466
+    }
+  ],
+  "firstFactor": 0.8435916732271553,
+  "perEventUpper": 0.8660254037844386,
+  "maxRandomRatio": 0.8659978583389483,
+  "summary": {
+    "commuting": [
+      {
+        "depth": 0,
+        "words": 1,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 1,
+        "G": 1,
+        "recovery": 0.9999999999999998,
+        "totalBellWeight": 1
+      },
+      {
+        "depth": 1,
+        "words": 3,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 3,
+        "G": 0.8435916732271556,
+        "recovery": 0.5000000000000001,
+        "totalBellWeight": 1.0000000000000002
+      },
+      {
+        "depth": 2,
+        "words": 9,
+        "rank0": 0,
+        "rank1": 6,
+        "rank2": 3,
+        "G": 0.42179583661357783,
+        "recovery": 0.25000000000000006,
+        "totalBellWeight": 1.0000000000000004
+      },
+      {
+        "depth": 3,
+        "words": 27,
+        "rank0": 6,
+        "rank1": 18,
+        "rank2": 3,
+        "G": 0.21089791830678895,
+        "recovery": 0.12500000000000006,
+        "totalBellWeight": 1.0000000000000004
+      },
+      {
+        "depth": 4,
+        "words": 81,
+        "rank0": 36,
+        "rank1": 42,
+        "rank2": 3,
+        "G": 0.1054489591533945,
+        "recovery": 0.06250000000000004,
+        "totalBellWeight": 1.0000000000000004
+      },
+      {
+        "depth": 5,
+        "words": 243,
+        "rank0": 150,
+        "rank1": 90,
+        "rank2": 3,
+        "G": 0.05272447957669725,
+        "recovery": 0.031250000000000014,
+        "totalBellWeight": 1.0000000000000002
+      },
+      {
+        "depth": 6,
+        "words": 729,
+        "rank0": 540,
+        "rank1": 186,
+        "rank2": 3,
+        "G": 0.026362239788348625,
+        "recovery": 0.015625000000000007,
+        "totalBellWeight": 1.0000000000000013
+      },
+      {
+        "depth": 7,
+        "words": 2187,
+        "rank0": 1806,
+        "rank1": 378,
+        "rank2": 3,
+        "G": 0.013181119894174316,
+        "recovery": 0.007812500000000007,
+        "totalBellWeight": 0.9999999999999956
+      },
+      {
+        "depth": 8,
+        "words": 6561,
+        "rank0": 5796,
+        "rank1": 762,
+        "rank2": 3,
+        "G": 0.006590559947087158,
+        "recovery": 0.0039062500000000035,
+        "totalBellWeight": 1.0000000000000087
+      }
+    ],
+    "fourier": [
+      {
+        "depth": 0,
+        "words": 1,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 1,
+        "G": 1,
+        "recovery": 0.9999999999999998,
+        "totalBellWeight": 1
+      },
+      {
+        "depth": 1,
+        "words": 3,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 3,
+        "G": 0.8435916732271556,
+        "recovery": 0.5000000000000001,
+        "totalBellWeight": 1.0000000000000002
+      },
+      {
+        "depth": 2,
+        "words": 9,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 9,
+        "G": 0.730571819435738,
+        "recovery": 0.34792070166620426,
+        "totalBellWeight": 1.0000000000000007
+      },
+      {
+        "depth": 3,
+        "words": 27,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 27,
+        "G": 0.6326937549203671,
+        "recovery": 0.2572875726399145,
+        "totalBellWeight": 1.000000000000001
+      },
+      {
+        "depth": 4,
+        "words": 81,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 81,
+        "G": 0.5479288645768039,
+        "recovery": 0.1999750259567529,
+        "totalBellWeight": 1.0000000000000016
+      },
+      {
+        "depth": 5,
+        "words": 243,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 243,
+        "G": 0.4745203161902758,
+        "recovery": 0.15414943782771234,
+        "totalBellWeight": 1.0000000000000027
+      },
+      {
+        "depth": 6,
+        "words": 729,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 729,
+        "G": 0.4109466484326008,
+        "recovery": 0.12063143601024831,
+        "totalBellWeight": 1.000000000000003
+      },
+      {
+        "depth": 7,
+        "words": 2187,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 2187,
+        "G": 0.35589023714269746,
+        "recovery": 0.09440866240197164,
+        "totalBellWeight": 0.9999999999999982
+      },
+      {
+        "depth": 8,
+        "words": 6561,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 6561,
+        "G": 0.30820998632447805,
+        "recovery": 0.07432893015103273,
+        "totalBellWeight": 1
+      }
+    ],
+    "support_mixer": [
+      {
+        "depth": 0,
+        "words": 1,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 1,
+        "G": 1,
+        "recovery": 0.9999999999999998,
+        "totalBellWeight": 1
+      },
+      {
+        "depth": 1,
+        "words": 3,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 3,
+        "G": 0.8435916732271556,
+        "recovery": 0.5000000000000001,
+        "totalBellWeight": 1.0000000000000002
+      },
+      {
+        "depth": 2,
+        "words": 9,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 9,
+        "G": 0.7305718194357377,
+        "recovery": 0.34792070166620415,
+        "totalBellWeight": 1.0000000000000004
+      },
+      {
+        "depth": 3,
+        "words": 27,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 27,
+        "G": 0.632693754920367,
+        "recovery": 0.25728757263991436,
+        "totalBellWeight": 1.0000000000000004
+      },
+      {
+        "depth": 4,
+        "words": 81,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 81,
+        "G": 0.5479288645768028,
+        "recovery": 0.19997502595675276,
+        "totalBellWeight": 1.0000000000000004
+      },
+      {
+        "depth": 5,
+        "words": 243,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 243,
+        "G": 0.47452031619027385,
+        "recovery": 0.15414943782771212,
+        "totalBellWeight": 1.000000000000001
+      },
+      {
+        "depth": 6,
+        "words": 729,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 729,
+        "G": 0.4109466484326005,
+        "recovery": 0.12063143601024817,
+        "totalBellWeight": 1.0000000000000009
+      },
+      {
+        "depth": 7,
+        "words": 2187,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 2187,
+        "G": 0.3558902371426974,
+        "recovery": 0.09440866240197136,
+        "totalBellWeight": 0.9999999999999983
+      },
+      {
+        "depth": 8,
+        "words": 6561,
+        "rank0": 0,
+        "rank1": 0,
+        "rank2": 6561,
+        "G": 0.30820998632447794,
+        "recovery": 0.07432893015103248,
+        "totalBellWeight": 0.999999999999998
+      }
+    ]
+  },
+  "certificateValidation": {
+    "method": "independent full base-3 universe and componentwise replay; Gram determinant verifier uses 1e-8 tolerance after square root, all primary checks 1e-10",
+    "words": 29523
+  }
+}
