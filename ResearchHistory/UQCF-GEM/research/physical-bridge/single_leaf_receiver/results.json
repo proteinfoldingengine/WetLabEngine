@@ -1,0 +1,32 @@
+{
+  "cancellations": 288,
+  "donor_footprints": [
+    [
+      2,
+      3,
+      4,
+      9
+    ],
+    [
+      2,
+      4,
+      10
+    ]
+  ],
+  "matched_physical_prefix": 34,
+  "new_runs": 6,
+  "receiver_counts": {
+    "9": 144,
+    "10": 144
+  },
+  "rejected_controls": 6,
+  "small": {
+    "counts": {
+      "presentations": 311,
+      "ranked_shapes": 38,
+      "role_leaf_pairs": 2857,
+      "shapes": 8
+    },
+    "digest": "a571489a1c54c92d3e48afe5b0e08002ed95379d9af67f92b90445d6a0f7c86d"
+  }
+}
