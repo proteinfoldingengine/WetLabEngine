@@ -1,0 +1,21 @@
+{
+  "checks": 265,
+  "k2_only_alternative_quiet_code_rank": 2,
+  "maximum_residual": 7.551662420897691e-16,
+  "quiet_test_weights": {
+    "x": {
+      "minimum_positive_eigenvalue": 0.003996566715287926,
+      "pointer_S": 0.026819923371647507,
+      "pointer_z": 0.009689922480620148
+    },
+    "z": {
+      "minimum_positive_eigenvalue": 0.004820351219272545,
+      "pointer_S": 0.9538002316671125,
+      "pointer_z": 0.009689922480620148
+    }
+  },
+  "sharp_second_response_at_full_leakage": {
+    "x": 0.0013321889050959747,
+    "z": 0.001606783739757501
+  }
+}
