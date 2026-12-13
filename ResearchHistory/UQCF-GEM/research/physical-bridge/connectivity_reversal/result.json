@@ -1,0 +1,34 @@
+{
+  "max_near_return_ratio_to_bound": 0.49884547191240314,
+  "max_residual": 1.4658385616428404e-11,
+  "multi_event_cases": 140,
+  "near_return_cases": 420,
+  "qutrit": {
+    "conditional_haar_densities": [
+      0.9821428571428574,
+      0.7454545454545456,
+      0.6829268292682927
+    ],
+    "exact_continuous_word_probability": 0,
+    "final_density_error": 5.551115123125783e-17,
+    "joint_haar_density": 0.5000000000000003,
+    "note": "All exact rays have Haar measure zero; neighborhoods have positive probability. Rank itself is discontinuous.",
+    "restricted_ranks": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "trace_distances_to_prior": [
+      0.0,
+      0.33319588895053937,
+      0.24793211714762234,
+      5.090814031145645e-17
+    ]
+  },
+  "reference_cases": 420,
+  "seed": 20261213,
+  "short_word_controls": 420,
+  "single_event_cases": 420,
+  "source_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+}

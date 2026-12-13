@@ -1,0 +1,28 @@
+# Connectivity reversal obstruction for the inherited weak-event law
+
+Exploratory continuation of Aaron's December 13 objective and PRs 355, 361, 362, 363. No new physical mechanism or native initiation is claimed.
+
+## Theorem: the unchanged family contains a projective inverse for every finite selected history
+
+For dimension d >= 2 and fixed nonsharp strength 0 < eta < 1, the pinned inherited weak_ray.py gives K_q = a Q_q + b(I-Q_q), where Q_q is rank one, a=sqrt(1+(d-1)eta), b=sqrt(1-eta). For any orthonormal frame (q_1,...,q_d), the projectors commute and each coordinate gets one a and d-1 b factors. Thus K_d ... K_1 = c I, c=a b^(d-1)>0. The d-1 complementary rays undo q_1 without a new operator family. For a history q_1,...,q_n, apply complementary frames in reverse history order; the total product is c^n I. This is universal on the carrier, including an arbitrary untouched reference R since the joint operator is c^n I tensor I_R. This is a statement about selected branch maps, not unconditional recovery or undoing all physical pointer records. The exact ray sequence is measure zero under continuous Haar; the joint likelihood density is c^(2n), not a nonzero probability for the exact word. No receiver knowledge of the complementary frame or native selection is inferred.
+
+Minimality for universal scalar reversal at fixed strength on the entire d-dimensional carrier: any N<d rank-one rays share a nonzero orthogonal vector on which their product is b^N. The determinant of the product is (a b^(d-1))^N, whereas b^N I has determinant b^(Nd). These differ for a>b. Hence at least d total events, including the original one, are necessary for scalar reversal by this family. This does not establish minimality for a restricted logical code.
+
+## Robust return and limitation
+
+Let the d-1 complementary rays each be perturbed by projector norm <= eps. Every Kraus operator has norm a, and telescoping the products gives ||K'_d...K'_2 K_1 - c I|| <= E=(d-1)a^(d-1)(a-b)eps. For any pure input including a reference, normalized output vector distance is <= 2E/c (triangle inequality plus norm difference). Trace distance obeys the same bound, capped at 1; purification/contractivity extend the bound to mixed inputs. A Haar cap with projector distance <= eps has measure eps^(2(d-1)) for 0<eps<1, since squared overlap has Beta(1,d-1) law. Every conditional outcome density is at least b^2; probability of these d-1 ordered caps is at least (b^2 eps^(2(d-1)))^(d-1). Thus arbitrarily accurate recovery has positive conditional probability if the inherited full-support law continues to apply. This is not a probability-one recurrence result, does not claim exact rank recovery on an open neighborhood (rank is discontinuous), and does not imply operational recovery when fine outcomes are unread. For any finite history the same continuity/positive-density argument extends to its reversing word. A new physically derived restriction of rays, records, or couplings would be outside this no-go's premise.
+
+## Qutrit control
+
+Use the PR355 prior in (x,u) plane, rho=[[9,-sqrt(12)],[-sqrt(12),5]]/14, z,x,u orthonormal, target L=I-|x><x|, eta=.5, initial selected ray (x+z)/sqrt(2). Its complement (x-z)/sqrt(2), u returns the original carrier. Restricted ranks 1 -> 2 -> 1 -> 1. Trace distances to original 0, .33319588895053937, .24793211714762234, approximately 5.09e-17. First likelihood density 55/56 and complete-word density 1/2. Rank opening and later closure occur without changing the operator family; the exact complementary outcomes are a mathematical witness, not a supplied autonomous selection law.
+
+## Scope and next test
+
+PR361's forward-only coherent access model has D_future=lambda^m D_initial and exact old-record recovery 1-lambda^m, while full joint inversion remains exact. This theorem tests the selected weak law, not that unread interface. Neither rank opening nor full-support weak occurrences suffice to derive a permanent barrier to approximate recovery. For two alternative coherent states with difference Delta on the full system, the operational condition for exact indistinguishability under a specified future protocol family is Tr(F Delta)=0 for every pulled-back accessible effect F. A physical derivation must show the occurrence itself changes that family and that all subsequent native continuations preserve the relevant exclusion, rather than assuming an access cut or absence of inverse, or equating zero-probability exact ray words with forbidden relationships. Need distinguish exact universal recovery, phase-specific distinguishability and approximate recovery; nonzero trace distance is not universal quantum recoverability. Seek same-state/different-provenance controls, including idle and recontact paths. Native bridge NOT_DERIVED. No independent review or priority claim.
+
+## Reproduction
+
+Pinned stock weak_ray.py Git blob 1fb8d150a2e1373a094346dcceb8886e7b37ae65, retrieved from PR362 commit d81ded36b5754202ac600fadf0d2f66e4bc72801; byte-verified local copy executed. Run from this directory:
+    PYTHONPATH=../one_bit_coherent_access OPENBLAS_NUM_THREADS=1 python audit.py
+Results: 420 single, 420 reference, 140 three-event-history, 420 short-word and 420 perturbed-return controls, dimensions 2..8 and five strengths; max asserted numeric discrepancy 1.4658385616428404e-11. Local replay only. The audit and raw result are included. No external experiment performed.
+Literature context: Korotkov and Jordan (2006), doi:10.1103/PhysRevLett.97.166805; Katz et al. (2008), doi:10.1103/PhysRevLett.101.200401; Dressel et al. (2017), doi:10.1103/PhysRevLett.119.220507. Measurement reversal is established; this is the specific inherited-law obstruction.
