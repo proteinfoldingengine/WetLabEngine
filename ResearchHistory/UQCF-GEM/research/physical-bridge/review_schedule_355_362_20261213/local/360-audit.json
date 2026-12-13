@@ -1,0 +1,278 @@
+{
+  "continuous_haar_focus": {
+    "mean_exact_recovery": 0.5,
+    "mean_reference_entanglement_bits": 0.8026383071549682,
+    "mean_reference_loss_bits": 0.19736169284503177,
+    "unread_contraction": 0.875
+  },
+  "counts": {
+    "all_depth_mutual_info_accounting": 13,
+    "born_density": 1800,
+    "classical_record_information": 1,
+    "conditional_exact_recovery": 1800,
+    "design_first_moment": 1,
+    "design_second_moment": 1,
+    "entanglement_gain_control": 1800,
+    "envelope_fixed_angle": 36,
+    "envelope_gram_ratio": 36,
+    "explicit_stock_kraus_calls": 54,
+    "finite_weights": 1,
+    "geometry_cost_inequalities": 1800,
+    "geometry_recovery_inequalities": 1800,
+    "global_pure_entropy": 1,
+    "global_pure_reference": 1,
+    "gram_spectrum": 1800,
+    "haar_average_exact_recovery": 45,
+    "haar_born_normalization": 45,
+    "inverse_filter": 1800,
+    "mutual_info_conservation": 1,
+    "normalized_reference_spectrum": 1800,
+    "opposite_conditional_entropy_change": 1800,
+    "positive_average_reference_loss": 45,
+    "principal_cosines": 1800,
+    "purification_entropy_RC_E": 1,
+    "purification_entropy_RE_C": 1,
+    "rank_opening_product": 6,
+    "record_dephasing_entropy": 1,
+    "reference_entropy_cost": 1800,
+    "same_support_unitary_control": 1800,
+    "selected_state": 1800,
+    "stock_weak_calls": 3600,
+    "unitary_control": 1800,
+    "unitary_entanglement_control": 1800,
+    "unread_carrier": 1,
+    "unread_reference_carrier": 1
+  },
+  "finite_design_ledger": {
+    "RC_mutual_information_bits": 1.4842819681993253,
+    "RE_mutual_information_bits": 0.515718031800674,
+    "carrier_entropy_bits": 1.208215626166519,
+    "classical_record_mutual_information_bits": 0.1986375505533582,
+    "environment_entropy_bits": 0.723933657967193,
+    "mean_conditional_reference_entanglement_bits": 0.8013624494466413,
+    "record_dephasing_entropy_gain_bits": 3.5601959072004803,
+    "reference_entropy_bits": 1.0
+  },
+  "focus": [
+    {
+      "conditional_exact_recovery": 0.7692307692307692,
+      "h": 1.6,
+      "reference_loss_bits": 0.038763395277124135,
+      "strength_independent_infimum_bits": 0.001999116127700429,
+      "strength_independent_recovery_supremum": 0.9473684210526315,
+      "t": 0.2,
+      "theta_deg": 18.43494882292201
+    },
+    {
+      "conditional_exact_recovery": 0.5714285714285714,
+      "h": 2.5,
+      "reference_loss_bits": 0.136879431433369,
+      "strength_independent_infimum_bits": 0.001999116127700429,
+      "strength_independent_recovery_supremum": 0.9473684210526315,
+      "t": 0.5,
+      "theta_deg": 18.43494882292201
+    }
+  ],
+  "max_errors": {
+    "all_depth_mutual_info_accounting": 4.440892098500626e-16,
+    "born_density": 2.6645352591003757e-15,
+    "classical_record_information": 5.551115123125783e-16,
+    "conditional_exact_recovery": 7.882583474838611e-15,
+    "design_first_moment": 8.128449743556613e-17,
+    "design_second_moment": 7.406228696367931e-17,
+    "entanglement_gain_control": 8.205363361091977e-14,
+    "envelope_fixed_angle": 1.3949410515579075e-09,
+    "envelope_gram_ratio": 1.6116245404873553e-07,
+    "finite_weights": 2.220446049250313e-16,
+    "global_pure_entropy": 8.008566259537292e-16,
+    "global_pure_reference": 0.0,
+    "gram_spectrum": 7.105427357601002e-15,
+    "haar_average_exact_recovery": 1.1102230246251565e-16,
+    "haar_born_normalization": 2.220446049250313e-16,
+    "inverse_filter": 3.300230146747147e-15,
+    "mutual_info_conservation": 6.661338147750939e-16,
+    "normalized_reference_spectrum": 6.772360450213455e-15,
+    "opposite_conditional_entropy_change": 2.5202062658991053e-13,
+    "principal_cosines": 2.55351295663786e-15,
+    "purification_entropy_RC_E": 4.440892098500626e-16,
+    "purification_entropy_RE_C": 0.0,
+    "rank_opening_product": 9.71445146547012e-17,
+    "record_dephasing_entropy": 4.440892098500626e-16,
+    "reference_entropy_cost": 5.773159728050814e-15,
+    "same_support_unitary_control": 1.122435477896066e-13,
+    "selected_state": 4.441170528494958e-16,
+    "unitary_control": 8.881784197001252e-16,
+    "unitary_entanglement_control": 8.881784197001252e-16,
+    "unread_carrier": 2.220446049250313e-16,
+    "unread_reference_carrier": 1.6653345369377348e-16
+  },
+  "maximum_check_error": 1.6116245404873553e-07,
+  "rank_opening_small_cost": [
+    {
+      "loss_bits": "0.0387633952771241",
+      "new_unnormalized_min_weight": 0.0800000000000001,
+      "rank_after": 2,
+      "rank_before": 1,
+      "t": "0.2"
+    },
+    {
+      "loss_bits": "0.000157547235237382",
+      "new_unnormalized_min_weight": 0.00495,
+      "rank_after": 2,
+      "rank_before": 1,
+      "t": "0.01"
+    },
+    {
+      "loss_bits": "1.62254512703925e-8",
+      "new_unnormalized_min_weight": 4.999500000000001e-05,
+      "rank_after": 2,
+      "rank_before": 1,
+      "t": "0.0001"
+    },
+    {
+      "loss_bits": "1.62303187230913e-16",
+      "new_unnormalized_min_weight": 4.999999950000005e-09,
+      "rank_after": 2,
+      "rank_before": 1,
+      "t": "0.00000001"
+    },
+    {
+      "loss_bits": "1.62303192099521e-24",
+      "new_unnormalized_min_weight": 4.999999999995006e-13,
+      "rank_after": 2,
+      "rank_before": 1,
+      "t": "0.000000000001"
+    },
+    {
+      "loss_bits": "1.62303192100008e-32",
+      "new_unnormalized_min_weight": 5.0000000000000024e-17,
+      "rank_after": 2,
+      "rank_before": 1,
+      "t": "0.0000000000000001"
+    }
+  ],
+  "scope": "Original weak-ray helper, exact hash before import; conditional maximally entangled logical-reference test, not a new native interaction or thermodynamic law. Finite MUB record is a supplied diagnostic reproducing only Haar unread channel; Haar average uses independent analytic quadrature.",
+  "sharp_envelope": [
+    {
+      "born_density": 0.22794891947672677,
+      "bound_bits": 0.001999116127700429,
+      "epsilon": 0.1,
+      "eta": 0.7948459724709459,
+      "loss_bits": 0.00722554601219183,
+      "t": 0.019118917574105564,
+      "theta_deg": 18.43494882292201
+    },
+    {
+      "born_density": 0.005740866359030217,
+      "bound_bits": 0.001999116127700429,
+      "epsilon": 0.01,
+      "eta": 0.9945897594522228,
+      "loss_bits": 0.002393886244890009,
+      "t": 0.00022161620447754113,
+      "theta_deg": 18.43494882292201
+    },
+    {
+      "born_density": 6.342439292792871e-05,
+      "bound_bits": 0.001999116127700429,
+      "epsilon": 0.001,
+      "eta": 0.999939945340731,
+      "loss_bits": 0.0020371713525857427,
+      "t": 2.2466240262287577e-06,
+      "theta_deg": 18.43494882292201
+    }
+  ],
+  "source_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65",
+  "unread_recurrence": [
+    {
+      "carrier_entropy_bits": 1.0,
+      "mean_reference_entanglement_upper_bound": 1.0,
+      "n": 0,
+      "reference_carrier_mutual_info_bits": 2.0,
+      "reference_environment_mutual_info_bits": 0.0
+    },
+    {
+      "carrier_entropy_bits": 1.208215626166519,
+      "mean_reference_entanglement_upper_bound": 0.8592592592592593,
+      "n": 1,
+      "reference_carrier_mutual_info_bits": 1.4842819681993253,
+      "reference_environment_mutual_info_bits": 0.5157180318006744
+    },
+    {
+      "carrier_entropy_bits": 1.3174128064564772,
+      "mean_reference_entanglement_upper_bound": 0.7383264746227709,
+      "n": 2,
+      "reference_carrier_mutual_info_bits": 1.1514577804569113,
+      "reference_environment_mutual_info_bits": 0.8485422195430887
+    },
+    {
+      "carrier_entropy_bits": 1.389968461027684,
+      "mean_reference_entanglement_upper_bound": 0.6344138596758625,
+      "n": 3,
+      "reference_carrier_mutual_info_bits": 0.9026478533881861,
+      "reference_environment_mutual_info_bits": 1.0973521466118143
+    },
+    {
+      "carrier_entropy_bits": 1.44087742875657,
+      "mean_reference_entanglement_upper_bound": 0.5451259831288893,
+      "n": 4,
+      "reference_carrier_mutual_info_bits": 0.7107805860017782,
+      "reference_environment_mutual_info_bits": 1.2892194139982218
+    },
+    {
+      "carrier_entropy_bits": 1.477570690968454,
+      "mean_reference_entanglement_upper_bound": 0.46840454846630486,
+      "n": 5,
+      "reference_carrier_mutual_info_bits": 0.5607761848086652,
+      "reference_environment_mutual_info_bits": 1.439223815191335
+    },
+    {
+      "carrier_entropy_bits": 1.5044448971078073,
+      "mean_reference_entanglement_upper_bound": 0.4024809453488249,
+      "n": 6,
+      "reference_carrier_mutual_info_bits": 0.4426730187588257,
+      "reference_environment_mutual_info_bits": 1.557326981241174
+    },
+    {
+      "carrier_entropy_bits": 1.5243361495947496,
+      "mean_reference_entanglement_upper_bound": 0.3458354789663977,
+      "n": 7,
+      "reference_carrier_mutual_info_bits": 0.34934601560794043,
+      "reference_environment_mutual_info_bits": 1.6506539843920598
+    },
+    {
+      "carrier_entropy_bits": 1.5391677922395037,
+      "mean_reference_entanglement_upper_bound": 0.297162337482238,
+      "n": 8,
+      "reference_carrier_mutual_info_bits": 0.2754716014559486,
+      "reference_environment_mutual_info_bits": 1.7245283985440514
+    },
+    {
+      "carrier_entropy_bits": 1.550286379593665,
+      "mean_reference_entanglement_upper_bound": 0.2553394899847379,
+      "n": 9,
+      "reference_carrier_mutual_info_bits": 0.21696717009083555,
+      "reference_environment_mutual_info_bits": 1.7830328299091642
+    },
+    {
+      "carrier_entropy_bits": 1.5586551804741753,
+      "mean_reference_entanglement_upper_bound": 0.21940282102392292,
+      "n": 10,
+      "reference_carrier_mutual_info_bits": 0.17065040947000565,
+      "reference_environment_mutual_info_bits": 1.8293495905299941
+    },
+    {
+      "carrier_entropy_bits": 1.5649738425533966,
+      "mean_reference_entanglement_upper_bound": 0.18852390547240785,
+      "n": 11,
+      "reference_carrier_mutual_info_bits": 0.1340149829531989,
+      "reference_environment_mutual_info_bits": 1.865985017046801
+    },
+    {
+      "carrier_entropy_bits": 1.5697562104257203,
+      "mean_reference_entanglement_upper_bound": 0.16199091136888377,
+      "n": 12,
+      "reference_carrier_mutual_info_bits": 0.10507407711403216,
+      "reference_environment_mutual_info_bits": 1.8949259228859678
+    }
+  ]
+}

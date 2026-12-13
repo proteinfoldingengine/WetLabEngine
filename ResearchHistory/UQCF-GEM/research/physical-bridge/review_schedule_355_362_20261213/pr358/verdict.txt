@@ -1,0 +1,13 @@
+[
+  {
+    "verdict": "ACCEPTED",
+    "claim_1_findings": "The 26-dimensional span is confirmed. Initial logic and parameters are validated. Standard processing applied to the tensor space constraints. The polynomial coefficient comparison directly forces antisymmetry, isolating the conjugate x column. The annihilator is strictly one-dimensional, confirming the 26-dimensional span.",
+    "claim_2_findings": "The unitary form I+(lambda-1)G with |lambda|=1 is confirmed. Initial logic and parameters are validated. Standard processing applied to the trace-preserving channel extension. Inverse filtering and continuity successfully map full-rank mixed inputs to pure support vectors. The unitary constraint strictly eliminates the auxiliary space w, forcing |lambda|=1 on the G-line.",
+    "counterexamples": null,
+    "indispensable_assumptions": [
+      "Exact pointwise behavior on measure-zero nonopening rays",
+      "Full-rank priors on the old support S",
+      "Fixed target normal x"
+    ]
+  }
+]
