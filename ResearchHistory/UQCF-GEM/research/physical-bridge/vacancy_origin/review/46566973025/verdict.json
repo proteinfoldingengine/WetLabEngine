@@ -1,0 +1,23 @@
+{
+  "constructive_analysis": [
+    "Reconstructed the two stock histories from the same physical preparation for presentations 123 and 1576. Both produce the exact same 19 signed edits and identical physical state sequences, despite placing the silent first anchor read on opposite sides of the source contraction.",
+    "Verified the 8640-case partitions: 2160 pre-anchor, 2160 post-anchor, and 4320 absent cases. The independent physical-set construction exactly reproduces the edit digests and collision witnesses.",
+    "Confirmed the before-trim tip separator: tip 3's local holding transitions to {0} or {1} before the source trim, distinguishing the outcome based on the fixed global palette priority.",
+    "Checked the 2160 width-one pairs with different source preparations. The factual run's frame 5 exactly matches the initially vacant run's frame 0, with identical downstream sequences.",
+    "Verified the 72 retained returns: both runs execute identical native replacement segments. The occupied-guard control correctly rejects the mutation before any write.",
+    "Confirmed the width-two witness: the factual run's frame 1 equals the initially vacant run's input, yielding identical joint histories for all non-source sites.",
+    "Validated the hypotheses for downstream coalescence at a disjoint parent: child-root-only surplus, identical proper descendant inputs, and successful canonical child calls with the same compact prefix ensure identical parent loop boundaries.",
+    "Assessed the strict bridge separately: it remains open because the continuation relies on an exogenous global palette and lacks a receiver-accessible contraction-specific record."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The coalescence proof applies specifically to the v16.52 maximal-rank parent and its deterministic execution.",
+    "The tip separator relies on the supplied global palette priority.",
+    "No universality claim is made about other consumers, general observers, or history decoders."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Establish a receiver-accessible record that distinguishes a newly created vacancy from an initially available one without relying on exogenous global palette priorities.",
+  "verdict": "ACCEPTED"
+}

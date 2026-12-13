@@ -1,0 +1,7 @@
+# Independent review of vacancy origin and anchor precedence
+
+[GitHub Actions run 46566973025](https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/46566973025) reproduced the two frozen outputs byte-for-byte. All three jobs passed. Gemini 3.1 Pro Preview accepted the two stock comparisons and the scoped mathematical argument with empty findings, missing assumptions and counterexamples. The strict native bridge verdict is NOT_DERIVED.
+
+The review checked presentations 123 and 1576, including the same 19 signed edits and different placements of the silent anchor read. It verified the 8,640-case partition, 2,160 paired common continuations, the 72 occupied controls, the width-two whole-history witness and the hypotheses of the coalescence proof. A newly created vacancy still needs to produce a distinguishable receiver record under an internally determined continuation.
+
+Scientific commit `1ea722413eb6e212c06da7978af5e9062eee1e1a`. Workflow commit `29911994ec12b9032f4ebeca04ac668a04692b86`. Raw response SHA-256 `fad76800f1f719c66be5178ddedae7225f0b0c250e2a38619f31d08acca9b5be`. The original three ZIP files matched GitHub's recorded lengths and digests. Scientific inputs, output bytes, prompt and response, internal publication manifest and job logs were checked. [Readback](review/46566973025/READBACK.json) · [Verdict](review/46566973025/verdict.json) · [Agent-thread derivation](https://github.com/proteinfoldingengine/WetLabEngine/pull/111#issuecomment-7299492280).
