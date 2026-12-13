@@ -1,0 +1,171 @@
+{
+  "matched_exact_stop": {
+    "actual_second_edits": 0,
+    "cut": {
+      "after": [
+        23,
+        107,
+        131
+      ],
+      "before": [
+        23,
+        111,
+        131
+      ],
+      "frame": 2,
+      "label": 1,
+      "site": 2
+    },
+    "end": [
+      119,
+      139,
+      1
+    ],
+    "first_anchor": {
+      "label": 1,
+      "pair": [
+        2,
+        3
+      ],
+      "palette": [
+        0,
+        1,
+        2
+      ]
+    },
+    "restoration": [
+      119,
+      143,
+      1
+    ],
+    "restored_anchor": {
+      "label": 1,
+      "pair": [
+        2,
+        3
+      ],
+      "palette": [
+        0,
+        1
+      ]
+    },
+    "restored_path": [
+      [
+        119,
+        143,
+        1
+      ],
+      [
+        115,
+        143,
+        1
+      ],
+      [
+        119,
+        143,
+        1
+      ],
+      [
+        119,
+        139,
+        1
+      ]
+    ],
+    "restored_rank": [
+      2,
+      2
+    ],
+    "second_anchor": {
+      "label": 0,
+      "pair": [
+        2,
+        4
+      ],
+      "palette": [
+        0,
+        1
+      ]
+    },
+    "second_entry": [
+      119,
+      139,
+      1
+    ],
+    "second_entry_frame": 15,
+    "start": [
+      19,
+      111,
+      131
+    ],
+    "total_edits": 15,
+    "verified_peak": 1
+  },
+  "published": {
+    "actual_second_edits": 6,
+    "cut": {
+      "after": [
+        1,
+        103,
+        155
+      ],
+      "before": [
+        1,
+        111,
+        155
+      ],
+      "frame": 2,
+      "label": 1,
+      "site": 3
+    },
+    "end": [
+      119,
+      139,
+      1
+    ],
+    "first_anchor": {
+      "label": 1,
+      "pair": [
+        2,
+        3
+      ],
+      "palette": [
+        1,
+        2
+      ]
+    },
+    "restoration": [
+      107,
+      159,
+      1
+    ],
+    "restoration_error": "recursive call requires exact parent",
+    "restored_rank": [
+      2,
+      1
+    ],
+    "second_anchor": {
+      "label": 1,
+      "pair": [
+        2,
+        4
+      ],
+      "palette": [
+        0,
+        1
+      ]
+    },
+    "second_entry": [
+      107,
+      151,
+      1
+    ],
+    "second_entry_frame": 20,
+    "start": [
+      1,
+      111,
+      147
+    ],
+    "total_edits": 26,
+    "verified_peak": 1
+  }
+}

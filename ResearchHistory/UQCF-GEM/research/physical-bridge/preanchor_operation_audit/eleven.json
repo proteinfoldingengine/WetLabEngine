@@ -1,0 +1,139 @@
+{
+  "default": {
+    "actual_edits": [
+      [
+        1,
+        4,
+        true
+      ],
+      [
+        2,
+        4,
+        false
+      ],
+      [
+        2,
+        5,
+        true
+      ],
+      [
+        1,
+        5,
+        false
+      ],
+      [
+        1,
+        6,
+        true
+      ],
+      [
+        2,
+        6,
+        false
+      ]
+    ],
+    "actual_input": [
+      391,
+      681,
+      1241
+    ],
+    "alternative_full_edits": 20,
+    "contracted_label": 1,
+    "cut_after": [
+      475,
+      685,
+      1153
+    ],
+    "cut_before": [
+      475,
+      701,
+      1153
+    ],
+    "cut_frame": 2,
+    "endpoint": [
+      391,
+      729,
+      1193
+    ],
+    "first_anchor": [
+      1,
+      [
+        4,
+        5
+      ]
+    ],
+    "full_edits": 22,
+    "physical_label_one_local_indices": [
+      1,
+      0
+    ],
+    "rank": [
+      2,
+      2,
+      3
+    ],
+    "restored_anchor": [
+      1,
+      [
+        4,
+        5
+      ]
+    ],
+    "restored_edits": [
+      [
+        2,
+        4,
+        false
+      ],
+      [
+        2,
+        5,
+        true
+      ],
+      [
+        1,
+        5,
+        false
+      ],
+      [
+        1,
+        6,
+        true
+      ],
+      [
+        2,
+        6,
+        false
+      ]
+    ],
+    "restored_input": [
+      391,
+      697,
+      1241
+    ],
+    "same_label_at_site_four_from_frame": 17,
+    "second_anchor": [
+      2,
+      [
+        4,
+        6
+      ]
+    ],
+    "second_entry": 16,
+    "site": 4,
+    "start": [
+      459,
+      701,
+      1153
+    ],
+    "stock_peak": 1
+  },
+  "reorderings": {
+    "full_focal_reread_contrast": 8,
+    "holds_continuously_to_return": 16,
+    "next_edit_reacquires_same_label_at_site": 16,
+    "presentations": 864,
+    "same_cut_before_reread": 560,
+    "vacancy_persists_to_reread": 560
+  }
+}

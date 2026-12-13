@@ -1,0 +1,23 @@
+{
+  "constructive_analysis": [
+    "The eleven-site trace and its one-bit intervention are successfully reconstructed and verified by `verify_eleven.py`.",
+    "The first anchor is correctly distinguished from reentry, and the logical label is distinguished from its local index.",
+    "Same-site reacquisition is verified and distinguished from delivery to another receiver.",
+    "The claims about all first visits in the three inspected callers, cell ranks under inflation, compact widths, and the exact definitions and counts of the 864 presentations are confirmed by `verify_first.py` and `verify_eleven.py`.",
+    "The source code correctly tests continuous absence, the earlier cut, the actual first edit, and the restored comparison.",
+    "The call boundaries in the v16.53 checks are verified by independently composing whole child paths and the stock lift and requiring exact equality with that direct execution.",
+    "The published v16.53 example and the separate eight-site example are correctly verified by `verify_reentry.py`, confirming the rank profile changes and the genuine stop in the comparison."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The archive and order counts were exploratory before freezing.",
+    "There is no claim of preregistration, independent numerical replication of the order census, physical access, or closure of the first-read problem.",
+    "No physical receiver, persistent receipt of a particular history, or endogenously initiated interaction has been identified.",
+    "The first-read requirement remains open outside the inspected callers."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "CONFIRMED",
+  "next_native_obligation": "Address the first-read requirement outside the inspected callers and investigate potential physical receivers or endogenously initiated interactions.",
+  "verdict": "ACCEPTED"
+}
