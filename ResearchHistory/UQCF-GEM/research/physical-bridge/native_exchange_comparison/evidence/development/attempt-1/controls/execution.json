@@ -1,0 +1,14 @@
+{
+  "checker_sha256": "be808f21d5a60825587975ef211ea9f1ba4bf00c70c7f0c7aa7583671f00e765",
+  "command": [
+    "python",
+    "rejecting_controls.py",
+    "--results",
+    "results"
+  ],
+  "controls_sha256": "25e8cee3741b00418464bf26d1cb73f0879db55f88982c5a42624c65cfb7cff0",
+  "finished_utc": "2026-12-12T01:04:39.107027+00:00",
+  "packet_sha256": "b9558a31c6af6707ce67230d295593bca68669db5b4451c0c4530d04c933cf6f",
+  "returncode": 0,
+  "started_utc": "2026-12-12T01:04:38.206318+00:00"
+}

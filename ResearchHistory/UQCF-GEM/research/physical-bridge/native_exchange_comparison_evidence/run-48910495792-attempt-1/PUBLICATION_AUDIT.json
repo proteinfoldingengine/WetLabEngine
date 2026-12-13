@@ -1,0 +1,570 @@
+{
+  "audit_agent": "exchange_review_engineering",
+  "audit_harness_note": "An initial audit-report formatting attempt raised TypeError from a duplicated keyword. No scientific functions were executed, evidence files changed, or report written by that attempt; the keyword was corrected before this audit completed.",
+  "audit_kind": "Read-only artifact, publication identity, and failure classification audit",
+  "checks": [
+    {
+      "actual": {
+        "bytes": 163401,
+        "git_blob": "fe8f1952cf1614db88cba0c8c3b3d1649c7679a3",
+        "sha256": "d6da39f66fde8c9fb550169c53e1a879a8b1ab9ebc515c26cdb41c9ab65a3100"
+      },
+      "expected_bytes": 163401,
+      "expected_sha256": "d6da39f66fde8c9fb550169c53e1a879a8b1ab9ebc515c26cdb41c9ab65a3100",
+      "name": "zip_expected_size_and_digest",
+      "pass": true
+    },
+    {
+      "name": "zip_crc",
+      "pass": true
+    },
+    {
+      "name": "22_unique_safe_regular_members",
+      "pass": true
+    },
+    {
+      "name": "zip_entry_lengths",
+      "pass": true
+    },
+    {
+      "extra": [],
+      "missing": [],
+      "name": "complete_expected_zip_membership",
+      "pass": true
+    },
+    {
+      "name": "extracted_member_bytes_equal_zip",
+      "pass": true
+    },
+    {
+      "extra_extracted": [
+        "job-150424298810.log"
+      ],
+      "name": "supplemental_job_log_is_outside_zip",
+      "pass": true
+    },
+    {
+      "name": "independent_live_run_binding",
+      "observed": {
+        "conclusion": "failure",
+        "event": "push",
+        "head_branch": "research/native-exchange-comparison-20261212",
+        "head_sha": "1aa238535e35d934453f638cf5cdb264d2974ff1",
+        "id": 48910495792,
+        "path": ".github/workflows/uqcf-native-exchange-comparison.yml",
+        "repository": "proteinfoldingengine/WetLabEngine",
+        "run_attempt": 1,
+        "status": "completed"
+      },
+      "pass": true
+    },
+    {
+      "job_id": 150424298810,
+      "name": "independent_live_job_binding",
+      "pass": true
+    },
+    {
+      "name": "live_step_outcomes_match_artifact",
+      "outcomes": {
+        "Preserve execution and review evidence including failures": "success",
+        "Reproduce and independently verify all bounded results": "success",
+        "Review complete source argument and exact same-run evidence": "failure",
+        "Verify original sources and frozen packet": "success"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "github_execution": true,
+        "mode": "github_actions",
+        "original_source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+        "repository": "proteinfoldingengine/WetLabEngine",
+        "run_attempt": "1",
+        "run_id": "48910495792",
+        "scope_commit": "7a388f289061d52cad07387a333d549d65161fd9",
+        "source_sha": "1aa238535e35d934453f638cf5cdb264d2974ff1",
+        "workflow_sha": "1aa238535e35d934453f638cf5cdb264d2974ff1"
+      },
+      "name": "run_source_workflow_scope_identities_agree",
+      "pass": true
+    },
+    {
+      "name": "integrity_pass_and_git_checks",
+      "pass": true
+    },
+    {
+      "name": "fresh_reproduction_pass_bounded_only",
+      "pass": true
+    },
+    {
+      "name": "review_integrity_exact_copy",
+      "pass": true
+    },
+    {
+      "name": "packet_and_source_manifest_exact_snapshots",
+      "pass": true
+    },
+    {
+      "file_count": 32,
+      "name": "all_packet_members_and_hashes",
+      "pass": true
+    },
+    {
+      "name": "all_integrity_packet_hashes",
+      "pass": true
+    },
+    {
+      "name": "integrity_manifest_identities",
+      "pass": true
+    },
+    {
+      "git_blob": "d2b35fb143dc91652a61386356af33adb1298cc7",
+      "name": "live_packet_manifest_exact_github_readback",
+      "pass": true,
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/1aa238535e35d934453f638cf5cdb264d2974ff1/ResearchHistory/UQCF-GEM/research/physical-bridge/native_exchange_comparison/manifest.json"
+    },
+    {
+      "git_blob": "f7270ef1fb9093819df48900492d0491522ef9e9",
+      "name": "live_workflow_exact_github_readback",
+      "pass": true,
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/1aa238535e35d934453f638cf5cdb264d2974ff1/.github/workflows/uqcf-native-exchange-comparison.yml"
+    },
+    {
+      "git_blob": "9c7128a1a56472e4d89ddd134666f1f3d9169e85",
+      "name": "frozen_source_manifest_exact_github_readback",
+      "pass": true,
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7a388f289061d52cad07387a333d549d65161fd9/ResearchHistory/UQCF-GEM/research/physical-bridge/native_exchange_comparison/SOURCE_MANIFEST.json"
+    },
+    {
+      "files": [
+        ".github/scripts/uqcf_preparability_integrity.py",
+        ".github/scripts/uqcf_preparability_review.py",
+        ".github/workflows/uqcf-native-exchange-comparison.yml"
+      ],
+      "name": "all_infrastructure_hashes",
+      "pass": true
+    },
+    {
+      "name": "seven_frozen_original_source_identities",
+      "pass": true
+    },
+    {
+      "name": "all_three_results_exact_bytes",
+      "pass": true,
+      "results": {
+        "CONTROLS.json": {
+          "exact_bytes_equal": true,
+          "identity": {
+            "bytes": 21484,
+            "git_blob": "edcc85c904a828ed19bd5fb9e4373a0f64418675",
+            "sha256": "c934069f8bb687049133d553dc13e487c47a8c18ad0f552c0ce7683dda6bd478"
+          }
+        },
+        "PACKET.json": {
+          "exact_bytes_equal": true,
+          "identity": {
+            "bytes": 227845,
+            "git_blob": "a2ef9830f8f35180d4b63f22b35fe5b6150df02c",
+            "sha256": "b9558a31c6af6707ce67230d295593bca68669db5b4451c0c4530d04c933cf6f"
+          }
+        },
+        "VERIFICATION.json": {
+          "exact_bytes_equal": true,
+          "identity": {
+            "bytes": 1054,
+            "git_blob": "138e5bd53c1adb71eb0fdfac9f72d5d830f550b4",
+            "sha256": "77e718e6b55c6dc8902099ae3253d9442998cd43f18d9480019c6ede59fba360"
+          }
+        }
+      }
+    },
+    {
+      "name": "all_command_exit_codes_and_stream_hashes",
+      "pass": true
+    },
+    {
+      "artifact_count": 8,
+      "name": "complete_review_manifest_artifact_hashes",
+      "pass": true
+    },
+    {
+      "input_file_count": 37,
+      "name": "complete_prompt_inputs_no_omissions",
+      "pass": true
+    },
+    {
+      "identity": {
+        "bytes": 438470,
+        "git_blob": "61398bf00f52960e3efb31cf8a4d72c4a6253c46",
+        "sha256": "e9940330e7456feed3243d03e90d3319e2c31d8ad4c2d4a5e9316097b7669dde"
+      },
+      "name": "independent_prompt_reassembly_exact_bytes",
+      "pass": true
+    },
+    {
+      "bytes": 438470,
+      "limit": 2000000,
+      "name": "prompt_under_2000000_byte_limit",
+      "pass": true
+    },
+    {
+      "name": "generation_request_equals_complete_prompt",
+      "pass": true
+    },
+    {
+      "name": "generation_config_unchanged",
+      "pass": true
+    },
+    {
+      "model_name": "models/gemini-3.1-pro-preview",
+      "model_version": "3.1-pro-preview-01-2026",
+      "name": "requested_model_availability_passed",
+      "pass": true
+    },
+    {
+      "absent_files": [
+        "review/response.json",
+        "review/review.txt",
+        "review/verdict.json"
+      ],
+      "name": "no_analytical_response_or_verdict",
+      "pass": true
+    },
+    {
+      "failure": {
+        "error_type": "HTTPError",
+        "http_status": 429,
+        "scientific_execution": false,
+        "status": "REVIEW_NOT_ACCEPTED_OR_INFRASTRUCTURE_FAILURE"
+      },
+      "name": "provider_http429_after_preparation",
+      "pass": true
+    },
+    {
+      "name": "review_claims_remain_bounded",
+      "pass": true
+    },
+    {
+      "name": "verification_reports_not_derived",
+      "pass": true
+    }
+  ],
+  "cross_attempt_comparison": {
+    "all_three_scientific_results_same_bytes": true,
+    "attempts": [
+      1,
+      2
+    ],
+    "both_attempts_have_no_review_response_or_verdict": true,
+    "prompt_bytes_identical": false,
+    "prompt_difference_scope": "Each prompt exactly reconstructs identical frozen packet and infrastructure plus its own run-attempt integrity/reproduction receipts; same-run metadata differs as expected.",
+    "same_frozen_scientific_sha": true,
+    "same_packet_manifest_bytes": true,
+    "same_source_manifest_bytes": true
+  },
+  "external_analytical_review_performed_by_auditor": false,
+  "failed_checks": [],
+  "github_api_observations": {
+    "job": {
+      "conclusion": "failure",
+      "head_sha": "1aa238535e35d934453f638cf5cdb264d2974ff1",
+      "id": 150424298810,
+      "name": "bounded-replay-review",
+      "run_attempt": 1,
+      "run_id": 48910495792,
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-12T01:06:01Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-12-12T01:05:58Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:05Z",
+          "conclusion": "success",
+          "name": "Check out frozen submission",
+          "number": 2,
+          "started_at": "2026-12-12T01:06:01Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:05Z",
+          "conclusion": "success",
+          "name": "Set up Python",
+          "number": 3,
+          "started_at": "2026-12-12T01:06:05Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:06Z",
+          "conclusion": "success",
+          "name": "Fetch immutable source and prospective scope",
+          "number": 4,
+          "started_at": "2026-12-12T01:06:05Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:07Z",
+          "conclusion": "success",
+          "name": "Verify original sources and frozen packet",
+          "number": 5,
+          "started_at": "2026-12-12T01:06:06Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:09Z",
+          "conclusion": "success",
+          "name": "Reproduce and independently verify all bounded results",
+          "number": 6,
+          "started_at": "2026-12-12T01:06:07Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:09Z",
+          "conclusion": "failure",
+          "name": "Review complete source argument and exact same-run evidence",
+          "number": 7,
+          "started_at": "2026-12-12T01:06:09Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:10Z",
+          "conclusion": "success",
+          "name": "Preserve execution and review evidence including failures",
+          "number": 8,
+          "started_at": "2026-12-12T01:06:09Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:11Z",
+          "conclusion": "skipped",
+          "name": "Post Set up Python",
+          "number": 15,
+          "started_at": "2026-12-12T01:06:10Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:11Z",
+          "conclusion": "success",
+          "name": "Post Check out frozen submission",
+          "number": 16,
+          "started_at": "2026-12-12T01:06:11Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-12T01:06:11Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 17,
+          "started_at": "2026-12-12T01:06:11Z",
+          "status": "completed"
+        }
+      ]
+    },
+    "jobs_response_identity": {
+      "bytes": 2970,
+      "git_blob": "66727a490cef49d6334f45485de8d98f94a1b48f",
+      "sha256": "e288fa3d38c4f72b965ca129fae12a3ae620c2419973f1d60414b6528bece022"
+    },
+    "jobs_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/runs/48910495792/attempts/1/jobs",
+    "run": {
+      "conclusion": "failure",
+      "event": "push",
+      "head_branch": "research/native-exchange-comparison-20261212",
+      "head_sha": "1aa238535e35d934453f638cf5cdb264d2974ff1",
+      "id": 48910495792,
+      "path": ".github/workflows/uqcf-native-exchange-comparison.yml",
+      "repository": "proteinfoldingengine/WetLabEngine",
+      "run_attempt": 1,
+      "status": "completed"
+    },
+    "run_response_identity": {
+      "bytes": 14474,
+      "git_blob": "99a14c0ec9c34d431cc59273d05ab94dc9149205",
+      "sha256": "8d5139ce7e1b2e2dac245056990cd50056c7c0b5216e130567dc124caaf7d317"
+    },
+    "run_url": "https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/runs/48910495792/attempts/1"
+  },
+  "github_mutations_performed_by_auditor": false,
+  "job_id": 150424298810,
+  "limitations": [
+    "This audit compares evidence without executing scientific decision functions or replacing external analytical review.",
+    "Per-file original/committed Git-tree membership is attested by the passing same-run integrity guard. This audit independently read back the committed packet manifest and workflow and frozen source manifest, and checked all local packet bytes against their identities.",
+    "No whole-stack certification, merge closure or physical identification follows.",
+    "Provider error body and retry headers are absent; exact rate-versus-quota cause and retry timing remain unknown."
+  ],
+  "original_source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "passed_checks": 36,
+  "reported_verification": {
+    "complete_native_example_qualified": false,
+    "counts": {
+      "active_quiet_complete_receipts": 12,
+      "continuing_receipts": 23,
+      "different_next_writes": 23,
+      "identical_full_prior_paths": 0,
+      "matching_exchange_boundaries": 46,
+      "matching_exchange_edit_sets": 46,
+      "packed_cases": 24,
+      "paths_per_version": 24,
+      "primitive_moves_per_version": 184,
+      "quiet_presentations": 6,
+      "quiet_receiver_failures": 6,
+      "shared_strict_receipts": 46,
+      "states_per_version": 208,
+      "suffix_reconstructions": 92,
+      "terminal_receipts": 23
+    },
+    "independence": "Separate set-based implementation; no original-module or primary import. Receipt specification and v16.53 role equations inspected before implementation.",
+    "native_bridge_status": "NOT_DERIVED",
+    "schema": "native-exchange-verification/v1",
+    "scope": "24 packed API starts and the six transported fixed quiet controls; no full producer campaign or physical identification",
+    "source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+    "status": "PASS"
+  },
+  "review_failure_classification": {
+    "analytical_review_status": "PENDING",
+    "category": "PROVIDER_RATE_OR_QUOTA_RESTRICTION",
+    "explanation": "Requested-model availability metadata and the exact generation request exist. HTTPError429 occurred on generation before response.json could be written. No analytical response or ACCEPTED/REVISE/FAIL verdict exists. The error body and retry headers were not retained, so transient rate limiting and quota exhaustion cannot be distinguished.",
+    "generation_request_prepared": true,
+    "generation_response_received": false,
+    "http_status": 429,
+    "mathematical_rejection": false,
+    "model_availability_get_succeeded": true
+  },
+  "run_attempt": 1,
+  "run_id": 48910495792,
+  "schema": "native-exchange-publication-audit/v1",
+  "scientific_execution_performed_by_auditor": false,
+  "scope_commit": "7a388f289061d52cad07387a333d549d65161fd9",
+  "source_sha": "1aa238535e35d934453f638cf5cdb264d2974ff1",
+  "status": "PASS",
+  "supplemental_files_not_in_zip": {
+    "job-150424298810.log": {
+      "bytes": 23006,
+      "git_blob": "f882cda7289b31c768965acad5c1066d740bd469",
+      "sha256": "ff4f823acbb58224cb86c862ce61662b7e871c70b92ddd437d16594098a8e032"
+    }
+  },
+  "workflow_sha": "1aa238535e35d934453f638cf5cdb264d2974ff1",
+  "zip": {
+    "bytes": 163401,
+    "git_blob": "fe8f1952cf1614db88cba0c8c3b3d1649c7679a3",
+    "member_count": 22,
+    "members": {
+      "execution/independent.stderr.log": {
+        "bytes": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execution/independent.stdout.log": {
+        "bytes": 972,
+        "git_blob": "ef6a170ada6d6bb2c85dcd320b7510cd3edfe6f2",
+        "sha256": "2dc5ca48143ca4b5f44618096d94f0b0ee50e542e537b543a308890f7785d5c7"
+      },
+      "execution/primary.stderr.log": {
+        "bytes": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execution/primary.stdout.log": {
+        "bytes": 139,
+        "git_blob": "7ba95b32e0c9daf2f219df52dde1ee31b6c3ed94",
+        "sha256": "8beb6892230783511f6eb5822b2592abfe4ee2b7be643d17e3d830d0f39c9fb4"
+      },
+      "execution/rejecting_controls.stderr.log": {
+        "bytes": 0,
+        "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execution/rejecting_controls.stdout.log": {
+        "bytes": 551,
+        "git_blob": "5dccff79619b46c57438cd7b8789e97c2b990d8f",
+        "sha256": "d8f4de00666506bcd547d10cb7d5ae261b5aa4a9f04c8ae2636e183f71240da6"
+      },
+      "execution/reproduced/CONTROLS.json": {
+        "bytes": 21484,
+        "git_blob": "edcc85c904a828ed19bd5fb9e4373a0f64418675",
+        "sha256": "c934069f8bb687049133d553dc13e487c47a8c18ad0f552c0ce7683dda6bd478"
+      },
+      "execution/reproduced/PACKET.json": {
+        "bytes": 227845,
+        "git_blob": "a2ef9830f8f35180d4b63f22b35fe5b6150df02c",
+        "sha256": "b9558a31c6af6707ce67230d295593bca68669db5b4451c0c4530d04c933cf6f"
+      },
+      "execution/reproduced/VERIFICATION.json": {
+        "bytes": 1054,
+        "git_blob": "138e5bd53c1adb71eb0fdfac9f72d5d830f550b4",
+        "sha256": "77e718e6b55c6dc8902099ae3253d9442998cd43f18d9480019c6ede59fba360"
+      },
+      "execution/reproduction.json": {
+        "bytes": 3408,
+        "git_blob": "2034e0acceae64c70a761cee7233e04e689cf7e9",
+        "sha256": "bb876d29d8e493a05a233e5c0a3be961a2abd0be211a498e885ce038abc92530"
+      },
+      "integrity/integrity.json": {
+        "bytes": 11753,
+        "git_blob": "5612f4f204892bd0cd52fbb136f36e1f490b964c",
+        "sha256": "ab58ee5c12341ff53e47053ee64b25d64a87f10ca217cc85ed8b42a92b598f4e"
+      },
+      "review/failure.json": {
+        "bytes": 148,
+        "git_blob": "e472981709de847f829a5249e56837db4af3b434",
+        "sha256": "ca96827a8091b0b1ecd373575634d0896b1169504f0ee6ada30aaae85af2bfb5"
+      },
+      "review/input_manifest.json": {
+        "bytes": 10954,
+        "git_blob": "1dd4da31ca9031d5e89fbee567cd6eddeb4c5e3f",
+        "sha256": "fb0fd25d12284bd3602b9344a2e2d32164d2cd6d4a98592974d8b9334f1966e2"
+      },
+      "review/integrity.json": {
+        "bytes": 11753,
+        "git_blob": "5612f4f204892bd0cd52fbb136f36e1f490b964c",
+        "sha256": "ab58ee5c12341ff53e47053ee64b25d64a87f10ca217cc85ed8b42a92b598f4e"
+      },
+      "review/manifest.json": {
+        "bytes": 2539,
+        "git_blob": "3aa64a41baf123b3891bd45c34a923a0bb88a736",
+        "sha256": "9555d4ed7b5b275e348f8087028ff6a635914e076475c48880af78c30a8708a1"
+      },
+      "review/model_metadata.json": {
+        "bytes": 459,
+        "git_blob": "928720139032813386b0cf0819cb291a2846a468",
+        "sha256": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438"
+      },
+      "review/packet_manifest.json": {
+        "bytes": 7154,
+        "git_blob": "d2b35fb143dc91652a61386356af33adb1298cc7",
+        "sha256": "e8c1c819ca6a91373e70903d4bf79146aa497444910ec134662c9957b7cc51a4"
+      },
+      "review/prompt.txt": {
+        "bytes": 438470,
+        "git_blob": "61398bf00f52960e3efb31cf8a4d72c4a6253c46",
+        "sha256": "e9940330e7456feed3243d03e90d3319e2c31d8ad4c2d4a5e9316097b7669dde"
+      },
+      "review/request.json": {
+        "bytes": 464543,
+        "git_blob": "1775b79e3b1456ec835f9b89548b673739d3ab95",
+        "sha256": "e0491afac81933c67d602fd511bbdad407b6b52ac2c628dcffa602e30a033e86"
+      },
+      "review/source_manifest.json": {
+        "bytes": 4536,
+        "git_blob": "9c7128a1a56472e4d89ddd134666f1f3d9169e85",
+        "sha256": "2cfa94f7139f8234264a93ae97799f147d3aa7a551d84733d1096ba4c2aa923e"
+      },
+      "scope-fetch.log": {
+        "bytes": 134,
+        "git_blob": "3901ddf3b60b671331c381efabbcb47086c7f11d",
+        "sha256": "b8efe54a32e4b223d54b030e0dd3381ffdab57749c781fd66ea82318e58802a6"
+      },
+      "source-fetch.log": {
+        "bytes": 134,
+        "git_blob": "f581e2329fcd124194b001bf468a8d8c34edc13d",
+        "sha256": "39a0e1d406cc039dad684236a38dc89b714569440827858b1eeb03b475d8e20d"
+      }
+    },
+    "sha256": "d6da39f66fde8c9fb550169c53e1a879a8b1ab9ebc515c26cdb41c9ab65a3100"
+  }
+}

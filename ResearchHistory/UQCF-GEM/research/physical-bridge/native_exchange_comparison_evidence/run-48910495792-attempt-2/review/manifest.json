@@ -1,0 +1,68 @@
+{
+  "artifacts": {
+    "failure.json": {
+      "bytes": 148,
+      "git_blob": "e472981709de847f829a5249e56837db4af3b434",
+      "sha256": "ca96827a8091b0b1ecd373575634d0896b1169504f0ee6ada30aaae85af2bfb5"
+    },
+    "input_manifest.json": {
+      "bytes": 10954,
+      "git_blob": "34ee560b083f39a37b37bb65647af27d656d8dd8",
+      "sha256": "95dfe79fb27315d6ea47ea3222a724b0d9ae1ec0375434f72cc3483014f12d24"
+    },
+    "integrity.json": {
+      "bytes": 11753,
+      "git_blob": "a0ab5a591dda1696c856ade40117dcd6bcd5677e",
+      "sha256": "394524e3d06d0d6b7bbba9b76cacfa85ff05a0d1d0d6d52a756cb12e616ebfc6"
+    },
+    "model_metadata.json": {
+      "bytes": 459,
+      "git_blob": "928720139032813386b0cf0819cb291a2846a468",
+      "sha256": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438"
+    },
+    "packet_manifest.json": {
+      "bytes": 7154,
+      "git_blob": "d2b35fb143dc91652a61386356af33adb1298cc7",
+      "sha256": "e8c1c819ca6a91373e70903d4bf79146aa497444910ec134662c9957b7cc51a4"
+    },
+    "prompt.txt": {
+      "bytes": 438470,
+      "git_blob": "fb4b5e26ce18767cdb374f05b20c059417f56da6",
+      "sha256": "7af80419bd8fae81f242b014a2aeb82f921f60cd0c55e06ae784a264b0d1e5e5"
+    },
+    "request.json": {
+      "bytes": 464543,
+      "git_blob": "c42bf79e2107105b8ee2e0fecd07c96ab6f3fc32",
+      "sha256": "08bd2177042345d15044b64285aed6d3084f23e783d9a0529c16b66ae6c18350"
+    },
+    "source_manifest.json": {
+      "bytes": 4536,
+      "git_blob": "9c7128a1a56472e4d89ddd134666f1f3d9169e85",
+      "sha256": "2cfa94f7139f8234264a93ae97799f147d3aa7a551d84733d1096ba4c2aa923e"
+    }
+  },
+  "automatic_physical_promotion": false,
+  "fresh_bounded_replay_verified": true,
+  "full_stack_validation": false,
+  "github_execution": true,
+  "mode": "github_actions",
+  "model_requested": "gemini-3.1-pro-preview",
+  "model_returned": null,
+  "original_source_commit": "0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8",
+  "packet_file_count": 32,
+  "prepare_only": false,
+  "prompt": {
+    "bytes": 438470,
+    "git_blob": "fb4b5e26ce18767cdb374f05b20c059417f56da6",
+    "sha256": "7af80419bd8fae81f242b014a2aeb82f921f60cd0c55e06ae784a264b0d1e5e5"
+  },
+  "repository": "proteinfoldingengine/WetLabEngine",
+  "run_attempt": "2",
+  "run_id": "48910495792",
+  "scientific_execution": false,
+  "scope_commit": "7a388f289061d52cad07387a333d549d65161fd9",
+  "source_file_count": 7,
+  "source_sha": "1aa238535e35d934453f638cf5cdb264d2974ff1",
+  "status": "INCOMPLETE",
+  "workflow_sha": "1aa238535e35d934453f638cf5cdb264d2974ff1"
+}
