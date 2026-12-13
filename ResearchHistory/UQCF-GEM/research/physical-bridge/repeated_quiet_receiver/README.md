@@ -1,0 +1,73 @@
+# Can the old carrier distinguish an opening on repeated contact?
+
+**December 13, 2026. Author derivation and local replay.** PR 365 found a receiver-local outcome that is silent on every quiet ray in the first round and has probability $1/110$ at a diagnostic rank opening. Here the pointer experiences exactly one weak occurrence. Then the same coupling and complete stopped receiver run twice. This tests whether a later click can identify the earlier opening when the receiver is already operating. PR 367 considers a different process with fresh weak interaction on recontact. [Frozen PR 365](https://github.com/proteinfoldingengine/WetLabEngine/commit/728d6aabd37a9768fd86a9e9d2c706f96b7740ac) · [PR 367](https://github.com/proteinfoldingengine/WetLabEngine/pull/367)
+
+**Finding.** Every fixed unital channel on the two qutrits that passes the three first-round quiet tests must admit a second-round click on at least one of those same preparations. The calibrated coupling gives probability $7/1044$ on the quiet in-plane input. The old carrier after that false click is exactly the same pure state as after a genuine opening click. Permanent silence is possible with outcome-conditioned recontact, or with a fixed rank-two dissipative channel that preserves the first-round receiver effect and the original coherent loss transfer. Within the archived family of absorbing channels the silence and first-response requirements fix the necessary population transfer.
+
+## Protocol and controls
+
+Use the original raw source, known coordinate roles, weak law and projection in PR 365. Put $z,x,u$ in pointer or old-carrier coordinate order and $d=(x+u)/\sqrt2$. The selected initial pair has full rank on the span of $x\otimes n_2,u\otimes n_0$, where $n_2=(z+x+u)/\sqrt3$, $n_0=z$, and $n_1=(z+x)/\sqrt2$. Take the three quiet rays $q=x,d,(u+z)/\sqrt2$ and the opening focus $q=(x+z)/\sqrt2$. The weak operator $(I+qq^\dagger)/\sqrt2$ acts on the pointer. All reported probabilities condition on the actual earlier preparations. Equal weights on the three quiet states below are an explicit diagnostic ensemble.
+
+Each round applies a fixed trace-preserving coupling $\Phi$ to the two qutrits, then the old carrier's original five-outcome stopped closure. Write its Kraus matrices as $K_0,\ldots,K_4$ in their frozen order and write $\mathcal S$ for the instrument with the outcomes summed (identity on the pointer). The target is $K_2^\dagger K_2=|u\rangle\langle u|/3$. Define $B=I\otimes|u\rangle\langle u|$ and $D=I-B$, the rank-six dark projector. In the repeated-coupling test the next application of $\Phi$ sees only the same two qutrits. All previous outcomes are summed when computing the second probability. On a quiet input the first click has probability zero, so the second-round probability is also a first-hit probability.
+
+| Continuation using the calibrated coupling | Quiet $d$, call 1 | Quiet $d$, first hit on call 2 | Opening focus, call 1 |
+|---|---:|---:|---:|
+| Couple both rounds | 0 | $7/1044$ | $1/110$ |
+| Couple only once and continue the stopped closure | 0 | 0 | $1/110$ |
+| Couple again only after an anchor-return outcome | 0 | 0 | $1/110$ |
+| Append complete transfer of $x$ to $z$ to each coupling | 0 | 0 | $1/110$ |
+
+At the first two genuine focus calls all four controls happen to agree, including the repeated unitary. On call 3 the repeated unitary gives first-hit probability $0.042705$ versus $0.001796$ for the single-coupling control. This is why checking the opening alone can miss the problem. On the false second hit and on the genuine first hit the old carrier is $|n_2\rangle\langle n_2|$, since $K_2=|n_2\rangle\langle u|/\sqrt3$. A subsequent old-carrier-only measurement on that state cannot identify which preparation led to it.
+
+## Two-round obstruction on the same pair
+
+Let $P$ project onto the combined supports of the three conditional quiet inputs. The supports calculated from the actual raw pair give
+
+$$
+P:\quad \operatorname{span}(x,u)\otimes\operatorname{span}(z,d)\ \oplus\ \operatorname{span}(z\otimes z).
+$$
+
+Indeed $q=x$ supplies $x,n_2$ and $u,n_0$ as product vectors. The in-plane ray adds $u,n_2$ and $x,n_0$ after subtraction. The perpendicular ray adds $z,n_0$. Thus $\operatorname{rank} P=5$, while $\dim(\operatorname{ran}P\cap\operatorname{ran}D)=3$. The fourth, full-precursor calibration in PR 365 is unnecessary for this obstruction.
+
+Suppose $\Phi(I)=I$ and all three first tests are silent. Put $F=\Phi^\dagger(B)$ and $Y=\Phi(P)$. Then $0\le F\le I-P$, $\operatorname{Tr}F=3$. Also $0\le Y\le D$ and $\operatorname{Tr}Y=5$. Positivity gives the kernel and support statements without requiring a unitary representation of $\Phi$. The three quiet preparations cover the range of $Y$ after the coupling.
+
+The stopped receiver retains a fixed fraction of the identity channel on its dark space. Its Kraus restrictions to the old-carrier plane $\operatorname{span}(z,x)$ are $K_0=|z\rangle\langle z|$, $K_1=(z+x)\langle x|/2$, $K_2=0$, $K_3=-z\langle x|/2$, and $K_4=x\langle x|/2$. The normalized Kraus combination with coefficients $(3,2,0,2,4)/\sqrt{33}$ gives $\sqrt{3/11}$ times the identity there. Complete the coefficient row to a unitary mixing of Kraus operators. Consequently $\mathcal S(A)\ge(3/11)A$ for positive $A$ supported in $D$, including correlations with the pointer.
+
+If every second call were silent, $F$ would have to kill the range of $Y$ as well as the range of $P$. The former has dimension at least five and lies in $D$. Their intersection has dimension at most three. That would require a kernel of dimension at least seven, incompatible with a positive contraction of trace three on dimension nine. This is a contradiction even when the channel mixes pointer labels or discards correlated degrees of freedom in a unital fashion.
+
+**Quantitative bound.** Let $\bar\rho$ be the equal mixture of the three normalized quiet states. Its smallest nonzero eigenvalue $\mu$ is approximately $0.00112732231$ for the original source. We have $\bar\rho\ge\mu P$. Write $C=I-P$. On its four-dimensional range, $CDC$ has eigenvalues $(1,1/2,1/2,0)$. These follow by separating the pointer labels: the $z$ sector contributes $(1,0)$ and the other two each contribute the squared overlap $1/2$ of the old $T^\perp$ direction with $x$, for $T=\operatorname{span}(z,d)$. Every $Y$ with $0\le Y\le D$ and trace five is a mixture of rank-five projections in the six-dimensional dark space, by diagonalizing $D-Y$, which has trace one. For each such projection $CYC$ is $CDC$ minus a positive rank-one matrix. Its second-largest eigenvalue is at least $1/2$ by interlacing. A positive contraction $F$ of trace three on $\operatorname{ran} C$ must collect at least the three smallest eigenvalues in $\operatorname{Tr}(FY)$. This gives $\operatorname{Tr}(FY)\ge1/2$ on each component and on the mixture. Hence
+$$
+p_{\rm second}=\frac13\operatorname{Tr}\big[F\,\mathcal S(\Phi(\bar\rho))\big]\ge\mu/22.
+$$
+The bound is about $0.005124\%$ per trial of this quiet ensemble. The exhibited calibrated coupling gives the larger $7/3132$, or about $0.2235\%$. No optimality of the lower bound is asserted. The theorem concerns exact first-round silence and the specified order. It does not require all quiet inputs individually to respond on the second call.
+
+For the calibrated unitary and quiet $d$ preparation, only the pointer labels $x,u$ are populated. Immediately after the first coupling the old $x$ population is $7/87$: in this plane the added canonical transport rotates $d$ into $x$, taking twice the archived transport's $u$ population of $7/174$ into $x$. The first call's $K_1$ and $K_4$ each carry one quarter of that population on $x$. On both occupied labels the next bright test has squared overlap $1/2$ with $x$, and the native hit has weight one third of bright population. The two contributions are each $7/2088$. All other paths give zero.
+
+## What the existing record can control
+
+Under the calibrated coupling, an old carrier at the anchor $z$ is dark after coupling for **any** pointer input. If the first call is quiet, $K_0$ and $K_3$ return the old carrier to $z$. Contact can safely recur after either. If $K_1$ or $K_4$ occurs, skip the coupling on the next call, while letting the complete stopped receiver operate. The dark old-carrier plane is invariant under that instrument on its own. This proves permanent silence on quiet preparations by induction. Each excluded label individually admits a false response at the quiet $d$ example when contact is repeated immediately. $K_2$ cannot occur on a quiet history under this policy, so its post-hit handling is free for the first-hit test.
+
+For a general preparation, the only no-hit branch that carries bright weight into the next call is $K_4$, where it is multiplied by $4/9$. Recontact on the two anchor-return branches adds zero bright weight. Thus the feedback policy preserves exactly the first-hit law of a single initial coupling followed by the stopped receiver operating alone. At the focus this is $(1/110)(4/9)^j$ for the first hit on call $j+1$.
+
+The resolved original outcome register can supply the one bit for this rule by a fixed projector onto its 0 and 3 coordinates. The numerical test uses the coherent stack of the actual five Kraus matrices. For the quiet mixture after the first calibrated coupling, its two allowable branches together have support $\mathbb C^3\otimes z$ on the surviving pair. The two unsafe branches have combined support $\mathbb C^3\otimes\operatorname{span}(n_1,x)=\operatorname{ran}D$. On the occupied $x,u$ labels the calibrated output spans the full dark old plane, and on the $z$ label it contains $(z-x)/\sqrt2$, which has both components. These facts give the claimed ranks three and six. Any positive pair-only effect quiet on both unsafe branches must therefore be quiet on both safe branches. Exact unambiguous reconstruction of a positive permission signal from this surviving pair is impossible for this ensemble. The minimum binary error if always answering with the actual outcome probabilities is approximately $0.8407\%$, obtained from the trace norm of the difference of the unnormalized return and unsafe densities. The feedback wire, outcome access and action on the bit are supplied.
+
+## Which absorbing operation can maintain silence?
+
+Append the original predictive consumer's $\texttt{qutrit_absorbing_channel_kraus}(M)$ after the calibrated coupling in every round, acting only on the old carrier. Its surviving amplitude is $1\oplus M$ in the anchor and active plane. Its other branches send lost weight to the anchor. Require it to preserve the first-round $K_2$ effect on **all** inputs. Since the preceding calibration is unitary, this is equivalent to $M^\dagger|u\rangle\langle u|M=|u\rangle\langle u|$ in the active plane. The $u$ row is then $(0,e^{i\theta})$. Contractivity forces the remaining entry in the same column to vanish, giving $M=\operatorname{diag}(\alpha,e^{i\theta})$ with $|\alpha|\le1$. Thus the original code already exposes a precise family of possible completions.
+
+On the quiet $d$ preparation the earlier $x$ population is reduced by $|\alpha|^2$ before the first receiver call. The second-round false probability becomes
+$$ p_{\rm false}=|\alpha|^2\,7/1044 . $$
+With $\alpha=0$ every quiet old-carrier output of the coupling goes to $z$. The calibrated coupling maps any subsequent pointer paired with $z$ into the dark old plane. Repeating the same channel thus preserves silence indefinitely. Exact two-round silence forces **complete transfer of $x$ to $z$** within this absorber class. An arbitrary phase on $u$ remains. A concrete representative uses $M=|u\rangle\langle u|$, recovered by normalizing the restriction of $K_2^\dagger K_2$ to the native active plane. The replay passes that matrix to the unchanged constructor and compares its whole channel. The usual archived closure contraction gives first-hit probability $4/(9\cdot110)$ at the opening and second-round false probability $7/9396$ at the quiet input.
+
+This channel has two Kraus operators, $I-|x\rangle\langle x|$ and $|z\rangle\langle x|$ before composition with the calibrated unitary. It preserves the original earlier encoded transfer, since its transmitted old carrier was $z$. Two is the minimum Kraus rank for a fixed trace-preserving coupling achieving both rounds of silence and the first response on this same pair: a single square Kraus operator would be unitary, which the obstruction excludes. A fresh two-dimensional pure environment suffices per use. The exhibited global unitary swaps $|x,0\rangle$ and $|z,1\rangle$. Inputs $z,x$ both leave the carrier at $z$ with orthogonal environment records. Access to that environment and the inverse unitary restores every input, including coherences. This is receiver-side loss of access; permanent exclusion of that environment requires a physical restriction on recontact.
+
+## Evidence and review scope
+
+Run the two programs from this directory on the evidence branch with Python 3 and NumPy. They reuse the pinned PR 365 source tree and compare the Git blob identity of its calibration module. [Prospective scope and amendments](SCOPE.md) · [Two-round replay](two_rounds.py) · [Its output](result.json) · [Absorber replay](absorber.py) · [Its output](absorber-result.json).
+
+    OPENBLAS_NUM_THREADS=1 python two_rounds.py
+    OPENBLAS_NUM_THREADS=1 python absorber.py
+
+The 777 two-round comparisons cover 14 unital constructions, all stopped outcomes, twelve-call first-hit controls and 32 further complex quiet preparations. The absorber supplement adds 300 checks, including 48 phase/strength configurations, the archived contraction and 24 global reversals. Maximum new residual $2.23\times10^{-15}$. Both JSON outputs repeated byte for byte. Their SHA-256 digests are 506bc7e098406b8977559abbf9d3ca49b2fa1ff4769b6ad5320c1d81fa7c6db7 and dacc8275b11be8df7e45ce61d10df42e6c39e38512b2f9e9e959682935f20a2e, respectively.
+
+**Scope.** One weak occurrence, repeated coupling, a running receiver, and the original loss-coordinate assignment are granted. The mathematical requirements select a population transfer within the stated absorber family. No source inspected here uses the local effect to instantiate and invoke that absorber on this branch. Similarly, the original outcome observable can supply a feedback bit once its control connection exists. This supplemental study is author-replayed and awaiting independent review. The passing GitHub batch replay and blocked Gemini review concern the earlier frozen PR 365 packet. Native bridge status is NOT_DERIVED.
