@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "common_suffix_calls": 2304,
+    "distinct_first_state_checks": 36,
+    "frame_strength_inputs": 72,
+    "permutation_histories": 768
+  },
+  "focus": {
+    "branch_density": "1/2",
+    "first_reference_expectations": [
+      "2/3",
+      "1/6"
+    ],
+    "first_state_trace_distance": "1/2",
+    "quadrature": [
+      [
+        0.9999999999999996,
+        0.5185185185185159
+      ],
+      [
+        0.999999999999999,
+        0.4074074074074075
+      ]
+    ],
+    "quadrature_calls": 1024,
+    "reference_overlap_tv": "1/9",
+    "state_diagonal": [
+      "2/3",
+      "1/6",
+      "1/6"
+    ],
+    "upper_tail": [
+      "14/27",
+      "11/27"
+    ],
+    "words": [
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        0
+      ]
+    ]
+  },
+  "gemini_called": false,
+  "native_bridge_status": "NOT_DERIVED",
+  "scope": "Unchanged weak_ray.py hash-verified and executed. Orthogonal event blocks and strengths are supplied selected diagnostic histories, not sampled physics or proven recurrence. No earlier ray remains in current state, cumulative Kraus amplitude or branch density. Reference-conditioned statistic needs actual reference custody. Not a universal no-memory theorem or fixed quiet pass.",
+  "source_blob": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+}
