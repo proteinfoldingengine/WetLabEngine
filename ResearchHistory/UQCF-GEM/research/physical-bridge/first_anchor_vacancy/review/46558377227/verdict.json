@@ -1,0 +1,20 @@
+{
+  "constructive_analysis": [
+    "The archive screen correctly evaluated 1,608 eligible cases, finding 51 with a prior trim and later guard on an earlier child, but exactly 0 where the trim and guard agree on both child and label. This establishes the archive null.",
+    "The prepared 9-site tree has shape (L, B, T) with child roots 1, 2, 5 and local ranks (3, 2, 2).",
+    "The initial deletion operation tests and removes label 2 at site 2. This is the unique legal initial deletion preserving the union (as leaves 3 and 4 protect labels 0 and 1), and the stock worker executes exactly this as its first primitive, perfectly aligning the initial/legal scope with the stock-call scope.",
+    "The first ternary anchor operates on the third arm (site 5, leaves 6, 7, 8) and tests label 4, finding an overlap on leaves 6 and 7. It does not test or consume the contracted label 2.",
+    "The later same-label guard is a disjoint-role replacement at child 2 with donor 3 and destination 2. It tests the vacancy of label 2 in child 2's subtree.",
+    "Evidence for the bounded science verdict: In the factual execution, the guard succeeds because label 2 was deleted, and leaf 4 acquires label 2. In the literal omission control, the initial deletion of label 2 is skipped, and the guard subsequently fails ('role destination occupied') before any write. This proves the uninterrupted conditional guard-dependent write.",
+    "Evidence for the strict native bridge verdict: The anchor selects label 4, not the contraction-specific operand (label 2). Furthermore, the equal-word admissible splice (which restores the source bit and omits its re-addition) passes the independent verifier with peak excursion (1,1,1) and produces an identical holding sequence at the receiver (leaf 4). This proves the receiver cannot distinguish the history without supplied scheduling or a new reader."
+  ],
+  "counterexamples": [],
+  "findings": [],
+  "limitations": [
+    "The strict native bridge remains open: endogenous initiation, an anchor consuming a contraction-specific operand, and receiver access to a history-specific record are not achieved in this demonstration."
+  ],
+  "missing_assumptions": [],
+  "native_bridge_status": "NOT_DERIVED",
+  "next_native_obligation": "Demonstrate an endogenous initiation where an anchor consumes a contraction-specific operand and a receiver can distinguish the history-specific record without supplied scheduling, ordering, or a new reader.",
+  "verdict": "ACCEPTED"
+}
