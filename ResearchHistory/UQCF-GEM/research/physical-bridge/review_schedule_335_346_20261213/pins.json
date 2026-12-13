@@ -1,0 +1,141 @@
+[
+  {
+    "pr": 335,
+    "dir": "quantum_reference_capacity",
+    "head": "f10f40d859240f319f4b0f184ea97958bdcb4f60",
+    "base": "21a5a71458489d8e6bb28aefea916cc150f57d2e",
+    "files": [
+      "README.md",
+      "SCOPE.md",
+      "audit.py",
+      "result.json",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 338,
+    "dir": "minimal_weak_event_pointer",
+    "head": "80a2a6ea579a990256c93c355962ecb9451696de",
+    "base": "f10f40d859240f319f4b0f184ea97958bdcb4f60",
+    "files": [
+      "EXECUTED.zip",
+      "README.md",
+      "SCOPE.md",
+      "record_dilation.py",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 339,
+    "dir": "pointer_adjoint_handoff",
+    "head": "b97dcea44ab33a846e5e228bd9417d2e83a5ce0b",
+    "base": "80a2a6ea579a990256c93c355962ecb9451696de",
+    "files": [
+      "EXECUTED.zip",
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "record_dilation.py",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 342,
+    "dir": "intact_record_reactivation",
+    "head": "4db5d452cd7e3affdcfc235a29eff84c98a7b6e8",
+    "base": "b97dcea44ab33a846e5e228bd9417d2e83a5ce0b",
+    "files": [
+      "REACTIVATION_EXECUTED.zip",
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "record_dilation.py"
+    ],
+    "programs": [
+      "reactivation.py"
+    ]
+  },
+  {
+    "pr": 343,
+    "dir": "compressed_face_guard",
+    "head": "8f4b55db1752e9b897a91d608c20ce6cbe37d8ce",
+    "base": "4db5d452cd7e3affdcfc235a29eff84c98a7b6e8",
+    "files": [
+      "COMPRESSED_FACE_EXECUTED.zip",
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "event_geometry.py",
+      "record_dilation.py"
+    ],
+    "programs": [
+      "guard_audit.py"
+    ]
+  },
+  {
+    "pr": 344,
+    "dir": "relational_support_guard",
+    "head": "8cabfada12f920799ef4959b223e03e746882d74",
+    "base": "8f4b55db1752e9b897a91d608c20ce6cbe37d8ce",
+    "files": [
+      "EXECUTED.zip",
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "event_geometry.py",
+      "record_dilation.py",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py"
+    ]
+  },
+  {
+    "pr": 345,
+    "dir": "same_event_coarse_record",
+    "head": "2218429ee9cde8d6ac3e39b1b39bf0ba0a1b6b31",
+    "base": "8cabfada12f920799ef4959b223e03e746882d74",
+    "files": [
+      "EXECUTED.zip",
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "record_dilation.py",
+      "unread_control.log",
+      "unread_control.py",
+      "weak_ray.py"
+    ],
+    "programs": [
+      "audit.py",
+      "unread_control.py"
+    ]
+  },
+  {
+    "pr": 346,
+    "dir": "primitive_absorption_boundary",
+    "head": "ded07ad5762380f2569c1958f8131f6e117520e8",
+    "base": "2218429ee9cde8d6ac3e39b1b39bf0ba0a1b6b31",
+    "files": [
+      "EXECUTED.zip",
+      "README.md",
+      "SCOPE.md",
+      "SUPPLEMENT_EXECUTED.zip",
+      "SUPPLEMENT_SCOPE.md",
+      "atomic_actualization.py",
+      "predictive_consumer.py"
+    ],
+    "programs": [
+      "audit.py",
+      "unread_recovery.py"
+    ]
+  }
+]
