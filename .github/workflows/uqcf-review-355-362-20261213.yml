@@ -1,0 +1,69 @@
+name: Genesis Pin 355–362 frozen review
+on:
+  push:
+    branches: [review/uqcf-pr-355-362-20261213]
+    paths: ['.github/workflows/uqcf-review-355-362-20261213.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.event.before == 'd81ded36b5754202ac600fadf0d2f66e4bc72801'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_355_362_20261213/
+      - name: Fetch the frozen research and manuscript histories
+        run: |
+          git fetch --depth=27 --filter=blob:none --no-tags origin d81ded36b5754202ac600fadf0d2f66e4bc72801 6ec5fe99c8e37d7270aead2d04e72930bb49f47d
+          git rev-parse HEAD
+          git rev-parse a7ba21025c6de10b4e628f7d3475c09b57780c1a^{commit}
+          git rev-parse f78fe801e94d51c4c645af3ae18111a05edbff26^{commit}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce seven studies and check revision 18
+        run: |
+          python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 sympy==1.14.0 mpmath==1.3.0
+          python -B ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_355_362_20261213/replay.py replay_output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: replay-355-362
+          path: replay_output/
+          if-no-files-found: error
+  review:
+    needs: replay
+    if: github.run_attempt == 1 && github.event.before == 'd81ded36b5754202ac600fadf0d2f66e4bc72801'
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_355_362_20261213/
+      - name: Fetch the frozen research and manuscript histories
+        run: |
+          git fetch --depth=27 --filter=blob:none --no-tags origin d81ded36b5754202ac600fadf0d2f66e4bc72801 6ec5fe99c8e37d7270aead2d04e72930bb49f47d
+          git rev-parse HEAD
+          git rev-parse a7ba21025c6de10b4e628f7d3475c09b57780c1a^{commit}
+          git rev-parse f78fe801e94d51c4c645af3ae18111a05edbff26^{commit}
+      - name: One independent review of the exact public evidence
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PACKET_SHA256: bc1e52fae028432cc382e840841100f2df256368fc5de69ff8ae9c0543bf4767
+        run: python3 -B ResearchHistory/UQCF-GEM/research/physical-bridge/review_schedule_355_362_20261213/review.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review-355-362
+          path: review_evidence/
+          if-no-files-found: error

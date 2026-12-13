@@ -1,0 +1,107 @@
+{
+  "355": {
+    "dir": "rank_access_frontier",
+    "base": "a7ba21025c6de10b4e628f7d3475c09b57780c1a",
+    "head": "1cb526840ef90b0f00dccafd82a09c64ae39c89d",
+    "files": [
+      "README.md",
+      "audit.py",
+      "result.json",
+      "subspace_holonomy.py",
+      "weak_ray.py"
+    ]
+  },
+  "356": {
+    "dir": "pointer_rank_guard",
+    "base": "1cb526840ef90b0f00dccafd82a09c64ae39c89d",
+    "head": "0cec2efc567246b7d8b9d0bf575713e4757f7473",
+    "files": [
+      "README.md",
+      "atomic_actualization.py",
+      "audit.zip.b64",
+      "record_dilation.py",
+      "weak_ray.py"
+    ]
+  },
+  "357": {
+    "dir": "genesis_pin_working_hypothesis",
+    "base": "f78fe801e94d51c4c645af3ae18111a05edbff26",
+    "head": "6ec5fe99c8e37d7270aead2d04e72930bb49f47d",
+    "files": [
+      "Genesis_Pin_Working_Hypothesis.docx",
+      "README.md"
+    ]
+  },
+  "358": {
+    "dir": "joint_opening_continuation",
+    "base": "0cec2efc567246b7d8b9d0bf575713e4757f7473",
+    "head": "4fe6c981cc478a893e42cf1f5b21c020366b3249",
+    "files": [
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "paired.py",
+      "predictive_consumer.py",
+      "record_dilation.py",
+      "result.json",
+      "supplement.json",
+      "verify.py",
+      "weak_ray.py"
+    ]
+  },
+  "359": {
+    "dir": "coherent_event_directions",
+    "base": "4fe6c981cc478a893e42cf1f5b21c020366b3249",
+    "head": "e43d3337410aeba79c598f0333f3a7bbcf792296",
+    "files": [
+      "README.md",
+      "SCOPE.md",
+      "atomic_actualization.py",
+      "boundary.json",
+      "boundary.py",
+      "closed_process_selection.py",
+      "process_phase.py",
+      "record_dilation.py",
+      "result.json",
+      "study.py",
+      "verify_process_phase.py",
+      "weak_ray.py"
+    ]
+  },
+  "360": {
+    "dir": "coherence_transformation_bound",
+    "base": "e43d3337410aeba79c598f0333f3a7bbcf792296",
+    "head": "15b93bc35f79cf58679ef03f6e875497d22af8a5",
+    "files": [
+      "README.md",
+      "audit.tar.xz.b64"
+    ]
+  },
+  "361": {
+    "dir": "coherent_access_boundary",
+    "base": "15b93bc35f79cf58679ef03f6e875497d22af8a5",
+    "head": "483dba8d642cdb36cda1d0a342442efaab936de4",
+    "files": [
+      "README.md",
+      "audit.tar.xz.b64"
+    ]
+  },
+  "362": {
+    "dir": "one_bit_coherent_access",
+    "base": "483dba8d642cdb36cda1d0a342442efaab936de4",
+    "head": "d81ded36b5754202ac600fadf0d2f66e4bc72801",
+    "files": [
+      "README.md",
+      "SCOPE.md",
+      "access.py",
+      "atomic_actualization.py",
+      "cut-result.json",
+      "cut.py",
+      "endpoint-result.json",
+      "endpoints.py",
+      "record_dilation.py",
+      "result.json",
+      "weak_ray.py"
+    ]
+  }
+}

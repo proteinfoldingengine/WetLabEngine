@@ -1,0 +1,65 @@
+{
+  "counts": {
+    "directional_recovery_entropy_bounds": 1680,
+    "exact_opening_rank_checks": 1680,
+    "exact_weight_ratio": 1680,
+    "opening_weight": 1680,
+    "sharp_sequence_recovery": 27,
+    "sharp_sequence_weight": 27
+  },
+  "focus": [
+    {
+      "conditional_failure": 0.23076923076923084,
+      "conditional_recovery": 0.7692307692307692,
+      "directional_weight": 0.06153846153846155,
+      "minimum_loss_from_weight_bits": 0.0027334570410049164,
+      "reference_loss_bits": 0.038763395277124135,
+      "t": 0.2
+    },
+    {
+      "conditional_failure": 0.4285714285714286,
+      "conditional_recovery": 0.5714285714285714,
+      "directional_weight": 0.07142857142857142,
+      "minimum_loss_from_weight_bits": 0.003683480441037834,
+      "reference_loss_bits": 0.136879431433369,
+      "t": 0.5
+    }
+  ],
+  "max_error": 2.861599845971341e-12,
+  "max_errors": {
+    "exact_weight_ratio": 1.4432899320127035e-15,
+    "opening_weight": 1.4432899320127035e-15,
+    "sharp_sequence_recovery": 2.8604341117954846e-12,
+    "sharp_sequence_weight": 2.861599845971341e-12
+  },
+  "scope": "Fixed supplied target and logical maximally entangled reference; coherent directional probability is not an enacted target interaction. No universal entropy production or native trigger.",
+  "sharp_limit": [
+    {
+      "bound": 0.3333333333333329,
+      "density": 0.03658536585365855,
+      "directional_weight": 0.2754629629629628,
+      "eta": 0.975609756097561,
+      "g": 10.0,
+      "recovery": 0.6666666666666671,
+      "t": 0.008333333333333333
+    },
+    {
+      "bound": 0.33333333333331816,
+      "density": 0.0004410467509556215,
+      "directional_weight": 0.32676534666152524,
+      "eta": 0.9997059688326962,
+      "g": 100.0,
+      "recovery": 0.6666666666666818,
+      "t": 9.80392156862745e-05
+    },
+    {
+      "bound": 0.33333333333400683,
+      "density": 4.491004517941473e-06,
+      "directional_weight": 0.3326676653353397,
+      "eta": 0.999997005996988,
+      "g": 1000.0,
+      "recovery": 0.6666666666659932,
+      "t": 9.980039920159682e-07
+    }
+  ]
+}

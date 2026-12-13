@@ -1,0 +1,66 @@
+[
+  {
+    "pr": 355,
+    "verdict": "ACCEPTED",
+    "derivation": "The upper bound on the rank increase, rank(L K_q E) <= min(r, m, k+1), is established by observing that the weak Kraus operator adds a single rank-one update to the scaled original operator. Attainment is constructively proven by selecting a superposition of a kernel vector and an orthogonal vector mapping outside the current image. Because the maximal minor is a non-identically zero real-analytic function on the sphere, its zero set is Haar-null, making the rank increase almost sure. The iteration holds via countable subadditivity of null sets.",
+    "assumptions": "A fixed linear operator L, a prescribed sequence of nonsharp weak events, Haar base measure for the rays, and a fixed target menu.",
+    "objections": [],
+    "scope": "Mathematical properties of the weak Kraus operator on subspace rank under Haar measure for fixed targets. Explicitly excludes physical access, native rule invocation, and actual occurrence."
+  },
+  {
+    "pr": 356,
+    "verdict": "ACCEPTED",
+    "derivation": "The exact rank-opening condition is rigorously derived by block-reducing the target operator; the rank-one update increases rank if and only if the ray has nonzero projections in both the kernel of the target (X) and the orthogonal complement of the image (Z). The PR338 pointer guard correctly identifies these bad rays, and its maximality is proven by showing that the bad tokens span the orthogonal complement of the required operator space. The alternative coherent read uses the intact isometry and minimal face path to yield a directional CP map without resolving a fine ray.",
+    "assumptions": "Explicit target L, old support S, pointer access and realization, operator-space identification, face choice, direction, and invocation.",
+    "objections": [],
+    "scope": "Conditional rank guard and direct environment read on a supplied mathematical quantum-pointer resource. Does not establish a native caller, autonomous termination, or target selection."
+  },
+  {
+    "pr": 357,
+    "verdict": "ACCEPTED",
+    "derivation": "The document synthesizes prior finite and quantum models to formulate a working hypothesis for how quantum information might establish its own connections. It correctly bounds its claims by acknowledging that predictive sufficiency does not equate to physical memory usage or autonomous invocation. The review of PR355 and PR356 accurately reflects that while a direction can open and a record can certify it, the system's ability to autonomously form the comparison and act on it remains an open question.",
+    "assumptions": "The postulates are treated strictly as starting assumptions for a hypothesis aiming to generate interaction and geometry from an unidentified law.",
+    "objections": [],
+    "scope": "Provisional working hypothesis and summary of established mathematical bounds. Explicitly acknowledges that physical initiation, native caller, and universal memory bounds are NOT_DERIVED."
+  },
+  {
+    "pr": 358,
+    "verdict": "ACCEPTED",
+    "derivation": "The uniqueness of the quiet joint vectors is proven by constructing the antisymmetric line G and showing that any linear functional vanishing on the quiet vectors must annihilate the orthogonal complement of G. The classification of carrier responses under exact quiet preservation correctly identifies the reflection phase as the only non-identity real-signed unitary. The generator test rigorously demonstrates that the existing algebra annihilates the required products, and the finite-tree exclusion confirms that classical measurement trees cannot synthesize the required coupling.",
+    "assumptions": "Fixed target normal, fixed strength, PR338 pointer, and an exact quiet contract requiring preservation of the entire carrier marginal for all nonopenings.",
+    "objections": [],
+    "scope": "Conditional joint record response and exact quiet-state classification. Does not derive an intrinsic selector, launch mechanism, or physical delivery of the measured register."
+  },
+  {
+    "pr": 359,
+    "verdict": "ACCEPTED",
+    "derivation": "The exact algebra criterion is proven by showing that a proper reducing subspace yields an invariant line, preventing the required phase operation (necessity), while finite-dimensional complex irreducibility allows the construction of G from the available paths (sufficiency). The Lie generation argument correctly uses spectral interpolation to isolate matrix units, proving exact reachability. The finite duration-free obstruction is soundly based on the unit-vector chord bound, establishing the N >= pi / (4 arcsin epsilon) limit.",
+    "assumptions": "Coherent access to the target projector and current occurrence projector, and the availability of signed, continuously selectable phase pulses.",
+    "objections": [],
+    "scope": "Coherent control requirements and algebraic reachability for the next exchange. Explicitly does not derive a native interaction, physical arrow, or unique participant."
+  },
+  {
+    "pr": 360,
+    "verdict": "ACCEPTED",
+    "derivation": "The sharp geometric bounds on reversal probability and reference deficit are correctly derived from the principal angle of the weak operation's rotation. The directional opening tradeoff W_new <= 1 - P_rev is rigorously established using the properties of the X and Z projectors. The information ledger correctly applies standard von Neumann and Holevo entropy identities to the pure dilation. The counterexamples (rank gain alone, reversible unitary) successfully falsify any universal geometry tax or unconditional one-path entropy arrow.",
+    "assumptions": "Haar weak-ray instrument, maximally entangled diagnostic reference, and a fixed target.",
+    "objections": [],
+    "scope": "Geometric and directional recovery bounds for the weak-ray rule on a maximally entangled reference. Does not assume or derive a native trigger or universal thermodynamic entropy production."
+  },
+  {
+    "pr": 361,
+    "verdict": "ACCEPTED",
+    "derivation": "The access-cut theorem is proven by pulling back any future effect to the original carrier, demonstrating isometric equivalence to the depolarized code output. The sharp exact heralded recovery from old records is derived by analyzing the Gram matrix of the old record channel, yielding the capacity 1 - lambda^m via the Moore-Penrose inverse. The entanglement-breaking horizon is correctly identified using the negativity of the partial transpose of the isotropic state, matching known indices for the depolarizing channel.",
+    "assumptions": "Haar weak-ray instrument, a prescribed sequence of calls, coherent writer, fresh independent record factors, and a forward-only access model excluding old records.",
+    "objections": [],
+    "scope": "Exact old-record recovery capacity and future-local quantum loss under a fixed forward-only access model. Explicitly does not derive the physical access restriction or global information destruction."
+  },
+  {
+    "pr": 362,
+    "verdict": "ACCEPTED",
+    "derivation": "The necessity of a joint quantum operation across a hidden occurrence is proven by replacing the hidden channel with complete replacement; since local CP filters preserve PPT, any successful exact branch must be non-PPT and have Schmidt number >= r. The sufficiency of the two endpoints is constructively proven using a minimal endpoint Kraus family to isolate the scalar and traceless components. The optimal one-bit success probability a + b/r is rigorously bounded by analyzing the Choi support and the rank of the decoder matrices.",
+    "assumptions": "A first occurrence, finite ordered prefix, input isometry, independent pure record for each writer call, and a binary measurement jointly performed on a specified subset of records.",
+    "objections": [],
+    "scope": "Exact transmission capacities using one classical bit from subsets of coherent records. Does not derive a native interaction, physical arrow, or unique participant."
+  }
+]

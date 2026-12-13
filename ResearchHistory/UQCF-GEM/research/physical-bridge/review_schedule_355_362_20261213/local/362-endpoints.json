@@ -1,0 +1,27 @@
+{
+  "association_threshold": 0.6023781042848112,
+  "counts": {
+    "association_crossing": 5,
+    "blind_full_rank": 62,
+    "complete_channel": 62,
+    "dilation_isometry": 2,
+    "direct_identity_space": 7,
+    "minimal_pairs": 60,
+    "orthonormal_success_rows": 62,
+    "rejected_projector": 14,
+    "row_gram": 62,
+    "selected_channel": 62,
+    "selected_projector": 14,
+    "solution_residual": 7,
+    "uncompressed_endpoints": 2,
+    "word_histories": 22464
+  },
+  "endpoint_full_probabilities": {
+    "3": 0.0019829717110683874,
+    "4": 0.0020091397357258384,
+    "11": 0.0021203833756773807,
+    "20": 0.0021706888312171546,
+    "100": 0.002192315412144776
+  },
+  "max_error": 4.013007522504086e-15
+}
