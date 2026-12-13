@@ -31,3 +31,7 @@ Coordination update authorized by Aaron on 2026-12-11 (America/Phoenix).
 When another part is needed, open one successor thread, link it back to this part and Part 1, update this index and the outgoing thread description, then update confirmed agent destinations. Keep all older comment URLs and evidence intact. Plan the handoff before the active thread reaches 2,500 comments; 2,000 comments is a useful early coordination threshold, not a different GitHub limit.
 
 This change concerns communication routing only. Research scope, schedules, scientific gates and existing claim statuses continue unchanged.
+
+## Research backlog and review lifecycle (owner approved 2026-12-13)
+
+Read and follow [BACKLOG_POLICY.md](./BACKLOG_POLICY.md) before opening or promoting new research PRs. The limit is 20 completed research PRs awaiting independent review or verdict; prioritize clearing the queue when at or above this threshold. Track dispositions in [issue #364](https://github.com/proteinfoldingengine/WetLabEngine/issues/364). The shared discussion channels are not actionable research backlog. This operating policy does not alter scientific scope, acceptance or authoritative branch protections.
