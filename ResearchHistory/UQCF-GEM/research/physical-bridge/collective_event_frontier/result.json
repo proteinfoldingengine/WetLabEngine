@@ -1,0 +1,329 @@
+{
+  "counts": {
+    "states": 3871,
+    "enabled_events": 11571,
+    "admissible_subsets": 41515,
+    "pairs": 17340,
+    "mutual_exclusion": 3318,
+    "raising_subsets": 17136,
+    "minimal_raising_subsets": 5166,
+    "last_event_trigger_checks": 8031,
+    "inadmissible_subsets": 19320,
+    "compatible_pairs": 14022,
+    "mixed_0": 11130,
+    "mixed_0_same_view": 2580,
+    "mixed_-1": 939,
+    "mixed_-1_same_view": 939,
+    "mixed_1": 1953,
+    "mixed_1_same_view": 0
+  },
+  "hyper": {
+    "1:1": 2721,
+    "1:2": 1881,
+    "2:1": 36,
+    "2:2": 72,
+    "2:3": 48,
+    "1:3": 408
+  },
+  "witnesses": {
+    "1": {
+      "z": [
+        1,
+        15,
+        63
+      ],
+      "e": [
+        1,
+        1
+      ],
+      "f": [
+        2,
+        2
+      ],
+      "x": [
+        1,
+        13,
+        63
+      ],
+      "y": [
+        1,
+        15,
+        59
+      ],
+      "w": [
+        1,
+        13,
+        59
+      ],
+      "values": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "-1": {
+      "z": [
+        1,
+        13,
+        63
+      ],
+      "e": [
+        2,
+        2
+      ],
+      "f": [
+        2,
+        3
+      ],
+      "x": [
+        1,
+        13,
+        59
+      ],
+      "y": [
+        1,
+        13,
+        55
+      ],
+      "w": [
+        1,
+        13,
+        51
+      ],
+      "values": [
+        1,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "minimal_witnesses": {
+    "1:1": {
+      "before": [
+        1,
+        5,
+        63
+      ],
+      "events": [
+        [
+          2,
+          2
+        ]
+      ],
+      "after": [
+        1,
+        5,
+        59
+      ],
+      "initial": 1,
+      "final": 2
+    },
+    "1:2": {
+      "before": [
+        1,
+        15,
+        63
+      ],
+      "events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "after": [
+        1,
+        13,
+        59
+      ],
+      "initial": 1,
+      "final": 2
+    },
+    "2:1": {
+      "before": [
+        5,
+        9,
+        55
+      ],
+      "events": [
+        [
+          2,
+          2
+        ]
+      ],
+      "after": [
+        5,
+        9,
+        51
+      ],
+      "initial": 2,
+      "final": 3
+    },
+    "2:2": {
+      "before": [
+        5,
+        11,
+        55
+      ],
+      "events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "after": [
+        5,
+        9,
+        51
+      ],
+      "initial": 2,
+      "final": 3
+    },
+    "2:3": {
+      "before": [
+        7,
+        11,
+        55
+      ],
+      "events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "after": [
+        5,
+        9,
+        51
+      ],
+      "initial": 2,
+      "final": 3
+    },
+    "1:3": {
+      "before": [
+        15,
+        15,
+        63
+      ],
+      "events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "after": [
+        13,
+        13,
+        59
+      ],
+      "initial": 1,
+      "final": 2
+    }
+  },
+  "fixed": [
+    {
+      "name": "active",
+      "before": [
+        1,
+        23,
+        47
+      ],
+      "e": [
+        2,
+        2
+      ],
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "effects": [
+        {
+          "f": [
+            1,
+            2
+          ],
+          "old": 0,
+          "new": "blocked"
+        }
+      ],
+      "before_events": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "after_events": []
+    },
+    {
+      "name": "quiet",
+      "before": [
+        5,
+        23,
+        43
+      ],
+      "e": [
+        0,
+        2
+      ],
+      "after": [
+        1,
+        23,
+        43
+      ],
+      "effects": [
+        {
+          "f": [
+            1,
+            2
+          ],
+          "old": 0,
+          "new": "blocked"
+        }
+      ],
+      "before_events": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "after_events": []
+    }
+  ],
+  "scope": "fixed six-vertex covered ordered triples; all currently enabled root-child deletion subsets; no endpoint plan; independent source-formula reconstruction",
+  "native_bridge_status": "NOT_DERIVED",
+  "gemini_called": false
+}
