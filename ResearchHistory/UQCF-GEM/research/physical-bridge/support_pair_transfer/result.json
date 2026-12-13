@@ -1,0 +1,73 @@
+{
+  "counts": {
+    "coarse_cp_matrix_units": 1296,
+    "coarse_full_rank_support": 648,
+    "coarse_phase_trace_distance": 324,
+    "d2_no_support_motion": 3,
+    "direct_rotation_polar": 648,
+    "extracted_line": 324,
+    "gram": 648,
+    "intersection_line": 324,
+    "next_density_difference": 324,
+    "no_motion_endpoint": 6,
+    "phase_weight_equal": 324,
+    "positive_continuations": 324,
+    "rank_two_coarse_choi": 324,
+    "raw_loss_embedding": 1,
+    "rotation_intertwines": 324,
+    "rotation_unitarity": 324,
+    "stock_branch_calls": 1296,
+    "stock_intersection_calls": 324,
+    "stock_kraus_calls": 657,
+    "stock_rotation_calls": 324,
+    "stock_selected_state": 648,
+    "support_collision": 324,
+    "tilt_collision": 324
+  },
+  "focus": {
+    "base_weights": [
+      0.20382165605095545,
+      0.7961783439490446
+    ],
+    "coherence_multiplier": 0.758342381562672,
+    "common_support_error": 6.639834064195563e-16,
+    "conditional_phase_distance": 0.7316904407472371,
+    "extra_dephasing": 0.9964912726528847,
+    "filter_eigenvalues": [
+      0.8,
+      1.25
+    ],
+    "mean_a": 1.15828025477707,
+    "next_law_tv": 0.18292261018680928,
+    "normalized_input_phase_distance": 0.8,
+    "t": [
+      0.2,
+      0.5
+    ],
+    "tilt_squared": 0.11111111111111113
+  },
+  "max_errors": {
+    "coarse_cp_matrix_units": 1.5235454388068076e-14,
+    "coarse_full_rank_support": 1.0730267417656769e-14,
+    "coarse_phase_trace_distance": 1.4988010832439613e-15,
+    "d2_no_support_motion": 4.99087269359118e-16,
+    "direct_rotation_polar": 8.832721522595025e-15,
+    "extracted_line": 2.890837217337162e-13,
+    "gram": 8.18223813100145e-15,
+    "intersection_line": 3.002286265331685e-13,
+    "next_density_difference": 1.4155343563970746e-15,
+    "no_motion_endpoint": 6.15648449243079e-16,
+    "phase_weight_equal": 7.327471962526033e-15,
+    "raw_loss_embedding": 2.9893669801409083e-16,
+    "rotation_intertwines": 5.691574811362375e-15,
+    "rotation_unitarity": 4.7366791038726835e-15,
+    "stock_selected_state": 6.009117399209942e-16,
+    "support_collision": 1.7708751003072934e-14,
+    "tilt_collision": 1.1102230246251565e-16
+  },
+  "pins": {
+    "subspace_holonomy.py": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5",
+    "weak_ray.py": "1fb8d150a2e1373a094346dcceb8886e7b37ae65"
+  },
+  "scope": "Hash-verified stock weak-ray and direct rotation helpers; reconstructed PR348 loss plane, not upstream writer reenactment. Two-ray same-support coarsening is mathematical, not a native support measurement, retained record, alignment, coupling or caller. No exact recovery operation implemented; rank/CP proof in report."
+}
