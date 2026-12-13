@@ -1,0 +1,22 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "prompt_sha256": "9b469c934f79985ab9a4ceac31b7811c54871bc17ea458d69b711690e360f164",
+  "response_sha256": "39fa406dad7627d263cd9e3325c0f7c758f05bec5355bec9bcb6f4cd7c86d595",
+  "run_attempt": "1",
+  "run_id": "46562283557",
+  "scientific_sha": "be37959985438b0e046b87c525b88330602da233",
+  "validated_evidence": {
+    "identity.json": "ae336b353c630db5ea47543bf9a38e039846a7e93111e6ff957ca457d53ee097",
+    "model_metadata.json": "17d64c787b64bfac601dc803c5dd3d3d678126f77707bd65126493b35bcd8438",
+    "paths.json": "f51622f66acdec96c75b97463f2716355c4177abc3e00cbdf3c1656ffb4e47c4",
+    "prompt.txt": "9b469c934f79985ab9a4ceac31b7811c54871bc17ea458d69b711690e360f164",
+    "replay.json": "38fe7673bca60e42badfadbdeb04ababdb780f45f7f6ecf3b23f9a3920f94a78",
+    "request.json": "36458c46e3074182ce28c6161244264ba887e2ed88fdbf916a3cc88b1241a9cf",
+    "response.json": "39fa406dad7627d263cd9e3325c0f7c758f05bec5355bec9bcb6f4cd7c86d595",
+    "results.json": "724e5fc49f6530678af3a4393241a920c41329c0774ef583b05118b963299ad7",
+    "review.txt": "2210b9012d521f8a404946f721f8767bed4ea649dd6dc01836065fd8b98d6093",
+    "verdict.json": "787fd027fd152017865d51779dc9b947e74c29cb1e778c57938b2748c091440e"
+  },
+  "verdict": "ACCEPTED",
+  "workflow_sha": "3f6a08ef42f606cb1b62833f293c792c5bb3ab22"
+}

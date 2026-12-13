@@ -1,0 +1,50 @@
+{
+  "artifacts": [
+    {
+      "bytes": 1480,
+      "digest": "sha256:50aaa7213a431c92ed959704316697bb8fdbe85eb616fb70bad64dc8ed5fe473",
+      "id": 15446955309,
+      "name": "asymmetric-replay"
+    },
+    {
+      "bytes": 50376,
+      "digest": "sha256:9c24b0e96429ab6178dcb63fbab6b8c5575b13fb2896f668c2fd2f34e5f3dea9",
+      "id": 15446019812,
+      "name": "asymmetric-publication"
+    },
+    {
+      "bytes": 49570,
+      "digest": "sha256:cdb1e6b102eee689b955bde0feca4b5af5702c8ddf2dc4a21fcae90bcb2cab1f",
+      "id": 15445869240,
+      "name": "asymmetric-review"
+    }
+  ],
+  "bridge": "NOT_DERIVED",
+  "jobs": [
+    {
+      "conclusion": "success",
+      "id": 142352506960,
+      "name": "replay",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "id": 142352788339,
+      "name": "independent-review",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "id": 142353185154,
+      "name": "publication",
+      "status": "completed"
+    }
+  ],
+  "model": "gemini-3.1-pro-preview",
+  "raw_response_sha256": "39fa406dad7627d263cd9e3325c0f7c758f05bec5355bec9bcb6f4cd7c86d595",
+  "run": 46562283557,
+  "scientific_sha": "be37959985438b0e046b87c525b88330602da233",
+  "verdict": "ACCEPTED",
+  "verified_artifacts": 3,
+  "workflow_sha": "3f6a08ef42f606cb1b62833f293c792c5bb3ab22"
+}
