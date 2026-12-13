@@ -1,0 +1,38 @@
+{
+  "checks": 813,
+  "max_residual": 4.440892098500626e-16,
+  "partitions": 124,
+  "record_only": [
+    {
+      "carrier_population_x": 0.5,
+      "exact_heralded": 0.375,
+      "n": 1,
+      "phase_trace_distance": 0.7071067811865476
+    },
+    {
+      "carrier_population_x": 0.25,
+      "exact_heralded": 0.6875,
+      "n": 2,
+      "phase_trace_distance": 0.8660254037844386
+    },
+    {
+      "carrier_population_x": 0.125,
+      "exact_heralded": 0.84375,
+      "n": 3,
+      "phase_trace_distance": 0.9354143466934853
+    },
+    {
+      "carrier_population_x": 0.0625,
+      "exact_heralded": 0.921875,
+      "n": 4,
+      "phase_trace_distance": 0.9682458365518543
+    },
+    {
+      "carrier_population_x": 0.03125,
+      "exact_heralded": 0.9609375,
+      "n": 5,
+      "phase_trace_distance": 0.9842509842514764
+    }
+  ],
+  "source": "PR365 stopped Kraus equations independently reconstructed; no original runtime claim"
+}
