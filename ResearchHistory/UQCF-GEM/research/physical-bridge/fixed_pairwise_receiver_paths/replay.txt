@@ -1,0 +1,137 @@
+row 0 derivative bound 3.6248053186574586e-05 displacement bound 2.090334177002998e-09
+row 1 derivative bound 4.5363888799435464e-05 displacement bound 4.774765104040821e-09
+row 2 derivative bound 7.585151203148644e-05 displacement bound 4.675117519104295e-10
+strict triangle and contraction verified
+A [[ 1.2867024713131328+0.j
+  -0.0849125651101007+0.j
+   0.                +0.j
+   0.                +0.j
+  -1.171574122725573 +0.j
+   0.                +0.j                ]
+ [-0.0849125651101007+0.j
+  -0.6269588407596798+0.j
+   0.                +0.j
+   0.                +0.j
+  -2.652918471028978 +0.j
+   0.                +0.j                ]
+ [ 0.                +0.j
+   0.                +0.j
+  -0.1245324270464352+0.j
+   0.0496529640991824+0.3264332777406813j
+   0.                +0.j
+   0.                +0.j                ]
+ [ 0.                +0.j
+   0.                +0.j
+   0.0496529640991824-0.3264332777406813j
+  -0.8754675729535647+0.j
+   0.                +0.j
+   0.                +0.j                ]
+ [-1.171574122725573 +0.j
+  -2.652918471028978 +0.j
+   0.                +0.j
+   0.                +0.j
+   0.3402563694465469+0.j
+   0.                +0.j                ]
+ [ 0.                +0.j
+   0.                +0.j
+   0.                +0.j
+   0.                +0.j
+   0.                +0.j
+   2.                +0.j                ]] drives [array([[-2.233707107909666 +0.j                ,
+         0.4364390752252349+0.6967746904675117j],
+       [ 0.4364390752252349-0.6967746904675117j,
+         0.483707107909666 +0.j                ]]), array([[ 1.239783190038259 ,  0.                ],
+       [ 0.                , -0.9356964660535627]]), array([[0., 0.],
+       [0., 0.]])]
+0 [-4.125              -2.874999999999998  -1.1250000000000009
+  0.1250000000000002  1.8750000000000007  2.8750000000000004]
+1 [-3.1520433619923494 -1.847956638007652   1.0643035339464373
+  1.1520433619923482  1.8479566380076509  3.847956638007653 ]
+2 [-3.0000000000000004e+00 -9.9999999999999978e-01 -9.7144514654701197e-17
+  1.0000000000000004e+00  2.0000000000000000e+00  3.0000000000000009e+00]
+writer error 3.9755614671176766e-15
+guard verified
+removed coupling error 1.230637083417083
+1% longer error 0.14349177114846604
+guarded spare probability, pointer z input z, duration 0.1 0.005297317437981533
+guarded spare probability, pointer z input z, duration 1.0 6.8640143217961095e-31
+row 0 derivative bound 3.8239461101341e-05 displacement bound 6.699439641586208e-17
+row 1 derivative bound 4.767938391484606e-05 displacement bound 2.4024715673594644e-17
+row 2 derivative bound 7.500951401936196e-05 displacement bound 3.632296563430516e-17
+strict triangle and contraction verified
+A [[ 1.3539606306590402+0.j
+  -0.0077895318418705+0.j
+   0.                +0.j
+   0.                +0.j
+  -1.1421059680738652+0.j
+   0.                +0.j                ]
+ [-0.0077895318418705+0.j
+  -0.6269588407596798+0.j
+   0.                +0.j
+   0.                +0.j
+  -2.6542656010343033+0.j
+   0.                +0.j                ]
+ [ 0.                +0.j
+   0.                +0.j
+  -0.1245324270464352+0.j
+   0.0499246077488533+0.3263918430376019j
+   0.                +0.j
+   0.                +0.j                ]
+ [ 0.                +0.j
+   0.                +0.j
+   0.0499246077488533-0.3263918430376019j
+  -0.8754675729535647+0.j
+   0.                +0.j
+   0.                +0.j                ]
+ [-1.1421059680738652+0.j
+  -2.6542656010343033+0.j
+   0.                +0.j
+   0.                +0.j
+   0.2729982101006396+0.j
+   0.                +0.j                ]
+ [ 0.                +0.j
+   0.                +0.j
+   0.                +0.j
+   0.                +0.j
+   0.                +0.j
+   2.                +0.j                ]] drives [array([[-2.202943157511362 +0.j                ,
+         0.4581408239379395+0.7150781651461167j],
+       [ 0.4581408239379395-0.7150781651461167j,
+         0.452943157511362 +0.j                ]]), array([[ 1.239783190038259 ,  0.                ],
+       [ 0.                , -0.9356964660535627]]), array([[0., 0.],
+       [0., 0.]])]
+0 [-4.125              -2.875              -1.124999999999999
+  0.1249999999999993  1.8750000000000007  2.875000000000001 ]
+1 [-3.152043361992349  -1.847956638007652   1.0643035339464373
+  1.1520433619923476  1.847956638007652   3.8479566380076506]
+2 [-3.0000000000000004e+00 -9.9999999999999989e-01  4.1633363423443370e-17
+  9.9999999999999978e-01  2.0000000000000000e+00  2.9999999999999996e+00]
+writer error 2.3637632450178087e-15
+guard verified
+removed coupling error 1.2680252920391828
+1% longer error 0.14202590321363429
+guarded spare probability, pointer z input z, duration 0.1 0.004474637486026994
+guarded spare probability, pointer z input z, duration 1.0 5.542826379946465e-31
+coupling norm in turns 2.9000969533736156 z drive magnitude 0.8221764017895156
+coupling norm in turns 2.8895556618871234 z drive magnitude 0.8492524929767772
+pointer 0 time 0 TV between models 0.0 tag3 0.125 0.125 TV spare flip model A 0.0
+pointer 0 time 0.1 TV between models 0.001113093196140967 tag3 0.14525749937336005 0.1456089302139849 TV spare flip model A 0.029173146866246058
+pointer 0 time 0.25 TV between models 0.0012290172922263653 tag3 0.19685081069603916 0.19719925068616784 TV spare flip model A 0.052699187706973155
+pointer 0 time 0.5 TV between models 0.00456918649497878 tag3 0.13374477453377476 0.13478649415571162 TV spare flip model A 0.004868883599518092
+pointer 0 time 1 TV between models 3.8857805861880484e-16 tag3 0.15624999999999997 0.15625000000000003 TV spare flip model A 0.0
+pointer 1 time 0 TV between models 0.0 tag3 0.125 0.125 TV spare flip model A 0.0
+pointer 1 time 0.1 TV between models 0.001084669941793381 tag3 0.1380809848051023 0.13802205773745937 TV spare flip model A 0.02056649501581076
+pointer 1 time 0.25 TV between models 6.445063057676503e-05 tag3 0.1576846827194325 0.15768982721985553 TV spare flip model A 0.009660195505563518
+pointer 1 time 0.5 TV between models 0.0012131758877197488 tag3 0.1642748741755262 0.16442497178075957 TV spare flip model A 0.00503539879527122
+pointer 1 time 1 TV between models 3.608224830031761e-16 tag3 0.16666666666666669 0.16666666666666652 TV spare flip model A 0.0
+pointer 2 time 0 TV between models 0.0 tag3 0.125 0.125 TV spare flip model A 0.0
+pointer 2 time 0.1 TV between models 0.0009031522768481043 tag3 0.14172187045084078 0.1416777897545512 TV spare flip model A 0.03150674185976832
+pointer 2 time 0.25 TV between models 0.0023227471192636007 tag3 0.1721907468994735 0.17189434273699936 TV spare flip model A 0.016420474465672075
+pointer 2 time 0.5 TV between models 2.7755575615628957e-17 tag3 0.13278327669040219 0.13278327669040219 TV spare flip model A 0.0
+pointer 2 time 1 TV between models 8.326672684688693e-17 tag3 0.125 0.125 TV spare flip model A 0.0
+tag 2 quadratic coefficient 11.577007164942394
+tag 2 quadratic coefficient 11.588767566617953
+quarter spare probability 0.08282927006321868 post-test fidelity 0.8480628358319737
+quarter spare probability 0.08323595320982524 post-test fidelity 0.8473845413938459
+verify.py certified curvature coefficient [11.57700716494239508020470998276613037374256353372, 11.577007164942395080204709982766130373742563903663]
+second.py certified curvature coefficient [11.588767566617953670184086926712687842748053819221, 11.588767566617953670184086926712687842748054191966]
