@@ -1,0 +1,58 @@
+{
+  "checks": 33,
+  "maximum_residual": 2.853717540040292e-15,
+  "target_controls": {
+    "1": {
+      "worst_hit": 2.6949471148858246e-32
+    },
+    "2": {
+      "rejected": "p and q must have equal rank"
+    },
+    "3": {
+      "worst_hit": 0.06837606837606856
+    },
+    "4": {
+      "worst_hit": 0.11111111111111138
+    }
+  },
+  "reached_state_specific": {
+    "quiet_x_0": {
+      "weight": 1.0000000000000004,
+      "occupied_rank": 2,
+      "state_distance": 1.8580006673309043e-16
+    },
+    "quiet_in_plane_0": {
+      "weight": 0.9195402298850579,
+      "occupied_rank": 2,
+      "state_distance": 3.279042513372053e-16
+    },
+    "quiet_in_plane_3": {
+      "weight": 0.020114942528735625,
+      "occupied_rank": 2,
+      "state_distance": 1.854785289927932e-16
+    },
+    "quiet_perp_0": {
+      "weight": 0.9709302325581396,
+      "occupied_rank": 2,
+      "state_distance": 2.596175133057581e-16
+    },
+    "quiet_perp_3": {
+      "weight": 0.007267441860465109,
+      "occupied_rank": 1,
+      "state_distance": 5.209110444492665e-17
+    },
+    "opening_focus_0": {
+      "weight": 0.972727272727273,
+      "occupied_rank": 2,
+      "state_distance": 0.061146433777554084,
+      "state_specific_pointer_P0": 0.9186915887850471,
+      "calibrated_pointer_P0": 0.9439252336448598
+    },
+    "opening_focus_3": {
+      "weight": 0.0030303030303030303,
+      "occupied_rank": 1,
+      "state_distance": 1.6729304716746187e-16
+    }
+  },
+  "coherent_probe_state_distance": 0.1311893349792582
+}
