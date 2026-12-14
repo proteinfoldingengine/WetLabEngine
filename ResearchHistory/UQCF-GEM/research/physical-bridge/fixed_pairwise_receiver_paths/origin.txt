@@ -1,0 +1,11 @@
+all inputs, next guard Matrix([[a0 + a4/2 + a5/6 + a7/6 + a8/9, -a4/8], [-a4/8, a4/8 + a5/72 + a7/72 + a8/324]])
+write 1 pooled Matrix([[4/7, -3*sqrt(2)/28], [-3*sqrt(2)/28, 3/28]])
+guard traces [19/672, 13/42, 229/672]
+normalized x,u Matrix([[71/104, -33*sqrt(2)/104], [-33*sqrt(2)/104, 33/104]]) Matrix([[226/229, -3*sqrt(2)/229], [-3*sqrt(2)/229, 3/229]])
+commutator squared 52490025/141800464
+write 2 pooled Matrix([[11/14, -3/56], [-3/56, 3/56]])
+guard traces [47/1344, 307/672, 467/1344]
+normalized x,u Matrix([[274/307, -33/307], [-33/307, 33/307]]) Matrix([[464/467, -3/467], [-3/467, 3/467]])
+commutator squared 419920200/20554670161
+PASS
+unique source, phase and matched dephasing controls PASS
