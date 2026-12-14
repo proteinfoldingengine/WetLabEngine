@@ -1,0 +1,12 @@
+{
+  "checks": 8,
+  "maximum_residual": 4.460365043975677e-16,
+  "record_trace_distances": {
+    "quiet_x": 1.635561121561419e-16,
+    "quiet_in_plane": 0.04062258408285334,
+    "quiet_perp": 0.019902709211670207,
+    "opening_focus": 0.01617739129095647
+  },
+  "no_old_pointer_TV_lower_bound": 0.08130081300813008,
+  "no_carrier_pass_gap": 0.5853658536585366
+}
