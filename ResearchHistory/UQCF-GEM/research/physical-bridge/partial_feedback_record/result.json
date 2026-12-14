@@ -1,0 +1,9 @@
+{
+  "required_one_sided_weight": {
+    "quiet_in_plane": 0.23809523809523814,
+    "quiet_perp": 0.4999999999999999
+  },
+  "all_pointer_threshold": 0.6666666666666666,
+  "checks": 219,
+  "max_residual": 2.220446049250313e-16
+}
