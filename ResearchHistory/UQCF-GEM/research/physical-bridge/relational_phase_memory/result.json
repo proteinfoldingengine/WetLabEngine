@@ -1,0 +1,72 @@
+{
+  "access_partitions": 124,
+  "checks": 1715,
+  "common_frame_trials": 24,
+  "complete_pair_cases": 5,
+  "curves": [
+    {
+      "correlated_sign_echo": 0.0,
+      "first_record_inaccessible": 0.0,
+      "ideal": 0.5,
+      "independent_balanced_phase": 0.0,
+      "records": 1
+    },
+    {
+      "correlated_sign_echo": 0.25,
+      "first_record_inaccessible": 0.0,
+      "ideal": 0.75,
+      "independent_balanced_phase": 0.0,
+      "records": 2
+    },
+    {
+      "correlated_sign_echo": 0.25,
+      "first_record_inaccessible": 0.0,
+      "ideal": 0.875,
+      "independent_balanced_phase": 0.0,
+      "records": 3
+    },
+    {
+      "correlated_sign_echo": 0.3125,
+      "first_record_inaccessible": 0.0,
+      "ideal": 0.9375,
+      "independent_balanced_phase": 0.0,
+      "records": 4
+    },
+    {
+      "correlated_sign_echo": 0.3125,
+      "first_record_inaccessible": 0.0,
+      "ideal": 0.96875,
+      "independent_balanced_phase": 0.0,
+      "records": 5
+    },
+    {
+      "correlated_sign_echo": 0.328125,
+      "first_record_inaccessible": 0.0,
+      "ideal": 0.984375,
+      "independent_balanced_phase": 0.0,
+      "records": 6
+    },
+    {
+      "correlated_sign_echo": 0.328125,
+      "first_record_inaccessible": 0.0,
+      "ideal": 0.9921875,
+      "independent_balanced_phase": 0.0,
+      "records": 7
+    },
+    {
+      "correlated_sign_echo": 0.33203125,
+      "first_record_inaccessible": 0.0,
+      "ideal": 0.99609375,
+      "independent_balanced_phase": 0.0,
+      "records": 8
+    }
+  ],
+  "dense_central_twirl_cases": 45,
+  "echo_limit": 0.3333333333333333,
+  "iid_phase_strength_cases": 40,
+  "matched_pair_cases": 144,
+  "max_residual": 1.887379141862766e-15,
+  "noise_depth_max": 8,
+  "record_depth_explicit_max": 5,
+  "source_scope": "reconstructed pinned stopped legs; prescribed writers, supplied access, common symmetry and phase-noise controls; not native invocation"
+}
