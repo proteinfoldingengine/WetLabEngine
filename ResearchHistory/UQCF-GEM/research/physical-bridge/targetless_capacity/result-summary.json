@@ -1,0 +1,65 @@
+{
+  "checks": 607,
+  "common_frame_covariance_controls": 16,
+  "exchange_broken_control": {
+    "all_anchor_probability": 0.75,
+    "bright": 0,
+    "exchange_commutator_frobenius": 8.48528137423857,
+    "nonanchor_per_participant": 0.125
+  },
+  "fresh_record_outside_scope": [
+    0.2499999999999999,
+    0.12499999999999993,
+    0.06249999999999996,
+    0.031249999999999976,
+    0.01562499999999998,
+    0.007812499999999992
+  ],
+  "joint_sector_unitary_controls": 16,
+  "m_values": [
+    {
+      "participants": 1,
+      "identity_nonanchor_per_participant": 0.5,
+      "quiet_optimal_nonanchor_per_participant": 0.25,
+      "max_all_anchor": 0.75,
+      "sharp_frontier_max_bright_per_participant": 0.25,
+      "sharp_frontier_min_nonanchor_at_endpoint": 0.25
+    },
+    {
+      "participants": 2,
+      "identity_nonanchor_per_participant": 0.5,
+      "quiet_optimal_nonanchor_per_participant": 0.25,
+      "max_all_anchor": 0.5625,
+      "sharp_frontier_max_bright_per_participant": 0.03125,
+      "sharp_frontier_min_nonanchor_at_endpoint": 0.21875
+    },
+    {
+      "participants": 3,
+      "identity_nonanchor_per_participant": 0.5,
+      "quiet_optimal_nonanchor_per_participant": 0.25,
+      "max_all_anchor": 0.421875,
+      "sharp_frontier_max_bright_per_participant": 0.005208333333333333,
+      "sharp_frontier_min_nonanchor_at_endpoint": 0.23958333333333334
+    },
+    {
+      "participants": 4,
+      "identity_nonanchor_per_participant": 0.5,
+      "quiet_optimal_nonanchor_per_participant": 0.25,
+      "max_all_anchor": 0.31640625,
+      "sharp_frontier_max_bright_per_participant": 0.0009765625,
+      "sharp_frontier_min_nonanchor_at_endpoint": 0.2470703125
+    },
+    {
+      "participants": 5,
+      "identity_nonanchor_per_participant": 0.5,
+      "quiet_optimal_nonanchor_per_participant": 0.25,
+      "max_all_anchor": 0.2373046875,
+      "sharp_frontier_max_bright_per_participant": 0.0001953125,
+      "sharp_frontier_min_nonanchor_at_endpoint": 0.24921875
+    }
+  ],
+  "max_residual": 3.1086244689504383e-15,
+  "random_symmetric_unitary_controls": 36,
+  "source": "PR365/predictive_consumer stopped Kraus equations reconstructed, not stock import",
+  "scope": "compact summary; run audit.py for full output"
+}
