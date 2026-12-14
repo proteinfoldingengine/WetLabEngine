@@ -1,15 +1,19 @@
 # The Genesis Pin Working Hypothesis
 
 Aaron Spradlin, UQCF-GEM research program  
-Working formulation, revision 19, December 13, 2026 (independent review pending)
+Working formulation, revision 20, December 13, 2026 (independent review pending)
 
 ## Can quantum information establish its own connections?
 
-We hypothesize that a quantum informational occurrence can change which coherent relationships a participant can use, and that the changed relationship can itself bring about a subsequent interaction. We call the initiating instance of this dependency a Genesis Pin. “First” names its place in the explanation. The claim requires no assigned clock time or location. A later occurrence could renew the dependency if it changes what another participant can use in turn.
+We investigate quantum coherence as a capacity for relationships that can affect what physical participants do. Our working hypothesis is that an informational occurrence can create, preserve, redistribute or restrict access to a coherent relationship, thereby changing the possibilities for a subsequent interaction. A Genesis Pin would be the initiating dependency in which one occurrence establishes a consequential relationship and another participant takes it up under its own dynamics. “First” names its place in the explanation. A later occurrence could renew the dependency by changing what a further participant can use.
 
 Consider two preparations that look identical to a receiver. Their difference may reside in a relationship between a carrier and a record from the same event. If an occurrence makes that relationship available to the receiver, an outcome that was previously impossible may become possible. That establishes a change in access. To identify a Genesis Pin, we must also explain why the receiver takes up that relationship under its own dynamics. Supplying the contact in both preparations tests the response while leaving the origin of the contact open.
 
 For the quantum case we distinguish three questions. Encoded coherence asks which phase relationship the state carries relative to a specified physical reference. Accessible coherence asks whether an interaction physically available to this participant can distinguish the state from a matched preparation in which that phase relationship has been removed. Consequential coherence asks whether the interaction that actually occurs changes its outcome probabilities or its resulting state under that comparison. Both runs may produce the same outcome on a particular trial. The evidence is the reproducible difference in the distributions or states.
+
+## Can a history supply its own reference?
+
+Two successive records can have an unknown orientation and still bear a measurable relation to each other. If the same physical change of frame applies to both, a joint comparison can be sensitive to their difference even when neither gives an absolute direction. This refines what the theory must explain about provenance. For a specified response, the relationship carried forward by the occurrences may already contain the relevant evidence of their history. We need a separate marker only if the existing relationships cannot distinguish histories that require different responses. A shared physical frame, continued access to the records, and the operation that compares them are distinct premises.
 
 ## Parsimony and starting assumptions
 
@@ -145,6 +149,12 @@ These results separate what the state permits, how strongly an input can be tran
 
 The structural packet was reproduced in GitHub and received an archived Gemini verdict of ACCEPTED for its conditional mechanism, retention controls and stated necessity analysis.[^36] The producer-boundary packet likewise passed GitHub execution and received archived Gemini acceptance for the quiet counterexample, writer-derived candidate and full-domain separable-channel theorem.[^37] Both reviews apply only to their stated results. Revision 18 set out the opening, exclusion and record tests. Revision 19 defines the proposed initiating dependency more precisely and includes the receiver evidence below. The new synthesis and latest receiver results await independent scientific review. Native initiation remains open.
 
+## Connection to the original cosmological premise
+
+The original UQCF-GEM proposal begins with a coherent universe. We now ask whether such a beginning could supply an initial capacity for informational relationships from which participants gain or lose access through interactions. The finite models test consequences of specified preparations. Establishing a cosmological initial condition requires separate physical evidence.
+
+The proposed connections make different demands. An entropy claim requires a specified accessible state or observable algebra and an entropy whose change can be derived; loss of a particular readout can coexist with preserved global information. A geometry claim requires the permitted relationships to determine a reproducible structure such as adjacency or distance. An operational arrow requires a route for recovering an earlier relationship to close and remain closed under the continuations the physical law permits. A restriction imposed by the investigator can model that loss but does not explain its persistence.
+
 ## Change, clocks, and the arrow of time
 
 If change A makes change B possible, the pair has a dependency. Motion here means a change in an informational relation. A clock requires a physical process whose distinguishable changes can measure other changes. Deriving an order of events would still leave open how much time elapses between them.
@@ -210,6 +220,12 @@ In the calibrated two-system receiver, a retained pointer determines which quest
 Holding the global preparation fixed can also change the answer to a feasibility question when the accessible records differ. In the reported three-pair calculation with a designated target, the minimum probability outside the desired carrier subspace is 5/32 with zero or one accessible coherent record, 1/16 with two, and zero with all three. The comparison is for the tested input, allowed operations and symmetry assumptions. It gives a quantitative reason to ask how the receiver acquires access. The calculation grants the available records in each case.[^58]
 
 The distinction between response and initiation persists even with calibration. The first interaction can populate a subspace absent from the original preparations. Different fixed continuations agree on those preparations and give different probabilities of the next detection. A stronger calibration excludes an exactly idle branch on that subspace when the channel is invoked. The remaining question is what makes the channel act. A decisive example would trace one occurrence, the record it actually makes available, and an existing participant’s use of that record. Omitting the delivery while preserving the preparation must change the predicted response. The same law must also account for idleness when it is allowed, without a supplied target, reader, scheduler or provenance flag.[^59]
+
+## What a single history supplies
+
+In a stopped-writer model, successive records can jointly certify that the carrier has settled even when the common orientation is unknown. With two records and coherent access to both, the comparison certifies settlement with zero false positives in 3/16 of the specified all-record-sector trials, or 3/32 per original preparation. If the earlier record can send only a classical report to the final one across the specified cut, the probability of an error-free certificate is zero. Independently randomizing the two frames also removes the distinction in this comparison. These controls identify what the history contributes and what the readout requires. The writer calls, common frame, delivery and joint comparison are supplied.[^60]
+
+The central transition remains open. Can an actual occurrence establish the shared physical reference, or preserve one already present, and give a participant access to the resulting relationship under its own interaction law? The decisive comparison keeps the underlying history fixed while withholding only the coherent connection. A physical account must explain why the connection is available in one case, how it is used, and what permits idleness in the other.
 
 [^1]: WetLabEngine, “[Genesis Pin: the inherited support-loss rule and the information it consumes](https://github.com/proteinfoldingengine/WetLabEngine/blob/6422685a2f5145ab597a39cf6a10f48e871168ef/ResearchHistory/UQCF-GEM/research/physical-bridge/native_event_binding/README.md#4-parsimony-concerns-response-classes-not-literal-operation-names).” PR #271, response classes and the declared input family.
 
@@ -328,3 +344,5 @@ The distinction between response and initiation persists even with calibration. 
 [^58]: WetLabEngine, “[Coherent-record access capacity](https://github.com/proteinfoldingengine/WetLabEngine/blob/ba88b66f35b0ca3a0d940937d48951a278cd7aeb/ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_record_access_capacity/README.md).” The three-pair populated-column benchmark grants a distinguished target.
 
 [^59]: WetLabEngine, “[First-use and renewal calibration](https://github.com/proteinfoldingengine/WetLabEngine/blob/e8dd5e7356b027dc2ccf86b66ac9cc7d7cca99d1/ResearchHistory/UQCF-GEM/research/physical-bridge/renewal_calibration/README.md)” and “[Proposed research refinement](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7684397804).”
+
+[^60]: WetLabEngine, “[Coherent record cut and single-history reference](https://github.com/proteinfoldingengine/WetLabEngine/blob/67a86e9c67a49319a4dfce19458d7a083d114444/ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_record_cut/README.md)” and “[executed audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/67a86e9c67a49319a4dfce19458d7a083d114444/ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_record_cut/result.json).” Reconstructed source equations. The published follow-up output was reproduced byte for byte during preparation of revision 20. Independent scientific review remains pending.
