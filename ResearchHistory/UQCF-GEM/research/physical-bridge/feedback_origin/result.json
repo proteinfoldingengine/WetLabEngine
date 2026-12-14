@@ -1,0 +1,20 @@
+{
+  "checks": 32,
+  "maximum_residual": 3.3101074085109325e-16,
+  "purified_inputs": {
+    "quiet_in_plane": 1.0000000000000004,
+    "quiet_perp": 1.0
+  },
+  "immediate_P0_recheck": {
+    "quiet_in_plane": {
+      "stock": 0.0,
+      "composed": 0.23809523809523817,
+      "tag3_weight": 0.020114942528735625
+    },
+    "quiet_perp": {
+      "stock": 0.0,
+      "composed": 0.4999999999999999,
+      "tag3_weight": 0.007267441860465109
+    }
+  }
+}
