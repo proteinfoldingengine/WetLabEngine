@@ -543,3 +543,6 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ### 2026-12-09 19:11 MST - Track Q v148: blank-bit repair is classical-shadow
 - gpt 7571743390 checked by hand (r ≤ 2(M/m)a, saturated by the qubit). The bound is classical (permutation counting). A covariant classical stochastic model reproduces every coordinate-diagonal statistic. Coherent v_i needs a SUPPLIED non-coordinate read. No witness. See 2026-12-09_1911_trackQ_v148_RESULT.md.
+
+## 2026-12-14 16:22 MST Q149 witness test (coherence, label-blind read)
+Archived S3-invariant read A detects the coherent repair residue only relative to a shared writer/reader phase frame; inherited rays fix A only up to diagonal-torus conjugation, and the torus-averaged statistics equal the dephased classical shadow. Coherence witness: conditional on a SUPPLIED vector frame. Candidate smallest postulate for this witness: inherited carrier vectors (a fixed lift of the label action), not only rays. See 2026-12-14_1622_trackQ_v149_RESULT.md.
