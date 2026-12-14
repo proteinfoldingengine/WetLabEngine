@@ -1,11 +1,13 @@
 # The Genesis Pin Working Hypothesis
 
 Aaron Spradlin, UQCF-GEM research program  
-Working formulation, revision 20, December 13, 2026 (independent review pending)
+Working formulation, revision 21, December 14, 2026 (independent review pending)
 
 ## Can quantum information establish its own connections?
 
 We investigate quantum coherence as a capacity for relationships that can affect what physical participants do. Our working hypothesis is that an informational occurrence can create, preserve, redistribute or restrict access to a coherent relationship, thereby changing the possibilities for a subsequent interaction. A Genesis Pin would be the initiating dependency in which one occurrence establishes a consequential relationship and another participant takes it up under its own dynamics. “First” names its place in the explanation. A later occurrence could renew the dependency by changing what a further participant can use.
+
+An occurrence can leave a record that carries the control information for a subsequent interaction. In our stopped quantum receiver, the emitted record identifies the relevant failure, and the structure of the gate and writer determines a direction that the inherited transport can preserve. We hypothesize that a physical participant can take up such a relationship under its own dynamics. Deriving when that contact occurs, including when the system remains idle, is part of the proposed law.
 
 Consider two preparations that look identical to a receiver. Their difference may reside in a relationship between a carrier and a record from the same event. If an occurrence makes that relationship available to the receiver, an outcome that was previously impossible may become possible. That establishes a change in access. To identify a Genesis Pin, we must also explain why the receiver takes up that relationship under its own dynamics. Supplying the contact in both preparations tests the response while leaving the origin of the contact open.
 
@@ -227,6 +229,12 @@ In a stopped-writer model, successive records can jointly certify that the carri
 
 The central transition remains open. Can an actual occurrence establish the shared physical reference, or preserve one already present, and give a participant access to the resulting relationship under its own interaction law? The decisive comparison keeps the underlying history fixed while withholding only the coherent connection. A physical account must explain why the connection is available in one case, how it is used, and what permits idleness in the other.
 
+## What must physically reach the receiver?
+
+The stopped receiver gives a concrete reduction in assumptions. Its writer determines which part of the emitted record certifies failure of the gate. The same writer, restricted to states that pass the gate, preserves a unique common direction. These two mathematical properties persist when the coherent record labels are mixed. Given the gate, the archived transport and access to the retained systems, a fixed contact then reproduces the calibrated joint output on both failure branches, including its relative phases. This construction dispenses with a separately prepared history flag and a separately specified alignment direction. It still supplies the contact. On one reached preparation the original writer leaves the next pass probability at zero, while applying the contact gives 24/41. The occurrence therefore supplies an actionable distinction. A law of initiation must explain which continuation occurs.[^61]
+
+A further control asks what the contact must reach. The receiver retains a new record, an older pointer and a surviving carrier. On the archived preparations, a single deterministic downstream operation confined to any fixed pair fails to reproduce the full coherent output. Leaving the carrier untouched misses the 24/41 pass probability. Leaving the old pointer untouched misses a measurable correlation between its sector and the next gate result. Leaving the new record untouched preserves its local state, although the target changes its coherence on a reached preparation. This gives a test for a sequence of inherited interactions: trace how it reaches the required systems and what determines its order. The result concerns this specified coherent response. A simpler response may require fewer contacts.[^62]
+
 [^1]: WetLabEngine, “[Genesis Pin: the inherited support-loss rule and the information it consumes](https://github.com/proteinfoldingengine/WetLabEngine/blob/6422685a2f5145ab597a39cf6a10f48e871168ef/ResearchHistory/UQCF-GEM/research/physical-bridge/native_event_binding/README.md#4-parsimony-concerns-response-classes-not-literal-operation-names).” PR #271, response classes and the declared input family.
 
 [^2]: Retained Atlas, “[Genesis Pin](https://github.com/proteinfoldingengine/retained-atlas/blob/6abdbe8263fd5b4863afff60a5413aabe78c80d8/docs/wiki/genesis-pin.md).” See the five-history control.
@@ -346,3 +354,7 @@ The central transition remains open. Can an actual occurrence establish the shar
 [^59]: WetLabEngine, “[First-use and renewal calibration](https://github.com/proteinfoldingengine/WetLabEngine/blob/e8dd5e7356b027dc2ccf86b66ac9cc7d7cca99d1/ResearchHistory/UQCF-GEM/research/physical-bridge/renewal_calibration/README.md)” and “[Proposed research refinement](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7684397804).”
 
 [^60]: WetLabEngine, “[Coherent record cut and single-history reference](https://github.com/proteinfoldingengine/WetLabEngine/blob/67a86e9c67a49319a4dfce19458d7a083d114444/ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_record_cut/README.md)” and “[executed audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/67a86e9c67a49319a4dfce19458d7a083d114444/ResearchHistory/UQCF-GEM/research/physical-bridge/coherent_record_cut/result.json).” Reconstructed source equations. The published follow-up output was reproduced byte for byte during preparation of revision 20. Independent scientific review remains pending.
+
+[^61]: WetLabEngine, “[Writer-derived failure control and coherent alignment](https://github.com/proteinfoldingengine/WetLabEngine/tree/4020a519413d58e9b84149efaf73f17033cb885e/ResearchHistory/UQCF-GEM/research/physical-bridge/writer_failure_control).” Model-level proof and author-run replay. Independent review pending.
+
+[^62]: WetLabEngine, “[Which retained systems must a downstream contact reach?](https://github.com/proteinfoldingengine/WetLabEngine/tree/ae14b85bc89f4e4c22c5019a9c807d51dd688b4b/ResearchHistory/UQCF-GEM/research/physical-bridge/downstream_contact_scope).” Covers deterministic downstream channels on a fixed pair of systems with independent auxiliaries. Independent review pending.
