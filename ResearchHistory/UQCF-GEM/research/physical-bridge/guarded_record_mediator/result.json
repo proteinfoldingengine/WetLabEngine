@@ -1,0 +1,87 @@
+{
+  "comparisons": 4184,
+  "max_abs_residual": 7.549516567451064e-15,
+  "frame_trials": 100,
+  "quiet_contacts_fix_nonfailure": true,
+  "coherent_writer_residual": 1.2212453270876722e-15,
+  "failure_map_singular_values": [
+    1.0,
+    0.5,
+    0.0
+  ],
+  "simultaneous_generator_control": [
+    {
+      "sector": 0,
+      "parameter": 0.001,
+      "pass_x_probability": 3.855313476513333e-14,
+      "leading_coefficient": 0.038553142191755305
+    },
+    {
+      "sector": 0,
+      "parameter": 0.002,
+      "pass_x_probability": 6.168497997644084e-13,
+      "leading_coefficient": 0.038553142191755305
+    },
+    {
+      "sector": 0,
+      "parameter": 0.005,
+      "pass_x_probability": 2.4095597829132566e-11,
+      "leading_coefficient": 0.038553142191755305
+    },
+    {
+      "sector": 0,
+      "parameter": 0.01,
+      "pass_x_probability": 3.855239953625859e-10,
+      "leading_coefficient": 0.038553142191755305
+    },
+    {
+      "sector": 1,
+      "parameter": 0.001,
+      "pass_x_probability": 5.703935031723976e-14,
+      "leading_coefficient": 0.0570393650540531
+    },
+    {
+      "sector": 1,
+      "parameter": 0.002,
+      "pass_x_probability": 9.12628897709141e-13,
+      "leading_coefficient": 0.0570393650540531
+    },
+    {
+      "sector": 1,
+      "parameter": 0.005,
+      "pass_x_probability": 3.564937289674489e-11,
+      "leading_coefficient": 0.0570393650540531
+    },
+    {
+      "sector": 1,
+      "parameter": 0.01,
+      "pass_x_probability": 5.703789139040024e-10,
+      "leading_coefficient": 0.0570393650540531
+    },
+    {
+      "sector": 2,
+      "parameter": 0.001,
+      "pass_x_probability": 0.0,
+      "leading_coefficient": 0.0
+    },
+    {
+      "sector": 2,
+      "parameter": 0.002,
+      "pass_x_probability": 0.0,
+      "leading_coefficient": 0.0
+    },
+    {
+      "sector": 2,
+      "parameter": 0.005,
+      "pass_x_probability": 0.0,
+      "leading_coefficient": 0.0
+    },
+    {
+      "sector": 2,
+      "parameter": 0.01,
+      "pass_x_probability": 0.0,
+      "leading_coefficient": 0.0
+    }
+  ],
+  "scope": "reconstructed pinned equations; supplied pair contact access, operators and exact sequence, or supplied continuous Hamiltonian/scale; not a native launch"
+}
