@@ -1,0 +1,45 @@
+# Mutual coherence and the accessibility of a shared quantum phase
+
+December 13, 2026 MST. Continuation of Aaron's coherence research, revision 19 (9a945d8b6b847845bc0e3b8e2a78cc6e517c2981), and thread entries 7684397804, 7685458953, 7685105798. Standard mutual coherence and reference-frame resource theory are established physics. This is a model-specific operational study, not a priority or fundamental-law claim.
+
+## 1. Actual writer and comparison
+
+Read original predictive_consumer.py at 33710b92f7d89e6bdc73c31d49f0fe50c6010c38, blob 9ecbd92ccde7c8e60b245d5939551ed02e384ae0; reconstruct its projectors and five stopped legs as in PR365. On quiet D=span(z,x), the actual isometry sends z to v0=|0,z> and x to v1=a⊗z+b⊗x, a=(|1>-|3>)/2, b=(|1>+|4>)/2, ||a||²=||b||²=1/2, <a,b>=1/4. Let L=span(tags1,3,4). Use common unknown G in U(L) on all granted record factors, identity on tags0,2 and carriers. Restrict comparison effects to commute with this common action. This is a stipulated symmetry/reference restriction, not a derived Genesis access rule.
+
+Target phase states are (v0+exp(i theta)v1)/sqrt(2). Their phase relative to a common preparation convention is varied; no absolute phase is an observable under this symmetry. Earlier references are separately prepared logical sqrt(1-p) z+sqrt(p) x, passed through the SAME stopped writer; not copies of an unknown target. The shared preparation phase and common G, availability of reference outputs, and later invariant effects are granted.
+
+## 2. Exact full-pair relational distinguishability
+
+The maximal bias D_F between two normalized states over all invariant binary effects equals half the trace norm of their difference after the common group twirl. Standard reason: trace pairing with invariant effects equals that with twirled states, and the Helstrom sign effect of an invariant Hermitian difference is itself invariant. This is an optimum over a supplied effect family, NOT a claim that all effects are natively executable.
+
+Each pattern of vacuum/occupied tags is orthogonal to every other. For total occupation k, all full-pair patterns carry identical G representations on their k occupied record/carrier pairs, via ordered factor permutation. A fixed identification maps each pattern to its pattern label tensored with the same v1(G)^⊗k and identical vacuum factors. Thus the common U(3) twirl kills different occupation sectors by its central U(1) but within each sector leaves all relative pattern coherence intact: the pattern density tensored with the same normalized twirled occupied state. Consequently the trace distance reduces exactly to central U(1) pinching of the logical patterns, even for unknown nonabelian record frame.
+
+For n balanced or biased earlier references let w_j=binom(n,j)p^j(1-p)^(n-j), w outside 0..n zero. For target phase difference delta between two balanced states, within total degree k the two components have squared norms w_k/2 and w_(k-1)/2. The difference of the two phase density matrices has paired eigenvalues ±sqrt(w_k w_(k-1)) |sin(delta/2)|. Summing sectors gives
+   D_n(p,delta)=|sin(delta/2)| sum_{k=1}^n sqrt(w_k w_(k-1)).
+At n=0 it is zero; at p=0 or 1 it is zero for every n. Definite-occupation references alone cannot provide a relative phase for this particular comparison, even though they have native internal record/carrier correlations. Independently randomizing each preparation's central phase eliminates the cross-pattern contrast. Any covariant channel with invariant independent auxiliary states and invariant readouts preserves the indistinguishability of the two group-related single-target hypotheses. No absolute phase is recovered. For balanced references and opposite phases the numerical values at n=1,2,4,8,16,32,64 are 0.5,0.70710678,0.86237244,0.93752297,0.96910940,0.98448279,0.99221630. The formula follows from standard group-twirled distinguishability, not a new general law. For 0<p<1, D_n approaches the full phase contrast as the binomial distribution and its unit shift become indistinguishable in Hellinger affinity. This grants increasingly many prepared shared-phase references; no intrinsic supply is derived.
+
+## 3. Exact one-reference access crosswalk
+
+For one balanced reference and opposite target phases, only cross-pattern terms in the degree-one sector survive. Their coefficient is 1/2. For full access the off-diagonal operator is an isometric copy of the twirled |v1><v1|, trace norm one before the coefficient. If only both records are accessed, the cross operator reduces to the twirl of |a><a|, norm ||a||²=1/2. If either one carrier is omitted, its cross operator has carrier vector ||a||² z+<a,b> x, of length sqrt(5)/4. Schur's lemma gives the identity on L divided by three times that carrier vector. Hence exact distances:
+   neither carrier: 1/4;
+   either one carrier: sqrt(5)/8;
+   both carriers: 1/2.
+Target alone or both carriers with neither record: zero under this comparison. These are not merely finite readout weights: the optimum follows from invariant trace distance; a full-pair swap symmetric effect attains the 1/2 distance for n=1. The swap is an authored diagnostic on these tensor factors, not the archived direct-sum swap_record_blocks, nor a discovered native physical coupling.
+
+## 4. Coherence generated INSIDE a fixed total-occupation sector, then used
+
+This second positive control requires no initial logical superposition across different total degrees. Prepare two original stopped pairs separately in v1 and v0, denote l=v1⊗v0, r=v0⊗v1. Supply S, the swap of the whole two pairs, and the exchange pulse U(t)=cos(t) I+i sin(t) S. It commutes with common G and simultaneous pair exchange, and conserves total L occupation. t is a supplied dimensionless pulse parameter, not derived physical time. From l the two signed pulses give cos(t) l ± i sin(t) r. Each individual pair has identical reduced density for the two signs, but joint invariant distinguishability is |sin(2t)|; common twirling does not erase it because both patterns have the same total occupation and identical occupied-state representation. The same positive pi/4 pulse converts this relative phase into an occupation-probability contrast of sin(2t). It requires a later accessible exchange, not a separately supplied phase orientation.
+
+More directly, after one positive pi/4 pulse compare the coherent state to its mixture pinched in the l,r pattern basis. The local pair marginals of these two states coincide. Apply the SAME forward positive pi/4 exchange again. Target occupied weight is 0 in the coherent arm, 1/2 in the pooled arm. Now read original K0=P_z on the target's old carrier: probability 1 versus 3/4. This is a 25-percentage-point native READOUT difference following the supplied exchange. It persists under every common G frame because swap and K0 commute with it. No independently prepared phase-asymmetric marker was needed to generate this mutual coherence, but the preparation and coherent exchange coupling are supplied. The positive example is not a proof of native initiation, a physical exchange Hamiltonian, or a law of time. It illustrates what an endogenous participation mechanism would need to enact.
+
+## 5. Evidence and next question
+
+Local NumPy audit.py reconstructed the pinned equations and exact finite Weyl twirl on the fundamental degree-one representation. Executed twice, byte-identical output, 268 numerical checks, max residual 3.1086244689504383e-15, 126 logical binomial formula tests n<=6, 30 complex common-frame tests and eight extra exchange/readout frame tests. Formula values beyond n=6 are analytic evaluations, not full physical tensor replays. Local audit Git blob 44e0cf4d53cd9054b4877087b333cb5e740e17be; result blob 408582ca8cca895e14adc652ea80606de93bc85c. Run OPENBLAS_NUM_THREADS=1 python audit.py. No original runtime import, physical experiment, independent review, new PR, merge or Gemini retry.
+
+The central question is now not whether a common-frame invariant coupling can generate and consume mutual coherence (standard quantum mechanics allows it), but whether an actual Genesis occurrence supplies that next coupling and its partners natively. Search for a source-grounded operation implementing or restricting coherent relational exchange, not simply a label read, an authored tensor swap, an independent reference, or a scheduler. Compare identical local marginals with different mutual phase and actual omitted-link/idle continuations. Preserve the authoritative P1 retained-source type boundary. No physical entropy or arrow-of-time law follows here. Native bridge NOT_DERIVED.
+
+## Literature crosswalk
+
+Bartlett, Rudolph, Spekkens, Reference frames, superselection rules, and quantum information, Rev. Mod. Phys. 79, 555 (2007), doi:10.1103/RevModPhys.79.555.
+Loveridge, Miyadera, Busch, Symmetry, Reference Frames, and Relational Quantities in Quantum Mechanics, Foundations of Physics (2018), doi:10.1007/s10701-018-0138-3.
+Gour, Spekkens, The resource theory of quantum reference frames: manipulations and monotones, New J. Phys. 10, 033023 (2008), doi:10.1088/1367-2630/10/3/033023.
