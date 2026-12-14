@@ -1,0 +1,76 @@
+{
+  "checks": 944,
+  "classical_frontier_controls": 126,
+  "coherent_group_controls": 252,
+  "common_frame_trials": 72,
+  "exact_Haar_occupation_moments": 1771,
+  "known_native_frame_label3_conditional_certificate": 0.25000000000000006,
+  "max_residual": 3.552713678800501e-15,
+  "n2_common_antisym_absolute": [
+    0.09375,
+    0
+  ],
+  "n2_independent_antisym_absolute": [
+    0.08333333333333333,
+    0.08333333333333333
+  ],
+  "product_cut_controls": 72,
+  "scope": "reconstructed stopped writer; supplied shared-frame covariance, fixed partition and readout; no native joint coupling or invocation",
+  "table": [
+    {
+      "best_classical_balanced_accuracy": 0.5,
+      "classical_false_positive_at_optimum": 0.6666666666666666,
+      "classical_true_positive_at_optimum": 0.6666666666666666,
+      "joint_error_free_absolute": 0.0,
+      "joint_error_free_conditional": 0.0,
+      "posterior_settlement_ceiling": 0.5,
+      "records": 1
+    },
+    {
+      "best_classical_balanced_accuracy": 0.59375,
+      "classical_false_positive_at_optimum": 0.5,
+      "classical_true_positive_at_optimum": 0.6875,
+      "joint_error_free_absolute": 0.09375,
+      "joint_error_free_conditional": 0.1875,
+      "posterior_settlement_ceiling": 0.5789473684210527,
+      "records": 2
+    },
+    {
+      "best_classical_balanced_accuracy": 0.65,
+      "classical_false_positive_at_optimum": 0.4,
+      "classical_true_positive_at_optimum": 0.7,
+      "joint_error_free_absolute": 0.0625,
+      "joint_error_free_conditional": 0.25,
+      "posterior_settlement_ceiling": 0.6363636363636364,
+      "records": 3
+    },
+    {
+      "best_classical_balanced_accuracy": 0.6875,
+      "classical_false_positive_at_optimum": 0.3333333333333333,
+      "classical_true_positive_at_optimum": 0.7083333333333333,
+      "joint_error_free_absolute": 0.03515625,
+      "joint_error_free_conditional": 0.28125,
+      "posterior_settlement_ceiling": 0.68,
+      "records": 4
+    },
+    {
+      "best_classical_balanced_accuracy": 0.7142857142857143,
+      "classical_false_positive_at_optimum": 0.2857142857142857,
+      "classical_true_positive_at_optimum": 0.7142857142857143,
+      "joint_error_free_absolute": 0.01875,
+      "joint_error_free_conditional": 0.3,
+      "posterior_settlement_ceiling": 0.7142857142857143,
+      "records": 5
+    },
+    {
+      "best_classical_balanced_accuracy": 0.734375,
+      "classical_false_positive_at_optimum": 0.25,
+      "classical_true_positive_at_optimum": 0.71875,
+      "joint_error_free_absolute": 0.009765625,
+      "joint_error_free_conditional": 0.3125,
+      "posterior_settlement_ceiling": 0.7419354838709677,
+      "records": 6
+    }
+  ],
+  "writer_depths": 6
+}
