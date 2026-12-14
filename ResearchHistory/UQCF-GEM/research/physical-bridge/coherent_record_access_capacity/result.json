@@ -1,0 +1,166 @@
+{
+  "carrier_only_with_pointwise_target_vacuum_protection": 0.5,
+  "checks": 822,
+  "common_complex_frame_trials": 40,
+  "independent_third_record_erasure_floor": [
+    {
+      "erasure_probability": 0.0,
+      "symmetric_sector_leakage_floor": 0.0
+    },
+    {
+      "erasure_probability": 0.05,
+      "symmetric_sector_leakage_floor": 0.005208333333333333
+    },
+    {
+      "erasure_probability": 0.1,
+      "symmetric_sector_leakage_floor": 0.010416666666666666
+    },
+    {
+      "erasure_probability": 0.15000000000000002,
+      "symmetric_sector_leakage_floor": 0.015625000000000003
+    },
+    {
+      "erasure_probability": 0.2,
+      "symmetric_sector_leakage_floor": 0.019444444444444445
+    },
+    {
+      "erasure_probability": 0.25,
+      "symmetric_sector_leakage_floor": 0.020399305555555556
+    },
+    {
+      "erasure_probability": 0.30000000000000004,
+      "symmetric_sector_leakage_floor": 0.021354166666666666
+    },
+    {
+      "erasure_probability": 0.35000000000000003,
+      "symmetric_sector_leakage_floor": 0.02230902777777778
+    },
+    {
+      "erasure_probability": 0.4,
+      "symmetric_sector_leakage_floor": 0.02326388888888889
+    },
+    {
+      "erasure_probability": 0.45,
+      "symmetric_sector_leakage_floor": 0.02421875
+    },
+    {
+      "erasure_probability": 0.5,
+      "symmetric_sector_leakage_floor": 0.025173611111111112
+    },
+    {
+      "erasure_probability": 0.55,
+      "symmetric_sector_leakage_floor": 0.026128472222222223
+    },
+    {
+      "erasure_probability": 0.6000000000000001,
+      "symmetric_sector_leakage_floor": 0.027083333333333334
+    },
+    {
+      "erasure_probability": 0.65,
+      "symmetric_sector_leakage_floor": 0.028038194444444445
+    },
+    {
+      "erasure_probability": 0.7000000000000001,
+      "symmetric_sector_leakage_floor": 0.028993055555555557
+    },
+    {
+      "erasure_probability": 0.75,
+      "symmetric_sector_leakage_floor": 0.029947916666666664
+    },
+    {
+      "erasure_probability": 0.8,
+      "symmetric_sector_leakage_floor": 0.03090277777777778
+    },
+    {
+      "erasure_probability": 0.8500000000000001,
+      "symmetric_sector_leakage_floor": 0.03185763888888889
+    },
+    {
+      "erasure_probability": 0.9,
+      "symmetric_sector_leakage_floor": 0.0328125
+    },
+    {
+      "erasure_probability": 0.9500000000000001,
+      "symmetric_sector_leakage_floor": 0.033767361111111116
+    },
+    {
+      "erasure_probability": 1.0,
+      "symmetric_sector_leakage_floor": 0.034722222222222224
+    }
+  ],
+  "max_residual": 2.6645352591003757e-15,
+  "participants_table": [
+    {
+      "participants": 2,
+      "three_records": null,
+      "two_records": "1/16",
+      "zero_or_one_record": "1/4"
+    },
+    {
+      "participants": 3,
+      "three_records": "0",
+      "two_records": "1/16",
+      "zero_or_one_record": "5/32"
+    },
+    {
+      "participants": 4,
+      "three_records": "0",
+      "two_records": "5/128",
+      "zero_or_one_record": "5/32"
+    },
+    {
+      "participants": 5,
+      "three_records": "0",
+      "two_records": "5/128",
+      "zero_or_one_record": "53/512"
+    },
+    {
+      "participants": 6,
+      "three_records": "0",
+      "two_records": "53/2048",
+      "zero_or_one_record": "53/512"
+    },
+    {
+      "participants": 7,
+      "three_records": "0",
+      "two_records": "203/8192",
+      "zero_or_one_record": "289/4096"
+    },
+    {
+      "participants": 8,
+      "three_records": "0",
+      "two_records": "569/32768",
+      "zero_or_one_record": "289/4096"
+    },
+    {
+      "participants": 9,
+      "three_records": "0",
+      "two_records": "2087/131072",
+      "zero_or_one_record": "6413/131072"
+    },
+    {
+      "participants": 10,
+      "three_records": "0",
+      "two_records": "6161/524288",
+      "zero_or_one_record": "6413/131072"
+    },
+    {
+      "participants": 11,
+      "three_records": "0",
+      "two_records": "21647/2097152",
+      "zero_or_one_record": "35995/1048576"
+    },
+    {
+      "participants": 12,
+      "three_records": "0",
+      "two_records": "16787/2097152",
+      "zero_or_one_record": "35995/1048576"
+    }
+  ],
+  "source_scope": "reconstructed original stopped projectors; supplied covariance, record access, distinguished target and authored unitary; no participant exchange symmetry",
+  "three_participant_x_column_leakage": {
+    "0_or_1_records": 0.15625,
+    "2_records": 0.0625,
+    "3_records": 0
+  }
+}
