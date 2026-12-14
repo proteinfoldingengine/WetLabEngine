@@ -1,0 +1,21 @@
+{
+  "coherent_readings": [
+    0.5000000000000001,
+    1.0,
+    0.9999999999999998
+  ],
+  "pooled_readings": [
+    0.5000000000000001,
+    0.5000000000000001,
+    0.6666666666666665
+  ],
+  "checks": 34,
+  "maximum_residual": 2.482534153247273e-16,
+  "active_next_given_tags_1_3_4": [
+    0.5,
+    0.0,
+    1.0
+  ],
+  "state_distance_before_next_read": 0.49999999999999994,
+  "fresh_terminal_path_probability": 0.24999999999999992
+}
