@@ -1,0 +1,22 @@
+{
+  "sectors": {
+    "z": {
+      "angle": -0.7853981633974483,
+      "endpoint_purity": 0.5624999999999998,
+      "initial_slope": -0.196349540849362
+    },
+    "x": {
+      "angle": -0.9553166181245091,
+      "endpoint_purity": 0.5904822031355753,
+      "initial_slope": -0.23882915453112716
+    },
+    "u": {
+      "angle": 0.0,
+      "endpoint_purity": 0.6249999999999999,
+      "initial_slope": 0.0
+    }
+  },
+  "checks": 17,
+  "max_residual": 5.551115123125783e-16,
+  "endpoint_action_lower_bound": 0.0625
+}
