@@ -1,0 +1,4 @@
+states 2401 endpoints including idle 130321
+no nonidle fixed endpoint 283 unique 0 multiple 2118
+inclusion rules disagree 1758 naive unsafe 2320
+nonidle fixed endpoint counts -> states [(0, 283), (2, 906), (6, 72), (8, 564), (20, 360), (62, 216)]
