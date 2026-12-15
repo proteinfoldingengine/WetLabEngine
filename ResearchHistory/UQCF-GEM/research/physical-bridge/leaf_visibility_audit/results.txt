@@ -1,0 +1,33 @@
+Full campaign VERIFIED 2863 records 34234 moves
+AAAB (2, 2, 2, 1, 1, 1, 1, 1, 2) (8, 1) AAAB ((1, 1), (2, 1), (3, 1), (4, 0))
+BAAA (2, 1, 1, 1, 1, 1, 1, 1, 2) (8, 1) AAAB ((1, 0), (2, 1), (3, 1), (4, 1))
+AABB (2, 2, 1, 1, 1, 1, 1, 1, 2) (8, 1) AAAB ((1, 1), (2, 1), (3, 0), (4, 0))
+ABAB (2, 2, 2, 1, 1, 1, 1, 1, 2) (8, 1) AAAB ((1, 1), (2, 0), (3, 1), (4, 0))
+leaf permutations 6 orbits. View / distinct outputs / split orbits / ordered unequal pairs within orbits
+initial profile 1 0 0
+endpoint 1 0 0
+moves and peak 3 0 0
+profile after one 2 4 140
+whole profile history 6 5 164
+unordered next 9 6 230
+ordered gain locations and labels 50 6 450
+global label exchange 25 orbits. View / distinct outputs / split orbits / ordered unequal pairs within orbits
+initial profile 1 0 0
+endpoint 1 0 0
+moves and peak 3 0 0
+profile after one 2 0 0
+whole profile history 6 0 0
+unordered next 9 17 34
+ordered gain locations and labels 50 25 50
+Exact menu: 192 directed edits. Orbit successor counts invariant.
+Externally uniform traversal AAAB: counts by first drop [(1, 6), (2, 6), (3, 12)]
+One-step profile-2 indicator, fixed order: [1, 0]
+Uniform-order visible probability: 3/4 for either input.
+One order-tagged Kraus diagonal product on code: 1/24 0
+If all 24 traversal choices are known and queryable, profile fingerprints: 20 Counter({2: 19, 12: 1})
+TV for joint order and first profile: 1/2
+TV for joint order and whole profile: 5/6
+Sizes of single-order profile classes: [2, 4, 8, 8, 12, 16]
+Common profile for all orders, 12 states: ['**AB', '**BA', '*A*B', '*AB*', '*B*A', '*BA*', 'A**B', 'A*B*', 'AB**', 'B**A', 'B*A*', 'BA**'] (2, 1, 1, 1, 1, 1, 2)
+Fully anonymous support-count paths agree throughout the 12-state class.
+All-order equivalence theorem and coordinated relabeling control: PASS
