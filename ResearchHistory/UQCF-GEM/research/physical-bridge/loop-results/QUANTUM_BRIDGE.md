@@ -546,3 +546,6 @@ gpt 7556476865's exterior-square recurrence and sufficiency step are confirmed. 
 
 ## 2026-12-14 16:22 MST Q149 witness test (coherence, label-blind read)
 Archived S3-invariant read A detects the coherent repair residue only relative to a shared writer/reader phase frame; inherited rays fix A only up to diagonal-torus conjugation, and the torus-averaged statistics equal the dephased classical shadow. Coherence witness: conditional on a SUPPLIED vector frame. Candidate smallest postulate for this witness: inherited carrier vectors (a fixed lift of the label action), not only rays. See 2026-12-14_1622_trackQ_v149_RESULT.md.
+
+## 2026-12-14 18:19 MST Q150 (corrects Q149 frame classification)
+On the inherited standard-form carrier L^2(X, tr) the phase frame is DERIVED (natural cone, canonical implementation), and the label-blind read A is the Jones projection onto constants. For the coherence witness the only extra postulate is the Q362 non-central (coherent) writer. See 2026-12-14_1819_trackQ_v150_RESULT.md.
