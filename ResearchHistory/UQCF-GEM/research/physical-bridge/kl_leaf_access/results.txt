@@ -1,0 +1,7 @@
+Fixed cover [14, 10, 29, 33, 48, 63, 67, 82, 97, 101, 116] receiver 33
+arm 0 has local count increase 121 no increase 0 []
+arm 1 has local count increase 118 no increase 3 [12, 13, 14]
+All-source bounds: full cover, 24 permanently private leaves per chart, inside this cover address 4 removable only by B at 14.
+Withdrawal 4 local edits 199 first gain None counts at edits 99..102 [101, 100, 99, 98]
+Withdrawal 488 local edits 201 first gain {'step': 1233, 'local_edit': 101, 'address': 4, 'new_to_prior': False, 'leaves': 101, 'pin': 1735} counts at edits 99..102 [101, 100, 101, 100]
+PASS
