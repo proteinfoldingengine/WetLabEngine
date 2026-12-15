@@ -2492,3 +2492,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: writer code V; attachment B; token R.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 02:16 MST Track Q v154
+- Question: what is B92.1 for a non-factor A_n?
+- Result: pointwise protection holds exactly on single sectors with Lambda column sum m_k = 1. A per-block test (Lambda_jk = 1) is wrong: a column (1,1) moves weight between blocks, and that extra loss is a classical central stochastic map, so there is no quantum witness. Mutations: non-faithful w_k and the per-block test. See 2026-12-15_0216_trackQ_v154_RESULT.md.
+- SUPPLIED: writer code V; attachment B; token R.
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

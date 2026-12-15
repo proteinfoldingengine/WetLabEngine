@@ -561,3 +561,6 @@ The Q362 coherent writer W (dynamical, Q6.3(i)) and the B' reference token R (fr
 
 ## 2026-12-15 00:19 MST Q153 (R refined)
 GPT's token-lock theorem is confirmed (TP step supplied). An exactly retained B' token is inert under pointwise intact-writer protection, so R becomes a consumable (or asymptotic) reference token. Q152 and Q6.3 unchanged. See 2026-12-15_0019_trackQ_v153_RESULT.md.
+
+## 2026-12-15 02:16 MST Q154 (protection class, non-factor case)
+B92.1 extends to any finite inclusion: pointwise protection only where the Lambda column sum is 1 (the step is the identity). Cross-block consumption is a classical stochastic move of the central label in Z(A_n): classical-shadow, no witness. See 2026-12-15_0216_trackQ_v154_RESULT.md.
