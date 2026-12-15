@@ -1,0 +1,7 @@
+rooted {'both': 4405, 'cross_gain': 0, 'cross_loss': 20472, 'edits': 40912, 'gain': 6016, 'sole_quiet_to_trigger': 8, 'sole_to_sole': 46, 'states': 7898, 'states_with_gain': 3118}
+star {'both': 0, 'cross_gain': 0, 'cross_loss': 8232, 'edits': 12348, 'gain': 0, 'states': 2401, 'states_with_gain': 0}
+48 relabelings: A-y only, A-x only, empty. Triggers False True, cover 1 1 2
+four-row w example count and matches 5 [(0, 1, 2, False), (1, 2, 1, False)]
+same prefix rows, compatible parent arrays {'both_orders': 3, 'only_y_then_x': 3}
+plus, minus, mixture; either full receiver: joint weights 1/2 and 1/8, conditional 4/5 two legal vs 1/5 none
+stationary chart-tag support 9 single Q component of size 13
