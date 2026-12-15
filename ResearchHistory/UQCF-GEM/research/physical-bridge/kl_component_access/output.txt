@@ -1,0 +1,11 @@
+E1 L1/L2/L4 premises: 484 twin types, separated by >=8, distinct edits per arm and balanced neighbor counts at every source.
+Classes 2380 with compatible within-arm pairs 60
+Trace distance numerator over 121 [(3, 287980), (4, 7260), (5, 849420), (6, 16422120)] total 17566780
+Each class has 3 translations with source 14. Run 4 rows compared 0
+PASS
+Witness edges [(0, 12), (0, 21), (1, 11), (1, 13), (66, 78), (66, 87)]
+Lost-leaf multiplicities [[1, 1, 2, 2], [1, 2, 2, 3], [1, 2, 2, 3]] [[1, 1, 2, 2], [1, 1, 3, 3], [2, 2, 2, 2]]
+Lost at 0 and 66 among original triple holders [1, 0] [0, 1]
+Components by size [(2, 234), (3, 6670), (4, 2), (5, 114), (7, 1)] isolates 266917
+Pooled (present differs, history differs, anonymous multiplicities differ) [((False, False, False), 1106), ((False, True, False), 22), ((False, True, True), 38), ((True, True, False), 76), ((True, True, True), 1138)]
+PASS
