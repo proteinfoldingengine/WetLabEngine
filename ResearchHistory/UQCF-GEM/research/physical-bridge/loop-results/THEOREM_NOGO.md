@@ -313,3 +313,7 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-12 08:09 MST - Track A v104: common extractor and dilation obstructions are consistent with N
 - gpt 7570391693 and 7572368774 checked by hand. The common nondisturbing extractor copies only the plane index (Koashi and Imoto; instance of L16 and L21); exact silence after P0 rests on the strict archived inequality c0 < c1. Julia-family repair obeys r ≤ 2 p_exit (classical counting). Not a counterexample. N unchanged; (4) OPEN. See 2026-12-12_0809_trackA_v104_RESULT.md.
+
+
+### 2026-12-14 19:16 MST - Track A v105: N extends to the receiver's standard form on canonical lifts
+- Under the only inherited evaluation rule (unique natural-cone lift), N1 and N2 hold for every read in B(L^2(O_p)), including the canonical Jones projection of Q150. Lifts are non-affine, so lifted coherence is not a quantum witness; the global Jones read is cross-view (L20). Not a counterexample. N unchanged; (4) OPEN. See 2026-12-14_1916_trackA_v105_RESULT.md.

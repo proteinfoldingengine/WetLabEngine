@@ -2443,3 +2443,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: writer (non-central coupling), strength, invocation; read invocation.
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-14 19:16 MST Track A v105
+- Question: does the canonical standard-form enlargement B(L^2(O_p)) (containing the Q150 Jones projection) give an inherited off-cone source contrast against N1?
+- Result: No. Unique natural-cone lifts make N1/N2 extend verbatim to B(L^2(O_p)) (A105.1). Lifts are non-affine (square root), so lifted coherence is a nonlinear function of classical data, not a quantum witness (A105.2). The global Jones read is cross-owner, excluded by L20 (A105.3). N unchanged; (4) OPEN. See 2026-12-14_1916_trackA_v105_RESULT.md.
+- SUPPLIED: cross-owner read; writer preparing density operators on L^2.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
