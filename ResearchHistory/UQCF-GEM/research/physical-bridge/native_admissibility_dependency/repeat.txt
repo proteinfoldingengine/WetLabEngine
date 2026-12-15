@@ -1,0 +1,19 @@
+a,b 1.000000 0.000000 cover before/after comparator 1.000000 1.500000
+a,b 0.000000 1.000000 cover before/after comparator 2.000000 1.500000
+a,b 0.600000 0.800000 cover before/after comparator 1.640000 1.020000
+a,b 0.800000 0.600000 cover before/after comparator 1.360000 1.020000
+a,b 0.707107 0.707107 cover before/after comparator 1.500000 1.000000
+a,b 0.707107 -0.707107 cover before/after comparator 1.500000 2.000000
+both controls rejected, worst identity residual 2.22e-16
+fixed inverse (holders, legal count, probability) [((3, 3), 4, 1.0)]
+fixed inverse (holders, legal count, probability) [((1, 3), 2, 0.25), ((2, 3), 2, 0.25), ((3, 1), 2, 0.25), ((3, 2), 2, 0.25)]
+invariant dimension, remaining, projected ranks 0/2/4 9 5 [np.int64(0), np.int64(3), np.int64(2)]
+matched repetition 1 [1.8585224e-32 0.0000000e+00 1.0000000e+00]
+matched repetition -1 [1.8585224e-32 0.0000000e+00 1.0000000e+00]
+angle/pi 0.0 laws 0/2/4 [0. 0. 1.] [0. 1. 0.]
+angle/pi 0.25 laws 0/2/4 [0.  0.5 0.5] [0.  0.5 0.5]
+angle/pi 0.5 laws 0/2/4 [0. 1. 0.] [0. 0. 1.]
+endpoint dephased 0/2/4 [0.25 0.5  0.25]
+same/split dephased 0/2/4 [2.99482106e-32 5.00000000e-01 5.00000000e-01]
+fourth tag terminal probability 1.0
+wrong first map and broken unitarity rejected
