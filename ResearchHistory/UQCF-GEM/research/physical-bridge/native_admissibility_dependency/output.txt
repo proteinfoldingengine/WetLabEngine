@@ -1,0 +1,155 @@
+{
+  "canonical_records_sha256": "916d91d893b1df2861809a1dda3a878f972473e3d2341d9ab0477f6be56b11bb",
+  "created_two_holder_pairs": 4116,
+  "cross_event_disables": 8232,
+  "legal": 12348,
+  "new_legal_after_deletion": 0,
+  "ordered_distinct_legal_pairs": 64092,
+  "proposed": 28812,
+  "rejected_controls": 4,
+  "source_sha": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+  "states": 2401,
+  "witness": [
+    {
+      "minimum_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "receiver_legal": [
+        1
+      ],
+      "rows": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "work": [
+        4,
+        20,
+        24
+      ]
+    },
+    {
+      "minimum_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "receiver_legal": [
+        1
+      ],
+      "rows": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "work": [
+        8,
+        24,
+        24
+      ]
+    },
+    {
+      "minimum_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "receiver_legal": [],
+      "rows": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "work": [
+        4,
+        24,
+        28
+      ]
+    },
+    {
+      "minimum_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "receiver_legal": [
+        1
+      ],
+      "rows": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "work": [
+        12,
+        24,
+        20
+      ]
+    }
+  ]
+}
