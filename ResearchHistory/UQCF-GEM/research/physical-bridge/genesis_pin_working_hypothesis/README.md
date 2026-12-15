@@ -1,15 +1,18 @@
 # The Genesis Pin Working Hypothesis
 
 Aaron Spradlin, UQCF-GEM research program  
-Working formulation, revision 22, December 14, 2026 (author-authorized enhancement; independent scientific review pending)
-
-*Review edition: this Markdown manuscript is the revision 22 candidate. The inherited Word edition remains revision 21 until the review text is settled and the formats are synchronized.*
+Working formulation, revision 23, December 15, 2026  
+Author-approved revision. Independent scientific review pending.
 
 ## Can quantum information establish its own connections?
 
-We hypothesize that one fundamental physical law governs the transformation of quantum relational accessibility: the possibilities that quantum informational relationships establish, preserve, redistribute or exclude through interaction. We investigate quantum coherence as a potential capacity for consequential relationships, rather than identifying coherence with a universal scalar resource. An informational occurrence may transform that capacity by creating, preserving, redistributing or restricting a distinction that can influence subsequent physical behavior.
+We hypothesize that one fundamental physical law governs the transformation of quantum relational accessibility. Quantum coherence represents a capacity for informational relationships that can be established, preserved, redistributed or restricted through interaction.
 
-We ask whether the relationships established by an occurrence can intrinsically determine participating entities, permitted transformations, their probabilities and the conditions for interaction or idleness. A Genesis Pin would be the initiating manifestation of this common law: an informational distinction establishes a consequential relationship and a participant takes it up under its own dynamics. “First” names its place in the explanation. A distinction in a starting state could supply the initiating dependency without an earlier event record. A later occurrence could renew the dependency by changing what a further participant can use. The aim is not to postulate separate mechanisms for initiation and continuation, but to test whether one law accounts for both.
+An informational occurrence may transform the physical relationships that determine which subsequent interactions are possible, accessible and consequential. Under continuously present physical laws, changes in relational structure may establish the conditions through which previously ineffective interactions become consequential, without requiring independently prescribed activation commands.
+
+The Genesis Pin is hypothesized to be the most fundamental manifestation of this relational dependency, through which informational structure establishes the conditions for consequential interaction, potentially providing a foundation for causal ordering, emergent time and geometry.
+
+“First” describes the role of the Genesis Pin in the explanation. A distinction in a starting state could supply the initiating dependency without an earlier event record. We ask whether the same law could account for both initiation and continuation.
 
 An occurrence can leave a record that carries the control information for a subsequent interaction. In our stopped quantum receiver, the emitted record identifies the relevant failure, and the structure of the gate and writer determines a direction that the inherited transport can preserve. We hypothesize that a physical participant can take up such a relationship under its own dynamics. Deriving when that contact occurs, including when the system remains idle, is part of the proposed law.
 
@@ -167,7 +170,7 @@ These results separate what the state permits, how strongly an input can be tran
 
 ## Evidence status for this revision
 
-The structural packet was reproduced in GitHub and received an archived Gemini verdict of ACCEPTED for its conditional mechanism, retention controls and stated necessity analysis.[^36] The producer-boundary packet likewise passed GitHub execution and received archived Gemini acceptance for the quiet counterexample, writer-derived candidate and full-domain separable-channel theorem.[^37] Both reviews apply only to their stated results. Revision 18 set out the opening, exclusion and record tests. Revisions 19–21 refined the initiating dependency, the same-history relational reference and the writer-derived actionable relationship. Revision 22 incorporates the December 14 fixed pairwise candidates, intermediate-state controls, measurement obstruction, and target-independent generation of record coherence. The new results are reported model-level derivations and local replays; their latest independent scientific reviews are pending. The revision does not certify their proofs or make an empirical claim. Native coherent delivery, interaction selection, activation, duration and the physical bridge remain NOT_DERIVED.
+The structural packet was reproduced in GitHub and received an archived Gemini verdict of ACCEPTED for its conditional mechanism, retention controls and stated necessity analysis.[^36] The producer-boundary packet likewise passed GitHub execution and received archived Gemini acceptance for the quiet counterexample, writer-derived candidate and full-domain separable-channel theorem.[^37] Both reviews apply only to their stated results. Revision 18 set out the opening, exclusion and record tests. Revisions 19–21 refined the initiating dependency, the same-history relational reference and the writer-derived actionable relationship. Revision 22 incorporated the December 14 fixed pairwise candidates, intermediate-state controls, measurement obstruction, and target-independent generation of record coherence. Revision 23 adds the focused exchange, coherence redistribution, downstream recoverability and simultaneous-contact tests. The final section connects each claim to its mathematical assumptions, replay and controls. The new results are reported model-level derivations and local replays; their latest independent scientific reviews are pending. The revision does not certify their proofs or make an empirical claim. Native coherent delivery, interaction selection, activation, duration and the physical bridge remain NOT_DERIVED.
 
 ## Connection to the original cosmological premise
 
@@ -286,6 +289,46 @@ Only the K1 contribution enters the identity; no desired handoff parameter is us
 
 These results suggest a more precise candidate for the unifying law: an informational occurrence transforms the relational possibilities of a quantum system, and the transformed relationships may be sufficient to establish which later interactions can physically occur. A successful law must distinguish the creation of a relationship, its delivery, its consequential use and intrinsic initiation or idleness. It must predict active and quiet continuations under common premises, allow probabilistic alternatives, and give equivalent predictions under equivalent physical descriptions. In ordinary quantum mechanics, fixed joint dynamics can yield different reduced responses from different correlated states without any nonlinear state-dependent evolution. Such a response alone is not a new law. If the proposed law reduces to ordinary dynamics with specified interaction structure, that is a useful reduction; if it claims additional physics, its assumptions and a discriminating prediction must be stated. A common relational law, its universality, and the emergence of geometry, clocks and thermodynamic irreversibility remain hypotheses.
 
+
+## How a relationship changes what can happen next
+
+A change in relational accessibility can affect three different things. It can change which operations preserve a distinction, how strongly a receiver responds, or whether a particular contact occurs at all. The following tests separate these claims. They use a nine-slot quantum record and an earlier carrier. The preceding five-leg calculation has a different receiver.
+
+### What the earlier carrier contributes
+
+In the focused example, one fixed operation uses the correlation between the earlier carrier and the later record to route population across six coordinate assignments. We corrected the input used in the first replay. Before the earlier carrier is traced out, the original preparation has cross entry −√12/14. The altered preparation has −6/14. Both give the same destination gain of 2/33. Replacing the correlated state with the product of its marginals produces a trace-distance error of 0.100809 for the original preparation and 0.130839 for the altered one. Two equally symmetric rules can send the same amount to different destinations. These results establish a role for the correlation under a specified rule. They leave the choice of rule open.[^68]
+
+### What redistribution preserves
+
+For the resolved focused input, the complete exchange permutes two basis states. Applying it twice restores the input. In the token matrix-unit basis and the stated carrier coordinates, relative entropy of coherence is the entropy of the dephased state minus the entropy of the state, measured in bits. The total stays at 3.871061 bits. The part held in correlations between the token and the remaining systems rises from zero to 0.463181 bits. This accounting depends on the basis. The reversibility of the complete exchange does not. The calculation starts after resolution and retains every output of the exchange.[^69]
+
+The same 2/33 population transfer survives complete dephasing of the input. The entanglement generated across the token boundary disappears in that control. A population change alone therefore cannot establish that quantum coherence was necessary for transfer.[^69]
+
+### When a later operation becomes usable
+
+A separate filter test holds six downstream outcome maps fixed. Before filtering, four preserve the full two-dimensional logical space. Conditional on successful filtering, all six do. Full rank permits exact recovery on a branch whose success is reported. The filter itself succeeds with probability (9−√33)/12. This change concerns what existing operations can accomplish on the reached states. The placement of the filter and access to its success record remain supplied.[^70]
+
+A second test keeps a different distinction in view. A phase operation that leaves the initial state unchanged affects the receiver after the exchange. Repeating the exchange and reading the receiver changes the probability of tag 3 by 4/165, about 2.42 percentage points. Removing only the relevant coherence eliminates that contrast. Yet for the coherent state Z and its binary dephasing D, every fixed subsequent event satisfies Pr(event | Z) ≤ 2 Pr(event | D). A changed probability need not signal a newly possible outcome.[^71]
+
+### A continuously present interaction
+
+To test whether a second activation command is necessary, we hold two terms fixed together. Let R be the reversible exchange and G = (I−R)/2 its projector onto the −1 eigenspace, Q the phase projector restricted to the relevant pointer coordinate, and Y the resolved input. The model uses the following relations.[^72]
+
+```text
+H = gG + hQ,   gh ≠ 0
+[Q,Y] = 0
+[Q,[G,Y]] ≠ 0
+```
+
+For an evolution parameter s, expanding the joint state Y(s) to first order gives the phase contribution to its derivative as −ih[Q,Y(s)] = −gh s [Q,[G,Y]] + O(s²). The replay gives a Frobenius norm of 0.11009638 for the nested commutator. Both terms leave the intact writer unchanged. The example supplies the initial resolution that produces Y.[^72]
+
+The phase term initially leaves the state unchanged. The exchange alters the relationship on which that term acts. Comparing two fixed laws with opposite signs of h, the joint states first differ at second order in the evolution parameter, the pointer states at third order, and the tested receiver probabilities at fourth order. The distinction can therefore be present before that receiver can detect it. This is a smooth onset under supplied dynamics. The parameter does not establish the emergence of physical time.[^72]
+
+### What would establish initiation?
+
+The resolved state can persist under the identity operation. Neither exchange repairs the mismatch between intact emission and the resolved token.[^73] A generator derived solely from a density operator and covariant under all changes of basis commutes with that density operator. In the tested two-projector model, both desired exchanges place 56/561 of the probability outside the space reachable from those projectors alone.[^74] Furthermore, if a deterministic channel fixes every intact writer state, retaining the pure token exactly on a resolved input forces that entire input to remain unchanged.[^75]
+
+The next test is to identify an existing physical operation that has access to the relevant relationship before the record is discarded. Its own rule must explain why it acts in the active preparation and stays quiet in the matched control. If the explanation requires a coupling, a reference or a decision to resolve a record, the derivation must identify where that input comes from. Until then, relational dependency explains a conditional response. The origin of the interaction remains open.
 
 [^1]: WetLabEngine, “[Genesis Pin: the inherited support-loss rule and the information it consumes](https://github.com/proteinfoldingengine/WetLabEngine/blob/6422685a2f5145ab597a39cf6a10f48e871168ef/ResearchHistory/UQCF-GEM/research/physical-bridge/native_event_binding/README.md#4-parsimony-concerns-response-classes-not-literal-operation-names).” PR #271, response classes and the declared input family.
 
@@ -420,3 +463,19 @@ These results suggest a more precise candidate for the unifying law: an informat
 [^66]: WetLabEngine, “[Instrument-independent obstruction for the inherited K2 effect](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7716119192).” Binary intermediate classical read, matched logical states and recovery bound. Conditional on the two candidate trajectories.
 
 [^67]: WetLabEngine, “[Target-free origin of tag 0 to 3 coherence](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7716287534)” and “[symbolic source reconstruction and matched control](https://github.com/proteinfoldingengine/WetLabEngine/blob/b57e18bb4332ae1dd27633ac68d0816e369baf5c/ResearchHistory/UQCF-GEM/research/physical-bridge/fixed_pairwise_receiver_paths/origin.md).” December 14, 2026; inherited source identity and dephasing control, independent review requested.
+
+[^68]: WetLabEngine, [Corrected preparation and competing exchange rules](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e71b671e1ff4deb77cee7a5514021e7f1bf7952/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/necessity.md). [Executable replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e71b671e1ff4deb77cee7a5514021e7f1bf7952/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/necessity.py) and [recorded results](https://github.com/proteinfoldingengine/WetLabEngine/blob/7e71b671e1ff4deb77cee7a5514021e7f1bf7952/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/necessity.txt).
+
+[^69]: WetLabEngine, [Coherence redistribution and diagonal controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/b9ecc7618bced405c4e7bd22e3f95fe043a3f169/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/redistribution.md). [Executable replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/b9ecc7618bced405c4e7bd22e3f95fe043a3f169/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/redistribution.py) and [recorded results](https://github.com/proteinfoldingengine/WetLabEngine/blob/b9ecc7618bced405c4e7bd22e3f95fe043a3f169/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/redistribution.txt).
+
+[^70]: WetLabEngine, [Changes in downstream recoverability](https://github.com/proteinfoldingengine/WetLabEngine/blob/214226926e296dccf4e97d5d727a6f734ecd8393/ResearchHistory/UQCF-GEM/research/physical-bridge/dependency_admissibility/README.md). [Executable replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/214226926e296dccf4e97d5d727a6f734ecd8393/ResearchHistory/UQCF-GEM/research/physical-bridge/dependency_admissibility/replay.py).
+
+[^71]: WetLabEngine, [Coherence-dependent response and the bound on new outcomes](https://github.com/proteinfoldingengine/WetLabEngine/blob/75b67f42160415cbe1ccc484df4858a1ed5fa0ae/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/downstream.md). [Executable replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/75b67f42160415cbe1ccc484df4858a1ed5fa0ae/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/downstream.py) and [recorded results](https://github.com/proteinfoldingengine/WetLabEngine/blob/75b67f42160415cbe1ccc484df4858a1ed5fa0ae/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/downstream.txt).
+
+[^72]: WetLabEngine, [Simultaneous exchange and phase dynamics](https://github.com/proteinfoldingengine/WetLabEngine/blob/4d83e1ac5113e0869873733a5ed47fac323c151a/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/always_on.md). [Executable replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/4d83e1ac5113e0869873733a5ed47fac323c151a/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/always_on.py) and [recorded results](https://github.com/proteinfoldingengine/WetLabEngine/blob/4d83e1ac5113e0869873733a5ed47fac323c151a/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/always_on.txt). See also the [joint and reduced onset analysis](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7725259211).
+
+[^73]: WetLabEngine, [Compatibility and persistence](https://github.com/proteinfoldingengine/WetLabEngine/blob/d3b4fa14cf17526baa00e9c07e9d613996587123/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/persistence.md). [Executable replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/d3b4fa14cf17526baa00e9c07e9d613996587123/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/persistence.py) and [recorded results](https://github.com/proteinfoldingengine/WetLabEngine/blob/d3b4fa14cf17526baa00e9c07e9d613996587123/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/persistence.txt).
+
+[^74]: WetLabEngine, [State-only generators and the joint range obstruction](https://github.com/proteinfoldingengine/WetLabEngine/blob/f6fd17e9a0b924373d865058281e2a5bbaaf766a/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/intrinsic.md). [Executable replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/f6fd17e9a0b924373d865058281e2a5bbaaf766a/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/intrinsic.py) and [recorded results](https://github.com/proteinfoldingengine/WetLabEngine/blob/f6fd17e9a0b924373d865058281e2a5bbaaf766a/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/intrinsic.txt).
+
+[^75]: WetLabEngine, [Intact-writer protection and token retention](https://github.com/proteinfoldingengine/WetLabEngine/blob/33a225d1253b5c036c1483525dd8c3fa03ccf6ca/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/token_lock.md). [Executable replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/33a225d1253b5c036c1483525dd8c3fa03ccf6ca/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/token_lock.py) and [recorded results](https://github.com/proteinfoldingengine/WetLabEngine/blob/33a225d1253b5c036c1483525dd8c3fa03ccf6ca/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/token_lock.txt).
