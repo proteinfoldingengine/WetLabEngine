@@ -1,0 +1,11 @@
+Original incidence surplus 23232
+Ceiling log2 of all accessible charts, terminal charts, minimum complement [24200, 4496, 19705]
+Two leaves. Actor, leaf, covers before/after, trigger [(0, 1, 1, 2, True), (1, 1, 1, 1, False)]
+Atlas. Actor, leaf, covers before/after, trigger [(0, 1, 11, 12, True), (1, 1, 11, 11, False)]
+Hall minimum (1, 1) D,T,r 1 1 1
+Hall minimum (2, 2) D,T,r 9 4 3
+Hall minimum (2, 3) D,T,r 21 6 4
+Hall minimum (3, 3) D,T,r 49 9 6
+Hall minimum (2, 2, 2) D,T,r 27 8 4
+Hall minimum (3, 4) D,T,r 105 12 9
+PASS
