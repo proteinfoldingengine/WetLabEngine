@@ -332,3 +332,6 @@ No inherited clause supplies a second common-frame pin copy: G-natural copies co
 
 ## 2026-12-15 01:22 MST B92 (endogenous-launch gap, protection class)
 The inherited P1 CE with faithful omega_0 decides the protection class (factor case). Pointwise protection holds only on unpruned sectors (m_k = 1). Pruning sectors are noiseless subsystems only (standard analogue: Knill-Laflamme-Viola 2000), so a token there is consumed. V, B and R stay SUPPLIED. Gap OPEN. See 2026-12-15_0122_trackB_v92_RESULT.md.
+
+## 2026-12-15 05:22 MST B93 (endogenous-launch gap, H_k|K_k coupling)
+No inherited clause supplies a coupling across the derived bipartition H_k (x) K_k: the step CEs, their composites, the modular flow and the Jones reflection are all product per sector, with no entangling power. The coupling is a physically motivated postulate (standard analogue: system-environment interaction, Stinespring/decoherence), but its form needs a supplied basis, isomorphism or H_int. Gap OPEN. See 2026-12-15_0522_trackB_v93_RESULT.md.

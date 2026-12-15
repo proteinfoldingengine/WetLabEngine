@@ -2513,3 +2513,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: token R; attachment B; writer code V; coupling U (mutation only).
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 05:22 MST Track B v93
+- Question: does any inherited clause of P1 supply a coupling across H_k|K_k (the Q155 mutation U)?
+- Result: no. Every inherited map (step CEs and their composites) is product-form on each sector; enlargements by modular flow and the Jones reflection are also product per block; mixtures have no entangling power, so U (CNOT) is not reachable. U is a physically motivated postulate (standard analogue: system-environment interaction) whose form needs a supplied basis, isomorphism or H_int. Mutations: CE clause load-bearing; faithfulness not. See 2026-12-15_0522_trackB_v93_RESULT.md.
+- SUPPLIED: token R; attachment B; writer code V; coupling U (mutation only); modular parameter t and standard-form action (enlargements only).
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
