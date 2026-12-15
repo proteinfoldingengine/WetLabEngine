@@ -1,0 +1,15 @@
+Start 688 ((0, 12), (0, 21), (1, 11), (1, 13), (66, 78), (66, 87))
+Withdraw 54 delta sum -288 new minimum and edges (688, ((0, 12), (0, 21), (66, 78), (66, 87)))
+Withdraw 42 delta sum -288 new minimum and edges (684, ((1, 13),))
+All incident work entries on charts 0,12,21 agree
+Sources (0,) only chart 0 changes arms
+Withdraw 278 from 15 on fixed cover: A rejected, B accepted
+Minimum gap 572 contraction 129 local edit 72 130
+Minimum gap 572 contraction 128 local edit 72 128
+Union of minima through edit 1231 [(0, 12), (0, 21), (5, 15), (6, 117), (56, 68), (98, 102)]
+Sources (0, 1, 66) only chart 0 changes arms
+Withdraw 278 from 15 on fixed cover: A rejected, B accepted
+Minimum gap 572 contraction 129 local edit 72 130
+Minimum gap 572 contraction 128 local edit 72 128
+Union of minima through edit 1231 [(0, 12), (0, 21), (1, 11), (1, 13), (5, 15), (6, 117), (56, 68), (66, 78), (66, 87), (98, 102)]
+PASS

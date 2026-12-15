@@ -1,0 +1,8 @@
+E1 L1/L2/L4 premises: 484 twin types, separated by >=8, distinct edits per arm and balanced neighbor counts at every source.
+Classes 2380 with compatible within-arm pairs 60
+Trace distance numerator over 121 [(3, 287980), (4, 7260), (5, 849420), (6, 16422120)] total 17566780
+Each class has 3 translations with source 14. Run 4 rows compared 0
+PASS
+Intact atlas (('status', 'IDENTIFIABLE'), ('complex_reason', None), ('baseline_status', 'IDENTIFIABLE'), ('baseline_reason', None), ('tangent_rank', 2), ('gauge_orbit_count', 1), ('flat', True))
+9 of 9 alternative symmetric graphs rejected by stock minimum check
+Post-withdrawal work tables, checked equal for both arms {'degree_not_four': 2380}
