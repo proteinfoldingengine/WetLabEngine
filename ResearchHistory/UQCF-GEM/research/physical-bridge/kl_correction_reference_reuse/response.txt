@@ -1,0 +1,8 @@
+Both blobs verified. Stock reversible tests passed.
+Fixed inputs (3,1) and (1,3). Both corrected charts AA. Orthogonal tag states.
+theta | fixed inverse P(A can withdraw x) | absolute gap | aligned inverse
+0 | 1.000000000, 0.000000000 | 1.000000000 | 1, 0
+pi/8 | 0.853553391, 0.146446609 | 0.707106781 | 1, 0
+pi/4 | 0.500000000, 0.500000000 | 0.000000000 | 1, 0
+pi/2 | 0.000000000, 1.000000000 | 1.000000000 | 1, 0
+PASS. All diagonal tests blind at pi/4 after the fixed inverse. Decoded states still orthogonal.

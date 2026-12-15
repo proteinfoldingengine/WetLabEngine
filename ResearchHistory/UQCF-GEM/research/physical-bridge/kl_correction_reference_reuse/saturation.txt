@@ -1,0 +1,9 @@
+original AA stays AA on reuse: untouched 1, corrected x 0, corrected y 0
+hidden identity AA stays AA on reuse: untouched 1, corrected x 0, corrected y 0
+minimum mean exit AA stays AA on reuse: untouched 1, corrected x 0, corrected y 0
+Two spare levels: same nine first-use columns, both symmetries preserved.
+AA stays AA on reuse: untouched 1, corrected x 1, corrected y 1.
+Third use on either corrected history restores the original input.
+Same visible channel, rotated blank: AA retention on reuse [0.33333333 0.33333333 0.33333333]
+Same visible channel, quarter-turn after minimum extension: no legal move on reuse for all five damaged inputs.
+PASS
