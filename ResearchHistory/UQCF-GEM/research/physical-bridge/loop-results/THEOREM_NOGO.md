@@ -320,3 +320,6 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ## v-A106 amendment (2026-12-14 23:20 MST, Track A: corollary C-B91, local freeze + mutation self-check)
 - C-B91 (from B91): for G-natural multi-copy constructions and D-specified effects, omega and g.omega give equal statistics; a contrast needs a non-co-transforming reference token. Mutations: fixed copy (M1) and supplied-basis effect (M2) are detected and load-bearing; the homomorphism property (M3), no-broadcasting (M4) and the dimension count (M5) are not load-bearing. N unchanged; (4) OPEN. Full text: loop-results/2026-12-14_2320_trackA_v106_RESULT.md. Local, unreviewed.
+
+## v-A107 amendment (2026-12-15 03:18 MST, Track A: corollary C-B92, local freeze + mutation self-check)
+- C-B92 (from B92 + Q154): under a finite-dimensional CE with faithful multiplicity states, pointwise protection holds only on single sectors with Lambda column sum 1 (where the step is the identity). Elsewhere the token is consumed. Load-bearing: CE form, faithfulness and the column-sum criterion. Not load-bearing: unitality and finiteness of the sector list. omega_0-invariance enters only through faithfulness. Supports N; not a counterexample. N unchanged; (4) OPEN. Full text: loop-results/2026-12-15_0318_trackA_v107_RESULT.md. Local, unreviewed.
