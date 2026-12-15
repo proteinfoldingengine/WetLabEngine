@@ -1,0 +1,78 @@
+{
+  "amounts": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+  ],
+  "stock_edits": 13,
+  "calls_during_stock_run": {
+    "normalize": 7,
+    "grade": 0,
+    "overlap": 0
+  },
+  "frames": [
+    {
+      "after_edit": 1,
+      "masks": [
+        95,
+        63
+      ],
+      "subcharts_per_role": [
+        18,
+        18
+      ],
+      "pairs": 324,
+      "refuses_all_positive": 64,
+      "returns_exact_leaf_amount": 80,
+      "accepts_without_amount": 180
+    },
+    {
+      "after_edit": 2,
+      "masks": [
+        91,
+        63
+      ],
+      "subcharts_per_role": [
+        10,
+        18
+      ],
+      "pairs": 180,
+      "refuses_all_positive": 32,
+      "returns_exact_leaf_amount": 40,
+      "accepts_without_amount": 108
+    },
+    {
+      "after_edit": 3,
+      "masks": [
+        83,
+        63
+      ],
+      "subcharts_per_role": [
+        6,
+        18
+      ],
+      "pairs": 108,
+      "refuses_all_positive": 16,
+      "returns_exact_leaf_amount": 20,
+      "accepts_without_amount": 72
+    },
+    {
+      "after_edit": 4,
+      "masks": [
+        67,
+        63
+      ],
+      "subcharts_per_role": [
+        4,
+        18
+      ],
+      "pairs": 72,
+      "refuses_all_positive": 0,
+      "returns_exact_leaf_amount": 0,
+      "accepts_without_amount": 72
+    }
+  ],
+  "external_glue_many_calls": 6840
+}
