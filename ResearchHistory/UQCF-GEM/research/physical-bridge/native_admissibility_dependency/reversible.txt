@@ -1,0 +1,9 @@
+a,b 1.000000 0.000000 cover before/after comparator 1.000000 1.500000
+a,b 0.000000 1.000000 cover before/after comparator 2.000000 1.500000
+a,b 0.600000 0.800000 cover before/after comparator 1.640000 1.020000
+a,b 0.800000 0.600000 cover before/after comparator 1.360000 1.020000
+a,b 0.707107 0.707107 cover before/after comparator 1.500000 1.000000
+a,b 0.707107 -0.707107 cover before/after comparator 1.500000 2.000000
+both controls rejected, worst identity residual 2.22e-16
+fixed inverse (holders, legal count, probability) [((3, 3), 4, 1.0)]
+fixed inverse (holders, legal count, probability) [((1, 3), 2, 0.25), ((2, 3), 2, 0.25), ((3, 1), 2, 0.25), ((3, 2), 2, 0.25)]
