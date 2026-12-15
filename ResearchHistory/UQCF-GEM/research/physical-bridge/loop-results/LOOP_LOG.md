@@ -2506,3 +2506,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: writer code V; attachment B; token R.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 04:23 MST Track Q v155
+- Question: does token consumption under C-B92 have a coherence or entanglement witness?
+- Result: no. It is marginal-only and entanglement-breaking on K_k (replacement channel), and a classical model simulates it exactly. Mutation: a supplied CNOT coupling makes Bell and maximally mixed tokens with equal marginals distinguishable. Ledger unchanged. See 2026-12-15_0423_trackQ_v155_RESULT.md.
+- SUPPLIED: token R; attachment B; writer code V; coupling U (mutation only).
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

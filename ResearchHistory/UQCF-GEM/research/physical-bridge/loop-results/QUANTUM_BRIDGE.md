@@ -564,3 +564,6 @@ GPT's token-lock theorem is confirmed (TP step supplied). An exactly retained B'
 
 ## 2026-12-15 02:16 MST Q154 (protection class, non-factor case)
 B92.1 extends to any finite inclusion: pointwise protection only where the Lambda column sum is 1 (the step is the identity). Cross-block consumption is a classical stochastic move of the central label in Z(A_n): classical-shadow, no witness. See 2026-12-15_0216_trackQ_v154_RESULT.md.
+
+## 2026-12-15 04:23 MST Q155 (witness test: token consumption)
+Under C-B92 the consumption is id_{H_k} (x) replacement on K_k: marginal-only and entanglement-breaking. An entangled token and the separable token with the same marginals give equal receiver statistics, so there is no coherence or entanglement witness. A supplied non-CE coupling (CNOT control) restores the dependence. Ledger unchanged. See 2026-12-15_0423_trackQ_v155_RESULT.md.
