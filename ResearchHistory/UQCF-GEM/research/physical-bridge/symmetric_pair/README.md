@@ -1,0 +1,44 @@
+# Which participants show a distinction when all pairs interact equally?
+
+15 December 2026 · Conditional model and algebra · Independent review pending
+
+[Revision 25, especially notes 94–95](https://github.com/proteinfoldingengine/WetLabEngine/blob/90f404b30b078c7468913a632719b2234ad4ad0a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md) asks how changing one relationship can make a second distinction consequential. The [recent token test](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7745604657) uses a token outcome together with a stopped tag. Here we ask which sites can distinguish the alternatives by themselves.
+
+**Result.** Every pair has an identical initial reduced state across alternatives and settings. Every pair has the same fixed interaction. Two sites develop opposite local changes and the third has exactly zero local contrast. Changing the global correlation moves the responding pair. The correlation encodes the distinction between participants. No partner address enters the Hamiltonian. This does not derive the preparation or switch any edge off.
+
+## Assumptions and a general bound
+
+Take three qutrit sites in a common basis z,x,u and assume a closed, time-independent two-body Hamiltonian. For any one-site effect E and signed state difference Δ, its initial contrast derivative is Tr(i[H,E]Δ). Each term in this commutator acts on at most two sites. If the two-site reductions of Δ vanish, the derivative vanishes for every site. Consequently second order is the earliest possible local response under these assumptions. The construction attains this bound.
+
+For the example use H = S12 + S13 + S23 where S exchanges two qutrits. Evolution is exp(−isH), with a dimensionless parameter s. Under a common unitary basis symmetry, a two-site invariant Hermitian term is a real combination of identity and swap, by the two-copy case of [Schur–Weyl duality](https://antmele.github.io/Antonio-Anna-Mele-website/documents/QMATH_Basics_of_Representation_Theory_Mele.pdf#page=50). Requiring site permutation symmetry makes the swap coefficients equal. A short proof uses diagonal phase rotations to split the basis into identical-label lines and unordered distinct-label pairs. Basis permutations give a common scalar on the lines and a common block aI+bS on the pairs. Rotating one identical-label vector into a superposition fixes the line scalar to a+b. This restricts the form conditional on symmetry and pair locality. It leaves zero coupling allowed and supplies no physical scale or clock.
+
+## Four preparations and a checkable prediction
+
+Use the six words containing each letter once. Let B be their uniform diagonal mixture. Write R for cyclic left shift. For a word r set
+
+    X(r,θ) = exp(iθ) |Rr⟩⟨R²r| + Hermitian conjugate.
+    ρ±(θ) = B ± [X(r,θ) − X(t,θ)] / 6.
+
+Take r = zxu and t = xzu, or exchange any other two positions in r. The two X blocks have opposite permutation parity and disjoint supports. Their two eigenvalues are ±1 in each block. Thus both states have nonzero spectrum (1/3,1/3,1/6,1/6) and their trace distance is 2/3 at every θ. Every cross term differs in all three positions. Tracing out even one site kills it. Every site starts at I/3 and each pair is uniform over the six unequal ordered labels. This remains true if one changes the responding pair. The phases are supplied. A common diagonal unitary on the word basis can change θ by a chosen increment on both blocks for either sign. This is not a derived physical caller.
+
+For settings θ = π/2 and θ = 0 and alternatives ±, the exact signed local contrast at site j is
+
+    ρj,+ − ρj,− = k(s,θ) (|rj⟩⟨rj| − |tj⟩⟨tj|)
+    k(s,θ) = (2/9) [1 − cos(3s)] cos θ.
+
+To verify, order the six words by parity. The two off-diagonal blocks of H are the all-ones 3 by 3 matrix J and its diagonal blocks vanish. The propagator therefore has diagonal blocks I+dJ and off-diagonal blocks −i sin(3s)J/3 with d = (cos(3s)−1)/3. Single-site reductions drop every off-diagonal word entry. For X(r,θ) the two occupied words acquire diagonal entries 2d(1+d)cos θ, the missing word r acquires 2d² cos θ and all opposite-parity entries are equal. For any label at a site there is one word of each parity. Subtracting X(t,θ) cancels the common terms and leaves −2d cos θ times the difference of the missing-label projectors. The sign comparison divides this by three. This proves the formula for the complete local state.
+
+At s = π/3, θ = 0 the fixed z test at site 1 gives 5/9 versus 1/9. Site 2 reverses these values. Site 3 gives 1/3 in both cases. These are the same projectors as the tag-0 effect in the [stopped read](https://github.com/proteinfoldingengine/WetLabEngine/blob/4d83e1ac5113e0869873733a5ed47fac323c151a/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/downstream.py#L13-L18). The identification assumes a shared basis and read access. The trace distance at either responding site is 4/9. It vanishes on every site for θ = π/2. The all-site average is always I/3 and loses the signal. A nonzero response occurs over an open interval and is quadratic near zero at θ = 0. The response concerns a probability distribution, not a deterministic tag. The global information is preserved by joint unitarity.
+
+## Controls and onward use
+
+* Complete word dephasing gives B under both signs. A single pair interaction cannot distinguish the signs locally, since its input pair marginal is identical.
+* At the same s = π/3, removing S12 still gives distances (2/9,2/9,0). Removing S13 gives (1/9,4/9,1/3). Thus the responding sites do not identify a unique physical edge. These deletion results are numerical checks.
+* For the six-site test append one independent I/3 receiver per site. Hold H + λ Σj S(j,j+3) fixed throughout. The [integer commutator replay](continuous.py) starts from the full signed difference tensored with I/27. It divides diagonal sums of the mth commutator by 81 m! with the appropriate power of −i. Odd diagonals vanish by real antisymmetry. With λ = 1 the z probability differences on the sources start at (1,−1,0)s² and those on the receivers at (5/18,−5/18,0)s⁴. Orders below four vanish there. The third receiver stays locally blind because interchanging the first two sites and their receivers reverses Δ while fixing the third. The checks also cover λ = 0 and 2. No mid-run measurement, reset or scheduling command occurs. The extra three matched couplings are a supplied wiring assumption. This calculation is distinct from the separate sequential partial-swap check in replay.py.
+* To connect with the [intact writer](https://github.com/proteinfoldingengine/WetLabEngine/blob/4d83e1ac5113e0869873733a5ed47fac323c151a/ResearchHistory/UQCF-GEM/research/physical-bridge/phase_exchange_response/stock/paired.py#L29-L44), split the matrix-unit token into row and column and take the pointer as site 3. Use the note 94 writer V at strength 1/2 and apply phase ±π/2 to token slot zx on VV†/3. These preparations match the token and pointer marginals. The signed coherence between zxx and xxz is i·7/108. The other signed coherences join words whose occupation counts differ by two substitutions and cannot affect a local state under swaps. On the three permutations of zxx, H is J. Exponentiating yields opposite local z contrasts of magnitude (7/162)|sin(3s)| at row and pointer, with zero column contrast. Here the row-pointer input already contains a pair distinction, so the quadratic bound does not apply. The physical split of the operator token and common exchange interface are additional assumptions. Matrix columns naturally transform under the conjugate representation. The inherited writer does not establish physical interchangeability of these three factors.
+
+## Limits and reproduction
+
+The main calculation supplies a structured global input, a tensor factorization, a nonzero common law and access to local records. All sites interact. It demonstrates conditional selection of where a distinction appears. It cannot explain why a particular hidden correlation exists. If the initial states themselves were invariant under all site permutations, this symmetric law would keep every local state identical across sites within each run. Deriving a native producer of the asymmetry is the next test. A physical phase change causing the first setting to change also remains open.
+
+Run `python replay.py` and `python continuous.py` in this folder with assertions enabled, NumPy 2.3.5 and SciPy 1.17.0. Compare [three-site output](results.txt) and [six-site output](continuous.txt). The finite grid checks the displayed solution. The six-site coefficients use integer sparse arithmetic to order four, not sampled trajectory fits. No experimental claim or independent review.
