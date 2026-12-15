@@ -2527,3 +2527,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: U and its phases; token R; attachment B; writer code V; coherent inputs (mutation only).
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 07:22 MST Track A v108
+- Question: freeze B93 + Q156 as corollary C-B93 of N, with a mutation self-check.
+- Result: holds under {CE form, omega_0-preservation}. Inherited maps are product per sector with no entangling power; covariant couplings are spectral phases that fix inherited inputs; non-covariant ones are W + R. Faithfulness, spectral nondegeneracy and chain length are not load-bearing. Supports N. N unchanged; (4) OPEN. See 2026-12-15_0722_trackA_v108_RESULT.md.
+- SUPPLIED: token R; attachment B; writer code V; coupling U (mutation only).
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

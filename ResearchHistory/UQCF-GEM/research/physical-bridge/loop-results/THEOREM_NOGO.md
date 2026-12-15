@@ -323,3 +323,6 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ## v-A107 amendment (2026-12-15 03:18 MST, Track A: corollary C-B92, local freeze + mutation self-check)
 - C-B92 (from B92 + Q154): under a finite-dimensional CE with faithful multiplicity states, pointwise protection holds only on single sectors with Lambda column sum 1 (where the step is the identity). Elsewhere the token is consumed. Load-bearing: CE form, faithfulness and the column-sum criterion. Not load-bearing: unitality and finiteness of the sector list. omega_0-invariance enters only through faithfulness. Supports N; not a counterexample. N unchanged; (4) OPEN. Full text: loop-results/2026-12-15_0318_trackA_v107_RESULT.md. Local, unreviewed.
+
+## 2026-12-15 07:22 MST Corollary C-B93 (local, unreviewed)
+Under {CE form, omega_0-preservation}, no inherited map couples H_k|K_k (product per sector, no entangling power); covariant couplings are spectral phases fixing inherited inputs, and non-covariant ones are W + R (Q152). Supports N; N unchanged; (4) OPEN. See 2026-12-15_0722_trackA_v108_RESULT.md.
