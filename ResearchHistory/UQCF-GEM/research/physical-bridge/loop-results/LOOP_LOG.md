@@ -2450,3 +2450,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: cross-owner read; writer preparing density operators on L^2.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-14 20:22 MST Track Q v151
+- Question: does the Q150 standard-form frame supply Q5's frame on the derived hidden factor B'?
+- Result: No. Canonical (cone-preserving) implementation is a homomorphism Aut(A_0) -> U(L^2), so the standard form is equivariant: it fixes implementations of the trivial automorphism (Q150) but cannot break a data symmetry G; the Q5.1 twirl applies verbatim on L^2. Ledger unchanged. See 2026-12-14_2022_trackQ_v151_RESULT.md.
+- SUPPLIED: as Q5.
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

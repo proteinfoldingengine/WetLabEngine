@@ -549,3 +549,6 @@ Archived S3-invariant read A detects the coherent repair residue only relative t
 
 ## 2026-12-14 18:19 MST Q150 (corrects Q149 frame classification)
 On the inherited standard-form carrier L^2(X, tr) the phase frame is DERIVED (natural cone, canonical implementation), and the label-blind read A is the Jones projection onto constants. For the coherence witness the only extra postulate is the Q362 non-central (coherent) writer. See 2026-12-14_1819_trackQ_v150_RESULT.md.
+
+## 2026-12-14 20:22 MST Q151 (scope of Q150)
+The standard form is Aut-equivariant (canonical implementation is a homomorphism): it fixes implementation phases of the trivial automorphism (Q150) but supplies no frame on Q5's hidden factor B'. Q5 branches (a)/(b) stay SUPPLIED; ledger unchanged. See 2026-12-14_2022_trackQ_v151_RESULT.md.
