@@ -317,3 +317,6 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ### 2026-12-14 19:16 MST - Track A v105: N extends to the receiver's standard form on canonical lifts
 - Under the only inherited evaluation rule (unique natural-cone lift), N1 and N2 hold for every read in B(L^2(O_p)), including the canonical Jones projection of Q150. Lifts are non-affine, so lifted coherence is not a quantum witness; the global Jones read is cross-view (L20). Not a counterexample. N unchanged; (4) OPEN. See 2026-12-14_1916_trackA_v105_RESULT.md.
+
+## v-A106 amendment (2026-12-14 23:20 MST, Track A: corollary C-B91, local freeze + mutation self-check)
+- C-B91 (from B91): for G-natural multi-copy constructions and D-specified effects, omega and g.omega give equal statistics; a contrast needs a non-co-transforming reference token. Mutations: fixed copy (M1) and supplied-basis effect (M2) are detected and load-bearing; the homomorphism property (M3), no-broadcasting (M4) and the dimension count (M5) are not load-bearing. N unchanged; (4) OPEN. Full text: loop-results/2026-12-14_2320_trackA_v106_RESULT.md. Local, unreviewed.

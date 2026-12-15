@@ -2471,3 +2471,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: W, draw B, R.
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-14 23:20 MST Track A v106
+- Question: freeze B91 as corollary C-B91 of N, with a mutation self-check.
+- Result: holds on {G-naturality, D-specified effect} (M1 fixed copy gives 1/3 vs -1/3; M2 supplied basis gives +1 vs -1). Projective implementation, no-broadcasting and the B91.4 dimension count are not load-bearing; Correction appended to B91 (scope sharpened; faithful rho needed in B91.3). N unchanged; (4) OPEN. See 2026-12-14_2320_trackA_v106_RESULT.md.
+- SUPPLIED: draw B; reference token for B'.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
