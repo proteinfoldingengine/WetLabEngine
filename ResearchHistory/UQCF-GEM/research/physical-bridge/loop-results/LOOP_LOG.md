@@ -2429,3 +2429,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: writer, strength and invocation; read invocation; shared vector frame (lift of the label action).
 - Next: Track B: non-tracial conditional expectations vs the B89 imbalance identity.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-14 17:21 MST Track B v90
+- Question: B89 (iv) open class: can a conditional expectation preserving a non-tracial faithful reference give directed repair with quiet inputs quiet?
+- Result: imbalance = Tr E - Tr E_phi(E); zero for every reference when the sector factorization is the pointer-carrier split. Theorem B90.3: a = 0 forces E in B and then r = 0, for every subalgebra and faithful reference (proof by support projection and faithfulness of E_phi). B89's open inherited class is closed for exact quietness; approximate repair needs a misaligned factorization plus non-uniform reference, SUPPLIED. Gap OPEN. See 2026-12-14_1721_trackB_v90_RESULT.md.
+- SUPPLIED: subalgebra and factorization, reference, invocation.
+- Next: Track Q (is the Q149 shared phase frame supplied by any inherited object?).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

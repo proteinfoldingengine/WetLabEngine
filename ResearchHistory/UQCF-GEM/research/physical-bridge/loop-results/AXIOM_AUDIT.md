@@ -323,3 +323,6 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ### 2026-12-09 18:48 MST - Track B v89: repair imbalance needs joint non-unitality
 - gpt 7571354119 checked by hand. Any one-factor non-unital channel, and every unital or tracial-conditional-expectation step, obeys r = 2a. Repair with quietness needs a coupled environment that is not maximally mixed (SUPPLIED). Gap OPEN. See 2026-12-09_1848_trackB_v89_RESULT.md.
+
+## 2026-12-14 17:21 MST B90 (endogenous-launch gap, step classes)
+Reference-preserving conditional expectations (tracial or not, faithful reference) cannot repair with exact quietness (Thm B90.3: a = 0 => E in B => r = 0). With B89, every inherited step class is balanced or quiet-blind; quiet directed repair needs a SUPPLIED non-maximally-mixed coupled environment. Gap OPEN. See 2026-12-14_1721_trackB_v90_RESULT.md.
