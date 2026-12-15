@@ -2520,3 +2520,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: token R; attachment B; writer code V; coupling U (mutation only); modular parameter t and standard-form action (enlargements only).
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 06:15 MST Track Q v156
+- Question: is the B93 coupling U a third postulate beyond the Q152 ledger {W covariant, R}?
+- Result: no. A G-covariant U lies in C*(a_k) (x) C*(w_k) (a joint spectral phase), is inert on every inherited input, and matters only with coherent inputs (W). A non-covariant U is W + R (Q152). Mutations: degenerate spectra make covariant U a scalar; the coherent-input test is not vacuous; the CE clause is load-bearing. Ledger unchanged. See 2026-12-15_0615_trackQ_v156_RESULT.md.
+- SUPPLIED: U and its phases; token R; attachment B; writer code V; coherent inputs (mutation only).
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
