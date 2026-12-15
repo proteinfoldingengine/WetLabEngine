@@ -1,0 +1,9 @@
+states 2401 endpoints including idle 130321
+no nonidle fixed endpoint 283 unique 0 multiple 2118
+inclusion rules disagree 1758 naive unsafe 2320
+nonidle fixed endpoint counts -> states [(0, 283), (2, 906), (6, 72), (8, 564), (20, 360), (62, 216)]
+all empty 0 unique 81 multiple 2320 max orbits 138
+changed empty 81 unique 84 multiple 2236 max orbits 137
+single empty 81 unique 178 multiple 2142 max orbits 7
+terminal empty 0 unique 189 multiple 2212 max orbits 18
+asymmetric rejected, idle and fair both accepted
