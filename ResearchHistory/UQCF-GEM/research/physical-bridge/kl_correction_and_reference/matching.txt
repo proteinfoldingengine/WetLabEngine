@@ -1,0 +1,13 @@
+E1 L1/L2/L4 premises: 484 twin types, separated by >=8, distinct edits per arm and balanced neighbor counts at every source.
+Classes 2380 with compatible within-arm pairs 60
+Trace distance numerator over 121 [(3, 287980), (4, 7260), (5, 849420), (6, 16422120)] total 17566780
+Each class has 3 translations with source 14. Run 4 rows compared 0
+PASS
+World 0 strict violations [(0, 1, 'absent'), (12, 1, 'held'), (12, 12, 'held'), (12, 496, 'held'), (111, 1, 'held'), (111, 12, 'held'), (111, 496, 'held')]
+Strict withdrawal closure 13 further removals, unresolved []
+World 1 strict violations [(0, 1, 'absent'), (12, 12, 'held'), (111, 12, 'held')]
+Strict withdrawal closure 2 further removals, unresolved [(0, 1)]
+All 7260 endpoint work values agree. Work differs at the third withdrawal.
+Single removal 2 minimum 700 [(0, 111), (0, 120)] violations (12, 21)
+Single removal 3 minimum 700 [(0, 111), (0, 120)] violations ()
+PASS

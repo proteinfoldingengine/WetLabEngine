@@ -1,0 +1,15 @@
+E1 L1/L2/L4 premises: 484 twin types, separated by >=8, distinct edits per arm and balanced neighbor counts at every source.
+Classes 2380 with compatible within-arm pairs 60
+Trace distance numerator over 121 [(3, 287980), (4, 7260), (5, 849420), (6, 16422120)] total 17566780
+Each class has 3 translations with source 14. Run 4 rows compared 0
+PASS
+Single withdrawals at one source, chart symmetry order: [(1, 176), (2, 24)]
+Rigid completed example (0, 1, 66) arm 0
+Arm 0 unique complete matchings 2380 initial double candidates [(0, 2148), (2, 226), (4, 6)]
+Arm 0 (same-arm automorphisms, opposite-arm isomorphisms) [((1, 0), 2080), ((1, 1), 240), ((2, 0), 40), ((2, 2), 20)]
+Rigid completed example (0, 1, 66) arm 1
+Arm 1 unique complete matchings 2380 initial double candidates [(0, 2148), (2, 226), (4, 6)]
+Arm 1 (same-arm automorphisms, opposite-arm isomorphisms) [((1, 0), 2080), ((1, 1), 240), ((2, 0), 40), ((2, 2), 20)]
+Two containment matchings at four sources (0, 6, 61, 55) arm 0
+Two containment matchings at four sources (0, 66, 71, 5) arm 1
+PASS
