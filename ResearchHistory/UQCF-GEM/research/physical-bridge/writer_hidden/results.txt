@@ -1,0 +1,12 @@
+All 14 nonempty proper reductions match. Global active distance 7/36.
+Two coherence witnesses, seven bipartitions each: PASS
+Exact local Fourier identities: all three basis inputs and both endpoint orders PASS
+L tag 0, actual and control: 23/72 31/108
+A tag 0, actual and control: 157/324 335/648
+B tag 0, actual and control: 167/648 73/324
+C tag 0, actual and control: 67/324 155/648
+Endpoint scan: 2/9 basis pairs hide the whole difference.
+No exchange: distinction remains on L,B. Same intact writer: R V = V.
+First face z probability 1/2. L tag 0 raw/control 79/108 79/108
+First face u probability 1/2. L tag 0 raw/control 13/72 4/27
+PASS 419 floating checks, max residual 3.42e-14
