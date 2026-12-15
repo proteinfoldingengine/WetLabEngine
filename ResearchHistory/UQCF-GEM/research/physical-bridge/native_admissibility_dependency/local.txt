@@ -1,0 +1,15 @@
+pairs 1 words 2 transcripts 1 legal sets 2
+pairs 2 words 4 transcripts 1 legal sets 4
+pairs 3 words 8 transcripts 1 legal sets 8
+pairs 4 words 16 transcripts 1 legal sets 16
+pairs 5 words 32 transcripts 1 legal sets 32
+pairs 6 words 64 transcripts 1 legal sets 64
+pairs 7 words 128 transcripts 1 legal sets 128
+pairs 8 words 256 transcripts 1 legal sets 256
+word (1, 2) C legal and witnesses [(3, [1, 3])]
+word (3, 4) C legal and witnesses [(1, [1]), (3, [3])]
+stale acceptance would lose leaf 1, fresh check rejects
+transitions 12348 accepting pairs 16464 trigger differences 1752 height differences 5520
+first trigger difference (rows,i,x,j,full,pair) (((0, 1, 2, 4), (0, 3, 4), (0, 4)), 0, 4, 2, False, True)
+fixed pair, middle (0, 3, 4) full trigger False
+fixed pair, middle (0, 3) full trigger True
