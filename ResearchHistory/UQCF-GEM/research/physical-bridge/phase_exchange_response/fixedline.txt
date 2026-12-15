@@ -1,0 +1,5 @@
+ranks 5 4
+K Matrix([[0, 1, -sqrt(5)/3, sqrt(10)/6], [-1, 0, -9*sqrt(10)/4, 0], [sqrt(5)/3, 9*sqrt(10)/4, 0, 1], [-sqrt(10)/6, 0, -1, 0]]) N Matrix([[0, 0, 0, 0], [0, 0, -sqrt(2), 1], [0, sqrt(2), 0, 0], [0, -1, 0, 0]]) second Matrix([[0, 1155, -1595*sqrt(2), -1595]]) Matrix([[0, 0, -132*sqrt(10), -132*sqrt(5)]]) rank 2
+ranks 5 4
+K Matrix([[0, 1, -sqrt(15)/9, sqrt(30)/18], [-1, 0, -3*sqrt(30)/4, 0], [sqrt(15)/9, 3*sqrt(30)/4, 0, 1], [-sqrt(30)/18, 0, -1, 0]]) N Matrix([[0, 0, 0, 0], [0, 0, -sqrt(2), 1], [0, sqrt(2), 0, 0], [0, -1, 0, 0]]) second Matrix([[0, 105, -145*sqrt(2), -145]]) Matrix([[0, 0, -12*sqrt(30), -12*sqrt(15)]]) rank 2
+combined 5
