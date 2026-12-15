@@ -2478,3 +2478,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: draw B; reference token for B'.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 00:19 MST Track Q v153
+- Question: does GPT's token_lock theorem (33a225d1) hold, and what does it imply for the B' token R?
+- Result: Confirmed by hand; the missing TP step (V^dagger A0 = V^dagger) is supplied by a contraction argument. Consequence: an exactly retained R under pointwise intact-writer protection with injective V^dagger B gives E(Y) = Y, so no delivery. R must be consumable, subspace-protected, or asymptotic. Mutations: T = 0 and set-only protection break the lock. See 2026-12-15_0019_trackQ_v153_RESULT.md.
+- SUPPLIED: token/attachment B; R (consumable or asymptotic); pointwise protection.
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

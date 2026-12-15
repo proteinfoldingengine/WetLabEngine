@@ -558,3 +558,6 @@ Q5 branches (a) frame on B' and (b) >= 2 common-frame pin copies merge: a useful
 
 ## 2026-12-14 22:15 MST Q152 (postulate comparison)
 The Q362 coherent writer W (dynamical, Q6.3(i)) and the B' reference token R (frame tier, B91) are incomparable: neither implies the other, and a non-covariant writer is W + R in disguise. Per witness: coherence needs W; pre-restriction delivery needs R. Covering both needs {W covariant, R}. No global smallest postulate; Q6.3 unchanged. See 2026-12-14_2215_trackQ_v152_RESULT.md.
+
+## 2026-12-15 00:19 MST Q153 (R refined)
+GPT's token-lock theorem is confirmed (TP step supplied). An exactly retained B' token is inert under pointwise intact-writer protection, so R becomes a consumable (or asymptotic) reference token. Q152 and Q6.3 unchanged. See 2026-12-15_0019_trackQ_v153_RESULT.md.
