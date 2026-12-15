@@ -315,3 +315,5 @@ Last run: Track A v105 (loop-results/2026-12-14_1916_trackA_v105_RESULT.md): N e
 
 ## LOOP STATUS 2026-12-14 20:22 MST
 Last run: Track Q v151 (loop-results/2026-12-14_2022_trackQ_v151_RESULT.md): standard form is equivariant; Q5 frame stays SUPPLIED. Next: Track B. PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+Last run: Track B v91 (loop-results/2026-12-14_2123_trackB_v91_RESULT.md): no inherited second pin copy; Q5 branch (b) reduces to (a). Next: Track Q (Q362 coherent writer vs the merged reference-token postulate, or new PR111 items). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

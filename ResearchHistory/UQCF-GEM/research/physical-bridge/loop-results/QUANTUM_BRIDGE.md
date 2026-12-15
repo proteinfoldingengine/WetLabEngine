@@ -552,3 +552,6 @@ On the inherited standard-form carrier L^2(X, tr) the phase frame is DERIVED (na
 
 ## 2026-12-14 20:22 MST Q151 (scope of Q150)
 The standard form is Aut-equivariant (canonical implementation is a homomorphism): it fixes implementation phases of the trivial automorphism (Q150) but supplies no frame on Q5's hidden factor B'. Q5 branches (a)/(b) stay SUPPLIED; ledger unchanged. See 2026-12-14_2022_trackQ_v151_RESULT.md.
+
+## Scope note (2026-12-14 21:23 MST, from Track B v91)
+Q5 branches (a) frame on B' and (b) >= 2 common-frame pin copies merge: a useful second copy must not co-transform under G, so it is a reference token for B'. Ledger entry becomes one SUPPLIED reference token for B'. Q6.3 ordering and Q362 unchanged; earlier text unchanged. See 2026-12-14_2123_trackB_v91_RESULT.md.

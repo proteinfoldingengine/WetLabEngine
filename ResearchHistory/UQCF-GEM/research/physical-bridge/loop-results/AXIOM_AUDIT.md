@@ -326,3 +326,6 @@ B20.2': only the strict-contraction depth is finite. Stutter steps may recur wit
 
 ## 2026-12-14 17:21 MST B90 (endogenous-launch gap, step classes)
 Reference-preserving conditional expectations (tracial or not, faithful reference) cannot repair with exact quietness (Thm B90.3: a = 0 => E in B => r = 0). With B89, every inherited step class is balanced or quiet-blind; quiet directed repair needs a SUPPLIED non-maximally-mixed coupled environment. Gap OPEN. See 2026-12-14_1721_trackB_v90_RESULT.md.
+
+## 2026-12-14 21:23 MST B91 (endogenous-launch gap, second pin copy)
+No inherited clause supplies a second common-frame pin copy: G-natural copies co-transform and stay blind (B91.2); the standard-form commutant copy is aligned but uninformative (B91.3). The second-copy resource is a physically motivated postulate (standard analogue: a reference token, Bartlett-Rudolph-Spekkens 2007) and reduces to a reference frame on B'. Gap OPEN. See 2026-12-14_2123_trackB_v91_RESULT.md.

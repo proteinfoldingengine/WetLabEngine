@@ -2457,3 +2457,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: as Q5.
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-14 21:23 MST Track B v91
+- Question: does any inherited clause supply Q5 branch (b), a second common-frame pin copy?
+- Result: No. Every G-natural copy (including the standard-form commutant copy J B' J) co-transforms under the canonical implementation, so G-invariant multi-copy reads are blind (B91.2). The commutant copy passes the twirl test (T = (4/3)Phi+ - (1/3)I) but is still blind. A useful second copy must not co-transform, so it is a reference token for B': branch (b) reduces to branch (a). Gap OPEN. See 2026-12-14_2123_trackB_v91_RESULT.md.
+- SUPPLIED: draw B; reference token for B'.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
