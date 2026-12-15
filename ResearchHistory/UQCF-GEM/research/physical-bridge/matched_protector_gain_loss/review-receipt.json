@@ -1,0 +1,36 @@
+{
+  "attempt": "1",
+  "head": "c0f866497690c698020b2e58a86328aff19a52ab",
+  "prompt_sha256": "c6b033a5a17f24add5ea3146e51f17bb49927d82aee02bb5d442142777e3ac11",
+  "registration": "64b71fc24e400b7f15b08148db7849ce918aaebb",
+  "requested_model": "gemini-3.1-pro-preview",
+  "response_sha256": "ff857feb59cf835843865cc21cd27a70212d2669b6aa5a8366316b95af8556ee",
+  "returned_model": "gemini-3.1-pro-preview",
+  "run": "48074009983",
+  "science": "17803533dd551870d1355beae8023fb027b08e87",
+  "verdict": {
+    "counterexamples": [],
+    "findings": [
+      "The counts reported in RESULT.md exactly match the outputs in result.json and controls.json. Specifically, the 17,460 matched pairs, 288 one-sided any-release pairs, and 192 mask-sensitive read pairs are confirmed.",
+      "The exact archived guard is correctly implemented and verified against the bit-mask implementation for all 42,672 labelled states, with explicit tree enumeration confirming the 1,512 three-label states.",
+      "The indexed lower and upper match is correctly enforced by comparing the guard(left, RECEIVER) and guard(right, RECEIVER) tuples, ensuring the receiver's initial subset and superset relations are identical.",
+      "Moves leaving the unique-root domain (where the full root is reached by a gain) are correctly counted as competing options but their subsequent evolution is pruned, matching the registered domain boundary condition.",
+      "The small example is accurately reconstructed from the 'record_depth_2' trace in result.json (4 labels, 3 nonroot sites). The hypothetical mask (restoring only R's 'a') is successfully distinguished from the two reachable histories, demonstrating that the mask state is reachable via a valid alternative schedule omitting R's loss.",
+      "The control plan confirms that in all 192 reachable-control witnesses, the final edit (R losing 'd') was already legal initially, meaning the sequence preserves rather than creates the permission.",
+      "The data confirms that no source-dependent three-edit release was the unique sequence of legal moves at all three stages (one_sided_forced_releases = 0).",
+      "The no-immediate-read theorem is mathematically sound: any legal loss at R leaves its subsets unchanged, meaning any different-label edit legal in R\\{x} was already legal in R, preventing an immediate mask-sensitive positive read.",
+      "The text explicitly avoids using finite cases to justify broader physical claims, stating 'We make no prediction about a positive chain, an intrinsic start, or an application to quantum states.'",
+      "The registration process is clearly documented: CONTRACT.md was the initial registration, while CONTROL_PLAN.md was explicitly registered after inspecting the first enumeration's results to test the reachable controls."
+    ],
+    "limitations": [
+      "The enumeration is strictly bounded to 3 or 4 labels and 3 or 4 nonroot sites.",
+      "The search for intervening edits is limited to a horizon of zero to two moves (depth 2). The absence of immediate or depth-1 reads does not preclude their existence at greater depths or in larger systems.",
+      "The control test establishes an alternative path in the same preparation but does not prove that changing the original source bit eliminates every possible route to the read.",
+      "The findings are specific to the classical signed edit rule and do not inherently map to physical or quantum state evolution without additional structural assumptions."
+    ],
+    "missing_assumptions": [],
+    "verdict": "ACCEPTED"
+  },
+  "artifact": "sha256:c444ae3fb177ae84937341ab1cabdba4f4454111d8429c2cab5538eac9d2b5ba",
+  "audit_job_url": "https://github.com/proteinfoldingengine/WetLabEngine/actions/runs/48074009983/job/147504480689"
+}

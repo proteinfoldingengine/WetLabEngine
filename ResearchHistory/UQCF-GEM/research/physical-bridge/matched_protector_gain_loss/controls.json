@@ -1,0 +1,183 @@
+[
+  {
+    "counts": {
+      "reachable_mask_pairs": 0,
+      "read_already_available_pairs": 0,
+      "read_initially_unavailable_pairs": 0
+    },
+    "examples": {},
+    "labels": 3,
+    "nonroot_sites": 3
+  },
+  {
+    "counts": {
+      "reachable_mask_pairs": 0,
+      "read_already_available_pairs": 0,
+      "read_initially_unavailable_pairs": 0
+    },
+    "examples": {},
+    "labels": 3,
+    "nonroot_sites": 4
+  },
+  {
+    "counts": {
+      "reachable_mask_pairs": 48,
+      "read_already_available_pairs": 48,
+      "read_initially_unavailable_pairs": 0
+    },
+    "examples": {
+      "read_already_available_pairs": {
+        "already_legal": true,
+        "common": [
+          7,
+          13,
+          4
+        ],
+        "held": [
+          13,
+          13,
+          4
+        ],
+        "held_menu": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        "outside": [
+          [
+            0,
+            -2
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "read": [
+          1,
+          -8
+        ],
+        "released": [
+          13,
+          12,
+          4
+        ],
+        "released_menu": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            -8
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        "signature": [
+          2,
+          1,
+          4
+        ],
+        "start": [
+          7,
+          13,
+          1
+        ]
+      }
+    },
+    "labels": 4,
+    "nonroot_sites": 3
+  },
+  {
+    "counts": {
+      "reachable_mask_pairs": 144,
+      "read_already_available_pairs": 144,
+      "read_initially_unavailable_pairs": 0
+    },
+    "examples": {
+      "read_already_available_pairs": {
+        "already_legal": true,
+        "common": [
+          7,
+          13,
+          4,
+          4
+        ],
+        "held": [
+          13,
+          13,
+          4,
+          4
+        ],
+        "held_menu": [],
+        "outside": [
+          [
+            0,
+            -2
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "read": [
+          1,
+          -8
+        ],
+        "released": [
+          13,
+          12,
+          4,
+          4
+        ],
+        "released_menu": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            -8
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "signature": [
+          2,
+          1,
+          4
+        ],
+        "start": [
+          7,
+          13,
+          1,
+          4
+        ]
+      }
+    },
+    "labels": 4,
+    "nonroot_sites": 4
+  }
+]
