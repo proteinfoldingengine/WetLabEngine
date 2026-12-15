@@ -335,3 +335,6 @@ The inherited P1 CE with faithful omega_0 decides the protection class (factor c
 
 ## 2026-12-15 05:22 MST B93 (endogenous-launch gap, H_k|K_k coupling)
 No inherited clause supplies a coupling across the derived bipartition H_k (x) K_k: the step CEs, their composites, the modular flow and the Jones reflection are all product per sector, with no entangling power. The coupling is a physically motivated postulate (standard analogue: system-environment interaction, Stinespring/decoherence), but its form needs a supplied basis, isomorphism or H_int. Gap OPEN. See 2026-12-15_0522_trackB_v93_RESULT.md.
+
+## 2026-12-15 09:24 MST B94 (endogenous-launch gap, sector-consumption order)
+No inherited clause fixes the order in which sector environments are consumed. Within a step the per-sector maps commute; across steps the omega_0-preserving composite onto a common endpoint is unique (Takesaki 1972), so the order is endpoint-invisible and readable only from intermediate states, the (4) item. Posited as part of P1 it is an unjustified stipulation. Gap OPEN. See 2026-12-15_0924_trackB_v94_RESULT.md.

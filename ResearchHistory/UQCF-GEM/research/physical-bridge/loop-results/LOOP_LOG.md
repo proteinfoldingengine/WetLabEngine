@@ -2541,3 +2541,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: U; writer target state; non-faithful w (mutation only).
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 09:24 MST Track B v94
+- Question: does any inherited clause fix the order of sector-environment consumption?
+- Result: no. Within a step the sector maps commute (central direct sum); across steps omega_0-preserving composites onto a common endpoint are equal (Takesaki uniqueness). The order lives only in intermediate states: same item as (4). Mutations: common faithful state and central form load-bearing; traciality not. Gap OPEN. See 2026-12-15_0924_trackB_v94_RESULT.md.
+- SUPPLIED: sector ordering; intermediate-state reader; non-common reference states (mutation only).
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
