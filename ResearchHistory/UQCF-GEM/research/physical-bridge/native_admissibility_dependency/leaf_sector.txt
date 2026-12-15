@@ -1,0 +1,5 @@
+private leaf sector census {'sectors': 745, 'states': 2685, 'edges': 2912, 'nontrivial': 563}
+shared leaf holder set can change
+w holder optional memberships xy -> x -> empty; quiet then trigger. Other holder fixed.
+common fixed-vector dimension 1, equal diagonal weights in stationary pure and mixed states
+only constant invariant diagonal predicates; reversal preserves undirected swap family
