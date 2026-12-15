@@ -2590,3 +2590,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: U within sectors; theta; log unit; mutation data.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 16:18 MST Track Q v161
+- Question: is Delta_n non-increasing under a general Bratteli inclusion, and when is a step free?
+- Result: yes for every unital finite-dimensional inclusion (Gibbs bound on the d-term, multiplicity bound m'_j >= m_k on the m-term). Equality iff a pure central split with omega_0 conditional weights d'_j/d_k. Classical-shadow, no witness. This closes C-Q160 (ii)'s OPEN item locally. See 2026-12-15_1618_trackQ_v161_RESULT.md.
+- SUPPLIED: none new; mutation data only.
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

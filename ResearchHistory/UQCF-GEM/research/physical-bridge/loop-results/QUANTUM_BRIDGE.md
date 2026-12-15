@@ -582,3 +582,6 @@ S(Lambda_w(sigma)) >= S(sigma) - D(w||1/m) for every input. In the factor case e
 
 ## 2026-12-15 14:23 MST Q160 (non-factor writing price)
 With the forced sector-preserving coupling, S(Lambda(sigma)) >= S(sigma) - sum_k r_k D(w_k||1/m_k). At the canonical inherited input the deficit Delta_n = H(p) + sum_k p_k delta_k (p_k = omega_0(z_k), forced weights) is non-increasing under in-sector pruning and central splits, and only non-strictly (a uniform split leaves it fixed). Classical-shadow monotone, no witness; general inclusions OPEN. See 2026-12-15_1423_trackQ_v160_RESULT.md.
+
+## 2026-12-15 16:18 MST Q161 (deficit monotone, general inclusion)
+For every unital finite-dimensional inclusion B ⊂ A, Delta(B) <= Delta(A). Equality holds iff the step is a pure central split with omega_0 conditional weights equal to the trace ratios d'_j/d_k. Classical-shadow monotone, no witness. See 2026-12-15_1618_trackQ_v161_RESULT.md.
