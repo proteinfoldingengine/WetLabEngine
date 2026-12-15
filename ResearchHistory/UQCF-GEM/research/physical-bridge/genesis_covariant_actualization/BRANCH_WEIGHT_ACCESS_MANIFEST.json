@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "567c0188678f56ed47cb0179622cedc42325f0a6",
+  "files": [
+    {
+      "bytes": 10206,
+      "path": "BRANCH_WEIGHT_ACCESS.md",
+      "sha256": "132ce4d23332f13a1978094061e39da66f4425506e0e52083c03323374819ae6",
+      "git_blob_sha": "b108fd0de5bfa99891dc2c3f0fbcfcfb6803683d"
+    },
+    {
+      "bytes": 4457,
+      "path": "branch_weight_access.py",
+      "sha256": "1045f8f27abc4ebea2d29cf9486e6d6ddbbfa8af74beb53abdb0928f16114325",
+      "git_blob_sha": "d1b46ee89d6319690190a765bac222d4d7f02bda"
+    },
+    {
+      "bytes": 2539,
+      "path": "test_branch_weight_access.py",
+      "sha256": "e2ca474c23970f2e436535d64ede2f5ef32226b2247692c24efac0dd320ddda0",
+      "git_blob_sha": "1cfa613e58debce01d65f458e963eb36069ea124"
+    },
+    {
+      "bytes": 581,
+      "path": "verify_branch_weight_access.py",
+      "sha256": "17820f2049da9f6ce86883171ee4bfe5dea24f72425427d599281b980f413d21",
+      "git_blob_sha": "53e0605b2aa1ecab09ada2368f273ab1802627cc"
+    },
+    {
+      "bytes": 501,
+      "path": "branch_weight_access_expected.json",
+      "sha256": "1211aec112c4387bed2aa8b68db92123043892b5244043de8d8fc751044c27dd",
+      "git_blob_sha": "5647c56d4c3c88181729486ea89b2579b1947e71"
+    }
+  ],
+  "verification": {
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "7 passed"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_BRANCH_WEIGHT_ACCESS"
+}

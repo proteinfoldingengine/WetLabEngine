@@ -1,0 +1,17 @@
+{
+  "defect_min_eigenvalue": 0.609202340541,
+  "defect_polar_identity_error": 0.0,
+  "defect_rank": 2,
+  "depth_10_minimum_hilbert_dim": 2048,
+  "depth_10_record_labels": 1024,
+  "first_cycle_defect_probability": 0.444444444444,
+  "first_cycle_success_probability": 0.555555555556,
+  "julia_unitarity_error": 0.0,
+  "record_commutator_norm": 1.545603082583,
+  "record_projector_change": 1.545603082583,
+  "same_polar_defect_gap": 0.149413175738,
+  "same_polar_julia_gap": 0.435486617669,
+  "same_polar_unitary_error": 0.0,
+  "second_cycle_defect_probability": 0.071837524447,
+  "status": "PASS"
+}

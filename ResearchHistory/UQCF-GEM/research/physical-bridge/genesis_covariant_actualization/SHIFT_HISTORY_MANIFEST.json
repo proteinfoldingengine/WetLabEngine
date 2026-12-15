@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "02776b9a9d643c02f7a433a20266ba87b7d3523b",
+  "files": [
+    {
+      "bytes": 11290,
+      "path": "SHIFT_DILATION_AND_RESOLVED_HISTORY.md",
+      "sha256": "141235701d017cad53f71cc91eb6071c2cde0cb26277dfcefb0ed475cb6326b6",
+      "git_blob_sha": "51ced320efe0be9992c3adb312437584092fa9b4"
+    },
+    {
+      "bytes": 10044,
+      "path": "shift_history.py",
+      "sha256": "c92424dbe12f5da59e028ed4ce4d4ce0e4396787abc8cfeaae65ce3645e1a187",
+      "git_blob_sha": "f18caabac70571a0b8d410c96c0daccccd78b5ae"
+    },
+    {
+      "bytes": 3988,
+      "path": "test_shift_history.py",
+      "sha256": "8af1cc6bd11d6a9582a34219eb24c3a63255d83b9308f3073a68bc729004e35a",
+      "git_blob_sha": "45cd471dfd2a4500d822b3199b45bb5e952c6b9d"
+    },
+    {
+      "bytes": 2382,
+      "path": "verify_shift_history.py",
+      "sha256": "551a235dd00c14a8646c39146854a41ae72a549fc9b1aaa2a750129abd2f9404",
+      "git_blob_sha": "e92bef6446dedd25dc8334abfd43c4e803c7c65f"
+    },
+    {
+      "bytes": 649,
+      "path": "shift_history_expected.json",
+      "sha256": "524b9c4e07b6b6c24d78fe484eb837ee873489f652bb933006f2cf52599aa8df",
+      "git_blob_sha": "6fc2fb1e4e653fca29b7513c1b53692b9d577e02"
+    }
+  ],
+  "verification": {
+    "tdd_red": "PASS: test collection failed before implementation with ModuleNotFoundError; added Hankel feature then observed ImportError before implementation",
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "6 passed",
+    "scope": "shift-history package only; repository-wide suite not run in this container"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_SHIFT_DILATION_AND_RESOLVED_HISTORY_BOUNDARY"
+}

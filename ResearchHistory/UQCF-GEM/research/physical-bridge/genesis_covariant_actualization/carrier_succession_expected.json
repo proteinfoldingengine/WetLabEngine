@@ -1,0 +1,45 @@
+{
+  "active_dimensions": [
+    5,
+    3,
+    1
+  ],
+  "algebra_dimensions": [
+    27,
+    13,
+    7
+  ],
+  "angle": 0.261799387799,
+  "center_dimensions": [
+    3,
+    5,
+    7
+  ],
+  "closures": 3,
+  "commutant_dimensions": [
+    27,
+    13,
+    7
+  ],
+  "conditional_weights": [
+    0.666666666667,
+    0.5,
+    0.0
+  ],
+  "cumulative_weights": [
+    0.666666666667,
+    0.333333333333,
+    0.0
+  ],
+  "dimension": 7,
+  "empty_carrier_weight_after_pinching": 8.275456623e-31,
+  "holonomy_commutator_max": 3.42815461138e-16,
+  "minimum_d_for_two_records_plus_qutrit": 7,
+  "next_cycle_access_error": 8.66797862822e-16,
+  "scalar_sectors": [
+    2,
+    4,
+    6
+  ],
+  "status": "PASS"
+}
