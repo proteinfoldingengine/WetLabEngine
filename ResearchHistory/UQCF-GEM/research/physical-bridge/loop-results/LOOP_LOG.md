@@ -2534,3 +2534,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: token R; attachment B; writer code V; coupling U (mutation only).
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 08:24 MST Track Q v157
+- Question: does the Q156.1 unitality limit survive for non-tracial inherited w_k?
+- Result: S(Lambda_w(1/d)) >= log d - D(w||1/m); exact reset impossible for faithful w_k and d_k >= 2 (rank argument); Ky Fan purity bound. Spectrum-only, attained classically: no witness. Ledger unchanged. See 2026-12-15_0824_trackQ_v157_RESULT.md.
+- SUPPLIED: U; writer target state; non-faithful w (mutation only).
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
