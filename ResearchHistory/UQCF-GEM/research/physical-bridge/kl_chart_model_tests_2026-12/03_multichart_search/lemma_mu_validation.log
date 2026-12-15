@@ -1,0 +1,23 @@
+1 {'agree': 6, 'fail_diagonal': 6, 'unresolved': 1} 18
+2 {'agree': 12, 'fail_diagonal': 10, 'unresolved': 2, 'pass': 2} 41
+3 {'agree': 19, 'fail_diagonal': 12, 'unresolved': 2, 'pass': 3, 'fail_noncommuting': 4} 61
+4 {'agree': 26, 'fail_diagonal': 14, 'unresolved': 2, 'pass': 4, 'fail_noncommuting': 8} 101
+5 {'agree': 33, 'fail_diagonal': 18, 'unresolved': 2, 'pass': 7, 'fail_noncommuting': 8} 168
+6 {'agree': 40, 'fail_diagonal': 22, 'unresolved': 2, 'pass': 10, 'fail_noncommuting': 8} 247
+7 {'agree': 45, 'fail_diagonal': 26, 'unresolved': 4, 'pass': 11, 'fail_noncommuting': 8} 315
+8 {'agree': 51, 'fail_diagonal': 32, 'unresolved': 5, 'pass': 11, 'fail_noncommuting': 8} 390
+9 {'agree': 56, 'fail_diagonal': 36, 'unresolved': 7, 'pass': 12, 'fail_noncommuting': 8} 469
+10 {'agree': 61, 'fail_diagonal': 40, 'unresolved': 9, 'pass': 13, 'fail_noncommuting': 8} 539
+11 {'agree': 66, 'fail_diagonal': 44, 'unresolved': 11, 'pass': 14, 'fail_noncommuting': 8} 609
+12 {'agree': 73, 'fail_diagonal': 51, 'unresolved': 11, 'pass': 14, 'fail_noncommuting': 8} 676
+13 {'agree': 80, 'fail_diagonal': 55, 'unresolved': 11, 'pass': 17, 'fail_noncommuting': 8} 745
+14 {'agree': 87, 'fail_diagonal': 58, 'unresolved': 11, 'pass': 19, 'fail_noncommuting': 10} 820
+15 {'agree': 93, 'fail_diagonal': 62, 'unresolved': 12, 'pass': 21, 'fail_noncommuting': 10} 893
+16 {'agree': 98, 'fail_diagonal': 66, 'unresolved': 14, 'pass': 22, 'fail_noncommuting': 10} 966
+17 {'agree': 103, 'fail_diagonal': 70, 'unresolved': 16, 'pass': 23, 'fail_noncommuting': 10} 1046
+18 {'agree': 110, 'fail_diagonal': 74, 'unresolved': 16, 'pass': 26, 'fail_noncommuting': 10} 1176
+19 {'agree': 117, 'fail_diagonal': 78, 'unresolved': 16, 'pass': 29, 'fail_noncommuting': 10} 1300
+20 {'agree': 124, 'fail_diagonal': 84, 'unresolved': 16, 'pass': 30, 'fail_noncommuting': 10} 1427
+21 {'agree': 129, 'fail_diagonal': 88, 'unresolved': 18, 'pass': 31, 'fail_noncommuting': 10} 1499
+22 {'agree': 136, 'fail_diagonal': 94, 'unresolved': 18, 'pass': 31, 'fail_noncommuting': 11} 1565
+EXIT 0

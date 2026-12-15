@@ -1,0 +1,153 @@
+{
+ "stats": {
+  "formula_match": 319902,
+  "with_offdiag_entries": 83744,
+  "non_pair_mixed_skipped": 138312,
+  "worlds": 76369,
+  "cex_pairs_tested": 27,
+  "profile_not_necessary_examples": 3
+ },
+ "counterexamples": [
+  {
+   "A": [
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "B": [
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     1
+    ]
+   ],
+   "S": [
+    0
+   ],
+   "profileA": "{frozenset({((np.int64(1),), 1)}): 1, frozenset({((np.int64(0),), 2), ((np.int64(1),), 1)}): 1}",
+   "profileB": "{frozenset({((np.int64(1),), 2), ((np.int64(0),), 1)}): 1, frozenset({((np.int64(0),), 1)}): 1}"
+  },
+  {
+   "A": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     1
+    ]
+   ],
+   "B": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "S": [
+    0
+   ],
+   "profileA": "{frozenset({((np.int64(1),), 3)}): 1, frozenset({((np.int64(1),), 1)}): 1}",
+   "profileB": "{frozenset({((np.int64(1),), 2)}): 1, frozenset({((np.int64(1),), 1)}): 2}"
+  },
+  {
+   "A": [
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ]
+   ],
+   "B": [
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "S": [
+    0
+   ],
+   "profileA": "{frozenset({((np.int64(0),), 2)}): 1, frozenset({((np.int64(0),), 1), ((np.int64(1),), 1)}): 1}",
+   "profileB": "{frozenset({((np.int64(0),), 1), ((np.int64(1),), 1)}): 1, frozenset({((np.int64(0),), 1)}): 2}"
+  }
+ ]
+}

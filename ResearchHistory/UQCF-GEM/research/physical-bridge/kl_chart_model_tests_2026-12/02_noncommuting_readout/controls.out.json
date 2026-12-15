@@ -1,0 +1,82 @@
+{
+ "coherent_xor_2qubit (should FAIL full KL, PASS diagonal)": {
+  "erasures_size_1": {
+   "total": 2,
+   "kl_fail": 2,
+   "diag_readout_fail": 0,
+   "noncommuting_only_fail": 2,
+   "max_entry_dev": 0.5,
+   "max_matrix_unit_dev": 0.25,
+   "partial_trace_and_matrix_unit_agree": true
+  },
+  "erasures_size_2": {
+   "total": 1,
+   "kl_fail": 1,
+   "diag_readout_fail": 1,
+   "noncommuting_only_fail": 0,
+   "max_entry_dev": 0.5,
+   "max_matrix_unit_dev": 0.25,
+   "partial_trace_and_matrix_unit_agree": true
+  }
+ },
+ "repetition_3bit (should FAIL both)": {
+  "erasures_size_1": {
+   "total": 3,
+   "kl_fail": 3,
+   "diag_readout_fail": 3,
+   "noncommuting_only_fail": 0,
+   "max_entry_dev": 1.0,
+   "max_matrix_unit_dev": 0.5,
+   "partial_trace_and_matrix_unit_agree": true
+  },
+  "erasures_size_2": {
+   "total": 3,
+   "kl_fail": 3,
+   "diag_readout_fail": 3,
+   "noncommuting_only_fail": 0,
+   "max_entry_dev": 1.0,
+   "max_matrix_unit_dev": 0.5,
+   "partial_trace_and_matrix_unit_agree": true
+  }
+ },
+ "[[4,2,2]] (should PASS all single erasures, FAIL some pairs)": {
+  "erasures_size_1": {
+   "total": 4,
+   "kl_fail": 0,
+   "diag_readout_fail": 0,
+   "noncommuting_only_fail": 0,
+   "max_entry_dev": 0.0,
+   "max_matrix_unit_dev": 0.0,
+   "partial_trace_and_matrix_unit_agree": true
+  },
+  "erasures_size_2": {
+   "total": 6,
+   "kl_fail": 6,
+   "diag_readout_fail": 6,
+   "noncommuting_only_fail": 0,
+   "max_entry_dev": 0.5,
+   "max_matrix_unit_dev": 0.25,
+   "partial_trace_and_matrix_unit_agree": true
+  }
+ },
+ "CGL_qutrit_((2,3)) (should PASS single, FAIL pairs)": {
+  "erasures_size_1": {
+   "total": 3,
+   "kl_fail": 0,
+   "diag_readout_fail": 0,
+   "noncommuting_only_fail": 0,
+   "max_entry_dev": 0.0,
+   "max_matrix_unit_dev": 0.0,
+   "partial_trace_and_matrix_unit_agree": true
+  },
+  "erasures_size_2": {
+   "total": 3,
+   "kl_fail": 3,
+   "diag_readout_fail": 3,
+   "noncommuting_only_fail": 0,
+   "max_entry_dev": 0.333333333333,
+   "max_matrix_unit_dev": 0.111111111111,
+   "partial_trace_and_matrix_unit_agree": true
+  }
+ }
+}

@@ -1,0 +1,1796 @@
+[
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   0,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 336,
+   "fail_noncommuting": 24
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   0,
+   1,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   0,
+   2,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   0,
+   3,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   0,
+   4,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   0,
+   5,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   0,
+   6,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   0,
+   7,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   0,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   1,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   1,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   2,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   2,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   3,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   3,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   4,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   4,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   5,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   5,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   6,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   6,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   7,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   7,
+   0,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   7,
+   1,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   7,
+   2,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   7,
+   3,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   7,
+   4,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   7,
+   5,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   7,
+   6,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   39
+  ],
+  "vectors": [
+   7,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 336,
+   "fail_noncommuting": 24
+  },
+  "fails": [
+   [
+    [
+     0,
+     6
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     33
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     0,
+     45
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   0,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   0,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   1,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   1,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   2,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   2,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   3,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   3,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   4,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   4,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   5,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   5,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   6,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   6,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   7,
+   0,
+   3
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ },
+ {
+  "sources": [
+   0,
+   1,
+   40
+  ],
+  "vectors": [
+   7,
+   7,
+   4
+  ],
+  "counts": {
+   "pass": 344,
+   "fail_noncommuting": 16
+  },
+  "fails": [
+   [
+    [
+     1,
+     7
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     34
+    ],
+    "fail_noncommuting"
+   ],
+   [
+    [
+     1,
+     44
+    ],
+    "fail_noncommuting"
+   ]
+  ]
+ }
+]

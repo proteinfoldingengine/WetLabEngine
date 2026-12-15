@@ -1,0 +1,74 @@
+[    1.5s] cross-check True
+[    1.5s] m 1 orbits 1
+[    1.7s] m 1 summary 0 / 1
+[    1.7s] m 2 orbits 60
+[   13.6s] m 2 summary 0 / 60
+[   14.0s] m 3 orbits 2380
+[   48.4s] m 3 done 100 {'pass': 738100}
+[   77.2s] m 3 done 200 {'pass': 1476200}
+[  105.4s] m 3 done 300 {'pass': 2214300}
+[  134.6s] m 3 done 400 {'pass': 2952400}
+[  164.4s] m 3 done 500 {'pass': 3690500}
+[  194.7s] m 3 done 600 {'pass': 4428600}
+[  223.4s] m 3 done 700 {'pass': 5166700}
+[  252.1s] m 3 done 800 {'pass': 5904800}
+[  281.4s] m 3 done 900 {'pass': 6642900}
+[  313.4s] m 3 done 1000 {'pass': 7381000}
+[  344.2s] m 3 done 1100 {'pass': 8119100}
+[  372.4s] m 3 done 1200 {'pass': 8857200}
+[  428.8s] m 3 done 1300 {'pass': 9595300}
+[  464.2s] m 3 done 1400 {'pass': 10333400}
+[  498.2s] m 3 done 1500 {'pass': 11071500}
+[  527.6s] m 3 done 1600 {'pass': 11809600}
+[  557.4s] m 3 done 1700 {'pass': 12547700}
+[  588.4s] m 3 done 1800 {'pass': 13285800}
+[  622.4s] m 3 done 1900 {'pass': 14023900}
+[  659.3s] m 3 done 2000 {'pass': 14762000}
+[  693.1s] m 3 done 2100 {'pass': 15500100}
+[  723.5s] m 3 done 2200 {'pass': 16238200}
+[  754.4s] m 3 done 2300 {'pass': 16976300}
+[  778.0s] m 3 summary 2380 / 2380
+[  797.6s] variety orbit (0, 1, 2) 512 512
+[  817.6s] variety orbit (0, 1, 3) 1024 1024
+[  837.0s] variety orbit (0, 1, 4) 1536 1536
+[  856.3s] variety orbit (0, 1, 5) 2048 2048
+[  875.8s] variety orbit (0, 1, 6) 2560 2560
+[  893.1s] variety orbit (0, 1, 7) 3072 3072
+[  910.6s] variety orbit (0, 1, 8) 3584 3584
+[  927.7s] variety orbit (0, 1, 9) 4096 4096
+[  944.7s] variety orbit (0, 1, 11) 4608 4608
+[  961.6s] variety orbit (0, 1, 12) 5120 5120
+[  978.2s] variety orbit (0, 1, 13) 5632 5632
+[  995.1s] variety orbit (0, 1, 14) 6144 6144
+[ 1012.1s] variety orbit (0, 1, 15) 6656 6656
+[ 1028.9s] variety orbit (0, 1, 16) 7168 7168
+[ 1046.3s] variety orbit (0, 1, 17) 7680 7680
+[ 1063.4s] variety orbit (0, 1, 18) 8192 8192
+[ 1343.0s] variety orbit (0, 1, 19) 8704 8704
+[ 1360.5s] variety orbit (0, 1, 20) 9216 9216
+[ 1377.1s] variety orbit (0, 1, 21) 9728 9728
+[ 1394.1s] variety orbit (0, 1, 22) 10240 10240
+[ 1411.1s] variety orbit (0, 1, 23) 10752 10752
+[ 1428.0s] variety orbit (0, 1, 24) 11264 11264
+[ 1445.0s] variety orbit (0, 1, 25) 11776 11776
+[ 1461.9s] variety orbit (0, 1, 26) 12288 12288
+[ 1478.8s] variety orbit (0, 1, 27) 12800 12800
+[ 1496.1s] variety orbit (0, 1, 28) 13312 13312
+[ 1513.0s] variety orbit (0, 1, 29) 13824 13824
+[ 1530.1s] variety orbit (0, 1, 30) 14336 14336
+[ 1547.2s] variety orbit (0, 1, 31) 14848 14848
+[ 1564.0s] variety orbit (0, 1, 32) 15360 15360
+[ 1580.9s] variety orbit (0, 1, 33) 15872 15872
+[ 1597.7s] variety orbit (0, 1, 34) 16384 16384
+[ 1614.6s] variety orbit (0, 1, 35) 16896 16896
+[ 1631.5s] variety orbit (0, 1, 36) 17408 17408
+[ 1648.5s] variety orbit (0, 1, 37) 17920 17920
+[ 1665.4s] variety orbit (0, 1, 38) 18432 18416
+[ 1682.4s] variety orbit (0, 1, 39) 18944 18898
+[ 1699.2s] variety orbit (0, 1, 40) 19456 19394
+[ 1716.1s] variety orbit (0, 1, 41) 19968 19906
+[ 1733.0s] variety orbit (0, 1, 42) 20480 20418
+[ 1745.3s] triples (0, 1, 2) {'fail_noncommuting': 1, 'pass': 286347, 'fail_diagonal': 1632}
+[ 1756.2s] triples (0, 17, 95) {'pass': 286352, 'fail_diagonal': 1624, 'fail_noncommuting': 4}
+[ 1767.0s] triples (0, 43, 87) {'pass': 286351, 'fail_diagonal': 1624, 'fail_noncommuting': 5}
+EXIT 0
