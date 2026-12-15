@@ -573,3 +573,6 @@ The B93 coupling U is not a third postulate. A covariant U is a joint spectral p
 
 ## 2026-12-15 08:24 MST Q157 (writer via environment coupling)
 With a faithful inherited w_k, no coupling U realizes an exact reset on H_k (d_k >= 2); approximate writing is priced by D(w_k||1/m_k). The bound is spectrum-only and attained classically, so it is classical-shadow with no witness. Ledger {W covariant, R} unchanged. See 2026-12-15_0824_trackQ_v157_RESULT.md.
+
+## 2026-12-15 10:19 MST Q158 (witness test: superposition of orders)
+Within a step the quantum switch of per-sector maps is trivial (their Kraus operators commute). Across steps a superposition of refinement paths needs a supplied control system and supplied vacuum amplitudes, which carry all of the interference; both branch channels are the same CE (B94.2). No witness; reduces to W + R. See 2026-12-15_1019_trackQ_v158_RESULT.md.

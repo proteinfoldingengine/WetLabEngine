@@ -2548,3 +2548,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: sector ordering; intermediate-state reader; non-common reference states (mutation only).
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 10:19 MST Track Q v158
+- Question: is a coherent superposition of the B94 refinement orders a witness from inherited data?
+- Result: no. Within a step the per-sector Kraus operators commute, so the quantum switch leaves the control untouched; across steps a path superposition needs a SUPPLIED control and SUPPLIED vacuum amplitudes, which carry all interference. Reduces to W + R. Ledger unchanged. See 2026-12-15_1019_trackQ_v158_RESULT.md.
+- SUPPLIED: control C and its coherent state; vacuum amplitudes; control measurement; non-central steps (mutation only).
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
