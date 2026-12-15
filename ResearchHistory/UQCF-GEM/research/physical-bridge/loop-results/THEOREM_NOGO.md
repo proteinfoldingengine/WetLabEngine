@@ -329,3 +329,6 @@ Under {CE form, omega_0-preservation}, no inherited map couples H_k|K_k (product
 
 ## 2026-12-15 11:20 MST Corollary C-B94 (local, unreviewed)
 Under {CE form, common faithful omega_0, central per-sector form}, sector-consumption order has no endpoint consequence and its coherent superposition has no inherited interference term; any order-dependent statistic needs an intermediate-state reader ((4)) or supplied control data (W + R). Faithfulness is load-bearing (non-faithful omega admits non-unique omega-preserving CEs). Supports N; N unchanged; (4) OPEN. See 2026-12-15_1120_trackA_v109_RESULT.md.
+
+## 2026-12-15 15:14 MST Corollary C-Q160 (local, unreviewed)
+Under {faithful omega_0, sector-preserving coupling (B93)}, the writing deficit Delta_n = H(p) + sum_k p_k delta_k bounds the output entropy at the canonical inherited input. It is non-increasing along in-sector pruning and central splits, and no inherited clause fixes a threshold on it (B95). It orders the chain but does not launch it, so a launch needs a SUPPLIED theta. Faithfulness and sector preservation are load-bearing; CE existence is not (for the decrement). Supports N; N unchanged; (4) OPEN. See 2026-12-15_1514_trackA_v110_RESULT.md.
