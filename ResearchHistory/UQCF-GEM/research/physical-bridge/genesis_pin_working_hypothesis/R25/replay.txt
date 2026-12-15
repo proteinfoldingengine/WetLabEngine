@@ -1,0 +1,8 @@
+necessity byte match PASS 1133 additional checks; maximum residual 1.0877919644084146e-15
+redistribution byte match including phase checks 1119 largest residual 6.704406400699098e-15
+filter byte match new checks 492 max residual 1.0266501399664101e-15
+downstream byte match PASS 180 max residual 3.9273484372023725e-16
+always_on byte match PASS 635 max residual 3.336597587291218e-16
+persistence byte match PASS 898 largest residual 2.829005983699279e-15
+intrinsic byte match PASS 843 max residual 1.6337137174239733e-15
+token_lock byte match PASS 218 largest residual 5.997053255792716e-14

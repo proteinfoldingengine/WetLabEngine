@@ -1,0 +1,10 @@
+alpha  beta   click       no click
+0      +pi/2  2815/23328  20513/23328
+0      -pi/2  2815/23328  20513/23328
+  Binary contrast for alpha = 0 is 0
+pi/2   +pi/2  128/729     601/729
+pi/2   -pi/2  2303/11664  9361/11664
+  Binary contrast for alpha = pi/2 is 85/3888
+PASS. Pre-read isometries and both probe marginals verified.
+Global plus/minus trace distance for the entangled probe is sqrt(335)/36 at both settings.
+Only the sensitivity of this supplied binary read was tested.
