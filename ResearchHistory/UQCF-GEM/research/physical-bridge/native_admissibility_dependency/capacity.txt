@@ -1,0 +1,19 @@
+a,b 1.000000 0.000000 cover before/after comparator 1.000000 1.500000
+a,b 0.000000 1.000000 cover before/after comparator 2.000000 1.500000
+a,b 0.600000 0.800000 cover before/after comparator 1.640000 1.020000
+a,b 0.800000 0.600000 cover before/after comparator 1.360000 1.020000
+a,b 0.707107 0.707107 cover before/after comparator 1.500000 1.000000
+a,b 0.707107 -0.707107 cover before/after comparator 1.500000 2.000000
+both controls rejected, worst identity residual 2.22e-16
+fixed inverse (holders, legal count, probability) [((3, 3), 4, 1.0)]
+fixed inverse (holders, legal count, probability) [((1, 3), 2, 0.25), ((2, 3), 2, 0.25), ((3, 1), 2, 0.25), ((3, 2), 2, 0.25)]
+ranks old/new 3 4 changed matrix units 8 changed diagonal units 0
+invariant terminal rank, occupied, spare 6 4 2
+rotation/pi 0.000000 second weights 0/2/4 [0. 0. 1.]
+rotation/pi 0.166667 second weights 0/2/4 [0.25 0.   0.75]
+rotation/pi 0.250000 second weights 0/2/4 [0.5 0.  0.5]
+rotation/pi 0.333333 second weights 0/2/4 [0.75 0.   0.25]
+rotation/pi 0.500000 second weights 0/2/4 [1. 0. 0.]
+swap and reflection verified, controls rejected. worst rotation residual 3.331e-16
+input sign 1 same holder old/new 1.00 0.50 distance 0.50
+input sign -1 same holder old/new 0.00 0.50 distance 0.50
