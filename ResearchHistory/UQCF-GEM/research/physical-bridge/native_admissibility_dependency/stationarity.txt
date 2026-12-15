@@ -1,0 +1,9 @@
+star {'all_trigger_nonempty': 0, 'any_trigger': 1248, 'empty_allowed': 2401, 'enabled': 2320, 'moves': 12348, 'states': 2401, 'trigger_moves': 2652, 'unique': 0, 'unique_and_trigger': 0}
+certificate fb54599bd3589446e730d508461cf2e98197509e792893d57118ad8bea95d2db
+rooted {'all_trigger_nonempty': 90, 'any_trigger': 4118, 'empty_allowed': 7898, 'enabled': 7676, 'moves': 40912, 'states': 7898, 'trigger_moves': 7977, 'unique': 331, 'unique_and_trigger': 84}
+certificate 5a9ac0a52743e50d79d8707e74445de1618174dc9c1598e338587593a92867f3
+unique trigger example ((0, 1, 2), (0, 1, 3)) same endpoint steps [] changed ((0, 2), (0, 1, 3)) cover 1 2
+conflict example 9 choices, 4 trigger, both x withdrawals mutually exclude, zero steps accepted
+reflection eigenvalue 1 terminal weight 1/2, ready double weight 1/2, coherence 0.5
+reflection eigenvalue -1 terminal weight 1/2, ready double weight 1/2, coherence -0.5
+ready double maps to orthogonal output, four ready terminal controls fixed
