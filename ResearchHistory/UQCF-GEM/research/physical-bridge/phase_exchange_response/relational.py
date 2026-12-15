@@ -41,9 +41,13 @@ def dist(a,b):
     return np.linalg.norm(a-b,ord='nuc')/2
 def act(op,r):
     return op@r@op.conj().T
-M=np.array([[9,-6],[-6,5]])/14
+# Original raw history. The alternate upstream prior uses -6 instead of -sqrt(12).
+chi=np.sqrt([3,2,6])/np.sqrt(11)
+M=(I-p.pr(chi))[1:,1:]
+M=M/np.trace(M)
+check(M,np.array([[9,-np.sqrt(12)],[-np.sqrt(12),5]])/14)
 A=axes(0,1,2)
-check(np.einsum('aibi->ab',act(A,M).reshape(3,3,3,3))[1:,1:],np.array([[9,-np.sqrt(12)],[-np.sqrt(12),5]])/14)
+check(np.einsum('aibi->ab',act(A,M).reshape(3,3,3,3))[1:,1:],np.array([[9,-2],[-2,5]])/14)
 for d,i,j in permutations(range(3)):
     A=axes(d,i,j)
     target=np.eye(81)-2*k(G[i],I)
