@@ -10,7 +10,9 @@ Use the same shared three-coordinate chart for B,C. Write d=z for the excluded a
 
     |i>_B |n>_C ,   |j>_B |d>_C .
 
-The coefficient state is [[9,−6],[−6,5]]/14 from the source encoding projector I−|χ><χ| with χ=(√3,√2,√6)/√11, compressed and normalized. Tracing C multiplies the cross entry by 1/√3, recovering the exact archived reduced prior. The test reconstructs these columns and runs the original hash-checked paired module. It does not import the whole upstream program. The settled history has different columns.
+The coefficient state is [[9,−√12],[−√12,5]]/14 from the source encoding projector I−|χ><χ| with χ=(√3,√2,√6)/√11, compressed and normalized. Tracing C multiplies the cross entry by 1/√3, giving the raw reduced off-diagonal −2/14. The test reconstructs these columns and runs the original hash-checked paired module. It does not import the whole upstream program. The settled history has different columns.
+
+**Source correction.** The initial replay used the upstream altered raw coefficient −6/14. Its reduced entry −√12/14 agrees with the standalone paired.py input. The original upstream raw coefficient is −√12/14 before tracing C. The matched product error changes from 0.130839 to 0.100809. The maps on columns, rank result and population changes are unaffected. See [the two-law comparison](necessity.md) for both preparations.
 
 ## Fixed rule
 
@@ -35,7 +37,7 @@ For the six real equal-amplitude foci let f be the unnormalized second column in
 
 For the original focus the joint weight of H is 1/33. With fixed contact exp(−iφH), the z population gain is (2/33)sin²(φ/2), since the populated exchange component transfers to an empty orthogonal record slot. Any nonzero phase modulo 2π gives a response. The contact and its phase remain supplied. Identity is still possible without the exchange. The first nonzero term is quadratic in φ.
 
-Replacing the simultaneous state by the product of its T,B and C marginals keeps both sides unchanged locally. Under the same R, z gain falls from 0.060606 to 0.044077 and x gains 0.033058 instead of zero. The reduced T,B trace-distance error is 0.130839. This establishes the use of correlation by this rule. It does not exclude every alternative product-state processor. For the original and swapped histories the old carrier marginals have overlapping supports through n. They cannot be perfectly classified alone. The T,B-only limitation is in address.md.
+Replacing the simultaneous state by the product of its T,B and C marginals keeps both sides unchanged locally. Under the same R, z gain falls from 0.060606 to 0.044077 and x gains 0.033058 instead of zero. The reduced T,B trace-distance error is 0.100809. This establishes the use of correlation by this rule. It does not exclude every alternative product-state processor. For the original and swapped histories the old carrier marginals have overlapping supports through n. They cannot be perfectly classified alone. The T,B-only limitation is in address.md.
 
 For q=n the candidate misses the fixed archived x-address reflection with unnormalized column-map operator error 0.444444. Hence no general all-ray claim. The [one-copy benchmark](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7719712738) involved independent prior copies and arbitrary planes. Here C is a correlated existing factor, generally outside the old pointer plane, and only coordinate histories are covered.
 
