@@ -2576,3 +2576,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: theta; log unit; U; factor-case form; non-faithful w (mutation only).
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 14:23 MST Track Q v160
+- Question: the Q159 writing deficit in the non-factor case.
+- Result: sector-preserving coupling is forced (B93), and at the canonical inherited input sigma_n* = ⊕ p_k 1/d_k the deficit is Delta_n = H(p) + sum_k p_k delta_k with p_k = omega_0(z_k) (forced weights; this resolves B95 M4). Non-increasing under in-sector pruning (strict) and central splits (drop p_k D(q||1/2), zero when uniform). Classical-shadow, no witness; general Bratteli inclusions OPEN. See 2026-12-15_1423_trackQ_v160_RESULT.md.
+- SUPPLIED: U within sectors; sector identification, non-faithful omega_0 (mutation only).
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

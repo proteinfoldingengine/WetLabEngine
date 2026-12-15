@@ -579,3 +579,6 @@ Within a step the quantum switch of per-sector maps is trivial (their Kraus oper
 
 ## 2026-12-15 12:19 MST Q159 (writing price along the chain)
 S(Lambda_w(sigma)) >= S(sigma) - D(w||1/m) for every input. In the factor case each omega_0-preserving pruning step lowers the writing deficit log d - D(w||1/m) by log L + D(l||1/L) >= log L. Classical-shadow monotone, no witness; non-factor case OPEN. See 2026-12-15_1219_trackQ_v159_RESULT.md.
+
+## 2026-12-15 14:23 MST Q160 (non-factor writing price)
+With the forced sector-preserving coupling, S(Lambda(sigma)) >= S(sigma) - sum_k r_k D(w_k||1/m_k). At the canonical inherited input the deficit Delta_n = H(p) + sum_k p_k delta_k (p_k = omega_0(z_k), forced weights) is non-increasing under in-sector pruning and central splits, and only non-strictly (a uniform split leaves it fixed). Classical-shadow monotone, no witness; general inclusions OPEN. See 2026-12-15_1423_trackQ_v160_RESULT.md.
