@@ -1,0 +1,1 @@
+Initial staging: an extra newline was appended by the source here-document. The pinned archived source assertion failed before any scientific enumeration:\nAssertionError at check.py line 11 (Git blob SHA check). Removed only the extra newline and reran with pipefail. No scientific result from failed setup.\n
