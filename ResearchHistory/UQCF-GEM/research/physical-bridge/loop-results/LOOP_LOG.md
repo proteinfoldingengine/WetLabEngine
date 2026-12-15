@@ -2485,3 +2485,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: token/attachment B; R (consumable or asymptotic); pointwise protection.
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 01:22 MST Track B v92
+- Question: does any inherited clause decide pointwise vs subspace protection of the writer code (Q153 open item)?
+- Result: yes, in the factor case. Under the P1 conditional expectation with faithful omega_0, pointwise protection holds exactly on subspaces of a single unpruned sector (m_k = 1), where the step is the identity. Pruning sectors admit only subsystem protection, and a token's multiplicity part is consumed (E_*(Y) = Tr_K(Y) (x) w_k). Mutations: pure w_k (faithfulness) and non-CE steps. Non-factor case OPEN. See 2026-12-15_0122_trackB_v92_RESULT.md.
+- SUPPLIED: writer code V; attachment B; token R.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

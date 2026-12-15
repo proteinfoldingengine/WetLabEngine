@@ -329,3 +329,6 @@ Reference-preserving conditional expectations (tracial or not, faithful referenc
 
 ## 2026-12-14 21:23 MST B91 (endogenous-launch gap, second pin copy)
 No inherited clause supplies a second common-frame pin copy: G-natural copies co-transform and stay blind (B91.2); the standard-form commutant copy is aligned but uninformative (B91.3). The second-copy resource is a physically motivated postulate (standard analogue: a reference token, Bartlett-Rudolph-Spekkens 2007) and reduces to a reference frame on B'. Gap OPEN. See 2026-12-14_2123_trackB_v91_RESULT.md.
+
+## 2026-12-15 01:22 MST B92 (endogenous-launch gap, protection class)
+The inherited P1 CE with faithful omega_0 decides the protection class (factor case). Pointwise protection holds only on unpruned sectors (m_k = 1). Pruning sectors are noiseless subsystems only (standard analogue: Knill-Laflamme-Viola 2000), so a token there is consumed. V, B and R stay SUPPLIED. Gap OPEN. See 2026-12-15_0122_trackB_v92_RESULT.md.
