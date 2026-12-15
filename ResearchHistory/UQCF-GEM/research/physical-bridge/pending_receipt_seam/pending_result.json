@@ -1,0 +1,67 @@
+{
+  "active": {
+    "compensated_trigger": false,
+    "precommit_path": [
+      [
+        1,
+        23,
+        47
+      ],
+      [
+        1,
+        31,
+        47
+      ],
+      [
+        1,
+        31,
+        43
+      ]
+    ],
+    "raw": [
+      [
+        1,
+        23,
+        47
+      ],
+      [
+        1,
+        23,
+        43
+      ]
+    ],
+    "receipt_trigger": true
+  },
+  "all_covered_view_domain": {
+    "counts": {
+      "candidate_0": 183,
+      "candidate_1": 1314,
+      "candidate_2": 1224,
+      "exact_profile_two_step_verified": 1314,
+      "root_rises": 2721,
+      "transported_fixed_pairs_pass": 6
+    },
+    "legal_views": 20
+  },
+  "original_source_pins": {
+    "v16.26_engine": "c10ac57f988a439144e21898bd2b33ece0838a9b",
+    "v16.34_producer": "2de7a5016f93ca8b664921e1a7f44486396e18a5"
+  },
+  "quiet": {
+    "new_gain": false,
+    "raw": [
+      [
+        5,
+        23,
+        43
+      ],
+      [
+        1,
+        23,
+        43
+      ]
+    ],
+    "receipt_trigger": false
+  },
+  "status": "NEW_CONDITIONAL_TRANSACTION_NOT_INHERITED_NOT_INDEPENDENTLY_REVIEWED"
+}
