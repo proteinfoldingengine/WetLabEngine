@@ -1,0 +1,21 @@
+# Repeating a coherent transformation without an intervening comparator
+
+Exploratory analysis from 602512a545ab366e9b233c836dd3d98e1165cbc0. Protocol in REPEAT_PROTOCOL.md. Run python3 repeat.py with assertions and NumPy. Import replays reversible.py. Compare repeat.txt up to roundoff. Unreviewed, no integrated workflow or physical derivation.
+
+## Conditional theorem
+
+Use the prior nine chart basis states with the 0,x,y auxiliary record. Participant exchange leaves the tags fixed. Leaf exchange swaps x,y. J embeds inputs with tag 0. Terminal means one holder per leaf. A unitary U commutes with both swaps, takes all nine ready inputs to terminal charts and leaves the four terminal ready inputs unchanged. Reapply the very same U with no reset or intervening operation. Take the initial state to be both leaves doubly held, with tag 0.
+
+The first output y is invariant and terminal. It is orthogonal to all ready states because it is orthogonal to the fixed terminal ready states and supported on terminal charts. Thus Uy is orthogonal to the entire image UJ. The ready invariant sector has dimension four, one per chart orbit (same holder, split holders, one duplicate, two duplicates). The invariant terminal sector also has dimension four. In fact holder exchange leaves just the two uniform same and split vectors, each fixed by leaf exchange. Their tag must lie in the span of 0 and x+y. Hence UJ exhausts that sector. Since Uy is invariant its terminal projection vanishes. This proof applies beyond the tested signs to every U with these properties. The archive's star rule gives two or four legal individual withdrawals for every supported second chart and zero for every first chart. This is a support statement, independent of observing the state.
+
+## Exact range of alternatives
+
+With Q the earlier plus reflection and A the doubly duplicated ready input, let B be the normalized equal sum of the four one-duplicate ready inputs. Q sends A and B to the plus and minus phase outputs. Define U_theta by Q followed by a planar rotation on A,B and identity elsewhere. This specifies alternative fixed unitary laws. No rotation is inserted between applications. Both A,B are invariant and perpendicular to the whole first image. Thus U_theta J=QJ for all nine inputs, and U_theta squared sends A to cos(theta) A + sin(theta) B. The weights for four and two legal withdrawals can vary over the full interval. At pi/4 both phase inputs give identical withdrawal-count weights. Repeating each sign's own original reflection always restores A. The earlier fixed inverse contrast did not establish intrinsic sign selection.
+
+## Controls and limits
+
+The full invariant space has dimension nine. Its complement to the ready image within the invariant space has dimension five, with projected ranks zero, three and two in the zero, two and four count sectors. Removing coherence between same and split groups leaves support inside the invariant sector, so the exclusion survives. Complete endpoint dephasing produces an invariant density matrix with support also outside the fixed-vector sector. For Q the terminal weight then becomes 1/4. These are diagnostics only. No dephasing or measurement enters the theorem.
+
+Add a fourth tag fixed by the swaps. Extend Q by identity, then swap A with the uniform terminal state bearing that fourth tag. The resulting fixed unitary retains all nine first outputs exactly and commutes with both swaps. Its square sends A entirely to a terminal chart sector. Even the local chart probabilities can therefore stay unchanged. The three-tag lower bound from the prior test does not itself oblige nature to saturate it.
+
+The cause of exclusion is the equality of invariant dimensions together with reversibility, fixed ready terminal states and reuse of the same operation. The archived membership deletion function supplies none of the quantum extension or repetition. A second action can restore memberships outside the deletion-only dynamics. No proof of spontaneous initiation, native phase reference, privileged completion or physical enforcement follows. The predicted counts classify basis configurations using stock atomic; they do not establish receiver access to those counts.
