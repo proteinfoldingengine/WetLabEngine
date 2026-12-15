@@ -338,3 +338,6 @@ No inherited clause supplies a coupling across the derived bipartition H_k (x) K
 
 ## 2026-12-15 09:24 MST B94 (endogenous-launch gap, sector-consumption order)
 No inherited clause fixes the order in which sector environments are consumed. Within a step the per-sector maps commute; across steps the omega_0-preserving composite onto a common endpoint is unique (Takesaki 1972), so the order is endpoint-invisible and readable only from intermediate states, the (4) item. Posited as part of P1 it is an unjustified stipulation. Gap OPEN. See 2026-12-15_0924_trackB_v94_RESULT.md.
+
+## 2026-12-15 13:23 MST B95 (endogenous-launch gap, deficit threshold)
+The writing deficit delta_n is an inherited ordering monotone (factor case) but not a launch criterion. No P1 clause names a threshold; theta != 0 needs a supplied unit; theta = 0 only marks where the Q157 entropy bound goes slack, and the achievable reset quality is analytic across it. A launch threshold posited in P1 is an unjustified stipulation (standard analogue: an externally set resource budget). Gap OPEN. See 2026-12-15_1323_trackB_v95_RESULT.md.

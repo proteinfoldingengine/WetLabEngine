@@ -2569,3 +2569,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: U; factor-case form; correlated a, non-faithful l (mutation only).
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 13:23 MST Track B v95
+- Question: is any threshold on the writing deficit delta_n an inherited launch criterion?
+- Result: no. delta_n is a strict inherited monotone (factor case), but no P1 clause names a threshold. theta != 0 needs a supplied unit; theta = 0 marks only where the Q157 bound goes slack, and the achievable reset quality (Ky Fan optimum) is analytic across it. Any threshold is SUPPLIED. Gap OPEN; N unchanged. See 2026-12-15_1323_trackB_v95_RESULT.md.
+- SUPPLIED: theta; log unit; U; factor-case form; non-faithful w (mutation only).
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
