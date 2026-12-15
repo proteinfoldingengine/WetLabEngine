@@ -2464,3 +2464,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: draw B; reference token for B'.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-14 22:15 MST Track Q v152
+- Question: does the Q362 coherent writer W imply the B' reference token R (B91), or the reverse?
+- Result: Neither. With R and only inherited central steps, the Q150 coherence functional stays 0 (Q362 criterion; D commutative, no hidden factor). A G-covariant W co-transforms, so delivery stays blind (B91.2). A writer that is non-covariant on B' equals W + R (exact only with an unbounded token). Minimal set for both witnesses: {W covariant, R}, incomparable. See 2026-12-14_2215_trackQ_v152_RESULT.md.
+- SUPPLIED: W, draw B, R.
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

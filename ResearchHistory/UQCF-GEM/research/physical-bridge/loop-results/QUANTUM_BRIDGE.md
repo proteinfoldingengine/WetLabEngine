@@ -555,3 +555,6 @@ The standard form is Aut-equivariant (canonical implementation is a homomorphism
 
 ## Scope note (2026-12-14 21:23 MST, from Track B v91)
 Q5 branches (a) frame on B' and (b) >= 2 common-frame pin copies merge: a useful second copy must not co-transform under G, so it is a reference token for B'. Ledger entry becomes one SUPPLIED reference token for B'. Q6.3 ordering and Q362 unchanged; earlier text unchanged. See 2026-12-14_2123_trackB_v91_RESULT.md.
+
+## 2026-12-14 22:15 MST Q152 (postulate comparison)
+The Q362 coherent writer W (dynamical, Q6.3(i)) and the B' reference token R (frame tier, B91) are incomparable: neither implies the other, and a non-covariant writer is W + R in disguise. Per witness: coherence needs W; pre-restriction delivery needs R. Covering both needs {W covariant, R}. No global smallest postulate; Q6.3 unchanged. See 2026-12-14_2215_trackQ_v152_RESULT.md.
