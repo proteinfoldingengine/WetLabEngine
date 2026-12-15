@@ -326,3 +326,6 @@ Corollary: renewal of correlation, and nonzero holonomy, need respectively a joi
 
 ## 2026-12-15 07:22 MST Corollary C-B93 (local, unreviewed)
 Under {CE form, omega_0-preservation}, no inherited map couples H_k|K_k (product per sector, no entangling power); covariant couplings are spectral phases fixing inherited inputs, and non-covariant ones are W + R (Q152). Supports N; N unchanged; (4) OPEN. See 2026-12-15_0722_trackA_v108_RESULT.md.
+
+## 2026-12-15 11:20 MST Corollary C-B94 (local, unreviewed)
+Under {CE form, common faithful omega_0, central per-sector form}, sector-consumption order has no endpoint consequence and its coherent superposition has no inherited interference term; any order-dependent statistic needs an intermediate-state reader ((4)) or supplied control data (W + R). Faithfulness is load-bearing (non-faithful omega admits non-unique omega-preserving CEs). Supports N; N unchanged; (4) OPEN. See 2026-12-15_1120_trackA_v109_RESULT.md.

@@ -2555,3 +2555,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: control C and its coherent state; vacuum amplitudes; control measurement; non-central steps (mutation only).
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 11:20 MST Track A v109
+- Question: freeze B94 + Q158 as corollary C-B94 of N, with a mutation self-check.
+- Result: holds under {CE form, common faithful omega_0, central per-sector form}. Faithfulness is load-bearing here (non-faithful omega gives a one-parameter family of omega-preserving CEs). Traciality, Kraus-form choice and chain length are not. Supports N. N unchanged; (4) OPEN. See 2026-12-15_1120_trackA_v109_RESULT.md.
+- SUPPLIED: non-common states, non-central steps, non-faithful omega_0, control systems (mutation only).
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
