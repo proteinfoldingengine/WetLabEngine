@@ -2562,3 +2562,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: non-common states, non-central steps, non-faithful omega_0, control systems (mutation only).
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 12:19 MST Track Q v159
+- Question: does the Q157 writing price hold for all inputs, and how does it change along the inherited chain?
+- Result: S(Lambda_w(sigma)) >= S(sigma) - D(w||1/m) for all sigma, U. Factor case: omega_0-preserving CE forces a = a' (x) l, so the deficit log d - D(w||1/m) drops by log L + D(l||1/L) per step. Spectrum-only, classical-shadow, no witness. Non-factor OPEN. See 2026-12-15_1219_trackQ_v159_RESULT.md.
+- SUPPLIED: U; factor-case form; correlated a, non-faithful l (mutation only).
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

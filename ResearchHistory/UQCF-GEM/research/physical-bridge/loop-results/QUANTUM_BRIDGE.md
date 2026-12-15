@@ -576,3 +576,6 @@ With a faithful inherited w_k, no coupling U realizes an exact reset on H_k (d_k
 
 ## 2026-12-15 10:19 MST Q158 (witness test: superposition of orders)
 Within a step the quantum switch of per-sector maps is trivial (their Kraus operators commute). Across steps a superposition of refinement paths needs a supplied control system and supplied vacuum amplitudes, which carry all of the interference; both branch channels are the same CE (B94.2). No witness; reduces to W + R. See 2026-12-15_1019_trackQ_v158_RESULT.md.
+
+## 2026-12-15 12:19 MST Q159 (writing price along the chain)
+S(Lambda_w(sigma)) >= S(sigma) - D(w||1/m) for every input. In the factor case each omega_0-preserving pruning step lowers the writing deficit log d - D(w||1/m) by log L + D(l||1/L) >= log L. Classical-shadow monotone, no witness; non-factor case OPEN. See 2026-12-15_1219_trackQ_v159_RESULT.md.
