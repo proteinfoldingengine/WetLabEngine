@@ -1,0 +1,11 @@
+rule | probability on enabled inputs | fixed full blank columns | changed
+leaf 1.0 20 0
+inert 1.0 8 12
+pair 1.0 0 20
+receipt 0.0 20 0
+receipt 0.0001 0 20
+receipt 0.25 0 20
+receipt 0.5 0 20
+receipt 1.0 0 20
+Extra two-mode control: same source and same populations, departure probabilities 0 and 1.
+PASS
