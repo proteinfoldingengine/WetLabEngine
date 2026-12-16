@@ -231,6 +231,18 @@ def consequence():
     for v,expect in [(plus,.2),(minus,.8)]:
         check('center spectrum',np.linalg.eigvalsh(partial(outer(U@v),3,(1,))),[0,.2,.8])
         check('second pass',(np.vdot(U@v,V@U@v)).real,1-2*expect)
+    # Same action on the active space, distinct extensions to its complement.
+    for phi in [0,0.37,np.pi/2,np.pi]:
+        for gamma in [0,0.37,np.pi/2,np.pi]:
+            gate0=I+(np.exp(1j*phi)-1)*M
+            gate_alt=gate0+(np.exp(1j*gamma)-1)*N
+            check('completion unitary',dag(gate_alt)@gate_alt,I)
+            check('same action on K',(gate_alt-gate0)@(P+Q))
+            for v,scale in [(plus,.2),(minus,.8)]:
+                out=outer(gate_alt@v)
+                check('completion law',prob(J,out),scale*np.sin((phi-gamma)/2)**2)
+                if phi==gamma:
+                    check('unchanged B',partial(out-outer(v),3,(1,)))
     # Same final read of AB/BC for the two signs does not consume the sign itself.
     # If the first reflection is followed by a partial center phase, the relative phase is measurable for conjugate inputs.
     Vhalf=I+(1j-1)*J
@@ -248,7 +260,7 @@ if __name__ =="__main__":
     controls()
     matched_four()
     consequence()
-    print("PASS. Earlier model, rank bound, controls, four-level example and coherent sequence.")
+    print("PASS. Earlier model, rank bound, controls, matched example, coherent use and extensions.")
     print("Rank-bound cases including rotations and noise:",count)
     print("Largest absolute residual: %.3g" % max(residual.values()))
     print("Qutrit center probabilities at pi: 0.2, 0.8 and 0.5.")
