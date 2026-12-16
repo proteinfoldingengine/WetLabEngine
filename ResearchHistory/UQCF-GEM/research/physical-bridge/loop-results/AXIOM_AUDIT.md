@@ -341,3 +341,6 @@ No inherited clause fixes the order in which sector environments are consumed. W
 
 ## 2026-12-15 13:23 MST B95 (endogenous-launch gap, deficit threshold)
 The writing deficit delta_n is an inherited ordering monotone (factor case) but not a launch criterion. No P1 clause names a threshold; theta != 0 needs a supplied unit; theta = 0 only marks where the Q157 entropy bound goes slack, and the achievable reset quality is analytic across it. A launch threshold posited in P1 is an unjustified stipulation (standard analogue: an externally set resource budget). Gap OPEN. See 2026-12-15_1323_trackB_v95_RESULT.md.
+
+## 2026-12-15 17:23 MST B96 (endogenous-launch gap, free steps)
+The Q161 equality class (trace-weighted pure central splits) is not an inherited launch marker. It is empty for generic faithful omega_0, a fixed Bratteli-data set with no inherited selection rule under a (non-inherited) tracial omega_0, and in all cases a stall of the Delta-ordering. "Launch at a free step" is an unjustified stipulation (standard analogue: fixing a reference event by tuning a state to an equal-weight point). Gap OPEN. See 2026-12-15_1723_trackB_v96_RESULT.md.

@@ -2597,3 +2597,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: none new; mutation data only.
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 17:23 MST Track B v96
+- Question: is the Q161 equality class (free steps of Delta) an inherited launch marker?
+- Result: no. Generically empty (closed nowhere-dense condition on faithful omega_0); under tracial omega_0 a Bratteli-data set whose selection (first/last) would be a scan priority; and a free step is where the Delta-ordering stalls. Any such launch rule is SUPPLIED. Gap OPEN; N unchanged. See 2026-12-15_1723_trackB_v96_RESULT.md.
+- SUPPLIED: none new (traciality, selection rule: mutation/stipulation cases only).
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
