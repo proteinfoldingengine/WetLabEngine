@@ -594,3 +594,6 @@ Under P1, [rho_A, Z(B)] = 0 is forced on omega_0 by the existence of the CE alon
 
 ## 2026-12-15 22:19 MST Q164 (A2 product form from the CE alone)
 Q10's entanglement no-go across the derived A2 cut holds under P1 alone. By A111.1 plus Tomiyama (every CE onto B(H_k) (x) 1 is id (x) phi_k), omega_0 = ⊕_k p_k omega_k^H (x) phi_k, with no faithfulness or covariance needed. The only cross-cut correlation is the central label (common cause). No witness. See 2026-12-15_2219_trackQ_v164_RESULT.md.
+
+## 2026-12-16 00:23 MST Q165 (C-Q164 versus the ledger)
+C-Q164 is a state-class obstruction: (i) and (ii) hold for every psi that admits a psi-preserving CE onto A_n. The R token is inert. The W writer breaks (i) or (ii) only by leaving that class, which is a P1 retraction at that step or a P1-binds-omega_0-only reading. The ledger now needs W non-covariant plus that scope reading. No witness. Local, unreviewed. See 2026-12-16_0023_trackQ_v165_RESULT.md.

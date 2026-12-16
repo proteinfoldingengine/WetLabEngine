@@ -2646,3 +2646,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data only.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 00:23 MST Track Q v165
+- Question: which ledger postulate (W, the Q362 writer, or R, the B' token) breaks C-Q164 (i) or (ii) without retracting P1?
+- Result: C-Q164 is a state-class obstruction. (i) and (ii) hold for every state that admits a preserving CE onto A_n (Q165.1). R is inert (Q165.3). W breaks them only by leaving that class, which is a P1 retraction at that step or the reading that P1 binds omega_0 only (Q165.2/4). Ledger refined: witnesses need W non-covariant plus the P1 scope reading. No witness. See 2026-12-16_0023_trackQ_v165_RESULT.md.
+- SUPPLIED: mutation data; the excluded token factor T.
+- Next: Track B (does the inherited P1 text bind every evaluated state at step n, or only omega_0? This is the scope question shared with Q163).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
