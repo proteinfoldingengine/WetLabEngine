@@ -2674,3 +2674,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 04:17 MST Track Q v167
+- Question: (ii). Can a natural or torus-equivariant interstitial W create entanglement across the derived A2 cut (P1d retracted)?
+- Result: central-torus equivariance is not enough (CNOT counterexample, which needs a supplied J). At n = 1 the commutant torus of the cut lies in G0, so every natural W gives rho_W = (+)_k sum_b X_(k,b) (x) F_(k,b): separable and quantum-classical (Q167.3). n >= 2 is reduced to the sub-cut A_n | A_n' ∩ A_(n-1); the full cut is OPEN. Also appended a dated Correction to the v113 X5 mutation. See 2026-12-16_0417_trackQ_v167_RESULT.md.
+- SUPPLIED: mutation data.
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
