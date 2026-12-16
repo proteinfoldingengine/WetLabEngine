@@ -588,3 +588,6 @@ For every unital finite-dimensional inclusion B ⊂ A, Delta(B) <= Delta(A). Equ
 
 ## 2026-12-15 18:19 MST Q162 (free-step condition, coherence test)
 The Q161 free-step condition and the Delta drop are a classical relative entropy on the derived projections P_j of Z(B). Takesaki: an omega_0-preserving CE onto B forces [rho, Z(B)] = 0, so the coherence S(Pinch_P(a)) - S(a) vanishes at every inherited step. No witness. The smallest change that reopens coherence is a non-CE step (NEW ASSUMPTION against P1, candidate only). See 2026-12-15_1819_trackQ_v162_RESULT.md.
+
+## 2026-12-15 20:23 MST Q163 (non-CE step: derivable? additive?)
+Under P1, [rho_A, Z(B)] = 0 is forced on omega_0 by the existence of the CE alone (A111.1), so no added map can reopen coherence across Z(B). The canonical inherited non-CE maps fail: Accardi–Cecchini equals the CE under P1, and sigma_t∘E is Z(B)-bimodular with t SUPPLIED. The Q162.5 candidate is reclassified as a RETRACTION of P1 at a step (subtractive, and it costs P1 contraction there), not an additional postulate. The comparison with the additive candidates remains open. See 2026-12-15_2023_trackQ_v163_RESULT.md.

@@ -2618,3 +2618,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data only.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 20:23 MST Track Q v163
+- Question: can the Q162.5 non-CE step be derived from inherited data, and would adding it reopen coherence?
+- Result: no to both. Under P1, coherence-blindness is a property of omega_0 (A111.1), so an extra map cannot undo it. Accardi–Cecchini collapses to the CE, and the modular twist sigma_t∘E stays Z(B)-bimodular, with t SUPPLIED. Reopening needs P1 retracted at a step: subtractive, so the Q162.5 candidate is reclassified. Classical-shadow, no witness. See 2026-12-15_2023_trackQ_v163_RESULT.md.
+- SUPPLIED: t (comparison only); mutation data.
+- Next: Track B.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
