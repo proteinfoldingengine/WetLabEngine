@@ -2667,3 +2667,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data; the naturality formalization (premise).
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 03:17 MST Track A v113
+- Question: fold Q165/B98/Q166 into N as a corollary, with a mutation self-check.
+- Result: C-Q166 frozen (the clause-retraction ledger). A coherence witness across Z(A_n) needs P1d retracted plus a datum that breaks the central phase torus U(Z(A_n)) (a supplied sector phase reference). New: the only load-bearing symmetry is the central torus, not full naturality (A113.1). 5/5 mutations as predicted. N unchanged; (4) OPEN; (ii) at t < n OPEN. See 2026-12-16_0317_trackA_v113_RESULT.md.
+- SUPPLIED: mutation data.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -338,3 +338,7 @@ Along every inherited step B ⊂ A (unital, omega_0-preserving CE), Delta(B) <= 
 
 ## 2026-12-15 23:15 MST Corollary C-Q164 (local, unreviewed)
 Under P1 (CE existence only; faithfulness and covariance not needed), omega_0 commutes with every Z(A_n) and has the product form ⊕ p_k omega_k^H (x) phi_k across the derived A2 cut. So no coherence or entanglement witness is inherited, and no map added alongside P1 can reopen one. The P1 CE is unique on the support of omega_0, so composites are path-independent. Load-bearing: CE existence, the derived cut, evaluation on omega_0. Supports N; N unchanged; (4) OPEN. See 2026-12-15_2315_trackA_v112_RESULT.md.
+
+
+## 2026-12-16 03:17 MST C-Q166 (frozen, local, unreviewed)
+Under (G), (I), P1b at omega_0 and torus equivariance (T), a coherence witness across Z(A_n) needs P1d retracted and a datum that breaks U(Z(A_n)) (a SUPPLIED sector phase reference). The load-bearing symmetry is the central torus only (A113.1). (T) follows from (1) when the covariance group contains the torus (not asserted). 5/5 mutations. N unchanged; (4) OPEN; (ii) at t < n OPEN. See 2026-12-16_0317_trackA_v113_RESULT.md.
