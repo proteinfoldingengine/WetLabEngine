@@ -399,3 +399,6 @@ Last run: Track Q v169 (loop-results/2026-12-16_0825_trackQ_v169_RESULT.md): pat
 
 
 Last run: Track B v100 (loop-results/2026-12-16_0924_trackB_v100_RESULT.md): the Bratteli path structure carries no schedule datum; P1/P1b make a next pruning always exist but never select it (except at A_n = C). Next: Track Q, Track A then freezes C-Q169 (with Aaron note + PR111 pointer draft after the freeze); this Q run: does a coherent superposition of P1b-admissible next steps (instead of a classical choice) give a witness or a classically simulable object? PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v170 (loop-results/2026-12-16_1023_trackQ_v170_RESULT.md): a superposition of admissible next steps gives no step-dependent witness from inherited data. The mixture is a classical shadow that collapses to ∩ B_k. Coherent control needs a supplied register and amplitudes, and natural amplitudes give interference that cannot detect the steps. Next: Track A, freeze C-Q169 into N with a mutation self-check (then Aaron note + PR111 pointer draft via Engineering). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -2716,3 +2716,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data.
 - Next: Track Q, coherent superposition of admissible next steps versus classical choice; Track A then freezes C-Q169.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 10:23 MST Track Q v170
+- Question: does a coherent superposition of P1b-admissible next steps (instead of a classical choice) give a quantum witness from inherited data?
+- Result: no step-dependent witness. The mixture has Fix = ∩ B_k and converges to the inherited CE (Q170.1). There is no internal superposition, because it is Kraus-gauge dependent (Q170.2). Coherent control needs a supplied register and amplitudes (Q170.3). Natural amplitudes with scalar stabiliser fixed points give F_k = lambda_k 1, so the interference cannot detect the steps (Q170.4). Larger natural F_k: OPEN. See 2026-12-16_1023_trackQ_v170_RESULT.md.
+- SUPPLIED: mutation data; control register and amplitudes (named as supplied).
+- Next: Track A, freeze C-Q169.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
