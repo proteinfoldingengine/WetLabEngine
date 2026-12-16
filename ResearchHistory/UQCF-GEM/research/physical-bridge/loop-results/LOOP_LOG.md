@@ -2688,3 +2688,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data.
 - Next: Track Q, can S_n fail for an inherited chain at n >= 2, and does a natural W then entangle the full A2 cut?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 06:20 MST Track Q v168
+- Question: can S_n fail at n >= 2, and does a natural W then entangle the full A2 cut?
+- Result: S_n fails at n = 2 (Q168.1), but the operative condition is S'_n (an abelian commutant). The step relative commutants A_(t+1)' ∩ A_t normalize the chain (Q168.2) and force S'_n on factor chains at every n (Q168.3), and at n = 2 with A_2 a factor (Q168.4). Natural W leave the full cut separable and quantum-classical. Non-factor interleaved chains: OPEN. See 2026-12-16_0620_trackQ_v168_RESULT.md.
+- SUPPLIED: mutation data.
+- Next: Track A, freeze C-Q168 into N with a mutation self-check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

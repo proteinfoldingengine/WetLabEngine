@@ -603,3 +603,7 @@ U(Z(A_n)) is in G0 = Aut(chain, omega_0), so every natural interstitial CP map k
 
 ## 2026-12-16 04:17 MST Q167 ((ii) for natural maps)
 At n = 1 the commutant torus of the A2 cut is in G0, so every natural interstitial W leaves psi_W separable and quantum-classical across the cut. Central-torus equivariance alone does not control (ii): the CNOT counterexample needs a supplied J. For n >= 2 the result covers only the sub-cut A_n | A_n' ∩ A_(n-1); the full cut is OPEN. Local, unreviewed. See 2026-12-16_0417_trackQ_v167_RESULT.md.
+
+
+## 2026-12-16 06:20 MST Q168 ((ii), full cut)
+S_n can fail, but the operative condition is S'_n (an abelian commutant of the chain-normalizing torus). The step relative commutants A_(t+1)' ∩ A_t normalize every level and force S'_n on factor chains at every n, and at n = 2 with A_2 a factor. Every natural interstitial W leaves the Genesis image separable and quantum-classical across the full derived A2 cut. An entanglement witness needs supplied data that breaks the step-commutant tori. Non-factor interleaved chains: OPEN. Local, unreviewed. See 2026-12-16_0620_trackQ_v168_RESULT.md.

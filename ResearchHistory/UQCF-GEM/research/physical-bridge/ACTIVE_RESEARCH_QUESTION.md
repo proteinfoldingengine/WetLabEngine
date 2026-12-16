@@ -387,3 +387,6 @@ Last run: Track Q v167 (loop-results/2026-12-16_0417_trackQ_v167_RESULT.md): at 
 
 
 Last run: Track B v99 (loop-results/2026-12-16_0523_trackB_v99_RESULT.md): no inherited level marker; the Q167 split is the chain-intrinsic condition S_n, and the results are stutter-invariant. Next: Track Q, whether S_n can fail for an inherited chain at n >= 2, and if so whether a natural W entangles the full A2 cut A_n | A_n' ∩ A_0. PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v168 (loop-results/2026-12-16_0620_trackQ_v168_RESULT.md): the step relative commutants force full-cut separability for natural W on factor chains (every n) and at n = 2 with A_2 a factor; S_n can fail, and S'_n is the operative condition. Next: Track A, freeze C-Q168 into N with a mutation self-check. PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
