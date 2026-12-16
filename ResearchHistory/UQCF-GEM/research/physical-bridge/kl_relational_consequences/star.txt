@@ -1,0 +1,8 @@
+leaves | inputs | terminals | legal pairs | h1 inputs | min tags for h retention | deficit one tag below
+2 9 4 16 7 4 1
+3 27 8 64 15 8 1
+4 81 16 256 31 16 1
+5 243 32 1024 63 32 1
+6 729 64 4096 127 64 1
+All legal pairs checked for n=2..6. All pairs tested by inherited factor for n=2..4.
+Four common retention choices plus independent flags. Isometry, support, both symmetries, all ordered pairs: PASS.

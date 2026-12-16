@@ -1,0 +1,21 @@
+Forced parent tau,h ((1, 1, 1, 0, 0), 1)
+   [row0 drop1 parent0 trigger1 h2] [row0 drop2 parent0 trigger0 h2] terminal ((0,), (0, 1, 3), (0, 2, 4))
+   [row0 drop2 parent0 trigger1 h2] [row0 drop1 parent0 trigger0 h2] terminal ((0,), (0, 1, 3), (0, 2, 4))
+Forced global only tau,h ((1, 1, 0, 0, 0), 1)
+   [row0 drop3 parent1 trigger0 h1] [row0 drop1 parent0 trigger1 h2] terminal ((0, 2), (0, 1, 3, 4))
+   [row1 drop3 parent1 trigger1 h2] terminal ((0, 1, 2, 3), (0, 1, 4))
+Same starting tau,h, no forced change tau,h ((1, 1, 0, 0, 0), 1)
+   [row0 drop3 parent1 trigger1 h2] terminal ((0, 1, 2, 4), (0, 1, 3))
+   [row1 drop3 parent1 trigger0 h1] [row1 drop1 parent0 trigger0 h1] terminal ((0, 1, 2, 3, 4), (0,))
+Hidden trigger tau,h ((2, 1, 0, 0, 0, 0), 2)
+   [row0 drop4 parent1 trigger0 h2] [row0 drop1 parent0 trigger0 h2] terminal ((0, 2), (0, 1, 3, 4, 5))
+   [row1 drop4 parent1 trigger1 h2] terminal ((0, 1, 2, 4), (0, 1, 3, 5))
+Two-leaf star: source-terminal pairs 16 ordered paths 20 triggered pairs 6
+Stock shapes through 5 nodes, distinct initial cover rows (1 to 4)
+shapes 17 sources 3522 source-terminal pairs 39350 ordered paths 306557180
+Reachable states 35034 h=1 sources forced above 1 282
+Sources whose least terminal h exceeds every parent minimum and 1 51
+PASS
+Nonterminal sources 3416 all first steps raise h 20 all terminal endpoints raise h 295
+Multiple terminal endpoints 3219 each admits an untriggered first step
+First-step test PASS
