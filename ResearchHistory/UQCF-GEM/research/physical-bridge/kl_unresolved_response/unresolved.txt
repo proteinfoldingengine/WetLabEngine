@@ -1,0 +1,12 @@
+Stock arrows 12 unresolved charts 5
+All unresolved charts have h=1. Single duplicates have 2 legal, 1 triggering. 33 has 4 legal, 0 triggering.
+Verified four holder pairs and four terminal collisions for the comparable-support obstruction.
+Direct 9D unitary verified. Nonzero incomparable entries: 12
+Archive overlap equals terminal projector + J. Archived W alone fixes unresolved blanks.
+Seven nonsingular polar controls verified.
+Pairs invisible in all individual row and leaf reductions: [((1, 3), (3, 2)), ((2, 3), (3, 1))]
+Pure and permutation-invariant controls: P(33) 1/2 vs 0, P(any trigger) 1/2 vs 1.
+Either leaf duplicated, or either holder full: 3/4 vs 1/2. Expected legal count 3 vs 2.
+Zero terminal weight. Dephasing before U removes contrast. Inverse restores the inputs.
+300 seeded covariance tests passed: gap p/2, local gap p/4 and local trace distance sqrt(p(2-p))/4.
+PASS
