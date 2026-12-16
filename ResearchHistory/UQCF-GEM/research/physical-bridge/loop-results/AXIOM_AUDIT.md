@@ -347,3 +347,7 @@ The Q161 equality class (trace-weighted pure central splits) is not an inherited
 
 ## 2026-12-15 21:19 MST B97 (P1 retraction as launch?)
 "Launch at the step where P1 fails" is an unjustified stipulation. The failure set is empty under P1. A generic retraction makes it every non-central step (central steps always keep their CE), and a single-step failure needs a supplied tuning or target address. Standard analogue: choosing where a symmetry-breaking perturbation acts. Endogenous-launch gap OPEN. See 2026-12-15_2119_trackB_v97_RESULT.md.
+
+
+## 2026-12-16 01:17 MST B98 (P1 scope)
+P1 binds one trajectory, omega_0 restricted to A_t, and quantifies over no other states. A C-Q164 witness needs a P1 retraction: P1d for a non-automorphic interstitial map, or P1b on the transported algebra u A_n u* for an automorphic one. P1d (a POSTULATE) is the smallest clause to retract. No schedule is supplied. Inherited global schedule in P1: OPEN. Local, unreviewed. See 2026-12-16_0117_trackB_v98_RESULT.md.

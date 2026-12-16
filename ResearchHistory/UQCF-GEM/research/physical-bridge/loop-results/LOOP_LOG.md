@@ -2653,3 +2653,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data; the excluded token factor T.
 - Next: Track B (does the inherited P1 text bind every evaluated state at step n, or only omega_0? This is the scope question shared with Q163).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 01:17 MST Track B v98
+- Question: does the inherited P1 bind every evaluated state at step n, or only omega_0 (from Q165.2)?
+- Result: P1 binds the single chain state only (B98.1). A witness still needs a P1 retraction: a non-automorphic interstitial map retracts P1d, and an automorphic one moves the witness to u A_n u*, where P1b (Takesaki) must fail (B98.2). Ledger: W plus retraction of P1d. No schedule datum; gap OPEN; N unchanged. See 2026-12-16_0117_trackB_v98_RESULT.md.
+- SUPPLIED: mutation data.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

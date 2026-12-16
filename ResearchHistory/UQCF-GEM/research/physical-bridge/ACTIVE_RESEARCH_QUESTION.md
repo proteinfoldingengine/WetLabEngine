@@ -372,3 +372,6 @@ Last run: Track A v112 (loop-results/2026-12-15_2315_trackA_v112_RESULT.md): C-Q
 
 
 Last run: Track Q v165 (loop-results/2026-12-16_0023_trackQ_v165_RESULT.md): C-Q164 is a state-class obstruction. R is inert. W breaks (i)/(ii) only by leaving S_P1(n) (a P1 retraction, or a P1-on-omega_0-only reading). Next: Track B, the P1 scope question (every evaluated state at step n vs omega_0 only). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track B v98 (loop-results/2026-12-16_0117_trackB_v98_RESULT.md): P1 binds only the chain state. A C-Q164 witness still needs retraction of P1d (non-automorphic map) or a P1b failure on u A_n u* (automorphic map). Next: Track Q, whether retracting P1d alone, with the inherited (I), (G) and B1 data, yields a derived (non-supplied) W, or whether W stays SUPPLIED. PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
