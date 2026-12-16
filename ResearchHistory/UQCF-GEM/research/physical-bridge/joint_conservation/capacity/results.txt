@@ -1,0 +1,18 @@
+archived source c10ac57f988a439144e21898bd2b33ece0838a9b
+d 1 inputs 1 leaf and joint symmetry pattern counts (3, 1) min slots 1 1 max split counts [1]
+d 2 inputs 4 leaf and joint symmetry pattern counts (9, 3) min slots 1 2 max split counts [0, 4]
+d 3 inputs 12 leaf and joint symmetry pattern counts (27, 3) min slots 2 3 max split counts [4, 12]
+d 4 inputs 32 leaf and joint symmetry pattern counts (81, 9) min slots 2 4 max split counts [0, 16, 32]
+weight 0 terminals 1 summary / with actor / leaf 1 1 5
+weight 1 terminals 5 summary / with actor / leaf 2 2 5
+weight 2 terminals 10 summary / with actor / leaf 1 2 5
+weight 3 terminals 10 summary / with actor / leaf 1 2 5
+weight 4 terminals 5 summary / with actor / leaf 2 2 5
+weight 5 terminals 1 summary / with actor / leaf 1 1 5
+d 5 inputs 80 leaf and joint symmetry pattern counts (243, 9) min slots 3 5 max split counts [16, 48, 80]
+d 6 inputs 192 leaf and joint symmetry pattern counts (729, 27) min slots 3 6 max split counts [0, 64, 128, 192]
+d 7 inputs 448 leaf and joint symmetry pattern counts (2187, 27) min slots 4 7 max split counts [64, 192, 320, 448]
+d 8 inputs 1024 leaf and joint symmetry pattern counts (6561, 81) min slots 4 8 max split counts [0, 256, 512, 768, 1024]
+unrestricted brute force 1 3 PASS
+unrestricted brute force 2 81 PASS
+unrestricted brute force 3 531441 PASS
