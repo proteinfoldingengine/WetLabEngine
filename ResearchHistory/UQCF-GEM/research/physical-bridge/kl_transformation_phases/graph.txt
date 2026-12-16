@@ -1,0 +1,22 @@
+charts 25 arrows 40 diamonds 16
+vertex orbits 9 edge orbits 10
+exact ranks on edges, symmetric edges, two parameters 16 2 2
+source | endpoint | exponents of same, split | orders exchanged by symmetry
+(-1, -1) (-2, -2) (0, 0) True
+(-1, 0) (-2, -1) (-1, 0) False
+(-1, 0) (-2, 1) (0, -1) False
+(-1, 1) (-2, 2) (0, 0) True
+(0, -1) (-1, -2) (1, 0) False
+(0, -1) (1, -2) (0, 1) False
+(0, 0) (-1, -1) (0, 0) True
+(0, 0) (-1, 1) (0, 0) True
+(0, 0) (1, -1) (0, 0) True
+(0, 0) (1, 1) (0, 0) True
+(0, 1) (-1, 2) (0, 1) False
+(0, 1) (1, 2) (1, 0) False
+(1, -1) (2, -2) (0, 0) True
+(1, 0) (2, -1) (0, -1) False
+(1, 0) (2, 1) (-1, 0) False
+(1, 1) (2, 2) (0, 0) True
+common one-step outputs including stays -> pairs {0: 244, 1: 56}
+PASS

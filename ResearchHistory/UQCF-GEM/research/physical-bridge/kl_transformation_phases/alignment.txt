@@ -1,0 +1,8 @@
+256 fourth-root controls matched moments and grouped spectral blindness
+200 seeded continuous controls matched the reduction and moment formula
+zT,zS,q 1 1 1 moments 4 0 TV 1.00000000
+zT,zS,q 1 1 1j moments 0 0 TV 0.00000000
+zT,zS,q 1j 1 1j moments 0 0 TV 0.00000000
+zT,zS,q 1j (-0-1j) 1j moments 0 -8 TV 0.64865434
+zT,zS,q 1j (-0-1j) (-0-1j) moments 0 8 TV 0.64865434
+PASS
