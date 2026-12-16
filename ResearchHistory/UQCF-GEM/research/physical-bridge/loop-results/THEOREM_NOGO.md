@@ -346,3 +346,7 @@ Under (G), (I), P1b at omega_0 and torus equivariance (T), a coherence witness a
 
 ## 2026-12-16 07:19 MST C-Q168 (frozen, local, unreviewed)
 Corollary of N under (G), (I), P1b at each step, with P1d retracted: every G0-natural unital CP interstitial map leaves omega_0's image separable and quantum-classical across the derived A2 cut A_n | A_n' ∩ A_0 when every A_t is a type I factor (every n), and at n = 2 with A_2 a factor. Faithfulness is not needed (A114.1). Load-bearing: the step relative commutants A_(t+1)' ∩ A_t, which normalize the chain. OPEN: non-factor interleaved chains at n >= 2. Mutation self-check 5/5. See 2026-12-16_0719_trackA_v114_RESULT.md.
+
+
+## 2026-12-16 11:15 MST C-Q169 (frozen, local, unreviewed)
+On every finite-dimensional chain with faithful omega_0 and P1b at every step (interleaved non-factor chains included): rho is a Bratteli sequence product; the rho-commuting step-commutant tori plus the central projections give S'_n; every natural W leaves psi_W separable and quantum-classical across A_n | A_n' ∩ A_0, sector by sector. Contains C-Q168(b),(c). 5/5 mutations. N unchanged; (4) OPEN. Open: non-faithful non-factor chains, infinite dimension. See 2026-12-16_1115_trackA_v115_RESULT.md.
