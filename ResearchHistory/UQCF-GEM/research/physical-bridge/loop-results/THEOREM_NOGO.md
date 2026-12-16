@@ -342,3 +342,7 @@ Under P1 (CE existence only; faithfulness and covariance not needed), omega_0 co
 
 ## 2026-12-16 03:17 MST C-Q166 (frozen, local, unreviewed)
 Under (G), (I), P1b at omega_0 and torus equivariance (T), a coherence witness across Z(A_n) needs P1d retracted and a datum that breaks U(Z(A_n)) (a SUPPLIED sector phase reference). The load-bearing symmetry is the central torus only (A113.1). (T) follows from (1) when the covariance group contains the torus (not asserted). 5/5 mutations. N unchanged; (4) OPEN; (ii) at t < n OPEN. See 2026-12-16_0317_trackA_v113_RESULT.md.
+
+
+## 2026-12-16 07:19 MST C-Q168 (frozen, local, unreviewed)
+Corollary of N under (G), (I), P1b at each step, with P1d retracted: every G0-natural unital CP interstitial map leaves omega_0's image separable and quantum-classical across the derived A2 cut A_n | A_n' ∩ A_0 when every A_t is a type I factor (every n), and at n = 2 with A_2 a factor. Faithfulness is not needed (A114.1). Load-bearing: the step relative commutants A_(t+1)' ∩ A_t, which normalize the chain. OPEN: non-factor interleaved chains at n >= 2. Mutation self-check 5/5. See 2026-12-16_0719_trackA_v114_RESULT.md.
