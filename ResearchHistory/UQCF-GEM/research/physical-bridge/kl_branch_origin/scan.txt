@@ -1,0 +1,7 @@
+sole fork (-1, 0, 1, 2, 3) 012/0123/01234 [('0/012/01234', 1), ('01/01/01234', 2)]
+sole fork (-1, 0, 1, 2, 3) 0/012/0123/01234 [('0/0/012/01234', 1), ('0/01/01/01234', 2)]
+sole fork (-1, 0, 0, 1, 3) 013/0123/0134 [('0/012/0134', 1), ('01/02/0134', 1)]
+sole fork (-1, 0, 0, 1, 3) 0/013/0123/0134 [('0/0/012/0134', 1), ('0/01/02/0134', 1)]
+[('active vs quiet', 196), ('balanced products and distinct next counts with sole fork', 2), ('distinct next counts', 27814), ('edits', 19995), ('exactly two initial edits and distinct next counts', 2), ('exactly two initial edits and multiple shared', 4), ('forks', 59997), ('multiple shared at depth two', 52467), ('one shared at depth one', 54842), ('sources', 3522)]
+smallest by nonroot memberships, tree size, rows (9, 5, 3) ((-1, 0, 1, 2, 3), ((0, 1, 2), (0, 1, 2, 3), (0, 1, 2, 3, 4)))
+cache 28124
