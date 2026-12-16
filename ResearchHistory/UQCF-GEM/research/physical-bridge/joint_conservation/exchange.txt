@@ -1,0 +1,9 @@
+stock blob c10ac57f988a439144e21898bd2b33ece0838a9b
+tile entries=256 allowed directed off-diagonals=8 real orbits=2
+stock {'joint rejected': 8, 'u loss rejected': 4, 'v loss accepted': 4}
+orbit sizes 120 180
+two-step counts per input uu=9 uv=3 vu=0 vv=3 distinct endpoints=15
+all inputs {'uu': 1080, 'uv': 360, 'vv': 360} total 1800
+one-step target hits=0 two-step hits with initial-only contacts=0
+uniform orbit H^2 element = sqrt(6) * (3 u^2 + u v + v^2)
+two-record control: together/apart path sum per input = 2(u+v)

@@ -1,0 +1,6 @@
+leaves=4 rule bits=20 includes 4 identical-type bits
+unsafe by duplicate rows 983040
+remaining 65536 delayed loss traces replayed 65250
+unsafe on snapshot among remaining 64321
+snapshot safe, delayed unsafe 929
+safe on both by proof 286
