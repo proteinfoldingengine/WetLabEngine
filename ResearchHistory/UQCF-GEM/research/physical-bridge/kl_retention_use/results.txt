@@ -1,0 +1,12 @@
+ordered covering charts including repeats 259
+menu carrier 012/01/0134 trigger profile (1, 0)
+menu carrier 01/012/0134 trigger profile (0, 1)
+menu carrier 01/01/01234 trigger profile (0, 0)
+('X', 1) 01/0123/0134 private 0/0123/0134
+('Y', 1) 013/012/0134 private 013/02/0134
+('Y', 0) 012/013/0134 private 02/013/0134
+('X', 0) 0123/01/0134 private 0123/0/0134
+renamed blocks 72 four arrivals per block
+101 rational rotations passed, plus exact equal-weight control
+P(menu)=1/2 for each source, conditional trigger gaps 1/2 and 0
+same occupied chart support, conditional trigger gap 7/50 versus 0
