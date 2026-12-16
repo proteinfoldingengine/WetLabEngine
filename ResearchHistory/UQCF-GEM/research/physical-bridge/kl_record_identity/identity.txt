@@ -1,0 +1,14 @@
+chart count 25 edges 40
+together 012/01234 two quiet moves, reachable h [1, 1, 1, 1]
+split 0123/0124 two quiet moves, reachable h [1, 1, 1, 2]
+together 01234/012 two quiet moves, reachable h [1, 1, 1, 1]
+split 0124/0123 two quiet moves, reachable h [1, 1, 1, 2]
+disjoint projections on either lost row, descendant set sizes (8, 8)
+09/10 orbit vs quiet orbit 4 4 disjoint lost-row projections (6, 6)
+integer identities K eigenvalues +2,-2 and effect probabilities 1,0
+K spectrum and multiplicities [(-4, 1), (-3, 2), (-2, 1), (-1, 6), (0, 6), (2, 9)]
+4 common predecessors, weighted mean difference verified for 25 pairs
+rephased graph, fixed records, both K-prime distributions {-2: 1/2, +2: 1/2}
+separate edge sum gives eigenvalue zero on both
+all-descendant coherent tagged control, either erasure gives identical reductions
+PASS
