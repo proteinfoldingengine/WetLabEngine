@@ -1,0 +1,20 @@
+Each direction, fixed receiver mixture.  t  r  P(hc)  P(cc)  gap
+stock  0.000000  1.000000 0.500000 0.500000 0.500000 0.500000 0.375000
+stock  1.000000  0.000000 0.500000 0.500000 0.500000 0.500000 0.375000
+stock  0.600000  0.800000 0.980000 0.980000 0.980000 0.020000 0.495000
+stock  0.800000  0.600000 0.980000 0.980000 0.980000 0.020000 0.495000
+stock  0.707107  0.707107 1.000000 1.000000 1.000000 0.000000 0.500000
+stock  0.707107 -0.707107 0.000000 0.000000 0.000000 1.000000 0.250000
+Real family: N=4/9, dephased N=0. Separable-input guaranteed optimum N=3 sqrt(6)/16.
+Real family: basis-sender gap squares sum to 1. Mixed receiver gap at p=1/3 is 1/3.
+Balanced stock with basis inputs and diagonal local tests has zero signal.
+sharp 0.500000 0.000000 0.250000 0.500000 0.250000
+classical inputs blind 0.500000 0.500000 0.500000 0.500000 0.375000
+Tuned identical independent inputs: negativity at least 3 sqrt(6)/16 for each three-tag test.
+256 complex legal examples checked. Sharp gap 1/4. Two half mixtures give perfect parity agreement.
+Tuned receiver with ordinary sender gap at least 1/2. Extremal t=1,r=0 checked.
+Tuned sender gap with receiver c at least 1/2, verified via three fixed contrasts.
+Without exchange symmetries, legal three-tag isometry can signal in just one direction.
+Four tags: product unitary, both swaps, all 81 input matrix units, zero cross influence.
+All 81 basis chart probabilities equal those of both balanced stock corrections.
+PASS

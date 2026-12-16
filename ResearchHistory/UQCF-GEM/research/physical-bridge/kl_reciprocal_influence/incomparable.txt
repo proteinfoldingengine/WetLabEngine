@@ -1,0 +1,7 @@
+reflection: C=0.5, 31->AA=1, AA->31=1, AA,x->31,0=1
+  12->21 0.25, 21->12 0.25
+leaf swap: C=0.5, 31->AA=1, AA->31=1, AA,x->31,0=0
+  12->21 0.25, 21->12 0.25
+no chart return: C=2, 31->AA=1, AA->31=0, AA,x->31,0=0
+  11->12 0.5, 11->21 0.5, 22->12 0.5, 22->21 0.5
+PASS. Exact unitarity, both symmetries, nine blank columns and the four-cycle.

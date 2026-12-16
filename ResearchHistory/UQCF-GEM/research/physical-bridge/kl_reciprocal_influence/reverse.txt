@@ -1,0 +1,6 @@
+stock | forward qutrit exact | reverse blank bit exact | reverse x,y distance 1.000000
+hidden | forward qutrit exact | reverse blank bit exact | reverse x,y distance 0.000000
+minimum mean exit | forward qutrit exact | reverse blank bit exact | reverse x,y distance 0.500000
+All nine input matrix units checked per channel.
+Stock reverse on AA transfers a qutrit. Hidden reverse on AA measures only blank vs occupied.
+PASS

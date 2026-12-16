@@ -1,0 +1,29 @@
+u,v 0.000000 1.000000   stock, directed, minus, high, low   currents 0 1 -1 2 -2
+u,v 1.000000 0.000000   stock, directed, minus, high, low   currents 0 1 -1 2 -2
+u,v 0.600000 0.800000   stock, directed, minus, high, low   currents 0 1 -1 2 -2
+u,v 0.800000 0.600000   stock, directed, minus, high, low   currents 0 1 -1 2 -2
+u,v 0.707107 0.707107   stock, directed, minus, high, low   currents 0 1 -1 2 -2
+u,v 0.707107 -0.707107   stock, directed, minus, high, low   currents 0 1 -1 2 -2
+Signs (leaf,holder) ++,+-,-+,--. Free terminal dimensions 0,1,1,1.
+Rows are source and columns destination. Order 33, terminal, one duplicate.
+stock rank(V-I) 5 terminal crossings 5
+[[2 1 0]
+ [1 7 4]
+ [0 4 8]]
+directed rank(V-I) 6 terminal crossings 5
+[[2 1 0]
+ [0 7 5]
+ [1 4 7]]
+minus rank(V-I) 6 terminal crossings 5
+[[1 1 1]
+ [2 7 3]
+ [0 4 8]]
+high rank(V-I) 8 terminal crossings 6
+[[1 2 0]
+ [0 6 6]
+ [2 4 6]]
+low rank(V-I) 7 terminal crossings 5
+[[0 1 2]
+ [3 7 2]
+ [0 4 8]]
+PASS. All nine ready columns, swaps, unitarity, cut singular spectra, full flow tables, cycle and ranks.
