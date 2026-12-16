@@ -2604,3 +2604,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: none new (traciality, selection rule: mutation/stipulation cases only).
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 18:19 MST Track Q v162
+- Question: does the Q161 free-step condition have a quantum witness?
+- Result: no. The Delta drop is D(pi(.|k)||d'/d_k) on the derived P_j and is coherence-blind. The Umegaki drop's coherence term is zero because P1's CE forces [rho, Z(B)] = 0 (Takesaki). P_j commute, the relative commutant is commutative at free steps, so the result is noncontextual and classical-shadow. Smallest reopening postulate: a non-CE step (candidate only). See 2026-12-15_1819_trackQ_v162_RESULT.md.
+- SUPPLIED: tau on non-factor blocks (comparison only); non-CE step (candidate, unused).
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -585,3 +585,6 @@ With the forced sector-preserving coupling, S(Lambda(sigma)) >= S(sigma) - sum_k
 
 ## 2026-12-15 16:18 MST Q161 (deficit monotone, general inclusion)
 For every unital finite-dimensional inclusion B ⊂ A, Delta(B) <= Delta(A). Equality holds iff the step is a pure central split with omega_0 conditional weights equal to the trace ratios d'_j/d_k. Classical-shadow monotone, no witness. See 2026-12-15_1618_trackQ_v161_RESULT.md.
+
+## 2026-12-15 18:19 MST Q162 (free-step condition, coherence test)
+The Q161 free-step condition and the Delta drop are a classical relative entropy on the derived projections P_j of Z(B). Takesaki: an omega_0-preserving CE onto B forces [rho, Z(B)] = 0, so the coherence S(Pinch_P(a)) - S(a) vanishes at every inherited step. No witness. The smallest change that reopens coherence is a non-CE step (NEW ASSUMPTION against P1, candidate only). See 2026-12-15_1819_trackQ_v162_RESULT.md.
