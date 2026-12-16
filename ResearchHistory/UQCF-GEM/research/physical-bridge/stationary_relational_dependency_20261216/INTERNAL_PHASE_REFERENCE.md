@@ -2,6 +2,10 @@
 
 December 16, 2026. Conditional mathematical result; independent review pending. Continuation of [relative phase selection](https://github.com/proteinfoldingengine/WetLabEngine/blob/ec27ea03486e22e9e62c76c32c10322245da8c3d/ResearchHistory/UQCF-GEM/research/physical-bridge/stationary_relational_dependency_20261216/RELATIVE_PHASE_SELECTION.md). Aaron approved testing whether an already present relationship supplies a phase reference without adding a separate reference factor or privileged endpoint.
 
+## Interpretation clarified December 16, 2026
+
+Only the two original Bell-test probabilities are held fixed in this example. The full AB and BC states vary. With the same pairing information, B alone has a test with the same response as the outer pair. See the [follow-up proof and stricter controls](PHASE_REFERENCE_AUDIT.md) for the corrected interpretation, a bound forcing coherence under additional support conditions, and an example with identical initial states on every pair.
+
 ## Dimension boundary
 
 Keep A,B,C, the two overlapping Bell-ray projectors P,Q, H=P+Q, c=1/d, the two active spectral supports Pi± (eigenvalues 1±c, rank d), and Pi0, their common nullspace. The exchange S of A,C has even and odd dimensions d²(d+1)/2 and d²(d-1)/2 on the complete space. On the active support it is +1 on Pi+ and -1 on Pi-. The established fixed family is U_phi=Pi+ + exp(i phi) Pi- + Pi0.
