@@ -355,3 +355,7 @@ P1 binds one trajectory, omega_0 restricted to A_t, and quantifies over no other
 
 ## 2026-12-16 05:23 MST B99 (level marker)
 No clause of (I)/P1 singles out a chain level beyond its order position below the inherited top A_0. The Q167 n = 1 versus n >= 2 split is the chain-intrinsic normalization condition S_n, and the Q167 results are stutter-invariant (no step counter is read). No schedule is supplied. Inherited global schedule in P1: OPEN. Local, unreviewed. See 2026-12-16_0523_trackB_v99_RESULT.md.
+
+
+## 2026-12-16 09:24 MST B100 (Bratteli structure, forward edge)
+The Q169 vertex-sequence structure is fixed by the inclusion matrices and reads no path order, edge basis or step counter. The weights lambda_s are one static classical Markov measure from omega_0, not a selector. Under P1/P1b, Adm(A_n, omega_n) always contains A_n, Z(A_n) and C·1, so it has at least two orbits unless A_n = C: a next pruning always exists but is never selected by inherited data. Inherited global schedule in P1: OPEN (sharpened: existence inherited, choice not). Local, unreviewed. See 2026-12-16_0924_trackB_v100_RESULT.md.

@@ -396,3 +396,6 @@ Last run: Track A v114 (loop-results/2026-12-16_0719_trackA_v114_RESULT.md): C-Q
 
 
 Last run: Track Q v169 (loop-results/2026-12-16_0825_trackQ_v169_RESULT.md): path-algebra theorem, natural W leave the full A2 cut separable and quantum-classical on every finite-dimensional chain (faithful omega_0, P1b at every step), closing A114.4 locally. Next: Track B, does the Bratteli vertex-sequence structure carry any inherited schedule or launch datum? (Then Track A freezes C-Q169.) PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track B v100 (loop-results/2026-12-16_0924_trackB_v100_RESULT.md): the Bratteli path structure carries no schedule datum; P1/P1b make a next pruning always exist but never select it (except at A_n = C). Next: Track Q, Track A then freezes C-Q169 (with Aaron note + PR111 pointer draft after the freeze); this Q run: does a coherent superposition of P1b-admissible next steps (instead of a classical choice) give a witness or a classically simulable object? PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -2709,3 +2709,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data and the worked example.
 - Next: Track B, does the vertex-sequence structure carry an inherited schedule datum? Then Track A freezes C-Q169.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 09:24 MST Track B v100
+- Question: does the Q169 Bratteli vertex-sequence structure carry an inherited schedule or launch datum?
+- Result: no. It is fixed by the inclusion matrices, reads no path order, edge basis or step counter (B100.1); lambda_s is a static classical Markov measure, not a selector (B100.2). Adm(A_n, omega_n) contains A_n, Z(A_n), C·1, so the next pruning exists but is never inherited-selected unless A_n = C (B100.3). Gap OPEN, sharpened. N unchanged. See 2026-12-16_0924_trackB_v100_RESULT.md.
+- SUPPLIED: mutation data.
+- Next: Track Q, coherent superposition of admissible next steps versus classical choice; Track A then freezes C-Q169.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
