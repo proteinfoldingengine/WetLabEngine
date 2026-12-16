@@ -2702,3 +2702,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 08:25 MST Track Q v169
+- Question: do non-factor interleaved chains at n >= 2 break S'_n, letting a natural W entangle the full A2 cut?
+- Result: no. P1b forces rho = (+)_s lambda_s r_k (x) (x)_t b^(t)_s over Bratteli vertex sequences (Q169.2). The rho-commuting step-commutant tori and the central projections generate a T'' whose commutant in A_n' ∩ A_0 is (+)_s (x)_t Spec(b^(t)_s), which is abelian (Q169.4). Natural W leave the full cut separable and quantum-classical (Q169.5). Closes A114.4 locally (faithful omega_0). See 2026-12-16_0825_trackQ_v169_RESULT.md.
+- SUPPLIED: mutation data and the worked example.
+- Next: Track B, does the vertex-sequence structure carry an inherited schedule datum? Then Track A freezes C-Q169.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -393,3 +393,6 @@ Last run: Track Q v168 (loop-results/2026-12-16_0620_trackQ_v168_RESULT.md): the
 
 
 Last run: Track A v114 (loop-results/2026-12-16_0719_trackA_v114_RESULT.md): C-Q168 frozen; full-cut separability for natural W on factor chains, no faithfulness needed; load-bearing symmetry is the step-commutant tori. Next: Track Q, non-factor interleaved chains at n >= 2 (the smallest case: A_0 = M_4, A_1 non-factor, A_2 non-factor with centers not nested). Is the step-commutant commutant still abelian, or does a natural W entangle the full cut? PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v169 (loop-results/2026-12-16_0825_trackQ_v169_RESULT.md): path-algebra theorem, natural W leave the full A2 cut separable and quantum-classical on every finite-dimensional chain (faithful omega_0, P1b at every step), closing A114.4 locally. Next: Track B, does the Bratteli vertex-sequence structure carry any inherited schedule or launch datum? (Then Track A freezes C-Q169.) PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

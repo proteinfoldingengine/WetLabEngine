@@ -607,3 +607,7 @@ At n = 1 the commutant torus of the A2 cut is in G0, so every natural interstiti
 
 ## 2026-12-16 06:20 MST Q168 ((ii), full cut)
 S_n can fail, but the operative condition is S'_n (an abelian commutant of the chain-normalizing torus). The step relative commutants A_(t+1)' ∩ A_t normalize every level and force S'_n on factor chains at every n, and at n = 2 with A_2 a factor. Every natural interstitial W leaves the Genesis image separable and quantum-classical across the full derived A2 cut. An entanglement witness needs supplied data that breaks the step-commutant tori. Non-factor interleaved chains: OPEN. Local, unreviewed. See 2026-12-16_0620_trackQ_v168_RESULT.md.
+
+
+## 2026-12-16 08:25 MST Q169 ((ii), all finite-dimensional chains)
+Path-algebra theorem: on every finite-dimensional chain with faithful omega_0 and P1b at every step, interleaved non-factor chains included, P1b forces a sequence-product density, and the rho-commuting step-commutant tori plus the central projections force S'_n. Every natural interstitial W leaves the Genesis image separable and quantum-classical across the full derived A2 cut, sector by sector. Closes A114.4 locally. The entanglement witness for natural maps is ruled out locally; a witness needs supplied data that breaks the step-commutant tori. Non-faithful non-factor chains: OPEN. Local, unreviewed. See 2026-12-16_0825_trackQ_v169_RESULT.md.
