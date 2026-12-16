@@ -2745,3 +2745,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data; central trace gauge (B101.5).
 - Next: Track Q, common non-trivial characters for natural amplitudes (Q171 OPEN), or the cocycle u_s as a derived relative-commutant witness candidate.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-16 14:22 MST Track Q v172
+- Question: do natural vacuum amplitudes with a common non-trivial character (Q171 OPEN) give an entanglement witness across control | A_n?
+- Result: no. The common character restricted to the modular flow gives one derived weight lambda, so F_1 d F_2* preserves every modular sector, and positivity of the CP output makes each sector block separable (contraction = average of two unitaries). Holds for every lambda; closes the Q171 OPEN item. M2: even without sector preservation, the 2-level X-state is PPT whenever it is positive. See 2026-12-16_1422_trackQ_v172_RESULT.md.
+- SUPPLIED: control register, amplitude values, mutation data.
+- Next: Track A, freeze Q171/Q172 into N (natural coherent control is separable for every character), with a mutation self-check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

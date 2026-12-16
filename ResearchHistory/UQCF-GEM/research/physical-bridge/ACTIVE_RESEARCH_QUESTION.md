@@ -411,3 +411,6 @@ Last run: Track Q v171 (loop-results/2026-12-16_1223_trackQ_v171_RESULT.md): nat
 
 
 Last run: Track B v101 (loop-results/2026-12-16_1317_trackB_v101_RESULT.md): the modular flow is a derived symmetry of the pruning trajectory (fixes every admissible step, commutes with every step CE, no monotone), not an inherited clock or schedule. Next: Track Q, common non-trivial characters for natural amplitudes, or the derived step cocycle in A_(n+1)' ∩ A_n as a witness candidate. PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v172 (loop-results/2026-12-16_1422_trackQ_v172_RESULT.md): natural amplitudes with any common character give a separable controlled Genesis output (closes Q171 OPEN). Next: Track A, freeze Q171/Q172 into N with a mutation self-check. PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -619,3 +619,7 @@ A classical mixture of P1b-admissible next steps is a classical shadow: Fix = âˆ
 
 ## 2026-12-16 12:23 MST Q171 (natural amplitudes, modular flow)
 The modular flow lies in every admissible stabiliser, so natural (chi = 1) vacuum amplitudes commute with the Genesis density d. Coherent control of two admissible steps on c (x) d then gives an output that is separable across control | A_n (contraction = average of two unitaries, eigen-decomposition per modular eigenspace). Non-tracial omega_n makes modular projections derived natural amplitudes, so the amplitude class depends on the step, but the values and the register stay supplied. Closes the Q170 OPEN item for chi = 1. Common non-trivial characters: OPEN. Local, unreviewed. See 2026-12-16_1223_trackQ_v171_RESULT.md.
+
+
+## 2026-12-16 14:22 MST Q172 (common characters)
+A common character of the natural amplitudes, restricted to the modular flow, gives one derived weight lambda. Then F_1 d F_2* preserves every modular sector, and positivity alone makes the controlled Genesis output separable across control | A_n, for every lambda. This closes the Q171 OPEN item: natural amplitudes carry no entanglement witness on this cut. Local, unreviewed. See 2026-12-16_1422_trackQ_v172_RESULT.md.
