@@ -2611,3 +2611,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: tau on non-factor blocks (comparison only); non-CE step (candidate, unused).
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 19:24 MST Track A v111
+- Question: freeze Q161/B96/Q162 as a corollary of N, with a mutation self-check.
+- Result: C-Q162 frozen (supersedes C-Q160 (ii)). Delta is non-increasing along every inherited step; free steps are not a launch marker; P1 forces [rho_A, Z(B)] = 0. New: this coherence-blindness follows from the CE bimodule property alone, so faithfulness is not needed (A111.1); B96.2 survives the P1 restriction (A111.2). Load-bearing: unitality, CE existence, no supplied selection rule. N unchanged; (4) OPEN. See 2026-12-15_1924_trackA_v111_RESULT.md.
+- SUPPLIED: mutation data only.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

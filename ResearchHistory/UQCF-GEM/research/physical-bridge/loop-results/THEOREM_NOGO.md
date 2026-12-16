@@ -332,3 +332,6 @@ Under {CE form, common faithful omega_0, central per-sector form}, sector-consum
 
 ## 2026-12-15 15:14 MST Corollary C-Q160 (local, unreviewed)
 Under {faithful omega_0, sector-preserving coupling (B93)}, the writing deficit Delta_n = H(p) + sum_k p_k delta_k bounds the output entropy at the canonical inherited input. It is non-increasing along in-sector pruning and central splits, and no inherited clause fixes a threshold on it (B95). It orders the chain but does not launch it, so a launch needs a SUPPLIED theta. Faithfulness and sector preservation are load-bearing; CE existence is not (for the decrement). Supports N; N unchanged; (4) OPEN. See 2026-12-15_1514_trackA_v110_RESULT.md.
+
+## 2026-12-15 19:24 MST Corollary C-Q162 (local, unreviewed; supersedes C-Q160 (ii))
+Along every inherited step B ⊂ A (unital, omega_0-preserving CE), Delta(B) <= Delta(A), with equality only at trace-weighted pure central splits (Q161). These free steps are not an inherited launch marker (B96). The CE forces [rho_A, Z(B)] = 0 by its bimodule property alone (faithfulness not needed), so the Delta drop is a classical relative entropy and carries no coherence witness (Q162). Load-bearing: unitality, CE existence, no supplied selection rule. Supports N; N unchanged; (4) OPEN. See 2026-12-15_1924_trackA_v111_RESULT.md.
