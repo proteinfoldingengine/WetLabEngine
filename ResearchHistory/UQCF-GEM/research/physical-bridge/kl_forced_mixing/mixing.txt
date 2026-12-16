@@ -1,0 +1,11 @@
+Phase-only control: orthogonal state change, unchanged chart probabilities, local trace distance 1/sqrt(2).
+Uniform single-sector reflection: all 4 single outcomes at 1/4, central transfer zero.
+512 complex symmetric unitaries passed Gram, transfer, support and all six phase-pair tests.
+p=0.0001 probability bound on two other singles 1.56257813e-10 real supports 8, complex omissions 4
+p=0.0100 probability bound on two other singles 1.570361673e-06 real supports 8, complex omissions 4
+p=0.2500 probability bound on two other singles 0.001121824527 real supports 8, complex omissions 4
+p=0.5000 probability bound on two other singles 0.005361652352 real supports 8, complex omissions 4
+p=0.7500 probability bound on two other singles 0.015625 real supports 8, complex omissions 4
+p=0.9900 probability bound on two other singles 0.050625 real supports 8, complex omissions 4
+p=1.0000 probability bound on two other singles 0.0625 real supports 8, complex omissions 4
+PASS
