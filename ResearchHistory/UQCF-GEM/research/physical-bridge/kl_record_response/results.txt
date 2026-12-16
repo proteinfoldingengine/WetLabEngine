@@ -1,0 +1,9 @@
+charts 25 withdrawals 40
+unique-leaf carrier 0123/0124 0124/0123 disjoint owner sectors 4 4
+comparable outputs [7, 7] sole chart on a shared owner pattern 01234/01234
+two copies, 11 vertices, disjoint reachable sets [16, 16, 16, 16]
+six orthonormal symmetry modes checked, all outside terminal sector
+strict withdrawal on both source columns at q=0 and blind owner swap at q=1 passed
+33 exact full 25x25 controls passed: orthogonality, both symmetries, four fixed terminals, costs and exterior contrast
+33 further one-leaf controls: exact exterior contrast = exclusive transfer weight
+at unit cost: visible, phase-only, and duplication-only exterior contrasts 1, 1, 0
