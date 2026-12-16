@@ -591,3 +591,6 @@ The Q161 free-step condition and the Delta drop are a classical relative entropy
 
 ## 2026-12-15 20:23 MST Q163 (non-CE step: derivable? additive?)
 Under P1, [rho_A, Z(B)] = 0 is forced on omega_0 by the existence of the CE alone (A111.1), so no added map can reopen coherence across Z(B). The canonical inherited non-CE maps fail: Accardi–Cecchini equals the CE under P1, and sigma_t∘E is Z(B)-bimodular with t SUPPLIED. The Q162.5 candidate is reclassified as a RETRACTION of P1 at a step (subtractive, and it costs P1 contraction there), not an additional postulate. The comparison with the additive candidates remains open. See 2026-12-15_2023_trackQ_v163_RESULT.md.
+
+## 2026-12-15 22:19 MST Q164 (A2 product form from the CE alone)
+Q10's entanglement no-go across the derived A2 cut holds under P1 alone. By A111.1 plus Tomiyama (every CE onto B(H_k) (x) 1 is id (x) phi_k), omega_0 = ⊕_k p_k omega_k^H (x) phi_k, with no faithfulness or covariance needed. The only cross-cut correlation is the central label (common cause). No witness. See 2026-12-15_2219_trackQ_v164_RESULT.md.

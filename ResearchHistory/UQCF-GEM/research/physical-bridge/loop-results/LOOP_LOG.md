@@ -2632,3 +2632,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: the retraction; tuning/address; mutation chains.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 22:19 MST Track Q v164
+- Question: does the Q10 entanglement no-go across the A2 cut need faithfulness or covariance? (The entanglement question itself was settled in Q10; not redone.)
+- Result: no. A111.1 gives block diagonality, and Tomiyama (every CE onto B(H_k) (x) 1 is id (x) phi) gives omega_0 = ⊕ p_k omega_k^H (x) phi_k from P1 CE existence alone. Cross-cut correlation is only the central label. Classical-shadow, no witness. See 2026-12-15_2219_trackQ_v164_RESULT.md.
+- SUPPLIED: none.
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
