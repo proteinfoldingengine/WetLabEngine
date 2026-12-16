@@ -1,0 +1,14 @@
+Verified pinned atomic and reversible replays, all 9 inputs, 4 terminals
+stock p=0.640 q=0.360 |gamma|=0.707106781 single-pair gap=0.480000 collective gap=0.960000
+stock p=0.360 q=0.640 |gamma|=0.707106781 single-pair gap=0.480000 collective gap=0.960000
+stock p=0.500 q=0.500 |gamma|=0.707106781 single-pair gap=0.500000 collective gap=1.000000
+stock p=0.500 q=0.500 |gamma|=0.707106781 single-pair gap=0.500000 collective gap=1.000000
+300 asymmetric 3D completions passed the sum rule and extremal cover tests
+Same balanced table without exchange symmetry: four overlaps 0, four 1
+4D symmetric lambda=0.00 leak=1.0000 |gamma|=0.000000000 collective gap=0.00
+4D symmetric lambda=0.25 leak=0.9375 |gamma|=0.176776695 collective gap=0.25
+4D symmetric lambda=0.50 leak=0.7500 |gamma|=0.353553391 collective gap=0.50
+4D symmetric lambda=0.75 leak=0.4375 |gamma|=0.530330086 collective gap=0.75
+4D symmetric lambda=1.00 leak=0.0000 |gamma|=0.707106781 collective gap=1.00
+48 orientations of the 3D model: overlap magnitude fixed, response to fixed signs varies
+PASS

@@ -1,0 +1,11 @@
+allowed depth 1 pairs with 0, 1, multiple common outputs 244 56 0
+allowed depth 2 pairs with 0, 1, multiple common outputs 188 68 44
+allowed depth 3 pairs with 0, 1, multiple common outputs 172 52 76
+allowed depth 4 pairs with 0, 1, multiple common outputs 168 48 84
+all 16 two-order squares have distinct last parents with one common output
+three, strict max normalized |overlap| without/with stay: 0.333333333 1.000000000
+three, including stay max normalized |overlap| without/with stay: 0.500000000 0.500000000
+four, strict max normalized |overlap| without/with stay: 0.000000000 0.577350269
+four, including stay max normalized |overlap| without/with stay: 0.250000000 0.250000000
+five, including stay max normalized |overlap| without/with stay: 0.000000000 0.000000000
+PASS
