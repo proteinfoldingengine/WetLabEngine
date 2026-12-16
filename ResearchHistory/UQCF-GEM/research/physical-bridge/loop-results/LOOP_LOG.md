@@ -2625,3 +2625,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: t (comparison only); mutation data.
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 21:19 MST Track B v97
+- Question: does retracting P1 at a step (the only coherence-reopening route, Q163) supply an inherited launch or schedule?
+- Result: no. Central steps always keep their CE. Under a generic faithful retraction, the failure set is every non-central step, a Bratteli-data set; selecting from it is a scan priority. A single-step failure needs a supplied tuning or address. Gap OPEN; N unchanged. See 2026-12-15_2119_trackB_v97_RESULT.md.
+- SUPPLIED: the retraction; tuning/address; mutation chains.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
