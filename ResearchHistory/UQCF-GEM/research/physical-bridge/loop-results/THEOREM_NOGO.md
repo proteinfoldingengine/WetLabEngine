@@ -335,3 +335,6 @@ Under {faithful omega_0, sector-preserving coupling (B93)}, the writing deficit 
 
 ## 2026-12-15 19:24 MST Corollary C-Q162 (local, unreviewed; supersedes C-Q160 (ii))
 Along every inherited step B ⊂ A (unital, omega_0-preserving CE), Delta(B) <= Delta(A), with equality only at trace-weighted pure central splits (Q161). These free steps are not an inherited launch marker (B96). The CE forces [rho_A, Z(B)] = 0 by its bimodule property alone (faithfulness not needed), so the Delta drop is a classical relative entropy and carries no coherence witness (Q162). Load-bearing: unitality, CE existence, no supplied selection rule. Supports N; N unchanged; (4) OPEN. See 2026-12-15_1924_trackA_v111_RESULT.md.
+
+## 2026-12-15 23:15 MST Corollary C-Q164 (local, unreviewed)
+Under P1 (CE existence only; faithfulness and covariance not needed), omega_0 commutes with every Z(A_n) and has the product form ⊕ p_k omega_k^H (x) phi_k across the derived A2 cut. So no coherence or entanglement witness is inherited, and no map added alongside P1 can reopen one. The P1 CE is unique on the support of omega_0, so composites are path-independent. Load-bearing: CE existence, the derived cut, evaluation on omega_0. Supports N; N unchanged; (4) OPEN. See 2026-12-15_2315_trackA_v112_RESULT.md.

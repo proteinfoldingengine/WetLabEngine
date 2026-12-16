@@ -2639,3 +2639,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: none.
 - Next: Track A.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-15 23:15 MST Track A v112
+- Question: freeze A111.1/Q163/Q164 as a corollary of N, with a mutation self-check.
+- Result: C-Q164 frozen: P1 CE existence alone excludes every inherited coherence witness across Z(A_n) and every entanglement witness across the derived A2 cut, and no added map can reopen them. New: the P1 CE is unique on the support of omega_0 (not a hidden supplied choice), and composites are path-independent (A112.1-2). Load-bearing: CE existence, the derived cut, evaluation on omega_0. N unchanged; (4) OPEN. See 2026-12-15_2315_trackA_v112_RESULT.md.
+- SUPPLIED: mutation data only.
+- Next: Track Q.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
