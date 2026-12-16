@@ -1,0 +1,12 @@
+A B C D signs 1 1 1 1
+A B C D signs -1 -1 1 -1
+A B C D signs -1 -1 -1 1
+A B C D signs 1 1 -1 -1
+relabeled global 1.000000 joint degrees 1,2,3 0.000000 0.000000 0.000000
+linear global 1.000000 joint degrees 1,2,3 1.000000 1.000000 1.000000
+quadratic global 1.000000 joint degrees 1,2,3 0.000000 0.187500 0.443630
+AB invariant +3/16 vs -3/16
+cubic global 0.800000 joint degrees 1,2,3 0.000000 0.000000 0.216000
+BCD invariant +12/125 vs -12/125
+integer controls: relabeled 216 distinct quadratic 512
+PASS
