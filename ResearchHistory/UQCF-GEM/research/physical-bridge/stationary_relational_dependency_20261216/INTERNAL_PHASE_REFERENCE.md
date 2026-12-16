@@ -16,7 +16,7 @@ For odd d>=3 set m=d-1. In the chosen Bell convention define e_i=(|i>_A|0>_C-|0>
 a=(1/sqrt(m)) sum_i e_i |i>_B,
 n=(1/sqrt(m)) sum_i e_i |j(i)>_B.
 
-The first is w_0^- in Pi-. The second lies in Pi0, because each of its terms has distinct values of A,B,C and neither specified Bell projector can accept it. Define the baseline state psi_0=(a+n)/sqrt(2). It carries a relative phase between two relaxation sectors with the same exchange symmetry. The preparation, including the pairing j, is supplied; conservation and the P,Q requirements alone do not force it.
+The first is w_0^- in Pi-. The second lies in Pi0, because each of its terms has distinct values of A,B,C and neither specified Bell projector can accept it. Define the baseline state psi_0=(a+n)/sqrt(2). It carries a relative phase between two spectral sectors with the same exchange symmetry. The preparation, including the pairing j, is supplied; conservation and the P,Q requirements alone do not force it.
 
 Let T_AC be the projection onto the support of the actual baseline AC marginal, tensored with I_B. The baseline state is a sum over disjoint pairs (i,j), each term proportional to (e_i+e_j)(|i>+|j>). Thus the required support is span{(e_i+e_j)/sqrt(2)} with rank m/2. T_AC is obtained from the baseline outer-pair relationship, has no independently supplied absolute orientation once the baseline state is fixed, and commutes with endpoint exchange. At d=3 it is rank one. Making AC jointly accessible and reading this support is still an assumed physical operation; the quantum marginal alone does not physically enact a projector.
 
