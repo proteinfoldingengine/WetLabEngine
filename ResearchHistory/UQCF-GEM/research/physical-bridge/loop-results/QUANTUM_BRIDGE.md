@@ -623,3 +623,7 @@ The modular flow lies in every admissible stabiliser, so natural (chi = 1) vacuu
 
 ## 2026-12-16 14:22 MST Q172 (common characters)
 A common character of the natural amplitudes, restricted to the modular flow, gives one derived weight lambda. Then F_1 d F_2* preserves every modular sector, and positivity alone makes the controlled Genesis output separable across control | A_n, for every lambda. This closes the Q171 OPEN item: natural amplitudes carry no entanglement witness on this cut. Local, unreviewed. See 2026-12-16_1422_trackQ_v172_RESULT.md.
+
+
+## 2026-12-16 16:17 MST Q173 (step cocycle)
+Under P1b the derived step cocycle is the relative-commutant factor of the product density d_n = h k (h in A_(n+1), k in A_(n+1)' ∩ A_n, commuting). It implements the inherited modular flow on the relative commutant, all derived data commute, and its mean is a classical KL divergence: a classical-shadow label, not a witness. Quantum excess needs P1b retracted (non-commuting d_n, h), the B98 P1d clause. Local, unreviewed. See 2026-12-16_1617_trackQ_v173_RESULT.md.
