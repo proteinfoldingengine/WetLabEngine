@@ -1,0 +1,13 @@
+Seven source hashes and previous receipt replay verified.
+All 81 basis probabilities agree. At zero all 81 chart matrix units match independent flags.
+Cover gap | local gap | resolved D(s,d) | P(binary) | chart D(+,-) | rank
+  1.00000     0.50000        0.00000          0.75000          1.00000      3
+  0.99000     0.49500        0.14107          0.75958          0.99000      4
+  0.80000     0.40000        0.60000          0.87122          0.80000      4
+  0.60000     0.30000        0.80000          0.93423          0.60000      4
+  0.00000     0.00000        1.00000          1.00000          0.00000      4
+256 complex controls without imposed exchange covariance passed.
+A copied any-removal bit leaves every old chart matrix unit unchanged. Old tag coherence changes.
+Phase controls passed. The real contrast can vanish despite imaginary influence.
+No balance premise: 256 unequal-weight controls and 101 real lifts passed.
+PASS
