@@ -2753,3 +2753,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: control register, amplitude values, mutation data.
 - Next: Track A, freeze Q171/Q172 into N (natural coherent control is separable for every character), with a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-16 15:17 MST Track A v116
+- Question: freeze Q171/Q172 into N with a mutation self-check.
+- Result: C-Q172 frozen. Natural coherent control of two admissible steps (any common character) is separable across control | A_n on the Genesis input. Load-bearing: faithfulness, P1b/Takesaki, the Genesis input, CP. 5/5 mutations. Non-faithful case OPEN. N unchanged. See 2026-12-16_1517_trackA_v116_RESULT.md.
+- SUPPLIED: control register, amplitude values, mutation data.
+- Next: Track Q, the derived step cocycle u_s in A_(n+1)' ∩ A_n (B101.5) as a witness candidate on the A2 cut.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
