@@ -359,3 +359,7 @@ No clause of (I)/P1 singles out a chain level beyond its order position below th
 
 ## 2026-12-16 09:24 MST B100 (Bratteli structure, forward edge)
 The Q169 vertex-sequence structure is fixed by the inclusion matrices and reads no path order, edge basis or step counter. The weights lambda_s are one static classical Markov measure from omega_0, not a selector. Under P1/P1b, Adm(A_n, omega_n) always contains A_n, Z(A_n) and C·1, so it has at least two orbits unless A_n = C: a next pruning always exists but is never selected by inherited data. Inherited global schedule in P1: OPEN (sharpened: existence inherited, choice not). Local, unreviewed. See 2026-12-16_0924_trackB_v100_RESULT.md.
+
+
+## 2026-12-16 13:17 MST B101 (modular flow: symmetry, not schedule)
+The modular flow sigma^(omega_n) is DERIVED, restriction-compatible along the chain, fixes every admissible next algebra and commutes with every step CE (uniqueness of the omega-preserving CE). It leaves every state functional invariant, so it selects no step and carries no order. As time it is the Connes–Rovelli thermal time hypothesis: a physically motivated postulate, barred here as a fundamental clock. The step cocycle d_n^(is) h^(-is) lies in A_(n+1)' ∩ A_n and labels a step only after it is chosen. Inherited global schedule in P1: OPEN. Local, unreviewed. See 2026-12-16_1317_trackB_v101_RESULT.md.

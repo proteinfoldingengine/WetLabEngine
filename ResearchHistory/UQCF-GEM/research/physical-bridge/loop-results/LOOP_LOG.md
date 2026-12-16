@@ -2737,3 +2737,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: control register, amplitude values, mutation data.
 - Next: Track B, is the modular flow an inherited clock or schedule datum?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-16 13:17 MST Track B v101
+- Question: is the modular flow (in every admissible stabiliser, Q171.2) an inherited clock or schedule datum?
+- Result: no. It is DERIVED and chain-coherent. It fixes every admissible B, commutes with every omega-preserving step CE (by uniqueness), and leaves every state functional invariant, so it neither selects nor orders steps. Reading it as time is the thermal time hypothesis (a postulate; barred here as a fundamental clock). Derived step cocycle u_s = d_n^(is) h^(-is) in A_(n+1)' ∩ A_n with mean S(omega_n || omega_n o E_tau): a post-hoc step label, not a selector. Inherited global schedule in P1: OPEN. See 2026-12-16_1317_trackB_v101_RESULT.md.
+- SUPPLIED: mutation data; central trace gauge (B101.5).
+- Next: Track Q, common non-trivial characters for natural amplitudes (Q171 OPEN), or the cocycle u_s as a derived relative-commutant witness candidate.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
