@@ -1,0 +1,9 @@
+{'trees': 85, 'ordered_pairs': 33652, 'covers': 7103, 'mutual': 901}
+mutual 0/01234 unchanged factor accepted
+mutual 013/024 unchanged factor accepted
+mutual 024/013 unchanged factor accepted
+mutual 01234/0 unchanged factor accepted
+seven: 0 mutual, each has 1 permitted withdrawal to mutual
+uniform state on 4 charts, reduced spectrum {1/4: 4, 0: 5}
+uniform state on 8 charts, reduced spectrum {0: 3, 1/4: 2, 1/8: 4}
+leaf 3 support across covers [((0, 1), 10), ((1, 0), 10), ((1, 1), 5)]
