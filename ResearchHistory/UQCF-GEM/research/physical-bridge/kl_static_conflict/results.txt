@@ -1,0 +1,14 @@
+stock charts 25 withdrawals 40 within count seven 0
+minimum bit distance 2 vertices 8 perfect matchings 2
+01/01234 together F 013/0124 G 02/01234
+02/01234 together F 024/0123 G 01/01234
+013/0124 split F 01/01234 G 0123/024
+0123/024 split F 01234/02 G 013/0124
+024/0123 split F 02/01234 G 0124/013
+0124/013 split F 01234/01 G 024/0123
+01234/01 together F 0124/013 G 01234/02
+01234/02 together F 0123/024 G 01234/01
+four 2D symmetry sectors: pure fixed witness, mixed invariant purity 1/2
+commutant dimension 4
+minimum variance sum 1, minimum worst-case pure-state trace distance 1/sqrt(2) attained
+phase/sign controls 36 passed
