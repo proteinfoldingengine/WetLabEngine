@@ -2660,3 +2660,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data.
 - Next: Track Q.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 02:20 MST Track Q v166
+- Question: after P1d is retracted alone, does the inherited data derive a writer W that breaks C-Q164 (i)?
+- Result: no. U(Z(A_n)) lies in the symmetry group G0 of (chain, omega_0) (Q166.1). So every G0-equivariant unital CP W gives psi_W with [rho_W, Z(A_n)] = 0, using only P1b at omega_0 (Q166.2). A breaking W carries a supplied sector phase reference (= W + R, Q152). Ledger: P1d retraction plus a sector phase reference. (ii) is OPEN for natural maps at t < n. See 2026-12-16_0220_trackQ_v166_RESULT.md.
+- SUPPLIED: mutation data; the naturality formalization (premise).
+- Next: Track A.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

@@ -597,3 +597,6 @@ Q10's entanglement no-go across the derived A2 cut holds under P1 alone. By A111
 
 ## 2026-12-16 00:23 MST Q165 (C-Q164 versus the ledger)
 C-Q164 is a state-class obstruction: (i) and (ii) hold for every psi that admits a psi-preserving CE onto A_n. The R token is inert. The W writer breaks (i) or (ii) only by leaving that class, which is a P1 retraction at that step or a P1-binds-omega_0-only reading. The ledger now needs W non-covariant plus that scope reading. No witness. Local, unreviewed. See 2026-12-16_0023_trackQ_v165_RESULT.md.
+
+## 2026-12-16 02:20 MST Q166 (P1d retraction does not derive W)
+U(Z(A_n)) is in G0 = Aut(chain, omega_0), so every natural interstitial CP map keeps [rho_W, Z(A_n)] = 0. Only P1b at omega_0 is used. A breaking W needs a supplied sector phase reference (W + R, Q152). Ledger: P1d retraction plus a sector phase reference. (ii) is OPEN for natural maps at t < n. Local, unreviewed. See 2026-12-16_0220_trackQ_v166_RESULT.md.
