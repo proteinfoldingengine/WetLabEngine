@@ -1,0 +1,10 @@
+bits | rows | cover | available edits (row, vertex, trigger)
+(0, 0) ((0, 1, 2, 3), (0, 1, 2, 4)) 1 [(0, 2, 0), (1, 1, 0)]
+(0, 1) ((0, 1, 2, 3), (0, 2, 4)) 1 [(0, 2, 1)]
+(1, 0) ((0, 1, 3), (0, 1, 2, 4)) 1 [(1, 1, 1)]
+(1, 1) ((0, 1, 3), (0, 2, 4)) 2 []
+Fixed columns in the sector: 4. Nontrivial leaf-only swaps in this same tree: 9
+Matched single rows I/2. P(h=2) = 1/2 vs 0, unchanged by dephasing.
+Full ordered two-row chart space: 25 sector weight 4/25
+Uniform conditional sector: P(h=2)=1/4, P(trigger | legal test, opposite bit 0 or 1)=0 or 1.
+PASS
