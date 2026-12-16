@@ -351,3 +351,7 @@ The Q161 equality class (trace-weighted pure central splits) is not an inherited
 
 ## 2026-12-16 01:17 MST B98 (P1 scope)
 P1 binds one trajectory, omega_0 restricted to A_t, and quantifies over no other states. A C-Q164 witness needs a P1 retraction: P1d for a non-automorphic interstitial map, or P1b on the transported algebra u A_n u* for an automorphic one. P1d (a POSTULATE) is the smallest clause to retract. No schedule is supplied. Inherited global schedule in P1: OPEN. Local, unreviewed. See 2026-12-16_0117_trackB_v98_RESULT.md.
+
+
+## 2026-12-16 05:23 MST B99 (level marker)
+No clause of (I)/P1 singles out a chain level beyond its order position below the inherited top A_0. The Q167 n = 1 versus n >= 2 split is the chain-intrinsic normalization condition S_n, and the Q167 results are stutter-invariant (no step counter is read). No schedule is supplied. Inherited global schedule in P1: OPEN. Local, unreviewed. See 2026-12-16_0523_trackB_v99_RESULT.md.

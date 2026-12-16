@@ -2681,3 +2681,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data.
 - Next: Track B.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 05:23 MST Track B v99
+- Question: does any inherited datum in (I)/P1 single out level n = 1 versus n >= 2 (a level marker would be a launch datum)?
+- Result: No. The Q167 split is the chain-intrinsic condition S_n (B99.1); Q167.3/4 are stutter-invariant and read no step counter (B99.2); level 1 is fixed only by order below the inherited top A_0 (B99.3). No schedule datum; gap OPEN; N unchanged. See 2026-12-16_0523_trackB_v99_RESULT.md.
+- SUPPLIED: mutation data.
+- Next: Track Q, can S_n fail for an inherited chain at n >= 2, and does a natural W then entangle the full A2 cut?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
