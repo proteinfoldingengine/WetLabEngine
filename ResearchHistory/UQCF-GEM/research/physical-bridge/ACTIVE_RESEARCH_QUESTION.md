@@ -405,3 +405,6 @@ Last run: Track Q v170 (loop-results/2026-12-16_1023_trackQ_v170_RESULT.md): a s
 
 
 Last run: Track A v115 (loop-results/2026-12-16_1115_trackA_v115_RESULT.md): C-Q169 frozen (natural maps keep the full A2 cut separable on every finite-dimensional chain, faithful omega_0), 5/5 mutations, plus an append-only Correction making the Q170.2 gauge example explicit. Next: Track Q, larger natural vacuum amplitudes F_k (non-tracial or non-factor stabilisers) from Q170. PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v171 (loop-results/2026-12-16_1223_trackQ_v171_RESULT.md): natural vacuum amplitudes commute with the modular flow, and coherent control of admissible steps leaves the Genesis output separable across control | A_n. Next: Track B, is the modular flow (which lies in every admissible stabiliser) an inherited clock or schedule datum, or only a symmetry? PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

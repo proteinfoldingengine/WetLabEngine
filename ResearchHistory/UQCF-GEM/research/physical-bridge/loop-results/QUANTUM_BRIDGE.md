@@ -615,3 +615,7 @@ Path-algebra theorem: on every finite-dimensional chain with faithful omega_0 an
 
 ## 2026-12-16 10:23 MST Q170 (superposed next steps)
 A classical mixture of P1b-admissible next steps is a classical shadow: Fix = ∩ B_k, and its iterates converge to the inherited CE onto that admissible algebra. A coherent superposition cannot be formed inside A_n (Kraus-gauge dependent). Coherent control needs a supplied control register (a basis identified with steps) and supplied vacuum amplitudes F_k in B_k' ∩ A_n. Under naturality with scalar stabiliser fixed points, F_k = lambda_k 1, and the interference lambda_1 conj(lambda_2) rho cannot detect which steps are superposed. A step-dependent witness needs a datum that breaks the stabiliser torus. Larger natural F_k (non-tracial or non-factor cases): OPEN. Local, unreviewed. See 2026-12-16_1023_trackQ_v170_RESULT.md.
+
+
+## 2026-12-16 12:23 MST Q171 (natural amplitudes, modular flow)
+The modular flow lies in every admissible stabiliser, so natural (chi = 1) vacuum amplitudes commute with the Genesis density d. Coherent control of two admissible steps on c (x) d then gives an output that is separable across control | A_n (contraction = average of two unitaries, eigen-decomposition per modular eigenspace). Non-tracial omega_n makes modular projections derived natural amplitudes, so the amplitude class depends on the step, but the values and the register stay supplied. Closes the Q170 OPEN item for chi = 1. Common non-trivial characters: OPEN. Local, unreviewed. See 2026-12-16_1223_trackQ_v171_RESULT.md.

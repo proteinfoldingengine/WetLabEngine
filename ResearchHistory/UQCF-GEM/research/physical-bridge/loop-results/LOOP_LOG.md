@@ -2730,3 +2730,10 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data.
 - Next: Track Q, larger natural F_k from Q170.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+### 2026-12-16 12:23 MST Track Q v171
+- Question: do natural non-scalar vacuum amplitudes (non-tracial or non-factor cases) give a step-dependent quantum witness on the Genesis input?
+- Result: no. Naturality forces a common character (Q171.1). The modular flow is in every admissible stabiliser (Q171.2), so chi = 1 amplitudes commute with d, and the controlled Genesis output is separable across control | A_n (Q171.3). Non-tracial omega_n makes the amplitude class depend on the step, but the values stay supplied (Q171.4). Common non-trivial characters: OPEN. See 2026-12-16_1223_trackQ_v171_RESULT.md.
+- SUPPLIED: control register, amplitude values, mutation data.
+- Next: Track B, is the modular flow an inherited clock or schedule datum?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
