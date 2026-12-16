@@ -1,0 +1,6 @@
+fork 16 independent 4 joint
+{'trees': 85, 'independent': 17401, 'joint': 901, 'unchanged': 901}
+pair covers [(0, 1, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0), (1, 1, 1)]
+orthogonal signs and incoherent mixture identical on all pairs
+four distinct inputs, mean defect (union, left, right) [1/2, 1/4, 1/4]
+symmetric saturation for delta = q**2/(q**2 + 1)
