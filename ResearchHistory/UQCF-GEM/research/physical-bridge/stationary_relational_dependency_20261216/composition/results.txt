@@ -1,0 +1,18 @@
+commuting | distinct ratios 1 | equalities preserved 31 / 31
+sign | distinct ratios 1 | equalities preserved 31 / 31
+imaginary | distinct ratios 1 | equalities preserved 31 / 31
+complex | distinct ratios 1 | equalities preserved 31 / 31
+single change | distinct ratios 2 | equalities preserved 30 / 31
+varying | distinct ratios 270 | equalities preserved 0 / 31
+Pair checks 1632 rectangle checks 97920
+Aligned state, exact mixed-order comparisons 1632
+Opposite occupation may change: orthogonal nonzero orders for 272 pairs
+Feasible occupation and overlap cases 303
+Exact alignment: both orders vanish on all 272 pairs
+At d=0 the incoherent mixture also has zero double action
+Alignment 0 | max squared difference / independent maximum 1.135593220
+Alignment 0.90 | max squared difference / independent maximum 0.193955454
+Alignment 0.99 | max squared difference / independent maximum 0.019941814
+Alignment 0.999 | max squared difference / independent maximum 0.001999420
+Alignment 1 | max squared difference / independent maximum 0.000000000
+PASS
