@@ -1,0 +1,11 @@
+Prior origin replay matched
+Fixed comparison | C,D,K spans 3,4,2 | S operator rank 3 | p2 1/2 | Y pair equal on S
+Varying comparison | C,D,K spans 3,4,2 | S operator rank 4 | p2 1225/1262 25/662
+Rational identifications | 32 additional exact checks
+Singular alignment | C,D,K recovered spans 2,2,2 | products allowed
+Separate scaled control | shared span 3 | right span 4 to 3 | product becomes possible
+Independent control | unique rules of sizes 3 and 5 | joint span 7 | shared qubit free
+33 sites | 31 matches | 272 joins | 225 chords each at kappa 1 and 2
+Edge 8-9 | global dimensions 4,4 | after deletion 8,8 | local spans 2,1
+Nine-site direct elimination | aligned 2 | inconsistent 1 | reopened 2
+PASS
