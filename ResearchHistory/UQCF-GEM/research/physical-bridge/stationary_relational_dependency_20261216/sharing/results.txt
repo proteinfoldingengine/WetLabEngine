@@ -1,0 +1,11 @@
+Prior necessity replay matched
+Binary common record | independent outer variables | all three conditional dependencies 441
+Ternary common record | ordinary and conditional outer independence 50
+Existing components | within-group pairs 256 | forced triples 1240 | product counterexamples 4216
+Stronger equality controls | single-component joins 272 | old cross zeros incompatible
+Same occupation statistics | nonzero two-lowering entries 272 | d 472/4489 | z 236/4489 | U=V=0
+NumPy | reciprocal-record states 527 | pair marginals unchanged
+NumPy | product | triples all positive 1240 | positive orientations 7936 | zero 8432
+NumPy | z=m/2 | triples all positive 5456 | positive orientations 16368 | zero 0
+Stronger connected component | positive orientations 16368
+PASS
