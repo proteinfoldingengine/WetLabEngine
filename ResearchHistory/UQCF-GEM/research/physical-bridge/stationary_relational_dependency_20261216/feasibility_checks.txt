@@ -1,0 +1,8 @@
+Symbolic Schur reduction and modulus identity: PASS
+Exact real ceiling sqrt(106), full ceiling sqrt(114), both rank-3 endpoints: PASS
+Exact all-occupation test at 67|w|=10.6: 4 negative quartics, no roots on [16/5,8]
+2048 direct eigenvalue comparisons, 729 feasible: PASS
+12 boundary and missing-entry controls: PASS
+99 positive definite examples, 396 real alternatives excluded: PASS
+At 67|w|=10.6 the normalized eigenvalues are 0.000179241 0.023340634 0.121489687 0.854990438
+PASS

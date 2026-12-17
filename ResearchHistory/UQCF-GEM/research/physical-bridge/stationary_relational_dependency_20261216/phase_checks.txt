@@ -1,0 +1,9 @@
+seed=2026121710 tolerance=5e-10
+Exchange Gram matrices: 1240 internal and 4216 mixed triangles per case
+3 exact-overlap cases, 128 near-overlap cases: PASS
+256 combinations at common entry magnitudes: PASS
+48 states x 272 pairs, all supports and five cycle products: PASS
+2 expanded 306-string states with 272 independently reduced pairs each: PASS
+2 conjugate controls, including all 32640 disjoint cross-pair comparisons: PASS
+Maximum checked residual 5.31e-13
+PASS
