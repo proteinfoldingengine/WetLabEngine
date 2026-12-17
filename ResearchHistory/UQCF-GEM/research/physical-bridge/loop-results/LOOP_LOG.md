@@ -2882,3 +2882,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: S4 (NEW ASSUMPTION, Q180.2-3 only); dilation isometries; record error; test data.
 - Next: Track A. Freeze B105 and Q180 into N with a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 07:24 MST Track A v120
+- Question: freeze B105 and Q180 into N.
+- Result: frozen as C-Q180. (a) The end-to-end channel is E_{A_n} for every admissible path. (b) Inherited time is the strict-pruning ordinal, 0 ≤ k ≤ h(L_0), placement quotiented by B99. (c) No duration (the two canonical traces disagree, also at h = 1). (d) The record chain is classical-shadow (Jones projections, C^{k+1}). (e) Under S4, perfect records give no interference or no-cloning witness. 6/6 hand mutations. N unchanged; (4) OPEN (supplied refinement rule). See 2026-12-17_0724_trackA_v120_RESULT.md.
+- SUPPLIED: mutation data M1–M6; S4, u, γ as NEW ASSUMPTION / SUPPLIED.
+- Next: Track Q. Minimality of S4 among the bridge candidates: is any weaker postulate enough to give a non-commutative record?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
