@@ -1,0 +1,8 @@
+33-site equal-weight tree, 33 distinct roles: PASS
+Six zero one-site partial traces, inertia (31,33) at shifts -3,0,3: PASS
+Exact certificate: positive proposal, square residual < 0.001 in Frobenius norm
+15 nonzero pair scores with distinct absolute values, unnormalized gap > 1.98: PASS
+Pair scores in lexicographic order, rounded: -0.074235 -0.404657 -0.053192 -0.579260 0.109365 -0.045997 -0.223025 -0.078216 -0.581606 -0.289480 -0.026219 -0.265619 -0.271522 -0.210505 -0.061784
+Numerical orthogonality, distance one and 12 maximally mixed singles: PASS
+Exact group bounds 14/16 and 15/17, path polynomial and threshold example: PASS
+PASS
