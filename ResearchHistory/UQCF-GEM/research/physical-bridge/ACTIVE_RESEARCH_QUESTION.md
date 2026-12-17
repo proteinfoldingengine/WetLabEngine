@@ -456,3 +456,6 @@ Last run: Track A v119 (loop-results/2026-12-17_0316_trackA_v119_RESULT.md): fro
 
 
 Last run: Track Q v179 (loop-results/2026-12-17_0423_trackQ_v179_RESULT.md): M_s can be proper and non-commutative, and a factorial M_s gives a derived bipartition. Both inherited states are product across it, so there is no entanglement witness, only H2. Next: Track B (timing: does any inherited datum fix the step count or placement?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track B v105 (loop-results/2026-12-17_0518_trackB_v105_RESULT.md): only the strict-pruning ordinal is inherited (k ≤ h(L_0)); the count, placement and duration are not. Next: Track Q (is the provenance record chain classical-shadow?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

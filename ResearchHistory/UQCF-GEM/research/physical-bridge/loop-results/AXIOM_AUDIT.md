@@ -375,3 +375,7 @@ The inherited data at depth n are the realized chain plus omega_0, so the endoge
 
 ## 2026-12-17 01:21 MST B104 (chain order in L_0)
 Inherited: only the inclusion order of L_0 (and its covers). P1 and P1b admit every chain in L_0 (Takesaki, since sigma^(omega_0) lies in Aut(A_0, omega_0)), and P1's contraction monotones are zero at omega_0. The level order is inherited iff L_0 is totally ordered. A nontrivial total L_0 exists (C^3, omega_0 = (a, a, b)), which closes B103's open limit. Otherwise the chain choice is a physically motivated postulate with a named standard analogue (MaxEnt / minimum relative-entropy loss), and its sign is not inherited (C^4 counterexample). Timing: OPEN. Local, unreviewed. See 2026-12-17_0121_trackB_v104_RESULT.md.
+
+
+### 2026-12-17 05:18 MST B105 (timing part of (4))
+Only the strict-pruning ordinal is inherited (k ≤ h(L_0)). Count (unless h(L_0) ≤ 1), placement (B99) and duration (two canonical traces disagree) are supplied. Path independence of the total channel: DERIVED (Takesaki uniqueness). Classification of a step-count/duration rule: unjustified stipulation unless postulated with a named analogue; no inherited global schedule found in P1. See loop-results/2026-12-17_0518_trackB_v105_RESULT.md.

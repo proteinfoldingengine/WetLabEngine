@@ -2866,3 +2866,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: phi (NEW ASSUMPTION); test data.
 - Next: Track B, the timing part of (4). Does any inherited datum (L_0, R, M_s) bound or fix the number or placement of steps, or is the step count purely supplied?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 05:18 MST Track B v105
+- Question: does any inherited datum fix the number or placement of steps (timing part of (4))?
+- Result: only the ordinal is inherited, with k ≤ h(L_0). The end-to-end channel is E_{A_n} whatever the path (Takesaki uniqueness), so the count lives only in the record chain. Every k from 0 to h(L_0) is admissible; placement is quotiented by B99; the two canonical trace entropies give step weights with opposite sign and different support (C^3), so no duration is inherited. Non-commutative sign: OPEN. See 2026-12-17_0518_trackB_v105_RESULT.md.
+- SUPPLIED: phi (R remark only); test data.
+- Next: Track Q. Is the provenance record chain classical-shadow, or does it admit a non-commutative realization?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
