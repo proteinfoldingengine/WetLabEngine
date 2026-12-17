@@ -2954,3 +2954,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: worked examples; path-dependent φ_i; non-natural central weights; naturality cited (C-Q169).
 - Next: Track Q. Is the naturality hypothesis itself inherited (does L_0 = Fix(Aut) force E to be natural), or is it supplied?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 16:21 MST Track Q v185
+- Question: is naturality of the preserving CE E inherited from P1b and L_0 = Fix(Aut), or supplied, and when does naturality force a unique E?
+- Result: INHERITED whenever Q184.3 uniqueness holds (including all faithful omega_0), by conjugation E^α = α^{-1} ∘ E ∘ α; SUPPLIED (or vacuous without fixing E) outside Q184.3. A G_{A_n}-natural preserving CE always exists in finite dimension by Haar averaging, and is unique iff G_{A_n, z_i} acts transitively on the minimal central projections of B_i for every null block z_i (equal summand sizes in B_i is necessary, sufficient for z_i ∈ Z(A_0), not sufficient for z_i ∉ Z(A_0), witness M_2 ⊕ C). Closes the Q183/Q184/B107 finite-dimensional naturality-uniqueness OPEN item. C-Q182 ladder unchanged. 4 hand checks. See 2026-12-17_1621_trackQ_v185_RESULT.md.
+- SUPPLIED: worked examples; naturality outside Q184.3 and residual null-block central orbit weights.
+- Next: Track A. Fold Q184, B107 and Q185 into C-Q182 R1 (exact finite-dimensional CE uniqueness, naturality-inheritance split, and naturality-uniqueness criterion) with a mutation self-check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

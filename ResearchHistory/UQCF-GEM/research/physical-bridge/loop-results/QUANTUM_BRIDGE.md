@@ -667,3 +667,7 @@ Without faithfulness the Genesis receiver state is still omega_0|A_n on every pa
 
 ## 2026-12-17 14:17 MST Q184 (exact uniqueness criterion for the preserving CE)
 In finite dimension a preserving CE is E = ⊕_i id ⊗ φ_i on z_i A_0 z_i = M_{k_i} ⊗ B_i. It is unique iff every minimal central z_i of A_n with omega_0(z_i) = 0 has B_i = C z_i. The residual freedom is a supplied state on null-block relative commutants (possibly non-commutative), and omega_0 cannot see it. The ladder is unchanged. Local, unreviewed. See 2026-12-17_1417_trackQ_v184_RESULT.md.
+
+
+## 2026-12-17 16:21 MST Q185 (naturality of E: inherited vs supplied, and exact uniqueness under naturality)
+G_{A_n}-naturality of the step CE E is DERIVED whenever Q184.3 uniqueness holds (including every faithful omega_0), by conjugation E^α = α^{-1} ∘ E ∘ α. Outside Q184.3, P1b + L_0 does not force naturality (except vacuously when every null B_i is commutative and G_{A_n}-trivial, where E still stays non-unique). A G_{A_n}-natural preserving CE always exists in finite dimension by Haar averaging, and is unique iff G_{A_n, z_i} acts transitively on the minimal central projections of B_i for every null block z_i (equal summand sizes in B_i is necessary, sufficient when z_i ∈ Z(A_0), and not sufficient when z_i ∉ Z(A_0), witness M_2 ⊕ C). Closes the Q183/Q184/B107 finite-dimensional naturality-uniqueness OPEN item; ladder unchanged. Local, unreviewed. See 2026-12-17_1621_trackQ_v185_RESULT.md.

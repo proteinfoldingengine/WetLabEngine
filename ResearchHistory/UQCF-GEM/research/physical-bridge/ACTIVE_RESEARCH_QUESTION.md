@@ -489,3 +489,6 @@ Last run: Track Q v184 (loop-results/2026-12-17_1417_trackQ_v184_RESULT.md): an 
 
 
 Last run: Track B v107 (loop-results/2026-12-17_1521_trackB_v107_RESULT.md): the P1b null-block freedom hides no schedule or dispatcher. Inner naturality forces tracial φ_i on factor blocks, and every path-dependent choice is a forbidden import. Next: Track Q (is naturality of E inherited or supplied?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v185 (loop-results/2026-12-17_1621_trackQ_v185_RESULT.md): naturality of E is INHERITED under Q184.3 uniqueness (including all faithful omega_0) and SUPPLIED outside it; a natural preserving CE always exists in finite dimension (Haar average) and is unique iff G_{A_n, z_i} acts transitively on minimal central projections of B_i for every null block z_i. Next: Track A (fold Q184, B107 and Q185 into C-Q182 R1 with a mutation self-check). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
