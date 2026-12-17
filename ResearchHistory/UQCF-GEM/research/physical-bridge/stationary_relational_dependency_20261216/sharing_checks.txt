@@ -1,0 +1,12 @@
+I(A:C), I(A:C|B), lower bound in bits
+independent outer [0.         0.01405158 0.0051937 ]
+conditionally independent [0.01041248 0.         0.0051937 ]
+119 classical completions: PASS
+noncommuting middle [0.         0.00408083 0.00372013]
+three-valued middle: both zero, PASS
+120 complex states, including 60 low-rank states: PASS
+33-site logical groups eps=0, I=0
+33-site logical groups eps=0.001, I=6.643024649e-05
+33-site logical groups eps=0.0001, I=6.536128399e-07
+33-site logical groups eps=1e-05, I=6.525828544e-09
+PASS
