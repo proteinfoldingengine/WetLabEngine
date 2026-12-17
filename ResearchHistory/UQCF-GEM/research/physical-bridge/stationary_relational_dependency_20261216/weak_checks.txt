@@ -1,0 +1,12 @@
+Exact adjugate, gap, and characteristic polynomial identities: PASS
+Certified by rational arithmetic: 0.761253 < gap < 0.761254
+Certified by rational arithmetic: 0.761143 < gap < 0.761144
+Exact crossing bracket B: (0.3680860091, 0.3680860092)
+Exact crossing bracket A: (0.3681816512, 0.3681816513)
+Inherited gap 0.7611940299
+Spectrum [0.00574255 0.05589552 0.11366043 0.82470149]
+A gaps [0.92809645 0.76125302 0.9594624  0.99996646] loop real part 2.32535466377e-06
+B gaps [0.92777575 0.76114381 0.95977251 0.99996687] loop real part 2.37210697504e-06
+102 pairs, all four rays misaligned on both groups: PASS
+192 general cases and rephasings, 6 repeated-level controls: PASS
+PASS

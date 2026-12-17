@@ -1,0 +1,13 @@
+seed=2026121708 tolerance=2e-09 eigenvalue grouping=1e-10
+Random spectra including repeats and kernels: 648 aligned controls, 192 weak constructions: PASS
+Common descending spectrum [0.87 0.07 0.04 0.02]
+0 weak, gaps [0.89552239 0.         0.         0.89552239]
+1 weak, gaps [0.89806093 0.23500751 0.         0.88379332]
+2 weak, gaps [0.90609314 0.         0.70264646 0.70264646]
+3 weak, gaps [0.92039051 0.60397913 0.60397913 0.60397913]
+Earlier matched triple with the same diagonal and spectrum
+eps=0.001 gaps [0.99965567 0.04411997 0.99960402 0.04300501]
+eps=1e-05 gaps [0.99965501 0.004413   0.99965451 0.00430143]
+eps=1e-07 gaps [9.99655e-01 4.41300e-04 9.99655e-01 4.30140e-04]
+128 additional fixed-marginal matrices, including 64 boundary cases: PASS
+PASS
