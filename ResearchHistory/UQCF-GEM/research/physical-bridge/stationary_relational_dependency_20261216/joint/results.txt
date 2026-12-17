@@ -1,0 +1,12 @@
+Prior compatibility replay matched
+Single-value controls | 257 d and 257 Z product spectra | 257 separable Z tests
+Rational pairs in joint region 4225 | uniform spectral gap exceeds 1984/2706867
+p range [0.237103633, 0.238805970]
+Z range [0.039800995, 0.059701493]
+Sharp-region pairs [neither, entanglement only, no product only, both] 7514 259 259 319
+Example p Z 119/500 1/20 | feasible witness spectrum 51027/67000 169/1000 69/1000 27/67000
+Example all completions | lambda3 >= 0.059206612 | lambda4 <= 0.000402985
+Example exact minimum native negativity, rounded 0.002867279
+PASS
+NumPy | complex states 4096 | zero exchange subset 2048 | padded isometries 4096 | PASS
+NumPy | product crossings 1406 | forbidden-side checks 130 | PASS
