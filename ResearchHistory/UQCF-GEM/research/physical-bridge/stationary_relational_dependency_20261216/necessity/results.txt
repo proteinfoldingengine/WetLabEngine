@@ -1,0 +1,14 @@
+Prior joint-organization replay matched
+Original equations 31 | Gram entries constant on the whole triangle 1089
+Cross-pair identities 272 | original product p Z 944/4489 0
+Number-preserving data | product spectra certified 4257
+Same d and w=0 | forced Z example 1/20 | product-completion Z 2023/17018
+Sign average | all 12 off-diagonal positions vanish
+Conditional data | fixed d,U,V 119/1000 17/5000 17/2500
+Feasible Z interval [0.037837570, 0.076966849]
+Removing either conditional magnitude permits Z=0 | removing d permits (2ab,0)
+Uniform control without fixed d | rational inequalities verified
+NumPy | product spectra 2048 | conditional disks 2048 | interior, boundary, exterior verified
+NumPy | 289 product-spectrum crossings with positive partial transpose
+NumPy | 2 fixed-d single-modulus product crossings
+PASS
