@@ -2946,3 +2946,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: worked examples; φ_i on null blocks.
 - Next: Track B. Is the choice of φ_i on null blocks, if made path-dependent, an inherited-schedule or dispatcher import (forbidden-list check)? Or fold into the audit's P1b entry.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 15:21 MST Track B v107
+- Question: does the P1b null-block freedom (Q184) hide a schedule or dispatcher?
+- Result: no. Inner ω_0-preserving automorphisms that fix A_n force φ_i to be tracial on every factor block of B_i. Any path-dependent choice fails the clock, basis, target-address or supplied-accessibility check. AXIOM_AUDIT P1b entry updated. 3 hand checks. See 2026-12-17_1521_trackB_v107_RESULT.md.
+- SUPPLIED: worked examples; path-dependent φ_i; non-natural central weights; naturality cited (C-Q169).
+- Next: Track Q. Is the naturality hypothesis itself inherited (does L_0 = Fix(Aut) force E to be natural), or is it supplied?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

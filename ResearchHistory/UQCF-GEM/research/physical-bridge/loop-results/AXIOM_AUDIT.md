@@ -383,3 +383,7 @@ Only the strict-pruning ordinal is inherited (k ≤ h(L_0)). Count (unless h(L_0
 
 ### 2026-12-17 09:23 MST B106 (forbidden-import check on S4⁻)
 The encoding J of S4⁻ passes dispatcher, clock (iff stutter-blind), measurement and network (R = A_n' ∩ A_0) checks, and fails the inserted-copy-gate / accessibility check (I(C:R) goes from 0 to > 0; γ supplied). S4 fails the same way. Classification: unjustified stipulation as a bridge premise; as a NEW ASSUMPTION its standard analogue is a classical-quantum encoder. P1 contains no hidden copy. Local, unreviewed. See loop-results/2026-12-17_0923_trackB_v106_RESULT.md.
+
+
+### 2026-12-17 15:21 MST B107 (P1b residual freedom: null-block states)
+P1b follows from standard quantum theory. Its only freedom (Q184) is the states φ_i on relative commutants of null blocks of A_n, and omega_0 cannot see them. Under inner naturality, φ_i is tracial on every factor block of B_i. Central weights are fixed only by outer omega_0-symmetries where they exist. Classification: the path-constant natural choice is a physically motivated convention (maximally mixed on an unpopulated sector); any path-dependent choice is an unjustified stipulation (fails clock B105.4, basis, target address, or supplied accessibility). P1b hides no inherited schedule or dispatcher. Local, unreviewed. See loop-results/2026-12-17_1521_trackB_v107_RESULT.md.

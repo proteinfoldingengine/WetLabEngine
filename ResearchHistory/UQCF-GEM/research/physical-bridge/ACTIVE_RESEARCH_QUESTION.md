@@ -486,3 +486,6 @@ Last run: Track A v122 (loop-results/2026-12-17_1317_trackA_v122_RESULT.md): fro
 
 
 Last run: Track Q v184 (loop-results/2026-12-17_1417_trackQ_v184_RESULT.md): an exact finite-dimensional uniqueness criterion for the preserving CE (unique iff every null central block of A_n has a trivial relative commutant). The residual freedom is supplied and omega_0-invisible. Next: Track B (does P1b's null-block freedom hide a schedule or dispatcher?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track B v107 (loop-results/2026-12-17_1521_trackB_v107_RESULT.md): the P1b null-block freedom hides no schedule or dispatcher. Inner naturality forces tracial φ_i on factor blocks, and every path-dependent choice is a forbidden import. Next: Track Q (is naturality of E inherited or supplied?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
