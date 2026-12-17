@@ -1,0 +1,9 @@
+Latin controls: distance 1, invariant numerators 32 and 64, all permutations PASS
+Spin bound: 48 mixed controls and 12 pure equality cases PASS
+360 orthogonal mixed controls for retained distance PASS
+Omit first 1: universal orthogonal bound 0.999760556, example 0.999920182
+Omit first 16: universal orthogonal bound 0.641791045, example 0.872464343
+Omit first 22: universal orthogonal bound 0.091308165, example 0.627857821
+All proper signatures equal, distance at most 0.017867116
+Exact two-group model, max distance 0.648524208
+PASS
