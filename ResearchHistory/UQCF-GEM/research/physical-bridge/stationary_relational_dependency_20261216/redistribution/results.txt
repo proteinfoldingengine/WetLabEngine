@@ -1,0 +1,12 @@
+before matched | ranks 2 33 35 | kernel 31 1023 1054 | genuinely mixed 0 | liftable pairs 256
+after matched | ranks 33 33 35 | kernel 0 1023 1054 | genuinely mixed 31 | liftable pairs 256
+before weight | ranks 2 33 35 | kernel 31 1023 1054 | genuinely mixed 0 | liftable pairs 256
+after weight | ranks 33 33 35 | kernel 0 1023 1054 | genuinely mixed 31 | liftable pairs 256
+parity sites 3 first degree 2
+parity sites 4 first degree 2
+parity sites 5 first degree 3
+parity sites 6 first degree 3
+parity sites 7 first degree 4
+parity sites 8 first degree 4
+parity sites 9 first degree 5
+PASS
