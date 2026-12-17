@@ -1,0 +1,10 @@
+seed=16122704 trials=24 tolerance=1e-10
+Each trial uses 33 independent frames, one site permutation and all 528 pairs.
+product        component sizes [16, 17], dependent cross pairs 0/272
+diagonal       component sizes [16, 17], dependent cross pairs 272/272
+exchange       component sizes [16, 17], dependent cross pairs 272/272
+joint          component sizes [16, 17], dependent cross pairs 272/272
+sharp-mixture  component sizes [16, 17], dependent cross pairs 272/272
+sharp-pure     component sizes [33], dependent cross pairs 272/272
+singles-only   component sizes 33 singletons, dependent cross pairs 0/272
+PASS

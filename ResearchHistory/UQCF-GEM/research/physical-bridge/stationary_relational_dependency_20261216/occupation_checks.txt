@@ -1,0 +1,14 @@
+64 sharp / nonsharp isospectral comparisons and number-symmetry controls
+At s=8/67, sharp weights (0,1,0), nonsharp (4,59,4)/67
+Pair      joint  common  trace distance  root fidelity  Tr(rho sigma)
+sharp       2       2    0.0597014925   0.9982162751  0.8841612831
+shared      3       1    0.0597014925   0.9981028006  0.8841612831
+disjoint    4       0    0.0597014925   0.9981028006  0.8849097366
+Reflected even distance 0.0071166243, shared weight 0.0597014925 vs 0
+Difference determinants shared 0, disjoint 1.40045661421e-07
+Weighted trace norm at 1/3: shared 0.3383473235, disjoint 0.3383307533
+32 matched distances, 99 diagnostic weights pass
+64 mixed disjoint minimizers, root fidelity 0.7611940299
+Unequal spectra, joint 4, common 0, D=0.6101886897, F=0.7623156360
+256 general complex pairs, spin flip, ranks and overlap bounds pass
+Seed 16122705. Absolute tolerance 1e-10. PASS

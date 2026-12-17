@@ -1,0 +1,12 @@
+Fixed cut                Var(N)      I(bits)   D(product)         C_H
+product             0.210291824  0.000000000  0.000000000  0.000000000
+diagonal            0.238000000  0.020618490  0.027708176  0.131760593
+exchange            0.210291824  0.021572110  0.052572956  0.105145912
+joint               0.238000000  0.051888674  0.063854088  0.131760593
+sharp-mixture       0.000000000  0.527642326  0.210291824  1.000000000
+sharp-pure          0.000000000  1.055284652  0.429408016  1.000000000
+Five sites, pure W: 30 complements at 1, 150 omissions pass; max omitted C_H/(1-r)=1.000000000
+Five sites, two-group mixture: 30 complements at 1, 150 omissions pass; max omitted C_H/(1-r)=1.000000000
+Five sites, partial complex exchange: 30 complements at 1, 150 omissions pass; max omitted C_H/(1-r)=1.000000000
+33-site pure W, site 1 omitted: p=q=6264/12529, C_H=1-r=12528/12529 (0.999920185170)
+PASS
