@@ -1,0 +1,13 @@
+Exhaustive equality systems, unordered cuts checked: 1098 15834
+Sites, equalities, recovered sizes, free unordered cuts: 33 31 (16, 17) 1
+Relabelings, single joins, further single deletions: 1000 272 31
+Group weights: 8/67 59/67
+independent | Gram entries checked 1089 | nonzero occupation covariance pairs 0 | flip word sign on 272 pairs +
+correlated | Gram entries checked 1089 | nonzero occupation covariance pairs 272 | flip word sign on 272 pairs +
+changed operators | Gram entries checked 1089 | nonzero occupation covariance pairs 0 | flip word sign on 272 pairs -
+Two lowering orders, exact overlaps and commutator norms checked: 816
+Alternating blocks, differing matrix-unit words, tested: 1 0 8
+Alternating blocks, differing matrix-unit words, tested: 2 0 32
+Alternating blocks, differing matrix-unit words, tested: 3 0 128
+Alternating blocks, differing matrix-unit words, tested: 4 8 512
+PASS
