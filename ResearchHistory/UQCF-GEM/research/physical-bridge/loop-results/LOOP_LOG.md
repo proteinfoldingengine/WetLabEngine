@@ -2793,3 +2793,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data M1–M6.
 - Next: Track Q. Does the program inherit a second functional (for example, the receiver's reference state or an inherited Hamiltonian) whose density does not commute with d_n? Or is the second functional the smallest added postulate? Test minimality against the other candidates.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-16 20:21 MST Track Q v175
+- Question: does the inherited chain A_0 ⊃ ... ⊃ A_n with omega_0 supply a second functional whose density does not commute with d_n?
+- Result: no. The densities d_m and centers Z(A_m) commute pairwise and do not depend on the trace gauges (Q175.1). Relative-commutant centers partly commute with them (Q175.2). The non-commuting second functional is a NEW ASSUMPTION. M1: dropping P1b makes the densities fail to commute, at the B102 address cost. Open: chain-natural elements of the relative commutants; minimality of the postulate. See 2026-12-16_2021_trackQ_v175_RESULT.md.
+- SUPPLIED: mutation data M1–M5.
+- Next: Track A. Freeze Q175 into N as C-Q175, with a mutation self-check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
