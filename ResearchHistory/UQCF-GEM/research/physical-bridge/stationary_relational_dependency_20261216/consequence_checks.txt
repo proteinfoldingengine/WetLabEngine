@@ -1,0 +1,12 @@
+seed=16122702 tolerance=1e-10
+joint        minimum eigenvalue 2.6492537e-05 BC distance 0.075281920
+diagonal BC  minimum eigenvalue 2.6492537e-05 BC distance 0.026514146
+d only       minimum eigenvalue 2.6492537e-05 BC distance 0.000000000
+weaker Z     minimum eigenvalue 2.6492537e-05 BC distance 0.000000000
+previous     minimum eigenvalue 0.00020149254 BC distance 0.000000000
+Z only       minimum eigenvalue 1.5512485e-05 BC distance 0.000000000
+Six full-rank examples x 13 phase conventions
+Site checks 128 complex completions, 72 direct traces, 272 pairs, 16 collective
+Explicit symmetric-register pair checks 140
+Maximum absolute residual 3.34e-16
+PASS
