@@ -1,0 +1,10 @@
+Prior intrinsic audit replay matched
+Grid points 258 | Schur checks 4386
+p             D_max     I_min     I_max   I_max(w=0)  (information in bits)
+0             0.648524  0.527642  1.055285    0.527642
+8/67          0.562161  0.093297  0.527642    0.398398
+944/4489      0.420584  0.000000  0.313244    0.296302
+16/67         0.238806  0.023430  0.262236    0.262236
+Constant-diameter control | same-p diameter 944/4489 on [0,944/4489]
+PASS
+NumPy diagnostic | states 4224 | endpoint pairs 66 | PASS
