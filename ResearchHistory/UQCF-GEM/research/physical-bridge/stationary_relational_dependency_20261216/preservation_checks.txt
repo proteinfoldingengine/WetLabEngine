@@ -1,0 +1,11 @@
+seed=16122700 tolerance=1e-10
+a=0.020000000 random=256 mixtures=33 phases=33 both_sep=0.078400000 product=0.159600000 one_sep=0.179200000 diameter=0.280000000
+a=0.119402985 random=256 mixtures=33 phases=33 both_sep=0.420583649 product=0.429408016 one_sep=0.534553929 diameter=0.648524208
+a=0.285714286 random=256 mixtures=33 phases=33 both_sep=0.816326531 product=0.655835584 one_sep=0.859917217 diameter=0.903507903
+a=0.450000000 random=256 mixtures=33 phases=33 both_sep=0.990000000 product=0.744993719 one_sep=0.992493719 diameter=0.994987437
+a=0.500000000 random=256 mixtures=33 phases=33 both_sep=1.000000000 product=0.750000000 one_sep=1.000000000 diameter=1.000000000
+Balanced Bell exception, distance=1 outside exact-one sector
+Direct 5-site partial traces = 96
+33-site analytic reduction, 272 pairs x 4 differences, product check on all
+Maximum absolute residual 2.67e-13
+PASS
