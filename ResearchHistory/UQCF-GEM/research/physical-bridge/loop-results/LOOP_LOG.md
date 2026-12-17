@@ -2842,3 +2842,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: test weights and counterexample rules only.
 - Next: Track Q. Does the Q177 second functional (H2) orient that variational rule, so that one postulate serves both the chain-order gap and the quantum bridge?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 02:16 MST Track Q v178
+- Question: does the Q177 second functional phi orient the B104 chain-choice rule?
+- Result: partly. phi enlarges the candidates to L_0^phi = Fix(Stab(phi)). R(B) = D(phi|_B || omega_0|_B) is monotone, in the direction P1 already fixes. The minimal sufficient expected subalgebra M_s (Petz) gives a canonical unsigned lossless cut, which breaks the C^4 tie in a way that depends on phi. Choosing among lossless covers, the sign below M_s, and the timing are still supplied. In M_2 with non-commuting phi, M_s = A_0: the witness and the order cue separate. One postulate does not close both gaps. See 2026-12-17_0216_trackQ_v178_RESULT.md.
+- SUPPLIED: phi (NEW ASSUMPTION from Q177.3); test data.
+- Next: Track A, freeze B104 and C-Q178 into N with a mutation self-check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

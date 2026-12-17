@@ -643,3 +643,7 @@ Along endogenous chains, H_n = Aut(A_0, omega_0) contains Ad u for every u in th
 
 ## 2026-12-17 00:22 MST Q177 (stabilizer criterion and placement of the candidate postulates)
 Added data S gives a witness among singled-out elements iff Fix(Stab_(H_n)(S)) is non-commutative. An unlabelled non-admissible address C*(sigma_x) on non-tracial M_2 still leaves Fix = C*(d) (label swap), so it gives no witness. A second functional phi with [d_phi, d_omega] ≠ 0 is an H2 realization with a natural E, and it is the least non-forbidden addition found. A coherent superposition of sources implies it with an extra phase and is void across central sectors. A non-CE step reduces to the C-Q176 case through its fixed-point CE (Frigerio), or else it is H3*. Minimality: OPEN; H2 and H3* stay incomparable (v27). Local, unreviewed. See 2026-12-17_0022_trackQ_v177_RESULT.md.
+
+
+## 2026-12-17 02:16 MST Q178 (does the second functional orient the chain?)
+phi gives L_0^phi ⊇ L_0, the monotone R(B) = D(phi|_B || omega_0|_B) (direction already fixed by P1), and an unsigned lossless cut at the minimal sufficient sigma^(omega_0)-invariant algebra M_s, which contains the cocycles [Dphi:Domega_0]_t (Petz). The cut breaks the B104 C^4 tie in a way that depends on phi. Choosing among lossless covers, the sign below M_s and the timing are still supplied. In M_2 with [d_phi, d_omega] ≠ 0, M_s = M_2, so the H2 witness and the order cue separate. Open: can M_s be proper and non-commutative at the same time? Local, unreviewed. See 2026-12-17_0216_trackQ_v178_RESULT.md.

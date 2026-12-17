@@ -447,3 +447,6 @@ Last run: Track Q v177 (loop-results/2026-12-17_0022_trackQ_v177_RESULT.md): sta
 
 
 Last run: Track B v104 (loop-results/2026-12-17_0121_trackB_v104_RESULT.md): the inherited data order the endogenous chains in L_0 only by inclusion. The level order is inherited iff L_0 is totally ordered, which happens nontrivially (C^3, weights (a, a, b)). Otherwise the chain choice is a supplied variational rule whose sign is not inherited. Timing is still OPEN. Next: Track Q (does the Q177 second functional orient that rule?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v178 (loop-results/2026-12-17_0216_trackQ_v178_RESULT.md): the second functional phi orients the chain only at a canonical lossless cut M_s (Petz minimal sufficient algebra), plus a monotone in the direction P1 already fixes. Choosing among lossless covers, the sign below M_s and the timing are still supplied. In M_2 the witness and the cut separate. Next: Track A freezes B104 and C-Q178. PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
