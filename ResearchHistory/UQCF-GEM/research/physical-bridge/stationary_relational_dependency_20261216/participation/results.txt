@@ -1,0 +1,10 @@
+Prior sharing replay matched (standard library)
+Intrinsic family | dim V 47 | dim N 14 | ideal dimensions 3,3,8 | links AS,SB
+Full-rank controls | neither 1 | AS only 10 | SB only 10 | both 100
+33 sites | original product allowed | joined alternatives 272 | vacuum and ray pass
+Joined support | 33 injective reductions | negative minors 0 at vacuum, 528 at each positive test weight
+Relative orientation | 9 aligned, vacuum allowed | 36 misaligned, no state
+Three-level shared element | 96 checks | both forced 16 | product 32 | incompatible 48
+Nonparallel axes | Hermitian ranks 8/9 and 8/16 | two states, all pairs P_sym/3
+Parallel axes | Hermitian ranks 6/9 and 6/16 | product 000 allowed
+PASS
