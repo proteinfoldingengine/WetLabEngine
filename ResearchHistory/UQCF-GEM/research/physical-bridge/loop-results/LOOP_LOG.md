@@ -2769,3 +2769,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data; trace gauge.
 - Next: Track B, does the M3 route (P1b retracted, non-commuting d_n and h) need a supplied target address or schedule, or is a non-modular-invariant step derivable?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-16 17:14 MST Track B v102
+- Question: does a non-modular-invariant step (P1b retracted, the P1d route) need a supplied target address or schedule?
+- Result: yes, it needs an address. Naturality lemma: any rule that uses only (A_n, omega_n) returns an Aut(A_n, omega_n)-fixed, hence P1b-admissible, subalgebra. The address cannot be read downstream inside A_n, and s_0 cannot replace it. Random averaging is not a pruning step (M5). With degenerate omega_n, some P1b-admissible steps also need an address (M4): the endogenous-launch condition is Aut-fixedness. Cross-level visibility: OPEN. See 2026-12-16_1714_trackB_v102_RESULT.md.
+- SUPPLIED: mutation data M1–M5; the pure-Schmidt example.
+- Next: Track Q. Using B102, test whether the Aut-fixed (natural) steps admit any quantum witness, or whether they all lie in the classical-shadow class (C-Q164/C-Q173 pattern).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

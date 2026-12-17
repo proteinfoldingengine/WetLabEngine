@@ -363,3 +363,7 @@ The Q169 vertex-sequence structure is fixed by the inclusion matrices and reads 
 
 ## 2026-12-16 13:17 MST B101 (modular flow: symmetry, not schedule)
 The modular flow sigma^(omega_n) is DERIVED, restriction-compatible along the chain, fixes every admissible next algebra and commutes with every step CE (uniqueness of the omega-preserving CE). It leaves every state functional invariant, so it selects no step and carries no order. As time it is the Connes–Rovelli thermal time hypothesis: a physically motivated postulate, barred here as a fundamental clock. The step cocycle d_n^(is) h^(-is) lies in A_(n+1)' ∩ A_n and labels a step only after it is chosen. Inherited global schedule in P1: OPEN. Local, unreviewed. See 2026-12-16_1317_trackB_v101_RESULT.md.
+
+
+## 2026-12-16 17:14 MST B102 (non-modular-invariant steps need an address)
+Naturality lemma: a step rule that uses only (A_n, omega_n) returns an Aut(A_n, omega_n)-fixed subalgebra, which is therefore sigma-invariant and P1b-admissible. So a step with P1b retracted (the P1d route) always needs a supplied target address. A modular reading s_0 cannot replace it, and no functional of the step or of the later restricted trajectory can read it. A Haar average over the orbit needs a supplied sampler and is not a conditional expectation (M5). If omega_n is degenerate, some P1b-admissible steps also need an address, so the endogenous-launch condition is Aut-fixedness. Inherited global schedule in P1: OPEN. Local, unreviewed. See 2026-12-16_1714_trackB_v102_RESULT.md.
