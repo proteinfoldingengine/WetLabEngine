@@ -444,3 +444,6 @@ Last run: Track A v118 (loop-results/2026-12-16_2320_trackA_v118_RESULT.md): fro
 
 
 Last run: Track Q v177 (loop-results/2026-12-17_0022_trackQ_v177_RESULT.md): stabilizer criterion. The second functional is the least non-forbidden addition found (an H2 realization). An unlabelled address can be insufficient, and a coherent superposition needs more data. Next: Track B, does any inherited datum order the chains in L_0? PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track B v104 (loop-results/2026-12-17_0121_trackB_v104_RESULT.md): the inherited data order the endogenous chains in L_0 only by inclusion. The level order is inherited iff L_0 is totally ordered, which happens nontrivially (C^3, weights (a, a, b)). Otherwise the chain choice is a supplied variational rule whose sign is not inherited. Timing is still OPEN. Next: Track Q (does the Q177 second functional orient that rule?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
