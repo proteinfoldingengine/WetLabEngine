@@ -639,3 +639,7 @@ Along a P1b chain, the inherited densities d_m and centers Z(A_m) commute pairwi
 
 ## 2026-12-16 22:22 MST Q176 (natural relative-commutant elements are classical)
 Along endogenous chains, H_n = Aut(A_0, omega_0) contains Ad u for every u in the centralizer, so chain-natural elements of R_n = A_(n+1)' ∩ A_n lie in Z(A_0^(omega_0)) = C*(d_0, Z(A_0)). That algebra is commutative and commutes with the Q175 skeleton. Example: M_3 ⊃ C ⊕ M_2 ⊃ C^2 has non-commutative R_1 but commutative natural part. The derived A2 factorization supplies no inherited non-commuting element; using one needs an address or a NEW ASSUMPTION. Local, unreviewed. See 2026-12-16_2222_trackQ_v176_RESULT.md.
+
+
+## 2026-12-17 00:22 MST Q177 (stabilizer criterion and placement of the candidate postulates)
+Added data S gives a witness among singled-out elements iff Fix(Stab_(H_n)(S)) is non-commutative. An unlabelled non-admissible address C*(sigma_x) on non-tracial M_2 still leaves Fix = C*(d) (label swap), so it gives no witness. A second functional phi with [d_phi, d_omega] ≠ 0 is an H2 realization with a natural E, and it is the least non-forbidden addition found. A coherent superposition of sources implies it with an extra phase and is void across central sectors. A non-CE step reduces to the C-Q176 case through its fixed-point CE (Frigerio), or else it is H3*. Minimality: OPEN; H2 and H3* stay incomparable (v27). Local, unreviewed. See 2026-12-17_0022_trackQ_v177_RESULT.md.
