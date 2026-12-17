@@ -659,3 +659,7 @@ The inherited carrier of a chain is its nested Jones projections, which commute.
 
 ## 2026-12-17 10:16 MST Q182 (receiver side: the reachable record is central)
 No effect on A_n carries path information (the receiver state is omega_0|A_n for every path). The part of any record, inherited or S4⁻, that the receiver can reach lies in R ∩ A_n = Z(A_n): commutative and broadcastable. A receiver-side quantum witness needs supplied access beyond A_n plus the inserted copy of B106. Local, unreviewed. See 2026-12-17_1016_trackQ_v182_RESULT.md.
+
+
+## 2026-12-17 12:14 MST Q183 (non-faithful omega_0: no new inherited path datum)
+Without faithfulness the Genesis receiver state is still omega_0|A_n on every path (I(C:A_n) = 0). The extra freedom is a choice of CE that omega_0 cannot see, and it is SUPPLIED. In C^3 naturality forces t = 1/2, and the M_2 masa CE is unique. The C-Q182 ladder is unchanged. Local, unreviewed. See 2026-12-17_1214_trackQ_v183_RESULT.md.

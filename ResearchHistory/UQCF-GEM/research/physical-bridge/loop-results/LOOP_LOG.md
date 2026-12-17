@@ -2922,3 +2922,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data M1–M6; J, S4⁻, S4, u, γ as NEW ASSUMPTION / SUPPLIED.
 - Next: Track Q. Non-faithful omega_0 (M1): does losing endpoint uniqueness create an inherited path datum beyond c?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 12:14 MST Track Q v183
+- Question: does a non-faithful omega_0 (A121 M1) create an inherited path datum beyond c?
+- Result: no. The Genesis receiver state is path-blind without faithfulness. Any two preserving CEs agree under omega_0, so the extra CE choice is omega_0-invisible and SUPPLIED. Naturality forces t = 1/2 in the C^3 example, and the M_2 masa CE is unique. The C-Q182 ladder is unchanged. General uniqueness under naturality: OPEN. See 2026-12-17_1214_trackQ_v183_RESULT.md.
+- SUPPLIED: worked examples; CE selection t; naturality cited as a hypothesis (C-Q169).
+- Next: Track A. Fold Q183 into C-Q182 as a non-faithful remark, with a mutation self-check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

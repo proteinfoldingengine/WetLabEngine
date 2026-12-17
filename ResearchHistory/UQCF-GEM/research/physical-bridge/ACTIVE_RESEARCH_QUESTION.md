@@ -477,3 +477,6 @@ Last run: Track Q v182 (loop-results/2026-12-17_1016_trackQ_v182_RESULT.md): no 
 
 
 Last run: Track A v121 (loop-results/2026-12-17_1124_trackA_v121_RESULT.md): froze C-Q182. Over inherited data the provenance record ladder stops at "none"; the smallest compared postulate S4⁻ is an inserted copy; the receiver reads only Z(A_n). 6/6 mutations. Next: Track Q (non-faithful omega_0: a path datum beyond c?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v183 (loop-results/2026-12-17_1214_trackQ_v183_RESULT.md): a non-faithful omega_0 adds no inherited path datum beyond c. The extra CE choice is omega_0-invisible and supplied; naturality fixes it in the C^3 example. Next: Track A (fold Q183 into C-Q182). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
