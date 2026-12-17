@@ -1,0 +1,13 @@
+seed=2026121702 tolerance=1e-10 singular cutoff=1e-14
+sqrt(br)=0.818721680710596
+Corner tests 36 | opposite-corner equalities 18
+Maximal opposite block coherences 33 x 33 | equalities 2
+Complex random pairs | ranks 4/4 256 | 3/4 128 | 3/3 128
+Opposite pure alternatives F=0.761194029850746 F_flip=1.000000000000000
+Full-rank commuting reference F=0.975461629553111 F_flip=0.975461629553111
+phase=-1.0 t=0.780169814319958 F=0.975461629553111 F_flip=0.996965032878547
+  Least commutator norms on 272 pairs per sign 3.812389254e-05 1.069830699e-05
+phase=1j t=0.690302427962755 F=0.975461629553111 F_flip=0.975461629553111
+  Least commutator norms on 272 pairs per sign 3.795971996e-05 3.795971996e-05
+Maximum absolute residual 3.33e-15
+PASS

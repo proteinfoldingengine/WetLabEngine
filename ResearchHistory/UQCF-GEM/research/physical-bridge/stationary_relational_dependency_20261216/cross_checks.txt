@@ -1,0 +1,13 @@
+seed=16122705 tolerance=1e-10 root cutoff=1e-14
+Sites 1-16 x 17-33 | 272 pairs per case
+F=r at d=0/16 a | min/max site commutator norms 0.0001247580511 0.01120743159
+F=r at d=8/16 a | min/max site commutator norms 0.001061311922 0.03535580156
+F=r at d=16/16 a | min/max site commutator norms 0.001952275107 0.05540860822
+Common inter-parity coherence | least norm 1.132703468e-11
+Controls | all commute 2 | none commute 4 | diagonal gap equalities 3
+Complex full-rank cases | general 64 | shared diagonal 64
+F=r grid size 17 | least commutator norm 0.0001247580511
+Total alternatives 302 | site comparisons 41072
+Root fidelity floor 1-2p | equality at d=0 on minimum pair
+Maximum residual (including norm ratio) 5.31e-11
+PASS

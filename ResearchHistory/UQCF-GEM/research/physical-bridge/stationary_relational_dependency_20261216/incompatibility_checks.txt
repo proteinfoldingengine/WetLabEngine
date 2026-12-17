@@ -1,0 +1,9 @@
+seed=16122706 tolerance=1e-10
+eps=1e-02 F=0.999516461919 global norm=0.0152238806 min local norm=2.06389858e-06
+eps=1e-03 F=0.999995243929 global norm=0.00152238806 min local norm=2.06389858e-07
+eps=1e-04 F=0.999999952447 global norm=0.000152238806 min local norm=2.06389858e-08
+eps=1e-05 F=0.999999999524 global norm=1.52238806e-05 min local norm=2.06389858e-09
+Fixed eps=.01 vs .010001, F=0.99999999999494
+Structured controls and 272-site-pair checks pass
+128 general mixed states and simultaneous basis changes pass
+PASS
