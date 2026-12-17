@@ -2858,3 +2858,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data M1–M6; phi as a NEW ASSUMPTION.
 - Next: Track Q. Can M_s be proper and non-commutative at the same time, that is, a lossless cut that also carries a witness?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 04:23 MST Track Q v179
+- Question: can the lossless cut M_s be proper and non-commutative, and what witness does it carry?
+- Result: yes (M_2 ⊗ M_2, omega_0 = rho ⊗ s, phi = rho' ⊗ s, with rho non-tracial and [rho', rho] ≠ 0: M_s = M_2 ⊗ 1). A factorial M_s gives a bipartition derived from (omega_0, phi), not supplied. But omega_0 and phi are both product across every factorial lossless cut (Takesaki plus Tomiyama), so there is no entanglement witness there. Only the existing H2 noncommutativity remains. Non-factorial and lossy cuts: OPEN. See 2026-12-17_0423_trackQ_v179_RESULT.md.
+- SUPPLIED: phi (NEW ASSUMPTION); test data.
+- Next: Track B, the timing part of (4). Does any inherited datum (L_0, R, M_s) bound or fix the number or placement of steps, or is the step count purely supplied?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

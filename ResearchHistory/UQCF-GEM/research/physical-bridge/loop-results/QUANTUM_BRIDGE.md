@@ -647,3 +647,7 @@ Added data S gives a witness among singled-out elements iff Fix(Stab_(H_n)(S)) i
 
 ## 2026-12-17 02:16 MST Q178 (does the second functional orient the chain?)
 phi gives L_0^phi ⊇ L_0, the monotone R(B) = D(phi|_B || omega_0|_B) (direction already fixed by P1), and an unsigned lossless cut at the minimal sufficient sigma^(omega_0)-invariant algebra M_s, which contains the cocycles [Dphi:Domega_0]_t (Petz). The cut breaks the B104 C^4 tie in a way that depends on phi. Choosing among lossless covers, the sign below M_s and the timing are still supplied. In M_2 with [d_phi, d_omega] ≠ 0, M_s = M_2, so the H2 witness and the order cue separate. Open: can M_s be proper and non-commutative at the same time? Local, unreviewed. See 2026-12-17_0216_trackQ_v178_RESULT.md.
+
+
+## 2026-12-17 04:23 MST Q179 (proper non-commutative lossless cut; no entanglement across a derived factorial cut)
+M_s can be proper and non-commutative (M_2 ⊗ M_2 example; non-tracial omega_0 is required). A factorial M_s gives a bipartition A_0 ≅ M_s ⊗ (M_s' ∩ A_0) derived from (omega_0, phi). For every factorial lossless cut, the omega_0-preserving CE is id ⊗ psi (Tomiyama), so omega_0 and phi are both product across it: no entanglement witness, and only the H2 noncommutativity (D1) remains. Open: non-factorial M_s and lossy cuts. Local, unreviewed. See 2026-12-17_0423_trackQ_v179_RESULT.md.
