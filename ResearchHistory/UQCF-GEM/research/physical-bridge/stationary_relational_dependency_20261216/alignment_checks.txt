@@ -1,0 +1,11 @@
+seed=2026121705, tolerance=1e-10
+s=0.029850746 | distinct eigenvalues 3, mismatches [3, 3], positive [3, 3]
+s=0.000000000 | distinct eigenvalues 3, mismatches [3, 3], positive [2, 2]
+matched spectrum and weights | mismatches [0, 0]
+matched spectrum and weights | mismatches [0, 4]
+one-sided example | whole [4, 0], both sides mismatched on 272 pairs
+31 group states and 8432 cross reductions checked for both moment identities and basis rotations
+20 additional states, 21760 cross-pair rays, all mismatched on at least one side
+least sampled eigenvalue gap 7.18016e-05 | least sampled maximum mismatch 2.16389e-06
+maximum residual 6.69e-16
+PASS

@@ -1,0 +1,11 @@
+seed=2026121703 tolerance=1e-10 | unnormalized conditional blocks
+C=0 control 1 | rank-2 cliques 16,17 | 528 negative partial transposes | largest minimum eigenvalue -2.549180056e-08
+C=0 control 2 | rank-2 cliques 16,17 | 528 negative partial transposes | largest minimum eigenvalue -2.549180056e-08
+Control commutator trace norms | global 0.07611940299 | least of 272 cross pairs 7.062720882e-05
+Directions R,L=1,0 | C rank 2 | local C rank 1 on 0 of 272 pairs
+Directions R,L=0,1 | C rank 2 | local C rank 1 on 0 of 272 pairs
+Directions R,L=1,1 | C rank 1 | local C rank 1 on 0 of 272 pairs
+Directions R,L=1,1 | C rank 2 | local C rank 1 on 1 of 272 pairs
+64 random complex states + 6 controls | both directions and basis changes on 70 group states and 19040 cross pairs
+Maximum residual 4.44e-16
+PASS
