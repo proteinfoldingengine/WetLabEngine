@@ -2930,3 +2930,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: worked examples; CE selection t; naturality cited as a hypothesis (C-Q169).
 - Next: Track A. Fold Q183 into C-Q182 as a non-faithful remark, with a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 13:17 MST Track A v122
+- Question: fold Q183 into C-Q182.
+- Result: frozen as C-Q182 R1 (non-faithful omega_0: no inherited path datum beyond c; the extra CE choice is omega_0-invisible and supplied; the ladder is unchanged). Mutation M4 refuted the Q183.4 wording ("straddles s and 1 − s"). Corrected: freedom sits on central z of A_n with omega_0(z) = 0. Correction appended to the Q183 RESULT; the Q183 conclusion is unchanged. 5/5 mutations. N unchanged; (4) OPEN. See 2026-12-17_1317_trackA_v122_RESULT.md.
+- SUPPLIED: mutation data M1–M5; t, J; naturality cited (C-Q169).
+- Next: Track Q. Does omega_0(z) > 0 for every minimal central z of A_n force a unique preserving CE (finite dimension)?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

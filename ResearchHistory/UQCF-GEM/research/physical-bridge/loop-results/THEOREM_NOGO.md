@@ -374,3 +374,7 @@ Setting as C-Q178. (a) The composite channel of every admissible chain is E_{A_n
 
 ## 2026-12-17 11:24 MST C-Q182 (frozen, local, unreviewed)
 Setting as C-Q180. (a) The only inherited path datum is the classical label c; a non-commutative record needs a supplied encoding J. (b) Strict ladder: none < no-cloning (S4⁻, cq) < interference (S4 + u). (c) J and S4 fail the inserted-copy-gate check (B106). (d) Every effect on A_n is path-blind (I(C:A_n) = 0); the receiver-reachable part of any record is Z(A_n), commutative. (e) Relative to the compared list, the smallest extra postulate is S4⁻, of the copy class; on a derived arena it also needs a non-abelian A_n' ∩ A_0. 6/6 mutations. N unchanged; (4) OPEN. See 2026-12-17_1124_trackA_v121_RESULT.md.
+
+
+## 2026-12-17 13:17 MST C-Q182 R1 (frozen, local, unreviewed)
+Non-faithful omega_0: the Genesis receiver state is omega_0|A_n on every path (P1b only), so I(C:A_n) = 0. A different CE choice is invisible to omega_0 and SUPPLIED. Freedom sits on central z of A_n with omega_0(z) = 0 (corrects Q183.4). Naturality forces t = 1/2 in C^3. The ladder is unchanged; C-Q180(a) uniqueness is not extended. 5/5 mutations. N unchanged; (4) OPEN. See 2026-12-17_1317_trackA_v122_RESULT.md.

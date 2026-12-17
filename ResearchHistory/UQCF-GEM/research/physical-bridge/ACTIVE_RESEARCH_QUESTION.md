@@ -480,3 +480,6 @@ Last run: Track A v121 (loop-results/2026-12-17_1124_trackA_v121_RESULT.md): fro
 
 
 Last run: Track Q v183 (loop-results/2026-12-17_1214_trackQ_v183_RESULT.md): a non-faithful omega_0 adds no inherited path datum beyond c. The extra CE choice is omega_0-invisible and supplied; naturality fixes it in the C^3 example. Next: Track A (fold Q183 into C-Q182). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track A v122 (loop-results/2026-12-17_1317_trackA_v122_RESULT.md): froze C-Q182 R1 (non-faithful omega_0) and corrected Q183.4 (freedom sits on central z with omega_0(z) = 0). 5/5 mutations. Next: Track Q (does omega_0(z) > 0 on every minimal central z force a unique preserving CE?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
