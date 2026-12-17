@@ -379,3 +379,7 @@ Inherited: only the inclusion order of L_0 (and its covers). P1 and P1b admit ev
 
 ### 2026-12-17 05:18 MST B105 (timing part of (4))
 Only the strict-pruning ordinal is inherited (k ≤ h(L_0)). Count (unless h(L_0) ≤ 1), placement (B99) and duration (two canonical traces disagree) are supplied. Path independence of the total channel: DERIVED (Takesaki uniqueness). Classification of a step-count/duration rule: unjustified stipulation unless postulated with a named analogue; no inherited global schedule found in P1. See loop-results/2026-12-17_0518_trackB_v105_RESULT.md.
+
+
+### 2026-12-17 09:23 MST B106 (forbidden-import check on S4⁻)
+The encoding J of S4⁻ passes dispatcher, clock (iff stutter-blind), measurement and network (R = A_n' ∩ A_0) checks, and fails the inserted-copy-gate / accessibility check (I(C:R) goes from 0 to > 0; γ supplied). S4 fails the same way. Classification: unjustified stipulation as a bridge premise; as a NEW ASSUMPTION its standard analogue is a classical-quantum encoder. P1 contains no hidden copy. Local, unreviewed. See loop-results/2026-12-17_0923_trackB_v106_RESULT.md.

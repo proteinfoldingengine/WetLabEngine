@@ -468,3 +468,6 @@ Last run: Track A v120 (loop-results/2026-12-17_0724_trackA_v120_RESULT.md): fro
 
 
 Last run: Track Q v181 (loop-results/2026-12-17_0825_trackQ_v181_RESULT.md): S4 is not minimal for a non-commutative record. S4⁻ (a supplied cq encoding of the classical chain label with non-commuting outputs) is strictly weaker and gives only the no-cloning witness; interference needs S4 plus a supplied phase. Next: Track B (forbidden-import check on S4⁻). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track B v106 (loop-results/2026-12-17_0923_trackB_v106_RESULT.md): the S4⁻ encoding J is an inserted lossy copy of the chain label (fails the copy-gate check; passes dispatcher, clock if stutter-blind, measurement, network). So any non-commutative provenance record over inherited data needs a forbidden-class import. Next: Track Q (receiver side). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

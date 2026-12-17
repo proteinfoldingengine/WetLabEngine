@@ -2898,3 +2898,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: J (S4⁻, NEW ASSUMPTION); S4 and u in comparison only; check data C^3 (a, a, b).
 - Next: Track B. Forbidden-import check on S4⁻: is J a hidden dispatcher or target address?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 09:23 MST Track B v106
+- Question: forbidden-import check on S4⁻ (the encoding J of the chain label).
+- Result: J passes dispatcher, clock (if stutter-blind), measurement and network (with R the relative commutant). It fails the copy-gate check: it raises I(C:R) from 0 (0.4164 nats in the C^3 check), so it is an inserted lossy copy with supplied accessibility γ. S4 fails the same way. So a non-commutative provenance record over inherited data needs a forbidden-class import; S4⁻ is admissible only as a labelled NEW ASSUMPTION. See 2026-12-17_0923_trackB_v106_RESULT.md.
+- SUPPLIED: J, R, γ (comparison only); check data C^3 (a, a, b).
+- Next: Track Q. Receiver side: can an effect on A_n read the path record without an observer-selected measurement?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
