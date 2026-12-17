@@ -655,3 +655,7 @@ M_s can be proper and non-commutative (M_2 ⊗ M_2 example; non-tracial omega_0 
 
 ## 2026-12-17 06:20 MST Q180 (provenance record chain is classical-shadow)
 The inherited carrier of a chain is its nested Jones projections, which commute. With supplied S4, a perfect record is orthogonal, so it gives no receiver-side interference (B105.1) and is broadcastable (no no-cloning witness). A non-commuting record has a supplied nonzero path error. General cross-chain commuting squares: OPEN. Local, unreviewed. See 2026-12-17_0620_trackQ_v180_RESULT.md.
+
+
+## 2026-12-17 10:16 MST Q182 (receiver side: the reachable record is central)
+No effect on A_n carries path information (the receiver state is omega_0|A_n for every path). The part of any record, inherited or S4⁻, that the receiver can reach lies in R ∩ A_n = Z(A_n): commutative and broadcastable. A receiver-side quantum witness needs supplied access beyond A_n plus the inserted copy of B106. Local, unreviewed. See 2026-12-17_1016_trackQ_v182_RESULT.md.

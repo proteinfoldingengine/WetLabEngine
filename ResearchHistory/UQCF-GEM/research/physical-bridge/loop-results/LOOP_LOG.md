@@ -2906,3 +2906,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: J, R, γ (comparison only); check data C^3 (a, a, b).
 - Next: Track Q. Receiver side: can an effect on A_n read the path record without an observer-selected measurement?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 10:16 MST Track Q v182
+- Question: can an effect on A_n read the path record without an observer-selected measurement?
+- Result: no effect on A_n carries path information (I(C:A_n) = 0, since the receiver state is omega_0|A_n for every path). The receiver-reachable part of any record (even S4⁻) lies in Z(A_n), so it is commutative and broadcastable. The central read is canonical but path-blind. A receiver-side witness needs supplied access beyond A_n on top of the inserted copy of B106. See 2026-12-17_1016_trackQ_v182_RESULT.md.
+- SUPPLIED: J (S4⁻) only in Q182.2–Q182.4; check data M_2 ⊗ M_2, C^3 (a, a, b).
+- Next: Track A. Freeze Q181, B106 and Q182 into N with a mutation self-check.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
