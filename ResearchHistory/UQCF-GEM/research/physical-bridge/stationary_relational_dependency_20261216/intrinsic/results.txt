@@ -1,0 +1,15 @@
+Prior redistribution replay matched
+Cut 16 17 | a b 8/67 59/67
+Support dimension 4 | pure span indices [1, 2] | projector (1, 0, 0, 1)
+Range 16/67 | independent state 944/4489 | endpoint optimizers 2
+Fixed zero cross overlaps | minimum rank 2 | minimum span 4 | affine projector (1, 0, 0, 1)
+Opposite pure states | squared trace distance 1888/4489 | p values 0 0
+Contrast dimensions | full 9 | symmetry invariant 1 | one maximally mixed marginal 0
+Channel test | Pauli pairs 9 | epsilon 32/4489 | simultaneous commutant dimension 1
+Three-point control | distances identical | affine dimensions 2 -> 1
+matched | fixed comparisons in both pure-span kernels 30
+Matched words 0..16 | rank on the 31 directions 0 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 31
+weighted | fixed comparisons in both pure-span kernels 29
+Quadratic phases | rank on the 31 directions 0 31
+Independent scalar responses on those directions | 0 -> 1 in both controls
+PASS
