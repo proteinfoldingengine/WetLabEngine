@@ -1,0 +1,9 @@
+Prior collective replay matched
+Exchangeable one-equation controls 12
+Smaller-side incidence | 6585 assignments | 33 distinct frequencies | rank 33/34
+Recovered primitive weights 1^2 through 33^2 | totals 1496 11033
+Joint membership exclusions | 38 overweight | 6 other [(20, 32), (20, 33), (21, 32), (22, 30), (23, 30), (23, 31)]
+Largest weight on smaller side | 61 assignments | always 3 other odd weights
+Cut features | 529 columns including constant | rank >=483 mod 2 on lifted monomials
+Constraint rank >=46 mod 1009 | exact real rank 483 | affine dimension 482
+PASS
