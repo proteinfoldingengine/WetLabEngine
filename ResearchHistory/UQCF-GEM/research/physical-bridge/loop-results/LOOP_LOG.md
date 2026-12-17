@@ -2801,3 +2801,12 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data M1–M5.
 - Next: Track A. Freeze Q175 into N as C-Q175, with a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-16 21:15 MST Track B v103
+- Rotation correction (append-only): the v175 entry's "Next: Track A" was wrong. The rotation is Q, A, Q, B and the previous Track A run was A117, so this run is Track B.
+- Question: is the B102 endogenous-launch condition (Aut(A_n, omega_n)-fixedness) local or global, and does it contain an inherited global schedule?
+- Result: the inherited data force fixedness under the history group H_n, not Aut(A_n, omega_n). H_n can be strictly smaller (explicit C^4 example), so B102's condition is sufficient, not necessary (append-only correction). Along endogenous chains H_n = Aut(A_0, omega_0), so the candidates are L_0 = Fix(Aut(A_0, omega_0)). That is a depth-global constraint fixed by the inherited top, but it reads no counter or future order and does not choose a chain. B102's P1d conclusion stands. Schedule gap OPEN (sharpened). See 2026-12-16_2115_trackB_v103_RESULT.md.
+- SUPPLIED: example weights and test states only.
+- Next: Track Q. Then Track A freezes C-Q175 and B103 together.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
