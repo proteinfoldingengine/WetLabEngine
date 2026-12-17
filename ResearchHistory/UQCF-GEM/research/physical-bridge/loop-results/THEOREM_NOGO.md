@@ -354,3 +354,7 @@ On every finite-dimensional chain with faithful omega_0 and P1b at every step (i
 
 ## 2026-12-16 15:17 MST C-Q172 (frozen, local, unreviewed)
 Finite dimension, faithful omega_n, P1b at step n. A CP controlled map over two admissible steps whose vacuum amplitudes are natural with any common character (Q171.1) gives a separable output on the Genesis input across control | A_n: the modular flow is in every admissible stabiliser, the character fixes one modular weight, the off-diagonal block preserves the d-eigenspaces, and positivity does the rest. Load-bearing: faithfulness, P1b/Takesaki, the Genesis input, CP. 5/5 mutations. N unchanged; (4) OPEN. Open: non-faithful omega_n. See 2026-12-16_1517_trackA_v116_RESULT.md.
+
+
+## 2026-12-16 19:14 MST C-Q174 (frozen, local, unreviewed)
+Finite dimension, faithful omega_n. Natural deterministic steps are Aut(A_n, omega_n)-fixed and therefore P1b-admissible (B102). Every natural element lies in the commutative algebra C*(d_n, Z(A_n)) (Q174). So natural steps carry no noncommutativity, coherence, contextuality, cross-cut entanglement or memory witness. This is the common root of C-Q169, C-Q172 and C-Q173. Load-bearing: naturality, determinism, a single inherited state, faithfulness, finite dimension. 6/6 mutations. N unchanged; (4) OPEN. Open: non-faithful omega_n; minimality of the second-functional postulate. See 2026-12-16_1914_trackA_v117_RESULT.md.
