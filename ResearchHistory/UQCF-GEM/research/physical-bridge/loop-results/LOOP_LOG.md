@@ -2890,3 +2890,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data M1–M6; S4, u, γ as NEW ASSUMPTION / SUPPLIED.
 - Next: Track Q. Minimality of S4 among the bridge candidates: is any weaker postulate enough to give a non-commutative record?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 08:25 MST Track Q v181
+- Question: is S4 the minimal postulate for a non-commutative provenance record?
+- Result: no. Every inherited path-dependent datum is the classical label c, so a supplied encoding J is irreducible. S4⁻ (a cq encoding of c with non-commuting outputs) is strictly weaker than S4 and gives the no-cloning witness only (positive supplied error). Interference needs S4 plus a supplied phase u. The relative commutant can host R but never J. A non-CE step drops P1b, so it is excluded. Minimality only relative to the listed candidates. See 2026-12-17_0825_trackQ_v181_RESULT.md.
+- SUPPLIED: J (S4⁻, NEW ASSUMPTION); S4 and u in comparison only; check data C^3 (a, a, b).
+- Next: Track B. Forbidden-import check on S4⁻: is J a hidden dispatcher or target address?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

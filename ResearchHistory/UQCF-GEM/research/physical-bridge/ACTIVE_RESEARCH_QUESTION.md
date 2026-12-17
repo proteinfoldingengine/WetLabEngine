@@ -465,3 +465,6 @@ Last run: Track Q v180 (loop-results/2026-12-17_0620_trackQ_v180_RESULT.md): the
 
 
 Last run: Track A v120 (loop-results/2026-12-17_0724_trackA_v120_RESULT.md): froze C-Q180. Inherited time is the strict-pruning ordinal only, the end-to-end channel forgets the path, and the record chain that carries the count is classical-shadow. 6/6 mutations. Next: Track Q (minimality of S4). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v181 (loop-results/2026-12-17_0825_trackQ_v181_RESULT.md): S4 is not minimal for a non-commutative record. S4⁻ (a supplied cq encoding of the classical chain label with non-commuting outputs) is strictly weaker and gives only the no-cloning witness; interference needs S4 plus a supplied phase. Next: Track B (forbidden-import check on S4⁻). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
