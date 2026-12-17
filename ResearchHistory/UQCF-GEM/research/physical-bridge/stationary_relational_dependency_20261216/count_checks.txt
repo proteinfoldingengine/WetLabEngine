@@ -1,0 +1,16 @@
+seed=2026121706 tolerance=1e-10 eigenvalue grouping=1e-12
+Example                 k    dirs   pos    tilt  (A/B)
+matched XX              4    2/2   2/2   0/0
+matched ZX              4    4/4   4/4   0/4
+product                 3    2/2   2/2   0/0
+pure and kernel         2    2/2   1/1   0/0
+two positive aligned    3    2/2   2/2   0/0
+three levels rank 2     3    3/3   2/2   3/3
+three levels rank 4     3    3/3   3/3   3/3
+four levels, three dirs 4    3/3   3/3   3/3
+unequal spectra         4    4/4   4/4   0/0
+unequal diagonal        4    4/4   4/4   0/0
+256 full-rank random states, 128 aligned and 128 unrestricted
+Independent local basis changes verified for all 266 cases
+Maximum residual 1.19e-13
+PASS
