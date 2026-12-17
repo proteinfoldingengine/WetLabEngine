@@ -2850,3 +2850,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: phi (NEW ASSUMPTION from Q177.3); test data.
 - Next: Track A, freeze B104 and C-Q178 into N with a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 03:16 MST Track A v119
+- Question: freeze B104 and Q178 into N.
+- Result: frozen as C-Q178. (a) P1 and P1b do not rank the chains in L_0. (b) The chain order is inherited iff L_0 is totally ordered (nontrivial C^3 case); otherwise it is a supplied variational rule. (c) A second functional adds only an unsigned lossless cut at M_s (Petz). Timing is never inherited. 6/6 hand mutations. N unchanged; (4) OPEN (timing plus chain-choice rule). See 2026-12-17_0316_trackA_v119_RESULT.md.
+- SUPPLIED: mutation data M1–M6; phi as a NEW ASSUMPTION.
+- Next: Track Q. Can M_s be proper and non-commutative at the same time, that is, a lossless cut that also carries a witness?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
