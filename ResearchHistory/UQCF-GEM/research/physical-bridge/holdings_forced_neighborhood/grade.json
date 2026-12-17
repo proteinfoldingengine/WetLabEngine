@@ -1,0 +1,48 @@
+{
+  "2": {
+    "after": {
+      "possible_destinations": [
+        "B"
+      ],
+      "trees": 1
+    },
+    "before": {
+      "possible_destinations": [
+        "A",
+        "B"
+      ],
+      "trees": 3
+    }
+  },
+  "5": {
+    "after": {
+      "possible_destinations": [
+        "A"
+      ],
+      "trees": 1
+    },
+    "before": {
+      "possible_destinations": [
+        "A",
+        "B"
+      ],
+      "trees": 3
+    }
+  },
+  "None": {
+    "after": {
+      "possible_destinations": [
+        "A",
+        "B"
+      ],
+      "trees": 10
+    },
+    "before": {
+      "possible_destinations": [
+        "A",
+        "B"
+      ],
+      "trees": 10
+    }
+  }
+}
