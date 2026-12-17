@@ -1,0 +1,7 @@
+Minimum oriented minors: 48 5090/27
+det T(t) = 1508531*t**2/14850000000000
+t = 0 rank = 3 k = 2 AC deviation, entrywise L1 = 0
+t = 1/100000000 rank = 5 k = 0 AC deviation, entrywise L1 = 174511/24750000000000000
+t = 1 rank = 5 k = 0 AC deviation, entrywise L1 = 174511/247500000
+Convex vertices, disjoint mixtures, independence and fixed marginals: PASS
+72 orthogonal fixed-state pairs with identical A images: PASS
