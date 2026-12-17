@@ -370,3 +370,7 @@ Setting as C-Q176. (a) Every chain in L_0 is P1b-admissible, and the P1 monotone
 
 ## 2026-12-17 07:24 MST C-Q180 (frozen, local, unreviewed)
 Setting as C-Q178. (a) The composite channel of every admissible chain is E_{A_n} (Takesaki uniqueness). (b) Inherited time is the strict-pruning ordinal: 0 ≤ k ≤ h(L_0), every k admissible, placement quotiented by B99; k forced only when h(L_0) ≤ 1. (c) A duration is a supplied choice of trace (the Tr_B and Tr_A0|B weights disagree, also for tracial omega_0). (d) The provenance record chain is classical-shadow (nested Jones projections, C^{k+1}). (e) Under a NEW ASSUMPTION S4, perfect records give no receiver interference and are broadcastable; a non-commuting record needs supplied error and dilation data. 6/6 mutations. N unchanged; (4) OPEN. See 2026-12-17_0724_trackA_v120_RESULT.md.
+
+
+## 2026-12-17 11:24 MST C-Q182 (frozen, local, unreviewed)
+Setting as C-Q180. (a) The only inherited path datum is the classical label c; a non-commutative record needs a supplied encoding J. (b) Strict ladder: none < no-cloning (S4⁻, cq) < interference (S4 + u). (c) J and S4 fail the inserted-copy-gate check (B106). (d) Every effect on A_n is path-blind (I(C:A_n) = 0); the receiver-reachable part of any record is Z(A_n), commutative. (e) Relative to the compared list, the smallest extra postulate is S4⁻, of the copy class; on a derived arena it also needs a non-abelian A_n' ∩ A_0. 6/6 mutations. N unchanged; (4) OPEN. See 2026-12-17_1124_trackA_v121_RESULT.md.
