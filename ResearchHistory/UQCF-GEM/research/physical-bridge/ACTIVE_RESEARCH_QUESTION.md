@@ -459,3 +459,6 @@ Last run: Track Q v179 (loop-results/2026-12-17_0423_trackQ_v179_RESULT.md): M_s
 
 
 Last run: Track B v105 (loop-results/2026-12-17_0518_trackB_v105_RESULT.md): only the strict-pruning ordinal is inherited (k ≤ h(L_0)); the count, placement and duration are not. Next: Track Q (is the provenance record chain classical-shadow?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v180 (loop-results/2026-12-17_0620_trackQ_v180_RESULT.md): the provenance record chain is classical-shadow (commuting Jones projections). Perfect records give no receiver interference and no no-cloning witness; a quantum record needs S4 plus a supplied path error. Next: Track A (freeze B105 and Q180 into N with a mutation self-check). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

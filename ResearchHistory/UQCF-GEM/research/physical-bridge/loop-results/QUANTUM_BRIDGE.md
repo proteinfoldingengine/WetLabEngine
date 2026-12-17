@@ -651,3 +651,7 @@ phi gives L_0^phi ⊇ L_0, the monotone R(B) = D(phi|_B || omega_0|_B) (directio
 
 ## 2026-12-17 04:23 MST Q179 (proper non-commutative lossless cut; no entanglement across a derived factorial cut)
 M_s can be proper and non-commutative (M_2 ⊗ M_2 example; non-tracial omega_0 is required). A factorial M_s gives a bipartition A_0 ≅ M_s ⊗ (M_s' ∩ A_0) derived from (omega_0, phi). For every factorial lossless cut, the omega_0-preserving CE is id ⊗ psi (Tomiyama), so omega_0 and phi are both product across it: no entanglement witness, and only the H2 noncommutativity (D1) remains. Open: non-factorial M_s and lossy cuts. Local, unreviewed. See 2026-12-17_0423_trackQ_v179_RESULT.md.
+
+
+## 2026-12-17 06:20 MST Q180 (provenance record chain is classical-shadow)
+The inherited carrier of a chain is its nested Jones projections, which commute. With supplied S4, a perfect record is orthogonal, so it gives no receiver-side interference (B105.1) and is broadcastable (no no-cloning witness). A non-commuting record has a supplied nonzero path error. General cross-chain commuting squares: OPEN. Local, unreviewed. See 2026-12-17_0620_trackQ_v180_RESULT.md.
