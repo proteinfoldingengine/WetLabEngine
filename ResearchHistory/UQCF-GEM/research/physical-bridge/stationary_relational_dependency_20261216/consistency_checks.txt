@@ -1,0 +1,14 @@
+seed=16122703 tolerance=1e-10
+Direct five-site states 12, conditional comparisons 960
+Matched rank-four comparison, I(L:R'|K) bits 0.003020878130 vs 0.000000000000
+Matched endpoint pairs 240, least original term 1.4398e-08 bits
+product    I(L:R) bits 0.0000000000, least sampled term 0
+diagonal   I(L:R) bits 0.0016226719, least sampled term 2.737e-09
+coherent   I(L:R) bits 0.0215721096, least sampled term 2.564e-07
+pure       I(L:R) bits 1.0552846522, least sampled term 1.177e-05
+matched    I(L:R) bits 0.0030960976, least sampled term 5.841e-09
+parent     I(L:R) bits 0.0518886742, least sampled term 2.902e-07
+purities   I(L:R) bits 0.1178003683, least sampled term 7.257e-07
+33-site reductions, 7 states x 5 orders x 272 terms
+Maximum absolute identity residual 4.16e-15
+PASS
