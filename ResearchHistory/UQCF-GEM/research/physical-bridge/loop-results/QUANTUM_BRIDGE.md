@@ -663,3 +663,7 @@ No effect on A_n carries path information (the receiver state is omega_0|A_n for
 
 ## 2026-12-17 12:14 MST Q183 (non-faithful omega_0: no new inherited path datum)
 Without faithfulness the Genesis receiver state is still omega_0|A_n on every path (I(C:A_n) = 0). The extra freedom is a choice of CE that omega_0 cannot see, and it is SUPPLIED. In C^3 naturality forces t = 1/2, and the M_2 masa CE is unique. The C-Q182 ladder is unchanged. Local, unreviewed. See 2026-12-17_1214_trackQ_v183_RESULT.md.
+
+
+## 2026-12-17 14:17 MST Q184 (exact uniqueness criterion for the preserving CE)
+In finite dimension a preserving CE is E = ⊕_i id ⊗ φ_i on z_i A_0 z_i = M_{k_i} ⊗ B_i. It is unique iff every minimal central z_i of A_n with omega_0(z_i) = 0 has B_i = C z_i. The residual freedom is a supplied state on null-block relative commutants (possibly non-commutative), and omega_0 cannot see it. The ladder is unchanged. Local, unreviewed. See 2026-12-17_1417_trackQ_v184_RESULT.md.

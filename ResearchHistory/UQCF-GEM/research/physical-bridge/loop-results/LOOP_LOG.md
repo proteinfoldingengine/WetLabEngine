@@ -2938,3 +2938,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation data M1–M5; t, J; naturality cited (C-Q169).
 - Next: Track Q. Does omega_0(z) > 0 for every minimal central z of A_n force a unique preserving CE (finite dimension)?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 14:17 MST Track Q v184
+- Question: does omega_0(z) > 0 on every minimal central z of A_n force a unique preserving CE?
+- Result: yes (sufficient), and the exact criterion is: unique iff every null block z_i has a trivial relative commutant B_i. E = ⊕ id ⊗ φ_i, and the φ_i are fixed by omega_0 on positive-weight blocks and free on null blocks. The freedom is supplied and omega_0-invisible, and it may be a non-commutative state. The C-Q182 ladder is unchanged. 4 hand checks. See 2026-12-17_1417_trackQ_v184_RESULT.md.
+- SUPPLIED: worked examples; φ_i on null blocks.
+- Next: Track B. Is the choice of φ_i on null blocks, if made path-dependent, an inherited-schedule or dispatcher import (forbidden-list check)? Or fold into the audit's P1b entry.
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

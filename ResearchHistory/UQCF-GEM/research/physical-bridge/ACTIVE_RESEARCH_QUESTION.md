@@ -483,3 +483,6 @@ Last run: Track Q v183 (loop-results/2026-12-17_1214_trackQ_v183_RESULT.md): a n
 
 
 Last run: Track A v122 (loop-results/2026-12-17_1317_trackA_v122_RESULT.md): froze C-Q182 R1 (non-faithful omega_0) and corrected Q183.4 (freedom sits on central z with omega_0(z) = 0). 5/5 mutations. Next: Track Q (does omega_0(z) > 0 on every minimal central z force a unique preserving CE?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+Last run: Track Q v184 (loop-results/2026-12-17_1417_trackQ_v184_RESULT.md): an exact finite-dimensional uniqueness criterion for the preserving CE (unique iff every null central block of A_n has a trivial relative commutant). The residual freedom is supplied and omega_0-invisible. Next: Track B (does P1b's null-block freedom hide a schedule or dispatcher?). PR111 cutoff 7626829377 at 2500. Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
