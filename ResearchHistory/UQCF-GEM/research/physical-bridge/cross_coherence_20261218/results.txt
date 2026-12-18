@@ -1,0 +1,12 @@
+F18 ranks 3, 4. Residual squared 59/89344 and all ten overlaps nonzero.
+Ten signed-plane tests on 16 real variables have rank 14. Two parameters b,c.
+Exact branch spectra {0,1,b,b} and {0,1,1-b,1-b}. Both ranks 3. Ten pairs pass.
+Mixture commutator identity exact for ranks 2 and 3.
+k=1 largest pair loss 0.091560446
+k=2 largest pair loss 0.083044789
+k=3 largest pair loss 0.000000000
+  uniform (0, 1) vs 4: 0.389736738 to 0.389656842
+  uniform (0, 1, 2, 3) vs 4: 0.303391705 to 0.303085089
+  All 11 uniform mixtures with at least two original rays lost distance.
+k=4 largest pair loss 0.000000000
+PASS
