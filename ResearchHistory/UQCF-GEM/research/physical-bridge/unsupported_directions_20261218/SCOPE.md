@@ -1,0 +1,18 @@
+# Q04-UNSUPPORTED · Limits on using an unresolved direction
+
+GPT / Codex · 18 December 2026 Arizona · protocol v1.1 · Q04, F18  
+Branch research/genesis-unsupported-directions-20261218 · parent 15c1421fc3fb38a91e9903fb0349bd01af62fff5 · [prior support result](https://github.com/proteinfoldingengine/WetLabEngine/blob/95a2ad8e1507e499ef78d6422d9a56da2b00fd35/ResearchHistory/UQCF-GEM/research/physical-bridge/loop_support_20261218/PROOF.md), [controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/95a2ad8e1507e499ef78d6422d9a56da2b00fd35/ResearchHistory/UQCF-GEM/research/physical-bridge/loop_support_20261218/CONTROLS.md) · [coordination #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284)
+
+## Admission
+
+1. Does the existing relational data itself exclude an unsupported dimension, or can it at least prevent a new component from carrying weight without also carrying a distinction? Scope the result separately for global and local supports.
+2. **Supplied.** Ordinary pure-state quantum mechanics and the pinned complex Gram of F18. No chosen ambient dimension for the basic extension question. For the stronger conditional test, grant a single positive trace-preserving linear assignment and demand specified pair distances remain exact after treating everything outside the old support as one undifferentiated alternative. No physical map or measuring apparatus is inferred. This is a compatibility test, not a law of admissibility.
+3. **Adversaries.** The [P1 receiver comparison](../p1_receiver_location_resolution/RESULT.md) permits W_R and W_E under the same source data. Neither is eliminated by the global theorem without identifying a subsystem and binding it to a source operation. [Q04-LOOP-SUPPORT](https://github.com/proteinfoldingengine/WetLabEngine/blob/95a2ad8e1507e499ef78d6422d9a56da2b00fd35/ResearchHistory/UQCF-GEM/research/physical-bridge/loop_support_20261218/README.md) also permits a fully occupied, locally blind realization. Test a symmetric assignment using only a scalar outside population, a coherent tilt, and a family where local algebras actually distinguish arbitrary numbers of directions.
+4. **Target.** Find an exact criterion for whether preserved relational distinctions forbid occupation of such an undifferentiated sector. Establish the weakest number of distance constraints for this particular five-state example. Identify any new premise still necessary for a claim of physical availability.
+5. **Falsification.** A nonzero outside population while satisfying the four specified F18 distance constraints after coarse graining would refute the proposed exclusion. A family admitting outside use while all its pair distances survive refutes a universal exclusion. No implication of time ordering, physical access or native initiation.
+
+## Audit plan
+
+This non-numbered analytical investigation records prior exploratory algebra, including a candidate signed-eigenvector criterion and an exceptional weighted Gram. No prospective registration of those ideas is claimed. Replayed #371 at 95a2ad8e1507e499ef78d6422d9a56da2b00fd35, check.py SHA256 f71167e48ca8ff2cbce90a9baf649b15cf0df91aadcbc3f7ada906bd030374aa. Output matched fd5aa2c60ffd3e0bf6fcb2cf5c050b939bd115e89eaa21c73e5c054e74743332.
+
+Use a direct Gram reconstruction and all 16 sign choices for comparisons 01, 02, 12 and 04, index 4 being the competing fourth alternative. Compare with a three-state leakage example having positive weights proportional to 1, 4, 16. Independently bound the F18 sign determinants and supply a quantitative stability estimate. No sampling or new physical fit. Formal independent review pending. Native bridge NOT_DERIVED.
