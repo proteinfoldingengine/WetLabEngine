@@ -34,3 +34,7 @@ The bound distinguishes admissible configurations through an existing pair proba
 Run python overlap.py and python overlap_numeric.py from this directory with Python 3.12.16, SymPy 1.14.0, NumPy 2.3.5. Exact checks cover all 24 permutations and both relative choices. Separate coordinate checks with seed 2727 passed 768 edge tests across 128 rephased isometric frames in dimensions 3,4,9,27. These are author checks.
 
 Next remove both real triangle inputs. Search the full allowed phase intervals for a zero or opposite sign completion at the six fixed probabilities. A single positive semidefinite witness defeats necessity. Separately require a native participant to retain this distinction within one configuration before claiming physical use.
+
+## Follow-up control — removing the two real triangle inputs
+
+The proposed removal test above is resolved. Replace each Gram entry by its modulus. For these data this real matrix is positive definite. With r = 31/36, a = √530/24 and b = √3490/72 its eigenvalues are 1+r+a+b, 1+r−a−b, 1−r+a−b and 1−r−a+b. The smallest is approximately 0.000153269. The exact script checks the four orthogonal eigenvectors. All six probabilities survive and every imaginary cyclic product vanishes. Thus the pair data alone fail, with no rank cap. This does not establish that each real input separately is necessary. Next isolate whether just one unsigned loop constrains its neighbor and whether the required loop data exist within one native configuration.
