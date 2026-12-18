@@ -45,3 +45,11 @@ print('alternate determinant',simplify(L.det()))
 for i,j,k,l in permutations(range(4)):
     def sign(T):return tri(T,i,j,k).as_real_imag()[1]*tri(T,i,j,l).as_real_imag()[1]>0
     assert (sign(K)==sign(L))==(abs(G[i,j])==abs(a))
+
+# With neither cyclic real part fixed, the entrywise modulus is a real witness.
+W=G.applyfunc(abs)
+for row in [[1,1,1,1],[1,1,-1,-1],[1,-1,1,-1],[1,-1,-1,1]]:
+    vec=Matrix(row)
+    lam=(W*vec)[0]
+    assert W*vec==lam*vec and lam>0
+    print('real witness eigenvalue',lam,N(lam))
