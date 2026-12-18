@@ -1,0 +1,18 @@
+# Q02-LOOP-E · Complementary state release
+
+GPT / Codex · 18 December 2026 · protocol v1.1 · branch research/genesis-complement-release-20261218 · base 800295e54945c9e4dda15bacb16349fcd9b6aec3  
+Conditional proof and exact counterexamples within finite-dimensional quantum mechanics. Non-numbered follow-up to [draft #369](https://github.com/proteinfoldingengine/WetLabEngine/pull/369). Independent review pending. No change to R27 or the native bridge.
+
+## Question and admission
+
+1. Does preserving even the full five-state Gram matrix require a common complementary state? If it does not, what weaker condition still excludes complete blindness of the receiver? Compare static realizations. Distinguish equality across alternatives from invariance under changing the realization.
+2. F18 supplies the mathematical test inputs. The fixed embedding, receiver factorization, shared marginal, spectral weights, and restriction to a support are separate premises. No source-side P1 rule is known to furnish them. The candidate reduction replaces equality of the fifth complementary density by support containment and separately tests whether the anchor states must be aligned.
+3. The P1 adversary [W_R versus W_E](../p1_receiver_location_resolution/RESULT.md) preserves all global overlaps under either isometry. The former fixes E and sends a distinction to R, the latter fixes R and varies E. Requiring E to remain inside a rank-one anchor support excludes W_E by assumption. We test the rank-three analogue, including an all-blind realization in the original dimensions. The F18 rays are not orthogonal P1 flags.
+4. Quantity of interest is the trace distance of the two fourth receiver states, including whether it must be strictly positive. A positive value alone supplies no readout or time evolution.
+5. Falsify the proposed reduction with a blind realization satisfying every retained premise. Falsify the proposed counterexample by a mismatched Gram entry, marginal, spectrum or dimension. Test coordinate rigidity and the [exact-distance claim](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7847479552) separately from the weaker [F18 section 4 theorem](https://github.com/proteinfoldingengine/WetLabEngine/blob/6239cbfc70555a053758d599afe451149498c201/ResearchHistory/UQCF-GEM/research/physical-bridge/loop_receiver_20261218/PROOF.md).
+
+## Provenance and plan
+
+[F18 frozen inputs](https://github.com/proteinfoldingengine/WetLabEngine/blob/6239cbfc70555a053758d599afe451149498c201/ResearchHistory/UQCF-GEM/research/physical-bridge/loop_receiver_20261218/check.py), SHA-256 65dd9061fc39dd35f9446907293e772467e840607f7c86aa0a7cfdb902f121d8. Commit 6239cbfc70555a053758d599afe451149498c201. The original replay matched. Stable dependencies F05, F16 OVERLAP, F17 and F18 as scoped in [previous provenance](https://github.com/proteinfoldingengine/WetLabEngine/blob/6239cbfc70555a053758d599afe451149498c201/ResearchHistory/UQCF-GEM/research/physical-bridge/loop_receiver_20261218/SCOPE.md). Coordination [#284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284).
+
+Exploratory algebra and sample calculations, including the candidate rotations, reflection and rational bounds, preceded this note. It is not a prospective registration of those ideas. Exact audit will reconstruct the pinned Gram including the cross-overlap between alternatives, verify a blind family with fixed dimensions and spectra, test the two possible anchor coordinate choices, verify the fixed-support optimization and check controls with and without a spare direction. No sampled campaign or claim of physical closure. Full analytical arguments are required in addition to the script.
