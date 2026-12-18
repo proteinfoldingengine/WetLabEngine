@@ -60,3 +60,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Return to the original phase and the local population](R27/CLOSURE.md). In the balanced example the mixed term accounts for half the restoring curvature of the A population difference. The local contribution to the return can be canceled by correlations. The evolution remains reversible.
 
 [What survives restoration?](R27/RESTORATION.md) Local sensitivity can reset while both preparations still differ from their starting states. Exact restoration of the signed phase relationship forces both states to return throughout the specified generator family. No completed-cycle record survives in this model.
+
+[Local resets and recurrence](R27/RECURRENCE.md). For nonzero coefficients with a+b ≠ 0, equality of the two token densities at s guarantees full recurrence at 2s. At a+b = 0 a local reset can coexist with incommensurate frequencies. Neither case establishes an irreversible loss caused by the residual.
