@@ -110,3 +110,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Four local states and the sharp phase bound](R27/LOCAL_FLOOR.md). With the original four token marginals, the minimum possible maximum absolute cycle phase is atan(1/136). Attainment is optional.
 
 [Boundary exchange and deletion spectra](R27/EXCHANGE_SIGNATURE.md). Only the minimum permits a nonidentity unitary permutation of the four rays. The same condition is detected by equality of all four three-ray spectra.
+
+[Participation bounds](R27/PARTICIPATION.md). Every ray is essential to the dependence. Squared coefficient shares are bounded away from zero and can be unequal with all four local marginals unchanged.
