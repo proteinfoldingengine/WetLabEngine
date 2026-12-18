@@ -2970,3 +2970,12 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: mutation witnesses M1–M6; naturality outside Q184.3, residual null-block central orbit weights, and path-dependent φ_i or non-inherited inputs ρ.
 - Next: Track Q. Test the Q179 OPEN item: can a non-factorial lossless cut M_s (or a lossy cut) derived from (omega_0, phi) support an entanglement witness across a derived factorization, or does the separability/product obstruction persist?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-17 18:22 MST — Track Q v186 (Q179 OPEN item: non-factorial lossless & lossy cuts for entanglement)
+- **Question**: Under (omega_0, phi) in finite dimension, can a non-factorial lossless cut B >= M_s or a derived lossy cut B not >= M_s support an entanglement witness across (B, B' cap A_0)?
+- **Result** (loop-results/2026-12-17_1822_trackQ_v186_RESULT.md): (1) For any admissible cut B, every E_B-invariant state vanishes off-diagonal in Z(B) and is separable sector-product sum_i p_i (sigma_i^B otimes psi_i) on B vee R = bigoplus_i (B_i otimes R_i). Thus omega_0 is separable across EVERY admissible cut, and both omega_0 and phi are separable across every non-factorial lossless cut B >= M_s (classical central correlation only, no entanglement witness). (2) Across a derived LOSSY factorial cut, phi CAN carry a canonical entanglement witness with no extra postulate beyond phi: on M_4(C) with faithful omega_0 = diag(4/5,1/5) otimes diag(2/3,1/3) and faithful d_phi = (4/5)|psi><psi| + (1/20)I_4, maximizing R(B) = D(phi|_B || omega_0|_B) over sigma^(omega_0)-invariant M_2 subfactors uniquely selects B_A(0), giving derived bipartition B_A(0) otimes B_B(0) and basis-independent witness W in A_0 with phi(W) = -19/100 < 0 (omega_0(W) = +1/5 > 0). Witness is global (in A_0, not A_n). Local, unreviewed.
+- **SUPPLIED**: phi as NEW ASSUMPTION (from Q177.3, not promoted); explicit test states d_(omega_0) and d_phi in Q186.3 (test data).
+- **Next**: Track B (axiom audit: check whether selecting a lossy cut by maximizing R(B) over sigma^(omega_0)-invariant subfactors introduces any forbidden import or hidden schedule/dispatcher, and continue P1 global-schedule audit), then Track Q / Track A freeze of Q186.
+- **PR111 cutoff**: 7626829377 at 2500 (no new comments).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
