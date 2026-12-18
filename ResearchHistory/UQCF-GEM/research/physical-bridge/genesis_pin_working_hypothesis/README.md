@@ -5,7 +5,7 @@ Aaron Spradlin · Independent scientific assessment pending. [Revision 26 and it
 
 ## Thesis
 
-Within established quantum mechanics, a change in one informational relationship can make a second distinction affect a physical system’s response that was previously insensitive to it. The same quantum dynamics can govern the system throughout. The complete system can preserve the distinction while the ability of a particular participant to register it appears or disappears.
+Within established quantum mechanics, a change in one informational relationship can make a physical system sensitive to a second distinction that its response previously failed to reveal. The same quantum dynamics can govern the system throughout. The complete system can preserve the distinction while the ability of a particular participant to register it appears or disappears.
 
 We call this dependency the **Genesis Pin**. We have derived a conditional realization in finite quantum models. Given the specified preparation, dynamics and readout, we can predict when a response must become sensitive to the distinction without adding a separate command to activate it.
 
