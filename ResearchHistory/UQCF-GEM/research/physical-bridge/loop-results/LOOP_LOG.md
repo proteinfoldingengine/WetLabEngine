@@ -2987,3 +2987,12 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: phi as NEW ASSUMPTION; variational objective max R(B) and factorial domain filter F_fac; hand-check states.
 - Next: Track Q. Test whether any unfiltered (L_adm \ {A_0}-wide) natural functional of (omega_0, phi) can select a lossy factorial cut without the F_fac filter, or whether the non-factorial dominance of R is structural (then Track A freeze of Q186 + B108).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+## 2026-12-17 20:20 MST — Track Q v187 (unfiltered L_adm-wide functional test; structural no-go for monotone functionals & I_rel(B))
+- **Question**: Can any unfiltered (L_adm \ {A_0}-wide) natural functional of (omega_0, phi) select a lossy factorial cut supporting an entanglement witness without importing F_fac, or is B108's non-factorial dominance structural?
+- **Result** (loop-results/2026-12-17_2020_trackQ_v187_RESULT.md): (1) Structural no-go for all inclusion-monotone functionals: every entanglement-capable factorial cut B in L_adm \ {A_0} extends to a proper non-factorial cut B_tilde = B otimes (C q oplus C(1-q)) in L_adm \ {A_0}, so F(B) <= F(B_tilde) universally, and on M_4(C) Petz sufficiency + PPT separability force R(B) < R(B_tilde) strictly for every entangled phi. (2) Unfiltered non-monotone alternative I_rel(B) = R(B vee R_B) - R(B) - R(R_B) = sum_i p_i I_(phi_i)(B_i : R_i) - R(Z(B)) satisfies I_rel <= 0 on every non-factorial cut of M_4(C), eliminating F_fac on M_4(C); on Q186.3's (omega_0, phi) it uniquely selects {B_A(pi), B_B(pi)} (I_rel = (17/20) ln 17 - ln 5 > 0, maximally entangled cut, canonical witness W_pi with phi(W_pi) = -7/20 < 0, omega_0(W_pi) = +11/50 > 0). In d >= 5, I_rel does not enforce factoriality; max I_rel remains a supplied dispatcher (vanishing at phi = omega_0, P1 launch gap OPEN), and W_pi needs global A_0-access. Local, unreviewed.
+- **SUPPLIED**: phi as NEW ASSUMPTION (from Q177.3, not promoted); variational dispatcher max I_rel(B); Q186.3 test states.
+- **Next**: Track A (freeze Q186 + B108 + Q187 into THEOREM_NOGO / C-Q182 with mutation self-checks), then Track Q.
+- **PR111 cutoff**: 7626829377 at 2500 (no new comments).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
