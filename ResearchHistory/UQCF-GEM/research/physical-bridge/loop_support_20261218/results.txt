@@ -1,0 +1,15 @@
+F18: ranks 3 4 residual 59/89344 obstruction 5907/714752
+Projection coefficients 22327/22336 + 177*I/22336 -22159/22336 + 9*I/22336 -1736/1745 - 177*I/1745
+Two-direction hiding: four original flags PASS
+Control fifth: rank 4, residual 59/89344 same four flags, receiver blind PASS
+Separate saturated control: same full Gram and spectra, R spans 1 and 2, trace distance 3/10
+Same F18 Gram, 4 x 4 full local supports, both sides blind PASS
+Same Gram, different residual phase, both sides distinguish PASS
+Pinned five-state Gram: rank 4, residual 59/89344
+Literal diagonals, either spare-axis tilt distance 0.024227971184375
+Literal diagonals, restricted E: sharp minimum D_R between 2.9587957115e-5 2.9587957116e-5
+Reflected common-E receiver distance at most 0.0067247641300050
+Blind construction: all 25 complex Gram entries, fixed R, equal spectra, original anchors 0 and 2
+PASS
+Upper witness from Q02-LOOP-E matches all 25 entries
+PASS
