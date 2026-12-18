@@ -3004,3 +3004,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: phi as NEW ASSUMPTION (from Q177.3, not promoted); variational dispatcher max I_rel(B); Q186.3 states and mutation witnesses M1-M6.
 - Next: Track Q. Test receiver-side entanglement inside a non-commutative A_n under (omega_0, phi): can an effect in A_n witness entanglement across a derived cut of A_n without global A_0-access, or does the Q182/C-Q187 obstruction persist?
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 21:26 MST Track A v124
+- Question: freeze Q186, B108 and Q187 into C-Q187 (separability obstruction for E_B-invariant states, structural no-go for inclusion-monotone functionals over L_adm \ {A_0}, and unfiltered I_rel(B) witness) with a 6-mutation self-check.
+- Result: C-Q187 frozen (local, unreviewed) in THEOREM_NOGO.md. 6/6 exact algebraic mutations pass; M3 (M_2 otimes M_3 with d_phi = (1/6)(I_6 + (3/5) K), K^2 = 2 I_6 + K, K_tilde^2 = 2 I_6 - K_tilde, mu_min(d_phi^(T_R)) = -1/30 < 0) sharpens Q187.2(b) by proving strict dominance R(B) < R(B_tilde) is specific to d_2 = 2 (M_4(C)) and fails at d_2 = 3 even for the full diagonal extension B_tilde_diag, while weak dominance F(B) <= F(B_tilde) holds in all finite dimensions. N and C-Q182 unchanged; P1 launch gap (4) OPEN. See 2026-12-17_2126_trackA_v124_RESULT.md.
+- SUPPLIED: phi as NEW ASSUMPTION (from Q177.3, not promoted); variational dispatcher max I_rel(B); Q186.3 states and mutation witnesses M1-M6.
+- Next: Track Q. Test receiver-side entanglement inside a non-commutative A_n under (omega_0, phi): can an effect in A_n witness entanglement across a derived cut of A_n without global A_0-access, or does the Q182/C-Q187 obstruction persist?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
