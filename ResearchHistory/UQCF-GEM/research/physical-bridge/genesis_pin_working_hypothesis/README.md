@@ -108,3 +108,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Unequal phases and the largest angle](R27/PHASE_FLOOR.md). Equal magnitudes are optional even with the original local populations. Rank three imposes a sharp positive lower bound on the largest angle for the global problem.
 
 [Four local states and the sharp phase bound](R27/LOCAL_FLOOR.md). With the original four token marginals, the minimum possible maximum absolute cycle phase is atan(1/136). Attainment is optional.
+
+[Boundary exchange and deletion spectra](R27/EXCHANGE_SIGNATURE.md). Only the minimum permits a nonidentity unitary permutation of the four rays. The same condition is detected by equality of all four three-ray spectra.
