@@ -92,3 +92,5 @@ The next test identified at adoption was whether the same physical system suppli
 [One retained phase](R27/ONE_PHASE.md). A relative orientation is compulsory across a pair of neighboring cycles collectively, with alternative carriers and an exact onset in the R27 phase interval.
 
 [Carrier-independent consequence](R27/CARRIER.md). A strict spectral deficit survives summation. Opposite orientations separate on the two individual compressions collectively and can coincide on their sum.
+
+[Token marginal tradeoff](R27/TOKEN_TRADEOFF.md). Joint compatibility excludes a pair of individually attainable local populations in the fixed writer. Common rotations defeat the claim without an anchored embedding.
