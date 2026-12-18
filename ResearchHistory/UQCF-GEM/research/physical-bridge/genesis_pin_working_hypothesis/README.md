@@ -102,3 +102,5 @@ The next test identified at adoption was whether the same physical system suppli
 [One retained sector weight](R27/ONE_WEIGHT.md). The fourth target remains feasible with a single local weight and one signed cycle, and is excluded with that weight and the full reference Gram.
 
 [Two-cycle sufficiency](R27/SECOND_CYCLE.md). A second reference cycle restores the one-weight exclusion. The 012/023 cosines suffice with multiple global phase completions.
+
+[Qualitative orientation and phase equality](R27/QUALITATIVE.md). Equal phases on the shared edge permit the target. Matching all four loop magnitudes with the original signs forces the reference magnitude at rank three.
