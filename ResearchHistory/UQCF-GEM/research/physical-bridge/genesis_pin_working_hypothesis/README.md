@@ -94,3 +94,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Carrier-independent consequence](R27/CARRIER.md). A strict spectral deficit survives summation. Opposite orientations separate on the two individual compressions collectively and can coincide on their sum.
 
 [Token marginal tradeoff](R27/TOKEN_TRADEOFF.md). Joint compatibility excludes a pair of individually attainable local populations in the fixed writer. Common rotations defeat the claim without an anchored embedding.
+
+[Free orientations](R27/EMBEDDING.md). Retaining the first three token marginals preserves the excluded pair across six compatible orientations. The fixed-orientation numerical bound fails.
