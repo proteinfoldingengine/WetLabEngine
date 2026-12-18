@@ -82,3 +82,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Identifiable roles and protected directions](R27/PROTECTION.md). A common fixed line is unnecessary for preserving mutual overlaps, even with universal sector sensitivity relative to fixed probes. Pointwise preservation and algebraic closure impose stronger restrictions.
 
 [Collective invariants and phase](R27/INVARIANTS.md). The complete complex Gram data fix the occupied vector configuration up to isometry. Pairwise probabilities can miss the sign of a cyclic phase. The earlier commutator contrast measures a difference of these imaginary cyclic products.
+
+[Overlapping phases](R27/OVERLAP.md). The strongest shared edges force relative orientation with unsigned triangle data. A real positive definite completion defeats necessity from pair probabilities alone.
