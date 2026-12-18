@@ -54,3 +54,5 @@ The next test identified at adoption was whether the same physical system suppli
 [All-outcome relay test and controls](R27/RELAY.md) · [Exact replay](R27/relay.py). A fixed second interaction can carry the distinction onward without receiving the first readout flag. For the entangled probe the signal remains joint with the original reference. The routing is supplied and the physical origin of the encounter remains open.
 
 [Local access under a single fixed generator](R27/LOCAL.md). Before the token is discarded, its sector statistics can reproduce the joint probability contrast in the balanced model without reference access. The isolated pointer remains insensitive. This tests a different use of the original preparation and does not establish downstream activation.
+
+[Simultaneous dynamics and local contribution](R27/FEEDBACK.md). The local distinction contributes to the rate of change of the other component’s action in this family. Its immediate action on the local part vanishes. The remaining correlations can still sustain a response.
