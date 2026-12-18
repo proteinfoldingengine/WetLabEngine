@@ -98,3 +98,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Free orientations](R27/EMBEDDING.md). Retaining the first three token marginals preserves the excluded pair across six compatible orientations. The fixed-orientation numerical bound fails.
 
 [Releasing one initial marginal](R27/RELEASE.md). Each of the three removals permits the excluded token pair and a small surrounding square even with all original complex inner products retained.
+
+[One retained sector weight](R27/ONE_WEIGHT.md). The fourth target remains feasible with a single local weight and one signed cycle, and is excluded with that weight and the full reference Gram.
