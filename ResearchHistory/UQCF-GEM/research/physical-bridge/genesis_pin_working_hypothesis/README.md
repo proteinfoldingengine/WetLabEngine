@@ -70,3 +70,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Identification and boundary test](R27/BOUNDARY.md). Identifiable relationships and conserved global information permit an open set of interior contrasts. In the restricted family the two-contrast boundary requires a vanishing signed commutator contrast.
 
 [Third distinction and static consequences](R27/THIRD.md). A nonzero commutator contrast restricts both original variances. Its sign can remain hidden on two preparations. A third existing preparation resolves the sign under a common two-dimensional encoding with the unused direction fixed. This is a compatibility constraint, with no derived event.
+
+[Stationarity and hidden changes](R27/STATIONARY.md). All three contrasts can be nonzero in a consistent unchanged configuration. Within the specified two-term generator family, a nonzero commutator contrast forces a response whenever at least one coefficient is nonzero. Static compatibility alone does not supply that law.
