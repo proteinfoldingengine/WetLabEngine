@@ -2962,3 +2962,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - SUPPLIED: worked examples; naturality outside Q184.3 and residual null-block central orbit weights.
 - Next: Track A. Fold Q184, B107 and Q185 into C-Q182 R1 (exact finite-dimensional CE uniqueness, naturality-inheritance split, and naturality-uniqueness criterion) with a mutation self-check.
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 17:20 MST Track A v123
+- Question: fold Q184, B107 and Q185 into C-Q182 R1 (exact finite-dimensional CE uniqueness, forbidden-import audit, naturality-inheritance split, and naturality-uniqueness criterion) with a mutation self-check.
+- Result: C-Q182 R1 rev 2 frozen (local, unreviewed) in THEOREM_NOGO.md. 6/6 mutations behave as predicted; M5 ((M_2 ⊕ C) ⊕ (M_2 ⊕ C) with swappable nontrivial null blocks z_3, z_4) sharpens Q185.2 by making explicit that vacuous automatic naturality requires G_{A_n} to fix every nontrivial null block (G_{A_n, z_i} = G_{A_n}) in addition to commutative B_i and trivial action. Finite-dimensional non-faithful CE uniqueness and naturality-uniqueness closed; N and C-Q182 ladder unchanged; (4) OPEN. See 2026-12-17_1720_trackA_v123_RESULT.md.
+- SUPPLIED: mutation witnesses M1–M6; naturality outside Q184.3, residual null-block central orbit weights, and path-dependent φ_i or non-inherited inputs ρ.
+- Next: Track Q. Test the Q179 OPEN item: can a non-factorial lossless cut M_s (or a lossy cut) derived from (omega_0, phi) support an entanglement witness across a derived factorization, or does the separability/product obstruction persist?
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
