@@ -112,3 +112,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Boundary exchange and deletion spectra](R27/EXCHANGE_SIGNATURE.md). Only the minimum permits a nonidentity unitary permutation of the four rays. The same condition is detected by equality of all four three-ray spectra.
 
 [Participation bounds](R27/PARTICIPATION.md). Every ray is essential to the dependence. Squared coefficient shares are bounded away from zero and can be unequal with all four local marginals unchanged.
+
+[Exact pairing](R27/PAIRING.md). The original four local marginals and six magnitudes require equal dependence shares within the middle-overlap pairs. Releasing one marginal permits four distinct shares.
