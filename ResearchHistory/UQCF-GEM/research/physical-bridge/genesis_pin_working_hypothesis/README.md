@@ -96,3 +96,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Token marginal tradeoff](R27/TOKEN_TRADEOFF.md). Joint compatibility excludes a pair of individually attainable local populations in the fixed writer. Common rotations defeat the claim without an anchored embedding.
 
 [Free orientations](R27/EMBEDDING.md). Retaining the first three token marginals preserves the excluded pair across six compatible orientations. The fixed-orientation numerical bound fails.
+
+[Releasing one initial marginal](R27/RELEASE.md). Each of the three removals permits the excluded token pair and a small surrounding square even with all original complex inner products retained.
