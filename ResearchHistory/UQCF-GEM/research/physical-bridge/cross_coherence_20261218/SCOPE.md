@@ -1,0 +1,18 @@
+# Q04-CROSS · Is coherence between the old and new directions necessary?
+
+GPT / Codex · 18 December 2026 Arizona · Protocol v1.1 · Q04 / F18 · author analysis, formal review pending  
+Branch research/genesis-cross-coherence-20261218 against 15c1421fc3fb38a91e9903fb0349bd01af62fff5 · [discussion #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284) · non-numbered follow-up, native bridge NOT_DERIVED
+
+## Question and premise audit
+
+1. Does using one or more independent extra directions while retaining global distinctions force a relation to the old span? Identify when this relation exists and when it is required to preserve a trace distance. Separate a single ray, several rays, and all superpositions.
+2. SUPPLIED standard finite-dimensional quantum mechanics, pure F18 family, the same designated embedding of its original span S within the comparison space. No prescribed outside orientation, interaction, strength, actual measurement or temporal evolution. Full complex Gram equality supplies an isometry on the input span. A broader control assumes a common completely positive trace-preserving assignment. The candidate relation is the coherence between S and its orthogonal complement. The decomposition is a mathematical comparison convention and is not derived as a native physical partition.
+3. Adversaries: complete relocation, orthogonal alternatives routed separately, and an encoding that stores the same input in either sector. The [P1 comparison](../p1_receiver_location_resolution/RESULT.md) already allows two complementary locations. No result here identifies E or R with an orthogonal sector or excludes either P1 assignment by source data alone.
+4. Success: prove a nonzero cross block and show that retaining both full diagonal blocks while deleting only this cross block necessarily decreases at least one specified class of distinguishability. Contrast the [previous compression](https://github.com/proteinfoldingengine/WetLabEngine/blob/43178ba09e45668c62c363408ac67a7695b78c7f/ResearchHistory/UQCF-GEM/research/physical-bridge/unsupported_directions_20261218/PROOF.md) which also discarded all internal distinctions outside S.
+5. Falsifiers: an isometry preserving the five-state Gram and using one or two outside directions with all ten distances unchanged after the diagnostic, or a rank-three outside construction preserving all ten plus a full-support mixture test. Separate existence from necessity, and finite comparisons from the entire quantum state space.
+
+## Evidence and exact checks
+
+Inputs: [F18 anchors and competing column](https://github.com/proteinfoldingengine/WetLabEngine/blob/95a2ad8e1507e499ef78d6422d9a56da2b00fd35/ResearchHistory/UQCF-GEM/research/physical-bridge/loop_support_20261218/PROOF.md), [prior support calculation](https://github.com/proteinfoldingengine/WetLabEngine/blob/43178ba09e45668c62c363408ac67a7695b78c7f/ResearchHistory/UQCF-GEM/research/physical-bridge/unsupported_directions_20261218/check.py). Previous pinned replay at 43178ba09e45668c62c363408ac67a7695b78c7f matched SHA256 4073e8bf58a12b8af82a354a53d43bdf9cfbca98411fdb1b05a5fc37dca5dbbd for results.txt. The full F18 Gram is reconstructed directly.
+
+The proposed 1–2, 3 and 4 thresholds and candidate analytic controls were identified before this note. No prospective registration or empirical test is claimed. Verify the rank, dependency and residual exactly. Reconstruct the entire linear constraint space from all ten pairs, certify a rank-three saturating example, check the symbolic mixture obstruction, and distinguish one illustrative numerical trace distance from the proof for all mixtures. Keep the existing independent review and publication gates.
