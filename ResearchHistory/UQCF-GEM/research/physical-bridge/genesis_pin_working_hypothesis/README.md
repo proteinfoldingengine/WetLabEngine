@@ -5,7 +5,7 @@ Aaron Spradlin · Independent scientific assessment pending. [Revision 26 and it
 
 ## Thesis
 
-Within established quantum mechanics, a change in one informational relationship can make a second, distinction previously undetectable by that response affect a physical system’s response. The same quantum dynamics can govern the system throughout. The complete system can preserve the distinction while the ability of a particular participant to register it appears or disappears.
+Within established quantum mechanics, a change in one informational relationship can make a second distinction affect a physical system’s response that was previously insensitive to it. The same quantum dynamics can govern the system throughout. The complete system can preserve the distinction while the ability of a particular participant to register it appears or disappears.
 
 We call this dependency the **Genesis Pin**. We have derived a conditional realization in finite quantum models. Given the specified preparation, dynamics and readout, we can predict when a response must become sensitive to the distinction without adding a separate command to activate it.
 
@@ -40,7 +40,7 @@ Replacing P + T by P alone changes the prepared states while leaving the two pro
 
 Quantum mechanics supplies the framework, including unitary evolution for the closed system and the Born rule. The models additionally specify the participants, the preparation, the generator and the available readout. The calculated probability gap describes a possible physical record over repeated trials. A single click need not identify the preparation.
 
-The next test is whether the same physical system supplies a record that another existing interaction uses. A convincing demonstration would identify that interaction in advance, remove access to the relevant distinction while preserving a valid preparation, and predict the resulting change in its response. Deriving connectivity, physical geometry or an arrow of time from such dependencies remains a research hypothesis.
+The next test identified at adoption was whether the same physical system supplies a record that another existing interaction uses. A convincing demonstration would identify that interaction in advance, remove access to the relevant distinction while preserving a valid preparation, and predict the resulting change in its response. Deriving connectivity, physical geometry or an arrow of time from such dependencies remains a research hypothesis.
 
 ## Evidence and review status
 
@@ -48,3 +48,7 @@ The next test is whether the same physical system supplies a record that another
 - [Fixed dynamics and opposite phases, note 94](https://github.com/proteinfoldingengine/WetLabEngine/blob/ec066516bd047d1c33c93c95bde2908381a07611/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R25/ADDENDUM.md)
 - [Four preparations and the fixed readout, note 95](https://github.com/proteinfoldingengine/WetLabEngine/blob/ec066516bd047d1c33c93c95bde2908381a07611/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R25/four_arm.py)
 - Genesis_Pin_Activation_Audit.zip (author archive) contains the generalized calculations, model definitions, scripts and results. These are author-side mathematical checks. Independent review of the extensions and experimental validation remain open.
+
+## Follow-up after adoption
+
+[All-outcome relay test and controls](R27/RELAY.md) · [Exact replay](R27/relay.py). A fixed second interaction can carry the distinction onward without receiving the first readout flag. For the entangled probe the signal remains joint with the original reference. The routing is supplied and the physical origin of the encounter remains open.
