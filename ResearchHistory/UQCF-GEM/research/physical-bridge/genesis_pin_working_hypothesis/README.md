@@ -64,3 +64,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Local resets and recurrence](R27/RECURRENCE.md). For nonzero coefficients with a+b ≠ 0, equality of the two token densities at s guarantees full recurrence at 2s. At a+b = 0 a local reset can coexist with incommensurate frequencies. Neither case establishes an irreversible loss caused by the residual.
 
 [Relative sign, strength and recurrence](R27/SELECTION.md). Two generators can agree on the entire signed A contrast and disagree on exact recurrence. A matched evolved pair with nonzero A contrast can identify the coefficient ratio within the assumed family. The four preparations alone do not select it.
+
+[Static limits on the two contrasts](R27/RATIO.md). Preserving the complete input Gram matrix permits every finite ratio. Joint magnitude bounds depend on which subspaces remain fixed. Identical token marginals would make the denominator vanish.
