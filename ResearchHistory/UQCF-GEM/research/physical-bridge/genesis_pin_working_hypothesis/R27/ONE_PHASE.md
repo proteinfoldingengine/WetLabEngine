@@ -40,3 +40,10 @@ Removing the one phase gives the real witness in the predecessor. Keeping a sign
 Python 3.12.16, SymPy 1.14.0, NumPy 2.3.5. Run python one_phase.py and python one_phase_numeric.py here. Exact checks establish the inequalities and five witnesses. Separate numerical checks bisected three rank-three crossings and tested 10,000 random phase pairs in [−0.05,0.05]² with seed 2718. All 428 positive definite samples passed after random rephasing. Sampling is a control only.
 
 Next determine the minimum retained phase magnitude at these pair probabilities that excludes x=y=0 and whether it also excludes both opposite signs. Test robustness against perturbing the pair inputs before drawing physical conclusions.
+## Follow-up — exact onset when reducing the retained phase
+
+For 0 ≤ t ≤ atan(1/136) hold the six magnitudes fixed. At x=y=0 the full determinant is affine in cos t because only the conjugate 12 pair carries phase. If F,H are the determinants at phases 0,π respectively, its zero occurs at
+
+    t* = acos(1−2F/(F−H)) = 0.00729585331110151 radians.
+
+The leading block stays positive definite since its determinant increases as t decreases. Thus x=y=0 works up to and including t*. Above t* through the tested R27 value 0.00735280866669081, δ is positive. The proof still applies. Multiplying P,Q,D,W by det G gives ab(r−ab cos t), rb(a−rb cos t), ar(ar−b cos t), arb sin t respectively. The two positive weights scaled by det G are (arb−a²b²) sin t and (arb−r²b²) sin t. The script verifies the affine lower bounds at all corners of the enclosing cosine/sine rectangle. Hence this is the exact onset within the stated interval for excluding simultaneous nonpositive signs. A reduction of about 0.775% in the initial phase permits both zeros. This is a one-parameter sensitivity result with exact pair inputs.
