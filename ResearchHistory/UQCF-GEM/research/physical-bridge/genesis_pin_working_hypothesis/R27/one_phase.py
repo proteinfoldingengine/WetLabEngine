@@ -36,3 +36,22 @@ M=g.applyfunc(abs)
 autos=[s for s in permutations(range(4)) if M.extract(s,s)==M]
 assert len(autos)==4 and len({s[3] for s in autos})==4
 print('edge-preserving relabelings',autos)
+
+# Threshold. det(g) at x=y=0 is affine in cos(t). Check sign conditions
+# for det(G)*A, whose entries are affine in cos(t), sin(t).
+from sympy import acos
+def base(c):
+    return Matrix([[1,r,a,b],[r,1,b*c,a],[a,b*c,1,r],[b,a,r,1]]).det()
+F,H=base(1),base(-1)
+crit=simplify(1-2*F/(F-H))
+assert F>0 and H<0 and re(z)<crit<1
+for c in (re(z),1):
+    for s in (0,im(z)):
+        # Adjugate evaluated on unit circle, so |z|² is replaced by 1.
+        L=a*b*(r-a*b*c)
+        M=r*b*(a-r*b*c)
+        D0=a*r*(a*r-b*c)
+        W0=a*r*b*s
+        assert D0>0 and L-2*D0-W0>0 and M-2*D0-W0>0
+assert a*r*b>a*a*b*b and a*r*b>r*r*b*b
+print('threshold radians',N(acos(crit),15))
