@@ -2979,3 +2979,11 @@ After exact reconvergence, every admissible step is Markov in (current data, nex
 - **Next**: Track B (axiom audit: check whether selecting a lossy cut by maximizing R(B) over sigma^(omega_0)-invariant subfactors introduces any forbidden import or hidden schedule/dispatcher, and continue P1 global-schedule audit), then Track Q / Track A freeze of Q186.
 - **PR111 cutoff**: 7626829377 at 2500 (no new comments).
 - Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
+
+
+### 2026-12-17 19:20 MST Track B v108
+- Question: audit whether Q186.3's R(B)-maximization over sigma^(omega_0)-invariant M_2 subfactors hides a forbidden import or closes the P1 endogenous-launch / global-schedule gap, and classify it in AXIOM_AUDIT.md.
+- Result: B108 passes fixed-network, single-cut clock, copy-gate, and (when unique) fixed-basis/target-address checks, but shows B_A(0) is NOT a maximizer over proper admissible cuts L_adm \ {A_0}: on Q186.3's own (M_4(C), omega_0, phi), the proper non-factorial admissible cut C_2 = M_2({00,11}) oplus M_2({01,10}) strictly beats B_A(0) (exact log inequality). Q186.3 thus requires three non-inherited inputs: NEW ASSUMPTION phi, the supplied variational dispatcher max R (physically motivated postulate, minimum relative-entropy loss), and the exogenous factorial filter F_fac (unjustified stipulation unless derived). Ties under Aut(A_0, omega_0, phi) need a target address; evaluating W in A_0 \ B_A(0) needs global A_0-access. P1 endogenous-launch / global-schedule gap remains OPEN. AXIOM_AUDIT entry appended. 3 hand checks. Local, unreviewed. See 2026-12-17_1920_trackB_v108_RESULT.md.
+- SUPPLIED: phi as NEW ASSUMPTION; variational objective max R(B) and factorial domain filter F_fac; hand-check states.
+- Next: Track Q. Test whether any unfiltered (L_adm \ {A_0}-wide) natural functional of (omega_0, phi) can select a lossy factorial cut without the F_fac filter, or whether the non-factorial dominance of R is structural (then Track A freeze of Q186 + B108).
+- Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.
