@@ -58,3 +58,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Simultaneous dynamics and local contribution](R27/FEEDBACK.md). The local distinction contributes to the rate of change of the other component’s action in this family. Its immediate action on the local part vanishes. The remaining correlations can still sustain a response.
 
 [Return to the original phase and the local population](R27/CLOSURE.md). In the balanced example the mixed term accounts for half the restoring curvature of the A population difference. The local contribution to the return can be canceled by correlations. The evolution remains reversible.
+
+[What survives restoration?](R27/RESTORATION.md) Local sensitivity can reset while both preparations still differ from their starting states. Exact restoration of the signed phase relationship forces both states to return throughout the specified generator family. No completed-cycle record survives in this model.
