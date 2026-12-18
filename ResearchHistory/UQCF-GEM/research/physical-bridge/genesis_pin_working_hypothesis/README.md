@@ -78,3 +78,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Single-configuration test](R27/SINGLE.md). The original preparation has a nontrivial stabilizer. A different isometric encoding on the same space can make every nonscalar net unitary in the tested algebra change at least one of two existing probabilities. The original algebra alone cannot produce the required increase in sector rank.
 
 [Do the relationships select admissible transformations?](R27/ADMISSIBLE.md) Two distinct maximal candidate algebras guarantee sensitivity for the same state. Their joint algebra admits a change of the full token–pointer state that leaves the sector invariant. Any actual sector change at equal sector purity still changes a tested probability.
+
+[Identifiable roles and protected directions](R27/PROTECTION.md). A common fixed line is unnecessary for preserving mutual overlaps, even with universal sector sensitivity relative to fixed probes. Pointwise preservation and algebraic closure impose stronger restrictions.
