@@ -114,3 +114,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Participation bounds](R27/PARTICIPATION.md). Every ray is essential to the dependence. Squared coefficient shares are bounded away from zero and can be unequal with all four local marginals unchanged.
 
 [Exact pairing](R27/PAIRING.md). The original four local marginals and six magnitudes require equal dependence shares within the middle-overlap pairs. Releasing one marginal permits four distinct shares.
+
+[Finite participation](R27/FINITE.md). Five unordered dependence-weight patterns occur at the exact R27 data. The unequal values move continuously when a shared overlap is varied.
