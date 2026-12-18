@@ -100,3 +100,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Releasing one initial marginal](R27/RELEASE.md). Each of the three removals permits the excluded token pair and a small surrounding square even with all original complex inner products retained.
 
 [One retained sector weight](R27/ONE_WEIGHT.md). The fourth target remains feasible with a single local weight and one signed cycle, and is excluded with that weight and the full reference Gram.
+
+[Two-cycle sufficiency](R27/SECOND_CYCLE.md). A second reference cycle restores the one-weight exclusion. The 012/023 cosines suffice with multiple global phase completions.
