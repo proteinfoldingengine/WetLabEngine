@@ -56,3 +56,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Local access under a single fixed generator](R27/LOCAL.md). Before the token is discarded, its sector statistics can reproduce the joint probability contrast in the balanced model without reference access. The isolated pointer remains insensitive. This tests a different use of the original preparation and does not establish downstream activation.
 
 [Simultaneous dynamics and local contribution](R27/FEEDBACK.md). The local distinction contributes to the rate of change of the other component’s action in this family. Its immediate action on the local part vanishes. The remaining correlations can still sustain a response.
+
+[Return to the original phase and the local population](R27/CLOSURE.md). In the balanced example the mixed term accounts for half the restoring curvature of the A population difference. The local contribution to the return can be canceled by correlations. The evolution remains reversible.
