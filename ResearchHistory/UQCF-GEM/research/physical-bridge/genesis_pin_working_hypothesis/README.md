@@ -68,3 +68,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Static limits on the two contrasts](R27/RATIO.md). Preserving the complete input Gram matrix permits every finite ratio. Joint magnitude bounds depend on which subspaces remain fixed. Identical token marginals would make the denominator vanish.
 
 [Identification and boundary test](R27/BOUNDARY.md). Identifiable relationships and conserved global information permit an open set of interior contrasts. In the restricted family the two-contrast boundary requires a vanishing signed commutator contrast.
+
+[Third distinction and static consequences](R27/THIRD.md). A nonzero commutator contrast restricts both original variances. Its sign can remain hidden on two preparations. A third existing preparation resolves the sign under a common two-dimensional encoding with the unused direction fixed. This is a compatibility constraint, with no derived event.
