@@ -126,3 +126,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Mutual phase consistency](R27/MUTUAL.md). With any one overlap omitted, continuous families pass through the original equal-share reference. Both intact phase signs and either strict magnitude ordering permit continuous participation.
 
 [Global conservation and participation](R27/GLOBAL_INFO.md). Fixed mixture purity recovers the missing strength. The full reference spectrum with fixed positive weights forces equal shares. An intact triangle determinant restores finiteness independently of the missing edge, but its preservation remains an extra premise.
+
+[Identity and Gram volume](R27/IDENTITY.md). Distinct roles and independent density operators allow continuously varying intact determinants. The original triangle data bound those determinants away from zero.
