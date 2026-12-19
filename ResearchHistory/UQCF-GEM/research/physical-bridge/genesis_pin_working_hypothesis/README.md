@@ -154,3 +154,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Second moment and common encoding](R27/MOMENT_RIGIDITY.md). Five complex overlaps alone permit moment variation. In one common isometric representation of the dependent quartet with distinct pure retained rays, one preserved nonzero overlap or retained rank three forces the full Gram up to phases. Independent scientific review pending.
 
 [Which distances protect every logical direction?](R27/DIRECTION_RECOVERY.md) For the reference pure quartet, a triangle plus one link through a common channel guarantees recovery even for mixed outputs. A mixed source can preserve all six trace distances irreversibly on the retained side. Independent scientific review pending.
+
+[Mixture distinguishability](R27/MIXTURE_LOSS.md). All six R27 trace distances can survive complete collapse of a mixture contrast. No fixed finite list of linear trace-norm checks suffices for unrestricted mixed inputs. Even all normalized mixtures can miss biased information. Independent scientific review pending.
