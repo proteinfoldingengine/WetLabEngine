@@ -212,3 +212,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Whole-cycle phase strength](R27/CYCLE_STRENGTH.md). At fixed R27 magnitudes and minimal dependence, at least one whole cycle has intersection projector strengths above 23/311040. Releasing magnitudes permits arbitrarily weak closure. Independent scientific review pending.
 
 [Simultaneous cycle weakening](R27/CYCLE_WEAKENING.md). All seven vector and projector dependencies permit arbitrarily weak cycles with unchanged signs. All 29 independent triples share a determinant ratio. Preserving one nonreal-baseline triple volume would suffice to prevent collective collapse under fixed vector dependencies. Independent scientific review pending.
+
+[Collective identity and volume](R27/COLLECTIVE_IDENTITY.md). All mixture equalities allow simultaneous expansion. The unique disjoint mixture weights follow from the projector relation. Preserving the common state fixes all 29 full-dimensional volumes at fixed vector dependencies, while its purity alone allows 1301/1280 squared-volume expansion. Independent scientific review pending.
