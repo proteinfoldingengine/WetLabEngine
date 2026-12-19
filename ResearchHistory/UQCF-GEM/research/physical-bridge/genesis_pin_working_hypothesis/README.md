@@ -172,3 +172,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Joint confinement across seven cuts](R27/JOINT_CONFINEMENT.md). Five vanish and two give independent exterior vectors for the four archived arms with all records retained. No physical transfer follows. Independent scientific review pending.
 
 [Subsystem structure and confinement](R27/FACTORIZATION.md). Writer ranges fix occupied factors but allow a fresh split with all seven terms zero. For the fixed old encoding, sector-compatible confinement is equivalent to one token direction per sector. Independent scientific review pending.
+
+[Intrinsic pair spans](R27/INTRINSIC_PLANES.md). Six pure-ray distances force an irreducible two-dimensional block for each opposite pairing. Any one deletion permits commuting planes. One token direction per writer sector still suffices. Independent scientific review pending.
