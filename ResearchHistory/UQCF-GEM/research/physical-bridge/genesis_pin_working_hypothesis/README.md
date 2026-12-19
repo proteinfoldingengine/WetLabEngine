@@ -180,3 +180,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Identity and occupied capacity](R27/IDENTITY_CAPACITY.md). The unlabelled set of pair planes recovers the four rays, including the coplanar triple exception. No exterior direction is required. Independent scientific review pending.
 
 [Neighboring distinguishability cost](R27/ADJACENT_COST.md). A complementary signal forces loss on a neighboring pair for the archived complex rays. The six distances alone permit a rank-four counterexample. Independent scientific review pending.
+
+[Dependence and the two-pair cost](R27/DEPENDENCE_COST.md). A complementary distinction within a connected component of linear dependencies requires at least two retained pair losses. Across components all listed distances can survive. Independent scientific review pending.
