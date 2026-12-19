@@ -144,3 +144,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Encoding ranks and alignment](R27/ENCODING_ALIGNMENT.md). The map space distinguishes all three sector axes. Six magnitudes and all individual pointer channels allow zero alignments. Four equal dependence shares force at least one under common populations and one opposite-edge equality. Ten shared strengths survive with equal shares and the six reference magnitudes. Independent scientific review pending.
 
 [Equal participation and the collective spectrum](R27/EQUAL_PARTICIPATION.md). With unrestricted three-sector rays, six reference magnitudes and the reference spectrum keep every share between 24.86% and 25.05% while permitting four distinct values. Realness of either extreme-magnitude four-cycle suffices for equality under those premises. Independent scientific review pending.
+
+[Common strength at fixed collective spectrum](R27/SHARED_ISO.md). Two shared strengths admit unequal dependence at all six reference distances and the reference spectrum. Among paired shares exactly one unordered unequal profile survives. Independent scientific review pending.
