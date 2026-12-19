@@ -122,3 +122,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Individual constraint release](R27/DROP.md). Omitting any overlap or one independent local sector weight permits continuously varying participation. Freeing the three overlaps incident on one preparation permits an open set of shares.
 
 [Triangle phase restoration](R27/TRIANGLE_RESTORE.md). After any one overlap is released, preserving either intact triangle phase restores finite participation. The five overlaps do not imply the phase.
+
+[Mutual phase consistency](R27/MUTUAL.md). With any one overlap omitted, continuous families pass through the original equal-share reference. Both intact phase signs and either strict magnitude ordering permit continuous participation.
