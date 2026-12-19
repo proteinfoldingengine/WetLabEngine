@@ -1,0 +1,10 @@
+Common occupied block 9 missed by shared pair 3
+rank by subset size [(1, [36]), (2, [57, 62]), (3, [57, 65]), (4, [65]), (5, [65]), (6, [65])]
+nonempty participation counts [(3, 2), (4, 9), (5, 6), (6, 1)]
+A (81, 9) 9 True
+Threefold multiplicity on A verified.
+Target on B minus A, rank 47 retains 18 patterns.
+Target on A, rank 9 retains 9 patterns.
+PASS
+Commuting control, all patterns 18 on smallest-kernel span 17
+CONTROL PASS
