@@ -1,0 +1,15 @@
+Positive eigenvalue -3*sqrt(530) + 10 + sqrt(3490)
+Positive eigenvalue -sqrt(3490) + 10 + 3*sqrt(530)
+Positive eigenvalue -3*sqrt(530) - sqrt(3490) + 134
+Positive eigenvalue sqrt(3490) + 3*sqrt(530) + 134
+Strict lower certificate 1 2 4152*sqrt(530)/1643 > 58
+Strict lower certificate 1 3 12456*sqrt(3490)/10819 > 68
+Strict lower certificate 2 3 8304*sqrt(18497)/18497 > 61
+No-isolation inequalities passed
+Balanced spanning patterns by (active edges, four-cycles) Counter({(6, 1): 24, (5, 1): 24, (5, 0): 12, (4, 1): 6})
+Archive and open six-edge controls passed
+Omitted squared level 3844 t squared 9 difference block det 1536
+Omitted squared level 4770 t squared -339070/529 + 15360*sqrt(530)/529 difference block det 5240
+Omitted squared level 3490 t squared 1069319970/717409 + 18109440*sqrt(3490)/717409 difference block det 120
+Diamond endpoint determinant strictly negative, Schur formulas checked
+PASS

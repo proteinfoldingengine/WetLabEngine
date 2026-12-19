@@ -206,3 +206,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Order of phase dependence](R27/PHASE_ORDER.md). Every triple projection is complete. The four-sign restriction forces eight conditional completions. Four-way connected information is positive exactly when all eight odd-product patterns carry weight. Independent scientific review pending.
 
 [Overlapping compulsory completions](R27/COMPLETION_OVERLAP.md). Six overlap magnitudes and minimal dependence force at least three local sign determinations and two linked deductions on intersection triangles. Both minima are sharp. No initial sign or physical onset follows. Independent scientific review pending.
+
+[Closed phase network](R27/CLOSED_PHASE.md). No ray can be isolated. Every nonzero phase edge lies on a directed cycle, with a unique decomposition into one to three cycles. Local sign deductions close around all four only in the four-edge case. Independent scientific review pending.
