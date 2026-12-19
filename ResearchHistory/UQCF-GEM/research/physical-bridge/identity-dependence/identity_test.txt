@@ -1,0 +1,11 @@
+Common occupied block 9 missed by shared pair 3
+15 matrix differences fixed. Gram ranks 6 and 6.
+rank by subset size [(1, [36]), (2, [57, 62]), (3, [57, 65]), (4, [65]), (5, [65]), (6, [65])]
+nonempty participation counts [(3, 2), (4, 9), (5, 6), (6, 1)]
+rank by subset size [(1, [39]), (2, [60, 65]), (3, [60, 65]), (4, [65]), (5, [65]), (6, [65])]
+nonempty participation counts [(3, 2), (5, 6), (6, 1)]
+Lost patterns (1 means positive, order S+,S-,L+,L-,R+,R-)
+111100 110110 011110 111001 101101 110011 011011 100111 001111
+L+ input weight on missed directions 16/987
+Trace distance moved per state 1/90
+PASS
