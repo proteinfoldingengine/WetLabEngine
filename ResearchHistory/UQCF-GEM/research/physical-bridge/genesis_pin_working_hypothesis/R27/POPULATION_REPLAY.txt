@@ -1,0 +1,25 @@
+Checking writer_strength
+k = 1   kappa = 1/24   weights x72 = (64, 3, 5)
+k = 5/3   kappa = 5/72   weights x72 = (176/3, 5, 25/3)
+k = 847/1048   kappa = 847/25152   weights x72 = (8585/131, 2541/1048, 4235/1048)
+All three reference Gram realizations verified.
+Checking population_arc
+t 1.0 k near 1.0005469816398758 segments 311
+t 1.0078125 k near 0.9970671713650472 segments 312
+k enclosure (display decimals) 0.9955271831981279 1.3655997383712086
+Checking one_cycle_population
+One signed cycle, k=2, middle eigenvalue in (20.021,20.022), nonsingular.
+Checking five_complex
+No-pure-row ratio test: 0.029 < x < 0.030, weights in (1,2), (26,27), (44,45)
+x = 3721/8210 middle eigenvalue in 24081/1000 12041/500
+x = 136806/1128875 middle eigenvalue in 13209/500 26419/1000
+x = 9/10 middle eigenvalue in 1039/50 20781/1000
+Five-complex-link checks passed.
+Checking shared_excursion
+Shared population threshold -61/144 + sqrt(4105)/144 approximately 0.02132134665670407
+Checking population_pointer
+k 1 pointer distinguishability factor 7/8
+k 5/3 pointer distinguishability factor 19/24
+k 847/1048 pointer distinguishability factor 7537/8384
+All nine units, normalization and response inversion passed.
+All six population checks passed.

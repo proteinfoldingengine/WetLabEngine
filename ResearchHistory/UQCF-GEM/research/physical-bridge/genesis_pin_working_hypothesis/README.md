@@ -132,3 +132,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Bounds on omitted distinguishability](R27/DISTANCE.md). Unequal retained overlaps force separation. The intact triangle independence floor strengthens it. The R27 local data also exclude orthogonality.
 
 [Continuous distances and disconnected geometry](R27/GAPS.md). Each single missing distance fills its entire interval. When 01 or 23 is free, a collective spectral gap separates arrangements that can agree on all six distances. Releasing one local population lets a continuous family cross that gap. Independent scientific review is pending.
+
+[What fixes the populations behind the gap?](R27/POPULATION_ORIGIN.md) The five strengths allow reconnection when the shared writer strength is free. Adding both original signed triangle phases leaves exactly three compatible population profiles within that writer family. The pointer's retained distinguishability identifies the strength, but global overlaps do not protect that local relation. Independent scientific review is pending.
