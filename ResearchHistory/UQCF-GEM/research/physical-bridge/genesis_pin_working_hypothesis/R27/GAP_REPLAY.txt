@@ -1,0 +1,34 @@
+Checking inner_arcs
+3844 3929 3137 119
+4770 3583 4300 74
+4770 4853 4200 81
+3490 3414 3900 58
+3490 4673 3850 212
+Checking gap_floor
+R27 floor arc verified: [3136,3138]
+Checking gap_tails
+3844 124224 46 Counter({'slope': 9746, 'curvature': 234})
+  L x 10^6 rounded 3136000000  T x 10^8 rounded 62853936
+  L x 10^6 rounded 3929362569  T x 10^8 rounded 49195641
+4770 290768 45 Counter({'slope': 26060, 'curvature': 682})
+  L x 10^6 rounded 3582222535  T x 10^8 rounded 55586406
+  L x 10^6 rounded 4853886013  T x 10^8 rounded 25234777
+3490 1058512 43 Counter({'slope': 120716, 'curvature': 3434})
+  L x 10^6 rounded 3413640763  T x 10^8 rounded 58438385
+  L x 10^6 rounded 4673929121  T x 10^8 rounded 31367707
+Checking spectral_gap
+Spectral exclusion 178960 13 Counter({4: 26608, 12: 24080, 11: 21472, 5: 18800, 10: 15504, 8: 14640, 9: 14416, 6: 12000, 7: 11104, 3: 10976, 13: 4688, 2: 4096, 1: 512, 0: 64})
+Checking same_distances
+L 3845 middle eigenvalue in hundredths 1999 2000 shares in millionths [249478, 250323, 249673, 250526]
+L 3845 middle eigenvalue in hundredths 2358 2359 shares in millionths [195584, 195584, 304416, 304416]
+Checking release_control
+One scalar released. All five complex overlaps fixed. L from 3844 to 2576852/821.
+Checking reflection_bands
+3844 pair checks 118900 14
+4770 pair checks 396848 14
+4770 diagonal checks 3184 14
+3490 pair checks 327440 14
+3490 diagonal checks 3216 13
+witness 3138.6811805337657 3138.681193985458 delta 1.6744073127607834e-08 1.674600658638494e-08 cycle contrast 0.910091361030203 0.9108192704603675
+witness 3846.7079969414385 3846.7080125861535 delta 3.9999999601023983 4.000000019759829 cycle contrast -7.047083639893157 -7.046221807339592
+All checks passed.
