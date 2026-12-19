@@ -194,3 +194,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Shared direction and phase sensitivity](R27/SHARED_DIRECTION.md). At 14 losses the intersection is perfectly separated from its perpendicular space in N. Phase sensitivity in the complement requires at least three reductions among the original seven surviving distances. No exchange is forced. Independent scientific review pending.
 
 [Simultaneous phase protection](R27/PHASE_PROTECTION.md). Any nonzero output distinction among the archived rays implies relative-phase sensitivity across at least two intrinsic intersection lines. Three protected eigenlines coexist at 14 losses. No onset follows. Independent scientific review pending.
+
+[Intrinsic phase visibility](R27/INTRINSIC_VISIBILITY.md). The geometry defines a phase contrast. Complementary sides cannot both hide every phase in the intersection plane. Hiding all four original rays on both sides forces trace distance at least 1/24 to line 4 on each side. Independent scientific review pending.
