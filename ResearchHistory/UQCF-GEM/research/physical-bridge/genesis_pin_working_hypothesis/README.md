@@ -190,3 +190,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Joint preservation and conditional refinement](R27/COMPATIBILITY.md). No further redistribution is compulsory. Splitting both complementary pairs requires three or four additional losses depending on which edges survived. Independent scientific review pending.
 
 [Hidden pair distinguishability](R27/HIDDEN_PAIRS.md). In the 14-loss case one locally identical pair retains its full distance in the complementary part. The other retains at least 54.66 percent. No subsequent event follows. Independent scientific review pending.
+
+[Shared direction and phase sensitivity](R27/SHARED_DIRECTION.md). At 14 losses the intersection is perfectly separated from its perpendicular space in N. Phase sensitivity in the complement requires at least three reductions among the original seven surviving distances. No exchange is forced. Independent scientific review pending.
