@@ -158,3 +158,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Mixture distinguishability](R27/MIXTURE_LOSS.md). All six R27 trace distances can survive complete collapse of a mixture contrast. No fixed finite list of linear trace-norm checks suffices for unrestricted mixed inputs. Even all normalized mixtures can miss biased information. Independent scientific review pending.
 
 [Available combinations and the relay](R27/RELAY_COMBINATIONS.md). Every distinct coefficient-state pair contracts on the retained route. The relay determines a unique invisible mixture contrast. The 22 single-preparation branch groups do not supply it. Independent scientific review pending.
+
+[Which combinations can the inputs supply?](R27/AVAILABILITY.md) Only grouping 02 versus 13 admits a common deterministic channel producing the two disjoint mixtures hidden by the relay. After the classical range split no grouping works. Physical supply of the channel is unproved. Independent scientific review pending.
