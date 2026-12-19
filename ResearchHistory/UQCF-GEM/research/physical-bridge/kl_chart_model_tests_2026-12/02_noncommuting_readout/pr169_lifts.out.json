@@ -1,0 +1,167 @@
+{
+ "Z11xZ11_symmetry_of_original_atlas_verified": true,
+ "T_gA_differs_from_original_only_at_chart_g": true,
+ "T_gB_differs_from_original_only_at_chart_g": true,
+ "all_242_translated_states_distinct": true,
+ "E1_min_symdiff_between_distinct_columns_avoiding_chart0_A_B": [
+  7,
+  7
+ ],
+ "E1_min_symdiff_any_A_B": [
+  1,
+  1
+ ],
+ "E1_split_twin_classes_A_B": [
+  4,
+  4
+ ],
+ "E0_max_deviation": {
+  "trace_distance_of_reduced_states": 1.0,
+  "note": "S containing chart 0 sees orthogonal basis states"
+ },
+ "E1_noncommuting_leak_magnitude": "nonzero (L2, positive amplitudes); exact size at PR169 scale not computed, see twin_analog.out.json",
+ "E1_revealing_edge_graph": {
+  "edges": 544,
+  "vertices": 80,
+  "max_degree": 34
+ },
+ "E2_translation_covariance_checked_on_20_random_sets": true,
+ "results": {
+  "E0_labeled": {
+   "size_1": {
+    "total": 121,
+    "fail_diagonal": 1,
+    "pass": 120
+   },
+   "size_2": {
+    "total": 7260,
+    "fail_diagonal": 120,
+    "pass": 7140
+   },
+   "size_3": {
+    "total": 287980,
+    "fail_diagonal": 7140,
+    "pass": 280840
+   }
+  },
+  "E1_unlabeled": {
+   "size_1": {
+    "total": 121,
+    "fail": 1,
+    "fail_noncommuting_readout_only": 1,
+    "pass": 120
+   },
+   "size_2": {
+    "total": 7260,
+    "fail": 120,
+    "fail_noncommuting_readout_only": 120,
+    "pass": 7140
+   },
+   "size_3": {
+    "total": 287980,
+    "fail": 7140,
+    "fail_noncommuting_readout_only": 6596,
+    "fail_also_diagonal": 544,
+    "pass": 280840
+   }
+  },
+  "E2_Z11xZ11_momentum": {
+   "k=(0, 0)": {
+    "size_1": {
+     "total": 121,
+     "translation_orbits_computed": 1,
+     "kl_fail": 121,
+     "diagonal_readout_fail": 121,
+     "trace_distance_min": 0.00826446281,
+     "trace_distance_max": 0.00826446281,
+     "cross_trace_norm_max": 0.00826446281,
+     "all_equal_to_size_over_121": true
+    },
+    "size_2": {
+     "total": 7260,
+     "translation_orbits_computed": 60,
+     "kl_fail": 7260,
+     "diagonal_readout_fail": 7260,
+     "trace_distance_min": 0.01652892562,
+     "trace_distance_max": 0.01652892562,
+     "cross_trace_norm_max": 0.01652892562,
+     "all_equal_to_size_over_121": true
+    },
+    "size_3": {
+     "total": 287980,
+     "translation_orbits_computed": 2380,
+     "kl_fail": 287980,
+     "diagonal_readout_fail": 287980,
+     "trace_distance_min": 0.02479338843,
+     "trace_distance_max": 0.02479338843,
+     "cross_trace_norm_max": 0.02479338843,
+     "all_equal_to_size_over_121": true
+    }
+   },
+   "k=(1, 0)": {
+    "size_1": {
+     "total": 121,
+     "translation_orbits_computed": 1,
+     "kl_fail": 121,
+     "diagonal_readout_fail": 121,
+     "trace_distance_min": 0.00826446281,
+     "trace_distance_max": 0.00826446281,
+     "cross_trace_norm_max": 0.00826446281,
+     "all_equal_to_size_over_121": true
+    },
+    "size_2": {
+     "total": 7260,
+     "translation_orbits_computed": 60,
+     "kl_fail": 7260,
+     "diagonal_readout_fail": 7260,
+     "trace_distance_min": 0.01652892562,
+     "trace_distance_max": 0.01652892562,
+     "cross_trace_norm_max": 0.01652892562,
+     "all_equal_to_size_over_121": true
+    },
+    "size_3": {
+     "total": 287980,
+     "translation_orbits_computed": 2380,
+     "kl_fail": 287980,
+     "diagonal_readout_fail": 287980,
+     "trace_distance_min": 0.02479338843,
+     "trace_distance_max": 0.02479338843,
+     "cross_trace_norm_max": 0.02479338843,
+     "all_equal_to_size_over_121": true
+    }
+   },
+   "k=(2, 7)": {
+    "size_1": {
+     "total": 121,
+     "translation_orbits_computed": 1,
+     "kl_fail": 121,
+     "diagonal_readout_fail": 121,
+     "trace_distance_min": 0.00826446281,
+     "trace_distance_max": 0.00826446281,
+     "cross_trace_norm_max": 0.00826446281,
+     "all_equal_to_size_over_121": true
+    },
+    "size_2": {
+     "total": 7260,
+     "translation_orbits_computed": 60,
+     "kl_fail": 7260,
+     "diagonal_readout_fail": 7260,
+     "trace_distance_min": 0.01652892562,
+     "trace_distance_max": 0.01652892562,
+     "cross_trace_norm_max": 0.01652892562,
+     "all_equal_to_size_over_121": true
+    },
+    "size_3": {
+     "total": 287980,
+     "translation_orbits_computed": 2380,
+     "kl_fail": 287980,
+     "diagonal_readout_fail": 287980,
+     "trace_distance_min": 0.02479338843,
+     "trace_distance_max": 0.02479338843,
+     "cross_trace_norm_max": 0.02479338843,
+     "all_equal_to_size_over_121": true
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "xor_toy_3charts": [
+  {
+   "S": [
+    0
+   ],
+   "kl_holds": false,
+   "diagonal_readout_violation": false,
+   "noncommuting_only": true,
+   "max_entry_dev": 0.166666666667,
+   "max_trace_norm_dev": 1.0
+  },
+  {
+   "S": [
+    1
+   ],
+   "kl_holds": false,
+   "diagonal_readout_violation": false,
+   "noncommuting_only": true,
+   "max_entry_dev": 0.166666666667,
+   "max_trace_norm_dev": 1.0
+  },
+  {
+   "S": [
+    2
+   ],
+   "kl_holds": false,
+   "diagonal_readout_violation": false,
+   "noncommuting_only": true,
+   "max_entry_dev": 0.166666666667,
+   "max_trace_norm_dev": 1.0
+  },
+  {
+   "S": [
+    0,
+    1
+   ],
+   "kl_holds": false,
+   "diagonal_readout_violation": false,
+   "noncommuting_only": true,
+   "max_entry_dev": 0.041666666667,
+   "max_trace_norm_dev": 1.0
+  },
+  {
+   "S": [
+    0,
+    2
+   ],
+   "kl_holds": false,
+   "diagonal_readout_violation": false,
+   "noncommuting_only": true,
+   "max_entry_dev": 0.041666666667,
+   "max_trace_norm_dev": 1.0
+  },
+  {
+   "S": [
+    1,
+    2
+   ],
+   "kl_holds": false,
+   "diagonal_readout_violation": false,
+   "noncommuting_only": true,
+   "max_entry_dev": 0.041666666667,
+   "max_trace_norm_dev": 1.0
+  },
+  {
+   "S": [
+    0,
+    1,
+    2
+   ],
+   "kl_holds": false,
+   "diagonal_readout_violation": true,
+   "noncommuting_only": false,
+   "max_entry_dev": 0.041666666667,
+   "max_trace_norm_dev": 2.0
+  }
+ ],
+ "random_instances": {
+  "instances": 40,
+  "erasure_sets_checked": 496,
+  "lemmas_L1_L2_L3": "all held (asserted)"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "repetition_3bit": {
+  "erase_site_0": {
+   "KL_violation_all_ops": 0.5,
+   "KL_violation_diagonal_ops_only": 0.5
+  },
+  "erase_site_1": {
+   "KL_violation_all_ops": 0.5,
+   "KL_violation_diagonal_ops_only": 0.5
+  },
+  "erase_site_2": {
+   "KL_violation_all_ops": 0.5,
+   "KL_violation_diagonal_ops_only": 0.5
+  }
+ },
+ "cgl_qutrit_3share": {
+  "erase_site_0": {
+   "KL_violation_all_ops": 0.0,
+   "KL_violation_diagonal_ops_only": 0.0
+  },
+  "erase_site_1": {
+   "KL_violation_all_ops": 0.0,
+   "KL_violation_diagonal_ops_only": 0.0
+  },
+  "erase_site_2": {
+   "KL_violation_all_ops": 0.0,
+   "KL_violation_diagonal_ops_only": 0.0
+  }
+ },
+ "coherent_xor_2qubit": {
+  "erase_site_0": {
+   "KL_violation_all_ops": 0.25,
+   "KL_violation_diagonal_ops_only": 0.0
+  },
+  "erase_site_1": {
+   "KL_violation_all_ops": 0.25,
+   "KL_violation_diagonal_ops_only": 0.0
+  }
+ },
+ "xor_parity_secret": {
+  "S=(0,)": true,
+  "S=(1,)": true,
+  "S=(2,)": true,
+  "S=(0, 1)": true,
+  "S=(0, 2)": true,
+  "S=(1, 2)": true,
+  "S=(0, 1, 2)": false
+ }
+}

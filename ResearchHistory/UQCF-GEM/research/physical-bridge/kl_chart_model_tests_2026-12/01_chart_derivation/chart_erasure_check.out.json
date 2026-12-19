@@ -1,0 +1,59 @@
+{
+ "charts_in_some_revealing_triple": 80,
+ "cover11_erasure_distance": 1,
+ "cover11_private_witnesses_A": [
+  24,
+  24,
+  25,
+  24,
+  24,
+  24,
+  24,
+  24,
+  25,
+  24,
+  24
+ ],
+ "cover11_private_witnesses_B": [
+  24,
+  24,
+  24,
+  24,
+  24,
+  24,
+  24,
+  24,
+  25,
+  24,
+  24
+ ],
+ "degree1_moment_nonzero": 0,
+ "distinction_erasure_distance_labeled": 1,
+ "distinction_erasure_distance_unlabeled": 1,
+ "holder_counts_original": {
+  "25": 968
+ },
+ "labeled_charts_that_differ": [
+  0
+ ],
+ "leafset_erasure_distance": 24,
+ "leaves_per_chart": [
+  200
+ ],
+ "min_holders_A_B": [
+  24,
+  24
+ ],
+ "mobius_equivalence_on_samples": true,
+ "number_of_pairs": 7260,
+ "pair_work_differing": 0,
+ "pairs_differing_intersection": 0,
+ "singletons_differing": 0,
+ "triple_0_15_117": [
+  16,
+  15
+ ],
+ "triples_differing": 544,
+ "triples_differing_all_contain_chart0": true,
+ "triples_total": 287980
+}

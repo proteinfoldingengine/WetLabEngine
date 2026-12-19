@@ -1,0 +1,19 @@
+{
+ "oriented_shape_fourier_zeros": 0,
+ "example_sources": [
+  0,
+  1,
+  2
+ ],
+ "untouched_chart_j": 60,
+ "crosscorr_entries_differing_per_source": {
+  "0": 1408,
+  "1": 1408,
+  "2": 1408
+ },
+ "plain_overlap_counts_equal_per_source": {
+  "0": true,
+  "1": true,
+  "2": true
+ }
+}

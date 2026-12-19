@@ -1,0 +1,13 @@
+E0/E1 size 1 done
+E0/E1 size 2 done
+E0/E1 size 3 done
+E2 (0, 0) 1 {'total': 121, 'translation_orbits_computed': 1, 'kl_fail': 121, 'diagonal_readout_fail': 121, 'trace_distance_min': 0.00826446281, 'trace_distance_max': 0.00826446281, 'cross_trace_norm_max': 0.00826446281, 'all_equal_to_size_over_121': True}
+E2 (0, 0) 2 {'total': 7260, 'translation_orbits_computed': 60, 'kl_fail': 7260, 'diagonal_readout_fail': 7260, 'trace_distance_min': 0.01652892562, 'trace_distance_max': 0.01652892562, 'cross_trace_norm_max': 0.01652892562, 'all_equal_to_size_over_121': True}
+E2 (0, 0) 3 {'total': 287980, 'translation_orbits_computed': 2380, 'kl_fail': 287980, 'diagonal_readout_fail': 287980, 'trace_distance_min': 0.02479338843, 'trace_distance_max': 0.02479338843, 'cross_trace_norm_max': 0.02479338843, 'all_equal_to_size_over_121': True}
+E2 (1, 0) 1 {'total': 121, 'translation_orbits_computed': 1, 'kl_fail': 121, 'diagonal_readout_fail': 121, 'trace_distance_min': 0.00826446281, 'trace_distance_max': 0.00826446281, 'cross_trace_norm_max': 0.00826446281, 'all_equal_to_size_over_121': True}
+E2 (1, 0) 2 {'total': 7260, 'translation_orbits_computed': 60, 'kl_fail': 7260, 'diagonal_readout_fail': 7260, 'trace_distance_min': 0.01652892562, 'trace_distance_max': 0.01652892562, 'cross_trace_norm_max': 0.01652892562, 'all_equal_to_size_over_121': True}
+E2 (1, 0) 3 {'total': 287980, 'translation_orbits_computed': 2380, 'kl_fail': 287980, 'diagonal_readout_fail': 287980, 'trace_distance_min': 0.02479338843, 'trace_distance_max': 0.02479338843, 'cross_trace_norm_max': 0.02479338843, 'all_equal_to_size_over_121': True}
+E2 (2, 7) 1 {'total': 121, 'translation_orbits_computed': 1, 'kl_fail': 121, 'diagonal_readout_fail': 121, 'trace_distance_min': 0.00826446281, 'trace_distance_max': 0.00826446281, 'cross_trace_norm_max': 0.00826446281, 'all_equal_to_size_over_121': True}
+E2 (2, 7) 2 {'total': 7260, 'translation_orbits_computed': 60, 'kl_fail': 7260, 'diagonal_readout_fail': 7260, 'trace_distance_min': 0.01652892562, 'trace_distance_max': 0.01652892562, 'cross_trace_norm_max': 0.01652892562, 'all_equal_to_size_over_121': True}
+E2 (2, 7) 3 {'total': 287980, 'translation_orbits_computed': 2380, 'kl_fail': 287980, 'diagonal_readout_fail': 287980, 'trace_distance_min': 0.02479338843, 'trace_distance_max': 0.02479338843, 'cross_trace_norm_max': 0.02479338843, 'all_equal_to_size_over_121': True}
+EXIT 0
