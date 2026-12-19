@@ -156,3 +156,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Which distances protect every logical direction?](R27/DIRECTION_RECOVERY.md) For the reference pure quartet, a triangle plus one link through a common channel guarantees recovery even for mixed outputs. A mixed source can preserve all six trace distances irreversibly on the retained side. Independent scientific review pending.
 
 [Mixture distinguishability](R27/MIXTURE_LOSS.md). All six R27 trace distances can survive complete collapse of a mixture contrast. No fixed finite list of linear trace-norm checks suffices for unrestricted mixed inputs. Even all normalized mixtures can miss biased information. Independent scientific review pending.
+
+[Available combinations and the relay](R27/RELAY_COMBINATIONS.md). Every distinct coefficient-state pair contracts on the retained route. The relay determines a unique invisible mixture contrast. The 22 single-preparation branch groups do not supply it. Independent scientific review pending.
