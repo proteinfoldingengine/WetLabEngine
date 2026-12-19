@@ -166,3 +166,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Intrinsic links to unused directions](R27/NATIVE_LINK.md). Token reductions span all 18 exterior directions as a family. The old spectator marginal has a rank-eight cross block that vanishes on the Bell-encoded span. No forced transfer follows. Independent scientific review pending.
 
 [Contribution on occupied inputs](R27/OCCUPIED_LINK.md). Every logical contrast has a strict lower bound for the original writer. The Bell support gives zero for its own block while both inherited mixed relay inputs give positive scores. No transfer follows. Independent scientific review pending.
+
+[Complete cancellation with retained records](R27/RETAINED_SPAN.md). The ambient connection preserves a strict norm while every encoded input has zero exterior action. A converse holds under a full Schmidt rank condition. Independent scientific review pending.
