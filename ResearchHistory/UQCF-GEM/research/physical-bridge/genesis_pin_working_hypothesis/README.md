@@ -120,3 +120,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Local finiteness](R27/NEARBY.md). Independent small changes preserve finiteness for each fixed data set. Pairing and the five-pattern count can fail. Open tolerances allow a continuum.
 
 [Individual constraint release](R27/DROP.md). Omitting any overlap or one independent local sector weight permits continuously varying participation. Freeing the three overlaps incident on one preparation permits an open set of shares.
+
+[Triangle phase restoration](R27/TRIANGLE_RESTORE.md). After any one overlap is released, preserving either intact triangle phase restores finite participation. The five overlaps do not imply the phase.
