@@ -202,3 +202,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Shared phase](R27/SHARED_PHASE.md). Phase agreement is intrinsic. The sharp product comparison gap is 2/27. Two relay outputs can each hide the class and together reveal agreement, conditional on reference correlation. Independent scientific review pending.
 
 [Overlapping phase assignments](R27/OVERLAP_PHASE.md). With the six R27 magnitudes and minimal dependence, 14 of 16 nonzero triangle sign patterns survive. Three archived unsigned phases reduce this to two. Physical reference correlation remains open. Independent scientific review pending.
+
+[Order of phase dependence](R27/PHASE_ORDER.md). Every triple projection is complete. The four-sign restriction forces eight conditional completions. Four-way connected information is positive exactly when all eight odd-product patterns carry weight. Independent scientific review pending.
