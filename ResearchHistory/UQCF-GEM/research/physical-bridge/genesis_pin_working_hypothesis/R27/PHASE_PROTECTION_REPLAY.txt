@@ -1,0 +1,10 @@
+Line 4 pair 0 1 off-diagonal only, squared distance 335/1296
+Line 4 pair 2 3 off-diagonal only, squared distance 335/1296
+Line 5 pair 0 2 off-diagonal only, squared distance 23/288
+Line 5 pair 1 3 off-diagonal only, squared distance 23/288
+Line 6 pair 0 3 off-diagonal only, squared distance 847/2592
+Line 6 pair 1 2 off-diagonal only, squared distance 847/2592
+Separated edges per pairing, sorted [(0, 2, 2), (1, 1, 1), (1, 2, 2), (2, 2, 2)]
+Binary effect witness: maximum signals by line 1/100, 1/200, 1/200.
+Protected intersection counts {4: 12, 5: 2, 6: 2}
+PASS

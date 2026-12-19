@@ -192,3 +192,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Hidden pair distinguishability](R27/HIDDEN_PAIRS.md). In the 14-loss case one locally identical pair retains its full distance in the complementary part. The other retains at least 54.66 percent. No subsequent event follows. Independent scientific review pending.
 
 [Shared direction and phase sensitivity](R27/SHARED_DIRECTION.md). At 14 losses the intersection is perfectly separated from its perpendicular space in N. Phase sensitivity in the complement requires at least three reductions among the original seven surviving distances. No exchange is forced. Independent scientific review pending.
+
+[Simultaneous phase protection](R27/PHASE_PROTECTION.md). Any nonzero output distinction among the archived rays implies relative-phase sensitivity across at least two intrinsic intersection lines. Three protected eigenlines coexist at 14 losses. No onset follows. Independent scientific review pending.
