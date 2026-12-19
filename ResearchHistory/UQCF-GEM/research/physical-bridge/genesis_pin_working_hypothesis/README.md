@@ -162,3 +162,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Which combinations can the inputs supply?](R27/AVAILABILITY.md) Only grouping 02 versus 13 admits a common deterministic channel producing the two disjoint mixtures hidden by the relay. After the classical range split no grouping works. Physical supply of the channel is unproved. Independent scientific review pending.
 
 [Capacity for the hidden combinations](R27/COMBINATION_CAPACITY.md). A minimal isometric realization requires three complementary dimensions and forces a definite complementary trace distance. The ambient writer can fit it, but the seven projector generators preserve the occupied subspace. Independent scientific review pending.
+
+[Intrinsic links to unused directions](R27/NATIVE_LINK.md). Token reductions span all 18 exterior directions as a family. The old spectator marginal has a rank-eight cross block that vanishes on the Bell-encoded span. No forced transfer follows. Independent scientific review pending.
