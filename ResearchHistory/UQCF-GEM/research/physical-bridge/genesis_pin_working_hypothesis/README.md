@@ -208,3 +208,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Overlapping compulsory completions](R27/COMPLETION_OVERLAP.md). Six overlap magnitudes and minimal dependence force at least three local sign determinations and two linked deductions on intersection triangles. Both minima are sharp. No initial sign or physical onset follows. Independent scientific review pending.
 
 [Closed phase network](R27/CLOSED_PHASE.md). No ray can be isolated. Every nonzero phase edge lies on a directed cycle, with a unique decomposition into one to three cycles. Local sign deductions close around all four only in the four-edge case. Independent scientific review pending.
+
+[Whole-cycle phase strength](R27/CYCLE_STRENGTH.md). At fixed R27 magnitudes and minimal dependence, at least one whole cycle has intersection projector strengths above 23/311040. Releasing magnitudes permits arbitrarily weak closure. Independent scientific review pending.
