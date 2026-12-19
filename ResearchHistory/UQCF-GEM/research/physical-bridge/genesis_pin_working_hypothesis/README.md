@@ -146,3 +146,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Equal participation and the collective spectrum](R27/EQUAL_PARTICIPATION.md). With unrestricted three-sector rays, six reference magnitudes and the reference spectrum keep every share between 24.86% and 25.05% while permitting four distinct values. Realness of either extreme-magnitude four-cycle suffices for equality under those premises. Independent scientific review pending.
 
 [Common strength at fixed collective spectrum](R27/SHARED_ISO.md). Two shared strengths admit unequal dependence at all six reference distances and the reference spectrum. Among paired shares exactly one unordered unequal profile survives. Independent scientific review pending.
+
+[Pairing at unspecified shared strength](R27/PAIR_COVER.md). Six reference distances force equal shares within pairs across the common writer family. Adding the reference spectrum leaves exactly two unordered profiles. Opposite-edge matches are supplied. Independent scientific review pending.
