@@ -1,0 +1,63 @@
+All six row choices enclose reference Gram entries
+Occupied dimension 9, generated algebra dimension 9, logical commutant dimension 9.
+All four arms: common reflection, identical flagged maps. Arm B pointer distances [7/8, 1307/2592]
+Pointer A vs B, same input: 0 and 961/3888.
+All nine matrix units: pre-test retention (7+2c)/9, post-test retention 7/9.
+Flag probabilities 8/9, 1/81, 8/81. All three stock strengths attainable.
+k 1 cosine 7/16 retention 7/8
+k 5/3 cosine 1/16 retention 19/24
+k 847/1048 cosine 9145/16768 retention 7537/8384
+PASS
+Arms 0 and 1 match at k=1 and k=5/3
+Arms 0 and 2 match at k=1 and k=5/3
+Arms 0 and 3 match at k=1 and k=5/3
+All four Bell probabilities match at k=1 and k=847/1048
+0 (0, 1) (1, 1) 8576 4
+1 (0, 1) (1, 1) 8576 4
+2 (0, 1) (1, 1) 5984 4
+3 (0, 1) (1, 1) 5984 4
+0 (0, 1) (1, -1) 8192 4
+1 (0, 1) (1, -1) 8192 4
+2 (0, 1) (1, -1) 5968 4
+3 (0, 1) (1, -1) 5968 4
+0 (0, -1) (1, 1) 7936 4
+1 (0, -1) (1, 1) 7936 4
+2 (0, -1) (1, 1) 5760 4
+3 (0, -1) (1, 1) 5760 4
+0 (0, -1) (1, -1) 7552 4
+1 (0, -1) (1, -1) 7552 4
+2 (0, -1) (1, -1) 5680 4
+3 (0, -1) (1, -1) 5680 4
+0 (0, 1) (2, 1) 31632 6
+1 (0, 1) (2, 1) 19920 6
+2 (0, 1) (2, 1) 19584 6
+3 (0, 1) (2, 1) 21920 6
+0 (0, 1) (2, -1) 26784 6
+1 (0, 1) (2, -1) 20304 6
+2 (0, 1) (2, -1) 17248 5
+3 (0, 1) (2, -1) 23248 6
+0 (0, -1) (2, 1) 28816 6
+1 (0, -1) (2, 1) 18592 5
+2 (0, -1) (2, 1) 18528 6
+3 (0, -1) (2, 1) 21200 6
+0 (0, -1) (2, -1) 23456 6
+1 (0, -1) (2, -1) 18464 6
+2 (0, -1) (2, -1) 16464 5
+3 (0, -1) (2, -1) 21808 6
+0 (1, 1) (2, 1) 13264 4
+1 (1, 1) (2, 1) 8928 4
+2 (1, 1) (2, 1) 6816 4
+3 (1, 1) (2, 1) 9424 5
+0 (1, 1) (2, -1) 14144 4
+1 (1, 1) (2, -1) 8752 4
+2 (1, 1) (2, -1) 7216 4
+3 (1, 1) (2, -1) 9168 4
+0 (1, -1) (2, 1) 12544 4
+1 (1, -1) (2, 1) 8384 4
+2 (1, -1) (2, 1) 6672 4
+3 (1, -1) (2, 1) 9104 4
+0 (1, -1) (2, -1) 13040 4
+1 (1, -1) (2, -1) 8112 4
+2 (1, -1) (2, -1) 6992 4
+3 (1, -1) (2, -1) 8768 4
+All checks passed.
