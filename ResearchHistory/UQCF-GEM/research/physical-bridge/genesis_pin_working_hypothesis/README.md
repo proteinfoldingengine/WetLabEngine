@@ -118,3 +118,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Finite participation](R27/FINITE.md). Five unordered dependence-weight patterns occur at the exact R27 data. The unequal values move continuously when a shared overlap is varied.
 
 [Local finiteness](R27/NEARBY.md). Independent small changes preserve finiteness for each fixed data set. Pairing and the five-pattern count can fail. Open tolerances allow a continuum.
+
+[Individual constraint release](R27/DROP.md). Omitting any overlap or one independent local sector weight permits continuously varying participation. Freeing the three overlaps incident on one preparation permits an open set of shares.
