@@ -116,3 +116,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Exact pairing](R27/PAIRING.md). The original four local marginals and six magnitudes require equal dependence shares within the middle-overlap pairs. Releasing one marginal permits four distinct shares.
 
 [Finite participation](R27/FINITE.md). Five unordered dependence-weight patterns occur at the exact R27 data. The unequal values move continuously when a shared overlap is varied.
+
+[Local finiteness](R27/NEARBY.md). Independent small changes preserve finiteness for each fixed data set. Pairing and the five-pattern count can fail. Open tolerances allow a continuum.
