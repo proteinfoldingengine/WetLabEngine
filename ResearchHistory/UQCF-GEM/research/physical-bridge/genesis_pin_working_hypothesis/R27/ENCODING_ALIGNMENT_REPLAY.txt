@@ -1,0 +1,15 @@
+Reference Gram and all single-arm channels verified. Ranks (5, 3, 4)
+Reference Gram and all single-arm channels verified. Ranks (5, 4, 4)
+Counter({(9, 9, 9): 16})
+3844 z A 5/3
+3844 z B 1
+3844 x A 1
+3844 y S 847/1048
+4770 x A -512 + 67*sqrt(530)/3
+4770 x B -1536/5 + 67*sqrt(530)/5
+4770 y S 2541/128 - 847*sqrt(530)/1024
+3490 z A 12 - sqrt(3490)/6
+3490 z B 36/5 - sqrt(3490)/10
+3490 x S 621/128 - 69*sqrt(3490)/1024
+3490 y S 603/131 - 67*sqrt(3490)/1048
+Distinct strengths times 10^8, rounded [80820611, 80917544, 82623390, 87084051, 100000000, 129116681, 129237780, 166666667, 215194468, 215396301]

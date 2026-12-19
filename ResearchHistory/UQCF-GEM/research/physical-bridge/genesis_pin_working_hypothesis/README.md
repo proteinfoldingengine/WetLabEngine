@@ -140,3 +140,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Joint access to population information](R27/JOINT_ACCESS.md). With the reference Gram and common writer family, click and Bell probabilities on any three labelled preparations identify the profile. Either alone can fail on all four. The original relay discards the old flags. Independent scientific review pending.
 
 [Internal directions and physical alignment](R27/ALIGNMENT.md). Under two sector coincidences with pair-span intersections, five magnitudes leave six possible shared strengths and six spectra. The sixth magnitude selects the reference profile. Even the full Gram does not require those coincidences. Independent scientific review pending.
+
+[Encoding ranks and alignment](R27/ENCODING_ALIGNMENT.md). The map space distinguishes all three sector axes. Six magnitudes and all individual pointer channels allow zero alignments. Four equal dependence shares force at least one under common populations and one opposite-edge equality. Ten shared strengths survive with equal shares and the six reference magnitudes. Independent scientific review pending.
