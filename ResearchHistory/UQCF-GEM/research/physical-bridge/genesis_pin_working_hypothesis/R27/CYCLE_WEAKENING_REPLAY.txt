@@ -1,0 +1,13 @@
+Real part spectrum [0, 6, 20, 262]
+Archive signed imaginary entries (0, -3, 3, 3, -3, 0)
+Seven squared lengths [72, 72, 72, 72, 20, 6, 262]
+Ray rank 3 projector rank 6 projector relation verified
+Independent triples 29 of 35. Determinant ratio -(3*t**2 - 131)/131
+All 21 pairs remain distinct. Strict distance increases on weakening: 13
+Archive edge 0 2 t*(t**2 - 47)/1152
+Archive edge 0 3 -t*(9*t**2 - 1703)/452736
+Archive edge 1 2 -t*(9*t**2 - 1703)/452736
+Archive edge 1 3 t*(t**2 - 47)/1152
+Patterns (edges, cycles) [((0, 0), 1), ((3, 1), 8), ((4, 1), 6), ((5, 2), 36), ((6, 3), 24)]
+Intersection overlap sum = common determinant deficit verified
+PASS
