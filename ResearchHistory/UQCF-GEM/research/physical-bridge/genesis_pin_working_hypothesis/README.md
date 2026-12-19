@@ -124,3 +124,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Triangle phase restoration](R27/TRIANGLE_RESTORE.md). After any one overlap is released, preserving either intact triangle phase restores finite participation. The five overlaps do not imply the phase.
 
 [Mutual phase consistency](R27/MUTUAL.md). With any one overlap omitted, continuous families pass through the original equal-share reference. Both intact phase signs and either strict magnitude ordering permit continuous participation.
+
+[Global conservation and participation](R27/GLOBAL_INFO.md). Fixed mixture purity recovers the missing strength. The full reference spectrum with fixed positive weights forces equal shares. An intact triangle determinant restores finiteness independently of the missing edge, but its preservation remains an extra premise.
