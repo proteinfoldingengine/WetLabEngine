@@ -1,0 +1,6 @@
+Scaled overlaps Matrix([[5184, 3844, 4770, 3490], [3844, 5184, 3490, 4770], [4770, 3490, 5184, 3844], [3490, 4770, 3844, 5184]]) relative signs Matrix([[1, 1, -1, -1], [1, 1, -1, -1], [-1, -1, 1, 1], [-1, -1, 1, 1]])
+Pair probabilities 29/54 25/54 sharp gap 2/27
+Class means Matrix([[1141/1458, 1141/31104, 16865/93312]]) Matrix([[1057/1458, 3253/31104, 15905/93312]]) sharp uniform shared-class relay gap 121/26244 0.004610577655845146
+Arbitrary shared-class relay guaranteed gap 784/378081 0.002073629724847321
+Symbolic correlation law verified on all 16 ordered pairs
+PASS

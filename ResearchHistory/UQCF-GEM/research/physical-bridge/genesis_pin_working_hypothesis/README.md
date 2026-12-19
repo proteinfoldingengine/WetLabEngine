@@ -198,3 +198,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Intrinsic phase visibility](R27/INTRINSIC_VISIBILITY.md). The geometry defines a phase contrast. Complementary sides cannot both hide every phase in the intersection plane. Hiding all four original rays on both sides forces trace distance at least 1/24 to line 4 on each side. Independent scientific review pending.
 
 [Phase direction availability](R27/PHASE_AVAILABILITY.md). All three intersection tests can leave the sign hidden. Any fixed quartet reference gives a sharp joint relay gap of 112/1809. Uniform unrecorded reference choice removes it. Independent scientific review pending.
+
+[Shared phase](R27/SHARED_PHASE.md). Phase agreement is intrinsic. The sharp product comparison gap is 2/27. Two relay outputs can each hide the class and together reveal agreement, conditional on reference correlation. Independent scientific review pending.
