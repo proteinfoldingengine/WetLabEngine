@@ -1,0 +1,81 @@
+name: Wiki exact candidate read-only replay
+on:
+  push:
+    branches: [review/wiki-public-provenance-20261219]
+    paths: [.github/workflows/wiki-exact-candidate-replay.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: wiki-exact-candidate-replay
+  cancel-in-progress: false
+jobs:
+  exact-read-only-replay:
+    if: github.ref == 'refs/heads/review/wiki-public-provenance-20261219'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out pinned public wiki baseline
+        uses: actions/checkout@v4
+        with:
+          repository: proteinfolding-grokbot/retained-atlas
+          ref: f6d59db10d53788e02893fc91c57e3c6baa5ca1c
+          path: public-baseline
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install replay dependencies
+        run: python -m pip install "mkdocs==1.6.1" "mkdocs-material==9.8.3" "Markdown==3.11.4" "beautifulsoup4==4.15.0" "lxml==6.2.1"
+      - name: Fetch and verify pinned public procedural code only
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, pathlib, urllib.request
+          refs = [
+            ('4a69db28e455bc61a3970db481b65c0ae6e8f0d4', 'reconstruct_public_candidate.py', 'e5db331ec8eb12de8ec534fb21bd2f0ba7d804e4'),
+            ('14ad3b4613e1acf7d9fd19a6d796625f6bbc2286', 'exact_candidate_audit.py', 'f4aadeda2f113991342d2da1445b4257cccef7db'),
+          ]
+          for commit, filename, expected in refs:
+              url='https://raw.githubusercontent.com/proteinfoldingengine/WetLabEngine/'+commit+'/ResearchHistory/UQCF-GEM/research/wiki-provenance/'+filename
+              with urllib.request.urlopen(url, timeout=60) as response:
+                  b=response.read(65537)
+              assert len(b)<=65536 and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==expected
+              pathlib.Path(filename).write_bytes(b)
+          print('Pinned procedural code verified')
+          PY
+      - name: Reproduce exact candidate and verify all bytes and source classifications
+        shell: bash
+        run: |
+          set -euo pipefail
+          export SITE_URL=https://proteinfolding-grokbot.github.io/retained-atlas/
+          # No secrets, corpus artifacts, raw diff, or source text leave this read-only runner.
+          # Redirect potentially content-bearing stdout/stderr before checking success.
+          mkdir -p "$RUNNER_TEMP/wiki-replay"
+          D="$RUNNER_TEMP/wiki-replay"
+          cp public-baseline/claims/ledger.jsonl "$D/base-ledger.jsonl"
+          python reconstruct_public_candidate.py public-baseline >"$D/reconstruct.log" 2>&1 || { echo 'FAIL: reconstruction'; exit 1; }
+          cd public-baseline
+          python scripts/build_machine_files.py >"$D/regenerate.log" 2>&1 || { echo 'FAIL: machine outputs'; exit 1; }
+          git add -A
+          python ../exact_candidate_audit.py . >"$D/receipt.json" 2>"$D/lineage-error.log" || { echo 'FAIL: exact candidate lineage'; exit 1; }
+          python -m mkdocs build --strict >"$D/build.log" 2>&1 || { echo 'FAIL: strict build'; exit 1; }
+          python scripts/check_links.py >"$D/links.log" 2>&1 || { echo 'FAIL: links'; exit 1; }
+          python scripts/claim_guard.py "$D/base-ledger.jsonl" >"$D/claims.log" 2>&1 || { echo 'FAIL: claim guard'; exit 1; }
+          python -m unittest discover -s tests -p 'test_public_provenance_guard.py' >"$D/tests.log" 2>&1 || { echo 'FAIL: guard controls'; exit 1; }
+          python scripts/public_provenance_guard.py >"$D/screen.log" 2>&1 || { echo 'FAIL: provenance screening'; exit 1; }
+          python - <<'PY'
+          import hashlib, json, os, pathlib, re
+          d=pathlib.Path(os.environ['RUNNER_TEMP'])/'wiki-replay'
+          r=json.loads((d/'receipt.json').read_text())
+          assert r['candidate_tree']=='0b1a5bee8edffe9e239dad7be8abde9c1b96e031'
+          assert r['files']==443 and r['publication_disposition']=='NOT_CLEARED'
+          links=re.search(r'(\d+) internal links checked, (\d+) broken', (d/'links.log').read_text())
+          assert links and links.group(2)=='0'
+          r.update(strict_build='PASS',internal_links=int(links.group(1)),broken_links=0,claim_guard='PASS',provenance_screen='PASS',guard_controls='PASS')
+          safe=json.dumps(r,sort_keys=True,separators=(',',':')).encode()
+          print('Independent exact replay receipt: '+safe.decode())
+          print('Receipt SHA-256: '+hashlib.sha256(safe).hexdigest())
+          print('Exact candidate mechanically inspected; record-level public origin authorization and actual publication eligibility not established. No deploy.')
+          PY
