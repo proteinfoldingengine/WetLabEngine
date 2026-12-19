@@ -138,3 +138,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Local access and the logical subsystem](R27/LOCAL_ACCESS.md). Full encoding relationships identify an abstract logical subsystem while physical pointer distinguishability can change. With a common unknown strength and the reference Gram, any three labelled channels determine the strength. All four inherited Bell probabilities can still agree across strengths. Independent scientific review is pending.
 
 [Joint access to population information](R27/JOINT_ACCESS.md). With the reference Gram and common writer family, click and Bell probabilities on any three labelled preparations identify the profile. Either alone can fail on all four. The original relay discards the old flags. Independent scientific review pending.
+
+[Internal directions and physical alignment](R27/ALIGNMENT.md). Under two sector coincidences with pair-span intersections, five magnitudes leave six possible shared strengths and six spectra. The sixth magnitude selects the reference profile. Even the full Gram does not require those coincidences. Independent scientific review pending.
