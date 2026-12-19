@@ -188,3 +188,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Redistribution and new dependencies](R27/DEPENDENCY_FEEDBACK.md). At 14 reductions the complementary quartet forms two equal pairs. At 14–16 reductions all its distances must scale together under any common channel. No further change is compulsory. Independent scientific review pending.
 
 [Joint preservation and conditional refinement](R27/COMPATIBILITY.md). No further redistribution is compulsory. Splitting both complementary pairs requires three or four additional losses depending on which edges survived. Independent scientific review pending.
+
+[Hidden pair distinguishability](R27/HIDDEN_PAIRS.md). In the 14-loss case one locally identical pair retains its full distance in the complementary part. The other retains at least 54.66 percent. No subsequent event follows. Independent scientific review pending.
