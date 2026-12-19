@@ -182,3 +182,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Neighboring distinguishability cost](R27/ADJACENT_COST.md). A complementary signal forces loss on a neighboring pair for the archived complex rays. The six distances alone permit a rank-four counterexample. Independent scientific review pending.
 
 [Dependence and the two-pair cost](R27/DEPENDENCE_COST.md). A complementary distinction within a connected component of linear dependencies requires at least two retained pair losses. Across components all listed distances can survive. Independent scientific review pending.
+
+[Overlapping dependencies](R27/OVERLAP_COST.md). A minimal dependence cannot contain exactly one lost pair. For the archived quartet and its intersections, a complementary signal on the originals forces at least 14 of 21 losses, including at least 9 of 15 involving intersections. Independent scientific review pending.

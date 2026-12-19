@@ -1,0 +1,8 @@
+2017 Counter({3: 896, 5: 492, 4: 324, 2: 192, 6: 63, 1: 21, 7: 18, 9: 5, 8: 5, 0: 1})
+Exact exclusions: 49 candidate sets of size 8 in pool 21
+Exact exclusions: 1 candidate sets of size 7 in pool 15
+Preserved pairs [(0, 5), (1, 5), (2, 3), (2, 4), (3, 4), (4, 5), (4, 6)]
+Loss counts total and extra (14, 9) original biases [1/72, 1/72, 0, 0]
+Triple (0, 1, 2) losses [(0, 1), (0, 2), (1, 2)]
+Triple (0, 3, 4) losses []
+PASS
