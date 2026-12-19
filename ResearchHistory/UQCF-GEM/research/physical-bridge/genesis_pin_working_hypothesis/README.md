@@ -178,3 +178,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Simultaneous confinement of pair spans](R27/SIMULTANEOUS_PLANES.md). For the six archived pure-ray distances any two pairings act irreducibly on the occupied ray span. That span remains invariant. Independent scientific review pending.
 
 [Identity and occupied capacity](R27/IDENTITY_CAPACITY.md). The unlabelled set of pair planes recovers the four rays, including the coplanar triple exception. No exterior direction is required. Independent scientific review pending.
+
+[Neighboring distinguishability cost](R27/ADJACENT_COST.md). A complementary signal forces loss on a neighboring pair for the archived complex rays. The six distances alone permit a rank-four counterexample. Independent scientific review pending.
