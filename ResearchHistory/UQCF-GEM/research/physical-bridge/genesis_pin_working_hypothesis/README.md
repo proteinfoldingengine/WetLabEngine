@@ -204,3 +204,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Overlapping phase assignments](R27/OVERLAP_PHASE.md). With the six R27 magnitudes and minimal dependence, 14 of 16 nonzero triangle sign patterns survive. Three archived unsigned phases reduce this to two. Physical reference correlation remains open. Independent scientific review pending.
 
 [Order of phase dependence](R27/PHASE_ORDER.md). Every triple projection is complete. The four-sign restriction forces eight conditional completions. Four-way connected information is positive exactly when all eight odd-product patterns carry weight. Independent scientific review pending.
+
+[Overlapping compulsory completions](R27/COMPLETION_OVERLAP.md). Six overlap magnitudes and minimal dependence force at least three local sign determinations and two linked deductions on intersection triangles. Both minima are sharp. No initial sign or physical onset follows. Independent scientific review pending.
