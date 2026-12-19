@@ -186,3 +186,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Overlapping dependencies](R27/OVERLAP_COST.md). A minimal dependence cannot contain exactly one lost pair. For the archived quartet and its intersections, a complementary signal on the originals forces at least 14 of 21 losses, including at least 9 of 15 involving intersections. Independent scientific review pending.
 
 [Redistribution and new dependencies](R27/DEPENDENCY_FEEDBACK.md). At 14 reductions the complementary quartet forms two equal pairs. At 14–16 reductions all its distances must scale together under any common channel. No further change is compulsory. Independent scientific review pending.
+
+[Joint preservation and conditional refinement](R27/COMPATIBILITY.md). No further redistribution is compulsory. Splitting both complementary pairs requires three or four additional losses depending on which edges survived. Independent scientific review pending.
