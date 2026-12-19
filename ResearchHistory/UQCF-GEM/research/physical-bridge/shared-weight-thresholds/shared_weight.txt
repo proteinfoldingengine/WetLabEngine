@@ -1,0 +1,16 @@
+Common occupied block 9 missed by shared pair 3
+rank by subset size [(1, [36]), (2, [57, 62]), (3, [57, 65]), (4, [65]), (5, [65]), (6, [65])]
+nonempty participation counts [(3, 2), (4, 9), (5, 6), (6, 1)]
+Pattern size, minimum rank gain, count: [(3, 8, 2), (4, 3, 9), (5, 21, 6)]
+Rank 21 targeted loss verified.
+Rank-one spectral destination verified.
+Rank 53 destination retains all 18 patterns via exact 3D lift.
+Three independent witnesses required. Every rank >=54 internal destination loses a pattern.
+rank by subset size [(1, [39]), (2, [60, 65]), (3, [60, 65]), (4, [65]), (5, [65]), (6, [65])]
+nonempty participation counts [(3, 2), (5, 6), (6, 1)]
+Generic count ranks 0 to 2 : 18
+Generic count ranks 3 to 7 : 9
+Generic count ranks 8 to 28 : 7
+Generic count ranks 29 to 56 : 1
+Maximum counts ranks 0..53,54,55,56: 18,7,2,1.
+PASS
