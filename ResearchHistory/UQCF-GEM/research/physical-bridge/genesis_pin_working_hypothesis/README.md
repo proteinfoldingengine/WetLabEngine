@@ -164,3 +164,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Capacity for the hidden combinations](R27/COMBINATION_CAPACITY.md). A minimal isometric realization requires three complementary dimensions and forces a definite complementary trace distance. The ambient writer can fit it, but the seven projector generators preserve the occupied subspace. Independent scientific review pending.
 
 [Intrinsic links to unused directions](R27/NATIVE_LINK.md). Token reductions span all 18 exterior directions as a family. The old spectator marginal has a rank-eight cross block that vanishes on the Bell-encoded span. No forced transfer follows. Independent scientific review pending.
+
+[Contribution on occupied inputs](R27/OCCUPIED_LINK.md). Every logical contrast has a strict lower bound for the original writer. The Bell support gives zero for its own block while both inherited mixed relay inputs give positive scores. No transfer follows. Independent scientific review pending.
