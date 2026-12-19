@@ -1,0 +1,15 @@
+Common occupied block 9 missed by shared pair 3
+rank by subset size [(1, [36]), (2, [57, 62]), (3, [57, 65]), (4, [65]), (5, [65]), (6, [65])]
+nonempty participation counts [(3, 2), (4, 9), (5, 6), (6, 1)]
+Old minimal patterns by size [(3, 2), (4, 9)]
+New minimal patterns by size [(6, 1)] original minimal patterns retained 0
+Cover status changed for 23 subsets
+All 15 operator differences fixed.
+Parity control 3 labels, minimal counts 3 3
+Parity control 4 labels, minimal counts 4 6
+Parity control 5 labels, minimal counts 5 10
+Parity control 6 labels, minimal counts 6 15
+Parity control 7 labels, minimal counts 7 21
+Parity control 8 labels, minimal counts 8 28
+Parity control 9 labels, minimal counts 9 36
+PASS
