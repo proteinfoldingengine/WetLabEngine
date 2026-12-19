@@ -170,3 +170,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Complete cancellation with retained records](R27/RETAINED_SPAN.md). The ambient connection preserves a strict norm while every encoded input has zero exterior action. A converse holds under a full Schmidt rank condition. Independent scientific review pending.
 
 [Joint confinement across seven cuts](R27/JOINT_CONFINEMENT.md). Five vanish and two give independent exterior vectors for the four archived arms with all records retained. No physical transfer follows. Independent scientific review pending.
+
+[Subsystem structure and confinement](R27/FACTORIZATION.md). Writer ranges fix occupied factors but allow a fresh split with all seven terms zero. For the fixed old encoding, sector-compatible confinement is equivalent to one token direction per sector. Independent scientific review pending.
