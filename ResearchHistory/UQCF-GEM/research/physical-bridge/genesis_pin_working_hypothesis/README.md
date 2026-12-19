@@ -200,3 +200,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Phase direction availability](R27/PHASE_AVAILABILITY.md). All three intersection tests can leave the sign hidden. Any fixed quartet reference gives a sharp joint relay gap of 112/1809. Uniform unrecorded reference choice removes it. Independent scientific review pending.
 
 [Shared phase](R27/SHARED_PHASE.md). Phase agreement is intrinsic. The sharp product comparison gap is 2/27. Two relay outputs can each hide the class and together reveal agreement, conditional on reference correlation. Independent scientific review pending.
+
+[Overlapping phase assignments](R27/OVERLAP_PHASE.md). With the six R27 magnitudes and minimal dependence, 14 of 16 nonzero triangle sign patterns survive. Three archived unsigned phases reduce this to two. Physical reference correlation remains open. Independent scientific review pending.

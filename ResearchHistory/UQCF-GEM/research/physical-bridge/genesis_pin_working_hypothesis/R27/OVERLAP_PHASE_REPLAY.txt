@@ -1,0 +1,18 @@
+edge, relative sign (3490, -1) center squared, radius, discriminant (1012315125610/250375741, 3840/847, 283017192134400/87381133609)
+edge, relative sign (3490, 1) center squared, radius, discriminant (2902295650/717409, 3840/847, 530841600/717409)
+edge, relative sign (3844, -1) center squared, radius, discriminant (14212900/4489, 384/67, 0)
+edge, relative sign (3844, 1) center squared, radius, discriminant (14224960/4489, 384/67, 17109360/4489)
+edge, relative sign (4770, -1) center squared, radius, discriminant (642722890/252333, 1280/69, -2833242937600/120362841)
+edge, relative sign (4770, 1) center squared, radius, discriminant (12160210/4761, 1280/69, 6553600/529)
+(1, 1, 1) det -37040/53 fourth 252960 + 1860*I
+(1, 1, -1) det 127440/349 fourth 252960 - 1860*I
+(1, -1, 1) det -18699200/18497 fourth 4677989280/18497 + 103205820*I/18497
+(1, -1, -1) det 0 fourth 252960 + 1860*I
+(-1, 1, 1) det 0 fourth 252960 - 1860*I
+(-1, 1, -1) det -18699200/18497 fourth 4677989280/18497 - 103205820*I/18497
+(-1, -1, 1) det 127440/349 fourth 252960 + 1860*I
+(-1, -1, -1) det -37040/53 fourth 252960 - 1860*I
+All-positive completion has strictly positive leading minors.
+24 negative endpoints, 14 rank-three sign regions [(-1, -1, -1, -1), (-1, -1, -1, 1), (-1, -1, 1, -1), (-1, -1, 1, 1), (-1, 1, -1, -1), (-1, 1, 1, -1), (-1, 1, 1, 1), (1, -1, -1, -1), (1, -1, -1, 1), (1, -1, 1, 1), (1, 1, -1, -1), (1, 1, -1, 1), (1, 1, 1, -1), (1, 1, 1, 1)]
+Odd parity control gives all eight assignments once on each triple.
+PASS
