@@ -1,0 +1,10 @@
+Amplitude traces Matrix([[5184, 243, 405]]) sum 5832
+Combined rank 65 common amplitude dimension 3
+Local vs joint nonempty 37 18 joint counts {3: 2, 4: 9, 5: 6, 6: 1}
+Shared silence profile ratio [0, 0, 2, 2, 4/5, 4/5]
+All 63 nonempty patterns match the full density test.
+Local vs joint nonempty 12 12 joint counts {2: 2, 3: 4, 4: 5, 5: 1}
+Crossed triples: right entirely silent, left two active.
+Support ranks shared, left, right, union: 62 65 65 65 -> 62 65 65 66
+Right rotated. Both shared matrices fixed. Left-only profile verified.
+PASS
