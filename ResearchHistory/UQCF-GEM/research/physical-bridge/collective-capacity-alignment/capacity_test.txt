@@ -1,0 +1,14 @@
+Sign 0 difference rank 42, squared differences ratio 2/5
+Sign 1 difference rank 42, squared differences ratio 2/5
+Shared phase projector rank 12, movable projector rank 1
+Plane compression 535795/611136 + 2335571*I/6111360 lost squared modulus 3003016919/35201433600
+Correction 1-cos(phi) 229/203712
+All four cross-overlap changes exactly zero.
+Numerical replay: all 15 overlaps agree to 1e-12.
+Ranks [65, 65, 65] -> [65, 65, 66]
+Three-state alignment 1.000000000000 -> 0.993275895321
+Trace distance 2,4 0.082108999701 -> 0.082128481200
+Trace distance 2,5 0.348956810843 -> 0.348950454141
+Trace distance 3,4 0.348956810843 -> 0.348950454141
+Trace distance 3,5 0.082108999701 -> 0.082128481200
+PASS
