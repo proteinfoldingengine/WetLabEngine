@@ -2,7 +2,7 @@ name: Historical archive exact public-source delta review
 on:
   push:
     branches: [review/wiki-public-provenance-20261219]
-    paths: [.github/workflows/wiki-historical-archive-review.yml, ResearchHistory/UQCF-GEM/research/wiki-provenance/archive_recovery_recipe.json]
+    paths: [.github/workflows/wiki-historical-archive-review.yml, ResearchHistory/UQCF-GEM/research/wiki-provenance/archive_recovery_recipe.json, ResearchHistory/UQCF-GEM/research/wiki-provenance/review_archive.py]
   workflow_dispatch:
 permissions: {contents: read}
 concurrency:

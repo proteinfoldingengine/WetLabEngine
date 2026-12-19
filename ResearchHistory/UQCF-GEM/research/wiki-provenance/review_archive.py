@@ -68,11 +68,13 @@ headers={'x-goog-api-key':key,'Content-Type':'application/json'}
 models=json.loads(fetch(host+'models?pageSize=100',1048576,headers)).get('models',[])
 available={m['name'] for m in models if 'generateContent' in m.get('supportedGenerationMethods',[])}
 model=next((m for m in ['models/gemini-3.1-pro-preview','models/gemini-2.5-pro','models/gemini-2.5-flash'] if m in available),None);assert model
-payload=json.dumps({'contents':[{'parts':[{'text':prompt}]+[{'inline_data':{'mime_type':'image/png','data':x['data']}} for x in media]}],'generationConfig':{'temperature':0,'maxOutputTokens':8192,'responseMimeType':'application/json'}},ensure_ascii=False).encode()
+allowed={'publication_disposition':{'CLEARED','NOT_CLEARED','UNRESOLVED'},'exact_delta_scope':{'PASS','FAIL','UNRESOLVED'},'public_origin':{'PASS','FAIL','UNRESOLVED'},'classification_and_claim_integrity':{'PASS','FAIL','UNRESOLVED'},'residual_coverage':{'NONE','SOURCE_ORIGIN','SCOPE','STATUS','OTHER'}}
+schema={'type':'OBJECT','properties':{k:{'type':'STRING','enum':sorted(v)} for k,v in allowed.items()},'required':list(allowed)}
+payload=json.dumps({'contents':[{'parts':[{'text':prompt}]+[{'inline_data':{'mime_type':'image/png','data':x['data']}} for x in media]}],'generationConfig':{'temperature':0,'maxOutputTokens':8192,'responseMimeType':'application/json','responseSchema':schema}},ensure_ascii=False).encode()
 raw=fetch(host+model+':generateContent',1048576,headers,payload);r=json.loads(raw);c=r['candidates'];assert len(c)==1 and c[0]['finishReason']=='STOP'
 ans=json.loads(''.join(p.get('text','') for p in c[0]['content']['parts'] if not p.get('thought',False)))
-allowed={'publication_disposition':{'CLEARED','NOT_CLEARED','UNRESOLVED'},'exact_delta_scope':{'PASS','FAIL','UNRESOLVED'},'public_origin':{'PASS','FAIL','UNRESOLVED'},'classification_and_claim_integrity':{'PASS','FAIL','UNRESOLVED'},'residual_coverage':{'NONE','SOURCE_ORIGIN','SCOPE','STATUS','OTHER'}}
-assert set(ans)==set(allowed) and all(ans[k] in allowed[k] for k in ans)
+
+assert isinstance(ans,dict) and set(ans)==set(allowed) and all(isinstance(ans[k],str) and ans[k] in allowed[k] for k in ans)
 receipt=dict(scope='AR-0003 exact public-only archive delta',base_tree=recipe['base_tree'],tree=recipe['tree'],manifest_sha256=mh,files=len(manifest),complete_changed_blobs=len(deltas),source_texts=len(docs),source_receipts=source_receipts,zip_member_receipts=members,images=[{k:v for k,v in x.items() if k!='data'} for x in media],model=model,prompt_sha256=sha(prompt.encode()),raw_response_sha256=sha(raw),findings=ans)
 rr=json.dumps(receipt,sort_keys=True,separators=(',',':')).encode();print('Gemini archive clearance receipt: '+rr.decode());print('Receipt SHA-256: '+sha(rr))
 assert ans==dict(publication_disposition='CLEARED',exact_delta_scope='PASS',public_origin='PASS',classification_and_claim_integrity='PASS',residual_coverage='NONE')
