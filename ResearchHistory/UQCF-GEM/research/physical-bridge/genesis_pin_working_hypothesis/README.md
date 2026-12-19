@@ -150,3 +150,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Pairing at unspecified shared strength](R27/PAIR_COVER.md). Six reference distances force equal shares within pairs across the common writer family. Adding the reference spectrum leaves exactly two unordered profiles. Opposite-edge matches are supplied. Independent scientific review pending.
 
 [Missing-edge threshold at fixed spectrum](R27/MISSING_ISO.md). Any five reference distances suffice for the two-profile result with the full spectrum. Any four permit continuous unpaired variation. The second moment alone restores one edge and pairing. Independent scientific review pending.
+
+[Second moment and common encoding](R27/MOMENT_RIGIDITY.md). Five complex overlaps alone permit moment variation. In one common isometric representation of the dependent quartet with distinct pure retained rays, one preserved nonzero overlap or retained rank three forces the full Gram up to phases. Independent scientific review pending.
