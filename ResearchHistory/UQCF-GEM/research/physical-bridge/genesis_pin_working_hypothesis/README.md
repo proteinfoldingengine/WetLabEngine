@@ -128,3 +128,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Global conservation and participation](R27/GLOBAL_INFO.md). Fixed mixture purity recovers the missing strength. The full reference spectrum with fixed positive weights forces equal shares. An intact triangle determinant restores finiteness independently of the missing edge, but its preservation remains an extra premise.
 
 [Identity and Gram volume](R27/IDENTITY.md). Distinct roles and independent density operators allow continuously varying intact determinants. The original triangle data bound those determinants away from zero.
+
+[Bounds on omitted distinguishability](R27/DISTANCE.md). Unequal retained overlaps force separation. The intact triangle independence floor strengthens it. The R27 local data also exclude orthogonality.
