@@ -148,3 +148,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Common strength at fixed collective spectrum](R27/SHARED_ISO.md). Two shared strengths admit unequal dependence at all six reference distances and the reference spectrum. Among paired shares exactly one unordered unequal profile survives. Independent scientific review pending.
 
 [Pairing at unspecified shared strength](R27/PAIR_COVER.md). Six reference distances force equal shares within pairs across the common writer family. Adding the reference spectrum leaves exactly two unordered profiles. Opposite-edge matches are supplied. Independent scientific review pending.
+
+[Missing-edge threshold at fixed spectrum](R27/MISSING_ISO.md). Any five reference distances suffice for the two-profile result with the full spectrum. Any four permit continuous unpaired variation. The second moment alone restores one edge and pairing. Independent scientific review pending.
