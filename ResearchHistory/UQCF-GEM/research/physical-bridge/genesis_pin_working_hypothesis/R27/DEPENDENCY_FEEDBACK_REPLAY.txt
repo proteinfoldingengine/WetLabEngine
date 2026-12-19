@@ -1,0 +1,14 @@
+Preserved 7 candidates 226 max distinct and rank (2, 2)
+Seven-edge partitions Counter({((4,), 1): 210, ((2, 2), 2): 16})
+Preserved 6 candidates 681 max distinct and rank (3, 2)
+Preserved 5 candidates 1894 max distinct and rank (4, 2)
+Preserved 4 candidates 3449 max distinct and rank (4, 3)
+Preserved 3 candidates 1330 max distinct and rank (4, 3)
+Preserved 2 candidates 210 max distinct and rank (4, 4)
+Witness 05 15 23 24 34 45 46 losses, distinct, rank (14, 2, 2)
+Witness 01 02 04 12 14 24 losses, distinct, rank (15, 3, 2)
+Witness 01 02 13 24 46 losses, distinct, rank (16, 4, 2)
+Witness 03 12 34 45 losses, distinct, rank (17, 4, 3)
+Witness 01 02 losses, distinct, rank (19, 4, 4)
+Input operator ranks 4 and 6. Common linear relation checked.
+PASS

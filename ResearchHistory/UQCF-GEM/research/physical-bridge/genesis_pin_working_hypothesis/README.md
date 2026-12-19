@@ -184,3 +184,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Dependence and the two-pair cost](R27/DEPENDENCE_COST.md). A complementary distinction within a connected component of linear dependencies requires at least two retained pair losses. Across components all listed distances can survive. Independent scientific review pending.
 
 [Overlapping dependencies](R27/OVERLAP_COST.md). A minimal dependence cannot contain exactly one lost pair. For the archived quartet and its intersections, a complementary signal on the originals forces at least 14 of 21 losses, including at least 9 of 15 involving intersections. Independent scientific review pending.
+
+[Redistribution and new dependencies](R27/DEPENDENCY_FEEDBACK.md). At 14 reductions the complementary quartet forms two equal pairs. At 14–16 reductions all its distances must scale together under any common channel. No further change is compulsory. Independent scientific review pending.
