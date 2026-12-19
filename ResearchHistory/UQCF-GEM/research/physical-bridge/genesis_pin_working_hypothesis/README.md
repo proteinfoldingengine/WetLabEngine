@@ -174,3 +174,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Subsystem structure and confinement](R27/FACTORIZATION.md). Writer ranges fix occupied factors but allow a fresh split with all seven terms zero. For the fixed old encoding, sector-compatible confinement is equivalent to one token direction per sector. Independent scientific review pending.
 
 [Intrinsic pair spans](R27/INTRINSIC_PLANES.md). Six pure-ray distances force an irreducible two-dimensional block for each opposite pairing. Any one deletion permits commuting planes. One token direction per writer sector still suffices. Independent scientific review pending.
+
+[Simultaneous confinement of pair spans](R27/SIMULTANEOUS_PLANES.md). For the six archived pure-ray distances any two pairings act irreducibly on the occupied ray span. That span remains invariant. Independent scientific review pending.
