@@ -6,6 +6,8 @@
 
 The comparison runs from the common ancestor to the last R27 follow-up [b0834f53](https://github.com/proteinfoldingengine/WetLabEngine/compare/0c769f0e5a4d4a60314511270f311693aaf9ec05...b0834f533abee278daff12b4ddaff19816232660). [The merge](https://github.com/proteinfoldingengine/WetLabEngine/commit/37cc46e0daa6c11073730edf2480b12933546f5f) preserves all 101 original evidence files. Five programs were already identical. The adopted index retains a permanent link to the previous index and all original reports. The 189 adopted entries are unchanged. The separate receiver study in §5.6 lies outside these 33 commits.
 
+**[Independent scientific review](REVIEW.md) · 20 December 2026.** Grok supported the added arguments under their stated conditions, checked all 33 source mappings and reproduced 34 of 34 archived outputs. [Review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896874252) · [Clarification](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896925446)
+
 ## How to read the comparison
 
 Rows 1–17 supply source reports missing as direct citations from the adopted edition. Rows 18–33 already have direct citations. Row 21 makes an existing source’s sharp bound explicit. Row 23 clarifies which proof rules out a third quartet. Each number in the first column refers only to this table. The last column refers to the adopted evidence register. All results use the stated finite models. A source link records provenance and carries no independent verdict.
