@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: proteinfolding-grokbot/retained-atlas
-          ref: a1ab53bd37a1fbba919d95f71c48671675d0a0dd
+          ref: aabcd69e429644cc5d5300c56d0286047e76df10
           path: atlas
           fetch-depth: 0
           persist-credentials: false
