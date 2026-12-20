@@ -53,9 +53,9 @@ def source(s):
  if kind=='blob':
   b=get(u.replace('https://github.com/','https://raw.githubusercontent.com/').replace('/blob/','/',1));assert blob(b)==s['git_blob']
  elif kind=='pr':
-  z=json.loads(get(api+'/pulls/'+u.rsplit('/',1)[1]));assert z['head']['sha']==s['pr_head'];b=(z['title']+'\\n\\n'+(z['body'] or '')).encode()
+  z=json.loads(get(api+'/pulls/'+u.rsplit('/',1)[1]));assert z['head']['sha']==s['pr_head'];b=(z['title']+'\n\n'+(z['body'] or '')).encode()
  elif kind=='issue':
-  z=json.loads(get(api+'/issues/'+u.rsplit('/',1)[1]));assert z['id']==s['issue_id'];b=(z['title']+'\\n\\n'+(z['body'] or '')).encode()
+  z=json.loads(get(api+'/issues/'+u.rsplit('/',1)[1]));assert z['id']==s['issue_id'];b=(z['title']+'\n\n'+(z['body'] or '')).encode()
  elif kind=='commit':
   z=json.loads(get(api+'/commits/'+u.rsplit('/',1)[1]));assert z['sha']==u.rsplit('/',1)[1];b=z['commit']['message'].encode()
  elif kind=='run':
