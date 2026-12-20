@@ -39,6 +39,14 @@ The dependencies are **logical, not temporal**. The coverage branch and the comm
 
 **Review and novelty boundary.** The exact-version scoped AI dispositions for §§4.31–4.36 remain attached to their original evidence and reviewed manuscript versions, rather than transferred to this editorial synthesis. Independent whole-manuscript review and external scientific assessment remain pending. Existing references include standard quantum-information tools and joint numerical range results ([55], [60], [69], [81–82]); they are starting points for a dedicated prior-art comparison, not evidence that any conditional result is novel. A novelty audit should compare theorem statements, premises, constants, equality conditions and counterexamples against trace-distance equality and recovery, information–disturbance inequalities, operator algebras and numerical-range literature. Preserve established results as such; do not introduce novelty claims without a source-level comparison.
 
+### 1.2 Scientific novelty audit
+
+The [13-entry comparison](R28/NOVELTY_AUDIT.md) separates established results from possible contributions. For example, §4.7 uses one minus the quantum Doeblin coefficient of the classical–quantum channel. The perpendicular tradeoff in §4.36 follows from qubit compatibility and independently from an earlier broadcasting inequality. See the [derivations and sources](R28/LITERATURE_FOLLOWUP.md).
+
+The strongest candidate in §§4.34–4.35 is the proof that the same constrained family realizes a sharp common floor with a specific triple equality pattern and approaches a sharp ratio of excesses. Comparing two positive forms gives an upper bound. The substantive question is whether the original Gram constraints permit that bound to be approached. Two further targets are the fixed-population spectral gap and release path of TP-0006 and the route from centered squares to simultaneous receiver dimension in §4.31.
+
+[Grok’s scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7891949936) supported the [frozen comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/8f202df78ab02b63a0b6753f42189233a07ebb1d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/NOVELTY_AUDIT.md) subject to five attribution refinements recorded in the current register. Priority, external peer review and physical initiation remain unresolved. This comparison does not change the adoption status of Revision 28.
+
 ## 2. Collective structure beyond pairwise information
 
 ### 2.1 Pure-ray geometry and identity
