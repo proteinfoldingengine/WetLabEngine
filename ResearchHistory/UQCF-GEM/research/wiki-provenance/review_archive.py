@@ -55,9 +55,9 @@ for s in e['sources']:
   l=lookup[s['post_id']]
   assert l['url']==s['url'] and sha(l['text'].encode())==s['lookup_text_sha256']
   # Independently verify the first visible words, not a claim of complete native transcript identity.
-  norm=lambda v:' '.join(v.replace(r'\rightarrow','→').split())
-  prefix_text=norm(p).split('…')[0].strip()
-  assert norm(l['text']).startswith(prefix_text[:100])
+  norm=lambda v:' '.join(v.replace(r'\rightarrow','→').replace(r'\times','×').replace(r'\le','≤').split())
+  prefix_text=norm(BeautifulSoup(h,'html.parser').p.get_text(' ')).split('…')[0].strip()
+  assert norm(l['text']).startswith(prefix_text)
   docs[s['post_id']]=l['text']
   data['lookup_text_sha256']=s['lookup_text_sha256']
  source_receipts.append(data)
