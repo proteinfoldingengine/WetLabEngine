@@ -232,3 +232,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Visibility of hidden coherence in pair planes](R27/PLANE_VISIBILITY.md). At nonzero radial strength at least two of six original pair planes reveal every hidden contrast. Forgetting correspondence can conceal it. Independent scientific review pending.
 
 [Mutual reference of hidden distinctions](R27/MUTUAL_REFERENCE.md). Two hidden coherence directions on one shared nonzero radial geometry have strictly positive absolute overlap even with disjoint plane contrasts. Independent copies retain a sign ambiguity. Independent scientific review pending.
+
+[Which overlaps force common geometry?](R27/OVERLAP_GEOMETRY.md) Two shared original rays can allow orthogonal hidden directions. Three force the archived quartet. Proximity of locally derived lines can guarantee nonzero overlap across different geometries. Independent scientific review pending.
