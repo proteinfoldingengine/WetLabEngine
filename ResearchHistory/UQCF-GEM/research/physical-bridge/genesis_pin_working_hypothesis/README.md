@@ -83,6 +83,12 @@ An [exact common-state test](R27/JOINT_EXCLUSION.md) on two overlapping quartets
 
 The conflicting orders are possible assignments, not requirements of the geometry. They cannot describe an already existing common state. Static incompatibility therefore leaves the initiation question open. Independent scientific review is pending.
 
+### Can equality patterns alone force a conflict?
+
+An [exact census of local score patterns](R27/QUALITATIVE_JOINT.md) removes the prescribed orders and gap magnitudes. In the same joint geometry, if the three intersection scores coincide within each description, the two common levels must agree. One list can separately have that level equal an endpoint score and the other list have it distinct from both. They cannot describe one state. Five independent equality statements with retained distinctions suffice, and fewer never exclude a common state in the census after agreement on the shared endpoint tie is checked.
+
+Of 441,748 labeled locally valid pattern pairs tested, 55,090 are incompatible. Every local pattern has at least one compatible partner. The geometry constrains their combination but does not force conflicting patterns to occur. Independent scientific review is pending.
+
 ## Evidence and review status
 
 - [Revision 26, frozen draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/f9108c2cc33abbe2e89a2192ae70d948b1f80a6e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
