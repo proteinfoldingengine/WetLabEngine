@@ -55,3 +55,11 @@ assert p(V,raw)>p(V,W)>0
 print('sharp unread minimum 5/2016; selected focus and no-writer zero')
 print('encoded-only witness: baseline %.12f unread %.12f'%(p(V,raw),p(V,W)))
 print('trace-two damping: complete silence; three original transfers intact')
+# Analytic witness. Replace only n1 by 2h since <n1,2h>=1.
+g=C@v+v[0]*k(z,2*h-a)
+g/=norm(g)
+Va=unit(E,Y@Q,np.column_stack([L[:,:2],g]))
+ck(p(Va,raw),1/35)
+print('explicit code-only witness: baseline %.12f unread %.12f'%(p(Va,raw),p(Va,W)))
+assert p(Va,raw)>p(Va,W)
+ck(p(Va,raw)-p(Va,W),1/7560)
