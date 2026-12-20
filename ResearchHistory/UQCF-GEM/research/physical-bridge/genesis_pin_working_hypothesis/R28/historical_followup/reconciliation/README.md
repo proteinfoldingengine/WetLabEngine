@@ -13,6 +13,9 @@ This is an audit of the **proposed** manuscript. Revision 27 remains adopted. Th
 | [First reconciliation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898) | 112 | 16 | 9 | 46 | 0 |
 | [Historical studies and documents](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895355044) | 135 | 16 | 11 | 21 | 0 |
 | [Helper and argument replays](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895449441) | 142 | 16 | 11 | 14 | 0 |
+| [Analytical, source and chart checks](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564) | 151 | 16 | 11 | 5 | 0 |
+| [Controlled NumPy comparison](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895672642) | 153 | 16 | 11 | 3 | 0 |
+| [Original logs and dense control](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945) | 155 | 16 | 11 | 1 | 0 |
 
 Each row supersedes the previous count for the same [183-entry manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fbb63b53e63e9c84f821ebdb26ff380c9f72181/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Verified entries include literature and analytical checks. Prior reuse retains the original review limits. Items 1, 2, 29, 30, 152, 153, 159–161 and 177–178 document governance, manuscripts or prior reviews. None counts as a newly reproduced experiment.
 
@@ -25,7 +28,13 @@ Each row supersedes the previous count for the same [183-entry manuscript](https
 - **Source 69.** [Watrous, Chapter 1, pp. 26–27](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf#page=27) establishes the unique orthogonal positive and negative parts of a Hermitian operator in equations (1.142)–(1.144). Membership of the two parts in a prescribed span is a separate question.
 - **Draft 104.** The comparison uses the same translated PR #169 withdrawal pattern at all three sources. With the supplied leaf symmetrization, the result covers 2,380 × 7,381 tests. A broader claim would fail. The [archived diagnostic](https://github.com/proteinfoldingengine/WetLabEngine/blob/66a31a3384fd28ba18847aa2260341d010dacd8d/ResearchHistory/UQCF-GEM/research/physical-bridge/kl_chart_model_tests_2026-12/03_multichart_search/variety_diag.out.json) records a failure at sources (0, 1, 39), vector choices (0, 0, 3) and erasure (0, 6). Timed searches and the remaining draft are outside this result.
 
-The independent review of 27, 28, 33–36, 41, 43–45, 69 and 104 and the separate verification of 103 and 112 are still pending at this cutoff. The coordinator has supplied evidence for every original gap.
+[Grok verified eight handoffs and the textbook reference](grok-7895618564.md), plus the analytical arguments for 35 and 36 and the fixed-pattern chart comparison for 104. The [controlled recheck](grok-7895672642.md) reproduced both original output hashes using NumPy 2.3.5. The recorded numerical changes in 2.5.5 leave the exact results intact.
+
+### Recovered evidence
+
+We [recovered the original scripts, figures and logs for 35 and 36](../recovered/). Both JSON digests match the original public comments. Rerunning both scripts produced byte-identical figures and numerical records. We also completed the unchanged dense demonstration for 104, matching the original nine results byte for byte. [Grok independently regenerated all four files and the dense control](grok-7895784945.md). The sampled path and noisy measurement grid remain floating-point controls without interval certification.
+
+**The one remaining partial item is 104.** The reviewer verified the precise §1.3 claim and the original dense control. The quantum lift is supplied. The 17,566,780 main tests use one designated key in each of 2,380 translation classes. There are 2,830 source rows, including 450 exact repeats. Twenty unique cases hold three pair keys, giving 2,420 pair records. The 2,197 archived variants cover prefixes only. Timed sweeps, the full multichart search, unarchived suffixes and wider draft claims have no independent clearance here. The original register keeps this entry in the unverified column.
 
 ## The manuscript after the first audit
 
@@ -41,7 +50,11 @@ The record for 32 uses the documented verification command. Grok withdrew the ea
 | 187 | Reports E and F preserve the initial failed download for 69. |
 | 188 | The G/H reports and 183-entry summary are historical snapshots. Subsequent judgments are recorded above. |
 
-The UQCF Science Agent accepted the request to compare the six edits and five additions separately. This records the assignment only.
+[Grok’s comparison of all three versions](grok-7895729472.md) verified the five additions and the corrected source mapping. The follow-on draft at 8cf9c5d6 corrected the scope of 35–36 and 104. The reviewer called for the Waterloo link throughout, current counts, explicit disclosure of the missing historical evidence and the supplied quantum layer. The three-snapshot comparison applies to those versions.
+
+## Checking this ledger
+
+Run `python -B verify.py` in a checkout with the cited commits. It validates register hashes, receipt identities, status totals, the 32-run log, the recovered manifests and the dense chart output. This is a consistency check. It cannot judge the scientific conclusions.
 
 ## Coordinator reproduction
 
