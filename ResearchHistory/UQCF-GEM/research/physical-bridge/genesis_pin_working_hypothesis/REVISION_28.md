@@ -49,6 +49,8 @@ The strongest candidate in §§4.34–4.35 is the proof that the same constraine
 
 [Grok’s scoped AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7891949936) supported the [frozen comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/8f202df78ab02b63a0b6753f42189233a07ebb1d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/NOVELTY_AUDIT.md) subject to five attribution refinements recorded in the current register. Priority, external peer review and physical initiation remain unresolved. This comparison does not change the adoption status of Revision 28.
 
+The [second comparison](R28/NOVELTY_AUDIT_02.md) derives §4.7’s spanning-tree bound from the recursive lower operator of [52, Appendix C]. It narrows §4.27’s candidate contribution to the matched qutrit lists and records the obstruction in §4.37. It also gives a quantitative refinement of §4.35. The earlier review covers the first comparison only.
+
 ## 2. Collective structure beyond pairwise information
 
 ### 2.1 Pure-ray geometry and identity
@@ -611,6 +613,8 @@ If one score lies ε above Q*, its two companions in the same orientation lie at
 **Independent AI review · 20 December 2026.** The [UQCF Science Agent](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7890976642) supported §4.35 at 855dba7cfdfc83776158d0c5fdc53da811e537e8 within its assumptions (UQCF-R28-TS-REVIEW-20261220-8f1c). Grok reported a byte-identical replay and five independent checks, including a complex five-dimensional example with exterior weight 1/50. No corrections were required. At zero excess the inequality recovers §4.34 exactly.
 
 An additional [NumPy test](R28/splitting_control.py) reconstructs the limiting family for all 12 ordered comparisons across both orientations. At residual weight 0.00001 the ratios range from 2.317376875 to 2.317376883 ([numerical output](R28/SPLITTING_CONTROL_REPLAY.txt)). The analytic argument in [90] establishes sharpness. The fixed correspondence of residual directions across orientations remains an input.
+
+**Finite-excess refinement · F16 / LIT-R28-02, pending separate review.** In this same family there exists a geometry-dependent constant c₀ > 0 with εω ≤ Λ εη − c₀ εη² for different columns in a row. The sharp ratio is approached only as the denominator tends to zero. The two fixed Gram moments bound variation of the plane weight by the projection error, so the common squared remainder controls εη². The existing limiting family has a deficit of exactly this order. The [proof and exact controls](R28/NOVELTY_AUDIT_02.md) do not optimize c₀ or imply physical selection of a state.
 
 ### 4.36 How much receiver distinction can imperfect source preservation allow?
 
