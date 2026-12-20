@@ -52,6 +52,14 @@ The record for 32 uses the documented verification command. Grok withdrew the ea
 
 [Grok’s comparison of all three versions](grok-7895729472.md) verified the five additions and the corrected source mapping. The follow-on draft at 8cf9c5d6 corrected the scope of 35–36 and 104. The reviewer called for the Waterloo link throughout, current counts, explicit disclosure of the missing historical evidence and the supplied quantum layer. The three-snapshot comparison applies to those versions.
 
+## Further reviews on 20 December 2026
+
+[The editorial check](grok-7895832080.md) found no remaining mismatch in the reconciliation at [eb47c420](https://github.com/proteinfoldingengine/WetLabEngine/blob/eb47c4200636738c05afd1fbfdfcd235c8f0d154/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). No numerical rerun was part of that editorial check.
+
+[The separate review of §5.5](grok-7895894668.md) supported entry 189 at [e2fd1faf](https://github.com/proteinfoldingengine/WetLabEngine/blob/e2fd1faf4656cb3498c77f334ebba721f0f78e44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Entries 1–188 remained byte-identical to eb47c420. The new theorem concerns the five specified receiver branches with exact logical retention. The reviewer's two perturbations demonstrate that arbitrarily small departures *can* reveal phase. They do not imply that every perturbation does so. The [coordinator check](../../check_perturbation.py) reproduces both examples and adds a silent pointer rotation. Run it beside the unchanged §5.5 verifier with SymPy 1.14.0. Its [recorded output](../../perturbation-result.txt) is a separate follow-up.
+
+The [study 104 supplement](https://github.com/proteinfoldingengine/WetLabEngine/tree/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/) separates the historical prefixes from new runs and identifies two errors in the wider draft. The historical tally above is tied to the cited reports.
+
 ## Checking this ledger
 
 Run `python -B verify.py` in a checkout with the cited commits. It validates register hashes, receipt identities, status totals, the 32-run log, the recovered manifests and the dense chart output. This is a consistency check. It cannot judge the scientific conclusions.
