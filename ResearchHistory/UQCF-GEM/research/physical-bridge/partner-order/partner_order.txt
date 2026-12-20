@@ -1,0 +1,27 @@
+X12 minimum weight 0.424617843 compatible 22
+X123 minimum weight 0.490442846 compatible 21
+X1234 minimum weight 0.520338051 compatible 17
+X124 minimum weight 0.490647381 compatible 21
+X13 minimum weight 0.424971323 compatible 22
+X134 minimum weight 0.490715520 compatible 21
+X14 minimum weight 0.425148871 compatible 22
+X23 minimum weight 0.424618432 compatible 22
+X234 minimum weight 0.490511638 compatible 21
+X24 minimum weight 0.424972058 compatible 22
+X34 minimum weight 0.424795907 compatible 22
+Y12 minimum weight 0.158804125 compatible 22
+Y123 minimum weight 0.165204972 compatible 22
+Y1234 minimum weight 0.178325914 compatible 22
+Y124 minimum weight 0.167776608 compatible 22
+Y13 minimum weight 0.147817455 compatible 22
+Y134 minimum weight 0.174338292 compatible 22
+Y14 minimum weight 0.111887220 compatible 22
+Y23 minimum weight 0.111663557 compatible 22
+Y234 minimum weight 0.175831945 compatible 22
+Y24 minimum weight 0.154434452 compatible 22
+Y34 minimum weight 0.172681064 compatible 22
+Ordered compatible pairs 475 of 484
+Witnesses ['X123', 'X1234', 'X124', 'X134', 'X234']
+All 484 ordered comparisons symmetric. Three nested partner sets.
+Half-scale restricted census: all compatible.
+PASS
