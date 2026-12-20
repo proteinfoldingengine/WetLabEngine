@@ -220,3 +220,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Incompatibility and identity](R27/INCOMPATIBILITY_IDENTITY.md). Three first commutators of original differences fill all missing Hermitian directions. All subset ranks can survive while the common state changes. Matching one difference commutator direction under the same vector identification would suffice. Independent scientific review pending.
 
 [Derived relationship consistency](R27/DERIVED_CONSISTENCY.md). A common defining formula permits different positivity completions. Retaining every previous signed completion possibility for one difference bracket forces K′ = mK with |m| ≥ 1 for nonzero K. This extra condition prohibits simultaneous expansion. Independent scientific review pending.
+
+[Exclusion and records](R27/EXCLUSION_WITNESS.md). A single occupied direction certifies all failed coefficients. In the R27 example every positive certificate lies outside the seven-projector span. The endpoint cannot identify prior feasibility or sign. Independent scientific review pending.
