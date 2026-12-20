@@ -222,3 +222,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Derived relationship consistency](R27/DERIVED_CONSISTENCY.md). A common defining formula permits different positivity completions. Retaining every previous signed completion possibility for one difference bracket forces K′ = mK with |m| ≥ 1 for nonzero K. This extra condition prohibits simultaneous expansion. Independent scientific review pending.
 
 [Exclusion and records](R27/EXCLUSION_WITNESS.md). A single occupied direction certifies all failed coefficients. In the R27 example every positive certificate lies outside the seven-projector span. The endpoint cannot identify prior feasibility or sign. Independent scientific review pending.
+
+[Exclusion and new sign relationships](R27/EXCLUSION_GAIN.md). In the archived comparison a signed completion disappears and no replacement list appears. Two full-rank states can then agree on all seven projector values with the same negative contrast and opposite bracket values. Independent scientific review pending.
