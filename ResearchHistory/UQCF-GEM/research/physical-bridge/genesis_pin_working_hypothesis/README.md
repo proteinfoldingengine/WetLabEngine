@@ -89,6 +89,12 @@ An [exact census of local score patterns](R27/QUALITATIVE_JOINT.md) removes the 
 
 Of 441,748 labeled locally valid pattern pairs tested, 55,090 are incompatible. Every local pattern has at least one compatible partner. The geometry constrains their combination but does not force conflicting patterns to occur. Independent scientific review is pending.
 
+### Can every pair fit while the full family fails?
+
+[Three overlapping dependencies](R27/TRIPLE_COMPATIBILITY.md) can each require equal scores on their two private originals while preserving unequal scores on the shared pair. Every two requirements admit a full-rank quantum state. Together they force the shared scores to coincide. The proof needs no sign or magnitude for their difference. In a separate stronger numerical test, each dependency keeps exactly the same seven distinct scores in both of its pair tests. The three tables still admit no common state.
+
+For any m ≥ 3 a suitable arrangement admits every proper subset of the equality requirements with the shared distinction intact but forbids the entire family. In this common-plane construction the sharp maximum number of indispensable requirements is 2d−3 in complex dimension d. This is a conditional compatibility result. The assumed equality requirements are not forced to occur. Independent scientific review is pending.
+
 ## Evidence and review status
 
 - [Revision 26, frozen draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/f9108c2cc33abbe2e89a2192ae70d948b1f80a6e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
