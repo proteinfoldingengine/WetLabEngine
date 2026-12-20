@@ -77,6 +77,12 @@ The [joint consistency test](R27/VISIBILITY_CONSISTENCY.md) asks whether a singl
 
 There is also an explicit continuous family of full-rank states on fixed rays. Each of two independent distinctions is invisible on its own seven rays and changes the other intersection’s score. Both scores identify the state within the family. The visibility conditions hold at every point without any physical transition. This separates exclusion of a jointly hidden difference from the unresolved problem of initiating a change. Independent scientific review is pending.
 
+### When two local descriptions cannot belong to one state
+
+An [exact common-state test](R27/JOINT_EXCLUSION.md) on two overlapping quartets gives locally valid score orders that agree on the shared endpoints but assign opposite signs to the same traceless operator. No single state satisfies both orders. This contradiction uses inequalities alone. If instead we preserve every labeled absolute difference among the seven scores in each list at the example’s fixed scale, exactly two states on the occupied span remain. The descriptions must agree on their relative orientation. Either common orientation is permissible.
+
+The conflicting orders are possible assignments, not requirements of the geometry. They cannot describe an already existing common state. Static incompatibility therefore leaves the initiation question open. Independent scientific review is pending.
+
 ## Evidence and review status
 
 - [Revision 26, frozen draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/f9108c2cc33abbe2e89a2192ae70d948b1f80a6e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
