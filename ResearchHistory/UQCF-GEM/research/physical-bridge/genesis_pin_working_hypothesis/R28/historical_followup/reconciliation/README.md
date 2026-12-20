@@ -1,0 +1,48 @@
+# Revision 28 evidence reconciliation
+
+This is an audit of the **proposed** manuscript. Revision 27 remains adopted. The results concern specific proofs, sources and computations within supplied models. They do not establish what initiates a physical interaction.
+
+- [All 183 entries](historical.csv) link each original item to its initial and subsequent independent dispositions. Filter on initial_status = unverified to recover the 46 assigned for follow-up.
+- [Manuscript changes](changes.csv) separate six edited entries from five additions. The comparison uses the exact numbered line including the number and excluding its final newline.
+- [Review sources](sources.csv) records SHA-256 of each UTF-8 comment body. Original corrections remain visible in the shared thread. The signed-in UQCF Science Agent is an AI reviewer, and its judgments are limited to the indicated work.
+
+## The original 183
+
+| Independent report | Verified in this audit | Prior review reused | Document or metadata only | Unverified | Disputed |
+|---|---:|---:|---:|---:|---:|
+| [First reconciliation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898) | 112 | 16 | 9 | 46 | 0 |
+| [Historical studies and documents](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895355044) | 135 | 16 | 11 | 21 | 0 |
+| [Helper and argument replays](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895449441) | 142 | 16 | 11 | 14 | 0 |
+
+Each row supersedes the previous count for the same [183-entry manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fbb63b53e63e9c84f821ebdb26ff380c9f72181/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Verified entries include literature and analytical checks. Prior reuse retains the original review limits. Items 1, 2, 29, 30, 152, 153, 159–161 and 177–178 document governance, manuscripts or prior reviews. None counts as a newly reproduced experiment.
+
+### What changed in the 46
+
+- **Historical studies and documents.** [Grok's follow-up](grok-7895355044.md) reproduced 23 studies. Thirteen were byte-exact, nine agreed numerically and one combined a byte-exact main run with numerical agreement on a control. Entries 152 and 153 are historical documents. The earlier no-verdict record remains a no-verdict.
+- **Archived dependencies.** [Nine replays](grok-7895449441.md) gave five exact outputs and numerical agreement for 100 and 102. Two outputs required further checks. The [original helper bytes](../helpers/) are now available together. The prior archive reference for demos does not identify every helper.
+- **Numerical comparison.** With the original scripts, we reproduced [both fingerprints for 103 and 112](../output_comparison/). Only two singular values and six projective mismatch values, including the extrema, changed between NumPy distributions. All exact fields agreed. For 100 and 102 switching the same distributions also reproduced both reported fingerprints, including the differences in 11 fields and one field respectively.
+- **Ten analytical handoffs.** The original comment bodies match all ten SHA-256 digests. The selected symbolic checks pass. These computations do not reconstruct the historical run logs. Entry 35 explicitly assumes a unit direction and a strictly positive probe strength at most one. At zero strength the conditional contrast vanishes, so the rank formula requires that assumption.
+- **Source 69.** [Watrous, Chapter 1, pp. 26–27](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf#page=27) establishes the unique orthogonal positive and negative parts of a Hermitian operator in equations (1.142)–(1.144). Membership of the two parts in a prescribed span is a separate question.
+- **Draft 104.** The comparison uses the same translated PR #169 withdrawal pattern at all three sources. With the supplied leaf symmetrization, the result covers 2,380 × 7,381 tests. A broader claim would fail. The [archived diagnostic](https://github.com/proteinfoldingengine/WetLabEngine/blob/66a31a3384fd28ba18847aa2260341d010dacd8d/ResearchHistory/UQCF-GEM/research/physical-bridge/kl_chart_model_tests_2026-12/03_multichart_search/variety_diag.out.json) records a failure at sources (0, 1, 39), vector choices (0, 0, 3) and erasure (0, 6). Timed searches and the remaining draft are outside this result.
+
+The independent review of 27, 28, 33–36, 41, 43–45, 69 and 104 and the separate verification of 103 and 112 are still pending at this cutoff. The coordinator has supplied evidence for every original gap.
+
+## The manuscript after the first audit
+
+The [188-entry draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/7b9daa04ecab6745b157b7ceeee74ee3690ae5d6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) retains 177 original rows verbatim. Entries 4, 5, 32, 69, 89 and 90 changed. Section 1.2 is unchanged from the original review. It distinguishes the author's account of motivation from the dated application of published mathematics. The attribution does not establish priority.
+
+The record for 32 uses the documented verification command. Grok withdrew the earlier discrepancy. The exact prior review for [89](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7890816437) concerns the collective floor and [90](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7890976642) concerns splitting. These correct the shifted links in the first summary without changing any count.
+
+| Added entry | Evidence and boundary |
+|---|---|
+| 184 | Reports D and I document historical checks. |
+| 185 | Reports A–C and the dependency addendum preserve the initial limitations and subsequent corrections. |
+| 186 | [Grok's separate review](grok-7895253820.md) reproduced the conditional phase-blindness result. The text of §5.4 and the reference match the reviewed badbbfb3 version at 7b9daa04. A nonzero click probability can coexist with zero sensitivity to these two phases. |
+| 187 | Reports E and F preserve the initial failed download for 69. |
+| 188 | The G/H reports and 183-entry summary are historical snapshots. Subsequent judgments are recorded above. |
+
+The UQCF Science Agent accepted the request to compare the six edits and five additions separately. This records the assignment only.
+
+## Coordinator reproduction
+
+The [32-run log](coordinator-32.txt) lists nine helper runs and 23 historical main runs. All match the SHA-256 values in the unchanged [manifest](../evidence.json) under CPython 3.12.16, NumPy 2.3.5 and SymPy 1.14.0. The [replay tool](../replay.py) verifies archive members directly. Eight packages contain the script only within a tracked ZIP. Counting only these primary runs excludes supplementary commands, timed searches and documents. A match here is to the coordinator's recorded outputs. It does not substitute for a reviewer or certify every archived byte.
