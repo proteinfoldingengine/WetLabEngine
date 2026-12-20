@@ -95,6 +95,12 @@ Of 441,748 labeled locally valid pattern pairs tested, 55,090 are incompatible. 
 
 For any m ≥ 3 a suitable arrangement admits every proper subset of the equality requirements with the shared distinction intact but forbids the entire family. In this common-plane construction the sharp maximum number of indispensable requirements is 2d−3 in complex dimension d. This is a conditional compatibility result. The assumed equality requirements are not forced to occur. Independent scientific review is pending.
 
+### Must the private scores be equal?
+
+[The exact range of private gaps](R27/PRIVATE_GAPS.md) shows that every nonzero shared gap permits all private pairs to remain distinct. In the equally spaced three-copy example, at most two private pairs can be tied at small nonzero shared strength. Above 29.0152% of the largest shared gap at most one tie is possible. Above 51.8509% no tie is possible. The fractions are rounded. At either exact boundary a specified set of ties and a signed extremal gap fix one pure state.
+
+The previous contradiction depends on supplied ties. The geometry constrains the number of distinctions that must remain, without requiring the system to reach any particular strength. Independent scientific review pending.
+
 ## Evidence and review status
 
 - [Revision 26, frozen draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/f9108c2cc33abbe2e89a2192ae70d948b1f80a6e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
