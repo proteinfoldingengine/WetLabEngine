@@ -107,6 +107,12 @@ The [strength and count test](R27/SCALE_FREE.md) shows that all nonzero score ga
 
 A four-dimensional control changes the joint placement while keeping the same shared score gap and local geometries. All six private gaps can then vanish. The operator span criterion in the linked proof distinguishes these cases without a numerical strength threshold. Independent scientific review pending.
 
+### Can extra capacity conceal every consequence?
+
+An [exact six-copy control](R27/CAPACITY_ESCAPE.md) permits all six private ties. Two alternatives with opposite shared gaps agree on every local ray except the shared endpoints. Their added direction carries no difference. Yet in each copy the two original pair planes 01 and 23 have a score gap of 36/67 times the shared gap when the private scores tie. The contrast is algebraic and may already be present.
+
+If the original joint geometry made all private ties impossible at any nonzero shared gap, permitting those ties requires at least one original cross-copy transition probability to differ when local geometries stay fixed. This holds in arbitrary ambient dimension. It does not imply a physical transfer or a newly accessible record.
+
 ## Evidence and review status
 
 - [Revision 26, frozen draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/f9108c2cc33abbe2e89a2192ae70d948b1f80a6e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
