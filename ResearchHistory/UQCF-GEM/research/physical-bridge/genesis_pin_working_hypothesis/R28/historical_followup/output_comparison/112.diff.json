@@ -1,0 +1,46 @@
+{
+  "item": "112",
+  "byte_identical": false,
+  "candidate_sha256": "78e5b9ccada8f9d426069b40f74b29df9744c3ed308899732d2ef3bf529eaf84",
+  "candidate_git_blob": "bbedfbb0f18980cf6bd14eeec206b7b24f3b688a",
+  "exact_fields_equal": true,
+  "float_differences": [
+    [
+      "/historical_run/max_projective_response_mismatch",
+      0.24785662045906803,
+      0.24785662045906834,
+      3.0531133177191805e-16
+    ],
+    [
+      "/historical_run/min_projective_response_mismatch",
+      0.06702061843354655,
+      0.06702061843354622,
+      3.3306690738754696e-16
+    ],
+    [
+      "/historical_run/per_case_projective_mismatch/0",
+      0.06702061843354655,
+      0.06702061843354622,
+      3.3306690738754696e-16
+    ],
+    [
+      "/historical_run/per_case_projective_mismatch/1",
+      0.24785662045906803,
+      0.24785662045906834,
+      3.0531133177191805e-16
+    ],
+    [
+      "/historical_run/per_case_projective_mismatch/2",
+      0.21951049458484548,
+      0.21951049458484498,
+      4.996003610813204e-16
+    ],
+    [
+      "/historical_run/per_case_projective_mismatch/3",
+      0.08380894550612024,
+      0.08380894550612031,
+      6.938893903907228e-17
+    ]
+  ],
+  "max_absolute_difference": 4.996003610813204e-16
+}

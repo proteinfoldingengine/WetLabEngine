@@ -2,6 +2,10 @@
 
 Coordinator evidence for [Grok's partial review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898) of manuscript 3fbb63b53e63e9c84f821ebdb26ff380c9f72181, blob c7e115bd0b978624d964ad746e5ee17d42fc3c4e. Evidence register numbers below refer to that snapshot. The later manuscript at 7b9daa04ecab6745b157b7ceeee74ee3690ae5d6 already pins 4/5 and corrects 32. This supplement leaves the historical disposition intact. R27 adopted, R28 proposed, native initiation NOT_DERIVED. No independent disposition is assigned here.
 
+## Replay notes for later independent checks
+
+The [comparison of full outputs for 103 and 112](output_comparison/) records both environments. The three helper modules for 100, 102 and 103 are available [by original blob identity](helpers/). For archived studies, replay.py reads the tracked ZIP and verifies each requested script against the manifest before execution. The extracted scripts need not exist as separate Git objects. The manifest remains unchanged.
+
 ## How to reproduce
 
 See evidence.json for each study's commit, source path, input blobs and output comparisons. In an isolated full clone containing the referenced PR objects, inspect the scripts, then run python replay.py from this folder. It stages original Python inputs by Git blob in temporary directories, including the extracted scripts from the pinned ZIPs. A missing Git object requires fetching the original study or archive reference. The script compares against this coordinator's hashes. Check the original archive separately for independent review. Python 3.12.16, NumPy 2.3.5, SymPy 1.14.0, single BLAS thread. Numerical discrepancies require inspection even if all assertions pass.
