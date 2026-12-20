@@ -42,6 +42,35 @@ Quantum mechanics supplies the framework, including unitary evolution for the cl
 
 The next test identified at adoption was whether the same physical system supplies a record that another existing interaction uses. A convincing demonstration would identify that interaction in advance, remove access to the relevant distinction while preserving a valid preparation, and predict the resulting change in its response. Deriving connectivity, physical geometry or an arrow of time from such dependencies remains a research hypothesis.
 
+## When overlapping relationships expose hidden coherence
+
+*Research update, 19 December 2026. Conditional results within Revision 27. Independent scientific review pending.*
+
+The [collective geometry study](R27/GAPS.md) found configurations with identical pairwise distances on different sides of a forbidden spectral interval. Releasing a supplied population constraint permits reconnection. Here we ask a related question about two overlapping configurations. Can each conceal a distinction even from the geometry supplied by the other?
+
+### What can remain hidden within one configuration?
+
+In the radial R27 family, four original rays span three complex dimensions. Each division into two pairs defines two planes that intersect along a line. The four originals and three intersection lines give seven projector scores. Two states can agree on all seven while their difference consists entirely of [coherence between a line and its complementary plane](R27/HIDDEN_IDENTITY.md). For nonzero radial parameter, at least two of the [six original pair planes](R27/PLANE_VISIBILITY.md) have different scores for the two states. Comparing corresponding planes matters because a permutation can conceal the difference in an unordered list.
+
+Two such distinctions on the same quartet have [nonzero overlap between their coherence directions](R27/MUTUAL_REFERENCE.md). We next allowed distinct quartets. [Three shared originals](R27/OVERLAP_GEOMETRY.md) determine the fourth in the range studied here, 0 < t ≤ 1. Sharing two originals still permits orthogonal coherence directions.
+
+### Two possible intersections on a shared plane
+
+Suppose two quartets share their strongest pair, meaning the two actual rays with greatest absolute inner product in each quartet. Their common plane meets each quartet’s opposite plane in one of [exactly two possible lines](R27/INTERSECTION_BRANCHES.md). At the archived parameter t = 1 the lines either coincide or differ by 17.1339°. When they coincide, the [minimum normalized coherence overlap](R27/EDGE_CONCEALMENT.md) is 0.10177877. When they differ, orthogonality is possible.
+
+With three quartets sharing that pair, at least two must agree on the intersection. A separate bound guarantees that some two coherence directions have absolute overlap at least 3751/9177 throughout 0 < t ≤ 1. The proof need not select the same pair for both conclusions. Two disagreeing quartets cannot supply a third radial quartet by recombining their existing rays. It would require two new original rays.
+
+### What disagreement itself determines
+
+Disagreement supplies a second test of concealment. For each hidden state difference, evaluate its score on the other quartet’s intersection projector. At t = 1 the [projector identity and exact controls](R27/THIRD_DEPENDENCY.md) give the following implications.
+
+| Condition | Compulsory consequence |
+|---|---|
+| The two coherence directions are orthogonal | At least one score difference on the other intersection has magnitude at least 0.0870995 times its own trace distance. |
+| Both differences vanish on the other intersection | The absolute overlap of the two coherence directions is at least 0.8139074. |
+
+Thus orthogonality and simultaneous concealment from the other intersections are incompatible. In the exact orthogonal example each normalized score difference is 0.1074183. These are geometric contrasts. Their physical use requires a further argument. In particular, an intersection defined by existing rays need not be available to an existing interaction. The adopted activation hypothesis still requires a mechanism connecting this capacity to a physical response.
+
 ## Evidence and review status
 
 - [Revision 26, frozen draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/f9108c2cc33abbe2e89a2192ae70d948b1f80a6e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
@@ -238,3 +267,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Shared edges and mutual concealment](R27/EDGE_CONCEALMENT.md). All three original pair classes allow orthogonal hidden directions. A shared strongest pair and coincident derived intersection force a sharp 0.10177877 minimum normalized overlap at archive strength. Independent scientific review pending.
 
 [Two possible intersections of a strongest pair](R27/INTERSECTION_BRANCHES.md). Three radial dependencies sharing that pair force some intersection agreement and some normalized hidden-direction overlap of at least 3751/9177 for 0 < t ≤ 1. Independent scientific review pending.
+
+[Disagreement and the third dependency](R27/THIRD_DEPENDENCY.md). The six original rays do not supply a third radial quartet. Orthogonality requires a nonzero score difference on the other intersection. [Exact replay](R27/THIRD_DEPENDENCY_REPLAY.txt). Independent scientific review pending.
