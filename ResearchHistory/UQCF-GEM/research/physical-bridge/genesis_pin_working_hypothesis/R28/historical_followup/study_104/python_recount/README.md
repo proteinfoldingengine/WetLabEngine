@@ -28,3 +28,9 @@ The [output](compact.txt) matches the original XOR table, the 496 random erasure
 ## Direct L4 replay
 
 Run `python -B direct_l4.py /path/to/kl_chart_model_tests_2026-12` with the original files. For a separate check of the cached method, this runs the original numerical code without memoization. The first stop uses the archived 76,369 worlds. The second search stops at three examples with a guard of 1,000 eligible pairs. The guard is never reached. All 15 progress checkpoints and the final count agree, and the [JSON hash](direct.txt) matches the complete historical run. The comparison excludes timestamps and the interrupted run appended after the first DONE line.
+
+## Fourier magnitude
+
+Run `python -B fourier.py` under the same conditions as independent.py with mpmath installed. The [comparison](fourier.txt) covers all eight oriented shapes and 121 momenta. The ordinary double-precision minimum matches the original stored number. An 85-digit evaluation based on counts in each residue class differs from the stored minimum by less than 7 × 10⁻¹⁵. This is a numerical comparison, without interval certification.
+
+There is also an exact nonvanishing check. Each sum evaluates a polynomial of degree at most ten at a primitive eleventh root of unity. Its integer coefficients count the 25 points by their phase residue. A vanishing sum would require a multiple of the minimal polynomial 1 + x + ⋯ + x¹⁰, hence eleven equal counts. Their total would be divisible by 11. Since 25 is not divisible by 11, none of the 968 sums vanishes.
