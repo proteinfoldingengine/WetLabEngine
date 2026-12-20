@@ -1,6 +1,7 @@
 """PR365 independent matrix reconstruction; conditional calibration-silence frontier.
 Run with OPENBLAS_NUM_THREADS=1 python3 receiver_calibration_threshold.py.
 No new physical driver, no claim of new laboratory evidence.
+Numerical checks only; exact certificates: exact_receiver_certificate.py.
 """
 import json
 import numpy as np
@@ -96,11 +97,11 @@ for _ in range(100):
     assert norm((np.eye(9)-A)@w)<1e-12
     assert abs(hit(Fu,w))<1e-12
     checks+=2
-# Compute certified illustrative lower bounds, not a parameter fitting or a physical rate.
+# Compute illustrative numerical lower-bound estimates, not a parameter fitting or a physical rate.
 grid=np.r_[0,np.logspace(-5,5,501)]
 for w,res in [(focus,rf),(unread,ru)]:
     cstar=res['zero_response_cost']
-    res['four_control_sum_vs_certified_response_lower_bound']=[
+    res['four_control_sum_vs_numerical_response_lower_bound']=[
         [float(c),float(max(0,max(bound(w,c,a) for a in grid)))]
         for c in [0,.1*cstar,.5*cstar,.9*cstar,cstar]]
 print(json.dumps(dict(calibration_positive_eigenvalues=e[3:].tolist(),focus=rf,unread=ru,

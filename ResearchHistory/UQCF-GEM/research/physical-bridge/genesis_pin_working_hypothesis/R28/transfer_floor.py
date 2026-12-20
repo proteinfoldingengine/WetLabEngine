@@ -1,4 +1,4 @@
-"""Author replay. Python 3 + NumPy. Labels are pointer first."""
+"""Author replay. Python 3 + NumPy. Labels are pointer first. Exact checks: exact_receiver_certificate.py."""
 import numpy as np
 from numpy.linalg import eigh, eigvalsh, norm
 J=np.eye(3); z,x,u=J
