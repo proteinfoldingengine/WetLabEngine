@@ -101,6 +101,12 @@ For any m ≥ 3 a suitable arrangement admits every proper subset of the equalit
 
 The previous contradiction depends on supplied ties. The geometry constrains the number of distinctions that must remain, without requiring the system to reach any particular strength. Independent scientific review pending.
 
+### Can weak distinctions still force several others?
+
+The [strength and count test](R27/SCALE_FREE.md) shows that all nonzero score gaps can approach zero together while their order and ratios stay fixed. Yet on one occupied three-space, six distinct archived quartets sharing the same strongest pair force at least two private pairs to have unequal scores whenever the shared gap is nonzero. Four copies suffice if they share the derived intersection. This counts nonzero gaps, not independent records.
+
+A four-dimensional control changes the joint placement while keeping the same shared score gap and local geometries. All six private gaps can then vanish. The operator span criterion in the linked proof distinguishes these cases without a numerical strength threshold. Independent scientific review pending.
+
 ## Evidence and review status
 
 - [Revision 26, frozen draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/f9108c2cc33abbe2e89a2192ae70d948b1f80a6e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
