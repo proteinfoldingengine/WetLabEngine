@@ -56,7 +56,7 @@ The [provenance addendum](grok-7896421468.md) distinguishes the 935-byte twin ou
 
 The [exact check](https://github.com/proteinfoldingengine/WetLabEngine/tree/9ff4ddef35c41df39e1d7a4b723e88d5c4683c6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/) uses rational bounds to order 36 distinct squared magnitudes from 968 inputs. It establishes a strictly positive minimum attained 32 times. It runs in the Python standard library and reads the 25 shape coordinates from the pinned PR #169 input.
 
-[Grok independently confirmed the exact certificate](grok-7896471497.md) and moved 104 to verified. The minimum magnitude is approximately 0.20397435223867046. The original double-precision value is about 6.26 × 10⁻¹⁵ lower. Both round to 0.204. This verdict covers the mathematical result. The editorial integration at 2bba4bf4 was outside that verdict.
+[Grok independently confirmed the exact certificate](grok-7896471497.md) and moved 104 to verified. The minimum magnitude is approximately 0.20397435223867046. The original double-precision value is about 6.26 × 10⁻¹⁵ lower. Both round to 0.204. This verdict covers the mathematical result. The [separate editorial closeout](grok-7896516735.md) covers the integration at 2bba4bf4 and the [reviewed 189-entry draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/8558a89f9aa7c70442a755f90b00328873cf6c8f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). It confirms that the three stale statements and both missing qualifications were resolved. This closes the historical evidence check. Formal adoption remains a separate decision.
 
 ## The manuscript after the first audit
 
@@ -93,6 +93,7 @@ The [study 104 supplement](https://github.com/proteinfoldingengine/WetLabEngine/
 | [e2fd1faf](https://github.com/proteinfoldingengine/WetLabEngine/blob/e2fd1faf4656cb3498c77f334ebba721f0f78e44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | None | 189 |
 | [b8b8c62d](https://github.com/proteinfoldingengine/WetLabEngine/blob/b8b8c62dd73f10eb316d313ead5d812fcebf9f24/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | 104, 189 | None |
 | [2bba4bf4](https://github.com/proteinfoldingengine/WetLabEngine/blob/2bba4bf44733f79e7b377134926c77d8f78c7f82/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | 104 | None |
+| [8558a89f](https://github.com/proteinfoldingengine/WetLabEngine/blob/8558a89f9aa7c70442a755f90b00328873cf6c8f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | None | None |
 
 Run `python -B check_edits.py` to check these transitions. It also verifies that §1.2 is identical to the original 183-entry version at each step.
 
