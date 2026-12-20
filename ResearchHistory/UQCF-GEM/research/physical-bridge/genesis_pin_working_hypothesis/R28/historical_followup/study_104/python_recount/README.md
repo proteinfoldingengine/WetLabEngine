@@ -1,0 +1,26 @@
+# Study 104 · Compiler-free checks
+
+These coordinator checks use the [archived study](https://github.com/proteinfoldingengine/WetLabEngine/tree/66a31a3384fd28ba18847aa2260341d010dacd8d/ResearchHistory/UQCF-GEM/research/physical-bridge/kl_chart_model_tests_2026-12/) at 66a31a33 and its PR #169 input at d6344204. All checking scripts verify the input hashes. Use Python 3.12 with NumPy and SymPy, without -O. No C++ compiler or original wall clock is needed.
+
+## Multichart tables
+
+Place independent.py in the archived 03_multichart_search directory. Put equal_population_receiver_writes/verify.py from PR #169 at src/pr169_verify.py within that directory as specified in INPUTS.md. Run the following from 03_multichart_search.
+
+```sh
+python -B independent.py > recount.json
+```
+
+The program builds the incidence types from the 25-point shape, checks exactly two copies of each of 484 types, and enumerates all requested translation classes. It reads the archived tables only after computing its results. Compare the output with [independent.json](independent.json). The three tables match in every count and listed example. Runtime, floating Fourier coefficient and historical software execution are outside this comparison.
+
+- Distinct original types differ on at least eight charts. With at most one deletion per copy and at most three observed charts, different types still differ on the complement. Only copies in the same family can coincide there.
+- Within each family the two deletion masks are disjoint, with zero for an unedited copy. Two copies become equal on the complement exactly when both deletions are inside the observed set. In that case the two observed patterns contribute one unordered pair to the mixed profile. Identical unedited copies contribute no mixed pair.
+- Each source uses disjoint choices of types in the two alternatives. If a source remains outside the observed set, the complement records its deletion in different families. If every source is observed, the two complement multisets coincide. This determines when the cross term vanishes.
+- On one or two observed charts, a deletion contributes to the histogram only at an observed source. Its effect then depends on at most one other chart. The code checks equal incidence counts there for every translated vector. Triple histograms are compared directly. The profile test uses the pair-mixed criterion from the original study within its stated premises.
+
+The fixed pattern passed all 17,566,780 single and pair tests at three sources. Among the 20,480 assignments in the separate variety test, 62 failed with 1,008 failing tests. The three representative triple-erasure tables are separate controls. This recount uses the supplied coherent relabeling lift.
+
+## Small validation cases
+
+Run compact_replay.py with the root of the archived kl_chart_model_tests_2026-12 folder as its argument. The program uses a temporary directory. It restricts the partial trace to the union of the two occupied row supports. Every omitted row and column is zero in all four blocks. Deleting common zero padding leaves the diagonal test, maximum absolute deviation and trace norms invariant. The calculation uses the original numerical tolerances.
+
+The [output](compact.txt) matches the original XOR table, the 496 random erasures and the 22 historical checkpoints of the twin-column validation excluding elapsed time. All 18 cases outside the pair-mixed criterion fail beyond the diagonal in the numerical test, agreeing with the [exact calculation](../small_worlds/). The two additional instances are a new continuation. They are excluded from the historical count. These are computational comparisons within a supplied model.
