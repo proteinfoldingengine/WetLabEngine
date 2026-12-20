@@ -60,6 +60,19 @@ The record for 32 uses the documented verification command. Grok withdrew the ea
 
 The [study 104 supplement](https://github.com/proteinfoldingengine/WetLabEngine/tree/b523e5bffee6ecc3f3c9d3dd036d138b78c42d3b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/) separates the historical prefixes from new runs and identifies two errors in the wider draft. The historical tally above is tied to the cited reports.
 
+[Grok’s interim check](grok-7896027482.md) confirmed both historical corrections and the recorded L4 sample. The original [104 review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945) covers the fixed-pattern result. A [second implementation](../study_104/python_recount/) reproduces the multichart tables without a compiler, checks the original small examples and reruns the historical sample without caching.
+
+### Changes after the first 188-entry draft
+
+| Manuscript | Edited entries since preceding version | New entries |
+|---|---|---|
+| [8cf9c5d6](https://github.com/proteinfoldingengine/WetLabEngine/blob/8cf9c5d653a2b08165e5b7d52fd858e6862fcbb6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | 69, 104, 186 relative to 7b9daa04 | None |
+| [eb47c420](https://github.com/proteinfoldingengine/WetLabEngine/blob/eb47c4200636738c05afd1fbfdfcd235c8f0d154/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | 35, 36, 69, 104 | None |
+| [e2fd1faf](https://github.com/proteinfoldingengine/WetLabEngine/blob/e2fd1faf4656cb3498c77f334ebba721f0f78e44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | None | 189 |
+| [b8b8c62d](https://github.com/proteinfoldingengine/WetLabEngine/blob/b8b8c62dd73f10eb316d313ead5d812fcebf9f24/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | 104, 189 | None |
+
+Run `python -B check_edits.py` to check these transitions. It also verifies that §1.2 is identical to the original 183-entry version at each step.
+
 ## Checking this ledger
 
 Run `python -B verify.py` in a checkout with the cited commits. It validates register hashes, receipt identities, status totals, the 32-run log, the recovered manifests and the dense chart output. This is a consistency check. It cannot judge the scientific conclusions.
