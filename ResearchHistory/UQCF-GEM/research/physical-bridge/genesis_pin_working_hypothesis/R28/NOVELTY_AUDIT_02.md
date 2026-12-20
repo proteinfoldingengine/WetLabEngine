@@ -22,7 +22,7 @@ This second pass follows unresolved claims from the first register and adds §4.
 
 ## 1. Why the tree inequality follows from the earlier recursion
 
-Use §4.7's score C, one minus the maximum trace of a Hermitian common lower bound. Rescale the equal-prior weighted states of the earlier paper by the number of states. Start with a root state H. Visit any tree in parent-before-child order. Appendix C, equation (C2) updates H to H − (H − ρ_child)₊. The update lies below both inputs, so before every step H ≤ ρ_parent. The trace lost obeys
+Use §4.7's score C, one minus the maximum trace of a Hermitian common lower bound. Rescale the equal-prior weighted states of the earlier paper by the number of states. Start with a root state H. Visit any tree in parent-before-child order. Theorem 3, equations (19)–(21), and Appendix C.3, equation (C2) in the arXiv v3 PDF, give the recursion that updates H to H − (H − ρ_child)₊. The update lies below both inputs, so before every step H ≤ ρ_parent. The trace lost obeys
 
     Tr(H − ρ_child)₊ ≤ Tr(ρ_parent − ρ_child)₊ = d(parent,child).
 
@@ -53,7 +53,7 @@ Thus Qη ≤ (μ+4D)Kδ and δ ≤ √(R/(D+μ)). Also R ≤ 2εη ≤ 2 since s
 
     2(Λ εη−εω) ≥ (Λ−1)R ≥ 4(Λ−1) εη²/C₀².
 
-Take c₀=2(Λ−1)/C₀² or the smaller of the two row constants. This proof needs no inverse of a moving singular matrix and no bound on the exterior dimension.
+Take c₀=2(Λ−1)/C₀². The two orientations have the same constant by sign symmetry (t₁,t₂ change sign together, while t₃ and the norms and scalars defining C₀ and Λ are invariant). This proof needs no inverse of a moving singular matrix and no bound on the exterior dimension.
 
 **Sharp order.** On the feasible §4.35 sequence with parameter s, Qη=js for j>0 and Qω=Λjs. At fixed G*, put H₀=1−F−G*−M>0. The only change of projected moments is Δz=√(V(H₀−s))−√(VH₀). By block elimination (H⁻¹)₃₃=1/V. Thus R=(D+μ)(Δz)²/V with E=0. It follows that R/s² tends to (D+μ)/(4H₀)>0. The deficit Λεη−εω=(Λ−1)R/2 is exactly of quadratic order in εη. A uniform positive correction of any strictly smaller exponent fails along this sequence. The argument compares feasible states without assuming a transition between them.
 
@@ -64,3 +64,9 @@ Run Python with assertions enabled and SymPy. The [new controls](novelty_bridge.
 Author-side repeats at the assessed revision passed for [gap replay](../R27/gap_replay.py), [receiver](pair_preserving_receiver.py), [floor](collective_floor.py) and [splitting](triple_splitting.py). The last two stdout streams matched their frozen replays byte for byte. The [qutrit script](https://github.com/proteinfoldingengine/WetLabEngine/blob/1d34cd94c78bcfe4d5202dd8e7737acc2b2ddf4b/ResearchHistory/UQCF-GEM/research/physical-bridge/blind-rays/blind_rays.py) reproduced its stored output.
 
 The most informative challenge is a feasible sequence with positive εη and deficit o(εη²), or an earlier general theorem giving the same fixed-moment bound and feasible sharp order. For the qutrit example, seek an earlier pair preserving spectra, all distances and the entire dependency space while changing simultaneous hollowing of one diagonal entry. A match would narrow priority even if it uses different terminology. No outside human referee or experimental validation is claimed.
+
+## Exact-version independent AI review · 20 December 2026
+
+[Grok disposition UQCF-LIT-R28-02-REVIEW-20261220-6194](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7892674656) conditionally supports the frozen evidence at `45ba49e9699a2e31bf82fdeb22cb00e2cc8a05fb` (original README blob `c35409eed6c736a15331596d11f490d5d78a6dde`) and manuscript §§1.2, 4.35 at `7715238c04d0e453045eef0c125a263a7f137835`; reports byte-identical replay of novelty_bridge.py (180-byte stdout, SHA-256 `f07845e1108309de70be5165c14d998925eeb160b96c38a4ba608522af85d731`), independent symbolic and high-precision checks and no mathematical error. Reported c₀≈0.0547803997876 in both orientations; sharp quadratic exponent verified, not an optimal coefficient or scientific-priority verdict. The cited review did not inspect LITERATURE_FOLLOWUP.md, gap_replay.py or blind_rays.py and its stated excluded literature; no whole-manuscript or physical disposition follows.
+
+**Attribution clarification:** the reviewer proposed replacing Appendix C (C2) with Theorem 3 (19–21) and Appendix C.3 (49) in its HTML rendering. Direct read of the linked [arXiv PDF v3, 10 July 2014](https://arxiv.org/pdf/1306.4683v3) confirms the recursive lower operator in Theorem 3 equation (19), with equation (C2) in Appendix C.3 (PDF page 15). Retain the correct PDF locator and add Theorem 3 for cross-rendering clarity; the proposed HTML numbering was not independently verified here. This is a citation/clarity amendment only; the frozen reviewed proof remains preserved.
