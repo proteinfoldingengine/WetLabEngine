@@ -6,7 +6,7 @@ Use [Section 4.7's score](../exclusion-tree/exclusion_tree.md) C = 1 − max Tr 
 
 ## Exact scale interval
 
-Consider all families σ in the same coordinates with σᵢ−σⱼ = λ(ρᵢ−ρⱼ), λ > 0. Equivalently σᵢ = λρᵢ + B for a common Hermitian B with trace 1−λ. Feasible common lower bounds correspond bijectively by H ↦ λH+B, so C(σ)=λC(ρ). Every trace distance scales by λ. Hence λ ≤ 1/C. For any maximizing H*, the states (ρᵢ−H*)/C are positive with trace one and attain λ=1/C. The maximizing matrix need not be unique or positive. This construction need not be a physical channel.
+Consider all families σ in the same coordinates with σᵢ−σⱼ = λ(ρᵢ−ρⱼ), λ > 0. Equivalently σᵢ = λρᵢ + B for a common Hermitian B with trace 1−λ. Feasible common lower bounds correspond bijectively by H ↦ λH+B, so C(σ)=λC(ρ). Every trace distance scales by λ. Hence λ ≤ 1/C. For any maximizing H*, the states (ρᵢ−H*)/C are positive with trace one and attain λ=1/C. Correction, 20 December 2026. The maximizing matrix is unique in finite dimensions and need not be positive. See the [optimality proof](../shared-direction/shared_direction.md). This construction need not be a physical channel.
 
 Every smaller positive scale is feasible by mixing the endpoint with the arithmetic mean of its distinct states. In particular for contraction alone one can mix the original family with its own mean, remaining in its convex hull. This choice is a witness, not a physical rule. It requires no additional state outside the hull. Positive scaling preserves all affine dependencies, contrast directions, ratios, and order of signed test differences. The normalized differences (ρᵢ−ρⱼ)/C are independent of scale. For identical inputs C=0 and the reciprocal formula does not apply.
 
