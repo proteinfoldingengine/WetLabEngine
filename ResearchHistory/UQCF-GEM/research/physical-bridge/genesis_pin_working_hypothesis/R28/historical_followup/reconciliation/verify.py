@@ -71,6 +71,9 @@ def verify():
         assert row['before_sha256'] == before.get(i, '') and row['after_sha256'] == after[i]
     assert Counter(r['initial_status'] for r in rows) == dict(verified=112, reused=16, metadata=9, unverified=46)
     totals = Counter(r['current_status'] for r in rows)
+    assert totals == dict(verified=156, reused=16, metadata=11)
+    assert Counter(r['current_status'] for r in rows if r['initial_status']=='unverified') == dict(verified=44,metadata=2)
+    assert rows[103]['review'].endswith('issuecomment-7896471497')
     expected = [totals[k] for k in ('verified', 'reused', 'metadata', 'unverified', 'disputed')]
     lines = (BASE / 'README.md').read_text(encoding='utf-8').splitlines()
     table = [line for line in lines if line.startswith('| [') and line.count('|') == 7]

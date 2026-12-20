@@ -8,6 +8,8 @@ This is an audit of the **proposed** manuscript. Revision 27 remains adopted. Th
 
 ## The original 183
 
+**All 46 verification gaps are resolved.** Of these, 44 moved to verified and two were checked as historical documents. [Grok's final disposition](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7896471497) applies to the scientific evidence as corrected. It leaves original machine and timing metadata outside the finding.
+
 | Independent report | Verified in this audit | Prior review reused | Document or metadata only | Unverified | Disputed |
 |---|---:|---:|---:|---:|---:|
 | [First reconciliation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895153898) | 112 | 16 | 9 | 46 | 0 |
@@ -16,6 +18,7 @@ This is an audit of the **proposed** manuscript. Revision 27 remains adopted. Th
 | [Analytical, source and chart checks](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895618564) | 151 | 16 | 11 | 5 | 0 |
 | [Controlled NumPy comparison](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895672642) | 153 | 16 | 11 | 3 | 0 |
 | [Original logs and dense control](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7895784945) | 155 | 16 | 11 | 1 | 0 |
+| [Exact Fourier verification and final disposition](grok-7896471497.md) | 156 | 16 | 11 | 0 | 0 |
 
 Each row supersedes the previous count for the same [183-entry manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/3fbb63b53e63e9c84f821ebdb26ff380c9f72181/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Verified entries include literature and analytical checks. Prior reuse retains the original review limits. Items 1, 2, 29, 30, 152, 153, 159–161 and 177–178 document governance, manuscripts or prior reviews. None counts as a newly reproduced experiment.
 
@@ -34,7 +37,26 @@ Each row supersedes the previous count for the same [183-entry manuscript](https
 
 We [recovered the original scripts, figures and logs for 35 and 36](../recovered/). Both JSON digests match the original public comments. Rerunning both scripts produced byte-identical figures and numerical records. We also completed the unchanged dense demonstration for 104, matching the original nine results byte for byte. [Grok independently regenerated all four files and the dense control](grok-7895784945.md). The sampled path and noisy measurement grid remain floating-point controls without interval certification.
 
-**The one remaining partial item is 104.** The reviewer verified the precise §1.3 claim and the original dense control. The quantum lift is supplied. The 17,566,780 main tests use one designated key in each of 2,380 translation classes. There are 2,830 source rows, including 450 exact repeats. Twenty unique cases hold three pair keys, giving 2,420 pair records. The 2,197 archived variants cover prefixes only. Timed sweeps, the full multichart search, unarchived suffixes and wider draft claims have no independent clearance here. The original register keeps this entry in the unverified column.
+**Scope at [the dense rerun](grok-7895784945.md).** The reviewer verified the precise §1.3 claim and the original dense control. The quantum lift is supplied. The 17,566,780 main tests use one designated key in each of 2,380 translation classes. There are 2,830 source rows, including 450 exact repeats. Twenty unique cases hold three pair keys, giving 2,420 pair records. The 2,197 archived variants cover prefixes only. The reviewer initially retained 104 in the unverified column pending the wider study review below.
+
+### Results of the wider review
+
+[Grok's final report on 104](grok-7896136254.md) verified the corrected calculations. The main result survives within the supplied coherent relabeling model. The corrections below are necessary when citing the older exploratory draft.
+
+- **What the labels reveal.** A reduced state in the label-preserving model can have an off-diagonal entry of 1/121. The earlier diagonality argument fails. The two histories use disjoint edited observations, which preserves the claimed trace distance. For charts {0, 3} in the example, that distance is 6/121.
+- **Which pattern works.** The fixed pattern passes all 17,566,780 single and pair tests. In a separate sweep of 20,480 configurations, varying the pattern produced 62 failures. A shorter diagnostic omitted one translation class with 16 failures, accounting for its lower count of 46.
+- **When a diagonal comparison is insufficient.** The [exact computation](../study_104/small_worlds/) and the [numerical replay](../study_104/python_recount/compact.txt) agree on the 18 settings the original rule left undecided. In all 18, diagonal probabilities match but off-diagonal entries differ.
+- **Which records existed.** Of 27 pairs with equal histograms, 19 had different profiles and three of those gave the same reduced state. The 76,369 sampled worlds yielded 319,902 applicable checks. Five labeled runs matched all 2,197 archived variants. The other 9,703 variants and two additional small-system instances are new calculations. The audit does not establish historical execution of these extra cases or reproduce the original machine timings.
+
+### Final editorial and numerical checks
+
+The [editing review](grok-7896419962.md) confirmed that the §5.5 perturbations are examples. It also flagged three outdated scope statements and two omissions about 104. The [corrected version](https://github.com/proteinfoldingengine/WetLabEngine/blob/2bba4bf44733f79e7b377134926c77d8f78c7f82/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) addresses those points. Only 104 changed in the numbered register.
+
+The [provenance addendum](grok-7896421468.md) distinguishes the 935-byte twin output from the script that generated it. The output has Git blob f4cc2c30 and SHA-256 starting 4e528f10. The script has Git blob 12dcd28b and SHA-256 starting 52cc99b6. The C++ program was a later validation tool. The reviewer reproduced the original numerical Fourier minimum, leaving exact verification open at that cutoff.
+
+The [exact check](https://github.com/proteinfoldingengine/WetLabEngine/tree/9ff4ddef35c41df39e1d7a4b723e88d5c4683c6a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/study_104/python_recount/) uses rational bounds to order 36 distinct squared magnitudes from 968 inputs. It establishes a strictly positive minimum attained 32 times. It runs in the Python standard library and reads the 25 shape coordinates from the pinned PR #169 input.
+
+[Grok independently confirmed the exact certificate](grok-7896471497.md) and moved 104 to verified. The minimum magnitude is approximately 0.20397435223867046. The original double-precision value is about 6.26 × 10⁻¹⁵ lower. Both round to 0.204. This verdict covers the mathematical result. The editorial integration at 2bba4bf4 was outside that verdict.
 
 ## The manuscript after the first audit
 
@@ -70,6 +92,7 @@ The [study 104 supplement](https://github.com/proteinfoldingengine/WetLabEngine/
 | [eb47c420](https://github.com/proteinfoldingengine/WetLabEngine/blob/eb47c4200636738c05afd1fbfdfcd235c8f0d154/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | 35, 36, 69, 104 | None |
 | [e2fd1faf](https://github.com/proteinfoldingengine/WetLabEngine/blob/e2fd1faf4656cb3498c77f334ebba721f0f78e44/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | None | 189 |
 | [b8b8c62d](https://github.com/proteinfoldingengine/WetLabEngine/blob/b8b8c62dd73f10eb316d313ead5d812fcebf9f24/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | 104, 189 | None |
+| [2bba4bf4](https://github.com/proteinfoldingengine/WetLabEngine/blob/2bba4bf44733f79e7b377134926c77d8f78c7f82/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) | 104 | None |
 
 Run `python -B check_edits.py` to check these transitions. It also verifies that §1.2 is identical to the original 183-entry version at each step.
 
