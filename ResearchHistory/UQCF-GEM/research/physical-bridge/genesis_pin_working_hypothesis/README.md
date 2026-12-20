@@ -236,3 +236,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Which overlaps force common geometry?](R27/OVERLAP_GEOMETRY.md) Two shared original rays can allow orthogonal hidden directions. Three force the archived quartet. Proximity of locally derived lines can guarantee nonzero overlap across different geometries. Independent scientific review pending.
 
 [Shared edges and mutual concealment](R27/EDGE_CONCEALMENT.md). All three original pair classes allow orthogonal hidden directions. A shared strongest pair and coincident derived intersection force a sharp 0.10177877 minimum normalized overlap at archive strength. Independent scientific review pending.
+
+[Two possible intersections of a strongest pair](R27/INTERSECTION_BRANCHES.md). Three radial dependencies sharing that pair force some intersection agreement and some normalized hidden-direction overlap of at least 3751/9177 for 0 < t ≤ 1. Independent scientific review pending.
