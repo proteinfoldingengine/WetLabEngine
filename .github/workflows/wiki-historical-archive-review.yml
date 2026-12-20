@@ -4,7 +4,7 @@ on:
     branches: [review/wiki-public-provenance-20261219]
     paths: [.github/workflows/wiki-historical-archive-review.yml, ResearchHistory/UQCF-GEM/research/wiki-provenance/archive_recovery_recipe.json, ResearchHistory/UQCF-GEM/research/wiki-provenance/review_archive.py]
   workflow_dispatch:
-permissions: {contents: read}
+permissions: {contents: read, actions: read}
 concurrency:
   group: wiki-history-archive-review
   cancel-in-progress: false
@@ -33,4 +33,5 @@ jobs:
       - name: Reconstruct exact patch, verify public sources and independently review
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python review/ResearchHistory/UQCF-GEM/research/wiki-provenance/review_archive.py

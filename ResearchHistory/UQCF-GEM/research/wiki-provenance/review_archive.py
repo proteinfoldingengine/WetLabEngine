@@ -9,7 +9,9 @@ def fetch(url,limit,headers=None,data=None):
   with urllib.request.urlopen(urllib.request.Request(url,headers=headers or {},data=data),timeout=240) as r:b=r.read(limit+1)
   assert len(b)<=limit
   return b
- except urllib.error.HTTPError as e:sys.exit('FAIL HTTP '+str(e.code))
+ except urllib.error.HTTPError as e:
+  endpoint=urllib.parse.urlsplit(url)
+  sys.exit('FAIL HTTP '+str(e.code)+' host='+endpoint.netloc+' path='+endpoint.path)
  except Exception as e:sys.exit('FAIL '+type(e).__name__)
 assert git('rev-parse','HEAD')==recipe['base'] and git('rev-parse','HEAD^{tree}')==recipe['base_tree']
 assert set(recipe['inputs'])=={'progress/historical_recoveries.json'}
@@ -66,7 +68,7 @@ for p,b in raw_sources.items():
 audit='research/physical-bridge/harper-coherence-audit/'
 env=dict(os.environ,OPENBLAS_NUM_THREADS='1')
 # Do not pass API credentials to the replay subprocess.
-env.pop('GEMINI_API_KEY',None)
+env.pop('GEMINI_API_KEY',None);env.pop('GITHUB_TOKEN',None)
 actual=subprocess.check_output([sys.executable,str(src/audit/'replay.py')],env=env)
 assert actual==raw_sources[audit+'results.json']
 external_receipts=[]
@@ -86,11 +88,11 @@ for x in e['external_source_receipts']:
   external_receipts.append(dict(url=url,sha256=sha(b),review_input_and_acceptance=s))
 # Independently confirm reported successful historical review metadata and exact stored artifact digest.
 runurl='https://api.github.com/repos/proteinfoldingengine/WetLabEngine/actions/runs/46195048480'
-run=json.loads(fetch(runurl,2000000,{'User-Agent':'atlas-public-review'}))
+run=json.loads(fetch(runurl,2000000,{'User-Agent':'atlas-public-review','Authorization':'Bearer '+os.environ['GITHUB_TOKEN']}))
 assert run['conclusion']=='success' and run['head_sha']=='d53e7d3508cdb3dc31c27fc32a634e36a650f0bd'
-jobs=json.loads(fetch(runurl+'/jobs',2000000,{'User-Agent':'atlas-public-review'}))['jobs']
+jobs=json.loads(fetch(runurl+'/jobs',2000000,{'User-Agent':'atlas-public-review','Authorization':'Bearer '+os.environ['GITHUB_TOKEN']}))['jobs']
 assert {j['name'] for j in jobs if j['conclusion']=='success'}>={'integrity','argument-review','publication-audit'}
-artifacts=json.loads(fetch(runurl+'/artifacts',2000000,{'User-Agent':'atlas-public-review'}))['artifacts']
+artifacts=json.loads(fetch(runurl+'/artifacts',2000000,{'User-Agent':'atlas-public-review','Authorization':'Bearer '+os.environ['GITHUB_TOKEN']}))['artifacts']
 art=next(a for a in artifacts if a['id']==15283790328)
 assert art['digest']=='sha256:e64cf3027bf89fca7f1045435b03b14d448f913c88fa19228cd34cc6c645fd7a'
 reviewmeta=dict(run=run['id'],head=run['head_sha'],jobs=[dict(name=j['name'],conclusion=j['conclusion']) for j in jobs],artifact_id=art['id'],digest=art['digest'])
