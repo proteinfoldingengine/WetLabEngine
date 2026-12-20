@@ -71,6 +71,12 @@ Disagreement supplies a second test of concealment. For each hidden state differ
 
 Thus orthogonality and simultaneous concealment from the other intersections are incompatible. In the exact orthogonal example each normalized score difference is 0.1074183. These are geometric contrasts. Their physical use requires a further argument. In particular, an intersection defined by existing rays need not be available to an existing interaction. The adopted activation hypothesis still requires a mechanism connecting this capacity to a physical response.
 
+### Does visibility force a change?
+
+The [joint consistency test](R27/VISIBILITY_CONSISTENCY.md) asks whether a single state difference can be hidden in both descriptions. The two shared endpoints and the disagreeing intersections determine the full state block on the common plane. When the two occupied spans coincide, the combined seven-ray lists determine a normalized state uniquely if the scores are consistent. When the spans differ, the joint space has dimension four. With both local totals and the global trace fixed, four real hidden directions survive for orthogonal residual lines and three otherwise.
+
+There is also an explicit continuous family of full-rank states on fixed rays. Each of two independent distinctions is invisible on its own seven rays and changes the other intersection’s score. Both scores identify the state within the family. The visibility conditions hold at every point without any physical transition. This separates exclusion of a jointly hidden difference from the unresolved problem of initiating a change. Independent scientific review is pending.
+
 ## Evidence and review status
 
 - [Revision 26, frozen draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/f9108c2cc33abbe2e89a2192ae70d948b1f80a6e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md)
