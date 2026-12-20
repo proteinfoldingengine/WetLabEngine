@@ -34,3 +34,13 @@ Run `python -B direct_l4.py /path/to/kl_chart_model_tests_2026-12` with the orig
 Run `python -B fourier.py` under the same conditions as independent.py with mpmath installed. The [comparison](fourier.txt) covers all eight oriented shapes and 121 momenta. The ordinary double-precision minimum matches the original stored number. An 85-digit evaluation based on counts in each residue class differs from the stored minimum by less than 7 × 10⁻¹⁵. This is a numerical comparison, without interval certification.
 
 There is also an exact nonvanishing check. Each sum evaluates a polynomial of degree at most ten at a primitive eleventh root of unity. Its integer coefficients count the 25 points by their phase residue. A vanishing sum would require a multiple of the minimal polynomial 1 + x + ⋯ + x¹⁰, hence eleven equal counts. Their total would be divisible by 11. Since 25 is not divisible by 11, none of the 968 sums vanishes.
+
+### Exact minimum and nonvanishing
+
+Run `python -B exact_fourier.py` from the same 03_multichart_search directory with the PR #169 source in place. Only the standard library is needed. The [output](exact_fourier.txt) covers every orientation and momentum. The script reads the 25 coordinates directly from the hash-checked original input. It does not read a numerical answer.
+
+Let x be the largest root of x⁵ + x⁴ − 4x³ − 3x² + 3x + 1. The exact minimum **magnitude squared** is 31 + 12x − 17x² − 4x³ + 2x⁴. The minimum occurs 32 times. The magnitude is strictly between 0.2039743522386704573002952492395549228883 and 0.2039743522386704573002952492395549228884.
+
+For a primitive eleventh root z with argument 2π/11, put x = z + z⁻¹. Pair conjugate powers in 1 + z + ⋯ + z¹⁰ = 0. The polynomials for zʲ + z⁻ʲ start at 2 and x and obey Pⱼ₊₁ = xPⱼ − Pⱼ₋₁. This gives the quintic. Its five roots are 2 cos(2πj/11) for j = 1 through 5. Five separate sign changes isolate them and select the largest, corresponding to j = 1.
+
+Each squared magnitude is an integer sum over ordered pairs of points, grouped by residue difference. The script reduces those sums to degree at most four using the quintic. Rational bounds on x give disjoint intervals for all 36 distinct squared magnitudes. The least lower endpoint is positive. Squaring the two rational endpoints printed above brackets the entire least interval. This certifies the minimum without floating-point arithmetic.
