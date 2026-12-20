@@ -525,6 +525,18 @@ There is a sharp joint test. Let F be the original intersection ray score and c 
 
 With F unspecified and the private gap zero, the reference ratio 10 in §4.30 forces both scores positive whenever the surviving absolute gap exceeds 85.7408% (rounded) of its local maximum Kb. At or below the exact threshold a local zero remains possible given only the gaps. More joint data can exclude it. These implications of positivity require no new physical comparison or further change [88](https://github.com/proteinfoldingengine/WetLabEngine/blob/b0834f533abee278daff12b4ddaff19816232660/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/GAIN_CONSISTENCY.md).
 
+**Independent agent review.** The [UQCF Science Agent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7890450065) of evidence b0834f53 and manuscript 47d19ed1 supports the result within the stated assumptions and reports byte-identical replay. It also suggested a joint obstruction. Comparing the shared g diagonal directly to the local endpoint requires care because that endpoint fixes the e diagonal, with e tilted away from g. The separate argument below uses both directions explicitly.
+
+### 4.33 Can two overlapping copies attain the local lower bound together?
+
+**No for the two archived orientations at any common residual direction.** This follow-up is an author derivation after the §4.32 review. Fix one of the three residual directions q in the six-copy geometry. Let U be the archived plane involution, X₀ = |f⟩⟨g| + |g⟩⟨f|, r = √(101−20a), A = (10−a)/r and c = 1/(20r). The two unit directions are e₀ = A g − (b/r)q and e₁ = A U g − (b/r)q. The signed gaps are c and −c. Both intersection scores are 1/4.
+
+Equality in the lower bound requires Y to annihilate e₀−2c f in the first orientation and e₁+2c U f in the second. Indeed the squared norm after applying √Y to each vector is twice its score excess above the lower bound. Subtracting cancels q. Thus simultaneous equality would force the plane compression of Y to kill
+
+    w = A(g−Ug) − 2c(f+Uf).
+
+As w is nonzero and F is positive, the compression must be proportional to hh† for h = (−conj(w₂),conj(w₁)). Substitution of the archived U gives ⟨h|X₀|h⟩ / |⟨f|h⟩|² ≈ 0.980391902673, whereas the original scores require (1/200)/(1/4) = 0.02. The [exact symbolic check](R27/paired_endpoints.py) verifies strict inequality. At least one member of each of the three matched pairs must therefore lie strictly above its local minimum. This does not determine whether one copy can reach its own bound or force any original state to change.
+
 ## 5. What follows for the Genesis Pin
 
 The verified mathematical program is increasingly explicit about relations that constrain other relations: support inclusion, affine dependencies, complete Gram information, spectral partitions, and complementary distinguishability costs. None supplies physical occurrence by itself. The model admits identity maps, constant complementary outputs, silent nonidentity operations, and ambient re-factorizations. The fixed writer's occupied code may have no exterior action even when an ambient algebraic block is nonzero. Conditional channel constructions may show available capacity or a possible consumer without establishing the native physical route. [2](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c769f0e5a4d4a60314511270f311693aaf9ec05/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md), [3](https://github.com/proteinfoldingengine/WetLabEngine/blob/c64ef007134f70e033867b6d63ccae7302ee0a7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/FACTORIZATION.md)
