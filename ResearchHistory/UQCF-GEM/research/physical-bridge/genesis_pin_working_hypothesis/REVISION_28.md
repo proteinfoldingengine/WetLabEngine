@@ -537,6 +537,22 @@ Equality in the lower bound requires Y to annihilate e₀−2c f in the first or
 
 As w is nonzero and F is positive, the compression must be proportional to hh† for h = (−conj(w₂),conj(w₁)). Substitution of the archived U gives ⟨h|X₀|h⟩ / |⟨f|h⟩|² ≈ 0.980391902673, whereas the original scores require (1/200)/(1/4) = 0.02. The [exact symbolic check](R27/paired_endpoints.py) verifies strict inequality. At least one member of each of the three matched pairs must therefore lie strictly above its local minimum. This does not determine whether one copy can reach its own bound or force any original state to change.
 
+**Review and reproducibility · 20 December 2026.** The [UQCF Science Agent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7890609303) (UQCF-R27-PE-REVIEW-20261220-4d8a) supports the paired result at commit 3092215a13c4fc0c7f73485a386e55a63b424227 within its assumptions. Grok checked the signs, embeddings and rank argument and reported seven symbolic controls. Its replay required imports from b0834f53. This revision includes the five missing modules from that evidence commit. From R27 run `python paired_endpoints.py` with SymPy and assertions enabled. The [isolated replay](R27/PAIRED_ENDPOINTS_REPLAY.txt) matches the review’s output hash.
+
+#### Can even one copy reach its local minimum in the normalized family?
+
+**None of the six can.** The reviewer supplied this stronger argument, independently checked here for both orientations. It uses a common positive density matrix of trace one, the archived gaps and both intersection scores F₀ = F₁ = 1/4. Local sharpness in §4.32 allowed the other orientation’s score to vary.
+
+For either j use fⱼ = Uʲf, gⱼ = Uʲg, B = b/r, eⱼ = A gⱼ − Bq and kⱼ = B gⱼ + Aq. Write s(v) = ⟨v|Y|v⟩. The other intersection direction has coefficient magnitudes u = √(242/265) and v = √(23/265) along fⱼ and gⱼ. Applying the triangle inequality after √Y gives 1/2 ≤ u/2 + v√s(gⱼ). Hence
+
+    s(gⱼ) ≥ (1−u)²/(4v²) ≈ 0.005673531938.
+
+Attaining the local endpoint fixes s(eⱼ) = c². Unit trace and orthogonality give s(kⱼ) ≤ 3/4 − c². Since gⱼ = A eⱼ + B kⱼ, the same triangle inequality now gives
+
+    s(gⱼ) ≤ (A c + B √(3/4 − c²))² ≈ 0.002967316431.
+
+The bounds contradict each other for either orientation and every archived residual direction. This accounts for the tilt between eⱼ and gⱼ. Complex coherences and extra dimensions do not evade the inequalities. The [exact check](R27/normalized_endpoints.py) separates the bounds by rational inequalities ([output](R27/NORMALIZED_ENDPOINTS_REPLAY.txt)). Run `python normalized_endpoints.py` in the same directory. The exact joint minimum remains open. Neither exclusion implies feedback, physical access or a compulsory event. This is a scoped AI mathematical review of the specified result.
+
 ## 5. What follows for the Genesis Pin
 
 The verified mathematical program is increasingly explicit about relations that constrain other relations: support inclusion, affine dependencies, complete Gram information, spectral partitions, and complementary distinguishability costs. None supplies physical occurrence by itself. The model admits identity maps, constant complementary outputs, silent nonidentity operations, and ambient re-factorizations. The fixed writer's occupied code may have no exterior action even when an ambient algebraic block is nonzero. Conditional channel constructions may show available capacity or a possible consumer without establishing the native physical route. [2](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c769f0e5a4d4a60314511270f311693aaf9ec05/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md), [3](https://github.com/proteinfoldingengine/WetLabEngine/blob/c64ef007134f70e033867b6d63ccae7302ee0a7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/FACTORIZATION.md)
