@@ -293,6 +293,22 @@ In both lists the second block is a completely positive image of the common firs
 
 **Physical scope.** Each direction of the stated correspondence enlarges some distance, ruling out a deterministic quantum channel in either direction [65](https://arxiv.org/abs/math-ph/0601063). Complete positivity on a restricted span and physical extension are distinct questions [66](https://arxiv.org/abs/1205.0641). The comparison shows why the identity tested here alone cannot supply Section 4.13's selection condition.
 
+### 4.16 Can every proper subset be compatible while the full family fails?
+
+Consider three copies of the archived quartet sharing their strongest pair of rays and its derived intersection. Each copy has two further original rays, called its private pair. Require different scores on the shared pair and equal scores on the private pair in each copy. No score ordering or gap size is specified. Abstract equality labels alone admit all these assignments. [67]
+
+For a family of placements in three complex dimensions, every two copies admit a full-rank state satisfying both requirements. All three together force the shared gap to vanish. Let D be the difference of shared projectors and Bᵢ the difference of the private projectors of copy i. In the equally spaced example the projector identity is
+
+    B₁ + B₂ + B₃ = (59/23) D.
+
+Consequently at least one private gap has absolute value at least 59/69 of the absolute shared gap. The bound is sharp. Reversing the order of a pair has no effect on whether a gap vanishes. The qualitative obstruction persists for any three distinct, pairwise nonantipodal placements on the residual phase circle of this construction. [67]
+
+A separate fixed-data test removes possible variation of each local table across its pair tests. All three pairs reproduce the same prescribed seven distinct scores in each included list, with one unique state per pair. The full linear system on trace-one Hermitian matrices has coefficient rank eight and augmented rank nine. No common state exists. [67]
+
+For the equality test, the shared distinction is excluded exactly when D belongs to the real span of the private differences. Centering a regular simplex of residual directions gives examples with any m ≥ 3 copies in sufficient dimension. Every proper subset admits the shared distinction. The sharp maximum for a minimal conflict in this particular family is m = 2d−3 in complex dimension d. Exact checks cover all one-copy deletions through m = 12. The general statement follows from affine independence. [67]
+
+The relative geometry matters. With independent residual directions all three ties and the distinction can coexist. Neither the overlap arrangement nor the private ties have been derived as physical necessities. Collective exclusion alone selects no resolution and supplies no initiation mechanism. Independent scientific review is pending.
+
 ## 5. What follows for the Genesis Pin
 
 The verified mathematical program is increasingly explicit about relations that constrain other relations: support inclusion, affine dependencies, complete Gram information, spectral partitions, and complementary distinguishability costs. None supplies physical occurrence by itself. The model admits identity maps, constant complementary outputs, silent nonidentity operations, and ambient re-factorizations. The fixed writer's occupied code may have no exterior action even when an ambient algebraic block is nonzero. Conditional channel constructions may show available capacity or a possible consumer without establishing the native physical route. [2](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c769f0e5a4d4a60314511270f311693aaf9ec05/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md), [3](https://github.com/proteinfoldingengine/WetLabEngine/blob/c64ef007134f70e033867b6d63ccae7302ee0a7f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/FACTORIZATION.md)
@@ -380,5 +396,6 @@ The evidence in Sections 2–4 is linked to immutable proofs and author-side out
 64. [Complete order, exclusion and relative trace distances, draft #425](https://github.com/proteinfoldingengine/WetLabEngine/blob/4c2ded1a2db238cec51e174bed53d4a21d712c8d/ResearchHistory/UQCF-GEM/research/physical-bridge/identity-order/identity_order.md)
 65. [Pérez-García et al., Contractivity of positive and trace preserving maps under Lp norms](https://arxiv.org/abs/math-ph/0601063)
 66. [Heinosaari et al., Extending quantum operations](https://arxiv.org/abs/1205.0641)
+67. [Pairwise feasibility and collective exclusion](https://github.com/proteinfoldingengine/WetLabEngine/blob/a0bd44f46b5418204f11e3e6ff9a3adae1545438/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/TRIPLE_COMPATIBILITY.md) · [Exact verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/a0bd44f46b5418204f11e3e6ff9a3adae1545438/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/triple_compatibility.py) · [Frozen replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/a0bd44f46b5418204f11e3e6ff9a3adae1545438/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/TRIPLE_COMPATIBILITY_REPLAY.txt)
 
 Historical references, original derivations, negative controls and correction history: [1](https://github.com/proteinfoldingengine/WetLabEngine/blob/af5d8e1f8166767e13d0202421c6fc2693649661/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md), [2](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c769f0e5a4d4a60314511270f311693aaf9ec05/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/README.md). This draft is additive, not a replacement or deletion of any historical evidence.
