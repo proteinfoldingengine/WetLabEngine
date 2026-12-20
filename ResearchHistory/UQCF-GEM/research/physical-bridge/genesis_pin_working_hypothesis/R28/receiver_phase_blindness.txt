@@ -1,0 +1,10 @@
+PR365 phase specimen, deterministic exact SymPy
+prepared orthogonal phases; equal preselection probability = 3/7
+original full-rank no-writer matrix = [[9/14, -sqrt(3)/7], [-sqrt(3)/7, 5/14]] ; det = 33/196
+unread global-pair trace distance = 7/8
+four-silence K2 probabilities = 1/432 1/432
+sharp no-writer leakage multiplier = 49*sqrt(33)/132
+full column retention old-carrier trace distance = 0
+logical-plane-only old-carrier trace distance = 7*sqrt(22)/44
+removed-silence countermodel baseline = 1/6 ; contrast = 7/24
+exact projector, calibration, unitary, sharpness and covariance controls PASS
