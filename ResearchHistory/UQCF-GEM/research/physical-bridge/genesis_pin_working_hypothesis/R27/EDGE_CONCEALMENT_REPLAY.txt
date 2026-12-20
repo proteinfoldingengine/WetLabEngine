@@ -1,0 +1,14 @@
+01 squared edge magnitude 3844
+02 squared edge magnitude 9*t**2 + 4761
+03 squared edge magnitude 9*t**2 + 3481
+Shared w5 lambda -10/(3*(t**2 - 47))
+Shared w6 lambda -1310/(9*t**2 - 1703)
+Sharp square identity and threshold PASS
+Strong edge t threshold 0.2626566684507
+Archive sharp minimum (-695 + 128*sqrt(393))/18103 0.1017787732975
+Archive angle for opposite residuals 23.57027726051
+Swapped strong pair permits zero PASS
+Other edge zero at residual overlap 0
+Other edge zero at residual overlap -192/655
+Archive equality witness numerical cross-check PASS
+PASS

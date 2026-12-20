@@ -1,0 +1,9 @@
+Direct contrast gap for effect (I+C)/2: sqrt(6)/9
+Peak squared overlap in intersection-test model: 4*sqrt(6)/67 + 1/2
+Flag collision weights: (1/2,1/2) versus (4/5,1/5).
+Bypass sector weights for every input: (64,3,5)/72
+Joint sector columns Matrix([[8/9, 493/729, 133/162, 917/1458], [1/24, 493/15552, 397/3456, 2933/31104], [5/72, 13625/46656, 665/10368, 25825/93312]])
+Robust effect scores Matrix([[3/67, 3/67, 71/603, 193/1809]]) sharp gap 112/1809
+Closest mixture check Matrix([[-112/1809, 112/1809, 0]])
+PASS
+All four reference permutations verified. Uniform unlabelled average is constant.

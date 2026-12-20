@@ -1,0 +1,12 @@
+Shared traceless contrast identity PASS
+Centered local scores [0.0, -1.6686608, 0.0, -1.6254925, 1.2273392, -0.2296007, -0.9936955]
+Minimum signed margin at epsilon 1/32 0.04362161904
+Full-rank local states, shared endpoint values and 21 absolute gaps PASS
+Nonzero absolute gaps per list 20
+Incompatible common contrast values 0.419394877 -0.419394877
+Joint rank 9, centered rank 8 PASS
+Relative signs 1 1 PASS
+Relative signs 1 -1 EXCLUDED
+Relative signs -1 1 EXCLUDED
+Relative signs -1 -1 PASS
+PASS

@@ -1,0 +1,18 @@
+Real gauge (-1, -1, -1) determinant -1071360*sqrt(18497) - 145708560
+Real gauge (-1, -1, 1) determinant -18702800
+Real gauge (-1, 1, -1) determinant -5775840
+Real gauge (-1, 1, 1) determinant -25457120
+Real gauge (1, -1, -1) determinant -25457120
+Real gauge (1, -1, 1) determinant -5775840
+Real gauge (1, 1, -1) determinant -18702800
+Real gauge (1, 1, 1) determinant -145708560 + 1071360*sqrt(18497)
+Active edges, distinct locally forced edges, ordered chains -> count
+(3, 3, 6) 8
+(4, 4, 8) 6
+(5, 4, 4) 24
+(5, 5, 4) 12
+(6, 3, 2) 24
+Archive in 01 02 03 12 13 23 order (0, -3, 3, 3, -3, 0)
+Archive forced count and chains (4, 8)
+Jacobian Matrix([[58435/96, 1922/3], [1922/3, 58435/96]]) det -40899199/1024 cofactor 7680
+PASS
