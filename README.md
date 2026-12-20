@@ -7,3 +7,7 @@ Further testing did not support the previously reported p53 and MECP2 (Rett synd
 Previous versions are retained in a private archive. Some binary lab payloads were already unavailable from Git LFS; the archive records those gaps.
 
 Separate research archives remain available in this repository.
+
+## Rights and use
+
+All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. See the [full notice](License).
