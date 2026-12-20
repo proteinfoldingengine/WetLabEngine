@@ -228,3 +228,5 @@ The next test identified at adoption was whether the same physical system suppli
 [Consistency of the new distinction](R27/DISTINCTION_CONSISTENCY.md). At nonzero radial strength a distinction invisible on all seven projector scores must differ on at least eight of ten derived scores. The equations predate the sign gain. No compulsory feedback follows. Independent scientific review pending.
 
 [Collective identity of a hidden distinction](R27/HIDDEN_IDENTITY.md). Eight derived differences can be one line-to-plane coherence. An isospectral pair realizes the negative-X sign split. A continuum of distinct pairs retains the exact difference and seven scores. Independent scientific review pending.
+
+[Visibility of hidden coherence in pair planes](R27/PLANE_VISIBILITY.md). At nonzero radial strength at least two of six original pair planes reveal every hidden contrast. Forgetting correspondence can conceal it. Independent scientific review pending.

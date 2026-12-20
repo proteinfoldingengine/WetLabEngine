@@ -1,0 +1,10 @@
+Plane contrasts [((0, 1), 0), ((0, 2), -2*t*y/(3*(t**2 - 47))), ((0, 3), -6*t*(x + y)/(9*t**2 - 1703)), ((1, 2), 6*t*(x + y)/(9*t**2 - 1703)), ((1, 3), 2*t*y/(3*(t**2 - 47))), ((2, 3), 0)]
+t 0 rank all seven rays plus planes 6
+t 1/2 rank all seven rays plus planes 9
+Sharp minimum peak squared ratio 93780/84983081 0.0332191777264
+t 1 rank all seven rays plus planes 9
+Sharp minimum peak squared ratio 5760/1294241 0.0667119545418
+Involution checks passed
+Nonempty supports 14 ordered pairs checked 196
+Prior isospectral example plane coefficients before common scale [0, 2/12529, -786/455801, 786/455801, -2/12529, 0]
+PASS
