@@ -30,7 +30,8 @@ def replay(index, item):
         match=h==item['stdout_sha256']
         if 'generated_result_sha256' in item:
             name={'154':'reactivation_result.json','155':'guard_result.json'}.get(index,'result.json')
-            match &= hashlib.sha256((Path(root)/name).read_bytes()).hexdigest()==item['generated_result_sha256']
+            result=stdout if index=='158' else (Path(root)/name).read_bytes()
+            match &= hashlib.sha256(result).hexdigest()==item['generated_result_sha256']
         print(index,h,'matches coordinator' if match else 'inspect environment and numeric differences')
         return match
 
