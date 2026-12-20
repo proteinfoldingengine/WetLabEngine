@@ -1,0 +1,35 @@
+name: Agent discussion exact public-source review
+on:
+  push:
+    branches: [review/wiki-agent-discussion-20261219]
+    paths: [.github/workflows/wiki-agent-discussion-review.yml, ResearchHistory/UQCF-GEM/research/wiki-provenance/agent_discussion_recipe.json, ResearchHistory/UQCF-GEM/research/wiki-provenance/review_agent_discussion.py]
+  workflow_dispatch:
+permissions: {contents: read}
+concurrency:
+  group: wiki-agent-discussion-review
+  cancel-in-progress: false
+jobs:
+  provenance:
+    if: github.ref == 'refs/heads/review/wiki-agent-discussion-20261219'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: review
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: proteinfolding-grokbot/retained-atlas
+          ref: 25c423645c2223b83266f7df574090660d7630ce
+          path: atlas
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "mkdocs==1.6.1" "mkdocs-material==9.8.3" "Markdown==3.11.4" "beautifulsoup4==4.15.0" "lxml==6.2.1"
+      - name: Reconstruct exact release delta, verify public evidence and independently review
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python review/ResearchHistory/UQCF-GEM/research/wiki-provenance/review_agent_discussion.py
