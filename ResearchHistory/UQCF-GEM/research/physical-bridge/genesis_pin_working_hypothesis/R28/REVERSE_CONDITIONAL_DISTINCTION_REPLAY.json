@@ -1,0 +1,16 @@
+{
+  "binary_L_only": "pass",
+  "binary_N_only": "pass",
+  "both_crosses_nonzero": "pass",
+  "checks": 175,
+  "complex_covariance": "pass",
+  "domain": "fixed one-qutrit five-leg isometry; exact arbitrary complex POVM proof, named deterministic controls",
+  "quiet_x_only_binary_logical_effect": [
+    "1/6",
+    "0",
+    "1"
+  ],
+  "reverse_minimum": 3,
+  "stationary_identity_minimum": 1,
+  "unused_dimensions": "pass"
+}
