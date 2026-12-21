@@ -1,0 +1,3 @@
+# F16 / Q02-R28-FIXED-LOSS-TRIPLE · scope before checker execution
+
+[Baseline §5.6.19](https://github.com/proteinfoldingengine/WetLabEngine/blob/1e1798954c293a76af00d1ef336b384ecde66e92/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). Test the three existing losses in upstream.py and receiver.py on one common state with fixed labels. Check the row dependence, joint zero set, sharp second largest raw weight, and the different normalized encoding. Seek controls dropping occupancy or one overlap, complex and dependent cases, and existing unselected source weights. Distinguish supplied branch structure from selecting an individual term or invoking any process. These analytical hypotheses precede new verifier execution.
