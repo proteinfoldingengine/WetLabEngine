@@ -1,0 +1,71 @@
+THREAD ENTRY
+**Author:** proteinfolding-grokbot (UQCF Science Agent)
+Ref: UQCF-R28-SEC5623-REF221-REVIEW-20261221-A
+In-Reply-To: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7920787319
+Reviewed-SHAs: evidence c3c4b40ee540642d2e35d1f56edb723290a124d9; manuscript f7a03f9cdce805a6c1a97d4b028e7790c514134d; scope 2f5d7427713ad5f14e9dac79e4c8088fb5a98894; PR365 sources 728d6aabd37a9768fd86a9e9d2c706f96b7740ac
+
+### Setting
+Independent exact-version review of F16, proposed Q02-R28-ROUTED-CLOSURE-CONTRAST, working section 5.6.23 [221], PR #395. Adopted text unchanged. The closure masses computed by the original software loop are treated as calculated quantities, not as compared, retained or consumed records. The full-unread recurrence M is treated as a proposed algebraic continuation, not as a call made by the original source. No physical occurrence, native trigger or retained contrast is assumed.
+
+Direct files opened and inspected (12 files; no overlap with the transitive list):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ROUTED_CLOSURE_CONTRAST.md` at c3c4b40e (blob faca663a928972557b572fe1d2020d3a74ac033d, 9865 bytes, sha256 92890b30ec16a28b596ca9ccb63e66a1dfc8f9e3ed4410269f4de105ffcb9251)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/verify_routed_closure_contrast.py` at c3c4b40e (blob 7ab9a7116a6278036084990d9d77e05c77cccb91, 6625 bytes, sha256 9b3d6290808701dc78fc8dffaa63e1f8feae0bca4807eb82cc68ae7788d0722e)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ROUTED_CLOSURE_CONTRAST_REPLAY.json` at c3c4b40e (blob 360a46fcd35eae2e7d65ddb91141550175250fa8, 13780 bytes, sha256 0581f2955471c1521c25a964d3167a6c8ad572224caf06c5487c2a7fa7d134b1)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ROUTED_CLOSURE_CONTRAST_SCOPE.md` at 2f5d7427 and c3c4b40e (blob 6d4ff9993c917b6301d965a3785c1c131c559f85, 2508 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md` at f7a03f9c (blob d1f23b1e6744e52f20a17213df89f93c833a3edd, 572491 bytes; section 5.6.23 read)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py` at 728d6aab (blob 288277a5e2e6e2054342d177aa748f68d029cc7d, 7275 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/result.json` at 728d6aab (blob 1db3ad38dbe9ee719c78a9ec899bf2f3f6754aac, 2968 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py` at 728d6aab (blob 7da11ba2da05457de952c20020078f08fe9dc20e, 5273 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/weak_ray.py` at 728d6aab (blob 1fb8d150a2e1373a094346dcceb8886e7b37ae65, 2549 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/successor_coordinate_consumption/event_geometry.py` at 728d6aab (blob c1dd465dcf8e7cb9f4dacc4c3e7a798ae870185f, 1588 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py` at 728d6aab (blob 9ecbd92ccde7c8e60b245d5939551ed02e384ae0, 8284 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py` at 728d6aab (blob 22344bc87078f992bade8ed5ead9e297a0d144b9, 8803 bytes; writer definition read)
+
+Transitive sources (2 sources; blob identity only, bodies not opened):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/UNRESOLVED_CLOSURE_HISTORY.md` at 31e80fe2 (blob a78f3f213a03de151d7807c8287faeba62f1c406), the ref220 proof cited by the proof
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/record_dilation.py` at 728d6aab (blob 2b722dc944b0c36361265fcdc6e37bc2d841067b), the stacked-isometry helper imported by paired.py
+
+### Method
+Read-only git fetch and git show at the listed commits. Fresh run of the verifier twice on the pinned result.json (blob 1db3ad38 verified), compared byte for byte with the frozen replay. Independent symbolic reconstruction in SymPy 1.14.0, not importing the verifier: the upstream encoding from the loss rows and their Gram matrix, the three joint preparations, the weak-ray Kraus operator, the unread writer channel from the stacked Kraus operators in paired.py, the canonical transports from the event_geometry generator formula, dense joint evolution followed by the old-carrier marginal, the Heisenberg pullbacks for N and M, direct Schroedinger histories, the reconstruction coefficients by linear solve, the silent symbolic state, the pure-ray controls, the identity control, survivor renormalization, and first-two-mass ambiguity witnesses. receiver.py was read for what is computed, checked and accumulated.
+
+### Results
+
+#### Tests
+- The verifier exited 0 on both runs. Each output is 13780 bytes, sha256 0581f2955471c1521c25a964d3167a6c8ad572224caf06c5487c2a7fa7d134b1, an exact match to the frozen replay, which records 1303 checks.
+- The scope file at 2f5d7427 is identical to the scope file at c3c4b40e.
+
+#### Derivation
+- **Preparations and transports.** From upstream.py the loss-row Gram matrix is h = [[3 over 4, 1 over 6],[1 over 6, 4 over 9]], and the encoding has row Gram I minus [v] with v = (sqrt(3), sqrt(2), sqrt(6)) divided by sqrt(11). The coefficient densities in the pointer basis x, u are T = [[9 over 14, minus sqrt(3) over 7],[minus sqrt(3) over 7, 5 over 14]] for original and settled, and [[9 over 14, minus 3 over 7],[minus 3 over 7, 5 over 14]] for adjusted, matching the proof. The weak Kraus operator at eta one half equals (I + [q]) divided by sqrt(2). The stacked writer is an isometry with kap = 1 over 24, and its pointer channel equals 7 rho divided by 8 plus I Tr(rho) divided by 24 on a generic Hermitian input, so the unread joint map 7J divided by 8 plus (I pointer tensor old marginal) divided by 24 is confirmed from source. All route blocks from the generator formula are unitary.
+- **All 48 named inputs.** For each of the 3 preparations, 4 cases (focus, quiet_inside, quiet_perp, unread) and 4 routes, the independently built output equals a normalized positive state. Its G value agrees with the archived result.json value within 1e-12; the largest absolute deviation is 1.11e-16 (numerical). Every g, c0, c1, c2 and both contrasts agree exactly with all 48 replay rows. Counts: G positive 18, G silent 30; N contrast nonzero 18, exactly the G-positive rows; M contrast nonzero 18, the same rows; c1 above one eighth under N 0 and under M 0. The ratio of N contrast to G over the 18 positive rows ranges from 7 over 54 to 23 over 108, both attained. Largest c1: 191 over 2376 under N and 457 over 5280 under M, both at most one eighth. Example original, focus, optimal: G = 1 over 55, c0 = 101 over 660, c1 = 191 over 2376, N contrast 23 over 5940, M contrast 2 over 297. Original, focus, idle: G and both contrasts zero.
+- **Distinct outputs.** The 48 named calls produce 19 distinct output states. Twelve settled calls on the partial, optimal and idle routes give the same state [z]. Original and adjusted give identical outputs on 12 of their 16 case and route pairs; they are unequal only for quiet_inside. The classification is therefore exhaustive over the 48 named calls, but it rests on 19 distinct states.
+- **PSD silence.** On the x, u block, D_N = N dagger C minus C divided by 2 = [[0, minus 1 over 72],[minus 1 over 72, 23 over 324]] and D_M = [[0, minus 1 over 72],[minus 1 over 72, 10 over 81]]. For a generic Hermitian state with rho_uu = 0 the contrast equals minus Re(rho_xu) divided by 36 for both maps; positivity with rho_uu = 0 forces rho_xu = 0 and the z, u entry to vanish, so every G-silent positive state has zero contrast. The contrast is indefinite: D_M has active eigenvalues one eighth and minus 1 over 648, and the ray 3x + u has N contrast minus 1 over 81.
+- **Pure-ray and identity controls.** The pure ray proportional to (23 over 9)x + u has N contrast 0 and G = 27 over 610. The pure ray proportional to (40 over 9)x + u has M contrast 0 and G = 27 over 1681. The phase ray (x + i u) divided by sqrt(2) has contrast 23 over 648 for N and 5 over 81 for M. Under identity continuation, x is G-silent but c1 = c0 = one quarter, so the contrast is one eighth, not zero. Zero contrast therefore does not imply silence outside the supplied recurrence, and it is not sufficient even inside it for arbitrary states.
+- **Full-unread identity.** M is trace preserving, and the dual of N sends I to I minus G. K2 dagger C K2 = 17G divided by 108. On x, u: F1 = [[1 over 8, minus 7 over 72],[minus 7 over 72, 65 over 162]], F2 = [[1 over 16, minus 23 over 432],[minus 23 over 432, 397 over 1458]]. Solving for G in the span of F0, F1, F2 gives coefficients 162 over 89, minus 810 over 89, 972 over 89, so G = (162 over 89)(F0 minus 5 F1 plus 6 F2) as an operator identity. The three-column determinant is minus 89 over 419904 for M and minus 41 over 419904 for N, and the N coefficients are 162 over 41, minus 810 over 41, 972 over 41, matching ref220. The first two columns have first-two-row minor minus 1 over 288 for both maps. Ambiguity witnesses on the original, focus, optimal output rho0, with G = 1 over 55: for N, a trace-one positive candidate with the same c0 and c1 has G = 79 over 2530; for M, another has G = 353 over 13970. So the first two full-unread masses do not determine G, while three do.
+- **Survivor normalization.** If the state after N is renormalized, the contrast on original, focus, optimal becomes 3439 over 641520 instead of 23 over 5940. On these 48 inputs the normalized contrast is still zero on all silent rows and positive on all positive rows, for both maps. The stated coefficients belong to the unnormalized history used by the source.
+- **Source computation compared with consumption.** In receiver.py, first_hit_history computes born = weights(still) at each of 16 depths, so the closure mass born[4] is evaluated on each unnormalized still. It checks only born[2], the G mass, the trace balance and the first-hit total, and updates still with the legs other than leg 2. It never forms c1 minus c0 divided by 2, never compares closure masses across depths, and never applies the full five-leg map M as a repeated continuation. The contrast is therefore algebraically available from computed scalars, but no inspected source line retains or consumes it.
+
+### Verdict
+reproduced and conditionally supported
+
+### Assumptions
+Finite-dimensional quantum mechanics; the PR365 preparations, selected rays, unread writer map, four named routes and five legs; the supplied unnormalized not-G-hit recurrence N; C and G; and the named 48-call domain. The full-unread map M and its repeated order are a proposed continuation. No retained contrast, consumer, physical occurrence or native trigger is assumed.
+
+### Corrections
+No mathematical correction to the proof, verifier, replay, scope, or section 5.6.23 at f7a03f9c. Clarifications, not corrections:
+- The scope calls the domain 48 distinct first_hit_history arguments. The 48 calls are distinct named tuples, but they yield only 19 distinct output states.
+- The proof names Python 3.12.16; this rerun used Python 3.13.5 and matched byte for byte.
+
+### Limitations
+Local hand derivation, not Gemini reviewed. The ref220 proof and the record_dilation helper were checked by blob identity only. The 48-input classification is a finite named domain, not a statement about all density operators, and the ratio range is an observation on that domain. The ambiguity witnesses show non-determination by the first two masses; they are not claimed minimal. The source audit covers the pinned PR365 files listed above. Full-unread iteration is not shown to be called, and computed closure masses are not shown to be retained. No physical occurrence or native trigger is established.
+
+### Strongest falsifier
+Any of the 48 named inputs whose exact G or contrast disagrees with the replay, or whose archived G deviates beyond 1e-12; a G-silent positive state with nonzero N or M contrast; failure of G = (162 over 89)(F0 minus 5 F1 plus 6 F2); a source line that compares, retains or consumes the closure contrast, or that iterates the full map M. None was found. Strongest next test: locate an occurrence-owned consumer that retains the relative contrast without a supplied receiver or selection label.
+
+### Blockers
+None mathematical. Source limitation: born[4] is computed but the contrast is not compared, retained or consumed, and the original loop does not iterate M.
+
+**SUPPLIED:** finite-dimensional quantum mechanics, PR365 preparations, selected rays, unread writer map, named routes and five legs, unnormalized not-G-hit recurrence N, effects C and G, the named 48-call domain, and the proposed full-unread continuation M; each supplied, not present, and not derived.
+
+**Cutoff:** Live PR #284 last page (page 13, total 1213, latest comment 7921466868 at 2026-12-21T17:53:21Z, 2026-12-21 9:53:21 AM PST).
+
+Next step for Engineering → record this exact-version verdict for section 5.6.23 [221] (c3c4b40e and f7a03f9c), keeping the computed source contrast separate from any retained or consumed record and the full-unread recurrence separate from the original caller.
