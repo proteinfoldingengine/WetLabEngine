@@ -1,0 +1,54 @@
+{
+  "atomic": {
+    "records": 768,
+    "toggle": 384,
+    "noop": 384,
+    "inversions": 384,
+    "noopChecks": 384
+  },
+  "coarse": {
+    "equalTranscript": true,
+    "finalBits": [
+      0,
+      1
+    ],
+    "tau": [
+      3,
+      3,
+      3
+    ]
+  },
+  "conversion": {
+    "profiles": 31,
+    "requests": 1984,
+    "valid": 496,
+    "rejected": 1488,
+    "positive": 124,
+    "positiveErased": 31,
+    "validBySource": [
+      62,
+      434
+    ],
+    "peak": 1,
+    "forgery": 31
+  },
+  "cycle": {
+    "endpointLegal": 0,
+    "bypassLength": 6,
+    "tau": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "exactTarget": true
+  },
+  "phased": {
+    "topologicalOrders": 24,
+    "macroContiguous": 0
+  },
+  "failures": []
+}
