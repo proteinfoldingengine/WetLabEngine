@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "source": 0,
+      "endpointOwnSize": 5,
+      "blindOwnSize": 6,
+      "blindProfile": [
+        1,
+        1
+      ],
+      "firstDeletionVertices": [
+        4
+      ],
+      "reachablePruningViews": 2,
+      "sinkOwnSize": 5
+    },
+    {
+      "source": 1,
+      "endpointOwnSize": 3,
+      "blindOwnSize": 6,
+      "blindProfile": [
+        1,
+        1
+      ],
+      "firstDeletionVertices": [
+        2,
+        3
+      ],
+      "reachablePruningViews": 5,
+      "sinkOwnSize": 3
+    }
+  ],
+  "quotient": {
+    "validStates": 3871,
+    "independentMenuChecks": 3871,
+    "classes": 90
+  },
+  "fiberChecks": 16,
+  "scope": "new finite diagnostic, not original campaign"
+}
