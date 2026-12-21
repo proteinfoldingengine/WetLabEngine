@@ -1,0 +1,116 @@
+{
+  "active_rates": [
+    "1/4",
+    "1/6",
+    "25/72",
+    "17/72"
+  ],
+  "cases": {
+    "archived_focus": {
+      "density": "55/56",
+      "joint_closure": "17/1320",
+      "joint_p0": "3/55",
+      "old_coherence_dz": "3*sqrt(2)/11",
+      "old_readings": [
+        "6/11",
+        "4/11",
+        "4/33"
+      ],
+      "stopped_weights": [
+        "5/11",
+        "3/22",
+        "1/11",
+        "25/132",
+        "17/132"
+      ]
+    },
+    "open": {
+      "density": "7/8",
+      "joint_closure": "17/2352",
+      "joint_p0": "3/98",
+      "old_coherence_dz": "sqrt(2)*(21 - 6*I)/98",
+      "old_readings": [
+        "3/7",
+        "11/28",
+        "5/21"
+      ],
+      "stopped_weights": [
+        "4/7",
+        "3/28",
+        "1/14",
+        "25/168",
+        "17/168"
+      ]
+    },
+    "open_conjugate": {
+      "density": "7/8",
+      "joint_closure": "17/2352",
+      "joint_p0": "3/98",
+      "old_coherence_dz": "sqrt(2)*(21 + 6*I)/98",
+      "old_readings": [
+        "3/7",
+        "11/28",
+        "5/21"
+      ],
+      "stopped_weights": [
+        "4/7",
+        "3/28",
+        "1/14",
+        "25/168",
+        "17/168"
+      ]
+    },
+    "quiet_anchor": {
+      "density": "1/2",
+      "joint_closure": "0",
+      "joint_p0": "0",
+      "old_coherence_dz": "3*sqrt(2)/14",
+      "old_readings": [
+        "3/7",
+        "11/28",
+        "5/21"
+      ],
+      "stopped_weights": [
+        "4/7",
+        "3/28",
+        "1/14",
+        "25/168",
+        "17/168"
+      ]
+    },
+    "quiet_plane": {
+      "density": "5/4",
+      "joint_closure": "0",
+      "joint_p0": "0",
+      "old_coherence_dz": "sqrt(2)*(15 - 6*I)/70",
+      "old_readings": [
+        "3/7",
+        "11/28",
+        "5/21"
+      ],
+      "stopped_weights": [
+        "4/7",
+        "3/28",
+        "1/14",
+        "25/168",
+        "17/168"
+      ]
+    }
+  },
+  "controls": {
+    "all_stopped_legs": 5,
+    "all_support_matrix_units": 4,
+    "full_domain_collision_gap": "11/216",
+    "global_isometry_preserves_distinction": true,
+    "same_y0_outside_support_closure": [
+      "1/4",
+      "5/9"
+    ],
+    "simultaneous_permutation": true,
+    "unitary_matched_coherence": true
+  },
+  "equal_reading_joint_closure_max": "17/216 - 17*sqrt(10)/756",
+  "maximizing_pointer_population": "-1/3 + sqrt(10)/6",
+  "scope": "exact source-envelope theorem; diagnostic rays, not new physical occurrences",
+  "supplied_density_inverse_verified": true
+}
