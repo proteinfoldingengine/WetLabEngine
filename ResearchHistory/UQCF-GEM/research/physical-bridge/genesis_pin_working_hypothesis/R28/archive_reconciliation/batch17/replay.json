@@ -1,0 +1,135 @@
+{
+  "x47": [
+    {
+      "Gamma": 4,
+      "beta": 4,
+      "d": 1,
+      "m": 8,
+      "rho": 13,
+      "roots": 66
+    },
+    {
+      "Gamma": 8,
+      "beta": 4,
+      "d": 2,
+      "m": 8,
+      "rho": 26,
+      "roots": 132
+    },
+    {
+      "Gamma": 16,
+      "beta": 4,
+      "d": 4,
+      "m": 8,
+      "rho": 52,
+      "roots": 264
+    },
+    {
+      "Gamma": 5,
+      "beta": 5,
+      "d": 1,
+      "m": 10,
+      "rho": 26,
+      "roots": 205
+    },
+    {
+      "Gamma": 10,
+      "beta": 5,
+      "d": 2,
+      "m": 10,
+      "rho": 52,
+      "roots": 410
+    },
+    {
+      "Gamma": 20,
+      "beta": 5,
+      "d": 4,
+      "m": 10,
+      "rho": 104,
+      "roots": 820
+    },
+    {
+      "Gamma": 6,
+      "beta": 6,
+      "d": 1,
+      "m": 12,
+      "rho": 43,
+      "roots": 489
+    },
+    {
+      "Gamma": 12,
+      "beta": 6,
+      "d": 2,
+      "m": 12,
+      "rho": 86,
+      "roots": 978
+    },
+    {
+      "Gamma": 24,
+      "beta": 6,
+      "d": 4,
+      "m": 12,
+      "rho": 172,
+      "roots": 1956
+    },
+    {
+      "Gamma": 7,
+      "beta": 7,
+      "d": 1,
+      "m": 14,
+      "rho": 64,
+      "roots": 994
+    },
+    {
+      "Gamma": 14,
+      "beta": 7,
+      "d": 2,
+      "m": 14,
+      "rho": 128,
+      "roots": 1988
+    },
+    {
+      "Gamma": 28,
+      "beta": 7,
+      "d": 4,
+      "m": 14,
+      "rho": 256,
+      "roots": 3976
+    }
+  ],
+  "x48": [
+    {
+      "m": 8,
+      "odd_orders": 24,
+      "primitive_toggles": 312,
+      "roots": 66,
+      "seed_trials": 1
+    },
+    {
+      "m": 10,
+      "odd_orders": 120,
+      "primitive_toggles": 1110,
+      "roots": 205,
+      "seed_trials": 1
+    },
+    {
+      "m": 12,
+      "odd_orders": 720,
+      "primitive_toggles": 2868,
+      "roots": 489,
+      "seed_trials": 1
+    }
+  ],
+  "x49": {
+    "cases": 31,
+    "copy_coexistence_tau": 5,
+    "nonzero_strict_cases": 1,
+    "orders": 3528,
+    "sample_J": [
+      "0",
+      "5/6",
+      "6"
+    ],
+    "strict_bound_cases": 6
+  }
+}
