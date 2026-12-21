@@ -1,0 +1,50 @@
+{
+  "macro": {
+    "spectatorCases": 4,
+    "unsafeCompleteMacros": 12,
+    "automaticOrders": 264,
+    "automaticStates": 1584,
+    "overlapStates": 264,
+    "phasedOrders": 96,
+    "macroContiguous": 0
+  },
+  "lower": {
+    "witnessCases": 9,
+    "orders": 16,
+    "prefixes": 64,
+    "permanentCases": 7,
+    "floorCounterexample": true
+  },
+  "aux": {
+    "permutations": 30,
+    "bufferedEdits": 230,
+    "n3Nonidentity": 5,
+    "n3EndpointLegalFirst": 0,
+    "n3Shortest": [
+      6,
+      6,
+      8,
+      8,
+      6
+    ],
+    "n4SwapTau": [
+      3,
+      3,
+      3,
+      4
+    ]
+  },
+  "hand": {
+    "sources": 768,
+    "protected": 192,
+    "oneExchange": 384,
+    "twoExchange": 768,
+    "primitiveChecks": 9216
+  },
+  "graph": {
+    "graphs": 4096,
+    "acyclic": 543,
+    "cyclic": 3553
+  },
+  "failures": []
+}
