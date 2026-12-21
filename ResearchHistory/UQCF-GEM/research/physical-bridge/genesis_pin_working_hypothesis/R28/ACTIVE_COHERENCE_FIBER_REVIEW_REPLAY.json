@@ -1,0 +1,26 @@
+{
+  "analytic_linear_gap_factor": "3*(r-1)**2/2",
+  "controls": {
+    "max_r_zero_coherence": {
+      "h": "0",
+      "p": "-21/55 + 6*sqrt(13)/55"
+    },
+    "original_optimal": {
+      "h": "3/2",
+      "p": "1/55"
+    },
+    "silent_phase_flip": {
+      "h": "3/2",
+      "p": "0"
+    },
+    "zero_coherence": {
+      "h": "0",
+      "p": "3/220"
+    }
+  },
+  "source_coherence": "27/110",
+  "zero_coherence_interval": [
+    "3-sqrt(7)",
+    "sqrt(13)-3"
+  ]
+}
