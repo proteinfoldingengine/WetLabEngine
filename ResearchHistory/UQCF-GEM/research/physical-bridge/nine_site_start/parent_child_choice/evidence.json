@@ -1,0 +1,920 @@
+{
+  "canonical": {
+    "conditional_checks": [
+      {
+        "addressed_parent_loss": "non-leaf",
+        "after_gain": [
+          3,
+          13,
+          21,
+          353,
+          161,
+          13
+        ],
+        "after_hull": [
+          3,
+          13,
+          21,
+          353,
+          161,
+          13
+        ],
+        "leaf": 3,
+        "reverse_leaf_loss": "accepted"
+      },
+      {
+        "addressed_parent_loss": "non-leaf",
+        "after_gain": [
+          3,
+          13,
+          21,
+          353,
+          161,
+          21
+        ],
+        "after_hull": [
+          3,
+          13,
+          21,
+          353,
+          161,
+          21
+        ],
+        "leaf": 4,
+        "reverse_leaf_loss": "accepted"
+      }
+    ],
+    "continuation_original": {
+      "counts": {
+        "other_first_edit": 240,
+        "parent_prunes_first": 120,
+        "surplus_gain_at_physical_leaf_3": 240,
+        "surplus_gain_at_physical_leaf_4": 120
+      },
+      "examples": {
+        "other_first_edit": {
+          "first_base": [
+            3,
+            2,
+            "+"
+          ],
+          "first_extra": [
+            3,
+            2,
+            "+"
+          ],
+          "order": [
+            0,
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "parent_prunes_first": {
+          "first_base": null,
+          "first_extra": [
+            2,
+            5,
+            "-"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "surplus_gain_at_physical_leaf_3": {
+          "first_base": [
+            2,
+            3,
+            "+"
+          ],
+          "first_extra": [
+            3,
+            5,
+            "+"
+          ],
+          "order": [
+            0,
+            3,
+            4,
+            5,
+            1,
+            2
+          ],
+          "site_names": "presentation indices"
+        },
+        "surplus_gain_at_physical_leaf_4": {
+          "first_base": [
+            2,
+            3,
+            "+"
+          ],
+          "first_extra": [
+            4,
+            5,
+            "+"
+          ],
+          "order": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            2
+          ],
+          "site_names": "presentation indices"
+        }
+      }
+    },
+    "continuation_reversed_binary": {
+      "counts": {
+        "other_first_edit": 240,
+        "parent_prunes_first": 120,
+        "surplus_gain_at_physical_leaf_3": 120,
+        "surplus_gain_at_physical_leaf_4": 240
+      },
+      "examples": {
+        "other_first_edit": {
+          "first_base": [
+            3,
+            1,
+            "+"
+          ],
+          "first_extra": [
+            3,
+            1,
+            "+"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "parent_prunes_first": {
+          "first_base": null,
+          "first_extra": [
+            2,
+            5,
+            "-"
+          ],
+          "order": [
+            0,
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "surplus_gain_at_physical_leaf_3": {
+          "first_base": [
+            2,
+            3,
+            "+"
+          ],
+          "first_extra": [
+            4,
+            5,
+            "+"
+          ],
+          "order": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            1
+          ],
+          "site_names": "presentation indices"
+        },
+        "surplus_gain_at_physical_leaf_4": {
+          "first_base": [
+            3,
+            1,
+            "+"
+          ],
+          "first_extra": [
+            3,
+            5,
+            "+"
+          ],
+          "order": [
+            0,
+            3,
+            4,
+            5,
+            1,
+            2
+          ],
+          "site_names": "presentation indices"
+        }
+      }
+    },
+    "full_keep_menu": [
+      [
+        1,
+        1,
+        "+"
+      ],
+      [
+        1,
+        2,
+        "+"
+      ],
+      [
+        1,
+        3,
+        "+"
+      ],
+      [
+        1,
+        4,
+        "+"
+      ],
+      [
+        1,
+        5,
+        "+"
+      ],
+      [
+        2,
+        0,
+        "+"
+      ],
+      [
+        2,
+        3,
+        "+"
+      ],
+      [
+        2,
+        4,
+        "+"
+      ],
+      [
+        2,
+        5,
+        "-"
+      ],
+      [
+        3,
+        2,
+        "+"
+      ],
+      [
+        3,
+        5,
+        "+"
+      ],
+      [
+        4,
+        1,
+        "+"
+      ],
+      [
+        4,
+        5,
+        "+"
+      ],
+      [
+        5,
+        0,
+        "+"
+      ],
+      [
+        5,
+        1,
+        "+"
+      ],
+      [
+        5,
+        2,
+        "+"
+      ],
+      [
+        5,
+        5,
+        "+"
+      ],
+      [
+        6,
+        4,
+        "+"
+      ],
+      [
+        7,
+        3,
+        "+"
+      ],
+      [
+        8,
+        4,
+        "+"
+      ]
+    ],
+    "full_prune_menu": [
+      [
+        1,
+        1,
+        "+"
+      ],
+      [
+        1,
+        2,
+        "+"
+      ],
+      [
+        1,
+        3,
+        "+"
+      ],
+      [
+        1,
+        4,
+        "+"
+      ],
+      [
+        1,
+        5,
+        "+"
+      ],
+      [
+        2,
+        0,
+        "+"
+      ],
+      [
+        2,
+        3,
+        "+"
+      ],
+      [
+        2,
+        4,
+        "+"
+      ],
+      [
+        2,
+        5,
+        "+"
+      ],
+      [
+        3,
+        2,
+        "+"
+      ],
+      [
+        4,
+        1,
+        "+"
+      ],
+      [
+        5,
+        0,
+        "+"
+      ],
+      [
+        5,
+        1,
+        "+"
+      ],
+      [
+        5,
+        2,
+        "+"
+      ],
+      [
+        5,
+        5,
+        "+"
+      ],
+      [
+        6,
+        4,
+        "+"
+      ],
+      [
+        7,
+        3,
+        "+"
+      ],
+      [
+        8,
+        4,
+        "+"
+      ]
+    ],
+    "only_if_kept": [
+      [
+        2,
+        5,
+        "-"
+      ],
+      [
+        3,
+        5,
+        "+"
+      ],
+      [
+        4,
+        5,
+        "+"
+      ]
+    ],
+    "only_if_pruned": [
+      [
+        2,
+        5,
+        "+"
+      ]
+    ],
+    "surplus_label": 5,
+    "symmetry": {
+      "swapped_labels": [
+        1,
+        2
+      ],
+      "swapped_sites": [
+        3,
+        4
+      ]
+    }
+  },
+  "witness": {
+    "conditional_checks": [
+      {
+        "addressed_parent_loss": "non-leaf",
+        "after_gain": [
+          13,
+          21,
+          13,
+          3,
+          225,
+          289
+        ],
+        "after_hull": [
+          13,
+          21,
+          13,
+          3,
+          225,
+          289
+        ],
+        "leaf": 3,
+        "reverse_leaf_loss": "accepted"
+      },
+      {
+        "addressed_parent_loss": "non-leaf",
+        "after_gain": [
+          13,
+          21,
+          21,
+          3,
+          225,
+          289
+        ],
+        "after_hull": [
+          13,
+          21,
+          21,
+          3,
+          225,
+          289
+        ],
+        "leaf": 4,
+        "reverse_leaf_loss": "accepted"
+      }
+    ],
+    "continuation_original": {
+      "counts": {
+        "other_first_edit": 240,
+        "parent_prunes_first": 120,
+        "surplus_gain_at_physical_leaf_3": 240,
+        "surplus_gain_at_physical_leaf_4": 120
+      },
+      "examples": {
+        "other_first_edit": {
+          "first_base": [
+            3,
+            1,
+            "+"
+          ],
+          "first_extra": [
+            3,
+            1,
+            "+"
+          ],
+          "order": [
+            1,
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "parent_prunes_first": {
+          "first_base": [
+            7,
+            5,
+            "+"
+          ],
+          "first_extra": [
+            2,
+            2,
+            "-"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "surplus_gain_at_physical_leaf_3": {
+          "first_base": [
+            7,
+            5,
+            "+"
+          ],
+          "first_extra": [
+            3,
+            2,
+            "+"
+          ],
+          "order": [
+            2,
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "surplus_gain_at_physical_leaf_4": {
+          "first_base": [
+            7,
+            5,
+            "+"
+          ],
+          "first_extra": [
+            4,
+            2,
+            "+"
+          ],
+          "order": [
+            0,
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        }
+      }
+    },
+    "continuation_reversed_binary": {
+      "counts": {
+        "other_first_edit": 240,
+        "parent_prunes_first": 120,
+        "surplus_gain_at_physical_leaf_3": 120,
+        "surplus_gain_at_physical_leaf_4": 240
+      },
+      "examples": {
+        "other_first_edit": {
+          "first_base": [
+            3,
+            0,
+            "+"
+          ],
+          "first_extra": [
+            3,
+            0,
+            "+"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "parent_prunes_first": {
+          "first_base": [
+            7,
+            5,
+            "+"
+          ],
+          "first_extra": [
+            2,
+            2,
+            "-"
+          ],
+          "order": [
+            1,
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "surplus_gain_at_physical_leaf_3": {
+          "first_base": [
+            7,
+            5,
+            "+"
+          ],
+          "first_extra": [
+            4,
+            2,
+            "+"
+          ],
+          "order": [
+            1,
+            2,
+            0,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        },
+        "surplus_gain_at_physical_leaf_4": {
+          "first_base": [
+            3,
+            0,
+            "+"
+          ],
+          "first_extra": [
+            3,
+            2,
+            "+"
+          ],
+          "order": [
+            2,
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "site_names": "presentation indices"
+        }
+      }
+    },
+    "full_keep_menu": [
+      [
+        1,
+        0,
+        "+"
+      ],
+      [
+        1,
+        1,
+        "+"
+      ],
+      [
+        1,
+        2,
+        "+"
+      ],
+      [
+        1,
+        4,
+        "+"
+      ],
+      [
+        1,
+        5,
+        "+"
+      ],
+      [
+        2,
+        2,
+        "-"
+      ],
+      [
+        2,
+        3,
+        "+"
+      ],
+      [
+        2,
+        4,
+        "+"
+      ],
+      [
+        2,
+        5,
+        "+"
+      ],
+      [
+        3,
+        1,
+        "+"
+      ],
+      [
+        3,
+        2,
+        "+"
+      ],
+      [
+        4,
+        0,
+        "+"
+      ],
+      [
+        4,
+        2,
+        "+"
+      ],
+      [
+        5,
+        0,
+        "+"
+      ],
+      [
+        5,
+        1,
+        "+"
+      ],
+      [
+        5,
+        2,
+        "+"
+      ],
+      [
+        5,
+        3,
+        "+"
+      ],
+      [
+        6,
+        5,
+        "+"
+      ],
+      [
+        7,
+        5,
+        "+"
+      ],
+      [
+        8,
+        4,
+        "+"
+      ]
+    ],
+    "full_prune_menu": [
+      [
+        1,
+        0,
+        "+"
+      ],
+      [
+        1,
+        1,
+        "+"
+      ],
+      [
+        1,
+        2,
+        "+"
+      ],
+      [
+        1,
+        4,
+        "+"
+      ],
+      [
+        1,
+        5,
+        "+"
+      ],
+      [
+        2,
+        2,
+        "+"
+      ],
+      [
+        2,
+        3,
+        "+"
+      ],
+      [
+        2,
+        4,
+        "+"
+      ],
+      [
+        2,
+        5,
+        "+"
+      ],
+      [
+        3,
+        1,
+        "+"
+      ],
+      [
+        4,
+        0,
+        "+"
+      ],
+      [
+        5,
+        0,
+        "+"
+      ],
+      [
+        5,
+        1,
+        "+"
+      ],
+      [
+        5,
+        2,
+        "+"
+      ],
+      [
+        5,
+        3,
+        "+"
+      ],
+      [
+        6,
+        5,
+        "+"
+      ],
+      [
+        7,
+        5,
+        "+"
+      ],
+      [
+        8,
+        4,
+        "+"
+      ]
+    ],
+    "only_if_kept": [
+      [
+        2,
+        2,
+        "-"
+      ],
+      [
+        3,
+        2,
+        "+"
+      ],
+      [
+        4,
+        2,
+        "+"
+      ]
+    ],
+    "only_if_pruned": [
+      [
+        2,
+        2,
+        "+"
+      ]
+    ],
+    "surplus_label": 2,
+    "symmetry": {
+      "swapped_labels": [
+        0,
+        1
+      ],
+      "swapped_sites": [
+        3,
+        4
+      ]
+    }
+  }
+}
