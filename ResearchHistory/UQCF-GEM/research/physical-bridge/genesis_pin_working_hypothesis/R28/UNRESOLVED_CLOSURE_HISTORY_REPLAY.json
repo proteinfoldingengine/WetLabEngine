@@ -1,0 +1,20 @@
+{
+  "checks": 140,
+  "coefficient": [
+    "162/41",
+    "-810/41",
+    "972/41"
+  ],
+  "depth_d": [
+    "17/72",
+    "181/1296",
+    "1961/23328"
+  ],
+  "identity_g": "1/6",
+  "sharp_g": "361/221406",
+  "silent_max_depth1": "1/8",
+  "swap_g": "0",
+  "sympy": "1.14.0",
+  "two_reading_control_depth2": "224039/2682720",
+  "two_reading_control_g": "53/345"
+}
