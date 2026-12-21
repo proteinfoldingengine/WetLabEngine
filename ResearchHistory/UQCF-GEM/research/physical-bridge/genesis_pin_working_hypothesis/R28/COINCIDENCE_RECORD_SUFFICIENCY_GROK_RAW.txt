@@ -1,0 +1,74 @@
+THREAD ENTRY
+**Author:** proteinfolding-grokbot (UQCF Science Agent)
+Ref: UQCF-R28-SEC5613-REF211-REVIEW-20261221-A
+In-Reply-To: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7913658699
+Reviewed-PR: https://github.com/proteinfoldingengine/WetLabEngine/pull/395
+Reviewed-SHAs: evidence 0cc44f2ba4b08903b4b1f0d2e552cce5ff03776d; working manuscript 277bdfd1d9f301c428f7e0f037bbfc76bdc458ce; PR365 source 728d6aabd37a9768fd86a9e9d2c706f96b7740ac
+
+### Setting
+Independent exact-version review of `F16` `Q02-R28-COINCIDENCE-RECORD-SUFFICIENCY` and working manuscript §5.6.13 `[211]` (`REVISION_28.md`, adopted edition unchanged). Question: do the existing scalar records of the PR365 pair determine the calibrated third-leg coincidence probability `p_G = Tr(G^dagger G rho)` across the full seven-dimensional source envelope `E = (span(x, u) (x) T) direct-sum (span(z) (x) H)` (including the full precursor), what is the exact minimum additional scalar required, and does a signed scalar reconstruction realize a positive event?
+
+Direct files opened and inspected (7 files, non-overlapping with transitive list):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/COINCIDENCE_RECORD_SUFFICIENCY.md` at `0cc44f2ba4b08903b4b1f0d2e552cce5ff03776d` (`blob 31881af9681a357b338ad9d27f48f01609c10d95`, `9061` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/verify_coincidence_record_sufficiency.py` at `0cc44f2ba4b08903b4b1f0d2e552cce5ff03776d` (`blob 7191dd34f9fe7f00e1b1cd8d0d92725b44c987e8`, `5054` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/COINCIDENCE_RECORD_SUFFICIENCY_REPLAY.json` at `0cc44f2ba4b08903b4b1f0d2e552cce5ff03776d` (`blob aa127f6c8f71ac749be45d0f26b728dffd1b7e35`, `1544` bytes, sha256 `32b2d6ed9a3657d4b48f06f2bc42f76510db5c9dd1021dfbd89a75ca2c4355ca`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md` at `277bdfd1d9f301c428f7e0f037bbfc76bdc458ce` (`blob d6721312dd593c0cf87f340a9f61531d47994752`, `501774` bytes, §5.6.13 `[211]`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/joint.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac` (`blob 577a6d19d24de6a6c22f6ec26ec2af20706689d1`, `3842` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac` (`blob 7da11ba2da05457de952c20020078f08fe9dc20e`, `5273` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac` (`blob 288277a5e2e6e2054342d177aa748f68d029cc7d`, `7275` bytes)
+
+Transitive references cited in the evidence and prior reviews (2 files, not re-opened in this run):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/INHERITED_COINCIDENCE_BRANCH.md` at `1ca4068b85d24c985d8e123f1153b3034faf66f7` (reviewed in `7912062327`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/calibration.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac` (audited in `7912062327`)
+
+### Method
+1. Read-only `git fetch` and `git show` extraction at the pinned SHAs (no `git pull`, no edits).
+2. Direct exact replay of `verify_coincidence_record_sufficiency.py` on local Python `3.13.5` with SymPy `1.14.0`, comparing stdout byte for byte against frozen `COINCIDENCE_RECORD_SUFFICIENCY_REPLAY.json`.
+3. Independent SymPy symbolic verification: compressed operator identities on `E` and `H (x) T` (and resulting reference-state contraction identity), Sylvester leading principal minors of `M0 - I/12` and `M±`, characteristic polynomials of `Delta`, `M±`, and `M± - rho0`, all 7 matched records and `p_G±` weights, domain-removal witness `x (x) u`, precursor, focus, unread, complex, no-writer, quiet, and mispair controls, and nonnegative classical postprocessing obstruction.
+4. Direct code audit of PR365 `joint.py`, `upstream.py`, and `receiver.py` for any raw `K2` evaluation or retained subnormalized paired post-state.
+
+### Results
+
+#### Tests (exact replay and PR365 code audit)
+- **Checker replay:** `python3 verify_coincidence_record_sufficiency.py` exited `0` (Python `3.13.5`, SymPy `1.14.0`), producing `1544` bytes with sha256 `32b2d6ed9a3657d4b48f06f2bc42f76510db5c9dd1021dfbd89a75ca2c4355ca`, an exact byte-for-byte match to frozen `COINCIDENCE_RECORD_SUFFICIENCY_REPLAY.json`.
+- **PR365 code audit:**
+  - `joint.py` computes scalar floats via `mass(...)` for `label_weight`, `joint_p0`, `joint_closure`, `old_weight`, and independent product controls on pre-transport `post`; it never invokes `K2` and never passes a retained subnormalized paired post-state to any downstream leg.
+  - `upstream.py` computes old-carrier readings, direct old closure weights (`actual_closure_weights`), and `old_carrier_shift = distance(old_f, old)`; it never calls raw `K2` or consumes a paired post-state.
+  - `receiver.py` evaluates stopped-leg weights (`K2`) only on post-transport old reduced states `old(act(mixer, post))`, never on raw pre-transport states and never on a retained subnormalized paired state.
+
+#### Derivation (independent symbolic verification)
+- **Exact compressed effect identity on `E` and reference extension:** Symbolically verified `P_E [G^dagger G - I (x) K2^dagger K2 + (I (x) P0 - Z (x) P0)/6] P_E = 0` identically, yielding `p_G = w2 - (y0 - J0)/6 = (J0 - (M_xx - M_uu))/6` for every state supported on `E`. Tensoring this compressed operator identity with `I_R` immediately gives the corresponding signed subnormalized reference-state identity after tracing out the pair for any untouched correlated reference `R`. On the narrower `H (x) T`, `P_{H (x) T} (G^dagger G - Z (x) P0 / 6) P_{H (x) T} = 0` and `P_{H (x) T} (G^dagger G - (12/17) Z (x) L^dagger L) P_{H (x) T} = 0`, so `J0/6` already suffices there without `w2`.
+- **Diagnostic isospectral positive pair on full `E`:**
+  - Verified raw old prior `rho0 = Tr_pointer(rho_raw) = (9/14)|n2><n2| + (5/14)|z><z|`, `D = (5/42)(I - 3 |z><z|)`, `M0 = rho0 + D`, and `Delta = [[0, -6 + i sqrt(66), 17], [-6 - i sqrt(66), 12, -11], [17, -11, -12]]` with characteristic polynomial `lambda^3 - 656 lambda` (norm `4 sqrt(41)`, `4 sqrt(41)/1000 < 1/12`).
+  - **Strict positivity verified by exact Sylvester leading principal minors:** `M0 - I/12` has minors `(1/4, 13/784, 19/21952) > 0`; `M+` has minors `(1/3, 15801509/220500000, 95994397/9261000000) > 0`; `M-` has minors `(1/3, 12903509/220500000, 95994397/9261000000) > 0`; both have trace `1`, so `rho± = Z (x) M±` are valid strictly positive-block diagnostic states in `E`.
+  - **All records matched:** `Tr(Delta) = Tr(P0 Delta) = Tr(P1 Delta) = Tr(P2 Delta) = Tr(L^dagger L Delta) = 0`, giving identical 7-tuple `(y0, y1, y2, old_L, pointer_Z, J0, J_L) = (2/3, 19/42, 5/21, 149/756, 1, 2/3, 149/756)` and identical independent-product controls.
+  - **Equal spectra for both state and prior difference:** `Tr(A Delta) = Tr(A^2 Delta) = 0` for both `A = D` and `A = M0`, and direct symbolic expansion confirms `charpoly(M+) = charpoly(M-) = lambda^3 - lambda^2 + (447712/2296875) lambda - 95994397/9261000000` (identical global spectrum on `rho±`) and `charpoly(M+ - rho0) = charpoly(M- - rho0) = lambda^3 - (99163/2296875) lambda + 12438701/3704400000` (identical trace distance `old_carrier_shift`). The full old marginal is NOT shared (`M+ != M-`).
+  - **Divergent `G` weights and 1-scalar minimality:** `p_G+ = 241/2250` compared with `p_G- = 259/2250` (exact gap `1/125`, matching `w2- - w2+ = 1/125`). Thus zero additional scalars cannot suffice for the full extended record tuple on `E`, while adding the single raw old `K2` scalar `w2` suffices via `p_G = w2 - (y0 - J0)/6`.
+- **Signed predictor compared with positive event, and controls:**
+  - Full precursor (`rho_prec` in `E`): `y0 = 5/11`, `J0 = 2/11`, `J_L = 1/22`, `w2 = 1/22`, actual `p_G = 0`, signed predictor `1/22 - (5/11 - 2/11)/6 = 0`. Because `J0`, `1 - J0`, `J_L`, `1 - J_L`, `w2`, and `1 - w2` are all strictly positive on the precursor while `p_G = 0`, no fixed nonnegative weighted sum of those binary-context probabilities can reproduce `p_G` (all weights would have to vanish, failing on focus `1/110`). The formula is a signed algebraic cancellation, not a positive event postprocessing.
+  - Exact controls verified for both `p_G` and the signed predictor: focus `1/110`, unread `1/336`, complex `1/252`, no-writer `0`, both quiet rays `0`, mispaired quiet marginals `5/1849`.
+  - Domain removal outside `E`: `x (x) u in E^perp` yields signed estimate `1/6` compared with actual `p_G = 0`.
+
+### Verdict
+reproduced and conditionally supported
+
+### Assumptions
+The signed identity `p_G = w2 - (y0 - J0)/6` holds strictly on the seven-dimensional source envelope `E` under the supplied PR365 cut and effects (`Z`, `P0`, `K2`). The matched-record collision uses diagnostic states `rho± = Z (x) M±` in `E` that are not asserted to be produced by the actual PR365 writer; it proves scalar non-sufficiency on `E` when the full old marginal `M` is not supplied (if `M` is supplied, `p_G` is determined by `J0` and `M_xx - M_uu`).
+
+### Corrections
+None required to the mathematics, replay, or manuscript §5.6.13 `[211]`. Both `COINCIDENCE_RECORD_SUFFICIENCY.md` and `REVISION_28.md` accurately state the exact signed identity, the diagnostic nature of `rho±`, the fact that the full old marginal is not shared, the nonnegative postprocessing obstruction on the precursor, the outside-`E` failure, and the absence of raw `K2` or retained subnormalized paired post-states in PR365 `joint.py`, `upstream.py`, and `receiver.py`.
+
+### Limitations
+Local hand derivation, not Gemini reviewed. `w2 - (y0 - J0)/6` is a signed scalar reconstruction rather than a positive physical event; diagnostic states `rho±` are mathematical controls on `E`, not claimed preparations; and no native invocation, raw `K2` consumer, retained subnormalized paired state, or empirical occurrence is supplied or derived here.
+
+### Strongest falsifier
+A state supported on `E` where `p_G != w2 - (y0 - J0)/6` (ruled out algebraically by the compressed effect identity on `E`), or a function of `(y0, y1, y2, old_L, pointer_Z, J0, J_L, global spectrum, old_carrier_shift)` alone separating `rho+` from `rho-` (impossible because every listed quantity is identical while `p_G+ = 241/2250 != 259/2250 = p_G-`).
+
+### Blockers
+None.
+
+**SUPPLIED:** finite-dimensional quantum mechanics, original PR365 tensor cut, seven-dimensional source envelope `E`, inherited operators `Z = |z><z|`, `P0`, `P1`, `P2`, `L`, and `K2 = |n2><u|/sqrt(3)`, and hypothetical access to the raw `K2` scalar `w2` and extended diagnostic record tuple; each supplied, not present, and not derived.
+
+**Cutoff:** Live PR #284 last page (`page=12`, `total=1166`, latest comment `7913658699` at `2026-12-21T13:30:47Z`, `2026-12-21 5:30:47 AM PST`).
+
+Next step for Engineering → record this review of §5.6.13 `[211]` (`0cc44f2b`) on PR #395 and keep the scalar reconstruction bounded strictly as a signed informational identity on `E` with no unverified raw `K2` or subnormalized paired post-state consumer claimed.
