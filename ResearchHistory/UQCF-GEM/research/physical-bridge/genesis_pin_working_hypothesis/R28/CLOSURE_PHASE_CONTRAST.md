@@ -1,0 +1,47 @@
+# One same-reader closure contrast bounds receiver-side response
+
+**F16/Q02-R28-CLOSURE-PHASE-CONTRAST · conditional exact theorem and source-sufficiency negative result · 21 December 2026.** [Prospective scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/15801997d38acc3f2de231d6076d0e8cc3b2438b/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/CLOSURE_PHASE_CONTRAST_SCOPE.md) · [baseline §§5.6.14–16](https://github.com/proteinfoldingengine/WetLabEngine/blob/68026f948811fe3c082122f047228552c72c2594/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md). This is a local premise reduction, not a novelty/priority claim for the Stinespring representation or Cauchy–Schwarz, a physical occurrence, or a new native protocol.
+
+## 1. Supplied and derived
+
+Within standard finite-dimensional quantum mechanics, use the normalized success carrier with orthonormal z,x,u, the fixed inherited effects
+
+    C = 0 ⊕ [[1/4, -1/6],[-1/6,5/9]],       T=|u><u|,       G=T/3.
+
+The precursor is X=|x><x| and the focus d+=(x+u)/sqrt(2). Define d-=(2X-I)d+ = (x-u)/sqrt(2) from the two source rays (global ray phases irrelevant). The reflected ray is a mathematical diagnostic, not an actual new preparation or invoked reflection. The original C expectations are 1/4,17/72,41/72 respectively; the last is a derived virtual reading. The hypothetical same completely positive trace-preserving map Phi maps the qutrit carrier to itself on all three inputs. The pointer cut, normalization, same fixed reader, same map and output precursor contracts Tr(T Phi(X))=0 and Tr(C Phi(X))=1/4 are supplied. No actual retest, reference-alignment process, map occurrence, interaction, scheduler, selection probability, or distance retention is assumed. In the original model silence only means zero under this fixed effect.
+
+Positivity and precursor silence imply Phi(X) is supported on span(z,x). There C reduces to X/4, so the closure retest forces Phi(X)=X. No separate pure-output or preservation postulate is needed for that probe. Let V be any Stinespring isometry of Phi, with Vx=x⊗e, ||e||=1. Write Vu=z⊗w_z+x⊗w_x+u⊗w_u. Isometry gives ||Vu||=1 and <e|w_x>=0. This represents global recoverability on the input Hilbert space including correlations with an unchanged reference, provided the full dilation is retained; the reduced carrier can lose information.
+
+Define delta = Tr[C(Phi(|d-><d-|)-Phi(|d+><d+|))]. Directly d- density minus d+ density is -(|x><u|+|u><x|), hence
+
+    delta = -2 Re <Vx|(C⊗I)|Vu>
+          = (1/3) Re <e|w_u>.
+
+The conditional focus response p = Tr[G Phi(|d+><d+|)] equals ||w_u||²/6, since Vx has no u component. By Cauchy–Schwarz,
+
+    |delta| <= 1/3,             p >= (3/2) delta².
+
+The twin has the same G response (the precursor's u component is zero). No closure retest on d+ alone or d-, no distance threshold, no P0 output repeatability, nor any new observable is needed: the **difference** of the two C readings suffices. A nonzero difference excludes silence; a zero difference does not certify silence.
+
+The bound is sharp for every real delta in [-1/3,1/3] under these premises: let a=3 delta, b=sqrt(1-a²). A real unitary fixes x and takes u→a u+b z, z→a z-b u. Then p=a²/6. No new constraint is claimed for the two individual focus closure readings; these vary along the saturating family.
+
+For delta=+1/3, Re<e|w_u>=1. Equality in Cauchy–Schwarz and norm one imply w_u=e, w_z=w_x=0. Thus V|S = I_S⊗e on S=span(x,u). Linearity extends this exactly to any entangled reference supported on S. The carrier channel must be identity there, including the phase, not just preserve the two input distances. A negative maximum gives u→-u on S, not identity. Conditional G=1/6 in either case. If one separately retains original joint focus weight J=3/55, the weighted response is 1/110, otherwise that weighted statement is not available. For general input relative phase d_theta±=(x±exp(i theta)u)/sqrt(2), delta_theta=Re(exp(i theta)<e|w_u>)/3. The full mathematical phase-orbit amplitude max_theta |delta_theta|=|<e|w_u>|/3 satisfies the same sharp lower bound; a single real contrast is only one quadrature. No physical phase alignment or phase-scan availability follows.
+
+## 2. Adverse controls and invariance
+
+* Identity attains positive maximum. A reversible u,z swap keeps all global information but yields silent focus and zero closure contrast. No occurrence is required in either.
+* Both original retests are insufficient: take Kraus operators whose columns in order z,x,u are (0,x,z/3) and (z,0,sqrt(8)x/3). Their squared products sum to I. They fix X, map both d± to diagonal mixtures with x weight 17/18, maintain both original x and d+ readings, yield delta=0 and G=0. The full isometry preserves all quantum information globally.
+* Removing precursor closure alone permits a unitary x→(x+z)/sqrt(2), u→(z−x)/sqrt(2), z→u. Precursor and d+ silent, delta=1/4. Removing precursor silence alone permits d+→x, d-→a u, z→z with a=(11+i sqrt(23))/12; the x input then has closure 1/4 but u weight 1/2, d+ silent, delta=11/36. Hence both precursor conditions are substantive.
+* Separate probe-specific channels do not imply the same isometry; e.g. distinct unitaries can send x→x, d+→z, d-→u, giving delta=5/9 and silent d+. A supplied common quantum channel is an indispensable condition for this argument.
+* The reversible u→i u control has zero real contrast but conditional G=1/6. Both quadratures or a nonzero witness are necessary for inferring from this contrast alone; no presupposed direction is selected in a coordinate-free comparison. Simultaneous permutation/rephasing of all rays, effects and map leaves each scalar trace invariant (verified exact). Rotating states only while holding the effects fixed is a distinct physical model.
+* The theorem is about evaluating a hypothetical output response weight. Even retaining full contrast with an unchanged carrier gives no requirement for the evaluation or a realized outcome. A global isometry is not by itself a restriction on reduced-carrier accessibility.
+
+## 3. Actual-source limitation
+
+Re-inspected frozen [joint.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/joint.py), [upstream.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py), [receiver.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), [calibration.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/calibration.py). Upstream raw pointer P0 discards label z, leaving old-carrier rays n2=(z+x+u)/sqrt(3) and n0=z. On any subsequent pointer-only writer/selection, extracting the paired pointer-z and old P0 block annihilates n0 and sends n2 to sqrt(2/3)d+. Thus for *all* input priors/writer rays in that inspected raw source family every nonzero paired success old state is d+; the transported source n0 has zero paired success. The full precursor before pointer P0 supplies x in the earlier reconstructed joint block. Neither the original reader's scalar mass nor the writer-family variation supplies d-: it is orthogonal to the only nonzero normalized conditional focus ray. A new independently established relation would have to provide the comparison on a retained outcome; simply changing writer ray or prior cannot. The scalar caller returns masses, not a P0 output consumed by K2. This is a bounded source-code audit, not a statement about all conceivable physical realizations.
+
+## 4. Reproducibility and remaining gap
+
+[Exact verifier](verify_closure_phase_contrast.py) ([output](CLOSURE_PHASE_CONTRAST_REPLAY.json), SHA256 394a2dd3fa09e270cb936cee0863fb1124747d02858969979f7c5978624527bc). Python 3.12.16 / SymPy 1.14.0, assertions enabled, no seeds. Direct density/Kraus traces cross-check the Heisenberg and dilation-overlap identities; nine named configurations and exact checks including source projections, matrix units, TP, sign and phase controls, and a frame permutation. Two initial author-control runs rejected incorrect sign/column order in the proposed premise-removal witnesses (actual -1/4 vs expected +1/4; actual precursor C=5/9 vs expected 1/4). These were corrected by swapping the sign/columns of the explicit unitaries, not by weakening either premise or bound. Both failures occurred before freezing; their exact diagnostics are preserved here. Two final outputs byte-match. No numerical campaign or foundation closure claim. Independent review pending at freeze.
+
+The strongest falsifier is a common CPTP map satisfying both precursor contracts with |delta|>1/3 or p<(3/2)delta², or with positive maximum but failing identity on S. The strongest physical next test is an independently inherited preparation/retained-output path that supplies a distinct same-reader comparison, not a new phase reflection introduced to meet the theorem. If none exists in the accepted source, the criterion cannot be promoted to a native consequence. No empirical trigger, C3, new adoption or change to scientific gates.
