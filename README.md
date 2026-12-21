@@ -10,6 +10,6 @@ Separate research archives remain available in this repository.
 
 ## Rights and use
 
-All rights reserved. No reuse without written permission. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. See the [full notice](License).
+Public noncommercial study, independent verification and attributed academic citation are permitted within the rights notice. No commercial exploitation of protected research material or unauthorized AI training. Search discovery permitted. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. See the [full notice](License).
 
-Ordinary reading and minimal search discovery are allowed within the full notice; no permission is granted for model training or other reserved uses. See [machine-readable usage preferences](AI_USAGE.json). These preferences do not restrict independently usable facts or discoveries.
+Ordinary reading, limited noncommercial verification (including necessary working copies and code execution), attributed citation and search discovery are allowed within the full notice; commercial exploitation of protected material and unauthorized AI model training are not permitted. See [machine-readable usage preferences](AI_USAGE.json). These preferences do not restrict independently usable facts or discoveries.

@@ -1,16 +1,20 @@
 {
   "version": "2026-12-20",
-  "purpose": "Public scientific discovery and restricted reuse",
+  "purpose": "Public noncommercial science and independent verification; commercial exploitation of protected material reserved",
   "rights_notice": "License",
   "ordinary_reading": "permitted except Claude/Anthropic",
   "conventional_search_indexing": "permitted solely for discovery, source links and minimal search-result excerpts except Claude/Anthropic",
   "ai_assisted_search": "permitted for source links and ordinary search excerpts except Claude/Anthropic",
   "model_training": "permission not granted",
-  "text_and_data_mining": "reserved except limited search discovery",
+  "text_and_data_mining": "reserved except limited search discovery and working copies necessary for approved noncommercial verification; AI model training not permitted",
   "bulk_reproduction": "permission not granted",
   "derivative_use_of_protected_material": "permission not granted without written authorization",
   "claude_anthropic": "no permission for any use, including via third parties",
   "tdm_reservation": 1,
   "prior_valid_grants_and_applicable_law": "unaffected; no claim to exclusive rights in unprotected facts, ideas or discoveries",
-  "notes": "Project-specific machine-readable notice, not a universal enforcement protocol."
+  "notes": "Project-specific machine-readable notice, not a universal enforcement protocol.",
+  "noncommercial_study": "permitted except Claude/Anthropic",
+  "independent_noncommercial_verification": "permitted with limited working copies and code execution reasonably necessary for verification, except Claude/Anthropic",
+  "academic_citation": "permitted with source attribution and limited quotations, except Claude/Anthropic",
+  "commercial_exploitation_of_protected_material": "permission not granted; narrow search-discovery exception is not permission to commercialize research"
 }
