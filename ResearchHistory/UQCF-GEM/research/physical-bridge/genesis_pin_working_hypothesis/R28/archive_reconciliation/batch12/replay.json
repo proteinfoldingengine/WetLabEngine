@@ -1,0 +1,24 @@
+{
+  "views": 45,
+  "validPairs": 319,
+  "first": [
+    {
+      "s": 0,
+      "sourceMoves": 4,
+      "enabling": 2
+    },
+    {
+      "s": 1,
+      "sourceMoves": 5,
+      "enabling": 3
+    }
+  ],
+  "releaseChecks": 638,
+  "shapeChecks": 394,
+  "shapeCollision": [
+    0,
+    1
+  ],
+  "coverContractions": 931,
+  "failures": []
+}
