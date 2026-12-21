@@ -1,0 +1,200 @@
+{
+  "X6": {
+    "guard_removal_and_restore": true,
+    "qualified_roots": 13,
+    "seven_label_cyclic_roots": 12,
+    "six_label_roots": 20,
+    "subthreshold_count_distributions": 330
+  },
+  "X7_X8_preliminary": [
+    {
+      "N": 6,
+      "guard_sizes": [
+        6,
+        6
+      ],
+      "overlap": 0,
+      "preliminary_max": 4,
+      "r": 12,
+      "steps": 50
+    },
+    {
+      "N": 6,
+      "guard_sizes": [
+        6,
+        6
+      ],
+      "overlap": 0,
+      "preliminary_max": 4,
+      "r": 12,
+      "steps": 30
+    },
+    {
+      "N": 6,
+      "guard_sizes": [
+        6,
+        6
+      ],
+      "overlap": 0,
+      "preliminary_max": 4,
+      "r": 12,
+      "steps": 58
+    },
+    {
+      "N": 7,
+      "guard_sizes": [
+        7,
+        7
+      ],
+      "overlap": 1,
+      "preliminary_max": 4,
+      "r": 13,
+      "steps": 36
+    },
+    {
+      "N": 7,
+      "guard_sizes": [
+        7,
+        7
+      ],
+      "overlap": 1,
+      "preliminary_max": 4,
+      "r": 13,
+      "steps": 46
+    },
+    {
+      "N": 7,
+      "guard_sizes": [
+        7,
+        7
+      ],
+      "overlap": 1,
+      "preliminary_max": 4,
+      "r": 13,
+      "steps": 52
+    },
+    {
+      "N": 8,
+      "guard_sizes": [
+        7,
+        7
+      ],
+      "overlap": 0,
+      "preliminary_max": 4,
+      "r": 15,
+      "steps": 52
+    },
+    {
+      "N": 8,
+      "guard_sizes": [
+        7,
+        7
+      ],
+      "overlap": 0,
+      "preliminary_max": 4,
+      "r": 15,
+      "steps": 60
+    },
+    {
+      "N": 8,
+      "guard_sizes": [
+        7,
+        7
+      ],
+      "overlap": 0,
+      "preliminary_max": 4,
+      "r": 15,
+      "steps": 62
+    },
+    {
+      "N": 9,
+      "guard_sizes": [
+        7,
+        7
+      ],
+      "overlap": 0,
+      "preliminary_max": 4,
+      "r": 17,
+      "steps": 64
+    },
+    {
+      "N": 9,
+      "guard_sizes": [
+        7,
+        7
+      ],
+      "overlap": 0,
+      "preliminary_max": 4,
+      "r": 17,
+      "steps": 68
+    },
+    {
+      "N": 9,
+      "guard_sizes": [
+        7,
+        7
+      ],
+      "overlap": 0,
+      "preliminary_max": 4,
+      "r": 17,
+      "steps": 76
+    }
+  ],
+  "X9_replacements": [
+    {
+      "B": 3,
+      "h": 2,
+      "replacements": 4,
+      "t": 2
+    },
+    {
+      "B": 6,
+      "h": 2,
+      "replacements": 18,
+      "t": 3
+    },
+    {
+      "B": 10,
+      "h": 2,
+      "replacements": 51,
+      "t": 4
+    },
+    {
+      "B": 4,
+      "h": 3,
+      "replacements": 13,
+      "t": 2
+    },
+    {
+      "B": 10,
+      "h": 3,
+      "replacements": 78,
+      "t": 3
+    },
+    {
+      "B": 20,
+      "h": 3,
+      "replacements": 286,
+      "t": 4
+    },
+    {
+      "B": 5,
+      "h": 4,
+      "replacements": 38,
+      "t": 2
+    },
+    {
+      "B": 15,
+      "h": 4,
+      "replacements": 288,
+      "t": 3
+    },
+    {
+      "B": 35,
+      "h": 4,
+      "replacements": 1306,
+      "t": 4
+    }
+  ],
+  "failures": 0
+}
