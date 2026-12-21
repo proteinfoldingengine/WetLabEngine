@@ -1,0 +1,32 @@
+{
+  "factual": {
+    "verifier_errors": [],
+    "worker_edits": 27
+  },
+  "pending_row_sensitivity": {
+    "endpoint_equal": true,
+    "extra_label": 5,
+    "injected_edits": 1,
+    "pending_row": 2,
+    "verifier_errors": [
+      "omitted or false prescribed star/schedule evidence",
+      "star/canonicalization complete trace mismatch"
+    ],
+    "worker_edit_delta": 1,
+    "worker_suffix_equal": false
+  },
+  "source_witness_erased_fault": {
+    "injected_edits": 4,
+    "mutated_endpoint_equal": false,
+    "table_after_reversal_is_initial": true,
+    "verifier_errors": [
+      "relocation core mismatch"
+    ],
+    "worker_suffix_equal": true
+  },
+  "status": "PASS",
+  "stock_blobs": {
+    "mechanisms.py": "ab3541cba29d5e1ebd4fe6c56128daf020c1a81f",
+    "model.py": "a4a6407990c36084ab3b6e8e7da9022a4f9d63a8"
+  }
+}
