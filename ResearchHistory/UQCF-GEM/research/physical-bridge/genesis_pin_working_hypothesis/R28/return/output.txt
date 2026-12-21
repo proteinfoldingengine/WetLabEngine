@@ -1,0 +1,5 @@
+Pair tests: [(0, 1, 2, 3), (1, 0, 3, 2), (2, 3, 0, 1), (3, 2, 1, 0)]
+Pair and triangle tests: [(0, 1, 2, 3), (1, 0, 3, 2)]
+256 assignments: {'reset': 4, 'partial collapse excluded': 228, 'unitary': 2, 'other permutations excluded': 22}
+Symmetry-respecting exact returns: identity and sign flip
+Control: Gram preserved, all four rays outside the set
