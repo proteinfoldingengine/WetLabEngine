@@ -1,0 +1,363 @@
+{
+  "x10": {
+    "eight_guard_selections": 7637,
+    "tau": 4
+  },
+  "x11": {
+    "minimum_covers": 11,
+    "reserves": 7,
+    "tau": 4
+  },
+  "x12": {
+    "two_core_guard_tau": 3,
+    "two_core_tau": 4,
+    "wide_guard_tau": 3,
+    "wide_tau": 4
+  },
+  "x13": {
+    "all_floor_triples": 84,
+    "labelled_cubic_multigraphs": 760,
+    "max_missed": 8,
+    "total_colours": 27
+  },
+  "x14": {
+    "eight_label_sharp_guard_tau": 3,
+    "saturated_paths": [
+      [
+        {
+          "saturated_cycle": 5
+        },
+        32
+      ],
+      [
+        {
+          "saturated_cycle": 8
+        },
+        40
+      ],
+      [
+        {
+          "saturated_cycle": 4
+        },
+        30
+      ],
+      [
+        {
+          "saturated_cycle": 5
+        },
+        30
+      ],
+      [
+        {
+          "saturated_cycle": 3
+        },
+        20
+      ],
+      [
+        {
+          "saturated_cycle": 5
+        },
+        32
+      ],
+      [
+        {
+          "saturated_cycle": 4
+        },
+        22
+      ],
+      [
+        {
+          "saturated_cycle": 9
+        },
+        38
+      ],
+      [
+        {
+          "saturated_cycle": 3
+        },
+        20
+      ],
+      [
+        {
+          "saturated_cycle": 8
+        },
+        40
+      ],
+      [
+        {
+          "saturated_cycle": 5
+        },
+        30
+      ],
+      [
+        {
+          "saturated_cycle": 5
+        },
+        30
+      ],
+      [
+        {
+          "saturated_cycle": 4
+        },
+        28
+      ],
+      [
+        {
+          "saturated_cycle": 4
+        },
+        30
+      ],
+      [
+        {
+          "saturated_cycle": 4
+        },
+        22
+      ],
+      [
+        {
+          "saturated_cycle": 3
+        },
+        24
+      ],
+      [
+        {
+          "saturated_cycle": 3
+        },
+        22
+      ],
+      [
+        {
+          "saturated_cycle": 6
+        },
+        32
+      ],
+      [
+        {
+          "saturated_cycle": 4
+        },
+        20
+      ],
+      [
+        {
+          "saturated_cycle": 6
+        },
+        30
+      ]
+    ],
+    "seven_label_4root_multisets": 73815
+  },
+  "x15": {
+    "inside": [
+      {
+        "inside_buffer": 1
+      },
+      6
+    ],
+    "nine_label_controls": [
+      {
+        "exact_samples": 1,
+        "paths": [
+          {
+            "level_destination": 0,
+            "level_source": 0,
+            "middle": [
+              {
+                "greedy": 11
+              },
+              22
+            ]
+          }
+        ],
+        "r": 7
+      },
+      {
+        "exact_samples": 8,
+        "paths": [
+          {
+            "level_destination": 2,
+            "level_source": 2,
+            "middle": [
+              {
+                "greedy": 14
+              },
+              28
+            ]
+          },
+          {
+            "level_destination": 4,
+            "level_source": 4,
+            "middle": [
+              {
+                "greedy": 16,
+                "inside_buffer": 1
+              },
+              38
+            ]
+          },
+          {
+            "level_destination": 4,
+            "level_source": 4,
+            "middle": [
+              {
+                "greedy": 14
+              },
+              28
+            ]
+          },
+          {
+            "level_destination": 2,
+            "level_source": 2,
+            "middle": [
+              {
+                "greedy": 16,
+                "inside_buffer": 1
+              },
+              38
+            ]
+          },
+          {
+            "level_destination": 0,
+            "level_source": 0,
+            "middle": [
+              {
+                "greedy": 14,
+                "inside_buffer": 1
+              },
+              34
+            ]
+          },
+          {
+            "level_destination": 2,
+            "level_source": 2,
+            "middle": [
+              {
+                "greedy": 14
+              },
+              28
+            ]
+          },
+          {
+            "level_destination": 0,
+            "level_source": 0,
+            "middle": [
+              {
+                "greedy": 18
+              },
+              36
+            ]
+          },
+          {
+            "level_destination": 0,
+            "level_source": 0,
+            "middle": [
+              {
+                "greedy": 12,
+                "inside_buffer": 1
+              },
+              30
+            ]
+          }
+        ],
+        "r": 8
+      },
+      {
+        "exact_samples": 8,
+        "paths": [
+          {
+            "level_destination": 6,
+            "level_source": 6,
+            "middle": [
+              {
+                "saturated_cycle": 6
+              },
+              38
+            ]
+          },
+          {
+            "level_destination": 6,
+            "level_source": 6,
+            "middle": [
+              {
+                "saturated_cycle": 6
+              },
+              34
+            ]
+          },
+          {
+            "level_destination": 4,
+            "level_source": 4,
+            "middle": [
+              {
+                "saturated_cycle": 6
+              },
+              38
+            ]
+          },
+          {
+            "level_destination": 4,
+            "level_source": 4,
+            "middle": [
+              {
+                "saturated_cycle": 6
+              },
+              40
+            ]
+          },
+          {
+            "level_destination": 2,
+            "level_source": 2,
+            "middle": [
+              {
+                "saturated_cycle": 5
+              },
+              34
+            ]
+          },
+          {
+            "level_destination": 6,
+            "level_source": 6,
+            "middle": [
+              {
+                "saturated_cycle": 8
+              },
+              42
+            ]
+          },
+          {
+            "level_destination": 2,
+            "level_source": 2,
+            "middle": [
+              {
+                "saturated_cycle": 7
+              },
+              44
+            ]
+          },
+          {
+            "level_destination": 6,
+            "level_source": 6,
+            "middle": [
+              {
+                "saturated_cycle": 7
+              },
+              40
+            ]
+          }
+        ],
+        "r": 9
+      }
+    ],
+    "outside": [
+      {
+        "outside_buffer": 1
+      },
+      8
+    ],
+    "saturated": [
+      {
+        "saturated_cycle": 1
+      },
+      4
+    ]
+  }
+}
