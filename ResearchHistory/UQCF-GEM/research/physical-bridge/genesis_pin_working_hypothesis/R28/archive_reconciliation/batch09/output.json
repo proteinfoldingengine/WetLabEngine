@@ -1,0 +1,104 @@
+{
+  "scope": "selected exact integer controls; original campaigns not rerun",
+  "orbit": [
+    {
+      "t": "1",
+      "squaredProperR": "1/50"
+    },
+    {
+      "t": "2",
+      "squaredProperR": "1/125"
+    },
+    {
+      "t": "3",
+      "squaredProperR": "1/250"
+    },
+    {
+      "t": "10",
+      "squaredProperR": "1/2525"
+    },
+    {
+      "t": "100",
+      "squaredProperR": "1/250025"
+    }
+  ],
+  "blindLimitSquaredProperR": "0",
+  "matrixUnits": [
+    "0,0",
+    "0,1",
+    "0",
+    "0,3",
+    "1,0",
+    "1,1",
+    "0",
+    "1,3",
+    "0",
+    "0",
+    "1,1",
+    "0",
+    "3,0",
+    "3,1",
+    "0",
+    "3,3"
+  ],
+  "sourceContrasts": {
+    "retainedP": "1/5",
+    "removedFlag": "1/5",
+    "ownerCalibration": "z_p+z_u versus z_u",
+    "blindR": "0",
+    "fullComplement": "1/5"
+  },
+  "pair": {
+    "deltaNumerator": [
+      0,
+      0,
+      1,
+      -1
+    ],
+    "retainedNumerator": [
+      0,
+      1,
+      -1
+    ],
+    "totalRead": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "differenceRead": [
+      0,
+      0,
+      1,
+      -1
+    ],
+    "dimensions": [
+      {
+        "n": 3,
+        "commutant": 5,
+        "conditionalDimension": 3
+      },
+      {
+        "n": 4,
+        "commutant": 10,
+        "conditionalDimension": 7
+      },
+      {
+        "n": 5,
+        "commutant": 17,
+        "conditionalDimension": 13
+      },
+      {
+        "n": 6,
+        "commutant": 26,
+        "conditionalDimension": 21
+      },
+      {
+        "n": 7,
+        "commutant": 37,
+        "conditionalDimension": 31
+      }
+    ],
+    "dimensionNote": "uses analytical independence of n-1 constraints; not a fresh rank enumeration"
+  }
+}
