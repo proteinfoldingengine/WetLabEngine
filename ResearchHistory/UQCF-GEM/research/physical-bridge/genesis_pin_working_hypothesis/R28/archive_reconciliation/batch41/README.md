@@ -4,6 +4,8 @@ On 16 October the team corrected a claim about what survives when a measurement 
 
 **[Read the counterexample, continuous family and proof](access.md).** The October swap argument works on the full matrix algebra. On a qubit with a three-level companion, one fixed test ranges continuously from complete blindness to the best distinction available on the qubit. This is a retrospective correction and extension. Global information, information accessible to the retained algebra and information visible to its specified reader are three different questions. None of these calculations makes a physical event occur.
 
+**Independent challenge · 22 December 2026.** [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7972106052) covers 6 original records in full, rows 1543, 1547, 1591, 1597, 1726, 1733. The remaining 31 retain coordinator screening. [Reviewer response](GROK_REVIEW_RAW.md) · [Source decisions](review-status.json) · [Original request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7971901144).
+
 ## Evidence and scope
 
 - [Source identities](sources.json) and [screening decisions](status.json) cover 37 distinct, previously unread texts after Batch 40. The archive stays byte-for-byte unchanged. Supporting code and repeated packet occurrences earn no extra credit.
