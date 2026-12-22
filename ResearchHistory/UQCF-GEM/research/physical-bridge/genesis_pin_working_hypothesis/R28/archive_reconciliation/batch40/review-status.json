@@ -1,0 +1,96 @@
+{
+  "batch": 40,
+  "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7970980111",
+  "screening_blob": "b2990e8857f510d8ffe12bab67710ee7f9b6e28d",
+  "columns": [
+    "row",
+    "blob",
+    "previous",
+    "current"
+  ],
+  "changes": [
+    [
+      3488,
+      "39c6112d87c7c20d2babf8c92f0f958a76f5189b",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3550,
+      "2ba5ebffabd41554cdc120aac59025d8a12d8765",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3553,
+      "df57db8cee1470e3cd8eb5fdb97733f75a77741f",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3557,
+      "5312d109595755cc7e85377d3d5dd7b96140a02b",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3558,
+      "e1023f728c97b941c9201f3c32785fcf09c4602d",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3559,
+      "45a44edf2cf6adaa171b0705c9300d2e5a69a408",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3560,
+      "d0b653518348b2552f114e08f1a3f958ac95c147",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3561,
+      "bad3b19f50b1593350e4a23e0e86fabee6c48593",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3562,
+      "335dfd3207dccea959ac8f8f0dce6d80e3703d9d",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3563,
+      "9321cd85d3d850ec64fffb089ea72e0c6ef40a15",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3564,
+      "f7c9e576f4eaa17043cae4780575911bf271c837",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3565,
+      "4f3c97f92cf259b5a1f67539977755fda5731274",
+      "screened_historical",
+      "review_supported"
+    ]
+  ],
+  "counts": {
+    "1": 107,
+    "2": 152,
+    "3": 646,
+    "4": 476,
+    "5": 32,
+    "6": 787,
+    "alias_only": 16,
+    "review_supported": 260,
+    "screened_historical": 798
+  }
+}

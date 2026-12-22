@@ -1,0 +1,30 @@
+{
+  "candidate_indices": [
+    13,
+    16,
+    22,
+    25,
+    27,
+    29,
+    37,
+    39,
+    46,
+    50,
+    66,
+    77
+  ],
+  "source_magnitudes": [
+    0.01,
+    0.003,
+    0.001,
+    0.0003,
+    0.0001,
+    3e-05
+  ],
+  "finite_states": 288,
+  "edge_comparisons": 864,
+  "rotation_difference_below": 1e-12,
+  "sylvester_and_skew_below": 1e-12,
+  "skew_controls": 36,
+  "all_assertions_passed": true
+}

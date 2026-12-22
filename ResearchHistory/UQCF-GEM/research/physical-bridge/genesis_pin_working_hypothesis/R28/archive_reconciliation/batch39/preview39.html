@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The third circuit · Genesis Pin</title>
+<style>
+:root{color-scheme:light;--ink:#142f38;--paper:#f5f4ee;--mute:#485f66;--teal:#036d69;--gold:#a84613;--line:#c6d2cd}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.52 system-ui,-apple-system,sans-serif}main{max-width:950px;margin:auto;padding:28px clamp(14px,4vw,44px) 52px}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}.brand{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.45rem;border-bottom:1px solid var(--line);padding-bottom:14px;align-items:center}small,.brand,.tag{font-weight:700;letter-spacing:.12em;font-size:.72rem;text-transform:uppercase;color:var(--teal)}.brand span:last-child{color:var(--mute)}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;line-height:1.06}h1{font-size:clamp(2.25rem,6vw,4.1rem);margin:24px 0 12px}h2{font-size:clamp(1.65rem,4vw,2.1rem);margin:28px 0 12px}.lede{font-size:clamp(1rem,2vw,1.15rem);max-width:720px;color:var(--mute);margin-bottom:22px}
+.board{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fffefa}.controls,.plots,.below{display:grid;grid-template-columns:1fr 1fr}.controls{background:#e5eeea;padding:18px 20px;gap:24px}label{display:flex;justify-content:space-between;font-weight:670;gap:8px;align-items:baseline}output{font-variant-numeric:tabular-nums;color:var(--teal);font-size:1.12rem}input{display:block;accent-color:var(--teal);width:100%;min-height:26px;margin:6px 0 7px}.buttons{display:flex;gap:5px;flex-wrap:wrap}button{font:600 .82rem/1 system-ui;border:1px solid #97b3ac;border-radius:7px;background:transparent;color:var(--ink);padding:.58rem .65rem;cursor:pointer;flex:1;min-height:36px}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}button:focus-visible,input:focus-visible{outline:3px solid #e3903d;outline-offset:2px}
+figure{margin:0;text-align:center;color:var(--teal);padding:16px 8px}figure+figure{color:var(--gold);border-left:1px solid var(--line)}h3{font-weight:700;font-size:clamp(.94rem,2vw,1.1rem)}svg{display:block;width:100%;max-width:218px;margin:1px auto}.ref{fill:none;stroke:#96a9a6;stroke-width:1.4;stroke-dasharray:4 4}.axis{stroke:#dde4e0;stroke-width:1}.disk{fill:currentColor;fill-opacity:.14;stroke:currentColor;stroke-width:2.5;vector-effect:non-scaling-stroke}.metric{font:600 clamp(1.06rem,3vw,1.5rem)/1.2 ui-monospace,monospace;letter-spacing:-.06em}figcaption p{font-size:.85rem;color:var(--mute);margin-top:5px}.caption{padding:0 18px 16px;font-size:.86rem;color:var(--mute);text-align:center}.explain{background:var(--ink);color:#f1f9f6;padding:18px 22px;font-size:1.02rem}.explain b{color:#a0e8ca}.below{gap:26px}.below p{font-size:.96rem;color:var(--mute);margin-bottom:12px}table{width:100%;font-size:.91rem;font-variant-numeric:tabular-nums;border-collapse:collapse}th,td{padding:8px 5px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}th{color:var(--teal)}details{border-block:1px solid var(--line);margin:22px 0 8px;padding:14px 0}summary{cursor:pointer;font-weight:650}details p,footer{font-size:.9rem;color:var(--mute);margin-top:12px}footer{display:flex;gap:8px 20px;flex-wrap:wrap}strong{color:var(--ink)}@media(max-width:620px){main{padding-top:17px}.below,.controls{grid-template-columns:1fr;gap:12px}.controls{padding:13px 15px}.buttons button{min-height:38px}.below{gap:0}.metric{font-size:clamp(.86rem,4.45vw,1.25rem)}.caption{font-size:.8rem}figure{padding:14px 5px}figcaption p{font-size:.76rem}.explain{padding:15px;font-size:.96rem}.brand{font-size:.64rem}}
+</style></head>
+<body><main>
+<header class="brand"><span>Genesis Pin &nbsp; / &nbsp; Recovery 39</span><span>Retrospective comparison</span></header>
+<h1>What survives the third circuit?</h1>
+<p class="lede">Two loops connect the same planes. Each carries a circle of unit inputs around a fixed path. Their longest and shortest radii agree for the first two circuits. Can one loop keep a direction at full length forever?</p>
+<section class="board" aria-label="Two mathematical examples compared">
+<div class="controls">
+<div><label for="n">Circuits <output id="nv" for="n">3</output></label><input id="n" type="range" min="1" max="12" step="1" value="3">
+<div class="buttons"><button data-n="1">1</button><button data-n="2">2</button><button data-n="3">3</button><button data-n="8">8</button><button data-n="12">12</button></div></div>
+<div><label for="phi">Second loop twist <output id="pv" for="phi">90°</output></label><input id="phi" type="range" min="0" max="180" step="1" value="90">
+<div class="buttons"><button data-phi="0">0°</button><button data-phi="45">45°</button><button data-phi="90">90°</button><button data-phi="180">180°</button></div></div>
+</div>
+<div class="plots">
+<figure><h3>Aligned loop</h3><svg viewBox="-114 -114 228 228" role="img" aria-label="Aligned loop output in its plane"><path d="M-102 0H102 M0 -102V102" class="axis"/><circle r="96" class="ref"/><circle class="disk" id="a" r="96" transform="matrix(1 0 0 0.36 0 0)"/></svg>
+<figcaption><div class="metric" id="ma">1.000 · 0.360</div><p id="la">1 full-length direction</p></figcaption></figure>
+<figure><h3 id="tw">90° twist</h3><svg viewBox="-114 -114 228 228" role="img" aria-label="Adjustable loop output in its plane"><path d="M-102 0H102 M0 -102V102" class="axis"/><circle r="96" class="ref"/><circle class="disk" id="b" r="96" transform="matrix(.6 0 0 .6 0 0)"/></svg>
+<figcaption><div class="metric" id="mb">0.600 · 0.600</div><p id="lb">0 full-length directions</p></figcaption></figure>
+</div>
+<p class="caption">Dashed circle = unit length. Numbers give the longest and shortest radii within the output plane. The third direction is absent in both examples.</p>
+<div class="explain" aria-live="polite"><b id="title">Only the aligned loop preserves a line.</b> <span id="meaning">The quarter turn moves the surviving direction into the direction that gets shortened. Both maps still have rank two.</span></div>
+</section>
+<noscript>The static view shows three circuits at 90°. Turn on JavaScript to change the controls.</noscript>
+<div class="below"><section><h2>Why the twist matters</h2>
+<p>Each return to the input plane keeps one axis at full length and multiplies the other by ⅗. In the aligned loop the same axis escapes every time. At 90° the axes alternate, so each has been shortened once by circuit three.</p>
+<p>Try <strong>180°</strong>. A direction can reverse while keeping its length. Near 0° or 180° a rounded value of 1.000 can hide a small contraction. The direction count uses the exact angle condition.</p>
+<p>The loops agree on their first two sets of radii. Following a particular input vector could distinguish them earlier.</p></section>
+<section><h2>The archived case</h2>
+<p>The original loop used different planes. A reconstruction from candidate 46 confirmed the following length factors.</p>
+<table><thead><tr><th>Circuits</th><th>Longest</th><th>Second</th><th>Full length</th></tr></thead><tbody>
+<tr><td>1</td><td>1</td><td>1</td><td>2</td></tr><tr><td>2</td><td>1</td><td>0.485420</td><td>1</td></tr>
+<tr><td>3</td><td>0.725503</td><td>0.324785</td><td>0</td></tr><tr><td>4</td><td>0.370763</td><td>0.308501</td><td>0</td></tr>
+</tbody></table></section></div>
+<details><summary>What the mathematics establishes</summary>
+<p>The original v15.82 calculation located a singularity near source strength 0.7582174003 within a fixed interval. The recovery proof establishes a unique crossing over all nonnegative source strengths for the original stored convention and for every mixture of two specified normalized reconstructions. The state stays positive as one pair’s inferred orientation becomes singular.</p>
+<p>The examples above project onto the first two axes, turn by φ around the third axis, and then tilt the plane by arccos(⅗). After the first circuit, the two nonzero singular values are those of the (n−1)th power of K = diag(1, ⅗) R(φ). The determinant of I − (K²)ᵀK² equals (1 − (⅗)²)² sin²(φ). A line survives indefinitely exactly when the sine vanishes.</p>
+<p>Both examples and the archival calculation compose spatial links at one fixed setting. Shortening a vector does not establish physical erasure. A physical qubit channel that preserves the specified plane perfectly must restore the third direction through a unique rotation. These constraints still leave open why a transformation would begin.</p></details>
+<footer><span>Original reports</span><a href="https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/polar-boundary-obstruction/RESULTS.md">v15.82 · Crossing</a><a href="https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/support-loop-composition/RESULTS.md">v15.83 · Loop</a><a href="https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/cptp-support-completion/RESULTS.md">v15.86 · Completion</a><a href="https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/oriented-composition-compatibility/RESULTS.md">v15.94 · Composition</a></footer>
+</main>
+<script>
+const by=id=>document.getElementById(id);
+const multiply=([a,b,c,d],[x,y,z,w])=>[a*x+b*z,a*y+b*w,c*x+d*z,c*y+d*w];
+function loop(n,phi){
+ const t=Math.PI*phi/180,x=phi===90?0:Math.cos(t),y=phi%180===0?0:Math.sin(t),R=[x,-y,y,x],K=[x,-y,.6*y,.6*x];
+ let M=R;
+ for(let i=1;i<n;i++)M=multiply(M,K);
+ const [a,b,c,d]=M;
+ const u=Math.hypot(a+d,b-c),v=Math.hypot(a-d,b+c);
+ return {M,long:(u+v)/2,short:Math.abs(u-v)/2,count:n===1?2:(n===2||phi%180===0?1:0)};
+}
+function draw(id,n,p){
+ const {M:[a,b,c,d],long,short,count}=loop(n,p);
+ by(id).setAttribute('transform','matrix('+[a,-c,-b,d,0,0].join(' ')+')');
+ by('m'+id).textContent=long.toFixed(3)+' · '+short.toFixed(3);
+ by('l'+id).textContent=count+' full-length direction'+(count===1?'':'s');
+}
+function render(){
+ const n=Number(by('n').value),p=Number(by('phi').value);
+ by('nv').textContent=n;by('pv').textContent=p+'°';by('tw').textContent=p+'° twist';
+ draw('a',n,0);draw('b',n,p);
+ for(const key of ['n','phi'])for(const button of document.querySelectorAll('[data-'+key+']')){
+  button.setAttribute('aria-pressed',String(Number(button.dataset[key])===(key==='n'?n:p)));
+  button.onclick=()=>{by(key).value=button.dataset[key];render()};
+ }
+ const [title,body]=n===1?['The circles match.','Both loops preserve the entire input plane for one circuit. The turn can change individual vectors without changing the circle.']:n===2?['Each loop keeps one line at full length.','The two radii still agree. The directions of those radii can differ. Try the third circuit.']:p%180===0?['Both loops keep a line forever.',p===0?'These maps coincide. Try a quarter turn in the second loop.':'The second loop reverses the surviving line on each circuit. Its length stays fixed.']:['Only the aligned loop preserves a line.',p===90?'The quarter turn moves the surviving direction into the direction that gets shortened. Both maps still have rank two.':'The twist sends part of every previously surviving direction into the shortened axis. Both maps still have rank two.'];
+ by('title').textContent=title;by('meaning').textContent=body;
+}
+by('n').oninput=by('phi').oninput=render;render();
+</script>
+</body></html>
