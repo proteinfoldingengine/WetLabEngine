@@ -41,6 +41,20 @@ done
 
 The graph searches concern these finite cases. The general claims rest on the proofs. The paired-edit control changes the primitive operation. No claim extends the binary recursion to arbitrary degrees.
 
+## Independent review · 22 December 2026
+
+[Grouped request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7953709315) · [Grok’s response](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7954022745) · [Exact review text](GROK_REVIEW_RAW.md) · [Screening](status.json) · [Review changes](review-status.json)
+
+Grok read the five original proofs in full and conditionally supported the symmetry, binary and omission results at `39a9946563179dd69f6849950108af5228a141e2`. Each of the three checkers ran twice with assertions and matched the deposited output. We checked the review’s six script and output digests against the files and all five primary identities against the archive. The review describes separate checks on selected examples. Its additional script is not part of this packet.
+
+Only rows 3626, 3632, 3639, 3646 and 3652 move to direct review. The other 25 newly screened texts retain historical status. Two prior path matches add no credit. Across 3,258 distinct unmatched texts, 221 have direct review, 521 have coordinator screening and 2,516 await screening. The interpretation remains a hypothesis. No adoption or physical initiation follows.
+
+**Clarification to the review, group 4.** The review combines the two escape routes under “C + 1”. In the [proof](OMISSIONS.md#permitted-unit-deviations), only lowering an eligible center minimum hⱼ adds one unit to C = Σ(k − hᵢ). Relaxing the root instead allows a common label while all hᵢ stay fixed. For example with k = 2 and two centers each at hᵢ = 1, C stays 2 when both palettes expand to the full pair. The root minimum falls from two to one. Both routes give the stated connectivity with all forbidden globally packed assignments held fixed. The distinction concerns the explanation in the verdict. The original proof already separates the cases.
+
+## Provenance across batches
+
+**Earlier ingredients.** For three stars the condition C ≥ k reduces to h₁ + h₂ + h₃ ≤ 2k, with each hᵢ ≤ k. This reproduces the ternary width bound in [v16.51](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.51-ternary-interface/THEOREM.md) and [v16.52](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.52-recursive-ternary-composition/INTERFACE_LEMMA.md). The [v16.53 cover lemma, §5](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.53-four-child-boundary/FOUR_CHILD_INTERFACE.md#5-cover-reconfiguration-lemma) already moves omissions through spare capacity. It preserves coverage of the omitted labels, which rules out a common label. For root value exactly two we also have to exhibit a hitting pair at the intermediate double omission. The [Batch 34 argument](OMISSIONS.md) checks that step, then accounts for the leaf assignments and permitted locations. These cross-references record provenance only and confer no additional direct reviews.
+
 ## Source register
 
 The rows are zero-based [inventory](https://github.com/proteinfolding-grokbot/retained-atlas/blob/88766aef59e9d0017e3d2e663a4b9c2f0653b0ef/docs/research-documents.json) positions. We matched lengths and Git identities for all 32 files. Two reports already have links. The [screening change](status.json) counts 30 previously unmatched texts, five primary arguments and 25 supporting records. Row 3652 is an independent analytical review containing the argument. The earlier execution plans, preliminary reviews, prospective ledgers and reports have different scopes. Historical report totals above come from rows 3624, 3630, 3637, 3644 and 3651. We have not independently recertified older runs, their artifacts or their publication closeouts. No individual review credit follows from a link alone.
