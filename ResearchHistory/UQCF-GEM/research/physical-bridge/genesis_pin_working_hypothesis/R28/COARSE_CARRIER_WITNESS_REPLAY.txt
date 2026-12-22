@@ -1,0 +1,5 @@
+Checks: 225 {'N': 9, 'covariant J': 4, 'covariant t': 4, 'difference bound': 6, 'difference endpoint': 6, 'effect': 26, 'effect trace': 26, 'endpoint J': 4, 'endpoint t': 4, 'identity': 4, 'imaginary blind': 1, 'joint': 26, 'no budget': 8, 'old fixed': 26, 'perpendicular': 4, 'rank-one plane': 4, 'settled': 3, 'source': 8, 'trace': 26, 'trace only': 5, 'two priors': 12, 'unit Bloch': 4, 'unital only': 1, 'unital trace': 4}
+One-input exact sharp J for original: 17/4032*(1 +/- sqrt(2)/2); altered: 17/4032*(1 +/- sqrt(3)/2)
+Two existing raw inputs, shared trace 1/12, both t=1/24: J=17/4032
+Nonzero raw t difference fixes a strictly positive sharp bound without a trace budget; imaginary quadrature blind
+Without trace budget, unital or fixed-return alone allows J=0 at both t=1/24; identity and settled controls PASS
