@@ -1,0 +1,138 @@
+{
+  "four_row_families": 3060,
+  "equality_cases": 255,
+  "examples": [
+    {
+      "rows": "ab bc ac d",
+      "k": 4,
+      "q": 3,
+      "marked_choices": 6,
+      "compact_ends": 1,
+      "unused_at_end": 0,
+      "excess": 2,
+      "packing_numbers": [
+        2
+      ],
+      "one_guarded_route_steps": 18
+    },
+    {
+      "rows": "ab bc ac d",
+      "k": 5,
+      "q": 3,
+      "marked_choices": 6,
+      "compact_ends": 6,
+      "unused_at_end": 0,
+      "excess": 1,
+      "packing_numbers": [
+        3
+      ],
+      "one_guarded_route_steps": 20
+    },
+    {
+      "rows": "ab bc ac d",
+      "k": 7,
+      "q": 3,
+      "marked_choices": 6,
+      "compact_ends": 18,
+      "unused_at_end": 1,
+      "excess": 0,
+      "packing_numbers": [
+        3
+      ],
+      "one_guarded_route_steps": 30
+    },
+    {
+      "rows": "ab bc ac de ef df",
+      "k": 6,
+      "q": 4,
+      "marked_choices": 36,
+      "compact_ends": 1,
+      "unused_at_end": 0,
+      "excess": 4,
+      "packing_numbers": [
+        2
+      ],
+      "one_guarded_route_steps": null
+    },
+    {
+      "rows": "ab bc ac de ef df",
+      "k": 7,
+      "q": 4,
+      "marked_choices": 36,
+      "compact_ends": 12,
+      "unused_at_end": 0,
+      "excess": 3,
+      "packing_numbers": [
+        3
+      ],
+      "one_guarded_route_steps": 55
+    },
+    {
+      "rows": "ab bc ac de ef df",
+      "k": 8,
+      "q": 4,
+      "marked_choices": 36,
+      "compact_ends": 108,
+      "unused_at_end": 0,
+      "excess": 2,
+      "packing_numbers": [
+        3,
+        4
+      ],
+      "one_guarded_route_steps": 62
+    },
+    {
+      "rows": "ab bc ac de ef df",
+      "k": 9,
+      "q": 4,
+      "marked_choices": 36,
+      "compact_ends": 648,
+      "unused_at_end": 0,
+      "excess": 1,
+      "packing_numbers": [
+        4
+      ],
+      "one_guarded_route_steps": 55
+    },
+    {
+      "rows": "abg bc ac de ef df",
+      "k": 8,
+      "q": 4,
+      "marked_choices": 42,
+      "compact_ends": 12,
+      "unused_at_end": 0,
+      "excess": 3,
+      "packing_numbers": [
+        3
+      ],
+      "one_guarded_route_steps": 77
+    },
+    {
+      "rows": "ab bc cd de ef fg",
+      "k": 7,
+      "q": 3,
+      "marked_choices": 1,
+      "compact_ends": 1,
+      "unused_at_end": 0,
+      "excess": 2,
+      "packing_numbers": [
+        3
+      ],
+      "one_guarded_route_steps": 30
+    }
+  ],
+  "escape_tau_and_packing": [
+    [
+      4,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ]
+}
