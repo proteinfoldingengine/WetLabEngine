@@ -1,0 +1,12 @@
+12-ray tight-frame control: exact sum row = 72 trace row; trace identifiable
+numpy 2.3.5 seed 355358; exact binary-rational reconstruction
+original_raw coefficients SHA256 91c9bfc6368f4572ada0d9692afb8698db2ec7a2b08e4d5c26670384473b60f6
+ prime 1000000007 masked, union, union+fixed, all, augmented = 9 9 17 18 34 35 token span 9; duplicate 33
+ prime 1000000009 masked, union, union+fixed, all, augmented = 9 9 17 18 34 35 token span 9; duplicate 33
+altered_raw coefficients SHA256 a8a84c8bfe01f8c33a1de551940a0ba741e4572c2fe6b973c28a325d195f9d21
+ prime 1000000007 masked, union, union+fixed, all, augmented = 9 9 17 18 34 35 token span 9; duplicate 33
+ prime 1000000009 masked, union, union+fixed, all, augmented = 9 9 17 18 34 35 token span 9; duplicate 33
+transported coefficients SHA256 660922e67debeb1db0e8d42ca8185b5dcc2b669d156906fd64ef15096e1179cf
+ prime 1000000007 masked, union, union+fixed, all, augmented = 9 9 17 18 34 35 token span 9; duplicate 33
+ prime 1000000009 masked, union, union+fixed, all, augmented = 9 9 17 18 34 35 token span 9; duplicate 33
+exact assertions 74
