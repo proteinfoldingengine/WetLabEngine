@@ -38,4 +38,3 @@ for B in [s.Matrix([[q(9,14),-s.sqrt(3)/7],[-s.sqrt(3)/7,q(5,14)]]),s.Matrix([[q
   JJ=s.simplify(s.trace(s.kronecker_product(z*z.T,F)*out))
   ck(JJ==J.subs({a:B[0,0],t:tt}));ck(s.simplify(JJ-B[0,0]*h/24-q(7,4)*dd*pp)==0)
 print('PASS',n,'exact independent reduced-matrix assertions; all three inputs, four unitaries each')
-
