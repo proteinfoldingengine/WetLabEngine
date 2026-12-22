@@ -1,5 +1,5 @@
 {
-  "scope": "Index rows in the v15.56 response selector directory, including previous wiki matches. Projection through Batch 39 screening.",
+  "scope": "Index rows in the v15.56 response selector directory, including previous wiki matches. Projection through Batch 39 independent review.",
   "columns": [
     "row",
     "blob",
@@ -278,7 +278,7 @@
       "0a4406baa852d308443acce22a57d5a11188d486",
       4607,
       39,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/arbitrary-input-negativity/DERIVATION.md"
     ],
     [
@@ -358,7 +358,7 @@
       "a988d6508f4b1adbff76e8a73fd3ddd1d2d32829",
       3317,
       39,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/boundary-polar-limits/RESULTS.md"
     ],
     [
@@ -390,7 +390,7 @@
       "bb57137cfab2c537ed9d272d3cc5325e5922066e",
       6378,
       39,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/coherence-family/RESULTS.md"
     ],
     [
@@ -438,7 +438,7 @@
       "11978c6a8482b7b11fc951da65640829c93683cd",
       3914,
       38,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/complex-highprecision-repair/RESULTS.md"
     ],
     [
@@ -558,7 +558,7 @@
       "e174ca5f16ce53fda33b144103062f2a86113582",
       6930,
       39,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/cptp-erasure-cost/RESULTS.md"
     ],
     [
@@ -590,7 +590,7 @@
       "8a3d5753ff7a2540948efc1df6c85d2c7876ef42",
       3107,
       39,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/cptp-support-completion/DERIVATION.md"
     ],
     [
@@ -742,7 +742,7 @@
       "11aa4e2fa4b654c1a63018eed906c818b2db0a20",
       1885,
       38,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/global-symmetric-null-lift/RESULTS.md"
     ],
     [
@@ -782,7 +782,7 @@
       "21fc859ad3c78d87931809029ff9e5471c5deb61",
       1683,
       38,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/highprecision-identity-audit/RESULTS.md"
     ],
     [
@@ -934,7 +934,7 @@
       "991ed1108fc30c2ff9d6c7f9f4006d4a369049d7",
       1767,
       38,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/null-asymptotic-scaling/RESULTS.md"
     ],
     [
@@ -1126,7 +1126,7 @@
       "dfc4522021d8ce76e861f5b3163e5a51a45c5de2",
       6894,
       39,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/polar-boundary-obstruction/RESULTS.md"
     ],
     [
@@ -1142,7 +1142,7 @@
       "27655a37960617491bec830c4d8e25361488e27a",
       1285,
       38,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/polar-derivative-numerics/RESULTS.md"
     ],
     [
@@ -1334,7 +1334,7 @@
       "3f7921abfb9a03dbe2e86da6f19c5c5318786256",
       4018,
       38,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/source-component-interference/DERIVATION.md"
     ],
     [
@@ -1470,7 +1470,7 @@
       "460397df4a48424fb90e03693d3fd9ab9e79862d",
       2393,
       38,
-      "screened",
+      "direct",
       "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/source-vector-field-null/RESULTS.md"
     ],
     [

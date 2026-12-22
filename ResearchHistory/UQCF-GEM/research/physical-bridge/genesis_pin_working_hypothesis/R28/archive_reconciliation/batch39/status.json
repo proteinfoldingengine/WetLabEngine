@@ -1,7 +1,7 @@
 {
   "batch": 39,
-  "base_blob": "009b21c4c78e5dee991028f6bae3599d8cdf2268",
-  "previous_snapshot": "../batch38/status.json",
+  "base_blob": "6068dac06a5b5a46932f65c56ed8cf7ae7595715",
+  "previous_snapshot": "../batch38/review-status.json",
   "columns": [
     "row",
     "blob",
@@ -594,7 +594,7 @@
     "5": 32,
     "6": 826,
     "alias_only": 16,
-    "review_supported": 235,
-    "screened_historical": 747
+    "review_supported": 242,
+    "screened_historical": 740
   }
 }
