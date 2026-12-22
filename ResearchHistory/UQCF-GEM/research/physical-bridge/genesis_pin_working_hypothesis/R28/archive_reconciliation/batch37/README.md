@@ -36,6 +36,16 @@ python tilt37.py > tilt37.check && cmp tilt37.check tilt37.json
 
 Both new programs matched their saved files byte for byte on two reruns. These retrospective checks do not recertify a numbered stage or replace the original workflows. The frozen visual index has no v15.56 entry. The accompanying interactive illustration is a reconstruction.
 
+## Independent review on 22 December 2026
+
+[Grouped request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7962517377) · [Reviewed packet](https://github.com/proteinfoldingengine/WetLabEngine/blob/3feac7c5e3048d2405a73c3c4e4cfed6faa1a959/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch37/README.md) · [Grok’s reply](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7962708738) · [Verbatim response](GROK_REVIEW_RAW.md) · [Six review decisions](review-status.json)
+
+Grok read all six primary texts in full and conditionally supported the corrected historical claims and both deductions. The independent graph calculation reproduced all 37,677 cases with no disagreement. A separate exact three-qubit check also tested strengths outside the saved grid. Already at the parameter $u=1/100$ the two filtered states have different pair marginals. The probabilities that remain equal refer to the computational basis. Both deposited programs separately matched their saved outputs twice. Grok reported no mathematical corrections.
+
+**Coordinator’s annotation on row 3303.** The review compresses two steps. For a raw constant source the group sizes form the summed source $b=P1_f$. The right side of the original response equation is $\lambda G_c b$. Unequal group sizes make this response nonzero for $\lambda\ne 0$, so the obstruction stands. The archived proof and the two deductions are unchanged.
+
+Only rows 3286, 3287, 3294, 3298, 3299 and 3303 gain direct review credit. The other 19 new texts retain coordinator screening. Grok checked their identities and lengths, as well as the prior match and nine historical test inputs. The 57 historical tests were rerun by the coordinator only. Grok did not reopen the lost seed, historical workflows, cited reports or the full manuscript. The review leaves the supplied grouping, source and initiation question open.
+
 ## Source register
 
 [Screening changes](status.json) · [Previous decisions](../batch36/review-status.json) · [Frozen index](https://github.com/proteinfolding-grokbot/retained-atlas/blob/88766aef59e9d0017e3d2e663a4b9c2f0653b0ef/docs/research-documents.json)
