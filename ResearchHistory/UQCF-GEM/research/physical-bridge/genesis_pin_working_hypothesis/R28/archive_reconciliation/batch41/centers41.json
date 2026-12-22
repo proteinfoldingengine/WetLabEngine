@@ -1,0 +1,24 @@
+{
+  "controls": {
+    "C1_to_C6": "pass",
+    "C5_TV": [
+      "1",
+      "1/2",
+      "0"
+    ],
+    "C6_initial_middle_final_old_at_final": [
+      "0",
+      "1/4",
+      "1",
+      "1/4"
+    ]
+  },
+  "diagnostic": {
+    "ordered_comparisons": 73500,
+    "partitions": 15,
+    "quarter_grid_laws": 35,
+    "refinements_including_identity": 60,
+    "strict_gain": 31360,
+    "strict_refinement_no_gain": 23765
+  }
+}
