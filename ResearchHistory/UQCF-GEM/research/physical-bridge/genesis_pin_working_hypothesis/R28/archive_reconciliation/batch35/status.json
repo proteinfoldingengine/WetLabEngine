@@ -1,0 +1,144 @@
+{
+  "batch": 35,
+  "base_blob": "5dd3ae33b9810849f2b2d28c5ce07b832c4f48be",
+  "previous_snapshot": "../batch34/review-status.json",
+  "columns": [
+    "row",
+    "blob",
+    "previous",
+    "current"
+  ],
+  "changes": [
+    [
+      3653,
+      "66da89251e280cb1e01a408b85058f3c20006934",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3654,
+      "0cd5ffad2fab76eb8a29e74f37fd10ce12c778fb",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3655,
+      "1fcdb9467acc2037b07b2a0feedc0d047fa0e79a",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3656,
+      "b3f5ea4d801d2e0c9031c4cc04f6609136b0bda3",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3657,
+      "e6bb984940f85c20653b8efbe8c20ed771c0fbf7",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3658,
+      "29656feeb36845a63a8356d56c79e726632b3241",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3659,
+      "9d83d456dbd97b99c3df978289058077b454ce7a",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3660,
+      "1ad358d02341f6e1272af93e42e8509044efdd78",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3661,
+      "e6aacf6dc15bee3e7bde05e6ef05d125fe9cd8c9",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3662,
+      "2c13b77ae90943b2c221aa6486cbfe97bc8819f8",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3663,
+      "658ca162005ef8e61a221311d89b36a071929df4",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3664,
+      "eb57315fb02814c0b2d54a766a1f84f20201c484",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3665,
+      "7f85ca3e9a7ca727ca2b03766872d0befe97a084",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3666,
+      "3064241a70aaf44ae2fb2a64d315b8a7ad79e7af",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3667,
+      "e02f0c071734ae527ec7e5243fa1e5423c5e06e2",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3668,
+      "11ae612fd93f72842b01ebdcc2b1521bd3652a15",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3669,
+      "bbafbc935ad017394615756212b045f124cc18c2",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3670,
+      "abea4940f81e7bc68ed53d16b3babbd03bffdb58",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3671,
+      "ddc6cb229b733e89486dbb2a83c8212c8a73dce3",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3681,
+      "f2c7e6810df82635468fcedbb5fd984034594dd6",
+      "unread",
+      "screened_historical"
+    ]
+  ],
+  "counts": {
+    "1": 111,
+    "2": 156,
+    "3": 728,
+    "4": 510,
+    "5": 32,
+    "6": 959,
+    "alias_only": 16,
+    "review_supported": 221,
+    "screened_historical": 541
+  }
+}
