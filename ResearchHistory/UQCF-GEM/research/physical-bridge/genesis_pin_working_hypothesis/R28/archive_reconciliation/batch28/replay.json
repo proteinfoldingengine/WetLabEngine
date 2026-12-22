@@ -1,0 +1,318 @@
+{
+  "X36": {
+    "exchanges": 22,
+    "first_cycle_edits": 8,
+    "total_edits": 50,
+    "unfinished_after_first": 4,
+    "whole_orders_rejected": 24
+  },
+  "X37": {
+    "all_order_boundary_classes_rejected": 96,
+    "cycles": [
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ],
+      [
+        2,
+        24,
+        1
+      ]
+    ],
+    "eight_root_repair": {
+      "cycles": [
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          2,
+          8,
+          0
+        ]
+      ],
+      "roots": 8,
+      "steps": 48,
+      "unfinished_after_first": 4
+    },
+    "first_cycle_edits": 48,
+    "roots": 20,
+    "rotations_rejected": 4,
+    "steps": 360,
+    "unfinished_after_first": 12
+  },
+  "X38": [
+    {
+      "cycles": [
+        [
+          3,
+          36,
+          18
+        ],
+        [
+          3,
+          36,
+          18
+        ]
+      ],
+      "roots": 20,
+      "steps": 72,
+      "t": 1,
+      "unfinished_after_first": 18
+    },
+    {
+      "cycles": [
+        [
+          3,
+          36,
+          18
+        ],
+        [
+          3,
+          36,
+          18
+        ],
+        [
+          3,
+          36,
+          18
+        ],
+        [
+          3,
+          36,
+          18
+        ]
+      ],
+      "roots": 20,
+      "steps": 144,
+      "t": 2,
+      "unfinished_after_first": 18
+    }
+  ],
+  "X39": [
+    {
+      "bound": "1/4",
+      "cycles": [
+        [
+          5,
+          30,
+          5,
+          "1/4"
+        ],
+        [
+          5,
+          30,
+          5,
+          "1/4"
+        ]
+      ],
+      "m": 5,
+      "rho": 3,
+      "roots": 10,
+      "steps": 60,
+      "t": 2,
+      "unfinished_after_first": 10
+    },
+    {
+      "bound": "9/70",
+      "cycles": [
+        [
+          6,
+          72,
+          9,
+          "9/70"
+        ],
+        [
+          6,
+          72,
+          9,
+          "9/70"
+        ]
+      ],
+      "m": 6,
+      "rho": 4,
+      "roots": 20,
+      "steps": 144,
+      "t": 2,
+      "unfinished_after_first": 20
+    },
+    {
+      "bound": "5/231",
+      "cycles": [
+        [
+          8,
+          240,
+          20,
+          "5/231"
+        ]
+      ],
+      "m": 8,
+      "rho": 6,
+      "roots": 56,
+      "steps": 240,
+      "t": 1,
+      "unfinished_after_first": 0
+    }
+  ],
+  "X40": [
+    {
+      "bound": "5/6",
+      "cycles": [
+        [
+          5,
+          20,
+          4,
+          "2/5"
+        ],
+        [
+          5,
+          20,
+          4,
+          "2/5"
+        ]
+      ],
+      "m": 5,
+      "rho": 2,
+      "roots": 7,
+      "steps": 40,
+      "t": 2,
+      "unfinished_after_first": 7
+    },
+    {
+      "bound": "9/70",
+      "cycles": [
+        [
+          6,
+          110,
+          6,
+          "3/910"
+        ],
+        [
+          6,
+          110,
+          6,
+          "3/910"
+        ]
+      ],
+      "m": 6,
+      "rho": 4,
+      "roots": 31,
+      "steps": 220,
+      "t": 2,
+      "unfinished_after_first": 31
+    },
+    {
+      "bound": "5/231",
+      "cycles": [
+        [
+          8,
+          452,
+          10,
+          "5/973896"
+        ]
+      ],
+      "m": 8,
+      "rho": 6,
+      "roots": 106,
+      "steps": 452,
+      "t": 1,
+      "unfinished_after_first": 0
+    }
+  ],
+  "batch26_review_extra_rejecting_control": {
+    "cover": [
+      1,
+      2
+    ],
+    "endpoints_tau": 4,
+    "patched_tau": 2
+  },
+  "scope": "finite coordinator checks of selected actual paths/controls; no inherited A/J/K/L or original campaign rerun"
+}
