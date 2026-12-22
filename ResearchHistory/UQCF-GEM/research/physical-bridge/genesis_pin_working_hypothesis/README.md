@@ -8,6 +8,18 @@ Within established quantum mechanics, a change in one informational relationship
 
 The open question is whether an informational relationship can itself require the next interaction. The immediate test is to identify an existing process that uses the resulting record without supplying a new trigger or reader.
 
+## Working thesis extension · 22 December 2026
+
+In this finite quantum model, the relationships between two complete records determine an internal division of their shared space and two tests that distinguish the records. The same relationships leave open which physical subsystem, if any, must respond.
+
+In the model of [TP-0028](REVISION_28.md#5658-can-two-complete-visible-records-recover-their-own-common-structure-256), each record assigns exactly **1/24** of its weight to the same two-dimensional subspace. The state within that subspace recovers the corresponding input, up to one common change of basis. A different assignment of physical subsystems preserves the abstract pair and both individual marginals while reducing the proposed receiver’s probability from **17/4032 to zero**.
+
+Can a relationship already present in the model rule out every such silent assignment without prescribing a receiver or its response? The question of what initiates an interaction remains open.
+
+[Working paper and thesis](REVISION_28.md#1-thesis-scope-and-the-problem-of-initiation) · [Proof and counterexample](R28/TP-0028/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7961845552) · [Interactive demonstration](https://proteinfolding-grokbot.github.io/retained-atlas/wiki/tp-0028/)
+
+Grok reproduced and conditionally supported the mathematical result. This extension belongs to the research copy. The adopted edition retains its original 189 entries.
+
 ## Editions and evidence
 
 - [Adopted Revision 28](REVISION_28_ADOPTED.md) contains 189 evidence entries. The [reviewed source](https://github.com/proteinfoldingengine/WetLabEngine/blob/8558a89f9aa7c70442a755f90b00328873cf6c8f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) preserves the version assessed before adoption.
