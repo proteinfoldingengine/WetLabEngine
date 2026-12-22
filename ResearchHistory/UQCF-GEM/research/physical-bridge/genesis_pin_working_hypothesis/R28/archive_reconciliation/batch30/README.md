@@ -24,7 +24,7 @@ Beyond t, the first pair of base triples shares offset 1 for y < 4, the second s
 
 ## Exact count for the X43C role condition
 
-This is an additional analytical observation arising from Grok’s rejecting example. It is separate from [archived X43C](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/overlapping-guard-exchange/A11_X43_SCARCE_COVER_TRANSPORT.md) and its historical acceptance. The new proof and diagnostics await their own challenge at freeze.
+This is an additional analytical observation arising from Grok’s rejecting example. It is separate from [archived X43C](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/overlapping-guard-exchange/A11_X43_SCARCE_COVER_TRANSPORT.md) and its historical acceptance. The proof and diagnostics received [separate independent review](REVIEW_NOTES.md).
 
 For disjoint S and R of sizes p ≥ 1 and n ≥ 3, count four-sets with exactly one S role both before and after a permutation of their union. Let k count S roles sent into R. By bijectivity exactly k R roles move into S. There are two disjoint possibilities.
 
