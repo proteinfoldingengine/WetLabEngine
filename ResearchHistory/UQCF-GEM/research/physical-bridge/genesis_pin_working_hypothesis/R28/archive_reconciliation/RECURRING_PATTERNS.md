@@ -35,6 +35,12 @@ A separate counting argument prompted by the Batch 29 review sharpens the X43C s
 
 **What would disprove the threshold?** The proof and the review’s main argument agree. The reviewer’s final list of possible counterexamples misstated the converse. Below the threshold, one successful permutation is allowed. With p = 3 and n = 4, the identity allows 12 choices and swapping three pairs allows none. To disprove necessity, every permutation would have to work for some sizes below the threshold. The count concerns role membership alone. [Independent checks and clarification](batch30/REVIEW_NOTES.md).
 
+## Batch 31 · Local permission and a complete route
+
+**Batch 31 — When a safe sequence runs out of moves.** In the A11 example, finishing two roots first leaves 81,594 required edits and no legal next edit toward the destination. Any escape must reopen a completed root. The original proof gives a different route that stays at or above three. In the [fixed replay](batch31/README.md), two orders complete all 93,604 edits. Moving one addition from position 81,595 to 5,743 leaves every other event in the same relative order and lowers the largest minimum cover from five to four. Neither result settles existence of a directed route for arbitrary endpoints. [23 archived texts and screening counts](batch31/status.json) bring coverage to 654 of 3,258 distinct texts, with 2,604 left to screen.
+
+**Can the next legal change cost us every way forward?** A11 separates three questions for the Genesis Pin hypothesis. Can a change occur under the rules? Can the remaining changes still be completed? What within the relationships would cause a change to occur? [Batch 31](batch31/README.md) shows how a correct local test can permit a dead end even when another order works. Holding back a single edit at that boundary always leaves a further option elsewhere in the tested instance. It gives no guarantee beyond the next move. The example supplies both the destination and the rules, so it leaves the third question open.
+
 ## Original review request
 
 Challenge the six pattern-to-hypothesis mappings, especially conflation of abstract chart protections with quantum physical consequences, proof versus procedural admissibility, and attribution of chronology. The synthesis cites earlier versioned dispositions, not new direct opens of those transitive sources. No extra coverage promotions for this document. A fresh reviewer can support interpretive accuracy while withholding physical or historical-causal conclusions.
