@@ -1,0 +1,10 @@
+numpy 2.3.5 sympy 1.14.0 seed 355358; deterministic source-rule replay
+original_raw draws=16 xu/uz/xz determinant signs -1 1 1 coefficients SHA256 91c9bfc6368f4572ada0d9692afb8698db2ec7a2b08e4d5c26670384473b60f6
+  exact idealized trace 17/4032
+altered_raw draws=16 xu/uz/xz determinant signs 1 -1 -1 coefficients SHA256 a8a84c8bfe01f8c33a1de551940a0ba741e4572c2fe6b973c28a325d195f9d21
+  exact idealized trace 17/4032
+transported draws=16 xu/uz/xz determinant signs -1 1 1 coefficients SHA256 660922e67debeb1db0e8d42ca8185b5dcc2b669d156906fd64ef15096e1179cf
+  transported source has zero old closure factor; positive trace not inferred
+two nonorthogonal traces 17/5376 85/16128 three-direction trace 17/4032
+orthogonal pair fixes trace, not Gram; hidden quiet surplus 17/2688 silent 0
+exact assertions 672
