@@ -1,0 +1,98 @@
+{
+  "I11": {
+    "orders": 40320,
+    "pairs_per_prefix": 6,
+    "prefixes_per_order": 9,
+    "results": {
+      "floors=False,pairs=False": 15200,
+      "floors=False,pairs=True": 22600,
+      "floors=True,pairs=False": 2448,
+      "floors=True,pairs=True": 72
+    }
+  },
+  "X1": {
+    "blocked_additions_at_D": 102960,
+    "by_mask_low_two_bits": {
+      "0": [
+        12,
+        13,
+        14
+      ],
+      "1": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "2": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "3": [
+        1,
+        2,
+        3,
+        15
+      ]
+    },
+    "deletion_roots": [
+      0,
+      1
+    ],
+    "each_success": {
+      "additions": 58384,
+      "deletions": 35220,
+      "total": 93604
+    },
+    "early_W": {
+      "peak": 4,
+      "position": 5743,
+      "tau_after_W": 3
+    },
+    "labels": 12870,
+    "late_W": {
+      "peak": 5,
+      "position": 81595,
+      "tau_at_preceding_prefix": 5
+    },
+    "native_first_deletions": 12012,
+    "normal_assignment": "lexicographic (ascending tuple, copy), blocks of 858",
+    "normals_z0_z1_W_U_L": [
+      14,
+      14,
+      8,
+      1,
+      3
+    ],
+    "prefix": 12010,
+    "remaining_at_D": {
+      "additions": 46374,
+      "deletions": 35220,
+      "total": 81594
+    },
+    "tau_A_D_C": [
+      4,
+      3,
+      4
+    ],
+    "w": [
+      8,
+      4,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  }
+}
