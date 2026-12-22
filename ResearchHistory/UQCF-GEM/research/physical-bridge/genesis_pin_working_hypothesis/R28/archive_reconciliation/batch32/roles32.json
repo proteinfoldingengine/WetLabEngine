@@ -1,0 +1,118 @@
+{
+  "roles": {
+    "counts": {
+      "critical_checks": 8262,
+      "state_level_checks": 9162,
+      "states": 50625
+    },
+    "higher_floor_edits": 10,
+    "three_role_union_tau": 1
+  },
+  "sequential": {
+    "counts": {
+      "fixtures": 1920,
+      "full_union_safe": 1536,
+      "orders": 5760,
+      "safe_orders": 5184,
+      "safe_some_order": 1896
+    },
+    "safe_shared_orders_1_based": {
+      "badc": [],
+      "bedc": [
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "transpose": {
+    "6": [
+      {
+        "balanced_departures": [
+          7
+        ],
+        "edits": 70,
+        "first_star_expanded": 27,
+        "necessary": 3,
+        "peak": 7
+      },
+      {
+        "balanced_departures": [
+          7
+        ],
+        "edits": 70,
+        "first_star_expanded": 43,
+        "necessary": 3,
+        "peak": 7
+      },
+      {
+        "balanced_departures": [
+          7
+        ],
+        "edits": 70,
+        "first_star_expanded": 47,
+        "necessary": 3,
+        "peak": 7
+      }
+    ],
+    "8": [
+      {
+        "balanced_departures": [
+          9
+        ],
+        "edits": 126,
+        "first_star_expanded": 39,
+        "necessary": 5,
+        "peak": 9
+      },
+      {
+        "balanced_departures": [
+          9
+        ],
+        "edits": 126,
+        "first_star_expanded": 87,
+        "necessary": 5,
+        "peak": 9
+      },
+      {
+        "balanced_departures": [
+          9
+        ],
+        "edits": 126,
+        "first_star_expanded": 79,
+        "necessary": 5,
+        "peak": 9
+      }
+    ],
+    "12": [
+      {
+        "balanced_departures": [
+          13
+        ],
+        "edits": 286,
+        "first_star_expanded": 63,
+        "necessary": 9,
+        "peak": 13
+      },
+      {
+        "balanced_departures": [
+          13
+        ],
+        "edits": 286,
+        "first_star_expanded": 223,
+        "necessary": 9,
+        "peak": 13
+      },
+      {
+        "balanced_departures": [
+          13
+        ],
+        "edits": 286,
+        "first_star_expanded": 171,
+        "necessary": 9,
+        "peak": 13
+      }
+    ]
+  }
+}
