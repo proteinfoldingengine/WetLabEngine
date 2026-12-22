@@ -1,0 +1,180 @@
+{
+  "X43C": {
+    "cases": 317,
+    "p3_full_exchange": [
+      {
+        "compatible": 0,
+        "eligible": 12,
+        "n": 4
+      },
+      {
+        "compatible": 9,
+        "eligible": 30,
+        "n": 5
+      },
+      {
+        "compatible": 27,
+        "eligible": 60,
+        "n": 6
+      }
+    ]
+  },
+  "X45_changed_destination": {
+    "common": 0,
+    "covers_each_endpoint": 12,
+    "cycles": [
+      {
+        "adjacent": [],
+        "bad_starts": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "beginning": 229,
+        "changed": 468,
+        "edits": 1392,
+        "endpoint_label_intersections": {
+          "1": 96,
+          "2": 48
+        },
+        "gamma": 6,
+        "prefix": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "suffix": [
+          0,
+          2,
+          7,
+          9
+        ],
+        "through": 1129
+      }
+    ],
+    "edits": 1392,
+    "owner": [
+      6,
+      1,
+      8,
+      3,
+      10,
+      5,
+      2,
+      7,
+      4,
+      9,
+      0,
+      11
+    ],
+    "post_edit_covers": [
+      12,
+      138
+    ],
+    "post_edit_tau": {
+      "3": 396,
+      "4": 996
+    },
+    "rho": 42,
+    "roots": 483
+  },
+  "X46": {
+    "common": 256,
+    "covers_each_endpoint": 900,
+    "cycles": [
+      {
+        "adjacent": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "bad_starts": [],
+        "changed": 506,
+        "edits": 1464,
+        "gamma": 0
+      },
+      {
+        "adjacent": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "bad_starts": [],
+        "changed": 506,
+        "edits": 1464,
+        "gamma": 0
+      }
+    ],
+    "edits": 2928,
+    "owner": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      0,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      8
+    ],
+    "post_edit_covers": [
+      900,
+      1130
+    ],
+    "post_edit_tau": {
+      "3": 2536,
+      "4": 392
+    },
+    "rho": 14,
+    "roots": 562
+  },
+  "alternating": {
+    "adjacent": [],
+    "bad_starts": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "compatible": 62,
+    "covers": 66,
+    "gamma": 4
+  },
+  "overlap": {
+    "adjacent": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "bad_starts": [
+      0,
+      1
+    ],
+    "compatible": 61,
+    "covers": 65,
+    "gamma": 4
+  }
+}
