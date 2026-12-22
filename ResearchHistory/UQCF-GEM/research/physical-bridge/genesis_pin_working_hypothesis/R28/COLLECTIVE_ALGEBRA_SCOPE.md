@@ -1,0 +1,3 @@
+# Q02-R28-COLLECTIVE-ALGEBRA · scope
+
+Test the three impossible-label inputs of [232](https://github.com/proteinfoldingengine/WetLabEngine/blob/0eae550d1856e73fbb347e1e0a2d50fb13bb2e0a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SILENT_RETENTION.md) against every proper unital complex *-subalgebra of the pointer. Attempt to certify that every such algebra loses at least 10⁻⁶ trace distance on some edge while two edges fit exactly. Check kernel freedom, alternative choices of substructure, and coexistence with silence. Reject on any common optimal proper algebra. No preferred partition, occurrence, product closure of physical access, or operational receiver inferred.
