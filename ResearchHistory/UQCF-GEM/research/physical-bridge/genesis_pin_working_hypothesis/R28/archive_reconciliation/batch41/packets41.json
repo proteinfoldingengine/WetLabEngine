@@ -1,0 +1,24 @@
+{
+  "archive_snapshot": "https://github.com/proteinfoldingengine/WetLabEngine/commit/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0",
+  "center_access_growth": {
+    "original_result_sha256": "329ee9436730c8057496ff162205205a75bf45237ffe7e276a5072fc65669e66",
+    "original_review_hashes_matched": 5,
+    "original_scientific_head": "https://github.com/proteinfoldingengine/WetLabEngine/commit/e3e156d63c0fa505d36c4d2eba7e62fcac124784",
+    "original_source_occurrences": 9,
+    "repaired_result_sha256": "52b5f2a378de97c759a5ed48b868c862aed6f51cb7c80f375282e896c179ac14",
+    "source_parent": "https://github.com/proteinfoldingengine/WetLabEngine/commit/d63aea606eb9e73bab812aef2934f799f3bb281a"
+  },
+  "center_growth_law_screen": {
+    "nonliteral_wording": [
+      "3.1 subset symbols",
+      "3.4 declare vs derive"
+    ],
+    "only_change": "repair notice",
+    "original_result_sha256": "438e7283acd01903c204ba2119ec3b320a7723e379cd9a62d81dcd8ac2e60cf3",
+    "original_review_hashes_matched": 5,
+    "original_scientific_head": "https://github.com/proteinfoldingengine/WetLabEngine/commit/8667d59b5b067be3d8936794e3d3e167ecf374f7",
+    "original_source_occurrences": 16,
+    "repaired_result_sha256": "02c35ab1cc96f6f13abb3537d2d4be94e365bf45fea90edbfb1ff7c5ca268262",
+    "source_parent": "https://github.com/proteinfoldingengine/WetLabEngine/commit/560731329e33ee2ed85b4c38103c3b16ce15353f"
+  }
+}
