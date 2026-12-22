@@ -1,0 +1,361 @@
+{
+  "totals": {
+    "infeasible": 2810,
+    "unit_tests": 11134,
+    "trees": 162,
+    "attained": 754,
+    "with_spare": 221,
+    "disconnected": 468,
+    "states": 1471554,
+    "exact_edges": 8264880,
+    "components": 1898
+  },
+  "classes": "Endpoint class counts by allowed mask. Bit 0 is root, other bits follow internal preorder. Only mask 0 tested when exact-connected.",
+  "balanced_four_leaf_examples": [
+    {
+      "k": 2,
+      "q": [
+        1,
+        2,
+        1
+      ],
+      "width": 2,
+      "states": 18,
+      "exact_edges": 20,
+      "classes": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "k": 2,
+      "q": [
+        1,
+        2,
+        2
+      ],
+      "width": 2,
+      "states": 4,
+      "exact_edges": 0,
+      "classes": [
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "k": 3,
+      "q": [
+        1,
+        2,
+        1
+      ],
+      "width": 2,
+      "states": 1092,
+      "exact_edges": 3510,
+      "classes": [
+        1
+      ]
+    },
+    {
+      "k": 3,
+      "q": [
+        1,
+        2,
+        2
+      ],
+      "width": 2,
+      "states": 324,
+      "exact_edges": 648,
+      "classes": [
+        1
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "leaves": 1,
+      "k": 1,
+      "infeasible": 0,
+      "unit_tests": 0,
+      "trees": 1,
+      "attained": 1,
+      "with_spare": 0,
+      "disconnected": 0,
+      "states": 1,
+      "exact_edges": 0,
+      "components": 1
+    },
+    {
+      "leaves": 1,
+      "k": 2,
+      "infeasible": 0,
+      "unit_tests": 0,
+      "trees": 1,
+      "attained": 1,
+      "with_spare": 1,
+      "disconnected": 0,
+      "states": 1,
+      "exact_edges": 0,
+      "components": 1
+    },
+    {
+      "leaves": 1,
+      "k": 3,
+      "infeasible": 0,
+      "unit_tests": 0,
+      "trees": 1,
+      "attained": 1,
+      "with_spare": 1,
+      "disconnected": 0,
+      "states": 1,
+      "exact_edges": 0,
+      "components": 1
+    },
+    {
+      "leaves": 1,
+      "k": 4,
+      "infeasible": 0,
+      "unit_tests": 0,
+      "trees": 1,
+      "attained": 1,
+      "with_spare": 1,
+      "disconnected": 0,
+      "states": 1,
+      "exact_edges": 0,
+      "components": 1
+    },
+    {
+      "leaves": 2,
+      "k": 1,
+      "infeasible": 1,
+      "unit_tests": 0,
+      "trees": 1,
+      "attained": 1,
+      "with_spare": 0,
+      "disconnected": 0,
+      "states": 1,
+      "exact_edges": 0,
+      "components": 1
+    },
+    {
+      "leaves": 2,
+      "k": 2,
+      "infeasible": 0,
+      "unit_tests": 1,
+      "trees": 1,
+      "attained": 2,
+      "with_spare": 1,
+      "disconnected": 1,
+      "states": 9,
+      "exact_edges": 8,
+      "components": 3
+    },
+    {
+      "leaves": 2,
+      "k": 3,
+      "infeasible": 0,
+      "unit_tests": 0,
+      "trees": 1,
+      "attained": 2,
+      "with_spare": 2,
+      "disconnected": 0,
+      "states": 49,
+      "exact_edges": 96,
+      "components": 2
+    },
+    {
+      "leaves": 2,
+      "k": 4,
+      "infeasible": 0,
+      "unit_tests": 0,
+      "trees": 1,
+      "attained": 2,
+      "with_spare": 2,
+      "disconnected": 0,
+      "states": 225,
+      "exact_edges": 688,
+      "components": 2
+    },
+    {
+      "leaves": 3,
+      "k": 1,
+      "infeasible": 6,
+      "unit_tests": 0,
+      "trees": 2,
+      "attained": 2,
+      "with_spare": 0,
+      "disconnected": 0,
+      "states": 2,
+      "exact_edges": 0,
+      "components": 2
+    },
+    {
+      "leaves": 3,
+      "k": 2,
+      "infeasible": 2,
+      "unit_tests": 12,
+      "trees": 2,
+      "attained": 6,
+      "with_spare": 2,
+      "disconnected": 4,
+      "states": 66,
+      "exact_edges": 96,
+      "components": 10
+    },
+    {
+      "leaves": 3,
+      "k": 3,
+      "infeasible": 0,
+      "unit_tests": 6,
+      "trees": 2,
+      "attained": 8,
+      "with_spare": 6,
+      "disconnected": 2,
+      "states": 1106,
+      "exact_edges": 3360,
+      "components": 18
+    },
+    {
+      "leaves": 3,
+      "k": 4,
+      "infeasible": 0,
+      "unit_tests": 0,
+      "trees": 2,
+      "attained": 8,
+      "with_spare": 8,
+      "disconnected": 0,
+      "states": 14370,
+      "exact_edges": 67104,
+      "components": 8
+    },
+    {
+      "leaves": 4,
+      "k": 1,
+      "infeasible": 35,
+      "unit_tests": 0,
+      "trees": 5,
+      "attained": 5,
+      "with_spare": 0,
+      "disconnected": 0,
+      "states": 5,
+      "exact_edges": 0,
+      "components": 5
+    },
+    {
+      "leaves": 4,
+      "k": 2,
+      "infeasible": 19,
+      "unit_tests": 112,
+      "trees": 5,
+      "attained": 21,
+      "with_spare": 5,
+      "disconnected": 16,
+      "states": 541,
+      "exact_edges": 1080,
+      "components": 39
+    },
+    {
+      "leaves": 4,
+      "k": 3,
+      "infeasible": 5,
+      "unit_tests": 98,
+      "trees": 5,
+      "attained": 35,
+      "with_spare": 21,
+      "disconnected": 14,
+      "states": 24581,
+      "exact_edges": 100320,
+      "components": 105
+    },
+    {
+      "leaves": 4,
+      "k": 4,
+      "infeasible": 0,
+      "unit_tests": 35,
+      "trees": 5,
+      "attained": 40,
+      "with_spare": 35,
+      "disconnected": 5,
+      "states": 805381,
+      "exact_edges": 4993776,
+      "components": 155
+    },
+    {
+      "leaves": 5,
+      "k": 1,
+      "infeasible": 210,
+      "unit_tests": 0,
+      "trees": 14,
+      "attained": 14,
+      "with_spare": 0,
+      "disconnected": 0,
+      "states": 14,
+      "exact_edges": 0,
+      "components": 14
+    },
+    {
+      "leaves": 5,
+      "k": 2,
+      "infeasible": 144,
+      "unit_tests": 990,
+      "trees": 14,
+      "attained": 80,
+      "with_spare": 14,
+      "disconnected": 66,
+      "states": 4846,
+      "exact_edges": 12288,
+      "components": 166
+    },
+    {
+      "leaves": 5,
+      "k": 3,
+      "infeasible": 64,
+      "unit_tests": 1200,
+      "trees": 14,
+      "attained": 160,
+      "with_spare": 80,
+      "disconnected": 80,
+      "states": 574046,
+      "exact_edges": 2943840,
+      "components": 572
+    },
+    {
+      "leaves": 6,
+      "k": 1,
+      "infeasible": 1302,
+      "unit_tests": 0,
+      "trees": 42,
+      "attained": 42,
+      "with_spare": 0,
+      "disconnected": 0,
+      "states": 42,
+      "exact_edges": 0,
+      "components": 42
+    },
+    {
+      "leaves": 6,
+      "k": 2,
+      "infeasible": 1022,
+      "unit_tests": 8680,
+      "trees": 42,
+      "attained": 322,
+      "with_spare": 42,
+      "disconnected": 280,
+      "states": 46266,
+      "exact_edges": 142224,
+      "components": 750
+    }
+  ]
+}
