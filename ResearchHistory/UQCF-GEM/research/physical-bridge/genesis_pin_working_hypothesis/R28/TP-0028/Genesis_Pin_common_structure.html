@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Genesis Pin · TP-0028 · Informational relationships recover their own underlying structure</title>
+<style>
+:root{--ink:#152e41;--dim:#43606e;--teal:#00655b;--mint:#dcf0e9;--sep:#c2d3d2;--gold:#874211;--light:#ffeedc}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{background:#fbfaf6;margin:0;color:var(--ink);font:17px/1.58 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main{max-width:925px;margin:auto;padding:30px clamp(16px,4.6vw,45px)}
+header{border-top:5px solid var(--teal);padding:18px 0}
+section,footer{padding:24px 0;border-top:1px solid var(--sep)}
+h1,h2,h3,.display{font:normal 26px/1.12 Georgia,serif;letter-spacing:-.02em;margin:14px 0}
+h1{font-size:clamp(38px,6vw,60px)}h2{font-size:clamp(27px,4vw,35px)}h3{font-size:23px}
+p{margin:.75em 0}.lead{font-size:clamp(18px,2.6vw,22px);line-height:1.45}
+.tag{font:720 12px/1.46 system-ui;letter-spacing:.085em;color:var(--teal);text-transform:uppercase}
+.mast,.controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.mast{justify-content:space-between}
+.note,footer{color:var(--dim);font-size:14px}a,summary{color:var(--teal)}
+a{overflow-wrap:anywhere}.good,.caution,.formula{background:var(--mint);border-left:4px solid var(--teal);padding:13px 16px;margin:14px 0}
+.caution{background:var(--light);border-color:var(--gold)}
+.formula{background:#e9eff2;border-color:#36637a;font:19px/1.55 Georgia,serif;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:12px;margin:18px 0}
+.card,.panel{background:white;border:1px solid var(--sep);border-radius:8px;padding:15px}
+.display{display:block;font-size:30px;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px;margin:14px 0}
+th,td{text-align:left;padding:9px;border-bottom:1px solid var(--sep);vertical-align:top}
+thead th{background:var(--ink);color:white}tbody tr:nth-child(even){background:#edf3ef}
+select,button{font:600 16px/1.28 system-ui;padding:8px 10px;border-radius:5px;min-height:42px;color:var(--ink);background:#fff;border:1px solid #6a958f;max-width:100%;cursor:pointer}
+select{padding:8px}button{padding:7px 12px}button[aria-pressed=true]{background:var(--teal);color:white}
+:focus-visible{outline:3px solid #a75017;outline-offset:3px}
+.ok,.no{font-weight:650;color:var(--teal)}.no{color:var(--gold)}
+details{padding:14px 0;border-bottom:1px solid var(--sep)}summary{font-weight:680;cursor:pointer}
+code{overflow-wrap:anywhere}ul,ol{padding-left:22px}li{margin-bottom:8px}
+.grid{display:grid;grid-template-columns:42px repeat(12,minmax(0,1fr));gap:3px;margin:14px 0;text-align:center;font-size:clamp(12px,2.2vw,16px)}
+.grid span,.grid b{padding:7px 0;border-radius:3px}.grid span{font-size:.87em;color:var(--dim)}
+.grid .low{color:var(--gold);background:var(--light)}.grid .high{color:var(--teal);background:var(--mint)}.grid .all{background:var(--teal);color:white}
+@media(max-width:600px){body{font-size:16px}.grid{gap:1px;grid-template-columns:31px repeat(12,minmax(0,1fr))}th,td{padding:7px 4px;font-size:13px}.panel{padding:10px}.cards{gap:7px}.display{display:inline;font-size:23px;margin-right:10px}}
+@media print{main{padding:0}body{background:white;font-size:11pt}.panel{display:none}h2,h3,summary{break-after:avoid}.cards,table,.good,.caution{break-inside:avoid}*{print-color-adjust:exact}}
+
+.controls{margin:10px 0}
+.measure{display:grid;grid-template-columns:65px 1fr 82px;align-items:center;font-size:15px;margin:7px 0;gap:6px}
+.val{font-variant-numeric:tabular-nums;text-align:right}.base{background:#e9efef;height:20px;border-radius:4px;overflow:hidden}
+.bar{display:block;background:var(--teal);height:100%}#barB{background:#285981}
+#pos{width:100%;accent-color:var(--teal);height:28px;margin:0}#what{font-weight:600}
+sup,sub{line-height:0}h3{margin-top:22px}
+</style></head>
+<body><main>
+<header>
+<div class="mast tag"><span>Genesis Pin · Mathematical research note</span><span>22 December 2026</span></div>
+<h1>TP-0028 · Informational relationships recover their own underlying structure</h1>
+<p class="lead">Two unlabeled model records identify a common two-dimensional part. Its total weight stays at 1/24. The way that weight is distributed changes, and it reproduces the two original input states.</p>
+<p>They also identify two tests whose probabilities must change in opposite directions. A counterexample shows why these conclusions leave the original physical receiver unidentified.</p>
+<p class="note">Conditional mathematical result · Independent external review pending at submission · No experimental observation or adoption claimed</p>
+</header>
+<section>
+<div class="tag">01 &nbsp; / &nbsp; What was withheld</div>
+<h2>Start with the records alone</h2>
+<p>The earlier analysis supplied one information-preserving transformation and a division into record, hidden pointer and old carrier. This time, the reconstruction receives just two positive, trace-one matrices, M₀ and M₁. It has no labels for the parts, no prescribed transformation and no response operator.</p>
+<p>These are the complete visible states calculated from the prior model. They include the joint information about the record and the old carrier. The two matrices share a common coordinate system. Their joint occupied space has dimension six. Its remaining unused surroundings can be deleted.</p>
+<div class="cards">
+<div class="card"><span class="display">2 + 4</span>The six occupied dimensions split uniquely into two indivisible common parts.</div>
+<div class="card"><span class="display">1 / 24</span>Both records assign the same weight to the smaller part.</div>
+<div class="card"><span class="display">2 inputs</span>Normalizing the smaller part recovers both input matrices in one basis.</div>
+</div>
+<p>To find the parts, diagonalize the difference M₁ − M₀ on the occupied space. Join two of its eigenvectors if M₀ has a nonzero entry between them. The six eigenvalues are distinct, so each vector is determined up to its phase. The graph has one connected pair and a separate connected group of four. Grouping by these connections gives the same result after a common change of coordinates.</p>
+<div class="good"><strong>What the result means.</strong> There is a preferred decomposition into alternative subspaces, written as a direct sum. This is weaker than identifying two physical subsystems with independently meaningful observables, which requires a tensor product.</div>
+<details><summary>How the two original states are recovered</summary>
+<p>Let E project onto the two-dimensional part. Compute pᵢ = Tr(E Mᵢ) and compress to ρᵢ = E Mᵢ E / pᵢ on that part. Both p values equal 1/24. The matrix on the line through ρ₀ and ρ₁ with smallest purity Tr(ρ²) fixes a basis through its two distinct eigenvalues. Order the larger first and choose the phase making the first off-diagonal entry real and negative. The recovered matrices have the form</p>
+<div class="formula">B(c) = ((a, c), (c, b))<br>a = 9/14, &nbsp; b = 5/14<br>c₀ = −√12 / 14, &nbsp; c₁ = −6/14.</div>
+<p>The numbers agree with the input pair from the previous model. The reconstruction computes them before making the comparison. Using the original encoding on these recovered states supplies one common representation of the two observed matrices. Nothing here identifies one unique physical implementation or specifies how it would act on other inputs.</p>
+</details>
+<details><summary>Exact proof of the unique two-dimensional part</summary>
+<p>Use the source only to prove the structure of the two input matrices to the reconstruction. Write its two isometry columns as sums over three hidden pointer labels p = z, x, u, with visible vectors v<sub>pi</sub> for i = 0, 1. Order the six columns of V as z0, z1, x0, x1, u0, u1. The source depolarizing law N(X) = 7X/8 + Tr(X)I/24 and the two old tags n and z with overlap 1/√3 give</p>
+<div class="formula">M(c) = V (I₃ ⊗ B(c)) V†.<br>24 V†V has diagonal (1, 1, 22, 1, 1, 22). Its only off-diagonal pair is 7√3 between x0 and u1.</div>
+<p>Thus V has full column rank. The z columns, after normalization, give B(c)/24 as one block. On the complement order x0, u1 before x1, u0. Use an orthonormal basis from the polar decomposition of those columns. Define G = ((22, 7√3), (7√3, 22)), A = diag(a,b) and C = diag(b,a). The four-dimensional block of 24M has diagonal blocks √G A √G and C, with off-diagonal blocks c√G.</p>
+<p>Put d = c₀ − c₁. The six eigenvalues of M₁ − M₀ are ±d/24, ±d√(22 − 7√3)/24 and ±d√(22 + 7√3)/24. Any projector commuting with both records must select some of these distinct eigenlines. It cannot separate two lines joined by a nonzero matrix entry of M₀.</p>
+<p>In the smaller block the two lines are joined because a ≠ b. In the larger block let g and h be the eigenvalues of G. Each g has two lines distinguished by a sign. In the eigenbasis of the difference, the entry of 24M₀ between opposite signs of the same g has magnitude (g − 1)/4. Between different g and h its magnitude is |a − b| |√(gh) ± 1|/4. All are nonzero. There are no links between the two blocks. This proves uniqueness on the occupied space.</p>
+</details>
+</section>
+<section>
+<div class="tag">02 &nbsp; / &nbsp; Consequences that follow from the two matrices</div>
+<h2>Two ways to tell the records apart</h2>
+<p>Draw the straight line through the two records. Extend it in both directions until the matrix would cease to be positive. The endpoints A and B are mathematical limits. No clock, sequence of measurements or intervening physical process is needed.</p>
+<p>Each endpoint occupies three dimensions. Their occupied spaces have no nonzero vector in common, although they are not orthogonal. Test A projects onto the directions unavailable to B inside the six-dimensional space. Test B reverses the roles. Each test can be defined from the matrices alone.</p>
+<table><thead><tr><th>Model probability</th><th>Record 0</th><th>Record 1</th><th>Second / first</th></tr></thead>
+<tbody><tr><td>Test A</td><td>4.6366%</td><td>1.0122%</td><td>0.218305</td></tr><tr><td>Test B</td><td>14.5388%</td><td>18.1632%</td><td>1.249294</td></tr></tbody></table>
+<div class="panel" id="lab" hidden>
+<div class="mast"><label for="pos"><strong>Explore the line</strong></label><span id="what"></span></div>
+<div class="controls"><button id="aa">Endpoint A</button><button id="r0">Record 0</button><button id="r1">Record 1</button><button id="bb">Endpoint B</button></div>
+<input id="pos" type="range" min="0" max="1" step="any">
+<div aria-live="polite">
+<div class="measure"><span>Test A</span><div class="base"><span class="bar" id="barA"></span></div><span id="valA" class="val"></span></div>
+<div class="measure"><span>Test B</span><div class="base"><span class="bar" id="barB"></span></div><span id="valB" class="val"></span></div>
+</div><div class="note">Each bar runs from 0 to 20%. These are separate yes-or-no tests, so their probabilities need not sum to one. Moving the slider changes the comparison point only.</div></div>
+<div class="good"><strong>The stronger result.</strong> Split each endpoint into any number of positive contributions. Compare a contribution using the same mixing weights as the original records. Every nonzero contribution must change at least one of the two readings. The corresponding ratios are the same for every contribution whenever the denominator is positive.</div>
+<details open><summary>Why no nonzero contribution can remain unchanged across the whole line</summary>
+<p>Write M(s) = M₀ + s(M₁ − M₀). The allowed interval runs from approximately −4.011322 to 1.279271. In the derived two-dimensional representation the endpoints have c = ±√(ab). The congruence using V in Section 1 preserves positivity in both directions because V has full column rank. It triples the rank. Thus each endpoint has rank three, and their sum has rank six.</p>
+<p>Write Mᵢ = (1 − qᵢ) A + qᵢ B, where qᵢ = (1 − cᵢ/√(ab))/2. Then q₀ ≈ 0.758199 and q₁ ≈ 0.947214. Let P be the projection onto the occupied space, with P<sub>A</sub> and P<sub>B</sub> the endpoint support projections. The two tests are E<sub>A</sub> = P − P<sub>B</sub> and E<sub>B</sub> = P − P<sub>A</sub>.</p>
+<p>Choose positive X ≤ A and Y ≤ B. For X ≠ 0, Tr(E<sub>A</sub>X) is positive. Otherwise X would be supported in the intersection, which is zero. Also Tr(E<sub>A</sub>Y) = 0. For the contribution (1 − qᵢ)X + qᵢY the test-A probability is therefore (1 − qᵢ)Tr(E<sub>A</sub>X). The test-B probability is qᵢTr(E<sub>B</sub>Y). These formulas give the table’s ratios and prove the assertion even if just one of X,Y is nonzero.</p>
+<p>Conversely, if two endpoint supports intersect, a sufficiently small multiple of a projector onto a common direction can be subtracted from both. That gives an unchanged contribution. This proves the exact criterion for this kind of decomposition.</p>
+</details>
+<div class="caution"><strong>Important restriction.</strong> The contribution and its remainder must stay positive on the entire line segment when mixed with the same weights. If the two interior records can be decomposed independently, they both contain a small multiple of the same identity on their shared support. That contribution can stay unchanged. The visible matrices alone cannot impose full-line consistency on an arbitrary unseen mechanism.</div>
+<details><summary>A quantitative check using only the original record difference</summary>
+<p>Let D = M₁ − M₀ and m = 2√(ab). For every positive X ≤ A and Y ≤ B, the record difference obeys</p>
+<div class="formula">Tr(DX) ≤ −(md/24) Tr(X)<br>Tr(DY) ≥ (md/24) Tr(Y).</div>
+<p>The sharp coefficient is about 0.00723271. This is a signed comparison, not a probability. The smaller two-dimensional block attains equality. To check the other block use the G of Section 1 and write L = diag(√a,√b), N = diag(√b,√a). The two endpoint ranges there are the images of the stacked matrices (√G L, ±N)ᵀ, meaning upper block √G L and lower block ±N. The required inequality follows from</p>
+<div class="formula">L G N + N G L − m (L G L + N²) ≥ 0.</div>
+<p>Its diagonal entries are 21bm and 21am. The determinant is 4899/98. Both eigenvalues are positive. Combining the two endpoint bounds gives Tr(D(X₁−X₀)) ≥ (d²/24)(Tr X + Tr Y), where Xᵢ is the contribution at record i.</p>
+</details>
+</section>
+<section>
+<div class="tag">03 &nbsp; / &nbsp; When a common map follows</div>
+<h2>One test for a common occupied space</h2>
+<p>The next argument adds information about the whole system. Assume a visible space and a three-dimensional hidden factor. Let G₀,G₁ be any normalized positive whole states reducing to M₀,M₁. They may initially come from independent maps. Form T = (G₀ + G₁)/2.</p>
+<div class="formula">δ = 1 − 3 Tr(T²) + 2 Tr(T³).</div>
+<p>If δ is zero, both states occupy one two-dimensional space. If the first state also has purity 65/98, the two states admit one common information-preserving linear representation of the original inputs. Neither a particular representation nor its physical execution is determined.</p>
+<details><summary>Proof of the shared representation and hidden-direction result</summary>
+<p>The expression δ is six times the sum of all products of three distinct indexed eigenvalues of T. Positivity makes δ = 0 equivalent to rank at most two. The visible average has rank six, and tracing a three-dimensional factor can increase rank by at most threefold. Thus T has rank exactly two, and both whole states have that same support.</p>
+<p>Choose an orthonormal basis of this support. Collect the three visible slices of each basis vector as the six columns of a matrix W. The visible average has rank six, forcing W to have full column rank. The visible line then has the form W (C(s) ⊗ I₃) W†, where C(s) represents the whole line on the common support. Positivity is equivalent in both descriptions, and ranks differ by a factor of three. Hence both visible endpoints lift to pure whole states.</p>
+<p>Let h be the squared overlap of the pure endpoint vectors. The q₀ mixture has purity (1 − q₀)² + q₀² + 2q₀(1 − q₀)h. Setting that purity to 65/98 fixes the squared overlap at 4/49. The original vectors (√a, ±√b) have exactly this squared overlap. Choose phases to match their inner products. Equal Gram matrices give a common isometry taking both input vectors to the whole endpoint vectors. Their mixtures give G₀ and G₁.</p>
+<p>At either lifted endpoint the hidden marginal has three positive eigenvalues, each at least 1/24, by the equal nonzero spectra of the two reductions of a pure vector and the source Gram matrix. For any nonzero hidden effect F with 0 ≤ F ≤ I, the two visible contributions obtained by conditioning without renormalizing have traces at least Tr(F)/24. Section 2 now gives both ratios for every such effect and a signed change at least d² Tr(F)/288. For a rank-one projector this is approximately 0.000113924. The bound is sharp in the original hidden z direction.</p>
+</details>
+<p>The whole-state test is an extra condition. Two independent alternatives in the verifier match their respective visible matrices and input spectra, yet both make the original named reading zero. In the recorded numerical realization their average has rank four and δ ≈ 0.01192. The value of δ can vary with the eigensolver’s choice of eigenvectors. Neither their spectra nor their individual visible matches enforce a common map.</p>
+</section>
+<section>
+<div class="tag">04 &nbsp; / &nbsp; Counterexample</div>
+<h2>The original receiver can still be silent</h2>
+<p>Erase the distinction between the visible record R and old carrier O, keeping their combined state. The same abstract information can be divided back into R and O in two different ways. One division gives the earlier nonzero response. Another gives zero. Even the pointer and old-carrier states separately agree on both inputs.</p>
+<table><thead><tr><th>Property</th><th>Original division</th><th>Alternative</th></tr></thead>
+<tbody><tr><td>Visible common part</td><td>1/24</td><td>1/24</td></tr>
+<tr><td>Pointer and old-carrier ranks</td><td>3 and 2</td><td>3 and 2</td></tr>
+<tr><td>Joint pointer–old rank</td><td>6</td><td>3</td></tr>
+<tr><td>Original named probability</td><td>17/4032</td><td>0</td></tr></tbody></table>
+<p>This changes which observable counts as a local old-carrier test. The complete visible matrices agree up to a single common unitary change of coordinates. Holding the original subsystem labels fixed would distinguish these realizations. This is why the earlier positive bound and the counterexample are consistent.</p>
+<details><summary>Construction preserving the two marginals</summary>
+<p>Use the source labels z, x, u. Let n = (z+x+u)/√3 and σ = a[n] + b[z], where [w] projects onto w. Replace each visible vector v<sub>pi</sub> by r<sub>pi</sub> ⊗ t<sub>p</sub> with unit old tags. Choose t<sub>z</sub> = z and require</p>
+<div class="formula">(29/2)[t<sub>x</sub>] + (17/2)[t<sub>u</sub>] = 24σ − [z].</div>
+<p>The right side is positive on its two-dimensional support and has trace 23. A square-root factor can be rotated so its two column norms squared are 29/2 and 17/2, since these lie between its two eigenvalues. The normalized columns are the tags. Their squared overlap, from the determinant, is 8893/24157.</p>
+<p>Use the original six-vector Gram for the record vectors r except that its x0,u1 entry is divided by the tag overlap, with the conjugate entry adjusted too. The new Gram stays positive definite because the squared tag overlap exceeds (21/(22√3))². The six product vectors then restore the entire original Gram. A single visible unitary maps the old vectors to these new ones, preserving the pointer channel for all inputs.</p>
+<p>The pointer populations on the input line are (1, 29/2, 17/2)/24. Therefore the old marginal is σ. But pointer z is paired exclusively with old z, and the inherited effect on O annihilates z. Its joint probability is zero. The six record vectors are independent, while only three pointer–old products occur. This gives the ranks in the table for the two strictly mixed inputs.</p>
+</details>
+</section>
+<section>
+<div class="tag">05 &nbsp; / &nbsp; Independent finite comparison</div>
+<h2>How much organization can one graph recover?</h2>
+<p>From the prior binary examples retain just the graph of pairs differing at eight positions. Randomly permute the state names. In both examples, 471 of 483 vertices belong to an edge. All 471 have different counts of closed walks of length six. This distinguishes them using the graph alone.</p>
+<p>Within the earlier class of representations by distinct subsets of at most four of twelve positions, the graph also determines all 471 active assignments up to a renaming of positions. Twelve vertices are isolated. Their assignments remain ambiguous. Eight of them differ between our two examples despite identical graphs.</p>
+<details><summary>Recovery and uniqueness checks</summary>
+<p>An edge forces two disjoint four-element sets. If two active sets overlap in t positions, the number of common neighbors is at most the number of four-element subsets of 4+t positions. More than 15 common neighbors forces overlap three. More than five forces overlap at least two.</p>
+<p>Join pairs passing the first test. Every clique of six or more vertices must share a triple. Otherwise its four-sets lie in a single five-set, allowing only five vertices. The verifier finds 220 maximal cliques of size at least six. Any two share at most one vertex, so they cannot come from the same triple, which admits at most nine extensions. Every active vertex belongs to four cliques, exhausting its triples.</p>
+<p>Two recovered triples overlap in two positions if every cross-pair of their extensions has more than five common neighbors. For necessity of that overlap, if the triples shared at most one position we could choose two different extensions outside both triples, since each has at least six choices. The resulting pair would fail the test. The observed 2,970 links exhaust the possible pairs sharing two positions. Large cliques then recover 66 pairs and finally 12 individual positions. The verifier checks all reconstructed edges and compares the columns to both originals only after reconstruction.</p>
+</details>
+<p class="note">This comparison shows what a different relational record can determine. There is no demonstrated equivalence between the graph and the quantum model.</p>
+</section>
+<section>
+<div class="tag">06 &nbsp; / &nbsp; Remaining question</div>
+<h2>What fixes the physical division?</h2>
+<p>The records determine an internal distinction with observable mathematical consequences. They still allow a different assignment of physical parts. The next test is whether another already inherited relationship can exclude the silent assignment without identifying the receiver or requiring the desired response in advance.</p>
+<p>This work assumes finite quantum states, positivity, a common coordinate space and the exact pair of calculated matrices. It does not establish that the smaller archived set of scalar readings suffices. Exact zeros in a matrix and exact ranks are sensitive to perturbations. The verifier’s numerical tolerances are computational checks, not experimental error guarantees.</p>
+</section>
+<footer>
+<p><strong>Research trail.</strong> <a href="https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7957731220">Joint question</a> · <a href="https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py">Source model</a> · <a href="https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7958665809">Review of §5.6.55</a> · <a href="https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7959497848">Review of §5.6.56</a>. These reviews cover earlier results. The latter’s mixed counterexample uses the equal mixture I/2. Neither review covers the present proof.</p>
+<p>Run <code>python3 Genesis_Pin_common_structure.py</code> with NumPy and assertions enabled. The script reproduces the previous two-input fixture, matrix tests, alternative divisions and shuffled graph recovery. It makes no network requests. The interactive example uses the calculated endpoint probabilities.</p>
+</footer></main>
+<script>
+(()=>{
+const el=id=>document.getElementById(id);
+const q=[0,(1+Math.sqrt(12/45))/2,(1+6/Math.sqrt(45))/2,1];
+const ids=['aa','r0','r1','bb'];
+function draw(t){
+ el('pos').value=String(t);
+ el('what').textContent='B weight '+(t*100).toFixed(3)+'%';
+ ids.forEach((id,i)=>el(id).setAttribute('aria-pressed',String(Math.abs(t-q[i])<1e-9)));
+ for(const [key,f] of [['A',1-t],['B',t]]){
+   const p=0.1917540759320489*f;
+   el('bar'+key).style.width=(500*p)+'%';
+   el('val'+key).textContent=(100*p).toFixed(4)+'%';
+ }
+}
+ids.forEach((id,i)=>el(id).onclick=()=>draw(q[i]));
+el('pos').oninput=()=>draw(Number(el('pos').value));
+draw(q[1]);el('lab').hidden=false;
+})();
+</script></body></html>
