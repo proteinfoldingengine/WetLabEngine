@@ -1,0 +1,200 @@
+{
+  "four_labels": {
+    "exact_families": 6581,
+    "critical": 16,
+    "weight_above_one": 6405,
+    "mixed_above_one": 6315,
+    "retirements": 22921,
+    "individual_edits": 86046
+  },
+  "example": {
+    "copy_first": [
+      [
+        "start",
+        [
+          "abcd",
+          "d",
+          "ac",
+          "ab",
+          "bc"
+        ],
+        3
+      ],
+      [
+        "1-a",
+        [
+          "bcd",
+          "d",
+          "ac",
+          "ab",
+          "bc"
+        ],
+        3
+      ],
+      [
+        "1-d",
+        [
+          "bc",
+          "d",
+          "ac",
+          "ab",
+          "bc"
+        ],
+        3
+      ],
+      [
+        "5+a",
+        [
+          "bc",
+          "d",
+          "ac",
+          "ab",
+          "abc"
+        ],
+        3
+      ],
+      [
+        "5+d",
+        [
+          "bc",
+          "d",
+          "ac",
+          "ab",
+          "abcd"
+        ],
+        3
+      ],
+      [
+        "1-c",
+        [
+          "b",
+          "d",
+          "ac",
+          "ab",
+          "abcd"
+        ],
+        3
+      ],
+      [
+        "4+c",
+        [
+          "b",
+          "d",
+          "ac",
+          "abc",
+          "abcd"
+        ],
+        3
+      ],
+      [
+        "4+d",
+        [
+          "b",
+          "d",
+          "ac",
+          "abcd",
+          "abcd"
+        ],
+        3
+      ]
+    ],
+    "release_first": [
+      [
+        "start",
+        [
+          "abcd",
+          "d",
+          "ac",
+          "ab",
+          "bc"
+        ],
+        3
+      ],
+      [
+        "5+a",
+        [
+          "abcd",
+          "d",
+          "ac",
+          "ab",
+          "abc"
+        ],
+        2
+      ],
+      [
+        "5+d",
+        [
+          "abcd",
+          "d",
+          "ac",
+          "ab",
+          "abcd"
+        ],
+        2
+      ],
+      [
+        "1-a",
+        [
+          "bcd",
+          "d",
+          "ac",
+          "ab",
+          "abcd"
+        ],
+        2
+      ],
+      [
+        "1-d",
+        [
+          "bc",
+          "d",
+          "ac",
+          "ab",
+          "abcd"
+        ],
+        3
+      ],
+      [
+        "1-c",
+        [
+          "b",
+          "d",
+          "ac",
+          "ab",
+          "abcd"
+        ],
+        3
+      ],
+      [
+        "4+c",
+        [
+          "b",
+          "d",
+          "ac",
+          "abc",
+          "abcd"
+        ],
+        3
+      ],
+      [
+        "4+d",
+        [
+          "b",
+          "d",
+          "ac",
+          "abcd",
+          "abcd"
+        ],
+        3
+      ]
+    ]
+  },
+  "bounds": {
+    "q": 5,
+    "maximum_floor": 3,
+    "all_rows": 35,
+    "all_labels": 71,
+    "one_two_rows": 33,
+    "one_two_labels": 66
+  }
+}
