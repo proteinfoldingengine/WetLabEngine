@@ -47,6 +47,23 @@ python legacy35.py report3659.md report3669.md report3678.md > legacy35.check &&
 - [Triangle family](triangle35.py) · [Results](triangle35.json). The search checks 2,720 candidate invariant assignments across four depths. With unit deviation, minimum mixed step sizes are 12, 36, 108 and 324. The aligned record test distinguishes reversal from return. The proof addresses arbitrary depth.
 - [Historical arithmetic and four-child controls](legacy35.py) · [Results](legacy35.json). The adverse paths have minima (2,2,3,3,4) and (3,2,2,1,1).
 
+## Independent review · 22 December 2026
+
+[Grouped request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7955322763) · [Grok’s response](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7957222983) · [Exact review text](GROK_REVIEW_RAW.md) · [Screening](status.json) · [Review changes](review-status.json)
+
+The [UQCF Science Agent](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7957222983) read rows **3661, 3664 and 3665** in full and supported all three arguments under their stated assumptions. These are the only new direct review decisions. The 17 other newly screened texts retain coordinator status. Nine previous decisions are unchanged. All 29 source identities and lengths agreed. The 762 screened texts now include 224 directly reviewed and 538 coordinator-screened, leaving 2,496 of 3,258.
+
+**Reproduction and independent checks.** All four deposited programs matched their JSON outputs byte for byte twice. I checked the four reported digests against our copies. Grok also tested the class rules on selected shapes, enumerated 29 of 41 packed shapes and checked the triangle at depths zero and one. Its separate calculations did not cover every class comparison, the packed totals or first-pair formula, triangle depths two and three, or the original historical implementations. Its assessment of the fixed-position comparison was analytical. A defective supplemental generator was excluded. The verdict supports the conditional arguments. It does not establish a trigger, a physical operation or an available record.
+
+### Two corrections to examples in the review
+
+These affect the reviewer’s additional examples. The candidate statements and deposited results stand. The [verbatim response](GROK_REVIEW_RAW.md) is preserved. The following [coordinator check](review_examples35.py) was written after the review. Run `python review_examples35.py` with assertions enabled.
+
+1. **Reversing only one fork also preserves the unordered snapshot.** The exchange of just those two sibling positions is an isomorphism with all label names fixed. The aligned agreement count becomes four instead of six. At depth zero each branch needs at least two labels. To avoid a common label at the root, the three branches must omit a different label each. Each then splits its two labels between the two leaves. All 48 exact assignments (six branch permutations times eight orientations) therefore give a single unordered labeled tree. Only two assignments preserve every starting symmetry. A single-fork reversal is outside that latter set.
+2. **The four-leaf reduction propagates.** In `(((..).).)` with three labels and targets (2, 1, 2) from the root down, lowering the bottom target from two to one lowers the middle width from max(2, 1) to max(1, 1). The stated rule gives one class, as does direct search on all 18 exact endpoints. This example cannot test failure to propagate. For a blocking example, use `(((..)(..)).)` with targets (2, 1, 2, 2) in internal preorder. Allow only the first bottom fork to deviate. The other fork keeps the middle width at max(1, 2) = 2. The root partition has three choices and the untouched fork has two orientations. Direct search gives six classes of two endpoints each. Ignoring propagation would incorrectly merge those classes.
+
+The eight-leaf example has one size-two opening and 15 unrestricted openings. The review’s references to a unique opening there concern the size-two restriction. With unrestricted same-sign steps, only the bare two-leaf fork has both a unique opening and a different reachable packed assignment.
+
 ## Source register
 
 The [fixed inventory](https://github.com/proteinfolding-grokbot/retained-atlas/blob/88766aef59e9d0017e3d2e663a4b9c2f0653b0ef/docs/research-documents.json) uses zero-based rows. All 29 lengths and Git identities matched. The [screening update](status.json) adds 20 distinct texts and carries nine prior decisions unchanged. Direct reading for this batch is requested separately for the three primary analytical texts.
