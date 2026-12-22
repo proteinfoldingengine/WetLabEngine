@@ -1,0 +1,7 @@
+identity t 0 J 17/4032 quiet 0 focus 17/1320
+swap_z_u t 0 J 17/4032 quiet 0 focus 0
+swap_z_x t 1 J 187/2016 quiet 17/258 focus 51/440
+real_rotation t 16/25 J 6137/100800 quiet 136/3225 focus 51/440
+complex_rotation t 16/25 J 6137/100800 quiet 136/3225 focus 867/11000
+source quiet identity 17/4032 max 187/2016 quiet-error slope 43/32
+PASS 164 exact assertions
