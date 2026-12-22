@@ -1,0 +1,9 @@
+positive minimum 1/10 gap 1/5 matched J 1/80 1/80
+rotated scalar error 16/125 angle sine 4/5 J sqrt(3)/125 + 491/6000 bound sqrt(265)/90 + 29/90
+degenerate equal scalar, unequal J 1/4 1/32 29/288
+interior equal scalar, unequal J 1/3 1/24 89/864 - sqrt(3)/72
+silent control J 0
+original_raw named z label 0, density 1/2, spectral gap 1/2 - sqrt(2)/7
+altered_raw named z label 0, density 1/2, spectral gap 3/14
+transported named z label 0, density 1/2, spectral gap 3/14
+PASS 54 exact assertions
