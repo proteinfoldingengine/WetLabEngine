@@ -1,0 +1,196 @@
+{
+  "X41": {
+    "alpha": 4,
+    "beta": 2,
+    "cover_count": 10,
+    "cover_density": "2/3",
+    "cycles": [
+      {
+        "cover_labels_moving": 0,
+        "cycle": 6,
+        "edits": 38,
+        "mean": "2/5",
+        "noncommon": 6,
+        "unfinished": 11
+      },
+      {
+        "cover_labels_moving": 0,
+        "cycle": 6,
+        "edits": 38,
+        "mean": "2/5",
+        "noncommon": 6,
+        "unfinished": 0
+      }
+    ],
+    "edits": 76,
+    "label_count": 24,
+    "maximum_floor": 12,
+    "minimum_floor": 4,
+    "roles": 6,
+    "root_count": 11
+  },
+  "X42": {
+    "alpha": 9,
+    "cover_count": 240,
+    "cover_density": "16/33",
+    "cycles": [
+      {
+        "cover_labels_moving": 0,
+        "cycle": 12,
+        "edits": 222,
+        "mean": "16/55",
+        "noncommon": 16,
+        "unfinished": 48
+      },
+      {
+        "cover_labels_moving": 0,
+        "cycle": 12,
+        "edits": 222,
+        "mean": "16/55",
+        "noncommon": 16,
+        "unfinished": 0
+      }
+    ],
+    "edits": 444,
+    "label_count": 48,
+    "maximum_floor": 44,
+    "minimum_floor": 8,
+    "rho": 2,
+    "roles": 12,
+    "root_count": 48
+  },
+  "X43": {
+    "all_singletons": {
+      "cover_count": 1365,
+      "cover_density": "91/204",
+      "cycles": [
+        {
+          "cover_labels_moving": 4,
+          "cycle": 18,
+          "edits": 554,
+          "mean": "13/60",
+          "noncommon": 26,
+          "unfinished": 0
+        }
+      ],
+      "edits": 554,
+      "label_count": 18,
+      "maximum_floor": 17,
+      "minimum_floor": 3,
+      "roles": 18,
+      "root_count": 109
+    },
+    "scarce_repeated": {
+      "cover_count": 1365,
+      "cover_density": "91/204",
+      "cycles": [
+        {
+          "cover_labels_moving": 3,
+          "cycle": 16,
+          "edits": 550,
+          "mean": "13/60",
+          "noncommon": 26,
+          "unfinished": 106
+        },
+        {
+          "cover_labels_moving": 3,
+          "cycle": 16,
+          "edits": 550,
+          "mean": "13/60",
+          "noncommon": 26,
+          "unfinished": 106
+        },
+        {
+          "cover_labels_moving": 3,
+          "cycle": 16,
+          "edits": 550,
+          "mean": "13/60",
+          "noncommon": 26,
+          "unfinished": 0
+        }
+      ],
+      "edits": 1650,
+      "label_count": 63,
+      "maximum_floor": 62,
+      "minimum_floor": 3,
+      "roles": 18,
+      "root_count": 109
+    }
+  },
+  "X44": {
+    "cover_count": 96,
+    "cover_density": "16/21",
+    "cycles": [
+      {
+        "cover_labels_moving": 4,
+        "cycle": 9,
+        "edits": 382,
+        "mean": "17/6435",
+        "noncommon": 15,
+        "unfinished": 0
+      }
+    ],
+    "edits": 382,
+    "label_count": 9,
+    "maximum_floor": 6,
+    "minimum_floor": 3,
+    "roles": 9,
+    "root_count": 86
+  },
+  "X45": {
+    "cover_count": 12,
+    "cover_density": "4/165",
+    "cycles": [
+      {
+        "cover_labels_moving": 4,
+        "cycle": 6,
+        "edits": 1428,
+        "mean": "1/1106258847503959245511800",
+        "noncommon": 6,
+        "unfinished": 465
+      },
+      {
+        "cover_labels_moving": 4,
+        "cycle": 6,
+        "edits": 1428,
+        "mean": "1/1106258847503959245511800",
+        "noncommon": 6,
+        "unfinished": 0
+      }
+    ],
+    "edits": 2856,
+    "incompatible_permutation_control": {
+      "compatible_covers": 0,
+      "permutation": [
+        0,
+        6,
+        1,
+        7,
+        2,
+        8,
+        3,
+        9,
+        4,
+        10,
+        5,
+        11
+      ]
+    },
+    "label_count": 12,
+    "maximum_floor": 8,
+    "minimum_floor": 8,
+    "rho": 42,
+    "roles": 12,
+    "root_count": 483
+  },
+  "batch28_review_control": {
+    "additions": 36,
+    "floors_preserved": true,
+    "labels_one_based": [
+      2,
+      16
+    ],
+    "union_tau": 2
+  },
+  "scope": "selected finite coordinator checks only; A/J/K/L, inherited theorems and original campaigns not recertified"
+}
