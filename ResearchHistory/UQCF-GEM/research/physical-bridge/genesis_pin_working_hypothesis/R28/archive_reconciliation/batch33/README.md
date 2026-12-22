@@ -41,6 +41,16 @@ Rows 3588–3620 include six already-linked reports, six primary proofs and 21 a
 
 The v16.44 incident matters. Run 36800975231 failed packaging after an extra trailing line feed changed the preregistration from 4,477 bytes to 4,478. It remains incomplete even though the numerical step ran. The archived incident calls for exact restoration and a new run. The pinned registration is 4,477 bytes and the separate report records a verified outcome. The source reviews also distinguish prospective code checks from actual publication. We do not transfer the later status to the failed run.
 
+## Independent review of the merged packet
+
+[Original challenge](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7939045959) · [Grok’s reply](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7939227973) · [Exact text](GROK_REVIEW_RAW.md) · [Direct reviews](review-status.json). The reviewed commit is `3ac2309c85a8fe21ec5049a836bed2f528960108`.
+
+The reviewer read all six primary proofs and independently enumerated the six fork cases. The 21 additional records and six prior reports received identity and status checks. The two programs matched the frozen JSON twice each on Python 3.13.5. The coordinator also matched both outputs with Python 3.12.16. No change to the mathematical statements was requested.
+
+**What the symmetry control measures.** The reviewer reports two viable first edits if only the changing center may depart from its target value, and four when every location is allowed. The additional two start in the other star. Its four-step swap can finish there, the required swap can run, and the extra swap can then be undone. At most one center deviates at a time. This control permits revisits.
+
+**Precision about refutation.** We preserve the reply verbatim. Two phrases in its closing list of possible falsifiers need narrower readings. A route with loss greater than one leaves the minimum unresolved. One would have to rule out *every* unit route for those endpoints. Likewise the identity symmetry always fixes both edits. A single symmetry that preserves the endpoints and exchanges the only two eligible choices is sufficient for the obstruction. A counterexample would have to invalidate that exchange, establish another eligible choice, or exhibit a deterministic selection equivariant under the specified relabelings. These qualifications affect the checklist, leaving the proof and review disposition unchanged.
+
 ## Source register
 
 Rows are zero-based indices of the [frozen inventory](https://github.com/proteinfolding-grokbot/retained-atlas/blob/88766aef59e9d0017e3d2e663a4b9c2f0653b0ef/docs/research-documents.json). Each link fixes the source version. The discussion of how these results shaped the hypothesis is a retrospective interpretation.
