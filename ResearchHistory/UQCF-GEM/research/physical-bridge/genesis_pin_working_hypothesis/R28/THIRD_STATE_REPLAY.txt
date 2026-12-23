@@ -1,0 +1,12 @@
+fixed third state (-861/24200, (369/4840, 87753/11712800, 1953013/70862440000))
+pair 0 1 shift 1/10 certificate (7/132, (37/220, 1561/435600, 22901/47916000))
+pair 1 0 shift 1/10 certificate (7/132, (17/220, 3611/435600, 43801/47916000))
+pair 2 1 shift 7/50 certificate (-43/330, (87/550, 2734/680625, 3473/374343750))
+endpoint 3 spectral, overlap, trace distance and fidelity certificates passed
+endpoint 4 spectral, overlap, trace distance and fidelity certificates passed
+example rank 3 mass 1 maximizer 2
+example rank 3 mass 13/14 maximizer 2
+example rank 2 mass 6/7 maximizer 1
+example rank 2 mass 129/154 maximizer 1
+identity reversal at state 0, exact tie and low-contrast reversal passed
+outside family: spectral gap 9/200, overlaps 7/25 and 6/25, trace distances 2/5 and 1/2 tied
