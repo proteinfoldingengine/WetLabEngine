@@ -16,3 +16,5 @@ Grok checked full work reconstruction on sides 5 and 7, including a nonsymmetric
 ## Reproduction
 
 Grok reproduced compare.json and audit.log byte for byte after staging additional inputs. Its v15.39 suite passed 8/8. The v15.40 run exceeded its 60-second limit. This is an incomplete independent rerun. The coordinator restored the six missing table rows, checked the numbers and triangle inequalities with exact rational arithmetic on sides 5 through 15 odd, and recorded the six additional input files at the same source commit in dependencies.json.
+
+The coordinator ran the pinned historical suites without the 60-second limit. All eight v15.39 tests passed in 81.283 seconds and all nine v15.40 tests passed in 473.108 seconds. These results are separate from the independent reviewer’s runs.
