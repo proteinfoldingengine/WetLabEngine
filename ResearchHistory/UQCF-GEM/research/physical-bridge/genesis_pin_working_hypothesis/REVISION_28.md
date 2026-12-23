@@ -1655,6 +1655,18 @@ At fixed trace, the different second moments force at least one larger and one s
 
 [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7973489499) reports two byte-identical replays and 43 independent exact checks. It inherits the contrast guarantee of [238]. [Two corrections](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7973591527) concern the reviewer’s additional controls. The scaled counterexample has norm 3, and the full-rank mixture reaches the upper bound 1. Multiplying the latter by 99/100 gives a strict interior reversal. The proof is unchanged. [Review record and checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/cc5f3b39a5859644049511a9c9b7dd694c0c43f1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/UNSPLIT_SPECTRUM_REVIEW.md)
 
+#### 5.6.63.1 Can a spectral distinction require a difference with a third existing state?
+
+**F16/Q02-R28-THIRD-STATE · Companion to [261] · Independent review pending.** In the same four-state family, take any i maximizing P among 0, 1, 2. Compare i and the Y endpoint to the same third state k. Use k=1 if i is 0 or 2, and k=0 if i is 1. Under [238] the same i exceeds either endpoint by more than 0.0206 in second moment. Its trace overlap with k is lower by more than 0.0679, its trace distance from k is greater by more than 0.054 and its squared fidelity with k is lower by more than 0.026. All are unnormalized. State k is held fixed. No new input, subpart or physical selector is required.
+
+For Cᵣ=√B ρᵣ √B let Kᵣₛ=Tr(CᵣCₛ) and dᵣₛ=Tr((Cᵣ−Cₛ)²)/2. The [proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/4cd8852770cae7d3a9709d0d9e9234eeb56a3d9f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/THIRD_STATE.md) uses
+
+    dᵢₖ − dᵧₖ = (Pᵢ − Pᵧ)/2 + Kᵧₖ − Kᵢₖ.
+
+The off-diagonal term is independently positive by the geometry of these states. A determinant bound passes from d to trace distance even at rank three. One may also fix k=1 before specifying B if i maximizes P among 0 and 2, with weaker second-moment and trace-distance margins of 0.0039 and 0.048. At B=I, input 2 and either Y endpoint have overlaps 4/15 and 9/22 with state 1. Their trace distances from it are about 0.771 and 0.580.
+
+The spectral ranking alone cannot imply that ordering. A low-contrast blind matrix reverses it. In another four-state family, the same two comparisons with both remaining members tie despite the spectral gap. These results constrain the existing relations simultaneously. They leave a constant scalar reading possible and establish no temporal change, receiver, communication or initiation.
+
 ### 5.7 Does the four-preparation structure require a change?
 
 The static constraints of §4.37 admit an unchanged realization. A stricter diagnostic asks which common deterministic quantum channels on the pure occupied support send each preparation exactly to one of the four original rays. This exact return is an additional premise. Of 256 assignments, only six work. Four reset every input to a single ray. The others are identity and a simultaneous reversal of the second phase sign. A partial collapse would force an isometry to annihilate a nonzero part of the unique linear dependence [192].
