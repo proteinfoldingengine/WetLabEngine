@@ -1,0 +1,8 @@
+Review item 4 sign: T01=3eta-p-iq; wrong +iq gives residual 2iq; scalar verified.
+sign flip sqrt(3)/2 -sqrt(3)/2
+real 0 0
+rank one -sqrt(3) sqrt(3)
+row4 scale 1/2 6 Matrix([[1, 0], [0, 31/32]]) -3*sqrt(3)/8
+row4 scale 2 6 Matrix([[1, 0], [0, 9/8]]) -3*sqrt(3)/4
+lambda=2 4 Matrix([[1, 0], [0, 9/8]]) -sqrt(3)/2
+Targeted corroboration passed; independent review source retained verbatim; no universal search.
