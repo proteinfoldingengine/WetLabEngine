@@ -1663,7 +1663,7 @@ At fixed trace, the different second moments force at least one larger and one s
 
 #### 5.6.63.1 Can a spectral distinction require a difference with a third existing state?
 
-**F16/Q02-R28-THIRD-STATE · Companion to [261] · Independent review pending.** In the same four-state family, take any i maximizing P among 0, 1, 2. Compare i and the Y endpoint to the same third state k. Use k=1 if i is 0 or 2, and k=0 if i is 1. Under [238] the same i exceeds either endpoint by more than 0.0206 in second moment. Its trace overlap with k is lower by more than 0.0679, its trace distance from k is greater by more than 0.054 and its squared fidelity with k is lower by more than 0.026. All are unnormalized. State k is held fixed. No new input, subpart or physical selector is required.
+**F16/Q02-R28-THIRD-STATE · Companion to [261] · Reproduced and conditionally supported.** In the same four-state family, take any i maximizing P among 0, 1, 2. Compare i and the Y endpoint to the same third state k. Use k=1 if i is 0 or 2, and k=0 if i is 1. Under [238] the same i exceeds either endpoint by more than 0.0206 in second moment. Its trace overlap with k is lower by more than 0.0679, its trace distance from k is greater by more than 0.054 and its squared fidelity with k is lower by more than 0.026. All are unnormalized. State k is held fixed. No new input, subpart or physical selector is required.
 
 For Cᵣ=√B ρᵣ √B let Kᵣₛ=Tr(CᵣCₛ) and dᵣₛ=Tr((Cᵣ−Cₛ)²)/2. The [proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/4cd8852770cae7d3a9709d0d9e9234eeb56a3d9f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/THIRD_STATE.md) uses
 
@@ -1672,6 +1672,8 @@ For Cᵣ=√B ρᵣ √B let Kᵣₛ=Tr(CᵣCₛ) and dᵣₛ=Tr((Cᵣ−Cₛ)²
 The off-diagonal term is independently positive by the geometry of these states. A determinant bound passes from d to trace distance even at rank three. One may also fix k=1 before specifying B if i maximizes P among 0 and 2, with weaker second-moment and trace-distance margins of 0.0039 and 0.048. At B=I, input 2 and either Y endpoint have overlaps 4/15 and 9/22 with state 1. Their trace distances from it are about 0.771 and 0.580.
 
 The spectral ranking alone cannot imply that ordering. A low-contrast blind matrix reverses it. In another four-state family, the same two comparisons with both remaining members tie despite the spectral gap. These results constrain the existing relations simultaneously. They leave a constant scalar reading possible and establish no temporal change, receiver, communication or initiation.
+
+[Comparison chart](https://github.com/proteinfoldingengine/WetLabEngine/blob/88a9a90ab3fc968a70c1c550bf334d398e416b36/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/third_state.svg) · [Independent Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7974460504) · [Review record and direct checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/abcbb54b484849f378fdfa2a9ad3bd78b9e5a5d4/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/THIRD_STATE_REVIEW.md). Grok matched both replays and supported the conditional proof. In the low-contrast control the overlap reverses for both signs, while trace distance reverses for Y+ only. The [238] guarantee remains an inherited premise.
 
 ### 5.7 Does the four-preparation structure require a change?
 
