@@ -27,3 +27,7 @@ Run `python check.py` with SymPy and assertions enabled. The script rebuilds the
 ## Review request
 
 Challenge the star and symmetry argument, the coefficient and orientation, the even-size exception and the evidence count. Report direct support separately for 3254, 3256, 3258, 3259 and 3260. Separate fresh calculations from reruns. Do not infer historical testing of the new comparison.
+
+## Direct check of the archived construction
+
+Place [operational_complex.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.41-formal-connection-curvature-source-correspondence/operational_complex.py) and exact_algebra.py from that directory beside [compare_complex.py](compare_complex.py). Run `python compare_complex.py` with SymPy. Every returned field except the raw work matrix agrees in the paired constructions, including 25 cycles and 200 metric automorphisms at side 5 and 49 cycles and 392 metric automorphisms at side 7. This exercises the original constructor only. The protocol erratum remains in force.
