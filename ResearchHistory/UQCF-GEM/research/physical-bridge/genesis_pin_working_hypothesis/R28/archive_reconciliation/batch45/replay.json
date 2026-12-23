@@ -1,0 +1,116 @@
+{
+  "repository": "proteinfoldingengine/WetLabEngine",
+  "commit": "7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0",
+  "prefix": "ResearchHistory/UQCF-GEM/research/physical-bridge/",
+  "manifest_sha256": "92eca49420cdf198e738d7a0df7d665bf48b49ebe4547c4a9065d29f57d5361c",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "command": "OPENBLAS_NUM_THREADS=1 python -EBs <script>",
+  "runs_per_script": 2,
+  "same_host_stdout_identical": true,
+  "all_stdout_identical_to_frozen": true,
+  "absolute_float_tolerance": 1e-12,
+  "comparison": "Exact JSON structure, counts and types. Only finite floating-point values allow tolerance.",
+  "reported_checks_per_pass": 1462,
+  "counting": "Sum of reported checks, including the 29 named two_rounds counters. Excludes unreported assertions and imported runs.",
+  "controls": {
+    "one_byte_source_mutations_rejected": 17,
+    "one_byte_reference_mutations_rejected": 7,
+    "comparator_rejections": [
+      "changed integer",
+      "changed type",
+      "changed key set",
+      "array length",
+      "NaN",
+      "infinity",
+      "twice tolerance"
+    ],
+    "accepted_at_tolerance": true
+  },
+  "scripts": [
+    {
+      "script": "repeated_quiet_receiver/two_rounds.py",
+      "checks": 777,
+      "maximum_reported_residual": 2.220446049250313e-15,
+      "frozen_result": "repeated_quiet_receiver/result.json",
+      "frozen_blob": "c75bcb9a3e09fc0644a10a5b624b3ce928537fbe",
+      "frozen_bytes": 3946,
+      "frozen_sha256": "506bc7e098406b8977559abbf9d3ca49b2fa1ff4769b6ad5320c1d81fa7c6db7",
+      "stdout_sha256": "506bc7e098406b8977559abbf9d3ca49b2fa1ff4769b6ad5320c1d81fa7c6db7",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    },
+    {
+      "script": "repeated_quiet_receiver/absorber.py",
+      "checks": 300,
+      "maximum_reported_residual": 1.6442388920978826e-15,
+      "frozen_result": "repeated_quiet_receiver/absorber-result.json",
+      "frozen_blob": "9d23a41915c58378dbf3838dffd172d832612d69",
+      "frozen_bytes": 212,
+      "frozen_sha256": "dacc8275b11be8df7e45ce61d10df42e6c39e38512b2f9e9e959682935f20a2e",
+      "stdout_sha256": "dacc8275b11be8df7e45ce61d10df42e6c39e38512b2f9e9e959682935f20a2e",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    },
+    {
+      "script": "feedback_origin/replay.py",
+      "checks": 32,
+      "maximum_reported_residual": 3.3101074085109325e-16,
+      "frozen_result": "feedback_origin/result.json",
+      "frozen_blob": "2550330b7cb8dcf0ab1d17e42e31074789a8f11c",
+      "frozen_bytes": 448,
+      "frozen_sha256": "1fe4726488e1f0212060131903ea3038cd4a61fb5a2fd877b3bafae87d50c6c7",
+      "stdout_sha256": "1fe4726488e1f0212060131903ea3038cd4a61fb5a2fd877b3bafae87d50c6c7",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    },
+    {
+      "script": "feedback_gate_memory/replay.py",
+      "checks": 15,
+      "maximum_reported_residual": 1.0490860288474395e-15,
+      "frozen_result": "feedback_gate_memory/result.json",
+      "frozen_blob": "2f4fa641ff08d6d03e71feb4e021cb8c20bbf8bc",
+      "frozen_bytes": 595,
+      "frozen_sha256": "a47d3b37f4dd8fc4f14689376f4289015840fde6328d6dfca031e4ab5a3c2dc8",
+      "stdout_sha256": "a47d3b37f4dd8fc4f14689376f4289015840fde6328d6dfca031e4ab5a3c2dc8",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    },
+    {
+      "script": "partial_feedback_record/replay.py",
+      "checks": 219,
+      "maximum_reported_residual": 2.220446049250313e-16,
+      "frozen_result": "partial_feedback_record/result.json",
+      "frozen_blob": "998c1c62ce3e08848bbdbd37c53c226981b6c9e7",
+      "frozen_bytes": 226,
+      "frozen_sha256": "b1ced04e99952af38746a6917193a4aeeaab702aef7c5f0e43f34e34acb0cbcc",
+      "stdout_sha256": "b1ced04e99952af38746a6917193a4aeeaab702aef7c5f0e43f34e34acb0cbcc",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    },
+    {
+      "script": "writer_failure_control/replay.py",
+      "checks": 111,
+      "maximum_reported_residual": 3.656657582917133e-15,
+      "frozen_result": "writer_failure_control/result.json",
+      "frozen_blob": "aa1b676a40845cdb0e44999ee782dbddc2e2eccb",
+      "frozen_bytes": 250,
+      "frozen_sha256": "88411378eea6c0d81cd5e9627fee2198c3bbbcbfddb6e0e085d32bcfd4b35d3f",
+      "stdout_sha256": "88411378eea6c0d81cd5e9627fee2198c3bbbcbfddb6e0e085d32bcfd4b35d3f",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    },
+    {
+      "script": "downstream_contact_scope/check.py",
+      "checks": 8,
+      "maximum_reported_residual": 4.460365043975677e-16,
+      "frozen_result": "downstream_contact_scope/result.json",
+      "frozen_blob": "0407fc8cab028d84bbad8f60c557033e15290525",
+      "frozen_bytes": 361,
+      "frozen_sha256": "c4fa805cc31a396cd47ce03b4620eb3457463fe96dcc721ff4b5307f54f1e1c2",
+      "stdout_sha256": "c4fa805cc31a396cd47ce03b4620eb3457463fe96dcc721ff4b5307f54f1e1c2",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    }
+  ]
+}
