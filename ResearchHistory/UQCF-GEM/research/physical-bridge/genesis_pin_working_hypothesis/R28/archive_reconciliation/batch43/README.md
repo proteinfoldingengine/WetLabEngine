@@ -21,6 +21,12 @@ On October 13, the first investigation distinguished the growing ancestry of a s
 
 Run `python3 records43.py > actual.json` and `cmp actual.json records43.json` in this directory with standard Python 3. The [previous review ledger](../batch42/review-status.json) is the baseline for this batch.
 
+### Coordinator cross-check after submission
+
+Run `python3 recount43.py` to compare a second count against the frozen output. It builds the trees by joining disjoint blocks, then counts the answer tables predicted by [the classification](analysis.md) using inclusion-exclusion. The first replay instead builds trees by testing subsets and groups the answers directly. Both counts agree on 4,350 classes from 9,030 compatible covers. Of these classes, 2,776 admit at least two assignments. This [additional script](recount43.py) was written after the grouped challenge was submitted. Its code is outside the independent review.
+
+The optional [selection regression](check_selection43.py) checks the [original v15.11 module](https://github.com/proteinfoldingengine/WetLabEngine/blob/cc689f91a3aa7f0a0b0890fc46de06f9275f395c/ResearchHistory/UQCF-GEM/v15/v15.11/ontology_continuity_audit.py) by digest before importing it. With NumPy installed run `python3 check_selection43.py /path/to/ontology_continuity_audit.py`. All 976 qubit inputs matched the predicted distances and readout changes to absolute tolerance 10⁻¹². The original code rejected both an omitted record and a zero-weight selection. This coordinator regression also follows the frozen submission and has no separate reviewer credit.
+
 ## Original records
 
 | Original row | What to check |
