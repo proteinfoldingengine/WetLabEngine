@@ -1,0 +1,530 @@
+{
+  "commit": "7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0",
+  "repo": "proteinfoldingengine/WetLabEngine",
+  "root": "ResearchHistory/UQCF-GEM/demos",
+  "runs": 2,
+  "matching_outputs": "identical bytes for all generated files on both fresh runs",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "node": "24.24.0",
+  "interface_test": "simulated DOM and drawing context only",
+  "inputs": [
+    {
+      "path": "v15.17-retained-motion/replay.py",
+      "blob": "7728914517dda7d9e9eab99d2d3f14bdecbef473",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.17-retained-motion/replay.py",
+      "sha256": "7c950737cc275278e1b7179f599a394d1c356bd5cf9c1c401842a1dea4b3339c",
+      "bytes": 5724
+    },
+    {
+      "path": "v15.17-retained-motion/viewer.html",
+      "blob": "2d220690c154114c80329e142569bd11463f1fb2",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.17-retained-motion/viewer.html",
+      "sha256": "53fd28dae7cb9d6cbee4f441c1a308ef41d6db3468dc255ba2b9177e789b9f38",
+      "bytes": 10347
+    },
+    {
+      "path": "v15.17-retained-motion/requirements.txt",
+      "blob": "def132cbbdc1f2b65bc65dddf97bcff597a78faf",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.17-retained-motion/requirements.txt",
+      "sha256": "4c40934e438ae009a1eb0b5a9322cce029fba6ca1af6e314c088c1957cee0c04",
+      "bytes": 32
+    },
+    {
+      "path": "v15.17-retained-motion/retained_motion.py",
+      "blob": "e3e8ac11cd5a856c66763faa071957fd9a220b42",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.17-retained-motion/retained_motion.py",
+      "sha256": "da3c594cd57985b0e82f41bf12ba5681a65ebb71f9d918f38b26169a0711f9a6",
+      "bytes": 9998
+    },
+    {
+      "path": "v15.17-retained-motion/baseline/recoverability.py",
+      "blob": "0a01d2eea4f0114b119fbb7beaf4619775c0f9f6",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.17-retained-motion/baseline/recoverability.py",
+      "sha256": "b20dc18943745008299c1923407017c4605a9ce12fe838d371fb1c882b65fd78",
+      "bytes": 10750
+    },
+    {
+      "path": "v15.17-retained-motion/baseline/baseline/coherent_records.py",
+      "blob": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.17-retained-motion/baseline/baseline/coherent_records.py",
+      "sha256": "3abc76aa01e65f347427cf0012a295a9c55cd2ca20dc6e2ddc59e419c4e7474b",
+      "bytes": 13894
+    },
+    {
+      "path": "v15.17-retained-motion/baseline/baseline/baseline/adaptive.py",
+      "blob": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.17-retained-motion/baseline/baseline/baseline/adaptive.py",
+      "sha256": "7d8889ad5afe72947a694119cb3e76c99625edeb4bd7ee0b518a2a24543f61ad",
+      "bytes": 11548
+    },
+    {
+      "path": "v15.17-retained-motion/baseline/baseline/baseline/vendor/v1513.py",
+      "blob": "95d0303d617422d74e61ae017f0354233ec9454b",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.17-retained-motion/baseline/baseline/baseline/vendor/v1513.py",
+      "sha256": "75ca6255eb81621e7dc44685df07eb522a9b1a5873c4dd7eebbc3039d3bb14b6",
+      "bytes": 11593
+    },
+    {
+      "path": "v15.17-retained-motion/baseline/baseline/baseline/vendor/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.17-retained-motion/baseline/baseline/baseline/vendor/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "v15.18-invariant-completion/replay.py",
+      "blob": "b3e00516aea2b76c87fe628a0e90373e47af8aa0",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/replay.py",
+      "sha256": "af132ee7d5e5a3fbd1e6d64cdfee87490a50914472c35a9b8b2c303bff596f4c",
+      "bytes": 4709
+    },
+    {
+      "path": "v15.18-invariant-completion/viewer.html",
+      "blob": "f221eb5a28c6ee360134d7bf800d3a7202401009",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/viewer.html",
+      "sha256": "9dd0e3c9d0d1b367f64676d17c4a2837cbffc64cdfda1b08ff8b999f10b3ae72",
+      "bytes": 10607
+    },
+    {
+      "path": "v15.18-invariant-completion/requirements.txt",
+      "blob": "def132cbbdc1f2b65bc65dddf97bcff597a78faf",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/requirements.txt",
+      "sha256": "4c40934e438ae009a1eb0b5a9322cce029fba6ca1af6e314c088c1957cee0c04",
+      "bytes": 32
+    },
+    {
+      "path": "v15.18-invariant-completion/completion.py",
+      "blob": "f50d12b46c72d564a4e69ebab38d477f147becba",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/completion.py",
+      "sha256": "afda0617d80a800167cd926b6b7e186c69914d8cfad6e07a3fef160b746e54b7",
+      "bytes": 13827
+    },
+    {
+      "path": "v15.18-invariant-completion/baseline/retained_motion.py",
+      "blob": "e3e8ac11cd5a856c66763faa071957fd9a220b42",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/baseline/retained_motion.py",
+      "sha256": "da3c594cd57985b0e82f41bf12ba5681a65ebb71f9d918f38b26169a0711f9a6",
+      "bytes": 9998
+    },
+    {
+      "path": "v15.18-invariant-completion/baseline/baseline/recoverability.py",
+      "blob": "0a01d2eea4f0114b119fbb7beaf4619775c0f9f6",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/baseline/baseline/recoverability.py",
+      "sha256": "b20dc18943745008299c1923407017c4605a9ce12fe838d371fb1c882b65fd78",
+      "bytes": 10750
+    },
+    {
+      "path": "v15.18-invariant-completion/baseline/baseline/baseline/coherent_records.py",
+      "blob": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/baseline/baseline/baseline/coherent_records.py",
+      "sha256": "3abc76aa01e65f347427cf0012a295a9c55cd2ca20dc6e2ddc59e419c4e7474b",
+      "bytes": 13894
+    },
+    {
+      "path": "v15.18-invariant-completion/baseline/baseline/baseline/baseline/adaptive.py",
+      "blob": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/baseline/baseline/baseline/baseline/adaptive.py",
+      "sha256": "7d8889ad5afe72947a694119cb3e76c99625edeb4bd7ee0b518a2a24543f61ad",
+      "bytes": 11548
+    },
+    {
+      "path": "v15.18-invariant-completion/baseline/baseline/baseline/baseline/vendor/v1513.py",
+      "blob": "95d0303d617422d74e61ae017f0354233ec9454b",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/baseline/baseline/baseline/baseline/vendor/v1513.py",
+      "sha256": "75ca6255eb81621e7dc44685df07eb522a9b1a5873c4dd7eebbc3039d3bb14b6",
+      "bytes": 11593
+    },
+    {
+      "path": "v15.18-invariant-completion/baseline/baseline/baseline/baseline/vendor/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.18-invariant-completion/baseline/baseline/baseline/baseline/vendor/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "v15.19-linear-prediction/replay.py",
+      "blob": "caf2e9500af905eada809cc109d098a3ba86f3d8",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/replay.py",
+      "sha256": "37428ac299daef264e7106521526c2d55cb2370151c818bc3d13bd342b8bbe5e",
+      "bytes": 6014
+    },
+    {
+      "path": "v15.19-linear-prediction/viewer.html",
+      "blob": "7416a7aa3b23ada39c25985ddbb42dfd01ea27f9",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/viewer.html",
+      "sha256": "c0a816180d2144a2ee341fb9232dfb19949065ec824041ce4a89370dc129481f",
+      "bytes": 10126
+    },
+    {
+      "path": "v15.19-linear-prediction/requirements.txt",
+      "blob": "1332a5bb694ec56ebd5ba418174a999a5ad3a74f",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/requirements.txt",
+      "sha256": "974d709683da0cf91f376aab35e6facb8a56be7bea4d4ef2532a988a62f8aea4",
+      "bytes": 117
+    },
+    {
+      "path": "v15.19-linear-prediction/linear_module.py",
+      "blob": "4676902ef109cd1fb13b5e4da8e167631aef82a8",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/linear_module.py",
+      "sha256": "77639d2438fd1637e07d1833fb3f6a3b9504b5113418e92a4a62ca8e750a6568",
+      "bytes": 19804
+    },
+    {
+      "path": "v15.19-linear-prediction/baseline/completion.py",
+      "blob": "f50d12b46c72d564a4e69ebab38d477f147becba",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/baseline/completion.py",
+      "sha256": "afda0617d80a800167cd926b6b7e186c69914d8cfad6e07a3fef160b746e54b7",
+      "bytes": 13827
+    },
+    {
+      "path": "v15.19-linear-prediction/baseline/baseline/retained_motion.py",
+      "blob": "e3e8ac11cd5a856c66763faa071957fd9a220b42",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/baseline/baseline/retained_motion.py",
+      "sha256": "da3c594cd57985b0e82f41bf12ba5681a65ebb71f9d918f38b26169a0711f9a6",
+      "bytes": 9998
+    },
+    {
+      "path": "v15.19-linear-prediction/baseline/baseline/baseline/recoverability.py",
+      "blob": "0a01d2eea4f0114b119fbb7beaf4619775c0f9f6",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/baseline/baseline/baseline/recoverability.py",
+      "sha256": "b20dc18943745008299c1923407017c4605a9ce12fe838d371fb1c882b65fd78",
+      "bytes": 10750
+    },
+    {
+      "path": "v15.19-linear-prediction/baseline/baseline/baseline/baseline/coherent_records.py",
+      "blob": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/baseline/baseline/baseline/baseline/coherent_records.py",
+      "sha256": "3abc76aa01e65f347427cf0012a295a9c55cd2ca20dc6e2ddc59e419c4e7474b",
+      "bytes": 13894
+    },
+    {
+      "path": "v15.19-linear-prediction/baseline/baseline/baseline/baseline/baseline/adaptive.py",
+      "blob": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/baseline/baseline/baseline/baseline/baseline/adaptive.py",
+      "sha256": "7d8889ad5afe72947a694119cb3e76c99625edeb4bd7ee0b518a2a24543f61ad",
+      "bytes": 11548
+    },
+    {
+      "path": "v15.19-linear-prediction/baseline/baseline/baseline/baseline/baseline/vendor/v1513.py",
+      "blob": "95d0303d617422d74e61ae017f0354233ec9454b",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/baseline/baseline/baseline/baseline/baseline/vendor/v1513.py",
+      "sha256": "75ca6255eb81621e7dc44685df07eb522a9b1a5873c4dd7eebbc3039d3bb14b6",
+      "bytes": 11593
+    },
+    {
+      "path": "v15.19-linear-prediction/baseline/baseline/baseline/baseline/baseline/vendor/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/baseline/baseline/baseline/baseline/baseline/vendor/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "v15.20-physical-predictor/replay.py",
+      "blob": "9a03cfc0fb86aeab7e5a73a88095c20a1b39eb7d",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/replay.py",
+      "sha256": "f0e7a0f0f9e3f8f00ab1f4707d7071b81726577325a46c7962468012b22b1d3e",
+      "bytes": 6006
+    },
+    {
+      "path": "v15.20-physical-predictor/viewer.html",
+      "blob": "8dad7d30309f1b14cbe700e4db4f94f5824c30a9",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/viewer.html",
+      "sha256": "73f4f614fdd7ca69843940f96ec5149436c7037724126ed6a973cdce974e9705",
+      "bytes": 10177
+    },
+    {
+      "path": "v15.20-physical-predictor/requirements.txt",
+      "blob": "471f776f67541bcaadd042782a1c0a438d0009f3",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/requirements.txt",
+      "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197",
+      "bytes": 46
+    },
+    {
+      "path": "v15.20-physical-predictor/BASELINE_SHA256.json",
+      "blob": "c385e9f9f2f18ab90ed0343027fa384379eb5102",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/BASELINE_SHA256.json",
+      "sha256": "85dadcfd66a02e64e8d9e112f0f7a93e5e4c98a62470f86f7dd1e576a3b18424",
+      "bytes": 947
+    },
+    {
+      "path": "v15.20-physical-predictor/physical_predictor.py",
+      "blob": "e48f19de7c74d9c7dcf917a66bf7b06138fd36eb",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/physical_predictor.py",
+      "sha256": "e482f6036accf6e410a7145075ff80ad441f2e786907774e9e0ae24895c6a427",
+      "bytes": 17544
+    },
+    {
+      "path": "v15.20-physical-predictor/baseline/linear_module.py",
+      "blob": "4676902ef109cd1fb13b5e4da8e167631aef82a8",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/baseline/linear_module.py",
+      "sha256": "77639d2438fd1637e07d1833fb3f6a3b9504b5113418e92a4a62ca8e750a6568",
+      "bytes": 19804
+    },
+    {
+      "path": "v15.20-physical-predictor/baseline/baseline/completion.py",
+      "blob": "f50d12b46c72d564a4e69ebab38d477f147becba",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/baseline/baseline/completion.py",
+      "sha256": "afda0617d80a800167cd926b6b7e186c69914d8cfad6e07a3fef160b746e54b7",
+      "bytes": 13827
+    },
+    {
+      "path": "v15.20-physical-predictor/baseline/baseline/baseline/retained_motion.py",
+      "blob": "e3e8ac11cd5a856c66763faa071957fd9a220b42",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/baseline/baseline/baseline/retained_motion.py",
+      "sha256": "da3c594cd57985b0e82f41bf12ba5681a65ebb71f9d918f38b26169a0711f9a6",
+      "bytes": 9998
+    },
+    {
+      "path": "v15.20-physical-predictor/baseline/baseline/baseline/baseline/recoverability.py",
+      "blob": "0a01d2eea4f0114b119fbb7beaf4619775c0f9f6",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/baseline/baseline/baseline/baseline/recoverability.py",
+      "sha256": "b20dc18943745008299c1923407017c4605a9ce12fe838d371fb1c882b65fd78",
+      "bytes": 10750
+    },
+    {
+      "path": "v15.20-physical-predictor/baseline/baseline/baseline/baseline/baseline/coherent_records.py",
+      "blob": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/baseline/baseline/baseline/baseline/baseline/coherent_records.py",
+      "sha256": "3abc76aa01e65f347427cf0012a295a9c55cd2ca20dc6e2ddc59e419c4e7474b",
+      "bytes": 13894
+    },
+    {
+      "path": "v15.20-physical-predictor/baseline/baseline/baseline/baseline/baseline/baseline/adaptive.py",
+      "blob": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/baseline/baseline/baseline/baseline/baseline/baseline/adaptive.py",
+      "sha256": "7d8889ad5afe72947a694119cb3e76c99625edeb4bd7ee0b518a2a24543f61ad",
+      "bytes": 11548
+    },
+    {
+      "path": "v15.20-physical-predictor/baseline/baseline/baseline/baseline/baseline/baseline/vendor/v1513.py",
+      "blob": "95d0303d617422d74e61ae017f0354233ec9454b",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/baseline/baseline/baseline/baseline/baseline/baseline/vendor/v1513.py",
+      "sha256": "75ca6255eb81621e7dc44685df07eb522a9b1a5873c4dd7eebbc3039d3bb14b6",
+      "bytes": 11593
+    },
+    {
+      "path": "v15.20-physical-predictor/baseline/baseline/baseline/baseline/baseline/baseline/vendor/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/baseline/baseline/baseline/baseline/baseline/baseline/vendor/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "v15.21-record-readout/replay.py",
+      "blob": "4b780012c8245ac37a0af61aaaea98becb199486",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/replay.py",
+      "sha256": "32caf4cd5d03e0c2fb693ef3b80087e25d0e4f9860cd869d7e278b1f308a1379",
+      "bytes": 4075
+    },
+    {
+      "path": "v15.21-record-readout/viewer.html",
+      "blob": "f9e3d6d86a25536a5d9e609dd70e38e6a8d95628",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/viewer.html",
+      "sha256": "9e45c7c3bc463dd12008f9e44c0e5d86a8591e5c53a86d08a53471b883d713b2",
+      "bytes": 8499
+    },
+    {
+      "path": "v15.21-record-readout/requirements.txt",
+      "blob": "471f776f67541bcaadd042782a1c0a438d0009f3",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/requirements.txt",
+      "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197",
+      "bytes": 46
+    },
+    {
+      "path": "v15.21-record-readout/baseline/BASELINE_SHA256.json",
+      "blob": "c385e9f9f2f18ab90ed0343027fa384379eb5102",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/BASELINE_SHA256.json",
+      "sha256": "85dadcfd66a02e64e8d9e112f0f7a93e5e4c98a62470f86f7dd1e576a3b18424",
+      "bytes": 947
+    },
+    {
+      "path": "v15.21-record-readout/record_readout.py",
+      "blob": "6aeb57075d20936ba7a248eabff83c86736ed5eb",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/record_readout.py",
+      "sha256": "f747d9bdaf1924f120aea04ae7761b243bb5a0162884c9aa66e33e8263bce368",
+      "bytes": 11968
+    },
+    {
+      "path": "v15.21-record-readout/baseline/physical_predictor.py",
+      "blob": "e48f19de7c74d9c7dcf917a66bf7b06138fd36eb",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/physical_predictor.py",
+      "sha256": "e482f6036accf6e410a7145075ff80ad441f2e786907774e9e0ae24895c6a427",
+      "bytes": 17544
+    },
+    {
+      "path": "v15.21-record-readout/baseline/baseline/linear_module.py",
+      "blob": "4676902ef109cd1fb13b5e4da8e167631aef82a8",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/baseline/linear_module.py",
+      "sha256": "77639d2438fd1637e07d1833fb3f6a3b9504b5113418e92a4a62ca8e750a6568",
+      "bytes": 19804
+    },
+    {
+      "path": "v15.21-record-readout/baseline/baseline/baseline/completion.py",
+      "blob": "f50d12b46c72d564a4e69ebab38d477f147becba",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/baseline/baseline/completion.py",
+      "sha256": "afda0617d80a800167cd926b6b7e186c69914d8cfad6e07a3fef160b746e54b7",
+      "bytes": 13827
+    },
+    {
+      "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/retained_motion.py",
+      "blob": "e3e8ac11cd5a856c66763faa071957fd9a220b42",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/baseline/baseline/baseline/retained_motion.py",
+      "sha256": "da3c594cd57985b0e82f41bf12ba5681a65ebb71f9d918f38b26169a0711f9a6",
+      "bytes": 9998
+    },
+    {
+      "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/recoverability.py",
+      "blob": "0a01d2eea4f0114b119fbb7beaf4619775c0f9f6",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/recoverability.py",
+      "sha256": "b20dc18943745008299c1923407017c4605a9ce12fe838d371fb1c882b65fd78",
+      "bytes": 10750
+    },
+    {
+      "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/coherent_records.py",
+      "blob": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/coherent_records.py",
+      "sha256": "3abc76aa01e65f347427cf0012a295a9c55cd2ca20dc6e2ddc59e419c4e7474b",
+      "bytes": 13894
+    },
+    {
+      "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/baseline/adaptive.py",
+      "blob": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/baseline/adaptive.py",
+      "sha256": "7d8889ad5afe72947a694119cb3e76c99625edeb4bd7ee0b518a2a24543f61ad",
+      "bytes": 11548
+    },
+    {
+      "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/baseline/vendor/v1513.py",
+      "blob": "95d0303d617422d74e61ae017f0354233ec9454b",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/baseline/vendor/v1513.py",
+      "sha256": "75ca6255eb81621e7dc44685df07eb522a9b1a5873c4dd7eebbc3039d3bb14b6",
+      "bytes": 11593
+    },
+    {
+      "path": "v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/baseline/vendor/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "url": "https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.21-record-readout/baseline/baseline/baseline/baseline/baseline/baseline/baseline/vendor/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ],
+  "assets": {
+    "retained_motion.html": {
+      "source": "v15.17-retained-motion",
+      "sha256": "44a58838e45bda4333df2280422f04398b41bba1ce1baefae531ed0a08c8d8e4",
+      "bytes": 73315,
+      "blob": "8e4fc839a4b7e1acd1f5858e0c3266f9d730e05e",
+      "ui": {
+        "cases": 96,
+        "checkpoints": 65,
+        "buttons": 3
+      },
+      "outputs": {
+        "replay_data.json": {
+          "sha256": "fd80f67cc2b1c8ee2ed45dfbcdbcf7193792c0a1d90f1d77eda9668381d805ef",
+          "bytes": 82735,
+          "blob": "00e4719ef7863c7fb05db5efeb699b33da43e530"
+        },
+        "verification.json": {
+          "sha256": "d9078ae5068ea490921c10929192f552cf6bae006de61a6bce0a346b14a433a6",
+          "bytes": 58410,
+          "blob": "0426189b696323290f087e5a50f0c7e4acf5cfcf"
+        }
+      }
+    },
+    "algebra_completion.html": {
+      "source": "v15.18-invariant-completion",
+      "sha256": "ad8e52aeffd84be22c538eaa68563349674f0c309b8fc57c556447ce0bf3e2e4",
+      "bytes": 348406,
+      "blob": "66a9eda1fa3c780afa5357eb685f7793be99b47b",
+      "ui": {
+        "cases": 112,
+        "checkpoints": 0,
+        "buttons": 3
+      },
+      "outputs": {
+        "replay_data.json": {
+          "sha256": "74da250fad38255b3f4529a9e8b1c99caf19a910b4636f5ef6ad6b004625d3b5",
+          "bytes": 337808,
+          "blob": "4ad0f179efbe47b48586e9d4d947aef5c5411d79"
+        },
+        "verification.json": {
+          "sha256": "3efefd9e48597b32e0433efa7e38b2f8904a4d3da28b973c9832f1040231bf80",
+          "bytes": 294392,
+          "blob": "bf129d7f37efb1ad1a83a8f9638597aa78dfc0c1"
+        }
+      }
+    },
+    "linear_prediction.html": {
+      "source": "v15.19-linear-prediction",
+      "sha256": "97ce6413daced1f6fb4dc6d378af7ee98a5fc2256764c9701070668d9a9454f0",
+      "bytes": 471277,
+      "blob": "1df41d3164ab6e19347dd8266e1458609391ce39",
+      "ui": {
+        "cases": 112,
+        "checkpoints": 1456,
+        "buttons": 4
+      },
+      "outputs": {
+        "example_modules.npz": {
+          "sha256": "505d64033c21067a078982dc26e1f69055a2ed86fd2733aea0dd935d90fbf640",
+          "bytes": 692789,
+          "blob": "5488d6a9d9b2a2249435238e003cfa0ecf5b16b5"
+        },
+        "replay_data.json": {
+          "sha256": "3db90ecde9501f222341263c411ddd86277a7cc189af5b147775e7c6c233fe0f",
+          "bytes": 461160,
+          "blob": "431dc556aff83eac7f2971c51cbfead81f357286"
+        },
+        "verification.json": {
+          "sha256": "d111f50fed8e59cd5c8919cf6e6315f0b765ec07ccb4917dd48f986be7747805",
+          "bytes": 151193,
+          "blob": "76c74c30c7a5897d25968cb9cd11cc73fa8e2fec"
+        }
+      }
+    },
+    "physical_predictor.html": {
+      "source": "v15.20-physical-predictor",
+      "sha256": "1b3d11e1c422032c6864c20c78f83d6882f646d5a117d514784513f1ff67c84f",
+      "bytes": 174594,
+      "blob": "0a96bb744cc1c797fdf96dc83c70bc24f73a4240",
+      "ui": {
+        "cases": 441,
+        "checkpoints": 0,
+        "buttons": 4
+      },
+      "outputs": {
+        "replay_data.json": {
+          "sha256": "7f8fe8172cc954e5d6e7b5a73d75028db672ecd1c99472a280cead421a695902",
+          "bytes": 164421,
+          "blob": "1bdd419d221adebc93cb64a8d018ce90803e3a66"
+        }
+      }
+    },
+    "record_readout.html": {
+      "source": "v15.21-record-readout",
+      "sha256": "9875b5a1846117c6190bb7f01ad18f008f67ada0195c2827bf2405710b4ed9df",
+      "bytes": 120261,
+      "blob": "8432a78f0966a1198597b1de62bd43d4949891e9",
+      "ui": {
+        "cases": 90,
+        "checkpoints": 0,
+        "buttons": 3
+      },
+      "outputs": {
+        "replay_data.json": {
+          "sha256": "e6b8ca8fe15a5793f7e066d33b33e9ba56713be8c64b617412e92730c589c369",
+          "bytes": 111771,
+          "blob": "a73819f1e5ffeeb90699ce630197b610a2121249"
+        },
+        "verification.json": {
+          "sha256": "22f7765de9b8b805e07bbc686bfba9d3ffefcce4ef611759f755a415e88b3500",
+          "bytes": 3258,
+          "blob": "9602a5afc7cbd8423117238ffd08f77320bcb47c"
+        }
+      }
+    }
+  }
+}
