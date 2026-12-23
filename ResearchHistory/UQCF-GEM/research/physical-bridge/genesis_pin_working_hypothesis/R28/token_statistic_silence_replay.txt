@@ -1,0 +1,8 @@
+s=0: T(all priors) pullback unchanged; J(B0,B1)=17/4032; normalized full rank.
+s=1/4: T(all priors) pullback unchanged; J(B0,B1)=17/5376; normalized full rank.
+s=1/2: T(all priors) pullback unchanged; J(B0,B1)=17/8064; normalized full rank.
+s=3/4: T(all priors) pullback unchanged; J(B0,B1)=17/16128; normalized full rank.
+s=1: T(all priors) pullback unchanged; J(B0,B1)=0; normalized full rank.
+PASS 119 exact assertions; five deterministic parameter values and symbolic scalar identities.
+First full equality fails for s>0 (stock z differs); same signed statistic alone for every prior permits complete silence.
+No native occurrence, cut derivation, new supplied physical coupling, or empirical claim.
