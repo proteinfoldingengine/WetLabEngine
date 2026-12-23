@@ -2,7 +2,7 @@
 
 ## Which model fits the same three galaxies best?
 
-Across the same three SPARC galaxies, Bridge reduced mean per-galaxy root mean square error from 39.058 to 33.449 km/s. The archived standard MOND implementation reached 15.461 km/s and had lower error than Bridge in every galaxy. Bridge improved on the baryonic baseline in all three outer regions but worsened the inner fit in NGC 2403 and NGC 3198. These comparisons use fixed archived conventions and reused data. They establish neither a physical effect of coherence nor a ranking across the full survey.
+Across the same three SPARC galaxies, Bridge reduced mean per-galaxy root mean square error from 39.058 to 33.449 km/s. The archived standard MOND implementation reached 15.461 km/s and had lower error than Bridge in every galaxy. With a split at each median radius, Bridge improved on the baryonic baseline in all three outer regions but worsened the inner fit in NGC 2403 and NGC 3198. For NGC 3198 the inner result reverses when the first 25 measurements are included instead of 22. These comparisons use fixed archived conventions and reused data. They establish neither a physical effect of coherence nor a ranking across the full survey.
 
 | Galaxy | Baryonic | Bridge | Simple MOND | Standard MOND | Empirical RAR |
 |---|---:|---:|---:|---:|---:|
@@ -17,4 +17,9 @@ Each cell gives velocity RMSE in km/s. MOND denotes modified Newtonian dynamics 
 
 Pooling the 147 points gives 33.228 km/s for Bridge and 15.311 for standard MOND. The same ordering survives dividing residuals by the listed velocity errors within each galaxy. These are descriptive comparisons. The three galaxies were used in earlier parameter comparisons and the 175-galaxy summary only checks the baryonic and Bridge columns.
 
+**Boundary check.** Grok challenged the choice of the median. For NGC 3198, Bridge's inner RMSE exceeded the baseline by 0.463 km/s through row 22 and 0.037 through row 24. Through row 25 it was 0.616 km/s lower. This split is a new diagnostic. The whole-curve comparison uses every row and is independent of the boundary. The MOND and RAR columns were recomputed from the archived code. We found no saved outputs for those columns in the reviewed packet.
+
 [Manifest](sources.json) · [Replay](check.py) · [Output](check.txt). Run the copied check.py from the root of trusted checkout be1ab2865e82cd16857f0a189c75f201cde45577 with Python, pandas, NumPy and matplotlib. The median split is a new diagnostic. This supplementary replay adds no numbered inventory rows.
+
+
+[Independent review](GROK_REVIEW.md)

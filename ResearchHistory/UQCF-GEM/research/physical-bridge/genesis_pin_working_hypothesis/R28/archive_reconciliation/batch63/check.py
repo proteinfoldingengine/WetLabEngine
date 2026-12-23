@@ -20,3 +20,10 @@ for name in ['NGC2403','NGC3198','NGC6503']:
     print(name,len(e),rmse.round(5),'nearest counts',np.bincount(abs(e).argmin(1),minlength=5),'normalized RMS',np.sqrt(((e/d.errV.to_numpy()[:,None])**2).mean(0)).round(4))
     print('inner outer',*[np.sqrt((e[q]**2).mean(0)).round(4) for q in [d.R<=d.R.median(),d.R>d.R.median()]])
 print(names,'mean',np.mean([np.sqrt((e**2).mean(0)) for e in rows],0).round(6),'pooled',np.sqrt((np.vstack(rows)**2).mean(0)).round(6))
+
+# Independent review control. Test all nonempty inner prefixes with outer data left.
+e=rows[1]
+for n in range(1,len(e)):
+    bar,bridge=np.sqrt((e[:n,:2]**2).mean(0))
+    if n in (22,24,25): print('NGC3198 inner',n,round(bar,6),round(bridge,6),round(bridge-bar,6))
+    if n>=25: assert bridge<bar
