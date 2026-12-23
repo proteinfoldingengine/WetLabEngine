@@ -23,3 +23,9 @@ Run `python check.py CHECKOUT` with NumPy and pandas on a trusted checkout pinne
 - [Blueprint.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/round13/Blueprint.py)
 - [Stability_Capped.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/round13/Stability_Capped.py)
 - [round13a_packet/round13_locked_corpus.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/round13/round13a_packet/round13_locked_corpus.csv)
+
+## Additional controls and provenance
+
+Run `python controls.py CHECKOUT` and `python catalog.py CHECKOUT` with the same pinned checkout. The first prints the pilot replay followed by each variant's mean gain and counts better, tied and worse. The second compares holdout point counts to [the flat catalog](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/round10b_downloads/rotation_curve_corpus_v7_flat.csv). See [review limits](GROK_REVIEW.md).
+
+The archived 12D implementation scales its output using the first observed velocity. Round 13A also caps each increase at 65% of the observed positive shortfall. On 222 later measurements across ten WALLABY pilot galaxies, mean per-galaxy RMSE improvement was +6.090389 with the cap and −74.062075 without it, keeping the same first-point calibration. Filling 65% of every positive shortfall directly scored +7.024372. This deliberately uses the answer. The separate 13Q.10 report names ten different galaxies. Eight identifiers occur in a Round 10B catalog, which establishes neither tuning nor chronology. The holdout executable and radial inputs were unavailable for replay. Independent prediction and a physical effect of coherence remain unverified.
