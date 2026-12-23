@@ -1,5 +1,7 @@
 # When can a record be used?
 
+[Independent review](GROK_REVIEW.md) · [Decisions by source](review-status.json) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978925188)
+
 **Historical recovery 48.** A label can be useless on its own and decisive when paired with a system. A second issue is whether the latest label contains everything the next operation needs. These questions lead to two different tests.
 
 [Independent challenge](challenge.md) · [Six source identities](sources.json) · [Screening](status.json)
