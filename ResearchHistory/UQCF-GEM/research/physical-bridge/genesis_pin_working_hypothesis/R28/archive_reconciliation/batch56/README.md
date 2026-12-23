@@ -1,0 +1,13 @@
+# Batch 56 · Which response survives pruning?
+
+- [3299 · MILESTONE_PRUNING_RESPONSE_OBSTRUCTION.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/MILESTONE_PRUNING_RESPONSE_OBSTRUCTION.md)
+- [3303 · PRUNING_CONSISTENCY_AUDIT.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/PRUNING_CONSISTENCY_AUDIT.md)
+- [3298 · MATCHED_COMPLETION_RESPONSE.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/MATCHED_COMPLETION_RESPONSE.md)
+
+The milestone's blanket obstruction is superseded. Two depth weights differ by a fiber constant and normalize identically. For unequal fiber sizes the raw constant source has zero fine Green response but its fiber sums are nonconstant. Re-centering after aggregation therefore changes the forcing.
+
+On a finite connected prefix tree retain a root-containing prefix-closed subtree. Sum sources by longest retained prefix (P), restrict potentials (S), center (C), and use the Laplacian pseudoinverse (G). Internal edges cancel in each fiber, leaving P L_f = L_c S, hence C_c S G_f = G_c P C_f. For at least two retained vertices the normalized fiber-local solution is unique even allowing common positive rescaling. Multiplying by L_f leaves A minus scaled S with equal rows, and an off-fiber zero in every column forces that difference to vanish. Normalization fixes scale one. Strict positive averaging fails when vertices are removed. Full interior response can be lost. Two pruning orders agree at the endpoint in each of four fixtures.
+
+Separately, diagonal parity completions with biases ±1/5 agree on every proper marginal. Under the supplied exponential tilt by the last spin, covariance gives response vectors (±1/5,1) for the remaining product and last spin. Determinant 2/5 rules out common rescaling. Any shared prediction of the first coordinate misses at least one by ≥1/5. The global state differs. This classical example supplies neither an intrinsic source selector nor a physical measurement or link to the graph potential.
+
+[Original demo](https://github.com/proteinfoldingengine/WetLabEngine/tree/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/) ran 37 tests successfully with `python -m unittest test_pruning_consistency_audit test_matched_completion_response`. Separately run `python check.py` with SymPy for an additional five-vertex example and a cross-edge control outside the theorem.
