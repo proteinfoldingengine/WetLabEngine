@@ -4,6 +4,8 @@ The same update can remove a branch from a record, leave the quantum state uncha
 
 [Proofs, qualifications and controls](analysis.md) · [Grouped challenge](challenge.md) · [Pinned originals](sources.json) · [Screening receipt](status.json)
 
+**Independent challenge · 22 December 2026.** [Grok](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7974180845) read all ten originals and substantively evaluated 2 result texts, rows 1670, 2925. The other 8 retain coordinator screening. [Review record](GROK_REVIEW.md) · [Source decisions](review-status.json)
+
 ## Two October investigations
 
 On October 13, the first investigation distinguished the growing ancestry of a supplied record from the shrinking list of compatible alternatives. A second view has to retain the lost alternatives if the collection is to cover the same tree. On October 15, the follow-up showed that compatible vertex records covering the tree must retain at least one record equal to the whole tree. That forces every minimum child-cover size to remain one. Individual records can still change.
