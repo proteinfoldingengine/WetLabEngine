@@ -1,5 +1,7 @@
 # When does another record help?
 
+[Independent review and limits](GROK_REVIEW.md) · [Decisions by source](review-status.json) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978125726)
+
 **Nine recovered studies from the stopped receiver.** A third occupied record restores a small guaranteed distinction if the change between successive phase increments is bounded below 120°. If the permitted change reaches 120°, even an arbitrarily long collection of aligned earlier records can fail. This is a conditional mathematical result for the model described below.
 
 [Challenge for independent review](challenge.md) · [Pinned texts](sources.json) · [Program manifest](manifest.json) · [Two-run results](replay.json)
@@ -53,4 +55,4 @@ python -B sign47.py
 
 The [three-record tests](three.json) use 57 symbolic checks and 816 comparisons against the original writer. The [drift checks](drift.json) test the exact bound and 4,116 phase settings. The remaining outputs cover [aligned prefixes](final_slip.json), [orientation](orientation47.json), [complex controls](stock_control47.json) and [signed calls](sign47.json). The universal claims depend on the proofs.
 
-[Initial screening](provisional-screening.json) follows Batch 46’s initial screening. It is a provisional count until the independent decisions are applied in order.
+The [provisional count](provisional-screening.json) records the state before either review. The [screening receipt](status.json) follows the Batch 46 decisions.

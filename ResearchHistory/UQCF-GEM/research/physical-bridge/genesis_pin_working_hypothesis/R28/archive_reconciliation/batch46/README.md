@@ -1,5 +1,7 @@
 # Can every resolved outcome hide a perfect distinction?
 
+[Independent review and limits](GROK_REVIEW.md) · [Decisions by source](review-status.json) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7978125726)
+
 The archive asks how a receiver could use an existing record. A stronger question follows. If we knew exactly what the receiver returned on every input, would that determine what reached it? In this finite model a pair of orthogonal states can have identical outputs on every resolved branch.
 
 [New proof and controls](phase.md) · [Independent challenge](challenge.md) · [Screening](status.json)
