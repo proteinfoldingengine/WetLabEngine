@@ -1,0 +1,59 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "runs_per_script": 2,
+  "input_files": 16,
+  "comparisons": {
+    "reactivation_result.json": {
+      "byte_identical": false,
+      "max_abs_change": 3.903127820947816e-17,
+      "changed_floating_values": {
+        "/focus/trace_distances/1": 7.806255641895632e-18,
+        "/focus/trace_distances/2": 4.336808689942018e-18,
+        "/focus/trace_distances/3": 1.0408340855860843e-17,
+        "/focus/trace_distances/4": 1.9949319973733282e-17,
+        "/focus/trace_distances/5": 1.8214596497756474e-17,
+        "/focus/trace_distances/6": 3.903127820947816e-17,
+        "/focus/trace_distances/7": 1.5612511283791264e-17,
+        "/focus/trace_distances/8": 1.734723475976807e-18,
+        "/focus/trace_distances/9": 1.6479873021779667e-17,
+        "/focus/trace_distances/10": 2.862293735361732e-17,
+        "/focus/trace_distances/11": 3.729655473350135e-17,
+        "/max_residual": 5.1332021842836286e-21
+      }
+    },
+    "reactivation_run.log": {
+      "byte_identical": false,
+      "max_abs_change": 3.903127820947816e-17,
+      "changed_floating_values": {
+        "/focus/trace_distances/1": 7.806255641895632e-18,
+        "/focus/trace_distances/2": 4.336808689942018e-18,
+        "/focus/trace_distances/3": 1.0408340855860843e-17,
+        "/focus/trace_distances/4": 1.9949319973733282e-17,
+        "/focus/trace_distances/5": 1.8214596497756474e-17,
+        "/focus/trace_distances/6": 3.903127820947816e-17,
+        "/focus/trace_distances/7": 1.5612511283791264e-17,
+        "/focus/trace_distances/8": 1.734723475976807e-18,
+        "/focus/trace_distances/9": 1.6479873021779667e-17,
+        "/focus/trace_distances/10": 2.862293735361732e-17,
+        "/focus/trace_distances/11": 3.729655473350135e-17,
+        "/max_residual": 5.1332021842836286e-21
+      }
+    },
+    "result.json": {
+      "byte_identical": true,
+      "max_abs_change": 0.0,
+      "changed_floating_values": {}
+    },
+    "endpoint-result.json": {
+      "byte_identical": true,
+      "max_abs_change": 0.0,
+      "changed_floating_values": {}
+    },
+    "cut-result.json": {
+      "byte_identical": true,
+      "max_abs_change": 0.0,
+      "changed_floating_values": {}
+    }
+  }
+}

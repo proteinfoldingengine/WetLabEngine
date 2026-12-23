@@ -1,0 +1,83 @@
+{
+  "exact_checks": 309,
+  "matrix_cases": 108,
+  "rotation_probabilities_by_s": {
+    "realized": [
+      "1/2 - sin(6/5)/2",
+      "sin(6/5)/2 + 1/2"
+    ],
+    "fixed0": [
+      "1/2",
+      "1/2"
+    ],
+    "fixed1": [
+      "1/2",
+      "1/2"
+    ]
+  },
+  "triple": {
+    "2": {
+      "minimum_tv": "0"
+    },
+    "3": {
+      "minimum_tv": "1/16",
+      "last_ray_acceptance": "1/2",
+      "true_acceptance": "9/16",
+      "balanced_accuracy": "17/32"
+    },
+    "4": {
+      "minimum_tv": "8/243",
+      "last_ray_acceptance": "4/9",
+      "true_acceptance": "116/243",
+      "balanced_accuracy": "251/486"
+    },
+    "5": {
+      "minimum_tv": "81/4096",
+      "last_ray_acceptance": "27/64",
+      "true_acceptance": "1809/4096",
+      "balanced_accuracy": "4177/8192"
+    },
+    "6": {
+      "minimum_tv": "1024/78125",
+      "last_ray_acceptance": "256/625",
+      "true_acceptance": "33024/78125",
+      "balanced_accuracy": "79149/156250"
+    },
+    "7": {
+      "minimum_tv": "15625/1679616",
+      "last_ray_acceptance": "3125/7776",
+      "true_acceptance": "690625/1679616",
+      "balanced_accuracy": "1695241/3359232"
+    },
+    "8": {
+      "minimum_tv": "279936/40353607",
+      "last_ray_acceptance": "46656/117649",
+      "true_acceptance": "16282944/40353607",
+      "balanced_accuracy": "40633543/80707214"
+    },
+    "9": {
+      "minimum_tv": "5764801/1073741824",
+      "last_ray_acceptance": "823543/2097152",
+      "true_acceptance": "427418817/1073741824",
+      "balanced_accuracy": "1079506625/2147483648"
+    },
+    "10": {
+      "minimum_tv": "134217728/31381059609",
+      "last_ray_acceptance": "16777216/43046721",
+      "true_acceptance": "12364808192/31381059609",
+      "balanced_accuracy": "31515277337/62762119218"
+    },
+    "11": {
+      "minimum_tv": "3486784401/1000000000000",
+      "last_ray_acceptance": "387420489/1000000000",
+      "true_acceptance": "390907273401/1000000000000",
+      "balanced_accuracy": "1003486784401/2000000000000"
+    },
+    "12": {
+      "minimum_tv": "100000000000/34522712143931",
+      "last_ray_acceptance": "10000000000/25937424601",
+      "true_acceptance": "13410000000000/34522712143931",
+      "balanced_accuracy": "34622712143931/69045424287862"
+    }
+  }
+}

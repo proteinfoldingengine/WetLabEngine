@@ -1,0 +1,30 @@
+{
+  "checks": 76,
+  "arithmetic": "exact symbolic",
+  "active_block_determinant": "1/3",
+  "quiet_perp_first_tag3": "5/688",
+  "conditional_order": [
+    "calibrated",
+    "phase_pi"
+  ],
+  "direct_pass": [
+    "1/2",
+    "1/2"
+  ],
+  "pass_after_additional_U": [
+    "1",
+    "0"
+  ],
+  "pass_after_Q_G_pooling_then_U": [
+    "1/2",
+    "1/2"
+  ],
+  "coherent_record_plus_03": [
+    "9/16",
+    "1/16"
+  ],
+  "dephased_record_plus_03": [
+    "5/16",
+    "5/16"
+  ]
+}

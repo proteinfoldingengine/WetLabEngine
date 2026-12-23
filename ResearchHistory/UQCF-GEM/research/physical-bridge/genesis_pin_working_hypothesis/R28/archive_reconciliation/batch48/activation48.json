@@ -1,0 +1,11 @@
+{
+  "symbolic_checks": 19,
+  "block_trace": "sqrt(6)/6 + sqrt(3)/3 + sqrt(2)/2",
+  "weight_middle": "36/41",
+  "fixed_weight": 0.4322518215594751,
+  "unflagged": 0,
+  "pointer_dephasing": 0,
+  "sharp_formula": "8/(41*(3-Tr(R))**2)",
+  "sharp_probability": 0.11417188107009386,
+  "real_overlap_factor": "1-h"
+}

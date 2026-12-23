@@ -1,0 +1,15 @@
+{
+  "exact_checks": 616,
+  "law": [
+    "33/100",
+    "67/300",
+    "67/300",
+    "67/300"
+  ],
+  "single_pair_maximum": 1,
+  "common_witness": "53/60",
+  "common_strict_upper_bound": "149/150",
+  "impossible_purity_floor": "4313/4489",
+  "incompatible_purity_ceiling": "4197/4489",
+  "uniform_four_label_control": 1
+}
