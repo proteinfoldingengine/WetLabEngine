@@ -361,6 +361,14 @@ Thus a requirement to omit the farthest shift under every repetition would force
 
 **Batch 51 review · 23 December 2026.** In the [grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7994677752), Grok independently supported [specific claims](R28/archive_reconciliation/batch51/GROK_REVIEW.md) in 7 of 7 texts. The [source decisions](R28/archive_reconciliation/batch51/review-status.json) bring screening to 1,184 of 3,258 distinct texts, with 312 directly reviewed, 872 screened by the coordinator and 2,074 remaining.
 
+**Batch 52 · Can two response laws give the same nearest distances?** The [two historical comparisons](R28/archive_reconciliation/batch52/sources.json) singled out global balance among the tested candidates on periodic square grids of sides 5, 7, 9 and 11. The source includes its parent face and the balance equation uses axial adjacency.
+
+In the [recovery proof](R28/archive_reconciliation/batch52/README.md), let P remove the mean, A sum axial neighbors and G invert 4I − A on centered fields. For odd side lengths at least five, the comparison G + (I + A)/2048 on that subspace preserves the two remote diagnostics, metric property, minimum and labeled minimizing pairs. Its off-diagonal work increases by 1/1024 precisely on non-neighbors. It fails the original balance equation. The equation still selects a unique centered solution.
+
+For symmetric linear responses extended by zero on constants, the complete labeled work matrix W recovers the operator as −PWP/2. Antisymmetric components are invisible to quadratic work. Thus the information retained in the measurements determines which alternatives can be excluded. The model supplies incidence, source and balance assumptions. The result leaves the origin of geometry and physical interaction open.
+
+**Batch 52 review · 23 December 2026.** The [grouped review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7995822502) supports [both texts within scope](R28/archive_reconciliation/batch52/GROK_REVIEW.md). The [ledger](R28/archive_reconciliation/batch52/review-status.json) records 1,186 of 3,258 distinct texts screened, 314 directly reviewed, 872 coordinator-screened and 2,072 unread.
+
 ### 1.7 Recurring historical patterns and the development of the Genesis Pin hypothesis (21 December 2026)
 
 This is a retrospective scientific dependency trace, not a new theorem, priority claim or proof that the current hypothesis was historically formulated on a particular day. It relates already archived evidence (including October 4–5 analytical X41–X45 reviews) to the later adopted December thesis. The older mathematical results predate R28; documentary chronology does not alone prove the author's psychological motivation. Preserve the distinction between original findings, later interpretations and the unproved physical link. [Source-backed trace](R28/archive_reconciliation/RECURRING_PATTERNS.md).
