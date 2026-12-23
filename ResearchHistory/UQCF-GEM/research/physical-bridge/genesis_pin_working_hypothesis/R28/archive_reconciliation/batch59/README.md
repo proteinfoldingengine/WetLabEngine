@@ -20,3 +20,7 @@ Run `python check.py DIRECTORY` with NumPy and pandas. Place the sample and both
 - [per_galaxy_summary.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/challenge14_packet/challenge14_sparc_results/per_galaxy_summary.csv)
 - [rar_points.csv](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/challenge14_packet/challenge14_sparc_results/rar_points.csv)
 - [aggregate_summary.json](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/challenge14_packet/challenge14_sparc_results/aggregate_summary.json)
+
+## Independent review follow-up
+
+Run `python controls.py DIRECTORY` with the same inputs. [Review and limits](GROK_REVIEW.md) · [Recorded output](controls.txt). All ten radial ties have flat velocities above observation. The 23 complete rows of UGC01281 give zero improvement. Its full score remains unresolved. The source record does not establish whether SPARC influenced tuning.
