@@ -40,3 +40,9 @@ Run python orbits.py with SymPy. Columns are side, translation generators by cas
 ## Grouped review request
 
 Read rows 3263–3269. Separate direct scoped support, context and incomplete records. Distinguish historical receipts from actual reruns. Challenge the orbit argument, quotient map, parity example and permission versus necessity. Give a rejecting control and corrections. No physical or native source claim.
+
+## Coordinator control added after submission · What does the verifier check?
+
+The archived Stage C witness exhibits two different length-five permutations. The contract records a dimension-preservation requirement by name. In [a separate local control](check_size.py) the same archived verifier also accepted pairs of internally consistent permutations of lengths two and six under the same contract. Run via standard input from the v15.46 study directory. The test varies both lists together. It does not change the historical result file.
+
+This does not refute the formal freedom to assign labels. It limits the meaning of the receipt. The checker tests that the two lists have equal length, are distinct permutations and carry matching declarations. It does not independently derive a physical carrier dimension or verify it against the earlier six-qubit example. The formal ambiguity and the earlier thermal example must remain separate.
