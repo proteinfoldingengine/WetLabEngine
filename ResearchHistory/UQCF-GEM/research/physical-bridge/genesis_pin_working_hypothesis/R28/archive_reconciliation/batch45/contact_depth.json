@@ -1,0 +1,31 @@
+{
+  "amplitude_shape": [
+    45,
+    9
+  ],
+  "order": [
+    "PC inverse half rotation",
+    "RC reflection",
+    "PC half rotation"
+  ],
+  "independent_record_differences": 4,
+  "record_distance_squared": [
+    "2/13",
+    "(14-4 sqrt(2))/39"
+  ],
+  "carrier_characteristic_constants": [
+    "-269/2197",
+    "-360/2197"
+  ],
+  "quiet_x": {
+    "next_gate": "24/41",
+    "outside_range": "24/41",
+    "hit": "0"
+  },
+  "distance_lower_bounds": {
+    "omit_carrier_or_preprocess_only": "12 sqrt(6)/41",
+    "omit_pointer": "5 sqrt(2/3)/41",
+    "omit_record": "11 sqrt((1-sqrt(2)-sqrt(3))^2 + 2)/696"
+  },
+  "absolute_tolerance": 1e-12
+}
