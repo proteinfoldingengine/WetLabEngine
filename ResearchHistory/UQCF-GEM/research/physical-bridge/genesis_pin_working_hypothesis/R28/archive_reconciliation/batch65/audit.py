@@ -32,6 +32,8 @@ def common(pair,domain,fixed_grid=False):
             ok &= np.isfinite(bins(p,v,np.linalg.norm(p,axis=1)))
     if not ok.any(): return np.nan
     return b[ok].mean()/(a[ok].mean()+1e-8)
+def angular(p,v): return p[:,0]*v[:,1]-p[:,1]*v[:,0]
+errors=[]
 results=[]
 for row in data.itertuples():
     snapshots=[]
@@ -53,6 +55,11 @@ for row in data.itertuples():
     ns['bridge_acc']=matched
     ns['run'](row.beta_bridge,row.seed)
     domain=before+simple[1:]+snapshots[1:]
+    j0=angular(*ns['sample_disk'](300,2.,6.,6.,1.,row.seed))
+    for p,v in domain:
+        r=np.linalg.norm(p,axis=1)
+        vt=-v[:,0]*np.sin(np.arctan2(p[:,1],p[:,0]))+v[:,1]*np.cos(np.arctan2(p[:,1],p[:,0]))
+        errors.append((max(abs(angular(p,v)-j0)),max(abs(vt-j0/r))))
     print("max radii",*[round(np.linalg.norm(p,axis=1).max(),3) for p,v in domain])
     results[-1].extend([u['outer_ratio'],common(before,domain),common(simple,domain),common(snapshots,domain),common(before,before),common(before,domain,True),common(simple,domain,True)])
     assert abs(row.outer_ratio-t['outer_ratio'])<1e-9
@@ -69,3 +76,5 @@ for lag in [0,10]:
     # A unit pulse, lag zero updates, then the present zero change.
     q=original(pos,acc,acc,np.array([.03*.97**lag]),np.array([.25*.75**lag]),.03,.25,3.2,1e-8,.02,6.,1.,.08)
     print('lag',lag,'lambda, acceleration',q[3][0],q[0][0,0])
+print('particle endpoints, max angular momentum and tangential speed errors',len(errors)*300,np.max(errors,axis=0))
+assert np.max(errors)<1e-8
