@@ -2,7 +2,7 @@
 
 [Sources and immutable identities](sources.json) · [Screening](status.json) · [Fresh calculation](check.py) · [Expected output](check.txt)
 
-Coordinator assessment, pending grouped challenge. Five previously unmatched documents enter screening. Six already indexed texts provide context only. Rows 3259 and 3260 describe the same audit and provide one line of mathematical evidence.
+See the [independent review](GROK_REVIEW.md) for the final scope. Five previously unmatched documents enter screening. Six already indexed texts provide context only. Rows 3259 and 3260 describe the same audit and provide one line of mathematical evidence.
 
 ## Did the archive use the full work matrix?
 

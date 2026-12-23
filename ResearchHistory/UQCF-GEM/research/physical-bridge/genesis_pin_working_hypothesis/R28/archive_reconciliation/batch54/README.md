@@ -2,7 +2,7 @@
 
 [Source records](sources.json) · [Independent calculation](orbits.py) · [Output](orbits.txt)
 
-This public review packet concerns seven unmatched texts, rows 3263–3269. Rows 3261 and 3262 are indexed context. Until review, conclusions below are coordinator readings. Evidence counts attach to texts, not to separate discoveries.
+This public review packet concerns seven unmatched texts, rows 3263–3269. Rows 3261 and 3262 are indexed context. See the [independent review](GROK_REVIEW.md) for the final scope. Evidence counts attach to texts, not to separate discoveries.
 
 ## Why the earlier work changed course
 
