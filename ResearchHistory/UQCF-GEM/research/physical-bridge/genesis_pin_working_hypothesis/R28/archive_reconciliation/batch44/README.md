@@ -4,6 +4,8 @@
 
 [Argument and limits](analysis.md) · [Scope and disclosure](scope.md) · [Grouped challenge](challenge.md) · [Original identities](sources.json) · [Screening decisions](status.json)
 
+**Independent challenge · 22 December 2026.** [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7975589649) supports specific claims in 6 texts, rows 1379, 1898, 1899, 1900, 2639, 3119. The remaining 4 retain coordinator screening. [Review record](GROK_REVIEW.md) · [Source decisions](review-status.json)
+
 ## From software records to receiver access
 
 The V1172 package illustrated an evolving field and a chain of events. The October investigations separated the entries written in advance from values actually computed by the engine. October 20 supplied a criterion for one reader that works across different event actions. In December the stopped receiver provided a concrete writer on which to ask that question.

@@ -4,7 +4,7 @@
 
 Batch 43 showed that a supplied record can change while one way of reading it misses the outcome. We now trace two actual programs. The [sources](README.md) describe different systems. This comparison gives no identification between the software fields and the quantum inputs.
 
-**The test.** Hold a pair of preparations, the writer and a binary test E fixed. Subtract its yes probability for the minus input from its yes probability for the plus input. The result is a signed gap, not a single-shot success probability. A blank record initially identical for the two inputs, a coherent record with one blind test, and a record stripped of phase information are different starting points. Compare stages on separate runs to avoid changing a coherent record by reading it early.
+**The test.** Hold a pair of preparations, the writer and a binary test E fixed. Subtract its yes probability for the minus input from its yes probability for the plus input. The result is a signed gap between probability laws. A blank record initially identical for the two inputs, a coherent record with one blind test, and a record stripped of phase information are different starting points. Compare stages on separate runs to avoid changing a coherent record by reading it early.
 
 Row 1898 gives the useful general criterion. With all mixtures available, B representing the complete initial information including normalization, and Q the fixed test's response vectors across admissible actions, one initially matched pair has a uniform positive signed gap exactly when the closed convex hull of the projections of Q on ker B excludes zero. Indeed its nearest point v gives the two mixtures by normalizing the positive and negative parts of v by their common mass s. Projection and the nearest-point inequality give a gap at least ‖v‖²/s. Conversely a matched pair defines a separating vector in ker B. The constructed pair need not be optimal. One must justify mixture preparation and access first.
 
@@ -17,7 +17,7 @@ Use the quiet plane spanned by z and x. The stopped writer in rows 3119 and 1899
     a = (|1⟩ − |3⟩)/√2       b = (|1⟩ + |4⟩)/√2
     d = (|1⟩ + |3⟩)/√2       f = |4⟩.
 
-Here a and b overlap. Only the carrier factors z and x in the second column are orthogonal to one another. No supplied sign or measured branch enters the linear map. For inputs (z±x)/√2 the five label probabilities are identical, (1/2,1/4,0,1/8,1/8). Yet the plus-minus tag difference after tracing the carrier is
+The tag vectors a and b overlap, whereas the two carrier factors z and x are orthogonal. No supplied sign or measured branch enters the linear map. For inputs (z±x)/√2 the five label probabilities are identical, (1/2,1/4,0,1/8,1/8). Yet the plus-minus tag difference after tracing the carrier is
 
     Δ₀ = H(a)/√2,       H(h) = |h⟩⟨0| + |0⟩⟨h|.
 
@@ -41,10 +41,10 @@ Keep the test on (|0⟩+|4⟩)/√2 fixed. Apply each archived correction to the
 | --- | ---: | ---: | ---: |
 | Stopped, before correction | 5/16 | 5/16 | 0 |
 | Direct rotation | 1/4 | 1/4 | 0 |
-| One coherent mode | ≈0.428381 | ≈0.119364 | (√5−1)/4 |
+| One coherent mode | (7+3√5)/32 | (15−5√5)/32 | (√5−1)/4 |
 | Two label controls | 9/16 | 1/16 | 1/2 |
 
-The two-label correction sends the x column to (|1⟩/√2 − |3⟩/2 + |4⟩/2)⊗z. The label-4 amplitude can now interfere with label 0 after the carrier is ignored. Each of the five label effects on the whole qutrit is unchanged by these label-controlled unitaries. In the one-mode case the symmetric combination of labels 1 and 4 is rotated to the anchor with coefficient √(5/8), while their antisymmetric combination keeps z coefficient 1/(2√2). Thus the resulting label-4 coefficient is (√5−1)/4. The direct rotation yields a⊗z, hence Δ = √2 Δ₀. **Every binary test initially blind on this pair remains blind under the direct rotation.** Allowing all three corrections defeats any uniform gain requirement for such a test.
+The two-label correction sends the x column to (|1⟩/√2 − |3⟩/2 + |4⟩/2)⊗z. The label-4 amplitude can now interfere with label 0 after the carrier is ignored. Each of the five label effects on the whole qutrit is unchanged by these label-controlled unitaries. In the one-mode case the carrier component on the symmetric combination of labels 1 and 4 has norm √(5/8). The prescribed rotation takes it to √(5/8) times the anchor. The antisymmetric combination keeps z coefficient 1/(2√2). Thus the resulting label-4 coefficient is (√5−1)/4. The direct rotation yields a⊗z, hence Δ = √2 Δ₀. **Every binary test initially blind on this pair remains blind under the direct rotation.** Allowing all three corrections defeats any uniform gain requirement for such a test.
 
 **Stronger adverse control.** After the two-label correction, physically reverse the phase of tag 0 while keeping the reader fixed. Each resolved branch operation KρK† is unchanged, including on inputs entangled with a reference. The two yes probabilities swap. Even complete knowledge of those five operations cannot fix the signed response to this coherent question if both orientations are allowed. Co-transforming the reader with the writer instead leaves the probabilities intact. This is a change-of-coordinates check. [All 45 branch and matrix-unit comparisons](controls44.json) passed.
 
