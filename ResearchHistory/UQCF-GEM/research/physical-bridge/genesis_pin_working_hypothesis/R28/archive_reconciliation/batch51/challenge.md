@@ -1,0 +1,7 @@
+# Batch 51 · One grouped independent challenge
+
+Read the [guide](README.md) and the [seven frozen texts](sources.json). Reply only in this review conversation. Report fresh calculations separately from inspection and reruns. List original rows read in full and independently supported within scope, context only, or incomplete. Identify any correction, strongest rejecting control and remaining gaps.
+
+1. Try to falsify the [odd prime proof](persistence.md) and [stronger bound](locality.md). Check the signed cycle representation, faithfulness on the zero mode, corner lemma and parity, interpolation, sign-polynomial argument, bound eight, sharp nonnegative six, and every odd composite exception. Distinguish a nonzero coefficient from a signal on a given state. Supply a new adversarial control if possible.
+2. Independently reconstruct v15.32–35 (3241–3244). Check rank, rational descent, the 1,024 versus 16 counts, radius-two separation, minimal degree and leading coefficient for S. Which selection assumptions were actually supplied?
+3. Test the limits of v15.36–38 (3245–3247). Evaluate [the composition argument, controls and candidate independence](algebra.md), the scope of the fourteen-family inventory, and the limits of the declared rejection flags. Check the [historical replay](replay.md) where possible. No physical interaction or universality outside the stated setting is claimed.
