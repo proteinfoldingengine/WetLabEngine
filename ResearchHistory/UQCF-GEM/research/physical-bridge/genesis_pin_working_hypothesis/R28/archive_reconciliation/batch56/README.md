@@ -1,4 +1,16 @@
-# Batch 56 · Which response survives pruning?
+# Batch 56 · Can every pair fit while the whole fails?
+
+This replaces the initial screening list. The pruning records below were already reviewed in Batch 37 and earn zero additional credit. Only the three v16.23 records in sources.json enter this batch.
+
+- [3500 · PUBLICATION_CORRECTION.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent/PUBLICATION_CORRECTION.md)
+- [3499 · PROOFS.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent/PROOFS.md)
+- [3502 · RESULTS.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent/RESULTS.md)
+
+For actual root-containing prefix-closed views of one finite tree, signed rational sources agreeing under ancestral aggregation on the intersection glue uniquely on the union. Add both zero extensions and subtract their common overlap once. Equivalently each retained vertex knows its subtree total, so subtract child totals to recover its own mass. This leaves information beyond the union unresolved. Compatible potential classes glue modulo constants, and this compatibility alone does not select a response law.
+
+On a star each view sees the root and one leaf carrying one unit each. Every pair permits root zero and two unit leaves. All three require root −1 because the common total is two. Nonnegative completion fails despite pairwise feasibility. This is an accounting constraint without a physical mechanism or quantum exclusivity. Run check.py with SymPy for fresh exhaustive integer star checks through total six. Historical suite counts are reported only. Row 3500 concerns publication tooling only.
+
+## Previously reviewed baseline and additional control
 
 - [3299 · MILESTONE_PRUNING_RESPONSE_OBSTRUCTION.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/MILESTONE_PRUNING_RESPONSE_OBSTRUCTION.md)
 - [3303 · PRUNING_CONSISTENCY_AUDIT.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.56-response-selector-obstruction/PRUNING_CONSISTENCY_AUDIT.md)

@@ -18,3 +18,15 @@ assert C*S*G==H*P*F and H*P*ones(5,1)!=ones(3,1)*0
 assert P*v==C*S*G*v and P*v==ones(3,1)*0 and G*v==v
 assert C*S*green(5,edges+[(3,2)])!=H*P*F
 print("Exact retained response. Raw constant fails. Interior contrast lost. Cross-edge breaks identity.")
+
+from itertools import product,combinations
+for total in range(7):
+    for leaves in product(range(total+1),repeat=3):
+        for size in (2,3):
+            for subset in combinations(leaves,size):
+                candidates=[x for x in product(range(total+1),repeat=size+1)
+                            if sum(x)==total and x[1:]==subset]
+                expected=(total-sum(subset),*subset)
+                assert candidates==([expected] if expected[0]>=0 else [])
+assert 2-2*1==0 and 2-3*1==-1
+print("All two- and three-leaf star completions for integer totals 0 through 6 agree.")
