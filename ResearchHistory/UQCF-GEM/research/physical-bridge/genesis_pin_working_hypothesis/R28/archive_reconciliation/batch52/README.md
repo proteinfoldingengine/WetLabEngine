@@ -51,7 +51,12 @@ The coordinator computed g with one unknown per symmetry orbit, verified the res
 
 | Side | S | C | Nearest work for G | Nearest work at t = 1 |
 | ---: | ---: | ---: | ---: | ---: |
-TABLE52
+| 5 | 2/625 | 1/1562500 | 12/25 | 62/25 |
+| 7 | 2/2401 | 1/23059204 | 24/49 | 122/49 |
+| 9 | 2/6561 | 1/172186884 | 40/81 | 202/81 |
+| 11 | 2/14641 | 1/857435524 | 60/121 | 302/121 |
+| 13 | 2/28561 | 1/3262922884 | 84/169 | 422/169 |
+| 15 | 2/50625 | 1/10251562500 | 112/225 | 562/225 |
 
 The historical unit tests passed locally, eight for v15.39 and nine for v15.40. The independent arithmetic above also passed on all six sizes for the stronger control with t = 1/2048.
 
