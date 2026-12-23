@@ -1,5 +1,7 @@
 # Does a local imbalance require a distant response?
 
+[Independent review](GROK_REVIEW.md) · [Four regenerated displays](replay.md) · [Decisions by source](review-status.json) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7980257342)
+
 **Historical recovery 50.** Balance permits a correction on one edge and another on 85 of the 98 edges. The distant response in the original experiment depends on how a solution is selected. A finite grid, a given imbalance and a rule for comparing responses are supplied throughout.
 
 [Eight pinned texts](sources.json) · [Screening](status.json) · [Grouped independent challenge](challenge.md)
