@@ -1,6 +1,6 @@
 # Batch 55 · Which distinction did the record discard?
 
-[Source identities](sources.json) · [Screening](status.json) · [Recovery controls](check.py) · [Output](check.txt)
+[Source identities](sources.json) · [Screening](status.json) · [Independent review](GROK_REVIEW.md) · [Recovery controls](check.py) · [Output](check.txt)
 
 ## Historical chain
 
@@ -24,6 +24,6 @@ Row 3281 and indexed context 3280 report a different experiment. The [family](ht
 
 Run python3.13 via standard input from the v15.54 directory at 7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0, using check.py as input. The control is a fresh calculation. No physical source or breakthrough is inferred.
 
-## Review request
+## Original review request
 
 Read the ten queue texts in sources.json. Return direct scoped support, context and incomplete rows. Check the two reductions, the one-bit claim, the fixed-carrier control, the quantum bound and the unequal-weight counterexample. Distinguish fresh calculations from reruns.
