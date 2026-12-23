@@ -1,0 +1,89 @@
+{
+  "v15.22": {
+    "passed": 32,
+    "verification_identical_for_both_entry_points": true,
+    "sha256": {
+      "event_sufficiency.html": "03366ac3c339d459db47a0f5ef9fdfdc9b399a4591130cdcfdcd993e382c6ad1",
+      "replay_data.json": "e93c06fe40e1c81b88a931dbdcb4fd703c4f9d5f269accfb5b09d2bcb625e958",
+      "verification.json": "6e8a4df975de5d2ca72d8d3241a056835dcb5698a7bdaf246d3215035a2bd36c"
+    },
+    "observations": {
+      "nonterminal_contexts": 29,
+      "terminal_contexts": 16,
+      "single_ready_contexts": 22,
+      "two_ready_contexts": 7,
+      "event_context_pairs": 36,
+      "branch_maps_checked": 72,
+      "matrix_unit_certificates": 448,
+      "max_event_choi_error": 1.5066482912687935e-15,
+      "max_factorization_error": 4.780389588222451e-15,
+      "max_multiplication_certificate_error": 6.737488714506177e-15,
+      "max_two_event_batch_choi_error": 8.642637628264975e-16,
+      "integration": {
+        "histories": 80,
+        "branch_steps": 320,
+        "max_state_distance": 1.935878475691022e-15,
+        "max_joint_mass_error": 1.7763568394002505e-15,
+        "max_conditional_error": 2.4424906541753444e-15,
+        "scope": "Each event type and outcome remain supplied; only the factorization before that specified event changes."
+      },
+      "contexts": 45,
+      "root_control": {
+        "matching_event_choi_error": 1.0639941225243912e-15,
+        "event_map_parity_norm": 3.0962745431240265e-15,
+        "wrong_event_probability_error": 4.329885629009638e-15,
+        "wrong_event_output_state_distance": 0.49999999999999944,
+        "unpruned_other_event_pair_distance": 1.0,
+        "prepruned_other_event_pair_distance": 2.68224573577144e-15
+      }
+    }
+  },
+  "v15.24": {
+    "passed": 30,
+    "verification_identical_for_both_entry_points": true,
+    "sha256": {
+      "composition_gate.html": "84c2a85b54bda922f524ef9fc74719de95adac19119470525c6f1ddb5a84d450",
+      "replay_data.json": "11c40a063aa8c4d3b38ae1583a309aae3923937ff8a223f51c8507f8edfde401",
+      "verification.json": "3b636100c82f534593db12c79bf21cb03bae9a87352e7a61eee84bf569896042"
+    },
+    "observations": {
+      "partition_counts": {
+        "total": 15,
+        "non_signalling": 7,
+        "product": 4,
+        "correlated_non_signalling": 3,
+        "signalling": 8
+      },
+      "context_partition_cases": 105,
+      "non_signalling_context_cases": 49,
+      "signalling_context_cases": 56,
+      "batch_branch_checks": 420,
+      "shared_phase_context_cases": 49,
+      "max_batch_choi_error": 1.1178729384292955e-15,
+      "max_non_signalling_operator_residual": 7.730338186831374e-15,
+      "max_phase_choi_error": 2.130102040704469e-15,
+      "max_phase_tp_error": 1.1317083815326972e-14,
+      "max_tensor_factor_error": 3.5230627909954174e-15,
+      "open_frontier_identity_cases": 7,
+      "max_identity_frontier_error": 1.5775206721703002e-15,
+      "min_nonidentity_frontier_error": 0.35355339059327306,
+      "parity_control": {
+        "local_marginal_distance": 1.376782128948186e-16,
+        "joint_state_distance": 0.4999999999999991,
+        "record_probability_difference": 3.477965718725161e-17,
+        "correlated_xx_expectation": 0.999999999999998,
+        "independent_xx_expectation": 7.182839392716451e-19,
+        "interpretation": "Same local marginals and complete record probabilities, different joint retained coherence. The correlated map is a finite mixture of product local phase unitaries, not a sampled actual history."
+      },
+      "integration": {
+        "batched_histories": 1200,
+        "completed_batch_preprocessings": 2160,
+        "max_completed_boundary_state_error": 1.7279542165026097e-15,
+        "max_final_state_error": 2.5545322363902024e-16,
+        "max_final_mass_error": 1.609823385706477e-15,
+        "scope": "Preprocess only when both next scheduled events are a declared ready batch. Compare after the whole batch, not at its intermediate single-event output."
+      },
+      "directional_witnesses": 84
+    }
+  }
+}
