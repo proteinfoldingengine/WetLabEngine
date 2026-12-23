@@ -11,3 +11,13 @@ The relaxed-cluster mean absolute normalized gaps recur across four memos. Abell
 The closeout calls this a conditional prototype win. These memos do not establish a numerical model forecast frozen before extraction, uncertainty-aware comparison or independent physical validation of coherence. Row 278 is prior context only. Other evidence elsewhere remains open. A decisive follow-up would separate the model prediction, blinded measurement extraction and scoring rule.
 
 Run `python check.py PATH_TO_PINNED_CHECKOUT` at source revision be1ab2865e82cd16857f0a189c75f201cde45577. Output columns are earlier, later, difference in kpc and ratio. This checks memo arithmetic only.
+
+## Source check
+
+- [294 · bullet_cluster_chandra_2006.pdf](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Round15/challenge15_sources/bullet_cluster/bullet_cluster_chandra_2006.pdf)
+- [295 · bullet_cluster_lensing_2006.pdf](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Round15/challenge15_sources/bullet_cluster/bullet_cluster_lensing_2006.pdf)
+- [296 · bullet_cluster_lensing_2015.pdf](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Round15/challenge15_sources/bullet_cluster/bullet_cluster_lensing_2015.pdf)
+
+294 is Clowe et al. (astro-ph/0608407), whose Table 2 lists BCG and plasma aperture positions. 295 is Bradač et al. (astro-ph/0608408). Its Table 2 is a candidate reconstruction. No explicit link to that table is established by the memos. Euclidean mass-to-gas separations from printed offsets at the stated 260 kpc/arcmin yield 303.488 and 178.702 kpc. Output gives distances and scales implied by the memo targets. Printed central values do not reproduce the memo exactly. Component rounding alone within ±0.005 arcmin at fixed scale falls short for the subcluster. Scale precision, measurement uncertainties and alternate extraction remain open. No statistical disagreement claimed.
+
+296 has a misleading filename. The PDF is Manfredi and Savini, Fibered knots and links in lens spaces, arXiv:1502.03345v1. Exclude from cluster support. No evidence here shows that the memo actually used it. Source screening covers identities and relevant excerpts only.
