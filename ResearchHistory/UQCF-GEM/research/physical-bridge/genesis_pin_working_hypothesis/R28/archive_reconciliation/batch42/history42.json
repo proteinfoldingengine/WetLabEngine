@@ -1,0 +1,49 @@
+{
+  "blind_controls": {
+    "scalar_prefix_TV": "0",
+    "no_stop_mass": "1/32",
+    "common_selected_TV": "0",
+    "external_label_TV": "1",
+    "different_central_weights_TV": "1"
+  },
+  "parity": [
+    {
+      "first_detection": 2,
+      "TV_before": "0",
+      "TV_at_detection": "1",
+      "individual_symbol_TV": "0"
+    },
+    {
+      "first_detection": 4,
+      "TV_before": "0",
+      "TV_at_detection": "1",
+      "individual_symbol_TV": "0"
+    },
+    {
+      "first_detection": 8,
+      "TV_before": "0",
+      "TV_at_detection": "1",
+      "individual_symbol_TV": "0"
+    }
+  ],
+  "first_one": {
+    "first_detection": 1,
+    "finite_TV": {
+      "1": "1/2",
+      "2": "1/2",
+      "3": "3/4",
+      "5": "7/8",
+      "9": "31/32",
+      "15": "255/256"
+    },
+    "full_TV": "1"
+  },
+  "ray": {
+    "upper_hemisphere_probabilities": [
+      "3/4",
+      "1/4"
+    ],
+    "first_bit_TV": "1/2",
+    "distinct_test_rotations": 4
+  }
+}
