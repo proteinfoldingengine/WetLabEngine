@@ -1,6 +1,11 @@
 # Batch 56 · Can every pair fit while the whole fails?
 
-This replaces the initial screening list. The pruning records below were already reviewed in Batch 37 and earn zero additional credit. Only the three v16.23 records in sources.json enter this batch.
+This replaces the initial screening list. The pruning records below were already reviewed in Batch 37 and earn zero additional credit. The original baseline already credits 3499 and 3500 directly and 3502 as coordinator-screened. Only 3502 is eligible for promotion. The two newly screened simulation reports below provide historical context only.
+
+- [3206 · Record dependencies](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.14-record-dependencies/README.md) supplies a read dependency and sixteen outcome scripts. Five schedules remain admissible.
+- [3208 · Coherent records](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.15-coherent-records/README.md) compares coherent encoding and declared pinching with equal record probabilities. The simulator supplies the operations and does not select an actual outcome.
+
+## Independent review set
 
 - [3500 · PUBLICATION_CORRECTION.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent/PUBLICATION_CORRECTION.md)
 - [3499 · PROOFS.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v16.23-overlap-descent/PROOFS.md)
