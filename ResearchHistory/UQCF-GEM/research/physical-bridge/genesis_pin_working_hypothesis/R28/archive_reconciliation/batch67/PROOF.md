@@ -19,7 +19,7 @@ Let ρ = sqrt(r² + 0.08²), i denote the one-based radial rank and β the coupl
     C = (0.02 r / ρ²) Σ[j ≤ i] (1 + β w_j)
     A = q B + (1 − q) C.
 
-At the second force evaluation use its new radius and updated traces. All accelerations are inward. At the reference the second drift reaches 3r − h²(A/2 + A′), which is positive since both forces are below 1,200. Indeed B ≤ 12/r² and C/B ≤ 0.5 × 4.4 × ρ < 0.56 at both evaluations. The input u = B(r) − B(2r) exceeds 1, since B(2r)/B(r) = 2[(r² + 0.0064)/(4r² + 0.0064)]^(3/2) < 0.5 and B(r) > 2. Thus all local maps used below are smooth.
+At the second force evaluation use its new radius and updated traces. All accelerations are inward. At the reference the second drift reaches 3r − h²A′, which is positive since both forces are below 1,200. Indeed B ≤ 12/r² and C/B ≤ 0.5 × 4.4 × ρ < 0.56 at both evaluations. The input u = B(r) − B(2r) exceeds 1, since B(2r)/B(r) = 2[(r² + 0.0064)/(4r² + 0.0064)]^(3/2) < 0.5 and B(r) > 2. Thus all local maps used below are smooth.
 
 ## Why two outputs suffice locally
 
