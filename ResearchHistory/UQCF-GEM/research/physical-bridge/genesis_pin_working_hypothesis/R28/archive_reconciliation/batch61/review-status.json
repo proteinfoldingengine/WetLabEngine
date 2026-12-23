@@ -1,0 +1,96 @@
+{
+  "batch": 61,
+  "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8004092213",
+  "screening_blob": "08e2d40aa72f747e92a0d8c99c9abde09b4811ca",
+  "columns": [
+    "row",
+    "blob",
+    "previous",
+    "current"
+  ],
+  "changes": [
+    [
+      268,
+      "5ef378c157ad844f36346b122dfcde9c99d08929",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      584,
+      "7a823564be313e5a6f185366935669059b989294",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      585,
+      "26ef3c6b8388f0d47ca8139eb2b529081b71617c",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      586,
+      "7c4414e8795bb3e9b1bca030fb0db71ebaf694c3",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      587,
+      "909942d5f3ba56b73414111273571f0fe844bcbe",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      588,
+      "578b21b3bf5c505c137e7d17899ea1e17a14d651",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      589,
+      "ada2c37403c34cc15f9ff11950c2564a1942525e",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      590,
+      "0954020c7402c0abf8d46e4f8da6f44191de97ea",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      591,
+      "7f7b924112411e7865503a55774a0ca91ef11017",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      592,
+      "385aec178307756f2c856a69594b172882dcb39d",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      593,
+      "e052d4d91738e6a304d4faa09d8c7ec1b3145b0c",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      594,
+      "03d312e650e932609653d18faedd319cf3db4d20",
+      "screened_historical",
+      "review_supported"
+    ]
+  ],
+  "counts": {
+    "1": 87,
+    "2": 130,
+    "3": 603,
+    "4": 420,
+    "5": 29,
+    "6": 745,
+    "alias_only": 16,
+    "review_supported": 351,
+    "screened_historical": 893
+  }
+}
