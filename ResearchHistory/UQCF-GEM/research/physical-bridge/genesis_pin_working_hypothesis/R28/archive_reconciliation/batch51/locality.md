@@ -28,7 +28,7 @@ Suppose the corner coefficient of Tⁿ vanishes through n = 2b. The n = 0 moment
 
 All negative terms disappear. Every remaining term is nonnegative and must vanish, so each positive-weight orbit has the same multiplier as some negative-weight orbit. Consequently r ≤ b. If T were nonscalar, the projector proof would now require a nonzero corner by r−1, a contradiction.
 
-**Bound.** Some power through min(r−1, 2b) reaches a corner for every nonscalar rule on an odd prime grid. On side seven this gives **at most eight applications**. We do not claim eight is optimal for signed kernels.
+**Bound.** Some power through min(r−1, 2b) reaches a corner for every nonscalar rule on an odd prime grid. On side seven this gives **at most eight applications**. The [subsequent construction](sharp.md) shows that eight is optimal for signed kernels over the reals.
 
 ## Nonnegative coefficients on side seven
 

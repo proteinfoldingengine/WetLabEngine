@@ -1,6 +1,6 @@
 # Can one response stay local under repeated composition?
 
-**A conditional result from Batch 51.** If the same linear rule on the archived 7 × 7 cycle space respects all grid symmetries and is more than scalar multiplication, at least one of its first nine powers (improved to eight in [the sign argument](locality.md)) has a nonzero coefficient at displacement (3,3). This is the maximum possible wrapped Manhattan distance, six. The bound is an upper bound. The nearest-neighbor sum first reaches that corner on its sixth power.
+**A conditional result from Batch 51.** If the same linear rule on the archived 7 × 7 cycle space respects all grid symmetries and is more than scalar multiplication, at least one of its first eight powers has a nonzero coefficient at displacement (3,3). This is the maximum possible wrapped Manhattan distance, six. The projector argument below gives nine powers. The [sign argument](locality.md) reduces that to eight. [An exact construction](sharp.md) shows that all eight can be necessary. The nearest-neighbor sum first reaches that corner on its sixth power.
 
 Here support means the support of the unique scalar translation kernel on the entire cycle space, as in v15.35. A nonzero coefficient need not produce an observable change for a particular input. Repeated composition is a mathematical test. It supplies neither physical time nor a reason for a second operation to occur.
 
