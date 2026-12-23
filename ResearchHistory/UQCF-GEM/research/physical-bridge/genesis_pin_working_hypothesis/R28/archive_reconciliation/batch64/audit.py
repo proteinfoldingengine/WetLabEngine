@@ -49,3 +49,33 @@ for name in ['NGC2403','NGC3198','NGC6503']:
     np.testing.assert_allclose(raw[old+[D,F,O]],q[old+[D,F,O]])
     np.testing.assert_allclose(raw[[S,y]],-q[[S,y]])
     print(name,len(x),'displacement, selectivity before/after',raw[D][0],raw[S][0],q[S][0])
+
+# Compare the index with its source summaries under the same split.
+B='mean_outer_delta_v_bridge'
+M='mean_outer_delta_v_mond'
+d['ratio']=d[B]/(d[M]+1e-9)
+for cols in [[B],[M],[B,M],['ratio'],['ratio',D],[B,M,D]]:
+    print(cols,round(a['eval_classification'](d,'residual_class',old+cols,'control')['macro_f1'],6))
+print(d.residual_class.value_counts())
+
+# Sensitivity to shuffling. Reuse identical folds for each classifier.
+from sklearn.model_selection import StratifiedKFold,cross_val_predict
+from sklearn.metrics import f1_score
+from sklearn.pipeline import make_pipeline
+from sklearn.impute import SimpleImputer
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+L=d.residual_class
+scores=[]
+for seed in range(20):
+    folds=list(StratifiedKFold(n_splits=5,shuffle=True,random_state=seed).split(d,L))
+    row=[]
+    for features in [old,old+[D],old+['ratio'],old+[B,M],old+[B,M,D]]:
+        model=make_pipeline(SimpleImputer(strategy='median'),StandardScaler(),LogisticRegression(class_weight='balanced',max_iter=5000))
+        row.append(f1_score(L,cross_val_predict(model,d[features],L,cv=folds),average='macro'))
+    scores.append(row)
+s=np.array(scores)
+print('20 means',s.mean(0).round(6))
+for i,j in [(1,0),(2,1),(3,1),(4,3)]:
+    diff=s[:,i]-s[:,j]
+    print(i,j,'higher, tied, lower',sum(diff>0),sum(diff==0),sum(diff<0),'mean',round(diff.mean(),6))
