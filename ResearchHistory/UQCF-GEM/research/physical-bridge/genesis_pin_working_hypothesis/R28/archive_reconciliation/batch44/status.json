@@ -1,0 +1,84 @@
+{
+  "batch": 44,
+  "base_blob": "c27c45bf7caf4427345178562866dd78c2e3608f",
+  "previous_snapshot": "../batch43/review-status.json",
+  "columns": [
+    "row",
+    "blob",
+    "previous",
+    "current"
+  ],
+  "changes": [
+    [
+      86,
+      "794302dbadf2e6cc61b285a33b87c2355b532c62",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      87,
+      "abcb4985be13624abd11d2a5003d2e62e82cb2a6",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      1379,
+      "da1a661b5faf172621124376ea81a12bec025612",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      1898,
+      "ba8c8178adf328d9febb6ded9a2c94105a43faf1",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      1899,
+      "6e6e811e09fb470f1b38b3c1fd461951a3103bde",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      1900,
+      "643e0035fc25c7ad52f1aa6620822e65acbcaafd",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      2154,
+      "cdd69068a63855f244804c4d660def2cb6937e9a",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      2639,
+      "d9896af3c7ffb7928c43e7481cf85ceb01f44dcd",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3119,
+      "94e6f62380fdf87e0dd0578c2c9197072157748b",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      3120,
+      "d6914646a489d8292327cede6fae3cd76837c67c",
+      "unread",
+      "screened_historical"
+    ]
+  ],
+  "counts": {
+    "1": 104,
+    "2": 148,
+    "3": 637,
+    "4": 434,
+    "5": 32,
+    "6": 767,
+    "alias_only": 16,
+    "review_supported": 275,
+    "screened_historical": 861
+  }
+}
