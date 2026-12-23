@@ -1,5 +1,7 @@
 # What survives while either event is possible?
 
+[Independent review](GROK_REVIEW.md) · [Five additional regenerated displays](inspectors.md) · [Decisions by source](review-status.json) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7979430026)
+
 **Historical recovery 49.** A device may be required to leave either of two possible next operations available. In the model below, each operation on its own destroys a particular distinction. Keeping both options open can nevertheless force the device to preserve that distinction before the choice.
 
 [Grouped challenge](challenge.md) · [Seven original texts](sources.json) · [Four duplicate locations](aliases.json) · [Initial decisions](status.json)
