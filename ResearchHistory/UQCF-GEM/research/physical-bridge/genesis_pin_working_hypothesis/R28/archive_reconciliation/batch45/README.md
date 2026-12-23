@@ -4,6 +4,8 @@
 
 [Evidence and limits](analysis.md) · [Five histories](threshold45.md) · [Deletion controls](deletion45.md) · [Three pairwise contacts](contact_depth.md) · [Independent challenge](challenge.md)
 
+**Independent challenge · 22 December 2026.** [Grok’s scientific review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7976667525) supports specific claims in 5 texts, rows 1744, 1841, 1842, 2709, 3193. The remaining 2 retain coordinator screening. [Review record](GROK_REVIEW.md) · [Source decisions](review-status.json)
+
 ## What was recovered
 
 One quiet input produced the same final carrier state on a false opening click as a genuine opening did. Replaying the feedback work showed why the timing of access matters. The receiver can use a signal at the very point where that signal would otherwise be lost.
