@@ -4,6 +4,8 @@ A record can carry a difference in its correlations while every symbol viewed al
 
 [Proofs, correction and counterexamples](analysis.md) · [Grouped challenge](challenge.md) · [Source identities](sources.json) · [Screening receipt](status.json)
 
+**Independent challenge · 22 December 2026.** [Grok’s review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7973127952) covers 7 original records in full, rows 2131, 2132, 2138, 2141, 2142, 2146, 2151. The remaining 14 retain coordinator screening. [Review record](GROK_REVIEW.md) · [Source decisions](review-status.json).
+
 ## What survived the interrupted review
 
 | October 16, 2026 UTC | Evidence |
