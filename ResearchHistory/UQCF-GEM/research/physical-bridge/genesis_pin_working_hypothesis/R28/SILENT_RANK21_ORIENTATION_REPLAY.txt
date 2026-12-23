@@ -1,0 +1,5 @@
+rank-(2,1) fixed-split orientation: exact deterministic assertions 110
+Positive full/rank-one residuals and both faithful cross stocks: PASS
+Reduced-feasible small residual and zero residual nonzero target: REJECT
+Frame/permutation/relabel, singular map, isolated phase, noncardinal phase: PASS
+Abstract kernels only; no full calibrated silent completion or exclusion.
