@@ -1,0 +1,11 @@
+total 34825 classes [('avoidable', 25178), ('cover', 6317), ('shared', 271), ('unique', 3059)] max compulsory interiors 3
+avoidable (0, 126, 2, [80, 94], [])
+cover (0, 80, 1, [], [])
+shared (3, 154, 2, [86, 112, 128], [86])
+unique (0, 119, 1, [90], [90])
+optional direct pairs 28508
+compulsory interior in cover graph 3330
+singleton intervals 2793 original losses (triples,pairs) (3615, 3330)
+augmented edges 9110 augmented losses (0, 0)
+minimum edge counts for deletion budgets 0..5 [6317, 9110, 11044, 12579, 13819, 14859]
+five-vertex orders 357 candidate graphs 17081
