@@ -18,6 +18,14 @@ As in the [crossing proof and references](../batch74/README.md), draw the ten ed
 1. Allow extra relations. Set t=i, x=i and speed 2 on a line. Every required relation holds, with 37,185 extra pairs in the full archive.
 2. Allow arbitrary metric deadlines. Project to distinct planar points P_i=(x_i,y_i). Let m be their minimum squared separation and f(p)=Σ z_i max(0,1−9‖p−P_i‖²/m). Then f(P_i)=z_i. Use d(p,q)=√(‖p−q‖²+(f(p)−f(q))²). This is a metric by embedding the graph in Euclidean space. Continuity and d ≥ ordinary distance give exactly the plane topology. With the original times and speed 2 every pair matches exactly. These are ambient chord lengths, with no requirement that admissible trips be continuously realizable on the graph. Height information is supplied in the distance function. This refutes sufficiency of topology plus metric axioms. It neither reduces the original Euclidean dimension nor establishes a unique weakest assumption. Both controls restrict to every deletion.
 
+## Supplementary control for route switching
+
+If each allowed pair gets its own directed track, signals can move continuously in the plane and wait. Forbidding transfers at interior crossings reproduces the order exactly. This construction puts the order into the tracks and keeps track identity as extra information. Use the projected coordinates and a straight track from i to j for every positive relation. Traversal takes exactly the original time difference. Every speed is below 2. The [track check](tracks75.py) excludes collinear triples, so no track contains a third event location. Transfers are allowed at endpoints. Travel times telescope and transitivity ensures that no sequence adds a forbidden pair. This is a planar drawing of separate channels. Its state includes the channel at crossings.
+
+## Additional controls from independent review
+
+The same script verifies both controls. On the height graph, any continuous path between samples must exit the first bump at height zero. Its length is at least z_i + z_j. This exceeds the deadline budget on 14,726 required pairs, including 16 of 20 in I and 15 of 20 in II. Removing 286 and 266 hits both listed sets but leaves a third pattern on targets 279, 273, 260, 256, 229 with witnesses 192, 149, 99, 111, 180, 139, 189, 166, 161, 198 in the same pair order. Other two-event deletions remain unclassified here.
+
 ## Historical screen
 
 The separate heat studies assume reference geometry. Row 565 reports about 2.41% mean error on held-out grids N=16,18 for the global integral. Row 474 fails its scale stability test. These concern different tests. No numerical rerun or derivation of locality, dimension, time or gravity is claimed here.
