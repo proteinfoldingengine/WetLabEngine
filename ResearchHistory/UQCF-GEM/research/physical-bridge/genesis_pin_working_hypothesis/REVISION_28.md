@@ -872,6 +872,18 @@ For the tetrahedron this guarantees at least one third of each initial distance 
 
 **Physical limit.** The preparations alone permit identity. The common restriction on A and application of an isometry remain premises. A local rotation can leave B silent. With a mixed auxiliary and its purification inaccessible even reversible evolution can hide a pair at c = 17/40. See the [controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/d865b1a2500633c0acac6f835c3dd9e30dfaed96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/CONTROLS.md) and [exact replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/d865b1a2500633c0acac6f835c3dd9e30dfaed96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/README.md). Physical initiation remains open.
 
+#### 4.19.2 Does the consequence survive a mixed starting record?
+
+**F16/Q02-R28-COLLECTIVE-IDLE · Supplement under review.**
+
+Yes at the original ceiling. Let one unitary act on the qubit and a fixed, possibly mixed auxiliary B. Count all of B without assuming access to any purification. The global encoding is reversible. With the same retained test as in §4.19.1, every pair satisfies
+
+    D(Ψρ, Ψσ) ≥ max(0, 1 − (1+√2)c/(2b(S))) D(ρ, σ).
+
+The two eigenstates of any nonzero contrast have orthogonal joint output supports. In the two blocks defined by the retained test, this orthogonality makes the root fidelities of the corresponding subnormalized records equal. Their mean traces are x and 1−x with x ≤ c/(2b(S)). A common fidelity f limits cancellation between blocks to give a distance for the eigenstates of at least 1−x−f−√(x²−f²) ≥ 1−(1+√2)x.
+
+For the tetrahedron at c = 1/3, at least (2−√2)/3 or about 19.53% of each original trace distance survives. The coefficient is sharp for each pair separately. At c = √2−1 a pair can disappear completely while the unchanged family still fails. Consequently the exclusion of idle alone does not guarantee survival of every distinction. The [proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/f994b99ac4e748c9f0a9f722791e3e525505228d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/MIXED.md), [unitary construction](https://github.com/proteinfoldingengine/WetLabEngine/blob/f994b99ac4e748c9f0a9f722791e3e525505228d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/mixed.py) and [replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/f994b99ac4e748c9f0a9f722791e3e525505228d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/MIXED.txt) remove the pure starting record assumption. The common test and the occurrence of an operation remain supplied.
+
 ### 4.20 Can compulsory participation restrict a second distinction?
 
 **Original four states.** Section 4.19 gives Rₓ − 1 ≤ t ≤ 1 − Rᵧ, so the exact joint condition is Rₓ + Rᵧ ≤ 2. The weight (1−t)/2 left for the second sector limits its geometry. Its principal block, normalized by that weight, has pairwise trace distances ‖yᵢ − yⱼ‖/[2(1−t)]. Thus each normalized distance is at least 1/(2−Rₓ) ≈ 1.0424 times the value the balanced formula would give. This is a bound on all six normalized distances within the original data. The raw contrasts and relative distance ratios stay fixed. Normalizing a principal block assumes no physical access to it [72](https://github.com/proteinfoldingengine/WetLabEngine/blob/bba555290d764285426b488e7045b02bb7ff4bc5/ResearchHistory/UQCF-GEM/research/physical-bridge/cross-geometry/cross_geometry.md).
