@@ -856,6 +856,22 @@ The full interval is approximately [0.0406761, 0.6433482]. A second proof avoids
 
 **Limit for initiation.** The actual contrast strengths are inputs. At half strength the same relative geometry permits balance. At the original strengths the required imbalance is identical across the four states, so it cannot identify which state is present. The example establishes a compulsory feature of a consistent configuration. It requires no transition and supplies no cause of one.
 
+#### 4.19.1 Can collective incompatibility rule out doing nothing?
+
+**F16/Q02-R28-COLLECTIVE-IDLE · Independent review pending.**
+
+**A shared condition.** If the same unchanged configuration satisfies each fixed requirement, it also satisfies their conjunction. The position changes when each separate test can choose a different witness. Take four pure qubit preparations forming a regular tetrahedron. Require one density matrix q to have overlap at most 1/3 with every retained preparation. Each of the 14 nonempty proper subsets passes unchanged by taking an omitted state as q. All four average to I/2. Their mean overlap is 1/2 for any q, so the complete family cannot pass unchanged.
+
+**Where the distinction goes.** For a finite qubit family S put b(S) = min_q max_{ρ in S} Tr(qρ). Suppose a common isometry preserves the entire input in a retained qubit A and its full complement B. Write Φ and Ψ for their separate channels. If b(ΦS) ≤ c < b(S), every input pair obeys
+
+    D(Ψρ, Ψσ) ≥ (1 − c/b(S)) D(ρ, σ),
+
+where D is half the trace norm of the difference. The larger eigenvector of the output witness gives a rank-one test whose pullback has trace at most c/b(S). The two rows of the isometry then have trace norms on a normalized contrast that differ by at least twice the displayed fraction. The reverse triangle inequality gives the bound on B alone. The [proof and equality cases](https://github.com/proteinfoldingengine/WetLabEngine/blob/d865b1a2500633c0acac6f835c3dd9e30dfaed96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/PROOF.md) include noncentered families.
+
+For the tetrahedron this guarantees at least one third of each initial distance in B. Each edge attains equality separately. Allowing tolerance ε above 1/3 reduces the guaranteed fraction to max(0, 1/3 − 2ε). Idle returns at ε = 1/6. Merely requiring the retained convex hull to exclude I/2 forces a positive consequence for each admissible isometry while allowing arbitrarily small consequences across them.
+
+**Physical limit.** The preparations alone permit identity. The common restriction on A and application of an isometry remain premises. A local rotation can leave B silent. With a mixed auxiliary and its purification inaccessible even reversible evolution can hide a pair at c = 17/40. See the [controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/d865b1a2500633c0acac6f835c3dd9e30dfaed96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/CONTROLS.md) and [exact replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/d865b1a2500633c0acac6f835c3dd9e30dfaed96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/README.md). Physical initiation remains open.
+
 ### 4.20 Can compulsory participation restrict a second distinction?
 
 **Original four states.** Section 4.19 gives Rₓ − 1 ≤ t ≤ 1 − Rᵧ, so the exact joint condition is Rₓ + Rᵧ ≤ 2. The weight (1−t)/2 left for the second sector limits its geometry. Its principal block, normalized by that weight, has pairwise trace distances ‖yᵢ − yⱼ‖/[2(1−t)]. Thus each normalized distance is at least 1/(2−Rₓ) ≈ 1.0424 times the value the balanced formula would give. This is a bound on all six normalized distances within the original data. The raw contrasts and relative distance ratios stay fixed. Normalizing a principal block assumes no physical access to it [72](https://github.com/proteinfoldingengine/WetLabEngine/blob/bba555290d764285426b488e7045b02bb7ff4bc5/ResearchHistory/UQCF-GEM/research/physical-bridge/cross-geometry/cross_geometry.md).
