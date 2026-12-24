@@ -107,5 +107,5 @@ same(chi(K)/chi(target),q(1,5))
 print("All 30 probabilities matched. Both null harmonics and logical Gram passed.")
 print("Designated z response is zero. Overall pointer support has rank three.")
 print("Signed orientation ratio =",sp.simplify(chi(K)/chi(target)))
-print("Full signed target FAILS as expected. Full calibrated silence remains open.")
+print("Full signed target FAILS as expected. The sign control alone does not settle full calibration.")
 

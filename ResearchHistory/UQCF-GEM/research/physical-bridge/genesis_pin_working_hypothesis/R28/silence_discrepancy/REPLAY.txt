@@ -20,7 +20,7 @@ control.py
 All 30 probabilities matched. Both null harmonics and logical Gram passed.
 Designated z response is zero. Overall pointer support has rank three.
 Signed orientation ratio = 1/5
-Full signed target FAILS as expected. Full calibrated silence remains open.
+Full signed target FAILS as expected. The sign control alone does not settle full calibration.
 crosscheck.py
 NumPy 27D cross-check passed at 1e-12 for 30 comparisons, Gram, nulls, full signed matrix prediction and zero response. Rank six.
 threshold.py
