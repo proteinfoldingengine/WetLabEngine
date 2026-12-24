@@ -1056,7 +1056,7 @@ This removes a supplied division for specific relational families under an expli
 
 #### 4.19.16 What survives when exact symmetries break?
 
-**F16/Q02-R28-STABLE-DIVISION · Independent review pending.** Arbitrarily small changes to either twelve-ray family of §4.19.15 can leave only scalar unitary symmetries. Every division then passes the old invariance test. A stronger conclusion survives under an explicit criterion suggested by §4.19.14. Ask which divisions let the minimum-purity mixture M be approximated most closely by an operator on one side, using Hilbert–Schmidt distance.
+**F16/Q02-R28-STABLE-DIVISION · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8046434338).** Arbitrarily small changes to either twelve-ray family of §4.19.15 can leave only scalar unitary symmetries. Every division then passes the old invariance test. A stronger conclusion survives under an explicit criterion suggested by §4.19.14. Ask which divisions let the minimum-purity mixture M be approximated most closely by an operator on one side, using Hilbert–Schmidt distance.
 
 On the four-dimensional occupied support, order the eigenvalues of M from largest to smallest. If g = λ₂−λ₃ > 0, let F project onto the top two eigenvectors and put G = I−F. Every one-sided Hermitian has two eigenvalues each repeated twice, allowing a scalar tie. Least squares pairs the top two and the bottom two, averaging within each. The closest divisions are exactly those placing F on one side C. This fixes a common distinction before specifying a full tensor division.
 
