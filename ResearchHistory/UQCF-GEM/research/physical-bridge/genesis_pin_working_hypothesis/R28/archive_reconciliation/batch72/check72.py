@@ -50,3 +50,20 @@ assert len(res)==100 and np.max(res)<1e-10
 print('max identity and curl residuals',np.max(res,axis=0))
 print('new seeds mean/min/max',np.mean(test,axis=0),np.min(test,axis=0),np.max(test,axis=0))
 print('new pulse mean',np.mean(test[4::5],axis=0))
+# Relax only the defining gradient equation. Keep H, J and divergence.
+counter=[]
+def test_relaxation(frame,event,arg):
+    if event!='return' or frame.f_code is not r.compute_feature_frame.__code__:return
+    v=frame.f_locals
+    D,dx=v['D'],v['dx']
+    a,b=v['Mx'],v['My']
+    d1=lambda x:D(x,dx,axis=1)
+    d2=lambda x:D(x,dx,axis=2)
+    p,q=a-b,b+a
+    counter.append([np.max(abs((d1(p)+d2(q))-(d1(a)+d2(b)))),np.max(abs(d1(q)-d2(p)))])
+for mode in cfg.test_modes:
+    sys.setprofile(test_relaxation)
+    try:frame(832,mode)
+    finally:sys.setprofile(None)
+print('divergence change and new absolute curl, maxima by mode',counter)
+assert len(counter)==5 and all(d<1e-12 and c>0.01 for d,c in counter)
