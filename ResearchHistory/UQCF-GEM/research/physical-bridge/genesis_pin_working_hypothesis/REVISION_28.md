@@ -2054,7 +2054,7 @@ Three rank-six configurations have identical five other rows, seven whole stock 
 
 #### 5.6.80.5.3 What must remain distinguishable when the original diagnostic is silent?
 
-**F16/Q02-R28-SILENCE-AND-CONTRAST · Exact-version review pending.** The original response can vanish for both priors while their difference survives in two internal matrices. In the calibrated six-slot model this coexistence is compulsory whenever the response vanishes. Neither relative rank loss, extra overlap values, either full harmonic null nor a selected pointer direction is required for the implication.
+**F16/Q02-R28-SILENCE-AND-CONTRAST · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8038655800).** The original response can vanish for both priors while their difference survives in two internal matrices. In the calibrated six-slot model this coexistence is compulsory whenever the response vanishes. Neither relative rank loss, extra overlap values, either full harmonic null nor a selected pointer direction is required for the implication.
 
 For the weighted first anchor A, H=3R/2+S/√3, N=H†A, p=9/28 and the supplied whitened priors Bᵢ=I+tᵢX, put Aᵢ=A Bᵢ A† and Hᵢ=H Bᵢ H†. These derived matrices have constant trace within each family. Two vanishing means make N off-diagonal in the X basis. Thus −Tr[(A₁−A₀)(H₁−H₀)]=(t₁−t₀)²‖N‖²_F. The crossed prior overlaps exceed the matched ones in total whenever N is nonzero.
 
@@ -2066,7 +2066,7 @@ Separately, for F=A†A+12(R/√3+3S/2)†(R/√3+3S/2) and Π=K†K/Tr(K†K), 
 
 #### 5.6.80.5.4 Can forgetting which record contributed erase the distinction?
 
-**F16/Q02-R28-SILENCE-AND-CONTRAST · Supplement under review.** Normalize the two record families in §5.6.80.5.3 to unit trace. At calibrated silence both gain purity from prior 0 to 1. Each gain is greater than 7/184921875. These spectral changes survive independent unitary changes of coordinates. The ratio 3/11 of the two linear entropies is already fixed by the priors. The new constraint excludes a zero value for both entropies in either family at silence.
+**F16/Q02-R28-SILENCE-AND-CONTRAST · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8038655800).** Normalize the two record families in §5.6.80.5.3 to unit trace. At calibrated silence both gain purity from prior 0 to 1. Each gain is greater than 7/184921875. These spectral changes survive independent unitary changes of coordinates. The ratio 3/11 of the two linear entropies is already fixed by the priors. The new constraint excludes a zero value for both entropies in either family at silence.
 
 Consider a mixture with known anchor weight w strictly between zero and one. For any such weight other than 1/2, both complete pooled matrices in common coordinates determine all four normalized records. The two priors give two linear equations for the endpoint mixtures. Within each endpoint the two pure directions are orthogonal, so their different weights identify their projectors. At equal weights this argument fails. The two silent examples have the same column plane for A and H, so equal averaging gives half its projector for either prior.
 
