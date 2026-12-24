@@ -24,11 +24,19 @@ Let q be such a spatial intersection. It lies on a leg from witness w to target 
 
 Thus w also reaches j. Equality of arrival times at q causes no problem. If t(w)=t(j), the inequality forces coincident spacetime points, excluded by injectivity. But j is outside w’s designated pair. This contradiction excludes the plane and any lower dimension. No simultaneity assumption or fixed original time assignment was used.
 
+**Prior result.** Edward R. Scheinerman’s [A Note on Planar Graphs and Circle Orders](https://doi.org/10.1137/0404040) characterizes planar graphs by disk containment representations of their vertex-edge incidence orders. Reverse the 15-event order. The five targets become vertices below the ten pair witnesses, exactly the incidence order of K₅. In any proposed planar realization, assign each event a disk centered at its position with radius R−ct, choosing R above every ct. Proper containment is precisely reversed causal reachability, including internal tangency. This contradicts the characterization because K₅ is nonplanar. The contribution here is finding and verifying the certificate inside the archived order. The general obstruction is established mathematics.
+
 ## Why three suffice
 
 [events.txt](events.txt) contains t,x,y,z as integers in units of 2⁻⁵³, indexed from zero. At c=2 compare 4Δt² with Δx²+Δy²+Δz². All 72,010 pairs have strict margins. The 34,825 positive comparisons match the archived matrix exactly. This provides the upper bound and makes the minimum three. Batch 73’s distinct nearest neighbors remain possible in that dimension.
 
-Run `python check74.py` with [the verifier](check74.py) and the integer table. Add `--archive` with NumPy and the pinned generator alongside it to check the full table against the original. [Output](output.txt). The program verifies the finite premises. The crossing argument supplies the impossibility proof.
+Run `python check74.py` with [the verifier](check74.py) and the integer table. Add `--archive` with NumPy and the pinned generator alongside it to check the full table against the original. [Output with --archive](output.txt). The program verifies the finite premises. The crossing argument supplies the impossibility proof.
+
+## What happens when one witness is removed?
+
+Removing any one pair witness makes the remaining 14-event pattern realizable in the plane. This conclusion applies only to the selected pattern. The other 365 events may impose additional restrictions. Grok reported a planar control. We independently constructed [a separate integer example](deletion74.py) by numerical search followed by exact verification. With the DE witness omitted, it has 18 relations, 73 incomparable pairs and no ties at unit speed. Relabeling the five targets covers every single witness deletion. This does not establish the smallest possible obstruction.
+
+The crossing argument uses the triangle inequality and additivity along a straight segment. Thus the lower bound also works for any one fixed norm on the plane. The archived upper bound uses Euclidean distance.
 
 ## Historical screening
 
@@ -66,3 +74,5 @@ The following report readings are separate from the new proof. Percentages are a
 - 561 · [SLICE_ALIGNMENT_AND_SHIFT_VERIFIER_SUMMARY.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/package17_bundle/SLICE_ALIGNMENT_AND_SHIFT_VERIFIER_SUMMARY.md) — 86% pass yet median hidden shift correlation 0.07465.
 - 562 · [SPATIAL_GRAPH_CURVATURE.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/package17_bundle/SPATIAL_GRAPH_CURVATURE.md) — Spatial curvature proxy.
 - 563 · [SPATIAL_GRAPH_CURVATURE_VERIFIER_SUMMARY.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/package17_bundle/SPATIAL_GRAPH_CURVATURE_VERIFIER_SUMMARY.md) — 90% proxy pass without convergence proof.
+
+[Independent review and limits](GROK_REVIEW.md) · [Review ledger](review-status.json)
