@@ -944,7 +944,7 @@ The four tetrahedral inputs in §4.19.1 have V = 0. The second triple already ex
 
 #### 4.19.8 Can another existing state distinguish the alternatives?
 
-**F16/Q02-R28-RECIPROCAL-DISTINCTION · Independent review pending.** In the pure family of §4.19.5, an incompatible member is exactly balanced between two alternatives determined by its relation to the minimum-purity mixture M. Some other member must weight them unequally. This also holds with their roles reversed. The two comparisons use different alternatives. Both are static.
+**F16/Q02-R28-RECIPROCAL-DISTINCTION · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8043728302).** In the pure family of §4.19.5, an incompatible member is exactly balanced between two alternatives determined by its relation to the minimum-purity mixture M. Some other member must weight them unequally. This also holds with their roles reversed. The two comparisons use different alternatives. Both are static.
 
 Write Pᵢ for each pure state, wᵢ for any minimizing weights, aᵢ = Tr(PᵢM) and vᵢ = ‖[Pᵢ,M]‖²_F/2. The off-diagonal part of M relative to the ray Pᵢ is Bᵢ = [Pᵢ,[Pᵢ,M]]. The score needs only pair and real triple traces of the original states.
 
