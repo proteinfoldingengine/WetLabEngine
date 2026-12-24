@@ -1,0 +1,42 @@
+{
+  "batch": 70,
+  "base_blob": "ffa67711ddeb7ce00a2eceab48f79c86c08a810f",
+  "previous_snapshot": "../batch61/review-status.json",
+  "columns": [
+    "row",
+    "blob",
+    "previous",
+    "current"
+  ],
+  "changes": [
+    [
+      51,
+      "66bc7b5c6f9d079f4da9814ac25fa3e5bca5c72b",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      52,
+      "79aae1b8fa8c8b539747a73368fc16555031b635",
+      "unread",
+      "screened_historical"
+    ],
+    [
+      53,
+      "0dbb58470ea10aaee5d0a648dbe54ab475ad78a2",
+      "unread",
+      "screened_historical"
+    ]
+  ],
+  "counts": {
+    "1": 87,
+    "2": 130,
+    "3": 601,
+    "4": 420,
+    "5": 29,
+    "6": 744,
+    "alias_only": 16,
+    "review_supported": 351,
+    "screened_historical": 896
+  }
+}
