@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "852638e1abce86e2e94a78183142736a2cf6c8ad",
+  "files": [
+    {
+      "bytes": 12635,
+      "path": "QUTRIT_PREDICTIVE_CONSUMER_AND_WRITER_GAP.md",
+      "sha256": "314ccb58ef6aac883213e97f851fc764777be78fa4ea7a8d4486afbc08c95992",
+      "git_blob_sha": "50e31707ca51b5eb67a8dd82bfaa9d248680d34a"
+    },
+    {
+      "bytes": 8286,
+      "path": "predictive_consumer.py",
+      "sha256": "ff675f326d2ba92d51835fed1158dfa5ff187065b7ed6138fd1ff6ad3f31ad6b",
+      "git_blob_sha": "9ecbd92ccde7c8e60b245d5939551ed02e384ae0"
+    },
+    {
+      "bytes": 4048,
+      "path": "test_predictive_consumer.py",
+      "sha256": "426eb009ab12c855a1186ea5a72fad9f1934b32ca699a5e720b07f24c9f36978",
+      "git_blob_sha": "e7809882a2ff32eb7b58825c18c89d6d3f362a0a"
+    },
+    {
+      "bytes": 396,
+      "path": "verify_predictive_consumer.py",
+      "sha256": "899450e9199df8b3094e17c458b685996884cf89faa32a7b1636ca228fc36060",
+      "git_blob_sha": "4b936fc31e795d1dc5f2146ec71a85eda9db212d"
+    },
+    {
+      "bytes": 644,
+      "path": "predictive_consumer_expected.json",
+      "sha256": "2cdbbfeebaf8875a4e6b9c5d89627d76e074f6d6b105fb029f8fd1ad7d9e35ab",
+      "git_blob_sha": "108a88c5bbbad16800c32e31f2a3b5297acd73c7"
+    }
+  ],
+  "verification": {
+    "tdd_red": "PASS: test collection failed before implementation with ModuleNotFoundError; later native-consumer extension failed import before implementation",
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "9 passed",
+    "scope": "predictive-consumer package only; repository-wide suite not run in this container"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_NATIVE_PREDICTIVE_CONSUMER_AND_WRITER_GAP"
+}

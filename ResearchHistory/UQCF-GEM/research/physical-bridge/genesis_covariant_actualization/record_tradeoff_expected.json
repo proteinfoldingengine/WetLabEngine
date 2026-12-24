@@ -1,0 +1,23 @@
+{
+  "commutator_norm_p0_p1": 0.707106781187,
+  "commutator_norm_p0_p2": 0.666666666667,
+  "commutator_norm_p1_p2": 0.666666666667,
+  "history_count_depth3_k4": 64,
+  "minimum_algebra_dimension_for_64_qutrit_histories": 576,
+  "minimum_hilbert_dimension_for_64_qutrit_histories": 192,
+  "persistent_nested_order_gap": 0.0,
+  "pinched_p1_idempotence_defect": 0.353553390593,
+  "pinched_p1_spectrum": [
+    0.5,
+    0.5,
+    1.0
+  ],
+  "pinched_p2_idempotence_defect": 0.314269680527,
+  "pinched_p2_spectrum": [
+    0.333333333333,
+    0.666666666667,
+    1.0
+  ],
+  "qutrit_block_algebra_dimension": 5,
+  "status": "PASS"
+}

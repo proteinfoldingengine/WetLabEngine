@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-02",
+  "parent_head": "c88700a5c8f616727beac9bdd4dd3c77f2d66d52",
+  "files": [
+    {
+      "bytes": 12291,
+      "path": "RECORD_GEOMETRY_TRADEOFF.md",
+      "sha256": "e3ec351aec0c7d421d8c78031cf740cff4ffcf9202bfe9b32e17353de643dd10",
+      "git_blob_sha": "c96e1c21321f4dec11d37bd186793a4411ceac1c"
+    },
+    {
+      "bytes": 2230,
+      "path": "record_tradeoff.py",
+      "sha256": "399ba055070c1ee1fa5559871f717efe754e03c336c3ca6331c1832604cf5a70",
+      "git_blob_sha": "b345ad3cb13aa97dbb885077fc5634fc8fbd2013"
+    },
+    {
+      "bytes": 2141,
+      "path": "test_record_tradeoff.py",
+      "sha256": "3af25312e558027926d12b17eb99a55410f2f84f7fb12568dc70dc536bf245da",
+      "git_blob_sha": "41da107b9846c3a7650d163f90c9ea3938862605"
+    },
+    {
+      "bytes": 2446,
+      "path": "verify_record_tradeoff.py",
+      "sha256": "50300ea75c487e632ad1f3353b82a645ffe619887941870b905cba2f6d463f33",
+      "git_blob_sha": "57f4760f8f4befab8cef968ef6cab7e7106861d7"
+    },
+    {
+      "bytes": 622,
+      "path": "record_tradeoff_expected.json",
+      "sha256": "18e13cf23615dcda46e37537cbba2096e83c2ec17d33718f5cd4f0d530f21dc0",
+      "git_blob_sha": "47648ea0cd0c6d498bab636d72fcbeb0e9c3e294"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_RECORD_GEOMETRY_TRADEOFF"
+}

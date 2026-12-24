@@ -1,0 +1,42 @@
+{
+  "minimum_dimension_two_persistent_records_plus_active": 6,
+  "one_record_center_dimension": 2,
+  "one_record_common_fixed_rank": 2,
+  "one_record_commutant_dimension": 5,
+  "one_record_event_algebra_dimension": 5,
+  "one_record_hilbert_dimension": 4,
+  "one_record_noncommutation_components": [
+    [
+      0,
+      1
+    ]
+  ],
+  "record_swap_fixes_active_error": 0.0,
+  "record_swap_maps_q0_to_q1_error": 0.0,
+  "second_writer_preserves_first_record_commutator": 0.0,
+  "second_writer_unitarity_error": 0.0,
+  "status": "PASS",
+  "symmetric_fresh_record_orbit_size": 2,
+  "two_record_center_dimension": 3,
+  "two_record_common_fixed_rank": 2,
+  "two_record_commutant_dimension": 6,
+  "two_record_event_algebra_dimension": 9,
+  "two_record_hilbert_dimension": 6,
+  "two_record_noncommutation_components": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "writer_augmented_algebra_dimension": 16,
+  "writer_augmented_commutant_dimension": 1,
+  "writer_record_from_active_det_abs": 0.333333333333,
+  "writer_record_from_active_error": 0.0,
+  "writer_record_from_active_rank": 2,
+  "writer_successor_from_active_error": 0.0,
+  "writer_unitarity_error": 0.0
+}

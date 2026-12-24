@@ -1,0 +1,32 @@
+{
+  "channel_offdiagonal_factor": 0.5,
+  "classical_fourier_probabilities": [
+    0.333333333333,
+    0.333333333333,
+    0.333333333333
+  ],
+  "coherent_fourier_probabilities": [
+    0.666666666667,
+    0.166666666667,
+    0.166666666667
+  ],
+  "diagonal_pointer_operation_commutator": 0.0,
+  "fourier_pointer_operation_commutator": 1.154700538379,
+  "interference_witness": 0.333333333333,
+  "isometry_error": 0.0,
+  "kraus_span_rank": 3,
+  "pointer_eigenvalues": [
+    0.166666666667,
+    0.166666666667,
+    0.666666666667
+  ],
+  "pointer_reversal_error": 0.0,
+  "record_profile": {
+    "classical_record_algebra_dim": 27,
+    "full_algebra_dim": 81,
+    "hilbert_dim": 9,
+    "pointer_dim": 3,
+    "record_center_dim": 3
+  },
+  "status": "PASS"
+}
