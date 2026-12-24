@@ -979,6 +979,36 @@ For pure inputs the entire matrix Δ survives any common encoding admitting one 
 
 The family fixes this mathematical difference without choosing a receiver. No principle here requires the comparison to be performed. In H the two other members give identical answers and every comparison Tr(Pⱼ i[Pᵢ,M]) is zero. Three distinct indices need never contribute to the score, as the positive Pauli eigenstates demonstrate. A stationary family with a constant auxiliary preserves all global information and creates no new record. A compulsory difference across existing relationships therefore leaves physical initiation open. [Recovery proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/d95a2bcfc83445facb0f8ef5794bd28a52944a08/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_distinction/RECOVERY.md) · [Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/d95a2bcfc83445facb0f8ef5794bd28a52944a08/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_distinction/README.md).
 
+#### 4.19.10 Must an informative record distinguish a reciprocal alternative?
+
+**F16/Q02-R28-INDEPENDENT-RECORD · Independent review pending.** The answer is conditional. The excess overlap in §4.19.8 is a property of the given states. A separate record could distinguish the original labels yet miss every pair of alternatives giving those contrasts.
+
+Use Fᵢ = sign Bᵢ from §4.19.8, the difference of the two alternative projectors when vᵢ > 0 and zero otherwise. Describe a record by a common restriction R on the occupied support, allowing all quantum channels, each realizable as a marginal of an isometry. This specifies the range of possible descriptions. No actual operation or chosen receiver is assumed. A separate part can be correlated with the rest. Define
+
+    dᵢⱼ = ½ ‖R(Pᵢ−Pⱼ)‖₁,      bᵢ = ½ ‖R(Fᵢ)‖₁.
+
+The first distance compares preparations. The second compares the two globally defined alternatives in the same record. It does not require preparing them or imply a realized outcome. Write L for the real span of all Fᵢ. Every record distinguishing some preparations must distinguish some alternative pair exactly when every Pᵢ−Pⱼ belongs to L. Linearity proves sufficiency. A separating Hermitian contraction gives a binary record for necessity. More precisely, the greatest dᵢⱼ when all b vanish is half the trace-norm distance of Pᵢ−Pⱼ to L.
+
+For pure qubit families excluding their occupied center the inclusion always holds. Put U = M−I/2 and p = Tr M². Then Bᵢ = U − (2aᵢ−1)(Pᵢ−I/2) and ∑ wᵢBᵢ = 2(1−p)U. Since 1/2 < p < 1 and aᵢ ≥ p, all centered input projectors belong to L. If independence instead means commuting with every original Pᵢ, such observables are scalar on each connected overlap component, hence blind to every reciprocal pair and its alternatives. [Criterion and proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/SPAN.md).
+
+#### 4.19.11 How much label information can survive complete silence?
+
+For m ≥ 3 let each ray be the normalized sum of all but one of m orthonormal basis vectors. Write Eᵢ for the projector on the omitted vector and n = m−1. The uniform mixture minimizes purity. Its incompatibility with each ray singles out that ray's omitted vector as its orthogonal partner in the comparison plane. Direct expansion gives
+
+    Pᵢ−Pⱼ = (Eⱼ−Eᵢ)/n + (Fⱼ−Fᵢ)/√n.
+
+If bᵢ = bⱼ = 0, trace-distance contraction gives dᵢⱼ ≤ 1/n. Send each basis ray to a repeated basis label across N ≥ 2 factors, extending linearly. Every nonempty proper subset retains the difference between the missing labels at exactly 1/n, while losing the relative signs of every alternative. The whole isometry preserves all information. This proves simultaneous sharpness, even for arbitrarily many correlated records.
+
+In H, m = 3. All partial records in that example retain every label pair at distance 1/2 yet miss every alternative. If a record instead has d = dᵢⱼ > 1/2, at least one of bᵢ,bⱼ is at least (2√2 d − √(3−4d²))/6. This bound is sharp for each specified pair. These distances are distinct from the excess overlap 1/√2. [Full curve and constructions](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/THRESHOLD.md).
+
+#### 4.19.12 Can both complementary parts hide every axis of the comparison plane?
+
+Suppose the complete pure realization already has two parts A and B. For a reference ray u and its normalized perpendicular direction t from §4.19.8, let X = Fᵢ, Y = i(|t⟩⟨u|−|u⟩⟨t|), Z = |u⟩⟨u|−|t⟩⟨t|. Write D_A(T) = ½‖Tr_B T‖₁ and similarly on B. Then
+
+    D_A(Z) + D_B(X) + D_B(Y) ≥ 1.
+
+Indeed the last two terms bound the trace norm of Tr_A |u⟩⟨t| from above. This norm is the root fidelity of the A marginals of u and t, at least 1−D_A(Z). Thus some local gap reaches at least 1/3. If X is silent on both sides, some local Y or Z gap reaches at least 1/2. Both constants are sharp. A real-state masking example hides all H labels and X alternatives on both sides. The wider result relies on an exhaustive division and two additional comparisons. It does not force the original X to appear, establish a physical partition or initiate an event. All the relationships can stay unchanged. [Two-part proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/TWO_SIDES.md) · [Scope and sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/README.md) · [Verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/verify.py) · [Transcript](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/REPLAY.txt).
+
 ### 4.20 Can compulsory participation restrict a second distinction?
 
 **Original four states.** Section 4.19 gives Rₓ − 1 ≤ t ≤ 1 − Rᵧ, so the exact joint condition is Rₓ + Rᵧ ≤ 2. The weight (1−t)/2 left for the second sector limits its geometry. Its principal block, normalized by that weight, has pairwise trace distances ‖yᵢ − yⱼ‖/[2(1−t)]. Thus each normalized distance is at least 1/(2−Rₓ) ≈ 1.0424 times the value the balanced formula would give. This is a bound on all six normalized distances within the original data. The raw contrasts and relative distance ratios stay fixed. Normalizing a principal block assumes no physical access to it [72](https://github.com/proteinfoldingengine/WetLabEngine/blob/bba555290d764285426b488e7045b02bb7ff4bc5/ResearchHistory/UQCF-GEM/research/physical-bridge/cross-geometry/cross_geometry.md).
