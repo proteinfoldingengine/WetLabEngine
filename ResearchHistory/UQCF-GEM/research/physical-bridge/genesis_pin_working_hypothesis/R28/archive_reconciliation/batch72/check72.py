@@ -67,3 +67,25 @@ for mode in cfg.test_modes:
     finally:sys.setprofile(None)
 print('divergence change and new absolute curl, maxima by mode',counter)
 assert len(counter)==5 and all(d<1e-12 and c>0.01 for d,c in counter)
+# Directly test both signs on the same grid, without changing field definitions upstream.
+pairs=[]
+def check_pair(frame,event,arg):
+    if event!='return' or frame.f_code is not r.compute_feature_frame.__code__:return
+    v=frame.f_locals
+    D,dx,a,b=(v[k] for k in ('D','dx','Mx','My'))
+    d1=lambda x:D(x,dx,axis=1)
+    d2=lambda x:D(x,dx,axis=2)
+    div=lambda x,y:d1(x)+d2(y)
+    curl=lambda x,y:d1(y)-d2(x)
+    peak=lambda x:float(np.max(abs(x)))
+    p,q=a-b,b+a
+    u,w=a+b,b-a
+    pairs.append([peak(div(p,q)-div(a,b)),peak(div(u,w)-div(a,b)),
+                  peak(np.hypot(p,q)-np.hypot(u,w)),peak(curl(p,q)+curl(u,w)),
+                  peak(curl(p,q)-div(a,b))])
+for mode in cfg.test_modes:
+    sys.setprofile(check_pair)
+    try:frame(832,mode)
+    finally:sys.setprofile(None)
+assert len(pairs)==5 and np.max(pairs)<1e-12
+print('max divergence differences (+,-), norm difference, curl sum, curl minus divergence',np.max(pairs,axis=0))
