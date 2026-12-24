@@ -981,7 +981,7 @@ The family fixes this mathematical difference without choosing a receiver. No pr
 
 #### 4.19.10 Must an informative record distinguish a reciprocal alternative?
 
-**F16/Q02-R28-INDEPENDENT-RECORD · Independent review pending.** The answer is conditional. The excess overlap in §4.19.8 is a property of the given states. A separate record could distinguish the original labels yet miss every pair of alternatives giving those contrasts.
+**F16/Q02-R28-INDEPENDENT-RECORD · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8044409007).** The answer is conditional. The excess overlap in §4.19.8 is a property of the given states. A separate record could distinguish the original labels yet miss every pair of alternatives giving those contrasts.
 
 Use Fᵢ = sign Bᵢ from §4.19.8, the difference of the two alternative projectors when vᵢ > 0 and zero otherwise. Describe a record by a common restriction R on the occupied support, allowing all quantum channels, each realizable as a marginal of an isometry. This specifies the range of possible descriptions. No actual operation or chosen receiver is assumed. A separate part can be correlated with the rest. Define
 
