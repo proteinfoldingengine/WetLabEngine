@@ -1,0 +1,20 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+anisotropic loss ranks A,N,stack (2, 1, 6) squared comparison norm / threshold 1 outside fraction 243/263
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+anisotropic equality ranks A,N,stack (2, 2, 6) squared comparison norm / threshold 1
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+isotropic loss ranks A,N,stack (2, 1, 6) squared comparison norm / threshold 1 outside fraction 243/263
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+isotropic equality ranks A,N,stack (2, 2, 6) squared comparison norm / threshold 263/243
+u sign -1 passes 30 of 30, ranks 2/1/6
+u sign 1 passes 26 of 30, ranks 2/1/6
+outside 243/263
+outside 14347707/15424687
+outside 243/263
+outside 223/243
+Below-floor surplus -2367/2800000. Four fractions and both review controls verified.

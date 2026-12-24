@@ -1,0 +1,46 @@
+Complex Gram determinant, adjoint product, two powers and phase quadratures passed.
+Equal power at two directions and unequal at the third with rank two in the reduced geometry.
+c,d,t*,s_min = 0 223/263 0 1
+c,d,t*,s_min = 1/9 223/263 58649/174960 1505471/1574640
+c,d,t*,s_min = 4/5 3/4 4/35 8/35
+c,d,t*,s_min = 1/4 3/4 3/7 6/7
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+Loss + R,U normalized overlaps 200/16569 270/1841 surplus 0 ranks A,N,stack 2 1 6
+Loss - R,U normalized overlaps 200/16569 270/1841 surplus 0 ranks A,N,stack 2 1 6
+Both loss cases have identical 15 pairwise squared overlaps and opposite orderings of J.
+R fixed R,U normalized overlaps 200/16569 54447363/368200000 surplus 37/80000 ranks A,N,stack 2 2 6
+U fixed R,U normalized overlaps 2016569/165690000 270/1841 surplus 67/175000 ranks A,N,stack 2 2 6
+A3 fixed R,U normalized overlaps 2016569/165690000 2698159/18410000 surplus 58649/170100000 ranks A,N,stack 2 2 6
+All five pass 30 prior comparisons, 7 full stocks, exact Gram, signed target and second null.
+Equal magnitudes only R,U normalized overlaps 2016569/165690000 54447363/368200000 surplus 2367/2800000 ranks A,N,stack 2 2 6
+Reality only R,U normalized overlaps 1861/5103 - sqrt(3074521)/5103 1861/1680 - sqrt(3074521)/1680 surplus -(-3268921 + 1861*sqrt(3074521))/1905120 ranks A,N,stack 2 2 6
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+Gram fixed; A0,N,stack ranks 2 1 6 J0,J1= [340*sqrt(15)/4357647 + 12077293/139444704, 340*sqrt(5)/1452549 + 12077293/139444704]
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+Gram fixed; A0,N,stack ranks 2 2 6 J0,J1= [340*sqrt(15)/4357647 + 12077293/139444704, 340*sqrt(5)/1452549 + 12077293/139444704]
+All five other rows, full individual A0 Gram, entire z coefficient row and both diagnostics coincide.
+Exact phase-adjusted pair: rank-six stacks, A rank two, N ranks one and two.
+Same full anchor Gram, five other rows, both responses and one nonzero pure-state complex mean.
+R^2 = 900/12887 c gamma = -223/2367 gap positive for the rank-equal completion.
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+anisotropic loss ranks A,N,stack (2, 1, 6) squared comparison norm / threshold 1 outside fraction 243/263
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+anisotropic equality ranks A,N,stack (2, 2, 6) squared comparison norm / threshold 1
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+isotropic loss ranks A,N,stack (2, 1, 6) squared comparison norm / threshold 1 outside fraction 243/263
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+isotropic equality ranks A,N,stack (2, 2, 6) squared comparison norm / threshold 263/243
