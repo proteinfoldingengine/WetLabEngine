@@ -26,4 +26,6 @@ In an orthonormal basis along two fixed axes the associated Pauli matrices X and
 - With only one difference direction, z dephasing moves both pure states (3/5, 0, ±4/5) while preserving their distance 4/5.
 - On three levels measure the basis and merge level 2 into 0. On diagonal states this idempotent channel sends (a,b,c) to (a+c,b,0). The noncollinear triple (1/2,0,1/2), (0,1,0), (1/4,3/4,0) retains distances 1, 1/4 and 3/4 while its first state changes. The same map works for 54 of the 455 unordered triples on the quarter grid when requiring noncollinearity and preservation. These are exact control counts for this grid alone.
 
-Run `python3 check.py` for the rational controls. Output is `455 54`. The proof covers all qubit channels satisfying the hypotheses. The next question is which families in higher dimensions force identity under repeatability. This is a question about allowed responses and leaves physical initiation open.
+Run `python3 check.py` for the rational controls. The first output line is `455 54`. The proof covers all qubit channels satisfying the hypotheses. The next question is which families in higher dimensions force identity under repeatability. This is a question about allowed responses and leaves physical initiation open.
+
+[Finite-dimensional criterion and two additional three-level checks](criterion.md). The replay also verifies commutant dimensions 1 and 2.

@@ -24,3 +24,26 @@ def test(t):
 triples=list(combinations(states,3))
 assert test([(F(1,2),0,F(1,2)),(0,1,0),(F(1,4),F(3,4),0)])
 print(len(triples),sum(map(test,triples)))
+# Dimension-free criterion, two qutrit controls. Rational row reduction.
+def rank(rows):
+    pivots={}
+    for row in rows:
+        for i in range(len(row)):
+            x=row[i]
+            if not x: continue
+            if i not in pivots:
+                pivots[i]=[v/x for v in row]
+                break
+            row=[v-x*y for v,y in zip(row,pivots[i])]
+    return len(pivots)
+idx=range(3)
+for last,expected in [((0,1,1),1),((0,0,1),2)]:
+    rows=[]
+    for v in [(1,0,0),(1,1,0),last]:
+        P=[[F(a*b,sum(x*x for x in v)) for b in v] for a in v]
+        assert sum(P[i][i] for i in idx)==1
+        for i,j in product(idx,repeat=2):
+            assert sum(P[i][k]*P[k][j] for k in idx)==P[i][j]
+            rows.append([(i==k)*P[l][j]-P[i][k]*(l==j) for k,l in product(idx,repeat=2)])
+    assert 9-rank(rows)==expected
+    print("commutant dimension",9-rank(rows))
