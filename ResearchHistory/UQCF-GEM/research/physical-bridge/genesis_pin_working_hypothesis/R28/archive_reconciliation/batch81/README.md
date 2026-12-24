@@ -46,3 +46,7 @@ The [screening receipt](status.json) identifies 64 newly screened texts. Three o
 ## Replay
 
 Run `python3 check81.py` and `python3 screen_controls.py` with assertions enabled. The [graph output](output.txt) reports exact deletion tests and witness counts. A dash marks an omitted exhaustive subset check. The [historical checks](controls.txt) cover selected finite consequences only. Universal claims rest on the arguments above. The scientific question left open is which distinguishing information, if any, must already be accessible under the allowed operations.
+
+## A second construction with short paths
+
+The same failure occurs even when every directed path has at most three edges. In this second family vertex degrees grow and patterns carry no degree labels. Alternating binomial multiplicities cancel all induced counts through k. A count on k + 1 vertices differs by exactly one. The two constructions bound degree and path length separately. [Proof and replay](depth/README.md) · [Separate review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8037410506).
