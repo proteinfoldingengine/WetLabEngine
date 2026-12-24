@@ -59,6 +59,9 @@ def flip():
                     assert np.all(np.diff(t)>0) and cfg.c==2
                     assert all((sq(u,v)<=4*(T[v]-T[u])**2)==bool(C[u,v]) for u,v in combinations(range(len(t)),2))
                     assert all(sq(i,ref)<sq(i,l) for l in sl if l!=i and l!=ref)
+                for z in [x,y]:
+                    distances=np.abs(z[sl]-z[i]).sum(axis=1)
+                    assert sl[np.argsort(distances)[1]]==40
                 print('slice size, successor counts',len(sl),C[[i,j,k]].sum(axis=1).tolist())
                 return [int(i),int(j),int(k)], np.round([d[j],d[k],after[j],after[k],margin],10).tolist()
 swap=flip()
@@ -90,3 +93,10 @@ try: result=e.run_sweep()
 finally: sys.setprofile(None)
 print(result,stages)
 assert stages=={'sparse local matrix':55,'no dimension':5}
+
+# Rational probes for the six-event family. The interval proof is in README.
+from fractions import Fraction as Q
+for h,expected in [(Q(3,2),False),(Q(1501,1000),True),(Q(19,4),True),(Q(24,5),True),(Q(49,10),False)]:
+    a=[(3,0),(-2,3),(-2,-h)]
+    relations={(i,j) for i,(x,y) in enumerate(a) for j,(u,v) in enumerate(a) if (x+u)**2+(y+v)**2<=25}
+    assert (relations=={(i,j) for i in range(3) for j in range(3) if i!=j})==expected
