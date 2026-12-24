@@ -1,0 +1,11 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+A0 Gram Matrix([[2/7, 0], [0, 5/14]]) A3 Gram Matrix([[5/14, 0], [0, 0]])
+ranks A0, N, stacked rows: 2 1 6 beta^2: 9/28 s^2: 41/126
+J0: 17*sqrt(15)/61236 + 697/326592 J1: 17*sqrt(5)/20412 + 697/326592 J1-J0: -17*sqrt(15)/61236 + 17*sqrt(5)/20412
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+All seven stocks; exact full Gram/K, all 30 comparisons and second null; relative rank loss strict; both J positive and different. Compensation removal, identity, silent rank equality and pointer covariance checked.
