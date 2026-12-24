@@ -1,0 +1,19 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+d= 0 eps= -1 s^2= 9/14 J= (17/4032, 17/4032) ranks= (1, 0)
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+d= 5/63 eps= -1 s^2= 61/126 J= (1037/326592 - 17*sqrt(15)/122472, 1037/326592 - 17*sqrt(5)/40824) ranks= (2, 1)
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+d= 10/63 eps= -1 s^2= 41/126 J= (697/326592 - 17*sqrt(15)/61236, 697/326592 - 17*sqrt(5)/20412) ranks= (2, 1)
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+d= 0 eps= 1 s^2= 9/14 J= (17/4032, 17/4032) ranks= (1, 0)
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+d= 5/63 eps= 1 s^2= 61/126 J= (17*sqrt(15)/122472 + 1037/326592, 17*sqrt(5)/40824 + 1037/326592) ranks= (2, 1)
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+d= 10/63 eps= 1 s^2= 41/126 J= (17*sqrt(15)/61236 + 697/326592, 17*sqrt(5)/20412 + 697/326592) ranks= (2, 1)
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Sharp fixed-spectator floor s^2= 41/126 J floors= (697/326592 - 17*sqrt(15)/61236, 697/326592 - 17*sqrt(5)/20412) above-bound control rejected; prior silent rank-equal retained; covariance.
