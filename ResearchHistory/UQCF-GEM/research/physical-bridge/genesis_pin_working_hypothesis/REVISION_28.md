@@ -471,6 +471,18 @@ The recovered C3 studies distinguish a count that determines a record from a mec
 
 The overlap requirement excludes an unchanged response on the compared views. Safety and repeatability alone do not derive it. With no certified extensions, identity may be the only safe map. The selection condition does not initiate a physical event. [Proof and finite checks](R28/archive_reconciliation/batch87/README.md) · [174-record audit](R28/archive_reconciliation/batch87/FLAGS.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8044592925). Direct historical review applies to rows 2584, 2637, 3173.
 
+**Batch 88 · Does quantum overlap rule out doing nothing?** Two nonorthogonal states can stay unchanged. Any common complete measurement must give them at least one possible outcome in common. The states alone do not require a measurement to occur.
+
+For example, the qubit states |0⟩ and |+⟩ have squared overlap 1/2. If their outcome distributions had disjoint supports, summing the measurement effects for the first support would give an operator with eigenvalues one and zero on the two states. Those eigenvectors would have to be orthogonal. Counting failure as an outcome matters.
+
+In Batch 87 each input view permits labels between a minimum and the view itself. Assume a fixed quantum encoding, a common complete readout and fresh encoding of each output before another read. Feasibility requires and suffices that different minima have orthogonal input supports. Under feasibility and an idempotent label law, a nonminimal label can survive exactly when its state is orthogonal to every input forbidding that label. Otherwise it cannot be absorbing, and a repeatable downward law can only output absorbing labels.
+
+Of 1,152 overlap graphs across three finite families, 431 forced the minimum under those assumptions. The earlier immediate-neighbor test identified 116. A more distant input can rule out a label even when the immediate predecessor cannot. These counts concern label laws. They give no probability for a physical event.
+
+The replay uses commuting states with a common minimum. Grok checked six additional cases involving different minima. The general mixed-state result rests on the proof. The two original records retain their historical scientific status.
+
+[Proof and replay](R28/archive_reconciliation/batch88/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8045869215). Direct review covers rows 1910 and 1960. [Additional coordinator controls](R28/archive_reconciliation/batch88/SUPPLEMENT.md) are outside that review.
+
 ### 1.7 Recurring historical patterns and the development of the Genesis Pin hypothesis (21 December 2026)
 
 This is a retrospective scientific dependency trace, not a new theorem, priority claim or proof that the current hypothesis was historically formulated on a particular day. It relates already archived evidence (including October 4–5 analytical X41–X45 reviews) to the later adopted December thesis. The older mathematical results predate R28; documentary chronology does not alone prove the author's psychological motivation. Preserve the distinction between original findings, later interpretations and the unproved physical link. [Source-backed trace](R28/archive_reconciliation/RECURRING_PATTERNS.md).
@@ -1020,6 +1032,59 @@ Suppose the complete pure realization already has two parts A and B. For a refer
     D_A(Z) + D_B(X) + D_B(Y) ≥ 1.
 
 Indeed the last two terms bound the trace norm of Tr_A |u⟩⟨t| from above. This norm is the root fidelity of the A marginals of u and t, at least 1−D_A(Z). Thus some local gap reaches at least 1/3. If X is silent on both sides, some local Y or Z gap reaches at least 1/2. Both constants are sharp. A real-state masking example hides all H labels and X alternatives on both sides. The wider result relies on an exhaustive division and two additional comparisons. It does not force the original X to appear, establish a physical partition or initiate an event. All the relationships can stay unchanged. [Two-part proof and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/TWO_SIDES.md) · [Scope and sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/README.md) · [Verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/verify.py) · [Transcript](https://github.com/proteinfoldingengine/WetLabEngine/blob/08490a21134c9d968fdbd2a4a133221d18ad776a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/independent_record/REPLAY.txt).
+
+#### 4.19.13 Can the relationships determine both parts?
+
+**F16/Q02-R28-INTRINSIC-DIVISION · [Initial review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8045118428) · [Independently reproduced and conditionally supported after supplemental review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8045807435).** Sometimes. Section 4.19.12 supplied two parts. Here the input is only the unordered pure rays on their occupied support, with their full complex quantum relationships. By a complete division we mean two nontrivial full matrix algebras that commute, are mutual commutants and together generate every operator on that support. Equivalently these are all operators on the respective sides of a tensor product. No particular tensor coordinates, accessible observables or receiver enter the input.
+
+Let G be all unitaries permuting the rays. Ask which divisions are preserved as unordered pairs by every member of G. A rule assigning one division independently of labeling and covariantly under unitary changes of representation must pass this test. A unique surviving pair therefore identifies both parts, up to exchange and internal bases. Multiple survivors leave this criterion inconclusive. No survivor excludes any such assignment on that family.
+
+#### 4.19.14 Which side carries the original distinction?
+
+Even isolation among invariant divisions suffices for a stronger conclusion inside a given pair. For Hermitian L commuting with G, conjugation by exp(itL) traces a continuous path of invariant pairs. Isolation fixes both algebras near zero. Differentiating forces L to be a scalar plus A₀ ⊗ I + I ⊗ B₀, with A₀ and B₀ traceless. The same applies to L², whose component traceless on both sides is 2A₀ ⊗ B₀. Hence one term vanishes. Taking sums puts all nonscalar members of the commutant of G on the same side.
+
+The minimum-purity mixture M is unique and fixed by G. When nonscalar it identifies that side C, so even exchange is excluded. Let r be the spectral range of M and Xᵢ = Fᵢ from §4.19.10. The contraction (2M−(λmax+λmin)I)/r is on C. Since Tr(M Xᵢ) = 2√vᵢ and Tr Xᵢ = 0, it witnesses
+
+    D_C(Xᵢ) ≥ 2√vᵢ / r,      ∑ wᵢ D_C(Xᵢ)² ≥ 4V / r².
+
+The same side distinguishes the original two alternatives of **every** incompatible member. The bound uses no extra comparison axis. The path above is a proof of invariance with no physical evolution assumed. [Proof and multiplicity test](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c3e747c7b99edfdb3caaaa2e8a1b56486fb81d0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_division/PROOF.md).
+
+#### 4.19.15 Must this side also distinguish the preparations?
+
+No. Two twelve-ray families in dimension four each determine a unique invariant division. In both, two noncommuting order-three symmetries with two eigenvalues must act on a single qubit and together generate its entire algebra. The other side contains M. Both families have p = 5/16, vᵢ = V = 3/256 and r = 1/4.
+
+| Partners | Alternative distance on the generated side | Alternative distance on the M side | Distinct original marginals on the M side |
+| --- | ---: | ---: | ---: |
+| Equal | 0 | 1 | 3 |
+| Orthogonal | √3/2 | √3/2 | 1 |
+
+In the second family the bound is sharp for all twelve comparisons, yet every original state has exactly the same marginal on the M side. Conversely five spanning rays with every vᵢ positive admit no invariant division. An order-three symmetry with eigenvalue multiplicities 3+1 cannot preserve any qubit pair. A fourth family admits a continuum of invariant divisions. The earlier triple H on its minimal three-dimensional support cannot split for dimensional reasons alone.
+
+This removes a supplied division for specific relational families under an explicit symmetry criterion. Incompatibility by itself does not imply that criterion has a solution. A mathematically identified division and a static distance still leave physical realization and initiation open. [Constructions and controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c3e747c7b99edfdb3caaaa2e8a1b56486fb81d0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_division/EXAMPLES.md) · [Exact verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c3e747c7b99edfdb3caaaa2e8a1b56486fb81d0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_division/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c3e747c7b99edfdb3caaaa2e8a1b56486fb81d0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_division/REPLAY.txt) · [Scope and sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c3e747c7b99edfdb3caaaa2e8a1b56486fb81d0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/intrinsic_division/README.md).
+
+#### 4.19.16 What survives when exact symmetries break?
+
+**F16/Q02-R28-STABLE-DIVISION · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8046434338).** Arbitrarily small changes to either twelve-ray family of §4.19.15 can leave only scalar unitary symmetries. Every division then passes the old invariance test. A stronger conclusion survives under an explicit criterion suggested by §4.19.14. Ask which divisions let the minimum-purity mixture M be approximated most closely by an operator on one side, using Hilbert–Schmidt distance.
+
+On the four-dimensional occupied support, order the eigenvalues of M from largest to smallest. If g = λ₂−λ₃ > 0, let F project onto the top two eigenvectors and put G = I−F. Every one-sided Hermitian has two eigenvalues each repeated twice, allowing a scalar tie. Least squares pairs the top two and the bottom two, averaging within each. The closest divisions are exactly those placing F on one side C. This fixes a common distinction before specifying a full tensor division.
+
+For an input uᵢ put pᵢ = Tr(FPᵢ), zᵢ = pᵢ(1−pᵢ) and sᵢ = √vᵢ as in §4.19.8. If 0 < pᵢ < 1, denote the expectations of M on the two normalized projections by hᵢ and lᵢ. Then hᵢ−lᵢ ≥ g and every closest division satisfies
+
+    D_C(Xᵢ) ≥ ½ Tr((2F−I) Xᵢ) = 2zᵢ(hᵢ−lᵢ)/sᵢ ≥ 2zᵢg/sᵢ > 0.
+
+If the ray lies entirely in one block and sᵢ > 0, C has distance zero and its partner has distance one. The distinction in this test concerns the original reciprocal alternatives. It requires no implemented measurement.
+
+#### 4.19.17 Can the states select a stable completion?
+
+A second criterion gives a conditional yes. A closest division amounts to identifying the two spectral subspaces by a unitary up to phase. This induces a proper rotation O between their three-dimensional spaces of traceless Hermitians. Write Aᵢ and Bᵢ for the traceless parts of FPᵢF and GPᵢG within the corresponding subspaces. Define K(Y) = ∑ Bᵢ Tr(AᵢY)/n. Maximize the absolute mean correlation |Tr(Oᵀ K)|. At full rank the unique optimum is the orthogonal polar factor of K times sign(det K). The choice is continuous even for repeated positive singular values. Rank two gives two optima. Lower ranks give a continuum. [Derivation and exact crossing criterion](https://github.com/proteinfoldingengine/WetLabEngine/blob/d9bf634651f026f5a949c9c79364431f1fcdf4ca/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stable_division/RULE.md).
+
+In aligned coordinates the two earlier families give K = ±I₃/32 and the same division as the symmetry test. For either family, if all twelve matched ray trace distances are at most 10⁻⁶, the middle gap stays above 0.247, K stays invertible, and the recomputed reciprocal distances on C exceed 0.85 for every member in **every** closest division. This is a conservative sufficient neighborhood. Neither the radius nor a reference family enters the rule. [Uniform perturbation proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/d9bf634651f026f5a949c9c79364431f1fcdf4ca/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stable_division/STABILITY.md).
+
+#### 4.19.18 Is the completion compulsory?
+
+No. Moving one ray in each family by less than 10⁻⁶ already produces twelve distinct overlaps with the uniform mean. All pairs are nonorthogonal, so a symmetry can only be scalar. The same breakdown occurs arbitrarily close to each original example. Continuous rules respecting every relabeling and unitary coordinate change can agree on both original divisions and assign different closest completions after perturbation. They still agree on F and its witness. Exact uniqueness of a completion here depends on the second criterion.
+
+The gain is stability of a shared distinction and a conditional way of recovering both parts. Physical partition, accessibility and initiation remain open. [Counterexamples](https://github.com/proteinfoldingengine/WetLabEngine/blob/d9bf634651f026f5a949c9c79364431f1fcdf4ca/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stable_division/CONTROLS.md) · [Exact verifier](https://github.com/proteinfoldingengine/WetLabEngine/blob/d9bf634651f026f5a949c9c79364431f1fcdf4ca/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stable_division/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/d9bf634651f026f5a949c9c79364431f1fcdf4ca/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stable_division/REPLAY.txt) · [Scope and sources](https://github.com/proteinfoldingengine/WetLabEngine/blob/d9bf634651f026f5a949c9c79364431f1fcdf4ca/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stable_division/README.md).
 
 ### 4.20 Can compulsory participation restrict a second distinction?
 
