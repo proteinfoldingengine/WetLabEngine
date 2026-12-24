@@ -479,7 +479,9 @@ In Batch 87 each input view permits labels between a minimum and the view itself
 
 Of 1,152 overlap graphs across three finite families, 431 forced the minimum under those assumptions. The earlier immediate-neighbor test identified 116. A more distant input can rule out a label even when the immediate predecessor cannot. These counts concern label laws. They give no probability for a physical event.
 
-[Proof and replay](R28/archive_reconciliation/batch88/README.md) · Independent review pending. [Additional coordinator controls](R28/archive_reconciliation/batch88/SUPPLEMENT.md) are outside that review.
+The replay uses commuting states with a common minimum. Grok checked six additional cases involving different minima. The general mixed-state result rests on the proof. The two original records retain their historical scientific status.
+
+[Proof and replay](R28/archive_reconciliation/batch88/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8045869215). Direct review covers rows 1910 and 1960. [Additional coordinator controls](R28/archive_reconciliation/batch88/SUPPLEMENT.md) are outside that review.
 
 ### 1.7 Recurring historical patterns and the development of the Genesis Pin hypothesis (21 December 2026)
 
