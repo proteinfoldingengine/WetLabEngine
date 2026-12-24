@@ -471,6 +471,18 @@ The recovered C3 studies distinguish a count that determines a record from a mec
 
 The overlap requirement excludes an unchanged response on the compared views. Safety and repeatability alone do not derive it. With no certified extensions, identity may be the only safe map. The selection condition does not initiate a physical event. [Proof and finite checks](R28/archive_reconciliation/batch87/README.md) · [174-record audit](R28/archive_reconciliation/batch87/FLAGS.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8044592925). Direct historical review applies to rows 2584, 2637, 3173.
 
+**Batch 88 · Does quantum overlap rule out doing nothing?** Two nonorthogonal states can stay unchanged. Any common complete measurement must give them at least one possible outcome in common. The states alone do not require a measurement to occur.
+
+For example, the qubit states |0⟩ and |+⟩ have squared overlap 1/2. If their outcome distributions had disjoint supports, summing the measurement effects for the first support would give an operator with eigenvalues one and zero on the two states. Those eigenvectors would have to be orthogonal. Counting failure as an outcome matters.
+
+In Batch 87 each input view permits labels between a minimum and the view itself. Assume a fixed quantum encoding, a common complete readout and fresh encoding of each output before another read. Feasibility requires and suffices that different minima have orthogonal input supports. Under feasibility and an idempotent label law, a nonminimal label can survive exactly when its state is orthogonal to every input forbidding that label. Otherwise it cannot be absorbing, and a repeatable downward law can only output absorbing labels.
+
+Of 1,152 overlap graphs across three finite families, 431 forced the minimum under those assumptions. The earlier immediate-neighbor test identified 116. A more distant input can rule out a label even when the immediate predecessor cannot. These counts concern label laws. They give no probability for a physical event.
+
+The replay uses commuting states with a common minimum. Grok checked six additional cases involving different minima. The general mixed-state result rests on the proof. The two original records retain their historical scientific status.
+
+[Proof and replay](R28/archive_reconciliation/batch88/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8045869215). Direct review covers rows 1910 and 1960. [Additional coordinator controls](R28/archive_reconciliation/batch88/SUPPLEMENT.md) are outside that review.
+
 ### 1.7 Recurring historical patterns and the development of the Genesis Pin hypothesis (21 December 2026)
 
 This is a retrospective scientific dependency trace, not a new theorem, priority claim or proof that the current hypothesis was historically formulated on a particular day. It relates already archived evidence (including October 4–5 analytical X41–X45 reviews) to the later adopted December thesis. The older mathematical results predate R28; documentary chronology does not alone prove the author's psychological motivation. Preserve the distinction between original findings, later interpretations and the unproved physical link. [Source-backed trace](R28/archive_reconciliation/RECURRING_PATTERNS.md).
