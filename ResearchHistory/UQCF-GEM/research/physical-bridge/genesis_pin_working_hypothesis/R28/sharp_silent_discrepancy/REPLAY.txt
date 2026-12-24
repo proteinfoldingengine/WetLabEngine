@@ -1,0 +1,15 @@
+Rational infinity-norm box, radius 1e-35: Newton shift <1e-46, contraction <1e-27. Unique joint root.
+Aligned certificate: PSD blocks of ranks 3, 2, 1, 2. Dual attained.
+0.014280793882093905663343718312 < attained ratio < 0.014280793882093905663343718313
+Near sector: both kernel cancellations, 12 exact positive Bernstein matrices and conjugate corners.
+For 0 < t <= 1/5, strict comparison margin > t^2/50 in the scaled support inequality.
+Root lies on the selected radical branch. Rank and nonattainment checks passed.
+Exact complex phase and factor checks passed in both coordinate blocks. Conjugated-phase controls rejected.
+Interval 4/25 1/2 passed all matrix and polynomial inequalities.
+For 4/25 <= t <= 1/2 only, certified relative Frobenius discrepancy > 14281/1000000
+Radical branch and partial F/partial z < -40 certified over full box.
+1.44e-14 < F < 1.45e-14
+.00558708067736 < K12 < .00558708067737
+.0142807938820961 < relative discrepancy < .0142807938820962
+.97980390761048 < antisymmetric contrast ratio < .97980390761049
+NumPy 27D cross-check passed at 1e-12 for 30 comparisons, Gram, nulls, full signed matrix prediction and zero response. Rank six.
