@@ -858,6 +858,46 @@ The full interval is approximately [0.0406761, 0.6433482]. A second proof avoids
 
 **Limit for initiation.** The actual contrast strengths are inputs. At half strength the same relative geometry permits balance. At the original strengths the required imbalance is identical across the four states, so it cannot identify which state is present. The example establishes a compulsory feature of a consistent configuration. It requires no transition and supplies no cause of one.
 
+#### 4.19.1 Can collective incompatibility rule out doing nothing?
+
+**F16/Q02-R28-COLLECTIVE-IDLE · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8039641819).**
+
+**A shared condition.** If the same unchanged configuration satisfies each fixed requirement, it also satisfies their conjunction. The position changes when each separate test can choose a different witness. Take four pure qubit preparations forming a regular tetrahedron. Require one density matrix q to have overlap at most 1/3 with every retained preparation. Each of the 14 nonempty proper subsets passes unchanged by taking an omitted state as q. All four average to I/2. Their mean overlap is 1/2 for any q, so the complete family cannot pass unchanged.
+
+**Where the distinction goes.** For a finite qubit family S put b(S) = min_q max_{ρ in S} Tr(qρ). Suppose a common isometry preserves the entire input in a retained qubit A and its full complement B. Write Φ and Ψ for their separate channels. If b(ΦS) ≤ c < b(S), every input pair obeys
+
+    D(Ψρ, Ψσ) ≥ (1 − c/b(S)) D(ρ, σ),
+
+where D is half the trace norm of the difference. The larger eigenvector of the output witness gives a rank-one test whose pullback has trace at most c/b(S). The two rows of the isometry then have trace norms on a normalized contrast that differ by at least twice the displayed fraction. The reverse triangle inequality gives the bound on B alone. The [proof and equality cases](https://github.com/proteinfoldingengine/WetLabEngine/blob/d865b1a2500633c0acac6f835c3dd9e30dfaed96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/PROOF.md) include noncentered families.
+
+For the tetrahedron this guarantees at least one third of each initial distance in B. Each edge attains equality separately. Allowing tolerance ε above 1/3 reduces the guaranteed fraction to max(0, 1/3 − 2ε). Idle returns at ε = 1/6. Merely requiring the retained convex hull to exclude I/2 forces a positive consequence for each admissible isometry while allowing arbitrarily small consequences across them.
+
+**Physical limit.** The preparations alone permit identity. The common restriction on A and application of an isometry remain premises. A local rotation can leave B silent. With a mixed auxiliary and its purification inaccessible even reversible evolution can hide a pair at c = 17/40. See the [controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/d865b1a2500633c0acac6f835c3dd9e30dfaed96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/CONTROLS.md) and [exact replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/d865b1a2500633c0acac6f835c3dd9e30dfaed96/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/README.md). Physical initiation remains open.
+
+#### 4.19.2 Does the consequence survive a mixed starting record?
+
+**F16/Q02-R28-COLLECTIVE-IDLE · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8039641819).**
+
+Yes at the original ceiling. Let one unitary act on the qubit and a fixed, possibly mixed auxiliary B. Count all of B without assuming access to any purification. The global encoding is reversible. With the same retained test as in §4.19.1, every pair satisfies
+
+    D(Ψρ, Ψσ) ≥ max(0, 1 − (1+√2)c/(2b(S))) D(ρ, σ).
+
+The two eigenstates of any nonzero contrast have orthogonal joint output supports. In the two blocks defined by the retained test, this orthogonality makes the root fidelities of the corresponding subnormalized records equal. Their mean traces are x and 1−x with x ≤ c/(2b(S)). A common fidelity f limits cancellation between blocks to give a distance for the eigenstates of at least 1−x−f−√(x²−f²) ≥ 1−(1+√2)x.
+
+For the tetrahedron at c = 1/3, at least (2−√2)/3 or about 19.53% of each original trace distance survives. The coefficient is sharp for each pair separately. At c = √2−1 a pair can disappear completely while the unchanged family still fails. Consequently the exclusion of idle alone does not guarantee survival of every distinction. The [proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/f994b99ac4e748c9f0a9f722791e3e525505228d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/MIXED.md), [unitary construction](https://github.com/proteinfoldingengine/WetLabEngine/blob/f994b99ac4e748c9f0a9f722791e3e525505228d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/mixed.py) and [replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/f994b99ac4e748c9f0a9f722791e3e525505228d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/MIXED.txt) remove the pure starting record assumption. The common test and the occurrence of an operation remain supplied.
+
+#### 4.19.3 Can all six distinctions disappear together?
+
+**F16/Q02-R28-COLLECTIVE-IDLE · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8039641819).**
+
+For the tetrahedron and the mixed auxiliary of §4.19.2, it is enough that the retained convex hull exclude I/2. Some pair must then remain distinguishable in B. No direction, pair or numerical ceiling needs to be named in advance. The source requirement itself is still an extra premise.
+
+Indeed the four states span the qubit state space affinely. Complete silence on B would therefore make its output independent of the input. [Lie and Jeong, Theorem 3](https://doi.org/10.1103/PhysRevResearch.3.013218) then requires the retained qubit channel to preserve I/2. This contradicts the hull condition.
+
+Quantitatively, for any common ceiling c < 1/2 at least one edge retains a fraction ≥ (1−h₂(c))/2 of its original trace distance, with h₂ the binary entropy in bits. This estimate uses [Audenaert's skew divergence inequality](https://arxiv.org/abs/1304.5935) and the tetrahedral reconstruction of a qubit channel. It is useful even when an individual edge can vanish. Sharpness of this last estimate is open. See the [proof and symmetry restriction](https://github.com/proteinfoldingengine/WetLabEngine/blob/46a8bebf6f9c90056910801f8194a41d67c5199d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/SURVIVAL.md), [exact check](https://github.com/proteinfoldingengine/WetLabEngine/blob/46a8bebf6f9c90056910801f8194a41d67c5199d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/edges.py) and [output](https://github.com/proteinfoldingengine/WetLabEngine/blob/46a8bebf6f9c90056910801f8194a41d67c5199d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/collective_idle/EDGES.txt).
+
+The preparations themselves allow idle. A deterministic retained channel respecting every rotation of the tetrahedron must also preserve I/2. What would require the center to be excluded, and what could select such a change without a supplied operation, remain open.
+
 ### 4.20 Can compulsory participation restrict a second distinction?
 
 **Original four states.** Section 4.19 gives Rₓ − 1 ≤ t ≤ 1 − Rᵧ, so the exact joint condition is Rₓ + Rᵧ ≤ 2. The weight (1−t)/2 left for the second sector limits its geometry. Its principal block, normalized by that weight, has pairwise trace distances ‖yᵢ − yⱼ‖/[2(1−t)]. Thus each normalized distance is at least 1/(2−Rₓ) ≈ 1.0424 times the value the balanced formula would give. This is a bound on all six normalized distances within the original data. The raw contrasts and relative distance ratios stay fixed. Normalizing a principal block assumes no physical access to it [72](https://github.com/proteinfoldingengine/WetLabEngine/blob/bba555290d764285426b488e7045b02bb7ff4bc5/ResearchHistory/UQCF-GEM/research/physical-bridge/cross-geometry/cross_geometry.md).
