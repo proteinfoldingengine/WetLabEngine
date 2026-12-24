@@ -1,0 +1,9 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+anchor rank, harmonic rank: (2, 2) beta^2: 0
+anchor rank, harmonic rank: (1, 0) beta^2: 9/14
+Algebraic strictness and rank-only warning checked (not full-domain examples).
+Exact threshold, moved-plane nondegeneracy and recovery of full-null constant checked.
