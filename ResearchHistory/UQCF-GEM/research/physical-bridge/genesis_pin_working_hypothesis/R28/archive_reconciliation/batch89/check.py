@@ -47,3 +47,16 @@ for last,expected in [((0,1,1),1),((0,0,1),2)]:
             rows.append([(i==k)*P[l][j]-P[i][k]*(l==j) for k,l in product(idx,repeat=2)])
     assert 9-rank(rows)==expected
     print("commutant dimension",9-rank(rows))
+# Singular control
+rows=[]
+moved=0
+for v,n in [((1,0,0),1),((1,1,0),2),((1,0,1),1)]:
+    assert v[n]==0
+    P=[[F(a*b,sum(x*x for x in v)) for b in v] for a in v]
+    B=[[P[i][j] if (i==0)==(j==0) else 0 for j in idx] for i in idx]
+    moved+=int(P!=B)
+    assert sum(B[i][i] for i in idx if i!=n)==1 and B[n][n]==0
+    for i,j in product(idx,repeat=2):
+        rows.append([(i==k)*P[l][j]-P[i][k]*(l==j) for k,l in product(idx,repeat=2)])
+assert 9-rank(rows)==1 and moved==2
+print("singular pairs: 3 distances preserved, 2 positive states moved")

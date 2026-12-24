@@ -28,4 +28,4 @@ In an orthonormal basis along two fixed axes the associated Pauli matrices X and
 
 Run `python3 check.py` for the rational controls. The first output line is `455 54`. The proof covers all qubit channels satisfying the hypotheses. The next question is which families in higher dimensions force identity under repeatability. This is a question about allowed responses and leaves physical initiation open.
 
-[Finite-dimensional criterion and two additional three-level checks](criterion.md). The replay also verifies commutant dimensions 1 and 2.
+[Invertible differences](criterion.md) · [General proof including singular differences](general.md). The replay checks both extensions.
