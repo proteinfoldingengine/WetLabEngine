@@ -1,0 +1,8 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+Compensated row rank: 5
+Earlier Check7: 26/30, ray indices 3,4 (real z+x/z-x)
+Sign flip: 26/30, ray indices 5,6 (imaginary z+ix/z-ix), trace XN = 243*sqrt(729210)*I/410543 ; residual determinant = -118345001967000/11658127483350481
