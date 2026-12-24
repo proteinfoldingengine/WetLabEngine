@@ -1,0 +1,12 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+identity 30/30 comparisons, 7/7 stocks; Gram True K True ranks (1, 0) beta^2 9/14 J [17/4032, 17/4032]
+silent 30/30 comparisons, 7/7 stocks; Gram True K True ranks (2, 2) beta^2 0 J [0, 0]
+badsign 30/30 comparisons, 7/7 stocks; Gram True K False ranks (1, 0) beta^2 9/14 J [0, 0]
+badgram 30/30 comparisons, 7/7 stocks; Gram False K True ranks (1, 0) beta^2 9/14 J [0, 0]
+beta 1/2 c 1 root bracket 1/3000 1/2800 J lower 17/233280000000
+beta 1/5 c 2 root bracket 1/6000 1/5600 J lower 17/933120000000
+beta 1/11 c 4 root bracket 1/12000 1/11200 J lower 17/3732480000000
