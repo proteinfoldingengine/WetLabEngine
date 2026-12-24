@@ -25,6 +25,17 @@ For an actual recorded event v, every strict predecessor is related to every str
 
 Run `python3 check76.py` without optimization beside the sibling batch74 directory. The [verifier](check76.py) reconstructs the order with integer comparisons, checks transitivity and enumerates all 31,713 nonempty candidate rectangles per pattern. [Output](output.txt).
 
+## Can existing events reduce the number of additional states?
+
+Give all recorded strict middle events for free. Require every remaining allowed pair to pass through some additional state, with the same combination rule as above. For each pattern the [supplementary verifier](reuse76.py) selects five relations with no recorded middle.
+
+| Pattern | Five pairs (input to output) |
+|---|---|
+| I | 192→286, 180→273, 204→260, 212→256, 111→229 |
+| II | 161→266, 147→282, 238→307, 126→323, 210→332 |
+
+They use distinct rows and columns. Any two in the same rectangle would require both cross entries, impossible since distinct rows have only one shared output at most. Thus at least five **additional** states are needed per pattern. Covering the remaining entries one column at a time achieves five. This lower bound survives any one event deletion for at least one intact pattern, since restricting the order cannot create a middle event. We do not sum the two bounds or assert uniqueness after free reuse. Allow direct connections with no intermediate requirement and zero added states suffice. This assumption is consequential.
+
 ## Recovered sources and scope
 
 Row 2113 gives a useful warning. The same marginal on A can occur with Bell specifications on AB or AC separately, yet no joint state realizes both. A pure AB marginal forces AB to factor from C. This concerns simultaneous quantum compatibility, a different question from the classical cover count. Row 1347 gives a positive control in which a frozen incidence and a restricted writer make a shared reading informative. Neither supplies the route transfer law. The finite exercise cannot decide whether a richer intrinsic informational theory determines a common state or requires interaction.
