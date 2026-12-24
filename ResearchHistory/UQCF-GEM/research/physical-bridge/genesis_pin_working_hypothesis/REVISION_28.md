@@ -858,7 +858,7 @@ The full interval is approximately [0.0406761, 0.6433482]. A second proof avoids
 
 #### 4.19.1 Can collective incompatibility rule out doing nothing?
 
-**F16/Q02-R28-COLLECTIVE-IDLE · Independent review pending.**
+**F16/Q02-R28-COLLECTIVE-IDLE · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8039641819).**
 
 **A shared condition.** If the same unchanged configuration satisfies each fixed requirement, it also satisfies their conjunction. The position changes when each separate test can choose a different witness. Take four pure qubit preparations forming a regular tetrahedron. Require one density matrix q to have overlap at most 1/3 with every retained preparation. Each of the 14 nonempty proper subsets passes unchanged by taking an omitted state as q. All four average to I/2. Their mean overlap is 1/2 for any q, so the complete family cannot pass unchanged.
 
@@ -874,7 +874,7 @@ For the tetrahedron this guarantees at least one third of each initial distance 
 
 #### 4.19.2 Does the consequence survive a mixed starting record?
 
-**F16/Q02-R28-COLLECTIVE-IDLE · Supplement under review.**
+**F16/Q02-R28-COLLECTIVE-IDLE · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8039641819).**
 
 Yes at the original ceiling. Let one unitary act on the qubit and a fixed, possibly mixed auxiliary B. Count all of B without assuming access to any purification. The global encoding is reversible. With the same retained test as in §4.19.1, every pair satisfies
 
@@ -886,7 +886,7 @@ For the tetrahedron at c = 1/3, at least (2−√2)/3 or about 19.53% of each or
 
 #### 4.19.3 Can all six distinctions disappear together?
 
-**F16/Q02-R28-COLLECTIVE-IDLE · Closing corollary under review.**
+**F16/Q02-R28-COLLECTIVE-IDLE · [Independently reproduced and conditionally supported](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8039641819).**
 
 For the tetrahedron and the mixed auxiliary of §4.19.2, it is enough that the retained convex hull exclude I/2. Some pair must then remain distinguishable in B. No direction, pair or numerical ceiling needs to be named in advance. The source requirement itself is still an extra premise.
 
