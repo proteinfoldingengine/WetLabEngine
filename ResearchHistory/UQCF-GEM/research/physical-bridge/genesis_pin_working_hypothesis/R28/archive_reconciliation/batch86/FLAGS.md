@@ -16,3 +16,9 @@ Coordinator notes on ten candidate records. The [338-record index](hits.json) co
 | [3117](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/research/physical-bridge/source_withdrawal_completion/WORKING_CONSTRUCTION.md) | Terminology match | Withdrawal describes a label in an experiment. The matched sentence does not retract a scientific claim. |
 
 The first two follow-ups are to compare the intended map against matched nonlinear controls in row 245 and to test whether a common witness matrix exists in the specific cases that need one in row 1028. Neither claim is upgraded here.
+
+## Follow-up index
+
+The [reading queues](queues.json) give row, path, first matching line and matched words. The [classifier](triage.py) assigns each record once by the first applicable pattern, in priority order. The ten explicit disposition matches above come first. The remaining 328 split into 174 mentioning counterexamples or refutations, 30 with revision language, 49 with test language and 75 with correction language. These are reading priorities. For example, retraction can mean a mathematical map. Use [hits.json](hits.json) for overlapping line matches.
+
+Run python3 triage.py research-documents.json CACHE with the [pinned inventory](https://github.com/proteinfolding-grokbot/retained-atlas/blob/e8fdc9a133c42117ed242c381999a447204b8900/docs/research-documents.json) and the same cache as audit.py, saving each PDF's pdftotext output as ROW.txt. Line numbers use newline boundaries and can vary by extractor.
