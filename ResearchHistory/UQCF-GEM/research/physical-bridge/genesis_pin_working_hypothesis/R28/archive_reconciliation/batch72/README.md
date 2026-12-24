@@ -31,3 +31,5 @@ Inventory indices are zero-based. Historical scores below are report readings un
 - 32 · [README_UQCF_GEM_FULL_STACK.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%203/UQCF_GEM_FULL_STACK_SUCCESSOR_BUNDLE/README_UQCF_GEM_FULL_STACK.md) — Ordered lattice update is supplied.
 - 33 · [FULL_STACK_REPORT.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%203/UQCF_GEM_FULL_STACK_SUCCESSOR_BUNDLE/smoke_test_output/FULL_STACK_REPORT.md) — Smoke scores and controls audited above.
 - 42 · [V925_SOURCE_ROLE_CLOSURE_HARDENING_REPORT.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/be1ab2865e82cd16857f0a189c75f201cde45577/Tmp/TOE/Einstein%204/v925_source_role_closure_hardening/V925_SOURCE_ROLE_CLOSURE_HARDENING_REPORT.md) — Fixed observation closure only.
+
+[Independent review and binary partitions](GROK_REVIEW.md) · [Review ledger](review-status.json)
