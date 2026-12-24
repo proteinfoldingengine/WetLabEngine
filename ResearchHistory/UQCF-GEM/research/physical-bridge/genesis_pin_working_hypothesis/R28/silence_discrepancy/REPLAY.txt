@@ -1,0 +1,38 @@
+lower.py
+Interval 0 2/125 passed all matrix and polynomial inequalities.
+Interval 2/125 4/125 passed all matrix and polynomial inequalities.
+Interval 4/125 13/200 passed all matrix and polynomial inequalities.
+Interval 13/200 4/25 passed all matrix and polynomial inequalities.
+Interval 4/25 1/2 passed all matrix and polynomial inequalities.
+Certified relative Frobenius discrepancy > 7/500
+upper.py
+0.410 < w < 0.411
+0.013 < q < 0.014
+0.992 < l < 0.993
+0.00009351 < Qxx < 0.00009352
+0.97973096 < signed ratio < 0.97973097
+0.0002054169 < relative squared Frobenius error < 0.0002054170
+0.0143323 < relative Frobenius error < 0.0143325
+independent.py
+Exact anchor, dual support, concavity and gap checks passed.
+Weighted signed Frobenius discrepancy exceeds 7/5000.
+control.py
+All 30 probabilities matched. Both null harmonics and logical Gram passed.
+Designated z response is zero. Overall pointer support has rank three.
+Signed orientation ratio = 1/5
+Full signed target FAILS as expected. Full calibrated silence remains open.
+crosscheck.py
+NumPy 27D cross-check passed at 1e-12 for 30 comparisons, Gram, nulls, full signed matrix prediction and zero response. Rank six.
+threshold.py
+All embedded rows matched the source.
+10 rows, 5 outputs, 20 allowed, 16 required, 30 single additions checked. Reductions: none
+10 rows, 5 outputs, 20 allowed, 11 required, 30 single additions checked. Reductions: (210, 282)
+20 rows, 10 outputs, 77 allowed, 47 required, 123 single additions checked. Reductions: (192, 332)
+21 rows, 10 outputs, 78 allowed, 48 required, 132 single additions checked. Reductions: none
+10 rows, 5 outputs, 20 allowed, 20 required, 30 single additions checked. Reductions: none
+10 rows, 5 outputs, 20 allowed, 20 required, 30 single additions checked. Reductions: none
+20 rows, 10 outputs, 77 allowed, 77 required, 123 single additions checked. Reductions: none
+Lower bounds for subset sizes 2 through 10: [17, 13, 15, 15, 14, 14, 15, 16, 21]
+Unique minimizing subset for this bound: (286, 229, 282)
+Nine-state construction adds exactly these 13 cells: [(147, 286), (150, 286), (155, 286), (180, 286), (190, 286), (191, 282), (194, 286), (202, 286), (206, 286), (210, 282), (215, 282), (222, 286), (247, 282)]
+Ten states suffice with zero additions. At most nine cost exactly 13.
