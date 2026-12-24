@@ -50,3 +50,7 @@ Run `python3 check81.py` and `python3 screen_controls.py` with assertions enable
 ## A second construction with short paths
 
 The same failure occurs even when every directed path has at most three edges. In this second family vertex degrees grow and patterns carry no degree labels. Alternating binomial multiplicities cancel all induced counts through k. A count on k + 1 vertices differs by exactly one. The two constructions bound degree and path length separately. [Proof and replay](depth/README.md) · [Separate review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8037410506).
+
+## Matching each direct link to its place in the order
+
+[Three events suffice in the first family](MIXED.md) when the count also records reachability in the full graph on the same vertices. In the [short-path control](depth/JOINT.md), the counts still agree through k without degree colors. Giving the vertices their degree pairs separates the second family at two.
