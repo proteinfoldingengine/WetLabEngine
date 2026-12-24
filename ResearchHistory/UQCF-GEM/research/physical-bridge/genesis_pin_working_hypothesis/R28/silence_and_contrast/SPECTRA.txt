@@ -1,0 +1,25 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+Full silent case. f²,p²,t²,Q₁₁ = 33/700 4315350771/801158242780 34850451429/801158242780 16604279829/71852757200
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Sign 0 all 7 stocks passed; ranks(stack,A0,N) = (6, 2, 2) J = (0, 0) overlap score = 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+Sign 1 all 7 stocks passed; ranks(stack,A0,N) = (6, 2, 1) J = (153*sqrt(15)/1936732 + 1010633/278889408, 459*sqrt(5)/1936732 + 1010633/278889408) overlap score = 9/14
+All seven matrices identical, five rows unchanged, rank loss and nonzero response versus rank equality and silence.
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+Sign -1 all 7 stocks passed; ranks(stack,A0,N) = (6, 2, 1) J = (1010633/278889408 - 153*sqrt(15)/1936732, 1010633/278889408 - 459*sqrt(5)/1936732) overlap score = 9/14
+All seven matrices identical, five rows unchanged, rank loss and nonzero response versus rank equality and silence.
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+Gram fixed; A0,N,stack ranks 2 1 6 J0,J1= [340*sqrt(15)/4357647 + 12077293/139444704, 340*sqrt(5)/1452549 + 12077293/139444704]
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: False
+Gram fixed; A0,N,stack ranks 2 2 6 J0,J1= [340*sqrt(15)/4357647 + 12077293/139444704, 340*sqrt(5)/1452549 + 12077293/139444704]
+All five other rows, full individual A0 Gram, entire z coefficient row and both diagnostics coincide.
+identity purity gains [0, 5184/69169] equal pooling cancels False raw sum changes True
+silent compensated purity gains [5184/69169, 5184/69169] equal pooling cancels True raw sum changes True
+silent six purity gains [5184/69169, 5184/69169] equal pooling cancels True raw sum changes True
+matched equal rank purity gains [64/243, 5184/69169] equal pooling cancels False raw sum changes True
+matched loss purity gains [64/243, 5184/69169] equal pooling cancels False raw sum changes True
+Purities, equal-purity controls, five pooling weights and raw mixture inversion pass.

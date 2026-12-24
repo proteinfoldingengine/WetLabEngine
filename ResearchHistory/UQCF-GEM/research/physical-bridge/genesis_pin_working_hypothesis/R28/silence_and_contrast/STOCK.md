@@ -29,7 +29,7 @@ from the 11 entry of 22(R†R+S†S)+21η(R†S+S†R)+T+P+C†C=24D. Also
 
     L = P₁₁+4a−4r+27s+12√3u.
 
-Substitution proves the identity. Only the norms of R,S,C, Tr T, the real R,S cross trace, the 11 Gram entry and the real 21 K entry are needed for the equality. In the full problem,
+Substitution proves the identity. Only the norms of R,S,C, Tr T, the real R,S cross trace, the 11 Gram entry and the real 21 K entry are needed for the identity with L=F₁₁. Using Π from K to identify the same column additionally requires the stated support of K. In the full problem,
 
     Tr(ΠF)/Tr F ≥ 2/9.
 

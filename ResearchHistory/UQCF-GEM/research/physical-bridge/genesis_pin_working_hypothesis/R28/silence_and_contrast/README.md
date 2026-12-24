@@ -6,6 +6,8 @@ In this model, a zero reading for either faithful prior forces both the anchor a
 
 The statement concerns the supplied finite model. A matrix difference can exist without the system making a record of it. Neither access to these matrices nor an interaction is derived.
 
+**[Follow-up on discarding the source label](POOLING.md).** Each record changes its spectrum at silence. In the two silent examples, averaging the normalized records equally erases both changes. Adding the matrices before normalization retains at least 155/371 of one record’s trace distance throughout the calibrated domain. The different weights have different physical implications.
+
 ## The two comparisons
 
 Use the complex 3 by 2 weighted rows A,R,U,C,V,S of [§5.6.80.5.1](../intrinsic_relative_rank/README.md), a=9/14, b=5/14, p=a/2, D=diag(a,b), η=1/√3, X the logical swap. Keep the 30 original probabilities, seven scalar stock comparisons, exact signed K and global Gram, allowing any stack rank. Write H=3R/2+ηS and N=H†A. In the X eigenbasis the two measured means Tr N=Tr(XN)=0 imply
@@ -26,7 +28,7 @@ Cyclicity gives Cᵢⱼ=Tr(Bⱼ N Bᵢ N†) and therefore
 
 This identity uses just the two vanishing means and the common matrix structure. The right side is positive for N≠0. Thus both changes are nonzero, and crossed priors have greater total overlap than matched priors. This describes their relative orientation, without assigning either prior a larger designated response. Dividing each family by its own constant trace preserves the sign.
 
-For an explicit static witness let Δ=H₁−H₀≠0 and E=(I+Δ/‖Δ‖op)/2. Then 0≤E≤I. Its trace pairing with the H change is positive and with the A change is negative by (1). This effect is constructed from H and the priors. Its availability as a physical measurement is a further question. The original 30 observed numbers do not determine (1).
+When N≠0, an explicit static witness follows. Let Δ=H₁−H₀≠0 and E=(I+Δ/‖Δ‖op)/2. Then 0≤E≤I. Its trace pairing with the H change is positive and with the A change is negative by (1). This effect is constructed from H and the priors. Its availability as a physical measurement is a further question. The original 30 observed numbers do not determine (1).
 
 ## No rank assumption is needed
 
@@ -37,7 +39,7 @@ For any pointer plane with projector P let s² be the sum of squared Frobenius n
 At exact Gram this implies s+σ/√p > 1/3000. This conservative inequality holds for every plane including the minimizing one. In particular:
 
 * If σ=0, every plane has s>1/3000. This includes the rank-one anchor and N=0.
-* If s=0, both squared singular values exceed p/3000², and (1) exceeds (t₁−t₀)² a/3000². The original positive diagnostic J vanishes for one faithful prior exactly when s=0, hence for both. The hidden distinction is therefore compulsory at that boundary.
+* If s=0, both squared singular values exceed p/3000², and (1) exceeds (t₁−t₀)² a/3000². For that same plane the original positive diagnostic J vanishes for one faithful prior exactly when s=0, hence for both. The hidden distinction is therefore compulsory at that boundary.
 * More generally (1) is at least 2(t₁−t₀)²σ². For s≤1/3000 it strictly exceeds (t₁−t₀)² a(1/3000−s)².
 
 The qualitative exclusion of simultaneous zeros already follows from the earlier rank theorem. The quantitative statement (2) connects configurations of both ranks, including nearby cases with no exact null. The term in (1) is a matrix overlap, not a detection probability. Identity gives positive equal readings with zero gap. No claim is made that unequal readings are inevitable.
@@ -67,4 +69,4 @@ Run `python3 -B verify.py` with SymPy and assertions enabled. The script runs th
 
 A [separate scalar identity](STOCK.md) gives the sharp 2/9 endpoint characterizing the four additional stocks of #568. It is independent of (1)–(3). No step here requires a rule minimizing that scalar. Enlarging the completion set by freeing the anchor Gram preserves the earlier counterexample to forcing by one fixed Hermitian mean.
 
-The useful next test is whether the internal distinction survives all admissible identifications of the two records, or whether the common pointer space and coherent combination H supply the decisive relationship. The static difference alone gives no physical initiation, time, dynamics or selected response.
+The follow-up distinguishes individual spectral change, which survives independent coordinate rotations, from the signed cross term, which uses a common frame. The remaining question is what fixes an operational weighting of the records. The static difference alone gives no physical initiation, time, dynamics or selected response.
