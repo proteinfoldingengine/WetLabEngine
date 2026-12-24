@@ -1,0 +1,11 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+combined linear span ranks 8 8 8
+endpoint eps=-1 (30, 7, True, True, 2, 1, False, 6, 9/28) (17/8064 - 17*sqrt(15)/60480, 17/8064 - 17*sqrt(5)/20160)
+endpoint eps=1 (30, 7, True, True, 2, 1, False, 6, 9/28) (17*sqrt(15)/60480 + 17/8064, 17*sqrt(5)/20160 + 17/8064)
+identity (30, 7, True, True, 1, 0, True, 6, 9/14) (17/4032, 17/4032)
+silent rank equal (30, 7, True, True, 2, 2, True, 5, 0) (0, 0)
+sharp relaxed s²= 9/28 simultaneous J minima= (17/8064 - 17*sqrt(15)/60480, 17/8064 - 17*sqrt(5)/20160) strict below old floor; covariance, identity, rank-equal silence, removed A3 and above-bound controls
