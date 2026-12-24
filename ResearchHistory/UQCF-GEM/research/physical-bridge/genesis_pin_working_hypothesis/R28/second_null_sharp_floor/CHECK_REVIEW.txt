@@ -1,0 +1,12 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+endpoint (30, 7, True, True, 2, 1, 2, 4, 6, 9/28) (17/8064 - 17*sqrt(15)/60480, 17/8064 - 17*sqrt(5)/20160)
+phase flips (30, 7, True, True, 2, 1, 2, 4, 6, 9/28) (17/8064 - 17*sqrt(15)/60480, 17/8064 - 17*sqrt(5)/20160)
+logical column swap (30, 7, False, True, 2, 1, 2, 4, 6, 9/28) (17/8064 - 17*sqrt(15)/60480, 17/8064 - 17*sqrt(5)/20160)
+interior (30, 7, True, True, 2, 1, 2, 4, 6, 163/504) (2771/1306368 - 391*sqrt(15)/1399680, 2771/1306368 - 391*sqrt(5)/466560)
+N2 trace flip (26, 7, True, True, 2, 1, 2, 3, 6, 9/28) (17/8064 - 17*sqrt(15)/60480, 17/8064 - 17*sqrt(5)/20160)
+removed A3 (22, 6, False, True, 2, 1, 0, 4, 5, 9/28) (17/8064 - 17*sqrt(15)/60480, 17/8064 - 17*sqrt(5)/20160)
+Independent coordinator finite exact controls; no random campaign.
