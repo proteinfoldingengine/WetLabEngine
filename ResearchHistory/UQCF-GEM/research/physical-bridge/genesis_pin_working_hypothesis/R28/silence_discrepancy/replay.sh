@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")"
-for file in lower upper independent control crosscheck
+for file in lower upper independent zeros control crosscheck
 do
   echo "$file.py"
   python3 -B "$file.py"

@@ -16,6 +16,10 @@ upper.py
 independent.py
 Exact anchor, dual support, concavity and gap checks passed.
 Weighted signed Frobenius discrepancy exceeds 7/5000.
+zeros.py
+Both off-diagonal entries exact, diagonal errors -i/4, +i/4.
+Filler budget (0.042,0.043), cross (0.011,0.012), det Q (0.058,0.059).
+All [276] conditions except the two signed diagonal zeros follow.
 control.py
 All 30 probabilities matched. Both null harmonics and logical Gram passed.
 Designated z response is zero. Overall pointer support has rank three.
