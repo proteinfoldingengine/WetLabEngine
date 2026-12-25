@@ -1,0 +1,7 @@
+uniform: depth 4, 1296 positive paths; normalization and joint crossing bound
+biased: depth 4, 4096 positive paths; normalization and joint crossing bound
+sparse: depth 4, 16 positive paths; normalization and joint crossing bound
+adaptive clipped: depth 4, 1542 positive paths; normalization and joint crossing bound
+raw silent wins: sparse 1, biased 7/8; valid weighted means 1/2, 3/4
+incorrect uniform upper bounds fail; sparse zero weights defined
+biased matched blocks: first strict crossing 17 blocks, 136 attempts
