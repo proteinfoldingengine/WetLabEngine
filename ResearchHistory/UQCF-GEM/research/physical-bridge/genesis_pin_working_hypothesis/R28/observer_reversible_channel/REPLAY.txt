@@ -1,0 +1,5 @@
+d=2: interior records=4, span=4, covariance/recovery controls=36; swap, reset, dephase, identity PASS
+d=3: interior records=10, span=9, covariance/recovery controls=48; swap, reset, dephase, identity PASS
+d=4: interior records=18, span=16, covariance/recovery controls=48; swap, reset, dephase, identity PASS
+d=9: interior records=88, span=81, covariance/recovery controls=48; swap, reset, dephase, identity PASS
+PASS (finite exact controls, not exhaustive channel search)
