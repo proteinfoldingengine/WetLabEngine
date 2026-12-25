@@ -497,7 +497,15 @@ The pruning argument assumes an append and a restriction on what the original ca
 
 Each interior record must be a convex mixture of the endpoint records. If the endpoints differ, every interior mixture has rank at least two. Orthogonal primary supports require separate space for these ranks. Two endpoint dimensions plus two per interior input give the sharp bound. An unchanged embedding with a constant record is still possible. The tested distances alone require only d dimensions. The calculation assumes a common channel and a second record. It supplies no event or physical expansion.
 
-[Example](R28/archive_reconciliation/batch90/README.md) · [General proof](R28/archive_reconciliation/batch90/family.md). Independent review pending.
+[Proof and replay](R28/archive_reconciliation/batch90/README.md) · [General proof](R28/archive_reconciliation/batch90/family.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). Scoped historical readings cover rows 2815 and 3047.
+
+**Batch 91 · Which constraints make extra dimensions necessary?** The original states need only d dimensions. The extra cost arises when another record must vary while the primary preserves the tested distances. Where a constraint is removed can matter more than how many are removed.
+
+For a path, mark the endpoints and the sites where an interior comparison is omitted. Add to d the smallest number of unmarked sites between consecutive marks. For eight inputs, keeping every comparison requires 14 primary dimensions for a varying record. Omitting only comparison 3 lowers this to 10. Omitting only comparison 1 lowers it to 8, with sites numbered from zero.
+
+The graph version counts the fewest vertices that can reach both sides of a boundary split without crossing another boundary vertex first. The replay checked 13,458 splits and 2,046 path masks. This cost depends on the supplied comparisons and the demand for another record. Nothing in the static states requires that demand.
+
+[Proof and replay](R28/archive_reconciliation/batch91/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). Scoped historical readings cover rows 2000 and 2617.
 
 ### 1.7 Recurring historical patterns and the development of the Genesis Pin hypothesis (21 December 2026)
 
