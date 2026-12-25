@@ -493,6 +493,30 @@ The pruning argument assumes an append and a restriction on what the original ca
 
 [Proof and replay](R28/archive_reconciliation/batch89/README.md) · [General criterion](R28/archive_reconciliation/batch89/general.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050399256). Direct review covers the cited arguments in rows 1686 and 1994.
 
+**Batch 90 · How much room does a second record need?** In a family of d orthogonal inputs with overlapping three-state comparisons, the primary output needs at least 2d−2 dimensions for a second record to carry any distinction while the primary retains all tested trace distances. At that threshold the record can distinguish the endpoints perfectly.
+
+Each interior record must be a convex mixture of the endpoint records. If the endpoints differ, every interior mixture has rank at least two. Orthogonal primary supports require separate space for these ranks. Two endpoint dimensions plus two per interior input give the sharp bound. An unchanged embedding with a constant record is still possible. The tested distances alone require only d dimensions. The calculation assumes a common channel and a second record. It supplies no event or physical expansion.
+
+[Replay qualification](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8051029449). The original review assigned the Batch 91 output hash to the Batch 90 example. The SHA-256 prefixes for the outputs are `224f7542` for the example, `11ce5280` for the family check and `f9513c4a` for Batch 91. The reported numerical results agree.
+
+[Proof and replay](R28/archive_reconciliation/batch90/README.md) · [General proof](R28/archive_reconciliation/batch90/family.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). The reviewer inspected rows 2815 and 3047. Both retain their historical screening status.
+
+**Batch 91 · Which constraints make extra dimensions necessary?** The original states need only d dimensions. The extra cost arises when another record must vary while the primary preserves the tested distances. Where a constraint is removed can matter more than how many are removed.
+
+For a path, mark the endpoints and the sites where an interior comparison is omitted. Add to d the smallest number of unmarked sites between consecutive marks. For eight inputs, keeping every comparison requires 14 primary dimensions for a varying record. Omitting only comparison 3 lowers this to 10. Omitting only comparison 1 lowers it to 8, with sites numbered from zero.
+
+The graph version counts the fewest vertices that can reach both sides of a boundary split without crossing another boundary vertex first. The replay checked 13,458 splits and 2,046 path masks. This cost depends on the supplied comparisons and the demand for another record. Nothing in the static states requires that demand.
+
+[Proof and replay](R28/archive_reconciliation/batch91/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). The reviewer inspected rows 2000 and 2617. Both retain their historical screening status.
+
+**Batch 92 · Can one number capture every distinction?** Three states can carry two independent directions of variation even when no second record exists. Over all their mixtures, any continuous single-number summary must give the same value to two states at least a certain distance apart.
+
+That distance is exactly the shortest trace distance from a vertex to the opposite segment. To see the lower bound, order the three values. The middle value also occurs on the segment between the other two states. For the matching upper bound, assign zero and one to the endpoints of a shortest-altitude base. Give the opposite vertex the value of its nearest point on that base and extend affinely. Equal-value pairs then differ by at most that altitude.
+
+Two triples can share all three named distances, 1/4, 1/4 and 1/2. In one triple a continuous scalar captures every mixture. In the other it must hide a pair at distance at least 1/4. The exact replay checked 6,545 triples of diagonal states. The result assumes continuity and all convex mixtures. It describes information already present. It requires neither a second physical record nor an event.
+
+[Proof and replay](R28/archive_reconciliation/batch92/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8051032828). The reviewer inspected rows 1956 and 1963. Both retain their historical screening status.
+
 ### 1.7 Recurring historical patterns and the development of the Genesis Pin hypothesis (21 December 2026)
 
 This is a retrospective scientific dependency trace, not a new theorem, priority claim or proof that the current hypothesis was historically formulated on a particular day. It relates already archived evidence (including October 4–5 analytical X41–X45 reviews) to the later adopted December thesis. The older mathematical results predate R28; documentary chronology does not alone prove the author's psychological motivation. Preserve the distinction between original findings, later interpretations and the unproved physical link. [Source-backed trace](R28/archive_reconciliation/RECURRING_PATTERNS.md).
