@@ -1,0 +1,4 @@
+Checked 196 diagonal probability-table pairs, cap saturation and invalid totals
+Synthetic n=100 per row excludes gap <= 1/2; n=6 admits a silent model
+Accepted exact PSD witness; rejected altered PSD, multiplier, bound and interval cover
+Verified unequal-exponent rational likelihood upper bound
