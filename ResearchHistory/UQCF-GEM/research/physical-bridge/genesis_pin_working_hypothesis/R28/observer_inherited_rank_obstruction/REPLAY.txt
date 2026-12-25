@@ -1,0 +1,4 @@
+d=3: generic [2, 2, 2, 2, 2]; orthogonal [2, 1, 0]; idle and factor checks PASS
+d=4: generic [3, 3, 3, 3, 3, 3]; orthogonal [3, 2, 1, 0]; idle and factor checks PASS
+d=9: generic [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]; orthogonal [8, 7, 6, 5, 4, 3, 2, 1, 0]; idle and factor checks PASS
+All exact checks passed; finite controls, not a numerical proof of Haar almost-sure claim.
