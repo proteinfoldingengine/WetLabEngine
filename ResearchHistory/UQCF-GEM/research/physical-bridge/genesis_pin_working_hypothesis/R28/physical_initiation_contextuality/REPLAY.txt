@@ -1,0 +1,6 @@
+six commuting triples, 24 rank-one joint projectors, uniform 1/4 in I/4: PASS
+shared-value parity violations: [(1, 96), (3, 320), (5, 96)]
+complete six-context mismatch histogram: [(1, 144), (3, 1344), (5, 2016), (7, 576), (9, 16)]
+144 exact-one-mismatch records; all context marginals uniform; individual mismatch: 1/9
+sign gauge, role transpose, missing/duplicate/substitution/parity controls: PASS
+global pure identity model and distinguishable globally reversible alternative: PASS
