@@ -39,3 +39,5 @@ Basis supports remain disjoint. For u and v the two within-block inner products 
 The feasible effects are diagonal with m₀ + m₂ = 2m₁. Only the zero and identity projections qualify, but (0,1/2,1) is a feasible effect. Thus restricting the search to projectors would miss this four-dimensional realization. The primary can equally embed the original system into four dimensions and leave a blank record. Capacity does not imply initiation.
 
 Run `python3 check.py` for exact rational checks of the witness, the two trivial projections and a failing middle weight. The impossibility argument is analytical. No claim of empirical occurrence or historical priority.
+
+[Generalization to d levels](family.md) · [Family replay](family.py)
