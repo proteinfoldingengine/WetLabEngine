@@ -1,0 +1,7 @@
+n=1 words=9 normalization=72/72 reversal=PASS contraction=PASS prefix_suffix=NA substitution=NA
+n=2 words=81 normalization=1728/1728 reversal=PASS contraction=PASS prefix_suffix=PASS substitution=REJECTED
+n=3 words=729 normalization=41472/41472 reversal=PASS contraction=PASS prefix_suffix=PASS substitution=REJECTED
+n=4 words=6561 normalization=995328/995328 reversal=PASS contraction=PASS prefix_suffix=PASS substitution=REJECTED
+total 7380
+permutation witness ((0, 0, 3), (0, 3, 0), '1/432', '5/2592')
+anisotropic reversal witness ((0, 3), (3, 0), '0', '1/144')
