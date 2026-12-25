@@ -497,7 +497,9 @@ The pruning argument assumes an append and a restriction on what the original ca
 
 Each interior record must be a convex mixture of the endpoint records. If the endpoints differ, every interior mixture has rank at least two. Orthogonal primary supports require separate space for these ranks. Two endpoint dimensions plus two per interior input give the sharp bound. An unchanged embedding with a constant record is still possible. The tested distances alone require only d dimensions. The calculation assumes a common channel and a second record. It supplies no event or physical expansion.
 
-[Proof and replay](R28/archive_reconciliation/batch90/README.md) · [General proof](R28/archive_reconciliation/batch90/family.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). Scoped historical readings cover rows 2815 and 3047.
+[Replay qualification](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8051029449). The original review assigned the Batch 91 output hash to the Batch 90 example. The SHA-256 prefixes for the outputs are `224f7542` for the example, `11ce5280` for the family check and `f9513c4a` for Batch 91. The reported numerical results agree.
+
+[Proof and replay](R28/archive_reconciliation/batch90/README.md) · [General proof](R28/archive_reconciliation/batch90/family.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). The reviewer inspected rows 2815 and 3047. Both retain their historical screening status.
 
 **Batch 91 · Which constraints make extra dimensions necessary?** The original states need only d dimensions. The extra cost arises when another record must vary while the primary preserves the tested distances. Where a constraint is removed can matter more than how many are removed.
 
@@ -505,7 +507,15 @@ For a path, mark the endpoints and the sites where an interior comparison is omi
 
 The graph version counts the fewest vertices that can reach both sides of a boundary split without crossing another boundary vertex first. The replay checked 13,458 splits and 2,046 path masks. This cost depends on the supplied comparisons and the demand for another record. Nothing in the static states requires that demand.
 
-[Proof and replay](R28/archive_reconciliation/batch91/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). Scoped historical readings cover rows 2000 and 2617.
+[Proof and replay](R28/archive_reconciliation/batch91/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050952927). The reviewer inspected rows 2000 and 2617. Both retain their historical screening status.
+
+**Batch 92 · Can one number capture every distinction?** Three states can carry two independent directions of variation even when no second record exists. Over all their mixtures, any continuous single-number summary must give the same value to two states at least a certain distance apart.
+
+That distance is exactly the shortest trace distance from a vertex to the opposite segment. To see the lower bound, order the three values. The middle value also occurs on the segment between the other two states. For the matching upper bound, assign zero and one to the endpoints of a shortest-altitude base. Give the opposite vertex the value of its nearest point on that base and extend affinely. Equal-value pairs then differ by at most that altitude.
+
+Two triples can share all three named distances, 1/4, 1/4 and 1/2. In one triple a continuous scalar captures every mixture. In the other it must hide a pair at distance at least 1/4. The exact replay checked 6,545 triples of diagonal states. The result assumes continuity and all convex mixtures. It describes information already present. It requires neither a second physical record nor an event.
+
+[Proof and replay](R28/archive_reconciliation/batch92/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8051032828). The reviewer inspected rows 1956 and 1963. Both retain their historical screening status.
 
 ### 1.7 Recurring historical patterns and the development of the Genesis Pin hypothesis (21 December 2026)
 
