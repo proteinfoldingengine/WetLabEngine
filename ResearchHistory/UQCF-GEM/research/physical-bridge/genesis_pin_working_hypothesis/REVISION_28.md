@@ -493,6 +493,12 @@ The pruning argument assumes an append and a restriction on what the original ca
 
 [Proof and replay](R28/archive_reconciliation/batch89/README.md) · [General criterion](R28/archive_reconciliation/batch89/general.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050399256). Direct review covers the cited arguments in rows 1686 and 1994.
 
+**Batch 90 · How much room does a second record need?** In a family of d orthogonal inputs with overlapping three-state comparisons, the primary output needs at least 2d−2 dimensions for a second record to carry any distinction while the primary retains all tested trace distances. At that threshold the record can distinguish the endpoints perfectly.
+
+Each interior record must be a convex mixture of the endpoint records. If the endpoints differ, every interior mixture has rank at least two. Orthogonal primary supports require separate space for these ranks. Two endpoint dimensions plus two per interior input give the sharp bound. An unchanged embedding with a constant record is still possible. The tested distances alone require only d dimensions. The calculation assumes a common channel and a second record. It supplies no event or physical expansion.
+
+[Example](R28/archive_reconciliation/batch90/README.md) · [General proof](R28/archive_reconciliation/batch90/family.md). Independent review pending.
+
 ### 1.7 Recurring historical patterns and the development of the Genesis Pin hypothesis (21 December 2026)
 
 This is a retrospective scientific dependency trace, not a new theorem, priority claim or proof that the current hypothesis was historically formulated on a particular day. It relates already archived evidence (including October 4–5 analytical X41–X45 reviews) to the later adopted December thesis. The older mathematical results predate R28; documentary chronology does not alone prove the author's psychological motivation. Preserve the distinction between original findings, later interpretations and the unproved physical link. [Source-backed trace](R28/archive_reconciliation/RECURRING_PATTERNS.md).
