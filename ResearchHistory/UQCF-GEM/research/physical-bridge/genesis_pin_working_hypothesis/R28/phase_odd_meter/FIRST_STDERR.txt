@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/genesis-odd-1225/FIRST_VERIFY.py", line 48, in <module>
+    w = make_isometry(e0)
+        ^^^^^^^^^^^^^^^^^
+  File "/tmp/genesis-odd-1225/FIRST_VERIFY.py", line 7, in make_isometry
+    assert sum(effects, zeros(2)) == eye(2)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
