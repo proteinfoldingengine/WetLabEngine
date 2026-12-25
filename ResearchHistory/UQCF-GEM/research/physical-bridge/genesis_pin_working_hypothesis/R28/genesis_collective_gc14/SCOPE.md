@@ -1,0 +1,3 @@
+GENESIS-COLLECTIVE GC14 · 25 Dec 2026 · pre-replay scope
+
+Modify GC13. Test exact least span three versus two on every single label deletion, every path edge deletion, and removal of selected polar constraints. Distinct pure rays, unconstrained missing pairs and phases. Check for a collision in the unmodified cut, alternative qubit solutions, simultaneous loss of intermediate polar constraints, and an exact complex upper bound. Verify signed windows and all cut types with a finite replay. Parameters are supplied, no universal necessity, occurrence, observer, edge minimality or stability of exact deletion fits assumed. Next investigate removing the shared pole.
