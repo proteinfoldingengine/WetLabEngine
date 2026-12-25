@@ -1,0 +1,7 @@
+# Prospective scope · F16/Q02-R28-CYCLE-CALIBRATION-ACCESS
+
+Question: for the reviewed §4.36.13 orthonormal-pair calibration, can the four-ray cyclic term be recovered without a calibrated basis, and what is the least joint comparison order?
+
+Supply finite standard quantum mechanics, the same two labelled orthonormal pure pairs, independent preparations of requested labels in each comparison, joint access only up to the indicated group size, and one common unknown U(d) frame per group. Study scalar effects invariant under this common action, or an externally basis-independent scalar probability. No common physical carrier, acquisition, time, operation, or prepared copies are derived. The frame is allowed to vary independently between groups in the lower-bound model; a stable calibrated cross-group frame is outside it.
+
+Success: show equality for every <=3-slot invariant diagnostic even with repeated labels and exhibit a 4-slot comparator. For same-fidelity controls, derive the largest scalar probability gap against all invariant 4-slot effects and compute it exactly. Failure: any invariant short-group distinguishing effect, mismatch between cyclic spectral projections and the exact maximum, or scope expansion to independently rotated slots. Compare identical and independently twirled controls and preserve the static identity alternative. Use exact symbolic checks only, no numerical campaign. This extends §4.36.13, alongside known cyclic overlap measurements, and leaves physical access and occurrence open.
