@@ -483,6 +483,16 @@ The replay uses commuting states with a common minimum. Grok checked six additio
 
 [Proof and replay](R28/archive_reconciliation/batch88/README.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8045869215). Direct review covers rows 1910 and 1960. [Additional coordinator controls](R28/archive_reconciliation/batch88/SUPPLEMENT.md) are outside that review.
 
+**Batch 89 · Can preserving distinctions require change?** Preserving existing distinctions always allows the original states to stay as they are. For three noncollinear qubit states, preserving their pairwise trace distances even forces identity if repeating the same channel has no further effect.
+
+The result depends on repeatability. A rotation preserves every distance and can still move the states. With three levels, even a repeatable channel can move a state while preserving the three pairwise distances. An exact enumeration found 54 noncollinear triples with this property among 455 triples on one quarter grid for a specified channel.
+
+For a common channel on the same finite-dimensional system with E² = E, a nonidentity solution exists exactly when one nontrivial orthogonal split works for all tested pairs. For each pair there must be an optimal binary discrimination effect that respects the split. If a difference has zero eigenvalues, the choice on that subspace matters. Testing only the positive eigenspaces can falsely suggest that identity is forced.
+
+The pruning argument assumes an append and a restriction on what the original carrier can retain. The restoration study supplies dynamics and separates the magnitude of a distinction from its signed orientation. Neither provides a physical trigger. The archived texts retain their original scientific status.
+
+[Proof and replay](R28/archive_reconciliation/batch89/README.md) · [General criterion](R28/archive_reconciliation/batch89/general.md) · [Independent review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8050399256). Direct review covers the cited arguments in rows 1686 and 1994.
+
 ### 1.7 Recurring historical patterns and the development of the Genesis Pin hypothesis (21 December 2026)
 
 This is a retrospective scientific dependency trace, not a new theorem, priority claim or proof that the current hypothesis was historically formulated on a particular day. It relates already archived evidence (including October 4–5 analytical X41–X45 reviews) to the later adopted December thesis. The older mathematical results predate R28; documentary chronology does not alone prove the author's psychological motivation. Preserve the distinction between original findings, later interpretations and the unproved physical link. [Source-backed trace](R28/archive_reconciliation/RECURRING_PATTERNS.md).
