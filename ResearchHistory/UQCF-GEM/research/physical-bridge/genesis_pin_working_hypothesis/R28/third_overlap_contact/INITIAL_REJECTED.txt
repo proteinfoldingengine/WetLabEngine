@@ -1,0 +1,9 @@
+Initial proposed uniform lower chord bound 1/100 did not pass the outward certificate. This is a rejected certificate threshold, not a disproof of a sharp physical or mathematical threshold.
+
+Traceback (most recent call last):
+  File "/tmp/genesis-2316/initial_contact.py", line 74, in <module>
+    run()
+  File "/tmp/genesis-2316/initial_contact.py", line 64, in run
+    assert margin/lipschitz > iv.mpf(1)/100
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
