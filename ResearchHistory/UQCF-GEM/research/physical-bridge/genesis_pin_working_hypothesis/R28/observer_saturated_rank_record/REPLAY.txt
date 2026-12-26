@@ -1,0 +1,8 @@
+3 symbolic identities: PASS
+w=(-1+0j) x=0.1360712889275108 alpha=(-0.2481247033324057 - 0.2729568107296765j)
+ crossed: exact construction (numeric replay), r=0.8542202365411621 B=0.1162348486141191 residual |z|=0.8312594990877597
+ crossed: exact construction (numeric replay), r=0.8542202365411621 B=0.1162348486141191 residual |z|=0.8312594990877597
+w=1j x=0.1305053315517135 alpha=(-0.2299595731040819 - 0.27861070742077j)
+ crossed: no exact common record, r=1.130236448319166
+ crossed: no exact common record, r=1.130236448319166
+62 high-precision checks: PASS
