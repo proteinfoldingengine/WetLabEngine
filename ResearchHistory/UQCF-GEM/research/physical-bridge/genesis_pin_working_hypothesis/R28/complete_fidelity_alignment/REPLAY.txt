@@ -1,0 +1,7 @@
+Python 3.12.16, SymPy 1.14.0
+Distinct rank-three aligned control: six inherited fidelities exact, F(a,b)=65/81
+Four cross-fidelities: lower triangular exact 4x4 Jacobian with positive determinant
+Diagonal: -16/81, -2*p*q/3, 2*p*q/3, 2*Y*Z*A*B
+Reject fixed phases: F(a,b) becomes 601/2025 under a 3-4-5 tilt
+Exact anchor-only control: real triad 1/81 -> 1/27 at fixed pairwise fidelities
+All six triangle-label permutations and stationary identity verified
