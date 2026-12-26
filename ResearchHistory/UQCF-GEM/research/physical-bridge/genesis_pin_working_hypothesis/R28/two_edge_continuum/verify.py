@@ -54,6 +54,7 @@ def geometry(ctx, branch):
     rad=L*L-2*J*E*m/3
     ratio=m/(3*(L+ctx.sqrt(rad)))
     eta=E*ratio
+    assert L>0 and 2*p-J*eta>0 and 2*z-delta>0
     direction=ctx.mpc(1,ctx.mpf(1)/2)
     margin=2*S*(c*s/t+A*ratio)-eb*(S*d*c*c*H00+abs(c*j-ratio*direction)**2)
     return D,S,m,rad,margin,(eta*(2*p-J*eta),delta*(2*z-delta)),u,-eta*direction,delta
