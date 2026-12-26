@@ -1,0 +1,4 @@
+rank=3 span=5 blind_dimension=4 bound=3 with_extra_reference_bound=2
+rank=4 span=6 blind_dimension=10 bound=10 with_extra_reference_bound=9
+rank=5 span=6 blind_dimension=19 bound=19 with_extra_reference_bound=18
+fixture span=5 Jordan_span=6, assertions=252, PASS
