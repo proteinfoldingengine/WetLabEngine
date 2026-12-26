@@ -1,0 +1,4 @@
+Python 3.13.5; SymPy 1.14.0
+python verify.py (two identical stdout runs):
+10199 exact assertions; 729 affine triples; 54 block triples; identity survives
+Local source SHA256 e5683ab60f8644476956a2db744f67ef385c06927832119e860a6765564634fa
