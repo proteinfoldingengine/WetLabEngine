@@ -1,0 +1,6 @@
+c=1; commutator_norm=0; excluded_at_1/2000=False
+c=0; commutator_norm=0; excluded_at_1/2000=False
+c=3/5; commutator_norm=12/25; excluded_at_1/2000=True
+c=4/5; commutator_norm=12/25; excluded_at_1/2000=True
+c=5/13; commutator_norm=60/169; excluded_at_1/2000=True
+delta_upper=2/25; certified_error=1/2000; assertions=65; failures=0
