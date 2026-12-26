@@ -1,0 +1,5 @@
+fixed-diagonal countermodel: full pointer and old marginals match; J=0 vs 17/4032
+three real probes: independent; column tag overlaps recovered; pointer mass=1/24
+one-tag-only control: same scalar calibration, different positive J
+error amplification = 5/2 + 7*sqrt(3)/(6 - 2*sqrt(3)) + 243/(486/7 - 162*sqrt(3)/7) ; simultaneous error 1/1000 sufficient
+exact assertions: 86

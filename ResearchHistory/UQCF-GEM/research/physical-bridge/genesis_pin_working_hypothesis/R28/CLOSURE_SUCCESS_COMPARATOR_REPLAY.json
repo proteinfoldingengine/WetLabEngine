@@ -1,0 +1,28 @@
+{
+  "checks": 137,
+  "controls": {
+    "affine_identity": "s=1",
+    "affine_sharp": "p=s^2/6",
+    "h_scalar_removed_focus_G": "0",
+    "precursor_removed_focus_G": "0",
+    "precursor_removed_h_C": "281/612",
+    "reference_basis": "invariant",
+    "silent_h_C": "1/68"
+  },
+  "minimal": {
+    "focus_G": "32/795",
+    "identity_focus_G": "1/6",
+    "silent_C_threshold": "1/4",
+    "t_h": "1024/4505",
+    "weighted_if_J_retained": "32/14575"
+  },
+  "source": {
+    "d_reading": "17/72",
+    "d_to_h_weight": "17/72",
+    "h_reading": "281/612",
+    "paired_closure_weight": "17/1320",
+    "paired_p0_weight": "3/55",
+    "raw_n2_to_h_weight": "17/108",
+    "x_reading": "1/4"
+  }
+}

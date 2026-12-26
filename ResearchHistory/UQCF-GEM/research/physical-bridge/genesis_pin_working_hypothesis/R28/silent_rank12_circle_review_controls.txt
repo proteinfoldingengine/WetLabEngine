@@ -1,0 +1,6 @@
+Exact beta sqrt(627 - 150*sqrt(3))/42 review stated 9*sqrt(2)/28 ; actual 0.456244391674702 review 0.454568645048495
+Actual uniform linear bound sqrt(870 - 150*sqrt(3))/168 ; reviewer linear bound 3*sqrt(30)/112
+Rank-one complex rotated Gram: eigenvalues 0, 1/16; support and signed target PASS
+Exact baseline 9*sqrt(2)/28 ; uniform linear sqrt(870 - 150*sqrt(3))/168 ; quadratic 3*sqrt(3)/448 ; strict rejection PASS
+Exact polynomial degrees 4 6
+Synthetic reduced kernel only; no calibrated-anchor result.

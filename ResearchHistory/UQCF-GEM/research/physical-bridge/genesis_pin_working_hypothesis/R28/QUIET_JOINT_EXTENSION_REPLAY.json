@@ -1,0 +1,29 @@
+{
+  "controls": "exact unitarity, complete quiet span, same joint outputs, pointer preservation, alternative complex prior, complex/generic rays, original unread, no-weak/reverse, archived failure, coordinate covariance",
+  "occupied_rank": 6,
+  "quiet_span_rank": 5,
+  "results": {
+    "archived_quiet_inside": "7/522",
+    "complex": {
+      "idle": "0",
+      "optimal": "1/55",
+      "partial": "1/110"
+    },
+    "focus": {
+      "idle": "0",
+      "optimal": "1/55",
+      "partial": "1/110"
+    },
+    "generic": {
+      "idle": "0",
+      "optimal": "1/108",
+      "partial": "1/216"
+    },
+    "unread": {
+      "idle": "0",
+      "optimal": "1/168",
+      "partial": "1/336"
+    }
+  },
+  "sympy": "1.14.0"
+}

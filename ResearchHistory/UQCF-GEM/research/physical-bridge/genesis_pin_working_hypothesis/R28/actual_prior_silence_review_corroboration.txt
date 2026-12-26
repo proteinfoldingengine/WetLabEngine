@@ -1,0 +1,6 @@
+N1 c= 4/5 witness= 16/25 Gram= Matrix([[67/100, 33*sqrt(5)/125], [33*sqrt(5)/125, 797/500]]) B0 failures= [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+N1 c= 12/13 witness= 144/169 Gram= Matrix([[1753/2028, 33*sqrt(5)/169], [33*sqrt(5)/169, 841/676]]) B0 failures= [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+N2 n= 1/25 J=0; ranks M/C/tag0=5/3/2; Kxu= 7*sqrt(3)/10 gap= 3*sqrt(3)/10 B0 failures= [11, 12]
+N2 n= 1/841 J=0; ranks M/C/tag0=5/3/2; Kxu= 41*sqrt(3)/58 gap= 17*sqrt(3)/58 B0 failures= [11, 12]
+Complex admissible overlap frame geometry control: det=delta^2, trace=4, all three strict Sylvester minors positive. Actual prior eigenvalue checks match.
+Exact coordinator assertions including frozen helper checks: 112

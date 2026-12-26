@@ -1,0 +1,6 @@
+tie height 0 floor 1/2 ratio 3 limit 3 PASS
+tie height 4/5 floor 1/10 ratio (40*t + 9)/(40*t + 3) limit 3 PASS
+slack floors 4/13 1/5 ratio 5*(5*t + 12)/(13*(3*t + 4)) limit 15/13 PASS
+padding invariance PASS
+independent triple divergence PASS
+sorted closest pair: median rises while largest falls PASS

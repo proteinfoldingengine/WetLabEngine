@@ -1,0 +1,95 @@
+{
+  "H3_coefficients": [
+    "2143/1296",
+    "-7865/1296",
+    "3025/648"
+  ],
+  "H3_sectors_eigenvalue_rank": {
+    "antisymmetric": [
+      "8029/648",
+      1
+    ],
+    "mixed": [
+      "-49/72",
+      16
+    ],
+    "symmetric": [
+      "41/162",
+      10
+    ]
+  },
+  "controls": {
+    "complex_active": {
+      "H2": "16/1375",
+      "H3": "16/1375",
+      "p": "16/1375",
+      "purity_T": "2*(9 - 54*I/5)*(9 + 54*I/5) + 7362",
+      "z_population": "9/110"
+    },
+    "complex_silent": {
+      "H2": "0",
+      "H3": "0",
+      "p": "0",
+      "purity_T": "2*(17 - 2*sqrt(65)*I)*(17 + 2*sqrt(65)*I) + 7362",
+      "z_population": "9/110"
+    },
+    "idle": {
+      "H2": "0",
+      "H3": "0",
+      "p": "0",
+      "purity_T": "8820",
+      "z_population": "9/110"
+    },
+    "imaginary_silent": {
+      "H2": "0",
+      "H3": "0",
+      "p": "0",
+      "purity_T": "2*(9 - 18*I)*(9 + 18*I) + 7362",
+      "z_population": "9/110"
+    },
+    "optimal": {
+      "H2": "1/55",
+      "H3": "1/55",
+      "p": "1/55",
+      "purity_T": "7524",
+      "z_population": "9/110"
+    },
+    "phase_flip": {
+      "H2": "0",
+      "H3": "0",
+      "p": "0",
+      "purity_T": "7524",
+      "z_population": "9/110"
+    },
+    "population_lost_delta": {
+      "H2": "1/55",
+      "H3": "-233/4752",
+      "p": "1/55",
+      "purity_T": "7728",
+      "z_population": "3/110"
+    },
+    "population_lost_gamma": {
+      "H2": "1/55",
+      "H3": "0",
+      "p": "1/55",
+      "purity_T": "8460",
+      "z_population": "3/110"
+    },
+    "population_lost_mixed": {
+      "H2": "7/396",
+      "H3": "1/110",
+      "p": "1/55",
+      "purity_T": "8100",
+      "z_population": "3/55"
+    }
+  },
+  "one_copy_minimax_absolute_error": "1/110",
+  "silent_positive_leading_minors": [
+    "9",
+    "648",
+    "9504"
+  ],
+  "sympy": "1.14.0",
+  "uncalibrated_identity_H2_H3": "0",
+  "uncalibrated_identity_actual_p": "1/11"
+}

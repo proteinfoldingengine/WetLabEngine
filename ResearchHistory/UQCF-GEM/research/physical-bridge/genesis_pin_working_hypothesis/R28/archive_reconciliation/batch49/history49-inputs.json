@@ -1,0 +1,107 @@
+{
+  "repo": "proteinfoldingengine/WetLabEngine",
+  "commit": "7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0",
+  "directory": "ResearchHistory/UQCF-GEM/demos",
+  "files": [
+    {
+      "path": "v15.22-event-sufficient-retention/baseline/adaptive.py",
+      "git_blob": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+      "sha256": "7d8889ad5afe72947a694119cb3e76c99625edeb4bd7ee0b518a2a24543f61ad"
+    },
+    {
+      "path": "v15.22-event-sufficient-retention/baseline/vendor/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "v15.22-event-sufficient-retention/baseline/vendor/v1513.py",
+      "git_blob": "95d0303d617422d74e61ae017f0354233ec9454b",
+      "sha256": "75ca6255eb81621e7dc44685df07eb522a9b1a5873c4dd7eebbc3039d3bb14b6"
+    },
+    {
+      "path": "v15.22-event-sufficient-retention/event_sufficiency.py",
+      "git_blob": "0d6f625cc398ce1cd3e2edeac93156ad7b6c5f8e",
+      "sha256": "466db4e8a5cd9c2b7721f9f8c99c9f89d6e959b9143ebc752446df0c0a637e68"
+    },
+    {
+      "path": "v15.22-event-sufficient-retention/replay.py",
+      "git_blob": "d6a113e889dc9c452fda129b6484a27365f3b6e8",
+      "sha256": "2fd688c11d73a01afa816fe089580279375d4de6803300d149e7725186fd99a6"
+    },
+    {
+      "path": "v15.22-event-sufficient-retention/requirements.txt",
+      "git_blob": "471f776f67541bcaadd042782a1c0a438d0009f3",
+      "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197"
+    },
+    {
+      "path": "v15.22-event-sufficient-retention/test_event_sufficiency.py",
+      "git_blob": "5d8dec87106cd4cdf1c7bd52b2c0a09761232331",
+      "sha256": "b2ad1eee3c790bdf69c94645ad5d4517676f5766bd0c677530c8f14672f909b2"
+    },
+    {
+      "path": "v15.22-event-sufficient-retention/test_sufficiency_presentation.py",
+      "git_blob": "5e21dfdbbb697ad0a67b5c15d37edc6720974b3b",
+      "sha256": "970ff2154a172221c8e3fcce51e32a7c8fd0e9f2fb059aa51b02ab0d74a12d5a"
+    },
+    {
+      "path": "v15.22-event-sufficient-retention/viewer.html",
+      "git_blob": "6b6921bf33f6f3d35fdb74d9ece69590d0ec86c4",
+      "sha256": "53e70604223c871eca529f8d0564f2588e87a8bcc34b62a2011ceab6e9f587f0"
+    },
+    {
+      "path": "v15.24-composition-gate/baseline/baseline/baseline/adaptive.py",
+      "git_blob": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+      "sha256": "7d8889ad5afe72947a694119cb3e76c99625edeb4bd7ee0b518a2a24543f61ad"
+    },
+    {
+      "path": "v15.24-composition-gate/baseline/baseline/baseline/vendor/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "v15.24-composition-gate/baseline/baseline/baseline/vendor/v1513.py",
+      "git_blob": "95d0303d617422d74e61ae017f0354233ec9454b",
+      "sha256": "75ca6255eb81621e7dc44685df07eb522a9b1a5873c4dd7eebbc3039d3bb14b6"
+    },
+    {
+      "path": "v15.24-composition-gate/baseline/baseline/event_sufficiency.py",
+      "git_blob": "0d6f625cc398ce1cd3e2edeac93156ad7b6c5f8e",
+      "sha256": "466db4e8a5cd9c2b7721f9f8c99c9f89d6e959b9143ebc752446df0c0a637e68"
+    },
+    {
+      "path": "v15.24-composition-gate/baseline/retention_family.py",
+      "git_blob": "7c5a412c5f3925ad3656b08ccb035e9516ec108a",
+      "sha256": "105a146ef9fac42b055954530c95950010d1840d3476baa9906fb6243178650a"
+    },
+    {
+      "path": "v15.24-composition-gate/composition_gate.py",
+      "git_blob": "30f677476e923696f66a60e4db5834de93d0a1e9",
+      "sha256": "2ff2ab8d6c84c162497f2d7eea3f64e804c2acb0744446a468e53483d07f901f"
+    },
+    {
+      "path": "v15.24-composition-gate/replay.py",
+      "git_blob": "0c52314b469df9790412a0bfbcb2274df58a2b7c",
+      "sha256": "5b1e0d964d9b49c76658578107be5a2a8bf8a49d0354e56ecc252810051aa7c6"
+    },
+    {
+      "path": "v15.24-composition-gate/requirements.txt",
+      "git_blob": "471f776f67541bcaadd042782a1c0a438d0009f3",
+      "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197"
+    },
+    {
+      "path": "v15.24-composition-gate/test_composition.py",
+      "git_blob": "5b61fbc23345fa8e4d28eccdcce3cb0516a48490",
+      "sha256": "7e036cdbdea32e6c6f30965f5a4c381d58754fc26ac84cd8e40809e68f278a38"
+    },
+    {
+      "path": "v15.24-composition-gate/test_composition_view.py",
+      "git_blob": "b577767065a459434b52892cbf86a6715b8f31b3",
+      "sha256": "e5ca3601e593d164cb0f09bfa309c2e6130264be1e277d4bdd4f0f05e6daaae8"
+    },
+    {
+      "path": "v15.24-composition-gate/viewer.html",
+      "git_blob": "7ddc94638263a70261141c5097d125901edf21cf",
+      "sha256": "79fb639644ef5d3bbfa56069c5fb9a5dc2aac18d7abb9fa780dd6a38724cf644"
+    }
+  ]
+}

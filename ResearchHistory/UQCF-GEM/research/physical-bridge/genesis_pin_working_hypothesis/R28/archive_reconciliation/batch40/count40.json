@@ -1,0 +1,110 @@
+{
+  "scope": "Original coordinates only. Distinct initial views counted once per family, indexed endpoints may repeat. Identity contributes one empty path. Increases count unit steps with path multiplicity.",
+  "shapes": [
+    1,
+    1,
+    2,
+    4
+  ],
+  "by_removed": {
+    "0": {
+      "endpoints": 206,
+      "multipath": 0,
+      "paths": 206,
+      "dependent": 0,
+      "steps": 0,
+      "increases": 0,
+      "max_paths": 1
+    },
+    "1": {
+      "endpoints": 705,
+      "multipath": 0,
+      "paths": 705,
+      "dependent": 0,
+      "steps": 705,
+      "increases": 204,
+      "max_paths": 1
+    },
+    "2": {
+      "endpoints": 1226,
+      "multipath": 1186,
+      "paths": 2412,
+      "dependent": 170,
+      "steps": 4824,
+      "increases": 1281,
+      "max_paths": 2
+    },
+    "3": {
+      "endpoints": 1252,
+      "multipath": 1252,
+      "paths": 7302,
+      "dependent": 393,
+      "steps": 21906,
+      "increases": 5580,
+      "max_paths": 6
+    },
+    "4": {
+      "endpoints": 760,
+      "multipath": 760,
+      "paths": 17714,
+      "dependent": 370,
+      "steps": 70856,
+      "increases": 17684,
+      "max_paths": 24
+    },
+    "5": {
+      "endpoints": 248,
+      "multipath": 248,
+      "paths": 29070,
+      "dependent": 158,
+      "steps": 145350,
+      "increases": 35760,
+      "max_paths": 120
+    },
+    "6": {
+      "endpoints": 27,
+      "multipath": 27,
+      "paths": 19440,
+      "dependent": 20,
+      "steps": 116640,
+      "increases": 26640,
+      "max_paths": 720
+    }
+  },
+  "through_four_vertices": {
+    "endpoints": 4424,
+    "multipath": 3473,
+    "paths": 76849,
+    "dependent": 1111,
+    "steps": 360281,
+    "increases": 87149,
+    "max_paths": 720
+  },
+  "nonidentity": {
+    "endpoints": 4218,
+    "multipath": 3473,
+    "paths": 76643,
+    "dependent": 1111,
+    "steps": 360281,
+    "increases": 87149,
+    "max_paths": 720
+  },
+  "v1627_slice": {
+    "endpoints": 3486,
+    "multipath": 3446,
+    "paths": 56498,
+    "dependent": 1091,
+    "steps": 242936,
+    "increases": 60305,
+    "max_paths": 120
+  },
+  "above_five": {
+    "endpoints": 27,
+    "multipath": 27,
+    "paths": 19440,
+    "dependent": 20,
+    "steps": 116640,
+    "increases": 26640,
+    "max_paths": 720
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "repository": "proteinfoldingengine/WetLabEngine",
+  "commit": "7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0",
+  "prefix": "ResearchHistory/UQCF-GEM/research/physical-bridge/",
+  "manifest_sha256": "c52503a904b3c664f1572beec771914ffc7cd6980c8524ed05f251ff5668f980",
+  "sources_sha256": "7e998a336ddb1037c244bdc5b6d5479dacc34a4fb47e5c3d6f248d6d22a2817f",
+  "verified_original_rows": [
+    1523,
+    2159,
+    2161,
+    2661,
+    2797,
+    3078
+  ],
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "command": "OPENBLAS_NUM_THREADS=1 python -EBs <script>",
+  "runs_per_script": 2,
+  "same_host_stdout_identical": true,
+  "all_stdout_identical_to_frozen": true,
+  "absolute_float_tolerance": 1e-12,
+  "comparison": "Exact JSON structure, counts and types. Only finite floating-point values allow tolerance.",
+  "reported_checks_per_pass": 114,
+  "counting": "Reported checks from activation_record_test/check.py. Excludes unreported assertions and imported runs.",
+  "controls": {
+    "one_byte_text_mutations_rejected": 6,
+    "one_byte_source_mutations_rejected": 11,
+    "one_byte_reference_mutations_rejected": 1,
+    "comparator_rejections": [
+      "changed integer",
+      "changed type",
+      "changed key set",
+      "array length",
+      "NaN",
+      "infinity",
+      "twice tolerance"
+    ],
+    "accepted_at_tolerance": true
+  },
+  "scripts": [
+    {
+      "script": "activation_record_test/check.py",
+      "checks": 114,
+      "maximum_reported_residual": 4.777265937854909e-16,
+      "frozen_result": "activation_record_test/result.json",
+      "frozen_blob": "9807d0fa58112d1edf71ad763a73716c7bf66c90",
+      "frozen_bytes": 2763,
+      "frozen_sha256": "db6c8b50fa4edcbd17086fcaa732cc7002af8bc85afb4707ee4846cae3e12e55",
+      "stdout_sha256": "db6c8b50fa4edcbd17086fcaa732cc7002af8bc85afb4707ee4846cae3e12e55",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    }
+  ]
+}

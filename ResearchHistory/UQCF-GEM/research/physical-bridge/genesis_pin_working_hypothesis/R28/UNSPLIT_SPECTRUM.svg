@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="588" viewBox="0 0 1060 588" role="img" aria-labelledby="tit desc">
+<title id="tit">Equal trace, different spectra</title>
+<desc id="desc">The original qutrit states have unit trace. The squared eigenvalues sum to 3/4, 7/9, 21/25 and 84/121 respectively. The last value holds for either Y endpoint. Colours indicate eigenvalue order only.</desc>
+<rect width="1060" height="588" fill="#f8faf9"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#112c44">
+<text x="42" y="40" fill="#08665f" font-weight="bold" font-size="15" letter-spacing="2">GENESIS PIN   /   WORKING PAPER   §5.6.63</text>
+<text x="40" y="93" font-size="40" font-weight="bold">Equal trace, different spectra</text>
+<text x="42" y="131" font-size="21">Every bar totals 1. Input 2 concentrates the most weight in a single eigenvalue.</text>
+<g font-size="17" font-weight="bold">
+<text x="42" y="189">State</text><text x="192" y="189">Ordered eigenvalues</text>
+<text x="1016" y="189" text-anchor="end">Sum of squares</text></g>
+<path d="M42 203H1016 M42 482H1016" stroke="#afc3c7"/>
+<text x="42" y="250" font-size="21">Input 0</text>
+<rect x="192.00000" y="222" width="554.80970" height="42" fill="#164567"/>
+<text x="469.40485" y="249" font-size="18" text-anchor="middle" fill="white">85.4%</text>
+<rect x="746.80970" y="222" width="95.19030" height="42" fill="#42b8a4"/>
+<text x="794.40485" y="249" font-size="16" text-anchor="middle" fill="#0d2b3d">14.6%</text>
+<text x="1016" y="251" font-size="24" font-weight="bold" text-anchor="end">0.7500</text>
+<text x="42" y="316" font-size="21">Input 1</text>
+<rect x="192.00000" y="288" width="567.24070" height="42" fill="#164567"/>
+<text x="475.62035" y="315" font-size="18" text-anchor="middle" fill="white">87.3%</text>
+<rect x="759.24070" y="288" width="82.75930" height="42" fill="#42b8a4"/>
+<text x="800.62035" y="315" font-size="16" text-anchor="middle" fill="#0d2b3d">12.7%</text>
+<text x="1016" y="317" font-size="24" font-weight="bold" text-anchor="end">0.7778</text>
+<text x="42" y="382" font-size="21">Input 2</text>
+<rect x="192.00000" y="354" width="593.00187" height="42" fill="#164567"/>
+<text x="488.50093" y="381" font-size="18" text-anchor="middle" fill="white">91.2%</text>
+<rect x="785.00187" y="354" width="56.99813" height="42" fill="#42b8a4"/>
+<text x="813.50093" y="381" font-size="16" text-anchor="middle" fill="#0d2b3d">8.8%</text>
+<text x="1016" y="383" font-size="24" font-weight="bold" text-anchor="end">0.8400</text>
+<text x="42" y="448" font-size="21">Y+ or Y−</text>
+<rect x="192.00000" y="420" width="534.57732" height="42" fill="#164567"/>
+<text x="459.28866" y="447" font-size="18" text-anchor="middle" fill="white">82.2%</text>
+<rect x="726.57732" y="420" width="78.58806" height="42" fill="#42b8a4"/>
+<text x="765.87135" y="447" font-size="16" text-anchor="middle" fill="#0d2b3d">12.1%</text>
+<rect x="805.16538" y="420" width="36.83462" height="42" fill="#efb550"/>
+<text x="823.58269" y="447" font-size="12" text-anchor="middle" fill="#0d2b3d">5.7%</text>
+<text x="1016" y="449" font-size="24" font-weight="bold" text-anchor="end">0.6942</text>
+<g font-size="17" fill="#36536a">
+<text x="42" y="519">B = I. The colors follow eigenvalue size, from largest to smallest. Each label is a percentage.</text>
+<text x="42" y="550">The bars describe the original matrices. They assume no physical split or measurement.</text></g></g></svg>

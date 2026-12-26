@@ -1,0 +1,161 @@
+{
+  "classification": "conditional mathematical proof and counterexample; coordinator numerical replay; independent review pending",
+  "seed": 20261219,
+  "same_global_eigenvalues": [
+    0.03125,
+    0.03125,
+    0.03125,
+    0.03125,
+    0.21875,
+    0.21875,
+    0.21875,
+    0.21875
+  ],
+  "states_tested": 23,
+  "conditional_controls": 11385,
+  "max_abs_errors": {
+    "spectrum": 1.942890293094024e-16,
+    "pair_marginal": 0.0,
+    "conditional_td": 2.220446049250313e-16,
+    "single_receiver_td": 0.0,
+    "unconditional": 5.551115123125783e-17,
+    "conditional_prob": 1.1102230246251565e-16,
+    "rank_spectrum": 5.551115123125783e-17
+  },
+  "general_conditional_formula_max_error": 1.6653345369377348e-16,
+  "examples": {
+    "rank1": {
+      "v": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "joint_ranks_all_cuts": [
+        1,
+        1,
+        1
+      ],
+      "axis_trace_distance_eta_1": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "worst_direction_exact": 0
+    },
+    "rank2": {
+      "v": [
+        0.5303300858899106,
+        0.0,
+        0.5303300858899106
+      ],
+      "joint_ranks_all_cuts": [
+        2,
+        2,
+        2
+      ],
+      "axis_trace_distance_eta_1": [
+        0.5303300858899106,
+        0.0,
+        0.5303300858899106
+      ],
+      "worst_direction_exact": 0
+    },
+    "rank3": {
+      "v": [
+        0.4330127018922194,
+        0.4330127018922194,
+        0.4330127018922194
+      ],
+      "joint_ranks_all_cuts": [
+        3,
+        3,
+        3
+      ],
+      "axis_trace_distance_eta_1": [
+        0.4330127018922194,
+        0.4330127018922194,
+        0.4330127018922194
+      ],
+      "worst_direction_exact": 0.3061862178478973
+    }
+  },
+  "prior_selected_path_midpoint": [
+    {
+      "source": 1,
+      "joint_singular_values": [
+        0.19190384936822855,
+        0.18749999999999994,
+        0.17951758270431342
+      ],
+      "pair_singular_values": [
+        [
+          0.30187812528628094,
+          0.2852128911347247,
+          5.760115853923556e-17
+        ],
+        [
+          0.22930147375200832,
+          0.20408091788345983,
+          5.22776768409856e-17
+        ]
+      ]
+    },
+    {
+      "source": 2,
+      "joint_singular_values": [
+        0.19473743755753656,
+        0.158137645105146,
+        0.15309310892394862
+      ],
+      "pair_singular_values": [
+        [
+          0.30187812528628094,
+          0.28521289113472476,
+          6.045771391452842e-17
+        ],
+        [
+          0.12291377928984275,
+          0.06116291635368004,
+          7.172346250167931e-18
+        ]
+      ]
+    },
+    {
+      "source": 3,
+      "joint_singular_values": [
+        0.1994668657877561,
+        0.12189659387695052,
+        0.12103072956898177
+      ],
+      "pair_singular_values": [
+        [
+          0.22930147375200835,
+          0.2040809178834598,
+          5.792005998645772e-17
+        ],
+        [
+          0.12291377928984272,
+          0.06116291635368002,
+          1.002112548881564e-17
+        ]
+      ]
+    }
+  ],
+  "prior_path_joint_rank_grid": {
+    "points": 1001,
+    "sampled_min_singular_values": [
+      0.17393221472649686,
+      0.15309310892394862,
+      0.12103072956898177
+    ],
+    "analytic_lipschitz_bound": 5.196152422706633,
+    "half_grid_margin": 0.004081048569526991,
+    "numerical_lower_bounds_after_margin": [
+      0.16985116615696988,
+      0.14901206035442163,
+      0.11694968099945478
+    ],
+    "scope": "floating-point samples and analytic Lipschitz margin, not interval-certified"
+  },
+  "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878524818"
+}

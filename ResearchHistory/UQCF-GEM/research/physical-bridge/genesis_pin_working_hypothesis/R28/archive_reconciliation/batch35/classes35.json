@@ -1,0 +1,443 @@
+{
+  "key": "Classes by allowed mask, bit 0 root and later bits in internal preorder. All masks tested on each attainable profile. A leaves row covers every unordered shape of that size once.",
+  "totals": {
+    "trees": 223,
+    "states": 1810969,
+    "exact_components": 2873,
+    "attained": 1139,
+    "with_spare": 225,
+    "disconnected": 707,
+    "mask_checks": 28600,
+    "infeasible": 5974
+  },
+  "examples": [
+    {
+      "shape": "((..)..)",
+      "k": 2,
+      "target": [
+        2,
+        2
+      ],
+      "width": 2,
+      "endpoints": 4,
+      "classes": [
+        4,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "shape": "((..)..)",
+      "k": 3,
+      "target": [
+        2,
+        2
+      ],
+      "width": 2,
+      "endpoints": 270,
+      "classes": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "shape": "((...)..)",
+      "k": 2,
+      "target": [
+        2,
+        2
+      ],
+      "width": 2,
+      "endpoints": 24,
+      "classes": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "shape": "((...)..)",
+      "k": 3,
+      "target": [
+        2,
+        3
+      ],
+      "width": 3,
+      "endpoints": 72,
+      "classes": [
+        6,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "shape": "(((..)..)..)",
+      "k": 2,
+      "target": [
+        2,
+        2,
+        2
+      ],
+      "width": 2,
+      "endpoints": 8,
+      "classes": [
+        8,
+        4,
+        4,
+        2,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "shape": "(((..)..)..)",
+      "k": 3,
+      "target": [
+        2,
+        2,
+        2
+      ],
+      "width": 2,
+      "endpoints": 3492,
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "shape": "((..)(..)(..))",
+      "k": 3,
+      "target": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "width": 3,
+      "endpoints": 48,
+      "classes": [
+        48,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "leaves": 1,
+      "k": 1,
+      "trees": 1,
+      "states": 1,
+      "exact_components": 1,
+      "attained": 1,
+      "with_spare": 0,
+      "disconnected": 0,
+      "mask_checks": 1
+    },
+    {
+      "leaves": 1,
+      "k": 2,
+      "trees": 1,
+      "states": 1,
+      "exact_components": 1,
+      "attained": 1,
+      "with_spare": 1,
+      "disconnected": 0,
+      "mask_checks": 1
+    },
+    {
+      "leaves": 1,
+      "k": 3,
+      "trees": 1,
+      "states": 1,
+      "exact_components": 1,
+      "attained": 1,
+      "with_spare": 1,
+      "disconnected": 0,
+      "mask_checks": 1
+    },
+    {
+      "leaves": 1,
+      "k": 4,
+      "trees": 1,
+      "states": 1,
+      "exact_components": 1,
+      "attained": 1,
+      "with_spare": 1,
+      "disconnected": 0,
+      "mask_checks": 1
+    },
+    {
+      "leaves": 2,
+      "k": 1,
+      "trees": 1,
+      "states": 1,
+      "exact_components": 1,
+      "attained": 1,
+      "with_spare": 0,
+      "disconnected": 0,
+      "mask_checks": 2,
+      "infeasible": 1
+    },
+    {
+      "leaves": 2,
+      "k": 2,
+      "trees": 1,
+      "states": 9,
+      "exact_components": 3,
+      "attained": 2,
+      "with_spare": 1,
+      "disconnected": 1,
+      "mask_checks": 4
+    },
+    {
+      "leaves": 2,
+      "k": 3,
+      "trees": 1,
+      "states": 49,
+      "exact_components": 2,
+      "attained": 2,
+      "with_spare": 2,
+      "disconnected": 0,
+      "mask_checks": 4
+    },
+    {
+      "leaves": 2,
+      "k": 4,
+      "trees": 1,
+      "states": 225,
+      "exact_components": 2,
+      "attained": 2,
+      "with_spare": 2,
+      "disconnected": 0,
+      "mask_checks": 4
+    },
+    {
+      "leaves": 3,
+      "k": 1,
+      "trees": 2,
+      "states": 2,
+      "exact_components": 2,
+      "attained": 2,
+      "with_spare": 0,
+      "disconnected": 0,
+      "mask_checks": 6,
+      "infeasible": 5
+    },
+    {
+      "leaves": 3,
+      "k": 2,
+      "trees": 2,
+      "states": 60,
+      "exact_components": 7,
+      "attained": 5,
+      "with_spare": 2,
+      "disconnected": 2,
+      "mask_checks": 16,
+      "infeasible": 2
+    },
+    {
+      "leaves": 3,
+      "k": 3,
+      "trees": 2,
+      "states": 896,
+      "exact_components": 17,
+      "attained": 7,
+      "with_spare": 5,
+      "disconnected": 2,
+      "mask_checks": 22
+    },
+    {
+      "leaves": 3,
+      "k": 4,
+      "trees": 2,
+      "states": 10560,
+      "exact_components": 7,
+      "attained": 7,
+      "with_spare": 7,
+      "disconnected": 0,
+      "mask_checks": 22
+    },
+    {
+      "leaves": 4,
+      "k": 1,
+      "trees": 4,
+      "states": 4,
+      "exact_components": 4,
+      "attained": 4,
+      "with_spare": 0,
+      "disconnected": 0,
+      "mask_checks": 24,
+      "infeasible": 24
+    },
+    {
+      "leaves": 4,
+      "k": 2,
+      "trees": 4,
+      "states": 412,
+      "exact_components": 30,
+      "attained": 16,
+      "with_spare": 4,
+      "disconnected": 10,
+      "mask_checks": 100,
+      "infeasible": 12
+    },
+    {
+      "leaves": 4,
+      "k": 3,
+      "trees": 4,
+      "states": 17686,
+      "exact_components": 61,
+      "attained": 24,
+      "with_spare": 16,
+      "disconnected": 8,
+      "mask_checks": 152,
+      "infeasible": 4
+    },
+    {
+      "leaves": 4,
+      "k": 4,
+      "trees": 4,
+      "states": 554896,
+      "exact_components": 120,
+      "attained": 28,
+      "with_spare": 24,
+      "disconnected": 4,
+      "mask_checks": 176
+    },
+    {
+      "leaves": 5,
+      "k": 1,
+      "trees": 9,
+      "states": 9,
+      "exact_components": 9,
+      "attained": 9,
+      "with_spare": 0,
+      "disconnected": 0,
+      "mask_checks": 92,
+      "infeasible": 108
+    },
+    {
+      "leaves": 5,
+      "k": 2,
+      "trees": 9,
+      "states": 2903,
+      "exact_components": 100,
+      "attained": 49,
+      "with_spare": 9,
+      "disconnected": 33,
+      "mask_checks": 520,
+      "infeasible": 68
+    },
+    {
+      "leaves": 5,
+      "k": 3,
+      "trees": 9,
+      "states": 314721,
+      "exact_components": 266,
+      "attained": 86,
+      "with_spare": 49,
+      "disconnected": 36,
+      "mask_checks": 940,
+      "infeasible": 31
+    },
+    {
+      "leaves": 6,
+      "k": 1,
+      "trees": 23,
+      "states": 23,
+      "exact_components": 23,
+      "attained": 23,
+      "with_spare": 0,
+      "disconnected": 0,
+      "mask_checks": 424,
+      "infeasible": 547
+    },
+    {
+      "leaves": 6,
+      "k": 2,
+      "trees": 23,
+      "states": 23687,
+      "exact_components": 428,
+      "attained": 177,
+      "with_spare": 23,
+      "disconnected": 131,
+      "mask_checks": 3400,
+      "infeasible": 393
+    },
+    {
+      "leaves": 7,
+      "k": 1,
+      "trees": 58,
+      "states": 58,
+      "exact_components": 58,
+      "attained": 58,
+      "with_spare": 0,
+      "disconnected": 0,
+      "mask_checks": 1888,
+      "infeasible": 2656
+    },
+    {
+      "leaves": 7,
+      "k": 2,
+      "trees": 58,
+      "states": 187346,
+      "exact_components": 1634,
+      "attained": 605,
+      "with_spare": 58,
+      "disconnected": 475,
+      "mask_checks": 20440,
+      "infeasible": 2109
+    },
+    {
+      "shape": "(((..)..)..)",
+      "k": 3,
+      "trees": 1,
+      "states": 204379,
+      "exact_components": 26,
+      "attained": 11,
+      "with_spare": 8,
+      "disconnected": 3,
+      "mask_checks": 88,
+      "infeasible": 7
+    },
+    {
+      "shape": "((..)(..)(..))",
+      "k": 3,
+      "trees": 1,
+      "states": 493039,
+      "exact_components": 69,
+      "attained": 17,
+      "with_spare": 12,
+      "disconnected": 2,
+      "mask_checks": 272,
+      "infeasible": 7
+    }
+  ]
+}

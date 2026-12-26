@@ -1,0 +1,9 @@
+Tetrahedron: 14 proper nonempty subsets pass idle. Triple optimum 1/3, full optimum 1/2.
+c = 1/3 minimum ratio 1/3 all six edges attained separately. Fixed V checks pass.
+c = 5/12 minimum ratio 1/6 all six edges attained separately. Fixed V checks pass.
+c = 1/2 minimum ratio 0 all six edges attained separately. Fixed V checks pass.
+Noncentered case: b=1/4 c=1/8, sharp ratio 1/2.
+Complex Gram trace-norm identities pass.
+Local-unitary and unused-level controls pass.
+Mixed blank: joint unitary, all four source overlaps 17/40, binary receiver distance 0.
+All exact checks passed.

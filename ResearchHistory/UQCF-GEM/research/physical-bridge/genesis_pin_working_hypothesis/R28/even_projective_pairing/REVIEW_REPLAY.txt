@@ -1,0 +1,6 @@
+seed norm 667 overlap denominator 444889 range 196 346921
+colors 14 collision [(484, 2)] strict 15-color test False
+singleton labels 13 span 16 full color permutations 16
+reducible 2+2 [((1, 1), 3, True), ((1, -1), 3, True), ((-1, 1), 3, True), ((-1, -1), 1, True)]
+entangling/phase gauge exact common signatures 10
+Scope: synthetic relations only; no empirical occurrence, receiver or event.

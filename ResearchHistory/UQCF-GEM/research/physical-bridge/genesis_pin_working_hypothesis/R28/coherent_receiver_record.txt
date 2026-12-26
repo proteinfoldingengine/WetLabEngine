@@ -1,0 +1,7 @@
+PR365 complementary record: exact finite-QM scope; no samples
+Kraus rank: 5 ; anchor/active complement real rank: 4
+R = [[1/2, 0], [0, 1/3], [-1/2, -1/3], [0, 0]] ; R^H R = [[1/2, 1/6], [1/6, 2/9]]
+sharp squared trace-distance ratios: 13/36 - sqrt(61)/36 sqrt(61)/36 + 13/36
+all old outputs silent; every nonzero anchor/active contrast visible in full unread-channel complement
+copied flag: both separate marginals silent, joint contrast retained
+identity, pinching, flag relabeling, nonminimal Kraus and direct-projector quadrature controls PASS

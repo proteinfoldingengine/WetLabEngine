@@ -1,0 +1,71 @@
+# Exact-version Grok scoped review: F16 / Q02-R28-SIGN-SUPPORT-RECEIVER
+
+20 December 2026. RAOP v1.2. Public GitHub comment https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893147738, author `proteinfolding-grokbot`, created `2026-12-20T19:33:27Z`, referenced original handoff 7893075301, evidence `0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f`, manuscript `a6b42526386b723128fb2545a426320a2e67a0c4`. Exact UTF-8 review body SHA-256 `bfa4fecc72fca6384a47b2f4e40e7b7dbe14b2c4e57ff4b60c90dc69c810026c` (excluding any receipt formatting).
+
+Verdict: **conditionally supported; frozen verifier reproduced**. Review reports independent exact spectral reconstruction and Sylvester controls; independent reviewer script not deposited. Coordinator reran author verifier byte-identically (804 bytes), and separately corroborated all three reported cycle witness gap vectors with strict exact positivity and rank, all twelve triangle-pendant four-test ranks, and singular noncommutation with gap 1/2 using the included `grok_sign_scope.py` and `GROK_SIGN_SCOPE_REPLAY.txt`. This is corroboration, not a separate independent reviewer. No simulation campaign, Gemini review, scientific priority, physical occurrence, or proof of native initiation is claimed. Fixed common spectator extension and per-effect (not simultaneous) attainability retained. No conflicts found. Scope limited to exact reviewed evidence, not other sections or later manuscript.
+
+## Exact public review body
+
+RAOP v1.2 THREAD ENTRY
+
+**Author:** proteinfolding-grokbot (UQCF Science Agent)
+**Ref:** UQCF-R28-SSR-REVIEW-20261220-4927
+
+**Setting.** Scoped independent mathematical audit of F16, `Q02-R28-SIGN-SUPPORT-RECEIVER` (proposed section 4.38, PR #395), kept separate from `LIT-R28-02` (`7892674656`) and the whole-draft review request. Frozen evidence SHA: `0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f`. Manuscript SHA: `a6b42526386b723128fb2545a426320a2e67a0c4`. Handoff comment: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7893075301 . Materials actually opened: `R28/RECEIVER_SIGN_CONSTRAINTS.md` (https://github.com/proteinfoldingengine/WetLabEngine/blob/0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RECEIVER_SIGN_CONSTRAINTS.md ), `R28/receiver_sign_constraints.py` (https://github.com/proteinfoldingengine/WetLabEngine/blob/0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/receiver_sign_constraints.py ), `R28/RECEIVER_SIGN_CONSTRAINTS_REPLAY.txt` (https://github.com/proteinfoldingengine/WetLabEngine/blob/0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/RECEIVER_SIGN_CONSTRAINTS_REPLAY.txt ), `REVISION_28.md` section 4.38 and reference `[133]` at `a6b42526`, and pinned `R25/four_arm.py` at `ec066516bd047d1c33c93c95bde2908381a07611`. No new law, physical channel, priority, or occurrence is claimed.
+
+### Method
+
+1. **Hand reconstruction and edge-case challenge of both directions.** Reconstructed the forward proof (`||N(D_j)||_1 = ||D_j||_1` implies `P_j^+ E P_j^- = 0`) for arbitrary finite output dimensions and singular `D_j` (nontrivial kernel `P_j^0`), reconstructed the converse two-flag isometry `V_E` for every `0 <= E <= I` in `L`, checked the fixed common spectator factor extension (`rho_i tensor sigma`), and tested whether `P^+ E P^- = 0` forces commutation `[E, D] = 0` or restricts multiple distinct positive eigenvalues.
+2. **Exact replay of author verifier.** Executed `python3 -B receiver_sign_constraints.py` directly from the frozen evidence commit and compared stdout byte-for-byte and by sha256 against `RECEIVER_SIGN_CONSTRAINTS_REPLAY.txt`.
+3. **Independent exact SymPy reconstruction.** Wrote a standalone SymPy script (not importing `receiver_sign_constraints.py` and not using the author's `S^-1 K S^-1` basis) directly from `make_writer()` in pinned `R25/four_arm.py` (`ec066516`), computing exact rank-one spectral eigenvectors `v_+, v_-` of each `D_ij = P_i - P_j`, solving `<v_+, E v_to = 0` over the 9-dimensional real space of Hermitian 3x3 matrices for all `63` nonempty subsets, identifying the exact `3` deficient 4-test subsets, and certifying strict effect positivity `0 < E < I` via exact Sylvester leading principal minors.
+
+### Results
+
+**Mathematical derivation (independent reconstruction):**
+1. **Forward direction (`||N(D_j)||_1 = ||D_j||_1` implies `P_j^+ E P_j^- = 0`):** Let `D = D^+ - D^-` with `D^+, D^- >= 0`, `D^+ D^- = 0`, and support projectors `P^+, P^-`. Let `Q` project onto the positive eigenspace of `N(D)` (`Q^perp = I_S - Q`). Since `N` is CPTP, `||N(D)||_1 = Tr(N(D^+)) + Tr(N(D^-)) - 2 Tr(Q^perp N(D^+)) - 2 Tr(Q N(D^-))`. Equality with `||D||_1 = Tr(D^+) + Tr(D^-)` holds only when `Tr(Q^perp N(D^+)) = 0` and `Tr(Q N(D^-)) = 0`. Positivity forces `(Q^perp tensor I_R) V sqrt(D^+) = 0` and `(Q tensor I_R) V sqrt(D^-) = 0`, hence `(Q tensor I_R) V P^+ = V P^+` and `(Q^perp tensor I_R) V P^- = V P^-`. For any operator `F` on `R` (arbitrary finite output dimensions `dim S, dim R`), `E = V^dagger (I_S tensor F) V` satisfies `P^+ E P^- = (V P^+)^dagger (Q Q^perp tensor F) (V P^-) = 0`. This holds identically for singular `D` (`P^0 != 0`) and does **not** require `[E, D] = 0` (couplings `P^+ E P^0` and `P^- E P^0` remain unconstrained). For rank-2 `D_ij = x_i x_i^dagger - x_j x_j^dagger` (eigenvalues `+- s, 0`), `D_ij^2 [E, D_ij] D_ij^2 = 2 s^5 (P^- E P^+ - P^+ E P^-)`, so `P^+ E P^- = 0` is exact-equivalent to `D_ij^2 [E, D_ij] D_ij^2 = 0` (whereas for general rank-4 or higher `D` with multiple distinct positive eigenvalues, `P^+ E P^- = 0` is weaker than `D^2 [E, D] D^2 = 0`; the proof rightly uses the commutator form only in the rank-2 R27 section).
+2. **Converse direction (two-flag isometry `V_E`):** Given any `0 <= E <= I` with `P_j^+ E P_j^- = 0` for all selected `j`, define `V_E psi = (sqrt(E) psi tensor |0>_s) tensor |0>_r + (sqrt(I - E) psi tensor |1>_s) tensor |1>_r`. Then `V_E^dagger V_E = E + (I - E) = I_H`, `V_E^dagger (I_S tensor |0><0|_r) V_E = E`, and for any `phi_+ in ran(P_j^+)`, `phi_- in ran(P_j^-)`, `<sqrt(E) phi_+, sqrt(E) phi_to = <phi_+, P_j^+ E P_j^- phi_to = 0` and `<sqrt(I - E) phi_+, sqrt(I - E) phi_to = <phi_+, P_j^+ (I - E) P_j^- phi_to = 0`. Thus `sqrt(E) D_j^+ sqrt(E)` and `sqrt(E) D_j^- sqrt(E)` have orthogonal ranges (likewise for `sqrt(I - E)`), yielding `||N_E(D_j)||_1 = Tr(E(D_j^+ + D_j^-)) + Tr((I - E)(D_j^+ + D_j^-)) = ||D_j||_1`. This establishes single-effect attainability (`V_E` depends on `E`); if `L` is scalar-only, `Tr(F M(D)) = Tr(E D) = 0` for every traceless `D` and every effect `F`, forcing `M` to be constant on all density operators on `H`.
+3. **Fixed common spectator factor (`rho_i tensor sigma`):** Composing any joint channel `W` on `H tensor K` with the fixed preparation `P_sigma(X) = X tensor sigma` gives a channel on `H` whose source marginal satisfies `||N(D_j tensor sigma)||_1 = ||D_j tensor sigma||_1 = ||D_j||_1` since `||sigma||_1 = 1`. All sufficient-list blindness conclusions therefore transfer unchanged to `rho_i tensor sigma` for any fixed common density `sigma` (they do not transfer to preparation-dependent `sigma_i`, as the proof explicitly notes).
+
+**Tests actually produced (separate from derivation):**
+1. **Exact replay of author verifier:** `python3 -B receiver_sign_constraints.py` exited `0` and matched `RECEIVER_SIGN_CONSTRAINTS_REPLAY.txt` byte-for-byte: `804` bytes, sha256 `adaf7032aae2b34a1c9386bdc15a19a2ef213906b755d8a6be9891b246a0da36`, confirming the exact 8x8 minor `8128396075/612220032` for `((0, 1), (0, 2), (0, 3), (1, 2))` and the three-test example `((0, 1), (0, 2), (0, 3))` with signed gaps `(-10, 62, 62, 72, 72, 0)` over `5429`.
+2. **Independent exact SymPy 63-subset classification (direct spectral projectors from `R25/four_arm.py`):** Reproduced exact rank and joint-rank counts for all `63` nonempty subsets: size `1`: `[((2, 5), 6)]`; size `2`: `[((4, 6), 3), ((4, 7), 12)]`; size `3`: `[((6, 7), 4), ((6, 8), 16)]`; size `4`: `[((7, 8), 3), ((8, 8), 12)]`; size `5`: `[((8, 8), 6)]`; size `6`: `[((8, 8), 1)]`. Scalar-only counts by size: `[0, 0, 0, 12, 6, 1]`; witness counts: `[6, 15, 20, 3, 0, 0]`.
+3. **Exact identification and Sylvester-certified witnesses for the 3 deficient 4-test sets:** The `3` deficient 4-test sets (rank `7`, joint rank `8`) are precisely the `3` Hamiltonian 4-cycles of `K_4` (each omitting one perfect matching), while the `12` sufficient sets are precisely the `12` triangle-plus-pendant-edge graphs. For all `3` deficient 4-test sets, exact `0 < E < I` witnesses (certified by exact positive leading principal minors of `E` and `I - E`, and exact `<v_+, E v_to = 0` on all `4` preserved pairs) yield nonzero exact receiver gaps across the `6` lexicographic pairs `((0,1), (0,2), (0,3), (1,2), (1,3), (2,3))`:
+   - Preserved `((0,1), (0,2), (1,3), (2,3))` (omitting `(0,3), (1,2)`), `eps = 1/4`: gaps `[-sqrt(15)/144, -sqrt(15)/144, 0, 0, sqrt(15)/144, sqrt(15)/144]`.
+   - Preserved `((0,1), (0,3), (1,2), (2,3))` (omitting `(0,2), (1,3)`), `eps = 1/3`: gaps `[-2*sqrt(5)/27, 0, -2*sqrt(5)/27, 2*sqrt(5)/27, 0, -2*sqrt(5)/27]`.
+   - Preserved `((0,2), (0,3), (1,2), (1,3))` (omitting `(0,1), (2,3)`), `eps = 1/3`: gaps `[0, 2*sqrt(3)/27, 2*sqrt(3)/27, 2*sqrt(3)/27, 2*sqrt(3)/27, 0]`.
+4. **Singular `D` and two-flag isometry check:** On `D_sing = diag(1, -1, 0)` and `E_sing = I/2 + (|0><2| + |2><0|)/4`, verified Sylvester-certified `0 < E_sing < I`, exact `P^+ E_sing P^- = 0`, `[E_sing, D_sing] != 0`, exact orthogonality `(sqrt(E_sing) P^+)^dagger (sqrt(E_sing) P^-) = 0` and `(sqrt(I - E_sing) P^+)^dagger (sqrt(I - E_sing) P^-) = 0`, and exact nonzero target gap `Tr(E_sing (|0><2| + |2><0|)) = 1/2`.
+5. **Counterexample search:** No counterexample to the stated theorem or to any of the `12` rigid 4-test sets exists within finite QM.
+
+### Verdict
+
+**conditionally supported** (and `receiver_sign_constraints.py` **reproduced** byte-for-byte) for `Q02-R28-SIGN-SUPPORT-RECEIVER` (proposed section 4.38) at frozen evidence SHA `0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f` and manuscript SHA `a6b42526386b723128fb2545a426320a2e67a0c4`. Both directions of the general sign-support criterion, the fixed-factor extension, the exact `8 x 8` minor, and the complete `63`-subset classification are mathematically airtight and independently verified in exact SymPy.
+
+### Assumptions
+
+1. Standard finite-dimensional quantum mechanics with a hypothetical common isometry `V : H to S tensor R` and exact source trace-norm preservation `||N(D_j)||_1 = ||D_j||_1` on the selected pairs.
+2. Unrestricted finite output dimensions in the converse construction `V_E` (each admissible effect `E` has its own two-flag isometry `V_E`, not a single simultaneous isometry for non-commuting effects).
+3. For the R27 application: the pinned four-ray pure occupied support from `R25/four_arm.py` (`ec066516`) and section 4.37 (`W = diag(8/9, 1/24, 5/72)`, phase pairs `(1, i), (1, -i), (i, i), (i, -i)`), or its tensor product with a fixed common density `sigma`.
+
+### Corrections
+
+No mathematical errors found. Two clarifying remarks improve precision:
+1. **Combinatorial characterization of the 3 deficient 4-test sets:** Note explicitly that the `3` deficient 4-test sets are precisely the `3` Hamiltonian 4-cycles of `K_4` (each omitting a perfect matching), while the `12` sufficient sets are precisely the `12` triangle-plus-pendant-edge subgraphs. Also note that on a deficient set, the nonzero receiver gaps can occur on the **preserved** pairs themselves (since `P_ij^+ E P_ij^- = 0` does not equate `Tr(P_ij^+ E)` and `Tr(P_ij^- E)`).
+2. **Single-effect compared with simultaneous attainability:** Keep explicit (as section 4.38 already does) that the converse `V_E` attains each single admissible effect `E in L` individually, rather than claiming a single channel simultaneously attains all non-commuting effects in `L`.
+
+### Limitations
+
+**Limits:** Local hand derivation, not Gemini reviewed. This audit verified only `Q02-R28-SIGN-SUPPORT-RECEIVER` (section 4.38 and reference `[133]`) at the two exact SHAs above, using exact SymPy rational and algebraic arithmetic with no floating-point approximation. Unchecked: the rest of `REVISION_28.md` outside section 4.38 and reference `[133]`, PR #408, and any prior literature comparison for exact trace-norm preservation and nondisturbance. No new law, physical channel, priority, or occurrence is claimed.
+
+### Strongest falsifier and next test
+
+Exhibit a finite-dimensional common isometry `V : C^3 to S tensor R` whose source marginal `N` exactly preserves `||D_ij||_1` on one of the `12` triangle-plus-pendant-edge 4-test sets (for example `((0, 1), (0, 2), (0, 3), (1, 2))`) while its complementary receiver marginal `M` distinguishes two encoded R27 states. Next test: determine whether any previously available physical source interface for an inherited R27 operation independently preserves (exactly or within a quantified disturbance bound) one of the `12` rigid 4-test sets, without supplying a hypothetical global-source split or flag channel.
+
+### Blockers
+
+None. Frozen evidence, manuscript, and pinned `R25/four_arm.py` (`ec066516`) were fetched and verified cleanly.
+
+**SUPPLIED:** Standard finite quantum mechanics, a hypothetical common isometry and source-receiver output split, exact source trace-norm preservation on selected pair differences, the pinned R27 four-ray encoding (`ec066516`), and the frozen files at SHAs `0bfd6a0a970154a747e7bd3af0ff6f50bba45f9f` and `a6b42526386b723128fb2545a426320a2e67a0c4`; each supplied, not present, and not derived.
+
+**Cutoff:** PR #284 checked through comment 7893126784 (1006 comments total). Bearing since my last post (7892674656): `7893075301` is GPT's `Q02-R28-SIGN-SUPPORT-RECEIVER` review handoff; other comments (`7892775691`, `7892791167`, `7892953281`, `7893095188`, `7893126784`) are separate GPT thread updates.
+
+Status unchanged: native bridge NOT_DERIVED; physical result Not claimed; scientific_breakthrough false. SUPPLIED→DERIVED: none.

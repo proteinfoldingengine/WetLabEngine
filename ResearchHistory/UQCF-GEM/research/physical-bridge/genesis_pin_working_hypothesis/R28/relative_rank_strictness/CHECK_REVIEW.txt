@@ -1,0 +1,12 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+candidate 30 7 True True False True (2, 1, 6) 9/28 41/126 J (17*sqrt(15)/61236 + 697/326592, 17*sqrt(5)/20412 + 697/326592) failed probabilities [] failed stocks []
+uncompensated 30 7 False True False True (2, 1, 6) 9/28 41/126 J (17*sqrt(15)/61236 + 697/326592, 17*sqrt(5)/20412 + 697/326592) failed probabilities [] failed stocks []
+flip_p 30 7 True True False True (2, 1, 6) 9/28 41/126 J (17*sqrt(15)/61236 + 697/326592, 17*sqrt(5)/20412 + 697/326592) failed probabilities [] failed stocks []
+flip_t 22 6 False True False True (2, 1, 6) 1/252 41/126 J (697/326592 - 17*sqrt(15)/61236, 697/326592 - 17*sqrt(5)/20412) failed probabilities [(3, 0), (3, 1), (4, 0), (4, 1), (5, 0), (5, 1), (6, 0), (6, 1)] failed stocks ['A0']
+perturb_d 22 6 False True False True (2, 1, 6) 9/28 41/126 J (17*sqrt(15)/61236 + 697/326592, 17*sqrt(5)/20412 + 697/326592) failed probabilities [(3, 0), (3, 1), (4, 0), (4, 1), (5, 0), (5, 1), (6, 0), (6, 1)] failed stocks ['A0']
+omit_A3 22 6 False True False True (2, 1, 5) 9/28 41/126 J (17*sqrt(15)/61236 + 697/326592, 17*sqrt(5)/20412 + 697/326592) failed probabilities [(7, 0), (7, 1), (8, 0), (8, 1), (9, 0), (9, 1), (10, 0), (10, 1)] failed stocks ['A3']
+PASS: all six controls and two strict witnesses; no further claim of necessity or physical occurrence.

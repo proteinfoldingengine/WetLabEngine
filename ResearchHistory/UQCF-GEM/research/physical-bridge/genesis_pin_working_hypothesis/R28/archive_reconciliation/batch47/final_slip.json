@@ -1,0 +1,88 @@
+{
+  "checks": 373,
+  "arithmetic": "integer and rational",
+  "conditioned_on": "all records occupied except absolute yields",
+  "rows": [
+    {
+      "writes": 2,
+      "occupied_mass": "1/2",
+      "aligned_accuracy": "11/16",
+      "aligned_absolute_certificate": "3/32",
+      "last_slip_bound_120_degrees_accuracy": "1/2",
+      "label_equality_accuracy": "5/8",
+      "label_equality_occupied_absolute_certificate": "0"
+    },
+    {
+      "writes": 3,
+      "occupied_mass": "1/4",
+      "aligned_accuracy": "3/4",
+      "aligned_absolute_certificate": "1/16",
+      "last_slip_bound_120_degrees_accuracy": "1/2",
+      "label_equality_accuracy": "11/16",
+      "label_equality_occupied_absolute_certificate": "1/32"
+    },
+    {
+      "writes": 4,
+      "occupied_mass": "1/8",
+      "aligned_accuracy": "25/32",
+      "aligned_absolute_certificate": "9/256",
+      "last_slip_bound_120_degrees_accuracy": "1/2",
+      "label_equality_accuracy": "23/32",
+      "label_equality_occupied_absolute_certificate": "3/128"
+    },
+    {
+      "writes": 5,
+      "occupied_mass": "1/16",
+      "aligned_accuracy": "4/5",
+      "aligned_absolute_certificate": "3/160",
+      "last_slip_bound_120_degrees_accuracy": "1/2",
+      "label_equality_accuracy": "47/64",
+      "label_equality_occupied_absolute_certificate": "7/512"
+    },
+    {
+      "writes": 6,
+      "occupied_mass": "1/32",
+      "aligned_accuracy": "13/16",
+      "aligned_absolute_certificate": "5/512",
+      "last_slip_bound_120_degrees_accuracy": "1/2",
+      "label_equality_accuracy": "95/128",
+      "label_equality_occupied_absolute_certificate": "15/2048"
+    },
+    {
+      "writes": 7,
+      "occupied_mass": "1/64",
+      "aligned_accuracy": "23/28",
+      "aligned_absolute_certificate": "9/1792",
+      "last_slip_bound_120_degrees_accuracy": "1/2",
+      "label_equality_accuracy": "191/256",
+      "label_equality_occupied_absolute_certificate": "31/8192"
+    },
+    {
+      "writes": 8,
+      "occupied_mass": "1/128",
+      "aligned_accuracy": "53/64",
+      "aligned_absolute_certificate": "21/8192",
+      "last_slip_bound_120_degrees_accuracy": "1/2",
+      "label_equality_accuracy": "383/512",
+      "label_equality_occupied_absolute_certificate": "63/32768"
+    },
+    {
+      "writes": 9,
+      "occupied_mass": "1/256",
+      "aligned_accuracy": "5/6",
+      "aligned_absolute_certificate": "1/768",
+      "last_slip_bound_120_degrees_accuracy": "1/2",
+      "label_equality_accuracy": "767/1024",
+      "label_equality_occupied_absolute_certificate": "127/131072"
+    },
+    {
+      "writes": 10,
+      "occupied_mass": "1/512",
+      "aligned_accuracy": "67/80",
+      "aligned_absolute_certificate": "27/40960",
+      "last_slip_bound_120_degrees_accuracy": "1/2",
+      "label_equality_accuracy": "1535/2048",
+      "label_equality_occupied_absolute_certificate": "255/524288"
+    }
+  ]
+}

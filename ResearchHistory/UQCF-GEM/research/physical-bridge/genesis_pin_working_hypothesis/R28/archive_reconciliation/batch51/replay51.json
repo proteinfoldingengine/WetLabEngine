@@ -1,0 +1,50 @@
+{
+  "commit": "7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0",
+  "files_verified": 50,
+  "tests_passed": 46,
+  "ledgers_identical": 7,
+  "runs": {
+    "v15.32-commutant-sector-decomposition": {
+      "tests_passed": 6,
+      "ledger_bytes": 4904,
+      "ledger_sha256": "4e380aa7d2c37893273787fdf9e407a2b5173dfc9ca39d379b93f165109ef429",
+      "identical": true
+    },
+    "v15.33-sector-weight-constraint-audit": {
+      "tests_passed": 7,
+      "ledger_bytes": 3618,
+      "ledger_sha256": "f9a5ccd1a0b43352fe4426d2306a6337f5d7504d59b08ca527526533bc229249",
+      "identical": true
+    },
+    "v15.34-canonical-adjacency-commutant": {
+      "tests_passed": 6,
+      "ledger_bytes": 2380,
+      "ledger_sha256": "ba2ace2f478afa6c3f080d6f269764b9b4cc0ba91ba6254d7dcc66c6ad5c0ba9",
+      "identical": true
+    },
+    "v15.35-support-radius-locality": {
+      "tests_passed": 7,
+      "ledger_bytes": 7881,
+      "ledger_sha256": "32bf7c3a18df6ad3c96bca9eb9be6349bbe6a24bb4a080fe1cfd0bee8019d6bd",
+      "identical": true
+    },
+    "v15.36-order-semigroup-constraint": {
+      "tests_passed": 6,
+      "ledger_bytes": 3405,
+      "ledger_sha256": "9a0679da533b540ef4a2f828b3a619be51a7c9d23e80985697a17e5fc8c7eb85",
+      "identical": true
+    },
+    "v15.37-response-selector-irreducibility": {
+      "tests_passed": 7,
+      "ledger_bytes": 7906,
+      "ledger_sha256": "0e7acaee690f2f1771bd654f5e5c7adcc7092a21c28cac76127758a41f57fe48",
+      "identical": true
+    },
+    "v15.38-response-axiom-admissibility": {
+      "tests_passed": 7,
+      "ledger_bytes": 7415,
+      "ledger_sha256": "5f53ff7c6b1805e86a9ab8d2b8cfa6141c07243499edacfd3425e9c66462d745",
+      "identical": true
+    }
+  }
+}

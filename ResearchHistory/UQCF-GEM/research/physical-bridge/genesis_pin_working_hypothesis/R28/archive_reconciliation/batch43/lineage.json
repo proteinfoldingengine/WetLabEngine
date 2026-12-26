@@ -1,0 +1,132 @@
+[
+  {
+    "family": "record_compatibility_bridge",
+    "parent": "cc689f91a3aa7f0a0b0890fc46de06f9275f395c",
+    "verifiedOriginalEntries": 11,
+    "changes": [
+      7,
+      5
+    ],
+    "authorAndCommitterLogin": "proteinfoldingengine",
+    "continuationEqualsParentAndAppend": true,
+    "groups": [
+      {
+        "manifest": "PUBLICATION_MANIFEST.json",
+        "commit": "0a28f2859551b9c3d7de81201b65b926d475f447",
+        "identities": [
+          [
+            "RESULT.md",
+            true
+          ],
+          [
+            "INDEX_APPEND.md",
+            true
+          ],
+          [
+            "source_packet.json",
+            true
+          ],
+          [
+            "source_identities.json",
+            true
+          ],
+          [
+            "ANALYTICAL_REVIEW_RAW.md",
+            true
+          ],
+          [
+            "COUPLED_C3_NATIVE_RECORD_ORIGIN_CONTINUATION.md",
+            true
+          ]
+        ]
+      },
+      {
+        "manifest": "RECEIPT_MANIFEST.json",
+        "commit": "b498bb1e4e610cfc68c0b630db75498029c002fe",
+        "identities": [
+          [
+            "PUBLICATION_AUDIT.md",
+            true
+          ],
+          [
+            "PUBLICATION_AUDIT_EVIDENCE.json",
+            true
+          ],
+          [
+            "AUTHOR_READBACK.json",
+            true
+          ],
+          [
+            "PUBLICATION_RECEIPT.md",
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "family": "compatible_history_seed",
+    "parent": "70dd25535ac01e1b97d37670078af5f1bd0cd596",
+    "verifiedOriginalEntries": 10,
+    "changes": [
+      7,
+      5
+    ],
+    "authorAndCommitterLogin": "proteinfoldingengine",
+    "continuationEqualsParentAndAppend": true,
+    "groups": [
+      {
+        "manifest": "PUBLICATION_MANIFEST.json",
+        "commit": "9e548d3e2442120ff8924929d42cb2e492d2a114",
+        "identities": [
+          [
+            "RESULT.md",
+            true
+          ],
+          [
+            "INDEX_APPEND.md",
+            true
+          ],
+          [
+            "source_packet.json",
+            true
+          ],
+          [
+            "source_identities.json",
+            true
+          ],
+          [
+            "ANALYTICAL_REVIEW_RAW.md",
+            true
+          ],
+          [
+            "COUPLED_C3_NATIVE_RECORD_ORIGIN_CONTINUATION.md",
+            true
+          ]
+        ]
+      },
+      {
+        "manifest": "RECEIPT_MANIFEST.json",
+        "commit": "fca6dc85ecef559aa3e7b84026ef8c8b79353247",
+        "identities": [
+          [
+            "PUBLICATION_AUDIT.md",
+            true
+          ],
+          [
+            "PUBLICATION_AUDIT_EVIDENCE.json",
+            true
+          ],
+          [
+            "AUTHOR_READBACK.json",
+            true
+          ],
+          [
+            "PUBLICATION_RECEIPT.md",
+            true
+          ]
+        ]
+      }
+    ]
+  }
+]

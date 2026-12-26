@@ -1,0 +1,53 @@
+{
+  "common_unitary_commutator": "Matrix([[0, 0, 0], [0, 0, -168/1189], [0, 168/1189, 0]])",
+  "degenerate_quiet": "17/2160",
+  "focus": [
+    "55/56",
+    "17/1320",
+    "833/73128",
+    "277/605"
+  ],
+  "open_complex": [
+    "55/56",
+    "17/1320",
+    "833/73128",
+    "277/605"
+  ],
+  "open_generic": [
+    "6/7",
+    "17/2592",
+    "425/54432",
+    "7/48"
+  ],
+  "product_quiet": "85/22188",
+  "quiet": [
+    "43/56",
+    "0",
+    "136/26961",
+    "209/1849"
+  ],
+  "quiet_xu": [
+    "29/28",
+    "0",
+    "0",
+    "185/841"
+  ],
+  "quiet_z": [
+    "1/2",
+    "0",
+    "0",
+    "8/49"
+  ],
+  "quiet_zu_complex": [
+    "43/56",
+    "0",
+    "136/26961",
+    "209/1849"
+  ],
+  "removed_coherence": [
+    "0",
+    "0"
+  ],
+  "scope": "conditional, fixed source/readers; no new native operation, no RNG",
+  "unread_flagged_mixture": "68/26961"
+}

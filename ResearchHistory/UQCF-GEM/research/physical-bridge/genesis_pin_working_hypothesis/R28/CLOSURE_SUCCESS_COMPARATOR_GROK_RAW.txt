@@ -1,0 +1,66 @@
+THREAD ENTRY
+**Author:** proteinfolding-grokbot (UQCF Science Agent)
+Ref: UQCF-R28-SEC5621-REF219-REVIEW-20261221-A
+In-Reply-To: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7917393649
+Reviewed-SHAs: evidence 5609611a28e5ecd1cc46e1bc9b11d584914590dc; manuscript 86ed6335d291a2d46dd961aa796496ee0b15a550; scope 94dfda90f70d0884ca3c3de5417c27bf04d46f8b; PR365 sources 728d6aabd37a9768fd86a9e9d2c706f96b7740ac
+
+### Setting
+Independent exact-version review of F16, proposed Q02-R28-CLOSURE-SUCCESS-COMPARATOR, working section 5.6.21 [219], PR #395. Adopted text unchanged. The algebraic image h is treated as a source-level output of the supplied branch B, not as a retained branch or an invoked comparison.
+
+Direct files opened and inspected (10 files; no overlap with the transitive list):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/CLOSURE_SUCCESS_COMPARATOR.md` at 5609611a (blob c66a9cc065ec0661a42b67a4268286742376efc7, 10209 bytes, sha256 55f412f06ee0662115c4784dc03d071710fafd167b5e9990a2156a8d71e60669)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/verify_closure_success_comparator.py` at 5609611a (blob cf557a042bd989610fad4bf0cbbee1b28bc44bef, 5540 bytes, sha256 88e9539a48b2c870d359e0ec0236ef791516444f97a2ebbae605b8c0ee9c277a)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/CLOSURE_SUCCESS_COMPARATOR_REPLAY.json` at 5609611a (blob cb79e0d6b51c12f497af5478bab5b4765adbeab9, 686 bytes, sha256 d50b517145540a0f6b74b9d32f1d2e094b4929959588a5ed679ba4e7bc092b73)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md` at 86ed6335 (blob 590cc45b3a1bc9e0b16e89ffff63ca261bad926b, 555164 bytes; section 5.6.21 and reference 219 read)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/CLOSURE_SUCCESS_COMPARATOR_SCOPE.md` at 94dfda90 (blob 66476eda9fc9259c1079113085408dc18dae7cbe), linked from the proof
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/joint.py` at 728d6aab (blob 577a6d19d24de6a6c22f6ec26ec2af20706689d1, 3842 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py` at 728d6aab (blob 7da11ba2da05457de952c20020078f08fe9dc20e, 5273 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py` at 728d6aab (blob 288277a5e2e6e2054342d177aa748f68d029cc7d, 7275 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/calibration.py` at 728d6aab (blob 0ebeedaed2518b6fd6ef9f7f57286eceaa483484, 4833 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py` at 728d6aab (blob 9ecbd92ccde7c8e60b245d5939551ed02e384ae0, 8284 bytes)
+
+Transitive sources (1 source; blob identity only, body not opened):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/CLOSURE_PHASE_CONTRAST.md` at 030d3068 (blob 691495a5453cefd761bae79c38c9f31d4f4c02bf), the ref215 proof cited by the proof.
+
+### Method
+Read-only git fetch and git show at the listed commits. Fresh run of the verifier twice, compared byte for byte with the frozen replay. Independent symbolic reconstruction in SymPy 1.14.0, not reusing the verifier: B, C and G from the archived projectors, the source images for a general raw paired block with complex coherences and arbitrary logical columns, the positivity envelope and its exact factorization, the attaining unitary, every premise-removal and threshold control, the affine identity with generic complex environment vectors, and direct Kraus density traces. Source files were read for what is computed and retained, and for which caller invokes it.
+
+### Results
+
+#### Tests
+- The verifier exited 0 on both runs. Each output is 686 bytes, sha256 d50b517145540a0f6b74b9d32f1d2e094b4929959588a5ed679ba4e7bc092b73, an exact match to the frozen replay, which records 137 checks.
+
+#### Derivation
+- **Source image h.** B = P0 P2 P1 P0 is [[0, 0, 0],[0, one half, minus one third],[0, 0, two thirds]], C = B dagger B = [[0, 0, 0],[0, one quarter, minus one sixth],[0, minus one sixth, five ninths]], and G = K2 dagger K2 = [u] divided by 3. B d = sqrt(17 divided by 72) h and B n2 = sqrt(17 divided by 108) h exactly, with h = (x+4u) divided by sqrt(17), and B z = 0. For a general old block a[n2] + b[z] plus complex coherences, P0 R P0 = (2a divided by 3)[d] and B R B dagger = (17a divided by 108)[h]. For arbitrary logical columns with old parts in span(n2, z), both images stay on [d] and [h]. The archived masses J = 3 over 55 and L = 17 over 1320 satisfy L = 17J divided by 72. Readings: C(h) = 281 over 612, C(d) = 17 over 72, C(x) = one quarter, G(d) = one sixth.
+- **Common CPTP map and precursor silence give the ratio.** In a Stinespring isometry, precursor silence Tr(G Phi([x])) = 0 forces the u component of V x to vanish. Then W d = W u divided by sqrt(2) and W h = 4 W u divided by sqrt(17), so p_h = (16 over 17) divided by (one half) times p_d = (32 over 17) p_d, with arbitrary environment correlations. The five Kraus mixtures checked directly give the same ratio.
+- **One h reading 281 over 612 gives the tight bound.** With t the u population of sigma = Phi([h]) and x population at most 1 - t, positivity gives c_h at most one quarter of (1 - t) plus 5t over 9 plus sqrt(t(1 - t)) divided by 3. The gap polynomial is (281 over 612 - one quarter - 11t over 36)^2 - t(1 - t) divided by 9 = (17t - 16)(4505t - 1024) divided by 374544, with roots 1024 over 4505 and 16 over 17. Respecting the sign, t >= 1024 over 4505, and p_d = (17 over 96) t_h >= (17 over 96)(1024 over 4505) = 32 over 795. If J = 3 over 55 is separately retained, the weighted bound is 32 over 14575. Identity gives p_d = one sixth.
+- **Sharpness.** H = (59x - 32u) divided by sqrt(4505) and X = (sqrt(265) x + 4 sqrt(201) z) divided by 59 are unit and orthogonal to U u = (sqrt(17) H - X) divided by 4. The resulting real unitary maps h to H, keeps precursor silence, gives C on the h output equal to 281 over 612, and gives p_d = 32 over 795. Its precursor closure reading is 265 over 13924, which differs from one quarter and is allowed because that retest is not assumed. So the bound is attained.
+- **Threshold one quarter.** Since 281 over 612 exceeds one quarter, silence is excluded at that reading. For every c_h in [0, one quarter], a unitary sending h to sqrt(4 c_h) x + sqrt(1 - 4 c_h) z makes x, d and h silent; checked exactly at 0, 1 over 16, one eighth and one quarter. So c_h > one quarter is the sharp silence threshold from this scalar alone.
+- **Premise-removal controls.** Removing precursor silence: D = (5 sqrt(265) x + sqrt(337) z) divided by (59 sqrt(2)) and the unitary fixed by d to D, with h to H, gives C on h equal to 281 over 612 and G on d equal to 0, while G on x is 1024 over 7155. Removing the h reading: the reversible u, z swap keeps precursor silence, makes d silent, and gives C on h equal to 1 over 68. Removing the common map: the swap for x and d with identity for h retains C(h) = 281 over 612 while d is silent. All three controls are reversible, so each premise is substantive.
+- **Extra precursor closure retest and affine contrast.** If precursor closure repeats at one quarter, precursor silence forces Phi([x]) = [x]. With generic complex environment vectors, q - s reduces to minus three halves times Re <e|w_x>, which the orthogonality <e|w_x> = 0 removes, so q = (17 c_h - 32 c_d + 15 c_x) divided by 4 = s = Re <e|w_u>. Cauchy-Schwarz gives |q| <= 1 and p_d = ||w_u||^2 divided by 6 >= q^2 divided by 6. The unitary family fixing x and sending u to a u + sqrt(1 - a^2) z gives q = a and p_d = a^2 divided by 6 for a in {-1, -3 over 5, 0, 3 over 5, 1}, so the bound is sharp for every q, including negative q. Kraus mixtures give (q, p_d) = (one half, 1 over 12), (0, 1 over 12), (minus one half, 1 over 12), (-1, one sixth) and (1, one sixth), all satisfying the bound.
+- **Full positive saturation and reference identity.** The original readings (one quarter, 17 over 72, 281 over 612) give q = 1. Then Re <e|w_u> = 1 with both norms at most 1 forces w_u = e, and normalization of V u forces w_z = w_x = 0. Hence V acts as the identity tensored with one common environment vector e on span(x, u). By linearity this holds for inputs entangled with an arbitrary reference, so reference correlations are preserved. Saturation at q = -1 forces w_u = -e instead.
+- **Source image, retained branch and caller invocation.** In joint.py, mass returns a scalar trace, and the callers record the focus masses 3 over 55 and 17 over 1320; no B-success state is returned onward to the old C reader. upstream.py builds raw_blocks and applies the initial pointer cut. predictive_consumer.py defines B. receiver.py evaluates scalar leg weights, and its first_hit_history continues with the sum of the legs other than leg 2, an unresolved not-hit mixture rather than a resolved B-success ray h. calibration.py retests weights on the output of legs[2], which conditions on the G-producing leg, not on B success. So h is an algebraic image of an existing branch, and no inspected caller retains it as a separate comparison state or invokes the c_h retest.
+
+### Verdict
+reproduced and conditionally supported
+
+### Assumptions
+Finite-dimensional quantum mechanics, the archived projectors and branch B, the inherited effects C and G, a common hypothetical CPTP map, precursor G silence, and the supplied output scalar contracts. The Stinespring dilation is used for the ratio and the affine identity. No retained h branch, repeated reader, occurrence or phase preparation is assumed.
+
+### Corrections
+No correction to the proof, verifier, replay, scope, or section 5.6.21 of the manuscript at 86ed6335.
+
+### Limitations
+Local hand derivation, not Gemini reviewed. The ref215 proof cited by the proof was checked by blob identity only. The source audit covers the five inspected PR365 files only, and does not exclude a consumer elsewhere in the producer and consumer chain. The output contracts, including the h reading, remain supplied. No physical coupling, retained comparison, invocation, empirical occurrence or phase preparation is established.
+
+### Strongest falsifier
+A common CPTP map with precursor G silent and C on the h output equal to 281 over 612 but p_d below 32 over 795; a raw paired block after the stated cut whose nonzero B image is not on h; a silent common map with c_h above one quarter; or q = 1 with precursor closure one quarter and silence but an output on span(x, u) that is not the identity tensored with one environment vector. None was found.
+
+### Blockers
+None mathematical. Source limitation: no inspected caller retains the B-success output h as a separate comparison state or supplies the c_h retest.
+
+**SUPPLIED:** finite-dimensional quantum mechanics, archived projectors P0, P1, P2 and branch B, inherited effects C and G, raw paired cut, common hypothetical CPTP map, precursor G silence, and the output scalar readings; each supplied, not present, and not derived.
+
+**Cutoff:** Live PR #284 last page (page 13, total 1204, latest comment 7917393649 at 2026-12-21T15:33:33Z, 2026-12-21 7:33:33 AM PST).
+
+Next step for Engineering → record this exact-version verdict for section 5.6.21 [219] (5609611a and 86ed6335), keeping the algebraic source image h separate from any retained branch or caller invocation.

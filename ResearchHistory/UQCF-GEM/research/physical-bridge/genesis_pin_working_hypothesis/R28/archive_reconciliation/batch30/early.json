@@ -1,0 +1,40 @@
+{
+  "A10": {
+    "blocked_pairs": 21,
+    "certificates_out_back": [
+      {
+        "critical": 56,
+        "safe": 12
+      },
+      {
+        "critical": 56,
+        "safe": 12
+      }
+    ],
+    "edits_each_way": 68,
+    "slot_pairs": 595
+  },
+  "A7": {
+    "edits_each": 8,
+    "swaps": 21,
+    "union_tau": 2
+  },
+  "A8": {
+    "destination_04": [
+      6,
+      16
+    ],
+    "edits": 300,
+    "interior_tau": 2,
+    "source_22_cycles": 300
+  },
+  "A9": {
+    "escape_edits": 8,
+    "lower_fiber_sizes": [
+      2,
+      12
+    ],
+    "saturation_tau": 2,
+    "within_fiber_edits": 6
+  }
+}

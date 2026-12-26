@@ -1,0 +1,23 @@
+{
+  "planned_counts_only": {
+    "M6_guard_transfers": 92,
+    "M6_operation_identities": 176,
+    "M6_prescribed_guard_refusals": 84,
+    "M8_loops": 24,
+    "M9_star_lifts": 4
+  },
+  "recorded_inherited_checks": 1193,
+  "recorded_manifest_sha256": "9d320e67ef4a718d225a08e888c0358e69fda22f97b73bcc9fee6800a8e73567",
+  "recorded_merge_controls": 83,
+  "recorded_scientific_files": 77,
+  "recorded_shards": 8,
+  "runs_in_order": [
+    37059520424,
+    37069226242,
+    37075311542
+  ],
+  "scope": "Approved bounded M1\u2013M9 mechanism implementation and native integration only.",
+  "stage": "v16.54",
+  "universal_higher_floor": "OPEN",
+  "verified_receipt_sha256": "53d6aa7e2bc7e965f334419b368bc5741e2118f47cfc25d146f09040a503783c"
+}

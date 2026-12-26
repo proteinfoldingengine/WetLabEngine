@@ -1,0 +1,22 @@
+{
+  "item": "103",
+  "byte_identical": false,
+  "candidate_sha256": "a097eb0ed1bbdc6a8588b54c417df76f2afd4136bbdbd52efd97e42b4503a3f7",
+  "candidate_git_blob": "ceb65894597707cb3723189ea95a27e7ba84e20d",
+  "exact_fields_equal": true,
+  "float_differences": [
+    [
+      "/calibrated/numerical_smallest_singular_value",
+      9.9323080243354e-05,
+      9.932308024334875e-05,
+      5.2583805365546965e-18
+    ],
+    [
+      "/original/numerical_smallest_singular_value",
+      5.411710678314763e-05,
+      5.4117106783150326e-05,
+      2.6969529040576923e-18
+    ]
+  ],
+  "max_absolute_difference": 5.2583805365546965e-18
+}

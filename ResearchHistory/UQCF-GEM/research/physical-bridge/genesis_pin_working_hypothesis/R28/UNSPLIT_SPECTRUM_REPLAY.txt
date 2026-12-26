@@ -1,0 +1,11 @@
+endpoint 3 minors (49/968, 14569/25299648, 303049/204083827200) trace W -13499/653400
+endpoint 4 minors (49/968, 14569/25299648, 303049/204083827200) trace W -13499/653400
+strict second-moment lower estimate 98997827/4800000000
+both distance comparisons passed for each sign
+whole mass 1 b^2 6/11 mean gaps [31051/326700, 31051/326700]
+rank3 mass 13/14 b^2 39/77 mean gaps [374111/4573800 - sqrt(77)/1694, sqrt(77)/1694 + 374111/4573800]
+rank2 mass 6/7 b^2 36/77 mean gaps [78377/1143450 - sqrt(77)/847, sqrt(77)/847 + 78377/1143450]
+nonprojector mass 129/154 b^2 387/847 mean gaps [3*sqrt(77)/18634 + 426067/6288975, 426067/6288975 - 3*sqrt(77)/18634]
+bad+ mass 1/3 b^2 2/33 mean gaps [8227/3920400 - sqrt(11)/484, 8227/3920400 + sqrt(11)/484]
+bad- mass 1/3 b^2 2/33 mean gaps [8227/3920400 + sqrt(11)/484, 8227/3920400 - sqrt(11)/484]
+undistorted logical qubit: all pure second moments equal 1

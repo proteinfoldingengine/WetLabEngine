@@ -1,0 +1,9 @@
+# Prospective scope — an unweighted collective spectrum at fixed complete fidelities
+
+F16/Q02-R28-SATURATED-CUBIC-SPECTRUM · 26 December 2026 · parent b5d5ae9f89cd1d523c2680c7a13c98da96e0f57d. Read shared #284 through Observer37 8092609151 (position 1838). Observer37 owns the Bargmann common-effect criterion. This scope concerns geometry and no effects.
+
+Question: can the cubic spectral moment of the sum of the five unit ray projectors, with equal weights and no distinguished label in the statistic, separate coincident from tilted anchor planes at fixed complete fidelities? Start at exact site saturation and a ref299 reflected pair with w=i. Seek an exact strict gap, and whether all rank-three fits of the chosen table are separated up to conjugation. Require persistence on a local interval if bounds are strict.
+
+Exploratory reasoning already known: Cauchy–Binet expresses the determinant as a sum of squared three-column minors. When only the residual phase changes, only triples containing both anchors should contribute to the difference. Approximate exploratory calculations at w=i gave a negative difference at both circle branches. For the branch with Re(alpha) near −.230 and Im(alpha) near −.279, the crossed-sign amplitude appeared strictly below the required sqrt(65), allowing a complete discriminator there. These calculations precede the freeze. Exact checks are pending.
+
+Success: exhibit an exact same-table aligned and tilted pair, reconstruct all rank-three fits using ref300, and check sign and invariance with an independent exact verifier. Reject sufficiency of the quadratic moment, retain complex conjugation as a negative control for full Gram reconstruction, and use identity as the stationary control. No numerical survey, altered thresholds, receiver or empirical claim. Scope limited to the chosen branch and its open interval, unless the exact proof yields a stronger general result.

@@ -1,0 +1,7 @@
+Python 3.12.16
+mpmath 1.3.0 SymPy 1.14.0
+PASS c=1/30, 783 dyadic cells: each loss < 99/10000, aggregate < 1142/100000 and witness > 1130/100000
+PASS c=1/60, 774 dyadic cells: each loss < 71/10000, aggregate < 1185/100000 and witness > 1176/100000
+PASS 28 direct matrices: ranks 3 then 4, cubic and quadratic identities, eight fidelities,
+     alternate intersection, omitted correction, permutation/conjugation and c=0 control
+PASS separate full 5×5 symbolic trace expansions, including mixed correction

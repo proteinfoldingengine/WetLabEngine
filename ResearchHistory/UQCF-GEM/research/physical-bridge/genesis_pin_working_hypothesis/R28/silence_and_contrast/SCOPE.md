@@ -1,0 +1,7 @@
+# Silence and the two existing prior contrasts
+
+24 December 2026 · F16/Q02-R28-SILENCE-AND-CONTRAST · working §5.6.80.5.3
+
+Follow-up to #568. The purpose is to remove rank loss as an input. This is an exploratory proof plan recorded after the algebra, before running the complete checks. Use the existing six complex rows, pointer space, two priors, stock summaries, real-prior probabilities, full signed K and global Gram. Allow rank deficiency, varying row Grams, either choice about the second full null, and no first full null. Compare any original pointer plane, then minimize the leakage over planes mathematically. Test whether every silent configuration must carry a nonzero difference in each of the two matrices constructed from the first harmonic and the anchor. Test how much directional imbalance silence permits. Treat any values added to force a particular rank as separate assumptions.
+
+Potential refutations include a silent calibrated example with either contrast absent, failure of the projected certificate with nonzero residual, a violation of the imbalance ceiling, or a violation of the scalar sum of squares. Compare examples at identity, exact silence, equal readings, rank loss, rank equality, and removal of calibration. No assumption of a measurement, a physical event or access to a derived record follows from a static identity. The adopted edition, default research branch and adoption decisions are outside this work.

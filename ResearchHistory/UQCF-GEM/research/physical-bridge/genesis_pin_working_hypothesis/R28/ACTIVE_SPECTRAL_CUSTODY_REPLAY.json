@@ -1,0 +1,85 @@
+{
+  "D": "55/56",
+  "controls": {
+    "complex_general": {
+      "J": "255567/4",
+      "det_T": "13215/4",
+      "h": "sqrt(145)/4",
+      "p": "3/220",
+      "trace_T_squared": "8262",
+      "z_population": "3/55"
+    },
+    "complex_retention": {
+      "J": "1644648/25",
+      "det_T": "44496/5",
+      "h": "3*sqrt(61)/10",
+      "p": "16/1375",
+      "trace_T_squared": "193932/25",
+      "z_population": "9/110"
+    },
+    "idle": {
+      "J": "64680",
+      "det_T": "0",
+      "h": "9/2",
+      "p": "0",
+      "trace_T_squared": "8820",
+      "z_population": "9/110"
+    },
+    "optimal": {
+      "J": "66408",
+      "det_T": "11232",
+      "h": "3/2",
+      "p": "1/55",
+      "trace_T_squared": "7524",
+      "z_population": "9/110"
+    },
+    "partial": {
+      "J": "65544",
+      "det_T": "7992 - 2376*sqrt(2)",
+      "h": "3/2 + 3*sqrt(2)/2",
+      "p": "1/110",
+      "trace_T_squared": "324*sqrt(2) + 7848",
+      "z_population": "9/110"
+    },
+    "phase_complex_silent": {
+      "J": "64680",
+      "det_T": "2640",
+      "h": "sqrt(61)/2",
+      "p": "0",
+      "trace_T_squared": "8460",
+      "z_population": "9/110"
+    },
+    "phase_flip": {
+      "J": "64680",
+      "det_T": "9504",
+      "h": "3/2",
+      "p": "0",
+      "trace_T_squared": "7524",
+      "z_population": "9/110"
+    },
+    "population_lost_delta": {
+      "J": "60020",
+      "det_T": "3348",
+      "h": "3/2",
+      "p": "1/55",
+      "trace_T_squared": "7728",
+      "z_population": "3/110"
+    },
+    "population_lost_gamma": {
+      "J": "64680",
+      "det_T": "2640",
+      "h": "3/2",
+      "p": "1/55",
+      "trace_T_squared": "8460",
+      "z_population": "3/110"
+    }
+  },
+  "isospectral_characteristic_coefficients": [
+    "1",
+    "-110",
+    "1820",
+    "-2640"
+  ],
+  "sympy": "1.14.0",
+  "uncalibrated_identity_p": "1/11"
+}

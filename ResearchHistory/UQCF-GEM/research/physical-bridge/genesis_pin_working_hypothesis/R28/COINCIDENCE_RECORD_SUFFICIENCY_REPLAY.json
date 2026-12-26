@@ -1,0 +1,101 @@
+{
+  "E_rank": 7,
+  "cases": {
+    "complex": [
+      "1/42",
+      "3/7",
+      "1/14",
+      "1/252"
+    ],
+    "focus": [
+      "3/55",
+      "6/11",
+      "1/11",
+      "1/110"
+    ],
+    "no_writer": [
+      "0",
+      "3/7",
+      "1/14",
+      "0"
+    ],
+    "precursor": [
+      "2/11",
+      "5/11",
+      "1/22",
+      "0"
+    ],
+    "quiet_inside": [
+      "0",
+      "15/29",
+      "5/58",
+      "0"
+    ],
+    "quiet_perp": [
+      "0",
+      "12/43",
+      "2/43",
+      "0"
+    ],
+    "unread": [
+      "1/56",
+      "3/7",
+      "1/14",
+      "1/336"
+    ]
+  },
+  "cases_order": [
+    "joint_P0",
+    "raw_old_P0",
+    "raw_old_K2",
+    "target_G"
+  ],
+  "collision_gap": "1/125",
+  "collision_hits": [
+    "241/2250",
+    "259/2250"
+  ],
+  "collision_record_order": [
+    "old_P0",
+    "old_P1",
+    "old_P2",
+    "old_L",
+    "pointer_Z",
+    "joint_P0",
+    "joint_L"
+  ],
+  "collision_records": [
+    "2/3",
+    "19/42",
+    "5/21",
+    "149/756",
+    "1",
+    "2/3",
+    "149/756"
+  ],
+  "difference_to_original_prior_shared_characteristic": [
+    "1",
+    "0",
+    "-99163/2296875",
+    "12438701/3704400000"
+  ],
+  "matrix_units_checked": 49,
+  "midpoint_strictly_above": "1/12",
+  "mispaired_quiet": "5/1849",
+  "old_shared_characteristic": [
+    "1",
+    "-1",
+    "447712/2296875",
+    "-95994397/9261000000"
+  ],
+  "outside_E_actual": "0",
+  "outside_E_signed_estimate": "1/6",
+  "perturbation_characteristic": [
+    "1",
+    "0",
+    "-656",
+    "0"
+  ],
+  "precursor_joint_L": "1/22",
+  "precursor_old_K2": "1/22"
+}

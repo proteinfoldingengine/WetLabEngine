@@ -1,0 +1,356 @@
+{
+  "PR169_vector_at_every_source": {
+    "m=1": {
+      "aggregate": {
+        "fail_noncommuting": 121,
+        "pass": 7260
+      },
+      "configs_all_pass": 0,
+      "configs_checked": 1,
+      "configs_skipped_interaction": 0,
+      "examples": [
+        {
+          "all_singles_pairs_pass": false,
+          "counts": {
+            "fail_noncommuting": 121,
+            "pass": 7260
+          },
+          "first_fails": [
+            [
+              [
+                0
+              ],
+              "fail_noncommuting"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              "fail_noncommuting"
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              "fail_noncommuting"
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              "fail_noncommuting"
+            ]
+          ],
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "orbits": 1
+    },
+    "m=2": {
+      "aggregate": {
+        "fail_noncommuting": 60,
+        "pass": 442800
+      },
+      "configs_all_pass": 0,
+      "configs_checked": 60,
+      "configs_skipped_interaction": 0,
+      "examples": [
+        {
+          "all_singles_pairs_pass": false,
+          "counts": {
+            "fail_noncommuting": 1,
+            "pass": 7380
+          },
+          "first_fails": [
+            [
+              [
+                0,
+                1
+              ],
+              "fail_noncommuting"
+            ]
+          ],
+          "sources": [
+            0,
+            1
+          ]
+        },
+        {
+          "all_singles_pairs_pass": false,
+          "counts": {
+            "fail_noncommuting": 1,
+            "pass": 7380
+          },
+          "first_fails": [
+            [
+              [
+                0,
+                2
+              ],
+              "fail_noncommuting"
+            ]
+          ],
+          "sources": [
+            0,
+            2
+          ]
+        },
+        {
+          "all_singles_pairs_pass": false,
+          "counts": {
+            "fail_noncommuting": 1,
+            "pass": 7380
+          },
+          "first_fails": [
+            [
+              [
+                0,
+                3
+              ],
+              "fail_noncommuting"
+            ]
+          ],
+          "sources": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orbits": 60
+    },
+    "m=3": {
+      "aggregate": {
+        "pass": 17566780
+      },
+      "configs_all_pass": 2380,
+      "configs_checked": 2380,
+      "configs_skipped_interaction": 0,
+      "examples": [
+        {
+          "all_singles_pairs_pass": true,
+          "counts": {
+            "pass": 7381
+          },
+          "first_fails": [],
+          "sources": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "all_singles_pairs_pass": true,
+          "counts": {
+            "pass": 7381
+          },
+          "first_fails": [],
+          "sources": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "all_singles_pairs_pass": true,
+          "counts": {
+            "pass": 7381
+          },
+          "first_fails": [],
+          "sources": [
+            0,
+            1,
+            4
+          ]
+        }
+      ],
+      "orbits": 2380
+    }
+  },
+  "triples_representative_m3": {
+    "[0, 1, 2]": {
+      "counts": {
+        "fail_diagonal": 1632,
+        "fail_noncommuting": 1,
+        "pass": 286347
+      },
+      "examples": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          "fail_noncommuting"
+        ],
+        [
+          [
+            0,
+            3,
+            6
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            44
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            56
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            65
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            66
+          ],
+          "fail_diagonal"
+        ]
+      ]
+    },
+    "[0, 17, 95]": {
+      "counts": {
+        "fail_diagonal": 1624,
+        "fail_noncommuting": 4,
+        "pass": 286352
+      },
+      "examples": [
+        [
+          [
+            0,
+            3,
+            6
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            44
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            56
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            65
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            66
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            105
+          ],
+          "fail_diagonal"
+        ]
+      ]
+    },
+    "[0, 43, 87]": {
+      "counts": {
+        "fail_diagonal": 1624,
+        "fail_noncommuting": 5,
+        "pass": 286351
+      },
+      "examples": [
+        [
+          [
+            0,
+            3,
+            6
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            44
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            56
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            65
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            66
+          ],
+          "fail_diagonal"
+        ],
+        [
+          [
+            0,
+            3,
+            87
+          ],
+          "fail_diagonal"
+        ]
+      ]
+    }
+  },
+  "vector_variety_first40_orbits_m3": {
+    "aggregate": {
+      "fail_noncommuting": 1008,
+      "pass": 7371792
+    },
+    "all_pass": 20418,
+    "configs": 20480,
+    "skipped_interaction": 0
+  }
+}

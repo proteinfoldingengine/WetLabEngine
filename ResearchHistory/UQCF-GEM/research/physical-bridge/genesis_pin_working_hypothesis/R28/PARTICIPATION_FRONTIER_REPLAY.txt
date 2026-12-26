@@ -1,0 +1,6 @@
+Six distinct nonorthogonal rays, spanning score block, score identities PASS
+k = 1 power = 2 both endpoints, trace, PSD blocks and below-bound rejection PASS
+k = 2 power = 4 both endpoints, trace, PSD blocks and below-bound rejection PASS
+k = 3 power = 8 both endpoints, trace, PSD blocks and below-bound rejection PASS
+k = 4 power = 16 both endpoints, trace, PSD blocks and below-bound rejection PASS
+Unrestricted rank-one ratios 3/2, 5, 50 PASS

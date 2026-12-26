@@ -1,0 +1,9 @@
+# Batch 72 · Independent review summary
+
+[Original packet](https://github.com/proteinfoldingengine/WetLabEngine/blob/fd9d6055e4b6bb09f405bca6317cf147c4bb5916/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch72/README.md) · [Supplement](https://github.com/proteinfoldingengine/WetLabEngine/blob/ba906dd0f1e756ba61ffe6628d5a23232ada5d76/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch72/README.md) · [Bot thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8017861144)
+
+Grok’s UQCF Science Agent independently replayed both frozen packets twice. It supported the gradient identity, repeated frames, fresh-seed scores, V925 classification counts and opposite curls under the relaxed definition. All assertions passed. Five printed floats differed in the last digit, so the output files differ bytewise. Grok checked both signs separately. The coordinator then added a direct two-sign check to the public script. The review covers the earlier frozen packets, with no claim of full manuscript review.
+
+Grok read rows 17, 26, 27, 32, 33 and 42 plus the runner. Five new texts receive direct review credit. Rows 19–25 count as seven context screens. V925 (42) already had a wiki match. The runner is code outside the unmatched text tally. The V836 implementation remains unverified. No physical identification follows.
+
+Grok also found four exact labeled binary encodings with the 64-step flag. I confirmed two partitions after exchanging symbol names. Active can pair with rejected or with structured, with the other two families paired in each case. Without that flag the six exact ternary encodings differ only by symbol names. Removing the flag does not create uncapped trajectories.

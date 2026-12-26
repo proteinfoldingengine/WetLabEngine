@@ -1,0 +1,9 @@
+4 adapted-process fixtures, 16 prefixes at final depth each; crossing masses ((Fraction(1, 4), Fraction(1, 16)), (Fraction(81, 256), Fraction(81, 256)), (Fraction(1, 4), Fraction(1, 8)), (Fraction(7, 32), Fraction(49, 256)))
+With fixed bet 2, error 1/20, cap 1/2, first all-win exclusion: 47
+Traceback (most recent call last):
+  File "RED_FIRST_VERIFY.py", line 96, in <module>
+    other_controls()
+  File "RED_FIRST_VERIFY.py", line 64, in other_controls
+    assert sum(score(mix))==F(7,3)<3
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

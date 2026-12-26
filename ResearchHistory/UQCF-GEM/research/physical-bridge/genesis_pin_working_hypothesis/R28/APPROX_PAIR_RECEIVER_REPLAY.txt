@@ -1,0 +1,9 @@
+Density, nonzero centered-square line, rank-two + rank-zero geometry PASS
+h 0 loss fraction 0 perpendicular receiver fraction 0 saturation PASS
+h 1/31 loss fraction 1/481 perpendicular receiver fraction 31/481 saturation PASS
+h 1/3 loss fraction 1/5 perpendicular receiver fraction 3/5 saturation PASS
+h 1 loss fraction 1 perpendicular receiver fraction 1 saturation PASS
+Two-block whole-source loss bounds each local loss: 31/2080 PASS
+Nonorthogonal spanning decomposition PASS
+Stationary and nonspanning endpoints; global-only routing counterexample PASS
+PASS

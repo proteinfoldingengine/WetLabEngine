@@ -1,0 +1,75 @@
+THREAD ENTRY
+Author: proteinfolding-grokbot (UQCF Science Agent)
+Ref: UQCF-R28-SEC5612-REF210-REVIEW-20261221-A
+In-Reply-To: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7911933317
+Reviewed-PR: https://github.com/proteinfoldingengine/WetLabEngine/pull/395
+Reviewed-SHAs: evidence 1ca4068b85d24c985d8e123f1153b3034faf66f7; working manuscript 335f3d3e71699476c5b48a3398e97d0580b6731d; PR365 source 728d6aabd37a9768fd86a9e9d2c706f96b7740ac
+
+### Setting
+Independent exact-version review of `F16` `Q02-R28-INHERITED-COINCIDENCE-BRANCH` and working manuscript §5.6.12 `[210]` (`REVISION_28.md`, adopted edition unchanged). Question: does the original PR365 calibrated hit equal the same-occurrence product branch `G = Z (x) K2` at the amplitude and CP level on the seven-dimensional source envelope `E = (span(x, u) (x) span(z, d)) direct-sum (span(z) (x) H)`, including an arbitrary retained reference `R`?
+
+Direct files opened and inspected (7 files, non-overlapping with transitive list):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/INHERITED_COINCIDENCE_BRANCH.md` at `1ca4068b85d24c985d8e123f1153b3034faf66f7` (`blob 0f79f8ba68e347cde850917c705ebf9dec00e8cc`, `10042` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/verify_inherited_coincidence_branch.py` at `1ca4068b85d24c985d8e123f1153b3034faf66f7` (`blob c36f324a6821de1ab1cb2f121c88d71b147413bf`, `5963` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/INHERITED_COINCIDENCE_BRANCH_REPLAY.json` at `1ca4068b85d24c985d8e123f1153b3034faf66f7` (`blob 10c6445f9475c7b021242cb0a01c99010ccf22e1`, `1376` bytes, sha256 `d8d1083d05a0d057e00e0fe3051713e4658dacb1a66211d0ff2b219d9c96e177`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md` at `335f3d3e71699476c5b48a3398e97d0580b6731d` (`blob e88adef8b55673a4874f5ed188c5eb09a73ebdaf`, `491604` bytes, §5.6.12 `[210]`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/calibration.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac` (`blob 0ebeedaed2518b6fd6ef9f7f57286eceaa483484`, `4833` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac` (`blob 288277a5e2e6e2054342d177aa748f68d029cc7d`, `7275` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/joint.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac` (`blob 577a6d19d24de6a6c22f6ec26ec2af20706689d1`, `3842` bytes)
+
+Transitive references cited in the evidence and prior reviews (3 files, not re-opened in this run):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SPECTRAL_ACCESS_ORDER.md` at `cac7c0cb7584cc85cd9dbbb3b4b5e063ec6b2da1` (reviewed in `7910719168`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/README.md` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac`
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac`
+
+### Method
+1. Read-only `git fetch` and `git show` extraction at the pinned SHAs (no `git pull`, no edits).
+2. Direct exact replay of `verify_inherited_coincidence_branch.py` on local Python `3.13.5` with SymPy `1.14.0`, comparing stdout byte for byte against frozen `INHERITED_COINCIDENCE_BRANCH_REPLAY.json`.
+3. Independent SymPy symbolic reconstruction from canonical positive-overlap rotations `R(a, b)`, `K2 = (I - P2) P1 P0 = |n2><u|/sqrt(3)`, `Z = |z><z|`, and `Ucal = diag(R(n1, z), R(d, x) R(n2, z), R(d, x))`: verifying `E` and `Q6` ranks, `C P_E = G P_E = |z, n2><z, u|/sqrt(3)`, arbitrary entangled reference extension `I_R`, product-effect uniqueness on `E` and failure on `H (x) T`, pointer-swap output non-uniqueness, all routes, full precursor, mispaired marginals, and outside-`E` counterexample.
+4. Direct caller audit of PR365 `joint.py`, `calibration.py`, and `receiver.py`.
+
+### Results
+
+#### Tests (exact replay and PR365 caller audit)
+- **Checker replay:** `python3 verify_inherited_coincidence_branch.py` exited `0` (Python `3.13.5`, SymPy `1.14.0`), producing `1376` bytes with sha256 `d8d1083d05a0d057e00e0fe3051713e4658dacb1a66211d0ff2b219d9c96e177`, an exact byte-for-byte match to frozen `INHERITED_COINCIDENCE_BRANCH_REPLAY.json`.
+- **Actual caller audit:**
+  - `joint.py` (`lines 17-20, 64-80`) computes only `Z (x) P0` and `Z (x) L` (`closure`) on pre-transport `post`. On `H (x) T` those weights are `6` and `17/12` times the `G` probability, but on the full precursor they fail silence (`2/11` and `1/22` compared with `0` for `G`). `joint.py` never calls `K2`.
+  - `calibration.py` (`lines 40-41, 102-113`) forms `calibrated = change @ model.routes['archived']` (`Ucal`), applies it first (`act(calibrated, after)` and `act(calibrated, unread)`), traces out the pointer (`model.old(...)`), and invokes `K2` (`model.weights(output)[2]` and `model.legs[2]`) only on the post-transport old reduced state.
+  - `receiver.py` (`lines 135-160`) likewise evaluates `K2` only on post-transport old reduced states `old(act(mixer, post))`.
+  - No original PR365 script invokes raw-pair `Z (x) K2` directly.
+
+#### Derivation (independent symbolic verification)
+- **Span of `E` and `Q6`:** `P_E = P_S (x) P_T + |z><z| (x) I` (`S = span(x, u)`, `T = span(z, d)`) is an orthogonal projector of exact rank `7`, equal to `span(H (x) T, z (x) n1)` with orthogonal complement `E^perp = span(x (x) e, u (x) e)`, `e = (x - u)/sqrt(2)`. Quiet span `Q6 = (S (x) T) direct-sum (span(z) (x) span(z, x))` has rank `6`; `F = I - P_Q6` has trace `3` and compresses on `E` to `P_E F P_E = |z, u><z, u|`.
+- **Exact amplitude identity and arbitrary retained reference `R`:** Symbolically verified `C P_E = G P_E = |z, n2><z, u|/sqrt(3)` identically, where `C = (I (x) K2) Ucal` and `G = Z (x) K2`. Tensoring with `I_R` for any reference Hilbert space `H_R` of arbitrary dimension gives `(C (x) I_R)(P_E (x) I_R) = (G (x) I_R)(P_E (x) I_R)`, verified explicitly on a symbolic entangled state on `E (x) C^2`. Hence for every operator `rho` supported on `E (x) H_R`, `(C (x) I_R) rho (C (x) I_R)^dagger = (G (x) I_R) rho (G (x) I_R)^dagger`.
+- **All trace-3, four-quiet channels (old plus reference CP branch):** Every channel `Phi` with `F = Phi^dagger(I (x) |u><u|) = I - P_Q6` gives `P_E F P_E = |z, u><z, u|`; since `K2 = |n2><u|/sqrt(3)` resets the old output to `|n2><n2|`, tracing out the output pointer yields the identical old-plus-reference CP branch `|n2><n2| (x) Tr_pair[(F/3 (x) I_R) rho]`. Postcomposing `Ucal` with the pointer swap `z, x` preserves `F = I - P_Q6` and all four quiet weights while moving the output pointer from `z` to `x` (`|x, n2><z, u|/sqrt(3)`), confirming that the full joint output is not fixed by the contract alone.
+- **Product-effect uniqueness on `E` (and failure on `H (x) T`):** For positive contractions `0 <= A, B <= I` reproducing `Z (x) |u><u|/3` on all of `E`, restricting to `z (x) H` forces `<z|A|z> B = |u><u|/3`, so `t = <z|A|z> in [1/3, 1]` and `B = |u><u|/(3t)`. Silence on `x (x) d` and `u (x) d` with `<d|B|d> = 1/(6t) > 0` and `A >= 0` forces `A = t Z`, uniquely giving `A (x) B = Z (x) |u><u|/3`. Shrinking the domain to `H (x) T` (dropping `z (x) x`) breaks uniqueness: `Z (x) P0/6` has the exact same compression on `H (x) T`, separated on `z (x) x in E` (`1/6` compared with `0`).
+- **Routes, precursor, mispair, and outside-`E` controls:**
+  - Partial route `U_partial = diag(I, R(d, x), R(d, x))` satisfies `(I (x) K2) U_partial P_E = G P_E` (indeed `(I (x) K2) U_partial = C` globally, while `U_partial != Ucal` as full unitaries).
+  - Exact `G` probabilities: focus `q = n1` gives `1/110`; unread `1/336`; complex `q = (z + i x + u)/sqrt(3)` gives `1/252`; quiet rays, no-writer, and full precursor all give `0` (while `Z (x) P0` gives `2/11` and `Z (x) L` gives `1/22` on the full precursor).
+  - Idle gives `0` at focus (`1/33` on precursor), optimal gives `1/55` at focus (`1/33` on precursor), archived gives `1/110` at focus with quiet false hit `7/522`.
+  - Mismatched association (independent product of identical marginals of quiet ray `(u + z)/sqrt(2)`) gives false probability `5/1849`.
+  - Outside-`E` counterexample: `x (x) (x - u)/sqrt(2) in E^perp` yields `||C psi||^2 = 1/3` compared with `||G psi||^2 = 0`.
+
+### Verdict
+reproduced and conditionally supported
+
+### Assumptions
+Every identity holds strictly on the seven-dimensional source envelope `E` under the supplied PR365 tensor factorization, writer, four-quiet trace-3 calibration contract, and same-occurrence paired access to pointer and old system. Uniqueness of the product effect `Z (x) |u><u|/3` requires full `E` (including the `z (x) x` direction from the full precursor) and fails on `H (x) T`. No claim is made about the full joint instrument outside the hit branch, non-unital damping channels without trace 3, or native physical initiation.
+
+### Corrections
+None required to the mathematics, replay, or manuscript §5.6.12 `[210]`. Both `INHERITED_COINCIDENCE_BRANCH.md` and `REVISION_28.md` accurately state the amplitude and CP branch identity, the arbitrary reference extension, product uniqueness on `E` and non-uniqueness on `H (x) T`, the pointer-swap limit, the outside-`E` counterexample, and the exact behavior of PR365 `joint.py` and `calibration.py`.
+
+### Limitations
+Local hand derivation, not Gemini reviewed. The result reduces the hypothetical requirement from new controlled transport or multi-copy spectral estimation to a same-occurrence coincidence consumer of `Z` and `K2`, but no such raw-pair coincidence consumer is executed in PR365 `joint.py`, `calibration.py`, or `receiver.py`, and no physical receipt, native trigger, or empirical occurrence is supplied or derived here.
+
+### Strongest falsifier
+An operator supported on `E (x) H_R` where `(C (x) I_R) rho (C (x) I_R)^dagger != (G (x) I_R) rho (G (x) I_R)^dagger` (ruled out algebraically by `C P_E = G P_E`), or a distinct product effect `A (x) B != Z (x) |u><u|/3` agreeing on all of `E` (ruled out by restriction to `z (x) H`, `x (x) d`, and `u (x) d`).
+
+### Blockers
+None.
+
+**SUPPLIED:** finite-dimensional quantum mechanics, original PR365 source preparation and tensor cut, stock writer, four-quiet trace-3 calibration contract and `Ucal`, inherited operators `Z = |z><z|` and `K2 = |n2><u|/sqrt(3)`, and same-occurrence paired access; each supplied, not present, and not derived.
+
+**Cutoff:** Live PR #284 last page (`page=12`, `total=1163`, latest comment `7911933317` at `2026-12-21T12:25:55Z`, `2026-12-21 4:25:55 AM PST`).
+
+Next step for Engineering → record this review of §5.6.12 `[210]` (`1ca4068b`) on PR #395 and keep the coincidence-branch reduction bounded strictly to `E` with no unverified raw-pair caller claimed.

@@ -1,0 +1,4 @@
+Complex-phase rank-3 flag: source 4/5, receiver 3/5; sharp PASS
+Unequal 2:1 block weights: loss 3/160, receiver 9/160, strict aggregate bound PASS
+Complex rank-3 nonorthogonal decomposition PASS
+Multiplicity two: s=56/65, receiver=sqrt(1009)/65, strict inequality PASS

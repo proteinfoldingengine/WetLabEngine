@@ -1,0 +1,7 @@
+weak: e=0,0 V=3/5 K=4/5 d_X^2=9/25 D_Z=4/5
+rotated: e=1600/160801,1600/160801 V=472803/804005 K=630404/804005 d_X^2=9/25 D_Z=4/5
+calibrated positive bounds: 313203/804005 454804/804005
+common reversal changes the two signed meter quantities only
+global-only routing: same joint + density; e=1/2,1/2; d_X=0 D_Z=0
+identity: d_X=1 D_Z=0; strong basis tag: d_X=0 D_Z=1
+unequal success: p0=1 p1=1/4; normalized mixed-probe weight 4/5 vs 1/2
