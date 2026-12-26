@@ -8,10 +8,10 @@ for(let a=1;a<=7;a++)for(let b=1;b<=7;b++)for(let c=1;c<=7;c++)for(let d=1;d<=7;
  const M=[[a*a+b*b-c*c-d*d,2*(b*c-a*d),2*(b*d+a*c)],[2*(b*c+a*d),a*a-b*b+c*c-d*d,2*(c*d-a*b)],[2*(b*d-a*c),2*(c*d+a*b),a*a-b*b-c*c+d*d]];
  for(let i=0;i<3;i++)for(let j=0;j<3;j++)check(dot(M[i],M[j])===(i===j?s*s:0));
  const V=[[s,0,0],[0,s,0],[0,0,s],...M[0].map((_,i)=>M.map(r=>r[i]))];
- const G=V.map(u=>V.map(v=>dot(u,v)**2));const den=s**4;
+ const G=V.map(u=>V.map(v=>{const z=dot(u,v);check(z%s===0);return (z/s)**2}));const den=s**2;
  if(G.some((r,i)=>r.some((x,j)=>i!==j&&x===den))){duplicates++;continue}
  for(let i=0;i<3;i++)for(let j=0;j<3;j++)check(V.reduce((t,v)=>t+v[i]*v[j],0)===(i===j?2*s*s:0));
- const q=scores(G), max=Math.max(...q), idx=q.indexOf(max);
+ const q=scores(G);check(q.every(Number.isSafeInteger));const max=Math.max(...q), idx=q.indexOf(max);
  if(q.filter(x=>x===max).length===1){unique++; if(!first) first={quaternion:[a,b,c,d],s,M,G,den,q,idx,gap:max-Math.max(...q.filter((_,i)=>i!==idx)),distNum:G[idx].map(x=>den-x),distDen:2*den}}
  else ties++;
 }
