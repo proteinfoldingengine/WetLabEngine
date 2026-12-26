@@ -1,0 +1,4 @@
+Python 3.13.5; SymPy 1.14.0. Two matching local author runs of python verify.py and python independent.py:
+3374 exact checks; 1257 accepted, 424 rejected rational pairs; exact retraction rejected; diagonal control accepted
+8 independent symbolic checks; characteristic polynomial, exact optimum, Gram factor, CP obstruction, hidden phase
+No inherited CI or independent agent execution.
