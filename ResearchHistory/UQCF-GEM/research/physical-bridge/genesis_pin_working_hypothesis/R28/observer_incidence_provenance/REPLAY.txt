@@ -1,0 +1,9 @@
+trees: 42 states (per tree), complete words, labeled endpoints, unlabeled endpoints: [1018, 912, 168, 84]
+named first cuts and possible receiver fork grades:
+0 5 [3, 10]
+0 6 [3, 9]
+1 5 [3, 10]
+1 6 [3, 9]
+named split endpoint grades: [(9, 10), (10, 9)]
+named: (37, 40, 4, 2)
+all assertions passed
