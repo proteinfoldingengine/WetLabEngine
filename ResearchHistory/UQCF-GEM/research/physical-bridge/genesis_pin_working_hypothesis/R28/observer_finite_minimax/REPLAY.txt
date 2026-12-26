@@ -1,0 +1,5 @@
+1: exact minimum 0; compatible control
+0: exact minimum 0; compatible control
+3/5: lower=0.045390401, upper=0.045424922, gap=0.000034521, errors=[0.0454248, 0.0454248, -0.0454231, 0.0361548, 0.0454248, -0.0454231], optimizer_status=False/False
+4/5: lower=0.070962808, upper=0.070997442, gap=0.000034634, errors=[0.0709974, 0.0709974, -0.0709956, 0.0709971, 0.0709974, -0.0709956], optimizer_status=False/False
+5/13: lower=0.016529990, upper=0.016565487, gap=0.000035497, errors=[0.0165654, 0.0165654, -0.0165636, 0.0137723, 0.0165654, -0.0165636], optimizer_status=False/False
