@@ -1,0 +1,2 @@
+GENESIS-COLLECTIVE GC16 | 2026-12-25 | conditional, prospective scope
+Test every finite n >= 3 with a different private pole per path, shared labels only P,R, distinct pure rays, free unspecified phases and pairs. Require full minimum rank 3, all single label and path-edge deletions minimum 2. Challenge last internal spoke deletion too. Vary terminal comparisons, use signed half-gaps between desired angles. Control by reinstating equal equatorial calibrations. No record or event inference.
