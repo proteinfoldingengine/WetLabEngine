@@ -1,0 +1,3 @@
+PASS uniform scaled Schur margin: 0.013746 < 0.013789
+PASS exact peak bracket: 0.016096321 < max loss < 0.016096322
+PASS 19 direct matrix nodes including near-endpoint controls, ranks, invariants, handedness and identity
