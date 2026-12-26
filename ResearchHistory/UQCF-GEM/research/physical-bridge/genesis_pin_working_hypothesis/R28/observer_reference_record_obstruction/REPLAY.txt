@@ -1,0 +1,14 @@
+Observer 31 exact finite diagnostic controls; not a GC22 geometry replay
+families=5
+rays=50
+edge_checks=590
+reachability_checks=590
+matrix_units=90
+phase_checks=50
+pointer_checks=50
+identity_checks=50
+record_edge_checks=230
+disconnected_controls=20
+rejects=25
+GC22 inherited pointer fidelity loss lower bound > 291/5000
+failed_assertions=0
