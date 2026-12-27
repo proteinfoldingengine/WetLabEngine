@@ -29,7 +29,7 @@ def root(phi):
 families = {
     "zero": [effect(S.Rational(1,2),0)]*2,
     "binary": [effect(S.Rational(1,2),z) for z in [S.Rational(1,2),-S.Rational(1,2)]],
-    "trine": [effect(S.Rational(1,3),z/3) for z in [1,(-1+I*S.sqrt(3))/2,(-1-I*S.sqrt(3))/2]],
+    "trine": [effect(S.Rational(1,3),z/3) for z in [S.Integer(1),(-1+I*S.sqrt(3))/2,(-1-I*S.sqrt(3))/2]],
     "square": [effect(S.Rational(1,4),z/4) for z in [S.Integer(1),I,S.Integer(-1),-I]]
 }
 expected = {"zero":(0,0),"binary":(1,0),"trine":(2,S.sqrt(3)/3),"square":(2,S.Rational(1,2))}
