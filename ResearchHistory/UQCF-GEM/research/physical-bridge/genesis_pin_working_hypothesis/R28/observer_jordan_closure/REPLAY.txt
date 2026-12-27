@@ -1,0 +1,12 @@
+original Jordan_dim 9 tangent_rank 4 nonreal_anchor_triangle True
+mirror Jordan_dim 9 tangent_rank 4 nonreal_anchor_triangle True
+real3 Jordan_dim 6 tangent_rank 2 nonreal_anchor_triangle False
+real2 Jordan_dim 3 tangent_rank 1 nonreal_anchor_triangle False
+complex2 Jordan_dim 4 tangent_rank 2 nonreal_anchor_triangle True
+real4 Jordan_dim 10 tangent_rank 3 nonreal_anchor_triangle False
+complex4 Jordan_dim 16 tangent_rank 6 nonreal_anchor_triangle True
+conjugated_permuted_rephased Jordan_dim 9 tangent_rank 4 nonreal_anchor_triangle True
+zero_anchor_overlap_control Jordan_dim 9 tangent_rank 4 nonreal_anchor_triangle False
+conjugation_permutation_control Jordan_dim 4 tangent_rank 2 nonreal_anchor_triangle True
+PASS: conjugation-invariant effects cannot separate the imaginary antipodes; unrestricted Jordan effects can.
+PASS: exact rank, phase/permutation, premise-removal and stationary identity controls
