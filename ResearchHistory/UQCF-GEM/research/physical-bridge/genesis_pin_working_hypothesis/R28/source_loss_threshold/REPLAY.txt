@@ -1,0 +1,10 @@
+controlled cos 1 AB AC BC 1 0 0
+controlled cos 4/5 AB AC BC 13/15 0 0
+controlled cos 1/2 AB AC BC 2/3 0 0
+controlled cos 3/10 AB AC BC 2/3 0 0
+controlled cos 0 AB AC BC 2/3 0 0
+Bell support and opposite-sign norm checks 32
+six permutations, twirl, paired spectrum, erasure and one-axis controls passed
+AB-only countercontrol: (1, 2/3, 2/3) both C pair-even parts zero
+product case 1 (rounded distances): 1.000000 0.507244 0.507244
+seed 20261227, atol 1e-10: 256 global, 256 product, 256 AB-silent, 101 controlled cases passed
