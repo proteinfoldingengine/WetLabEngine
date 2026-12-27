@@ -17,7 +17,7 @@ assert X.det()!=0 and all(t!=0 for t in X.inv()*b)
 R=s.Matrix([conic_row(v) for v in rays])
 assert R.rank()==5
 q=s.Matrix([0,2*(1+I),-2,-(1+I),2,1-I])
-assert R*q==s.zeros(5,1)
+assert simp(R*q)==s.zeros(5,1)
 Q=mat(q); T=simp(Q.H*Q); t=s.symbols('t')
 P=T.charpoly(t).as_expr()
 assert s.gcd(P,s.diff(P,t))==1
