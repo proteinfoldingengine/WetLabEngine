@@ -1,0 +1,12 @@
+zero rank 0 minimum 0
+binary rank 1 minimum 0
+trine rank 2 minimum sqrt(3)/3
+square rank 2 minimum 1/2
+polygon 3 min 0.577350269 mean 0.636621792
+polygon 5 min 0.615536707 mean 0.636621792
+polygon 7 min 0.625898038 mean 0.636619814
+polygon 9 min 0.630142424 mean 0.636621792
+polygon 17 min 0.634806980 mean 0.636619779
+polygon 33 min 0.636138893 mean 0.636619789
+polygon 65 min 0.636495839 mean 0.636619784
+PASS: 24 exact phase comparisons; 4 exact families; 7 polygon families; 3 malformed controls; 3 leakage endpoints/interior
