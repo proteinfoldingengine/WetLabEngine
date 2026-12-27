@@ -1,0 +1,12 @@
+paired identity AB AC BC (1, 0, 0) proper HS^2 1/2
+paired CNOT AB AC BC (0, 0, 0) proper HS^2 0
+paired SWAP AB AC BC (0, 1, 0) proper HS^2 1/2
+minimum 0
+unpaired identity AB AC BC (1, 0, 0) proper HS^2 2/3
+unpaired CNOT AB AC BC (2/3, 0, 0) proper HS^2 2/9
+unpaired SWAP AB AC BC (0, 1, 0) proper HS^2 2/3
+minimum 2/9
+exact: permutations, singular, zero, even failure, normalization control passed
+3 qubits: 32 attained and 128 random basis checks passed
+5 qubits: 32 attained and 128 random basis checks passed
+128 unpaired AB-silent cases passed; seed 20261226, absolute tolerance 1e-10
