@@ -17,15 +17,15 @@ W = M([[1,Q(4,5),Q(1,2),Q(1,3),Q(1,3)],
        [Q(1,2),Q(2,5),1,Q(1,3),Q(1,3)],
        [Q(1,3),Q(1,3),Q(1,3),1,Q(1,9)],
        [Q(1,3),Q(1,3),Q(1,3),Q(1,9),1]])
-target = M([1+u,1,1+u,1,1])
-w = M([(20*u+1)/8,5*(3-20*u)/48,(20*u+9)/24,3*(7-4*u)/32,3*(7-4*u)/32])
+target = M([1+u,1+u,1,1,1])
+w = M([(15*u+2)/16,5*(13*u+6)/96,(18-25*u)/48,21*(2-u)/64,21*(2-u)/64])
 assert W.det()==Q(128,675) and (W*w-target).applyfunc(expand).is_zero_matrix
-assert center[-1]-r > Q(11,100)
+assert center[-1]-r > Q(21,50)
 for end in [center[-1]-r,center[-1]+r]:
     weights = w.subs(u,end)
-    assert min(weights)>Q(7,100) and sum(weights)<Q(11,5)
-    assert end/sum(weights)>Q(1,20)
-print("Positive weights and normalized first-moment gap > 1/20.")
+    assert min(weights)>Q(3,20) and sum(weights)<Q(7,3)
+    assert end/sum(weights)>Q(9,50)
+print("Positive weights and normalized first-moment gap > 9/50.")
 
 def abs2(z):
     return expand(z*z.conjugate())
@@ -54,7 +54,7 @@ eq = [expand(gram[i,i]-n[i]) for i in range(5)]
 eq += [abs2(gram[i,j])-W[i,j]*n[i]*n[j] for i,j in combinations(range(5),2)]
 assert len(eq)==15 and eq.count(0)==6
 q = second(V,w)
-polys = [poly(z) for z in eq if z!=0] + [poly(q[i]-q[j]) for i,j in [(2,0),(3,1),(4,1)]]
+polys = [poly(z) for z in eq if z!=0] + [poly(q[i]-q[j]) for i,j in [(1,0),(3,2),(4,2)]]
 assert len(polys)==12
 assert max(p.total_degree() for p in polys)<=8
 assert max(mass(p) for p in polys)<100000
@@ -76,10 +76,10 @@ for ids in combinations(range(5),3):
     P = poly(abs2(det)/prod(n[j] for j in ids))
     assert P.total_degree()<=4 and mass(P)<1000
     lower = val(P)-4*2**3*1000*r
-    assert lower>Q(13,1000)
+    assert lower>Q(1,500)
     volumes[ids]=lower
 assert len(volumes)==10
-print("All ten squared normalized determinants > 13/1000. Smallest lower bound:",
+print("All ten squared normalized determinants > 1/500. Smallest lower bound:",
       "".join("haybz"[i] for i in min(volumes,key=volumes.get)))
 # Reject a zero inverse, reject a displaced center, detect a dependent triple.
 assert opnorm(eye(12)-M.zeros(12)*Jac)==1
@@ -95,5 +95,5 @@ for t in (0,Q(1,10)):
     ww=w.subs(u,t)
     assert min(ww)>0 and W*ww==target.subs(u,t)
     q0=second(base,ww)
-    assert q0[2]!=q0[0] or q0[3]!=q0[1] or q0[4]!=q0[1]
+    assert q0[1]!=q0[0] or q0[3]!=q0[2] or q0[4]!=q0[2]
 print("Rejecting controls pass: inverse, center, dependent triple, first moments alone.")
