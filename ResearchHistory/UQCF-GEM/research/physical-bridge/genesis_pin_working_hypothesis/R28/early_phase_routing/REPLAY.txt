@@ -1,0 +1,8 @@
+PASS all phases with Im(z)>=0 excluded at v = 1/16 using 34 angular intervals
+PASS all phases with Im(z)>=0 excluded at v = 1/8 using 51 angular intervals
+PASS upper-semicircle exclusion from 1/16 to 1/8: 149 v cells, 9677 angular cells
+PASS both real phases excluded throughout [1/16,7/16]: 485 v cells
+PASS full-trace direct inverse and Bernstein phase covers: 7 7
+PASS removing the quadratic moment permits original-phase cubic contact at 1/16
+PASS direct full-Gram sign-switch points and relabel/rephase controls
+PASS continuous opposite-sign splice at fixed v=3/4, across H in [-1/100,1/100]
