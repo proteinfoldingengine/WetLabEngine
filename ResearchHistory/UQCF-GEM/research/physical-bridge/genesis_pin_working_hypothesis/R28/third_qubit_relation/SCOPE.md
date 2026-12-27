@@ -1,0 +1,14 @@
+# Scope · Can C supply what a forced change needs?
+
+F16/Q02-R28-THIRD-QUBIT-RELATION · 27 December 2026 Phoenix · GPT · RAOP 1.2 · working R28 companion to [195], §5.10.3. [Predecessor integration](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8121981776). Working parent f10f5c960c75aa6a270b4819f90a496ca36d29b8. This unnumbered companion does not certify any numbered stage.
+
+## Before computational testing
+
+The following are analytical candidates identified during exploratory reasoning. They are disclosed before running this investigation's new checks. The predecessor's threshold, controlled witness and single-output obstruction are known. Do not treat these mathematical ideas as blind discoveries in the subsequent runs.
+
+1. For all rank-two projectors Q on the three fixed qubits set σ=Q/2, ρ=(I−Q)/6. Test whether any input with D_AB=1 can already depend on C. Under AC and BC silence, seek an exhaustive normal form for Q using spin reversal, signed singular values and two-dimensional support. Test whether a hidden three-way relationship can remove every independent C rotation.
+2. Test the necessary condition on a single output contrast in this orbit under covariance. A surviving nonscalar C rotation may cap the available loss at 1/3. Distinguish covariance of a single output from set membership or a chosen operation.
+3. Diagnostic variation only. At the triplet/singlet input supply an independent Hermitian relation R on AC consisting only of two-body Pauli terms with real coefficient matrix M. Require comparisons to leave R unchanged. Determine attainable D_AB as a function of rank M for single covariant assignments. Candidate intervals are {1}, [2/3,1] and [0,1] at ranks 0, 1 and ≥2. Try a spectral reflection for the high-rank case, continuous interpolation and a control removing covariance. Test identity at every rank. This added relation is not licensed by the original states.
+4. Distinguish endpoint constraints from physical initiation. Seek counterexamples to necessity, check what breaks under a change of spectrum or unsupplied choice. No time, mechanism, event or empirical claim.
+
+Exact SymPy checks and an independently implemented NumPy calculation using direct eigenspaces and partial traces. Include both determinant signs, degenerate rank two, nontrivial local bases, covariance, stasis, product and hidden-axis cases. Run at least 64 seeded trials per rank, plus at least 64 silent cases and 64 block-invariant cases. Tolerance 10⁻¹⁰. Repeat both programs, report byte agreement, retain genuine failures and stop numerical exploration after the declared suite. Universal claims require proofs. Any substantive contradiction downgrades the corresponding claim pending resolution. Use only public evidence for independent review and working publication.
