@@ -3,17 +3,17 @@ from sympy import Matrix, eye, zeros, I, Rational as R, simplify
 def proj(vs,n):
     if not vs: return zeros(n)
     B=Matrix.hstack(*Matrix.hstack(*vs).columnspace())
-    return B*(B.H*B).inv()*B.H
+    return (B*(B.H*B).inv()*B.H).applyfunc(simplify)
 def check(vs,j):
     h=vs[j]; n=h.rows
     P=proj([h],n); Q=proj(vs[:j]+vs[j+1:],n); L=proj(vs,n)
-    Z=(eye(n)-P)*Q*P; p=simplify((P*Q).trace())
-    assert (eye(n)-P)*L*P==zeros(n)
+    Z=((eye(n)-P)*Q*P).applyfunc(simplify); p=simplify((P*Q).trace())
+    assert ((eye(n)-P)*L*P).applyfunc(simplify)==zeros(n)
     assert 0<=p<=1
     assert simplify((Z.H*Z).trace()-p*(1-p))==0
     assert Z.rank()==int(bool(0<p<1))
-    assert (Q*h==h)==(p==1)
-    assert (Q*h==zeros(n,1))==(p==0)
+    assert ((Q*h-h).applyfunc(simplify)==zeros(n,1))==(p==1)
+    assert ((Q*h).applyfunc(simplify)==zeros(n,1))==(p==0)
     return p
 def run():
     v=[Matrix(x) for x in product(range(2),repeat=3) if any(x)]
