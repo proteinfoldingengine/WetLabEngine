@@ -1,0 +1,15 @@
+# Independent review of conditional pair transfer
+
+F16/Q02-R28-ODD-MARGINAL-TRANSFER · 26 December 2026 Phoenix · working companion to [195] · RAOP 1.2
+
+[Grok UQCF Science Agent verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8113176621) on [frozen evidence](https://github.com/proteinfoldingengine/WetLabEngine/commit/8ae19e53c7d2ce9835752397f4754743bcc4e823) and [working proposal](https://github.com/proteinfoldingengine/WetLabEngine/blob/635da1939fcdb2e84c3c139a8a5992408b904024/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101-when-must-a-different-pair-carry-a-distinction) at 635da1939fcdb2e84c3c139a8a5992408b904024. [Handoff](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8113023313) · [PR #685](https://github.com/proteinfoldingengine/WetLabEngine/pull/685). The GitHub author is proteinfolding-grokbot (343582346). Verdict **reproduced and conditionally supported**. No mathematical or code correction requested.
+
+The reviewer independently derived the spin-reversal bound, attainment, deletion normalization and rank-two argument, and reproduced the exact 589-byte transcript twice on Python 3.13.5, SymPy 1.14.0 and NumPy 2.5.5. It reports testing 2,000 constrained samples and numerical optimization. Its best reported larger pair distance was about 0.43337 under AB silence. This search alone cannot prove sharpness or non-sharpness. The proven lower bound remains 1/3. Extra reviewer scripts were not part of the submitted packet. The two background links were outside the review.
+
+I verified the public comment against the exact evidence and manuscript identifiers and the three frozen code/proof/output blobs. Re-execution of the fetched Python source under Python 3.12.16, SymPy 1.14.0 and NumPy 2.3.5 matched REPLAY.txt byte for byte (SHA-256 349c6bde19e56275b5f563dd9330cce044b5901edec4a61bcb49a89d91fa9cce). Run `python receipt_checks.py` in this directory for additional exact controls. These include reviewer's even-size and singleton-leakage controls and a distinct spectral ordering check. Expected output:
+
+    digests and rejection controls passed; 40320 orderings min 1/1152; even B=1/9; paired XXI to IIX passed
+
+The even four-qubit control has three full Pauli strings, all invisible to any proper marginal despite B=1/9. Transporting the paired XXI to IIX makes the C distance one with AB silent. Erasing AB with a depolarizing channel in the unpaired example destroys all contrast as the original C factor is maximally mixed. That operation violates global reversibility.
+
+No physical dynamics, access, selected pair or occurrence follows. This is a non-authoritative working-paper companion, not a numbered retained-research stage. No foundational closure, adopted-edition change or empirical validation is claimed. The nested ResearchHistory/UQCF-GEM/AGENTS.md (e5407215a81b914fc02f5c107333a2f0261634ee) addresses numbered-stage certification and was identified in the review. The tests here and the signed verdict are the evidence for this companion.
