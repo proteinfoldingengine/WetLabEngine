@@ -1,0 +1,11 @@
+# Scope — F16/Q02-R28-SIBLING-MAGNITUDE-RANK-GAP
+
+Parent 03b4776f172057e0e50c0392608ae087f6326929; working R28 §4.19.83 [350], integrated #700, and separately §5.10.6 #702. Question: does the same *complete squared-overlap table* in [350] require complex phase at low occupied rank, and does it force the conjugation-robust sibling reference? No new states beyond alternative realizations of the five specified roles; no physical dynamics, operation, measurement or time.
+
+Supplied normalized pure-ray finite complex QM, five-ray table W from [350]: W_ha=4/5, W_hy=1/2, W_ay=2/5, W_bz=1/9, remaining six cross weights 1/3. Table labels mathematical aliases; weighted automorphism fixes h,a,y and permits b,z swap. Occupied rank is Gram rank. Real means a common rephasing makes all Gram entries real (equivalently a real coordinate realization at that occupied rank). No supplied triangle phases.
+
+Analytic leads already known before any new executable check: [350] has rank-three complex asymmetric witness; changing z=(1,-i,-i)/sqrt(3) seems to give the same W but antiunitary swap. If all real, the root-positive anchor triangle must have its positive last edge, fixing a real three-dimensional anchor span. Sibling projections then appear uniquely fixed by two elementary absolute constraints; their residuals appear to require two additional real directions. Need prove sharp real rank lower bound and actual completion; test Bloch rank for complex rank two exclusion, both lifts, same table and rank. Success: rigorous exact rank bounds plus fixed-table counterexample. Failure: any valid lower-rank real completion or symmetry-lift mismatch. Controls: real/gauge equivalence, negative signs, one-dimensional residual restriction, alternative rank-three complex mirror, exact real rank-five construction, permutations/rephases. Deterministic finite exact symbolic checks, no numerical campaign or random sampling, no C3. Preserve dissent. Identity/stationary model remains admissible.
+
+No physical receiver, accessible record, onset, empirical claim or adoption follows. Scope limited to this uncalibrated table. Independent review required; no promotion until gates.
+
+Reservation: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8125074420
