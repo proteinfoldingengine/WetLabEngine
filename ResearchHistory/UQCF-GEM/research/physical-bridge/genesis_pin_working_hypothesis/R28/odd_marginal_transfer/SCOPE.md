@@ -1,0 +1,9 @@
+# Can global preservation alone require a second relationship to distinguish the alternatives?
+
+F16/Q02-R28-ODD-MARGINAL-TRANSFER · GPT · 26 December 2026, Phoenix · RAOP 1.2 · research/r28-odd-marginal-transfer-20261226
+
+Working parent [R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/d9cb9f9e927117ecdd860e347a2f463af5f9ced7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) §§5.7, 5.10, 5.20. Shared thread through 8112866300. This is separate from the phase-path and observer-selection studies. Test specified before the numerical and symbolic runs. It is a proposed analytic argument with targeted controls, not a blind discovery protocol.
+
+Baseline: any consistent static description admits itself. Distinguish an occurrence from a constraint on hypothetical alternatives. Test full reversible preservation on a fixed carrier, without adding a system. Seek a common unitary that removes a binary contrast from its only visible proper pair with every other proper marginal still silent, and an active visible control. Compare with no change.
+
+Candidate positive boundary: on an odd number of qubits, test whether failure of spectral sign pairing of the difference forces some proper marginal contrast. Derive the sharp squared Hilbert–Schmidt residual of the proper Pauli components via spin reversal and opposite-eigenvalue pairs. Test a three-qubit pair-only source and the consequence of *supplying* source loss. Falsifiers include a lower residual, failure of attainment, a silent unpaired odd example, or failure of a claimed recipient bound. Test even size, relabeling, corrupted records and pure contrasts. Report insufficiency separately from any conditional theorem. No claim to derive factors, a process, physical access or a law of onset.
