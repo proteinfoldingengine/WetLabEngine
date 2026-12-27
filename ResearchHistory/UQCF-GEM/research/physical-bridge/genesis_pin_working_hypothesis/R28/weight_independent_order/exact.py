@@ -58,12 +58,12 @@ n=(13-4*sqrt(5)-2*sqrt(2))/3
 assert 0<n<R(2,3)
 schur=G[3:,3:]-G[3:,:3]*G[:3,:3].inv()*G[:3,3:]
 assert (schur-(2*eye(2)/3+(R(1,3)-n)*ones(2,2))).applyfunc(simplify)==eye(2)*0
-H=(1-r*s)/(1+s)
-Y=H+r
-X=((1-c)*H+(r-c)+(s-c)*Y)/(R(4,3)-2*c)
-u=Matrix([H,1,Y,X,X])
-assert all(v>0 for v in u)
-assert (G*u-one*(G*u)[b]).applyfunc(simplify)==one*0
+# Clear the common positive denominator (1+s)(4/3-2c) before expanding.
+H,A,Y,D=1-r*s,1+s,1+r,R(4,3)-2*c
+X=(1-c)*H+(r-c)*A+(s-c)*Y
+u=Matrix([D*H,D*A,D*Y,X,X])
+assert min(H,A,Y,D,1-c,r-c,s-c)>0
+assert (G*u-one*(G*u)[b]).applyfunc(lambda v:v.expand())==one*0
 assert all(G[b,j]>=c for j in labels) and G[b,b]>c>R(1,2)
 assert 1-c<sqrt(1-W[h,a])
 assert G*one != one*(G*one)[b]
