@@ -1,0 +1,4 @@
+PASS both phase exclusions [3/4,7/8]: 198 outward cells
+PASS exact coverage and missing/duplicated/substituted order controls
+PASS same v=3/4: aligned q<-1/2; switch negative q in (-1/2,0); tilted q>0
+PASS direct Schur dual at 3 rational meridians; gauge/site permutation; anchor-only determinant positive
