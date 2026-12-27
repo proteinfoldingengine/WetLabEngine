@@ -36,3 +36,22 @@ TypeError: unsupported format string passed to Zero.__format__
 seed 2026122707 | 240 general + 120 fixed-AB family | tolerance 1e-9
 17640 ordered comparisons | all breakpoints | all purity and chain checks passed
 Sun Dec 27 17:10:51 UTC 2026
+
+Second attempt at a46c01d65b0f93146e5236c03587f549203d203d with path prefixes removed. Exact stdout before failure
+exception: 2 levels | unequal Schmidt and repetition: 3 each
+equal two-body weights: all six embedded purity gains = 1/24
+crossing: D = 2/7, 3/7, 6/7 | BC dominates AB and AC | AB and AC incomparable
+equal-weight tie: D_AB = D_A = 2/5 with AB strictly above A
+Traceback (most recent call last):
+  File "exact.py", line 80, in <module>
+    T=model(Z,sqrt(3)*X,3*X+sqrt(3)*Y)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 76, in model
+    return tables((P*(eye(4)+J)*P.H/2).applyfunc(simplify))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 23, in tables
+    assert (R*R-R).applyfunc(simplify)==zeros(8) and R==R.H and R.trace()==2
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Isolated checks on this projector gave idempotence True, structural equality R==R.H False, trace 2 and simplify(R-R.H) entrywise zero. The final program checks the exact residual.

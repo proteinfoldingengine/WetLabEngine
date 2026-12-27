@@ -20,7 +20,7 @@ def spec(M):
     e=M.eigenvals()
     return sorted([simplify(a) for a in e for _ in range(e[a])],reverse=True)
 def tables(R):
-    assert (R*R-R).applyfunc(simplify)==zeros(8) and R==R.H and R.trace()==2
+    assert (R*R-R).applyfunc(simplify)==zeros(8) and (R-R.H).applyfunc(simplify)==zeros(8) and R.trace()==2
     data={}
     for s in views:
         d=2**(3-len(s))
