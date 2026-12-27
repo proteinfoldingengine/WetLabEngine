@@ -12,7 +12,7 @@ def proj(v): return v*v.H/(v.H*v)[0]
 def red(M,s):
     n=len(s)
     def idx(i,j):
-        a=iter(format(i,"0%db"%n))
+        a=iter(format(int(i),"0%db"%n))
         b=iter(format(j,"0%db"%(3-n)))
         return int("".join(next(a) if k in s else next(b) for k in "ABC"),2)
     return Matrix(2**n,2**n,lambda i,j:sum(M[idx(i,t),idx(j,t)] for t in range(2**(3-n)))).applyfunc(simplify)

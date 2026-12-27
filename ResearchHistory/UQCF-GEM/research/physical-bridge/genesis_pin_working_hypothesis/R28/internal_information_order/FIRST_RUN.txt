@@ -1,0 +1,38 @@
+First execution of 4c0374d44527a77009c02feea321cd1cd4c527c9 with path prefixes removed. Only the exact program failed.
+exact:1
+stress:0
+Traceback (most recent call last):
+  File "exact.py", line 46, in <module>
+    T=tables(kron(proj(Matrix([1,0,0,1])),eye(2)))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 27, in tables
+    A=red(R/2,s)
+      ^^^^^^^^^^
+  File "exact.py", line 18, in red
+    return Matrix(2**n,2**n,lambda i,j:sum(M[idx(i,t),idx(j,t)] for t in range(2**(3-n)))).applyfunc(simplify)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sympy/matrices/repmatrix.py", line 567, in __new__
+    return cls._new(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sympy/matrices/repmatrix.py", line 578, in _new
+    rows, cols, flat_list = cls._handle_creation_inputs(*args, **kwargs)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sympy/matrices/matrixbase.py", line 3999, in _handle_creation_inputs
+    [cls._sympify(op(cls._sympify(i), cls._sympify(j)))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 18, in <lambda>
+    return Matrix(2**n,2**n,lambda i,j:sum(M[idx(i,t),idx(j,t)] for t in range(2**(3-n)))).applyfunc(simplify)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 18, in <genexpr>
+    return Matrix(2**n,2**n,lambda i,j:sum(M[idx(i,t),idx(j,t)] for t in range(2**(3-n)))).applyfunc(simplify)
+                                             ^^^^^^^^
+  File "exact.py", line 15, in idx
+    a=iter(format(i,"0%db"%n))
+           ^^^^^^^^^^^^^^^^^^
+  File "sympy/core/expr.py", line 418, in __format__
+    return super().__format__(format_spec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to Zero.__format__
+seed 2026122707 | 240 general + 120 fixed-AB family | tolerance 1e-9
+17640 ordered comparisons | all breakpoints | all purity and chain checks passed
+Sun Dec 27 17:10:51 UTC 2026
