@@ -1,0 +1,17 @@
+Initial source 3eb4e248b6aa48e06cb3d25fee31e5165b268bbb
+Common third alternatives: 9 strict comparisons, 1 tie. Omit-self: 6 strict.
+First moments: 8/17 tie, 541 weak orders, 120 strict, 75 with b=z.
+Traceback (most recent call last):
+  File "/workspace/scratch/806a99608f09/weights/exact.py", line 67, in <module>
+    assert all(G[b,j]>=c for j in labels) and G[b,b]>c>R(1,2)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Cleared-denominator source 55ff94a51ca568a5556c4484eb2448f83c683efd
+Common third alternatives: 9 strict comparisons, 1 tie. Omit-self: 6 strict.
+First moments: 8/17 tie, 541 weak orders, 120 strict, 75 with b=z.
+Traceback (most recent call last):
+  File "/workspace/scratch/806a99608f09/weights/exact.py", line 67, in <module>
+    assert all(G[b,j]>=c for j in labels) and G[b,b]>c>R(1,2)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

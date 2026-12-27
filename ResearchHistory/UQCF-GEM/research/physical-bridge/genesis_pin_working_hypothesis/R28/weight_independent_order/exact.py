@@ -64,7 +64,7 @@ X=(1-c)*H+(r-c)*A+(s-c)*Y
 u=Matrix([D*H,D*A,D*Y,X,X])
 assert min(H,A,Y,D,1-c,r-c,s-c)>0
 assert (G*u-one*(G*u)[b]).applyfunc(lambda v:v.expand())==one*0
-assert all(G[b,j]>=c for j in labels) and G[b,b]>c>R(1,2)
+assert all(G[h,j]>=c for j in labels) and G[h,h]>c>R(1,2)
 assert 1-c<sqrt(1-W[h,a])
 assert G*one != one*(G*one)[b]
 print("Positive Gram: all five top weights equal at a simple majority. Later steps strict.")
