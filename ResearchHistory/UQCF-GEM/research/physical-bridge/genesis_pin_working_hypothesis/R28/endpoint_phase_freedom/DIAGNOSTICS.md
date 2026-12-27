@@ -1,0 +1,3 @@
+# Retained exploratory failures
+
+The transcribed calibration tuple was indexed incorrectly in initial local diagnostics. The direct check now reconstructs B from the named unpacking in fixture. The first full-Gram cross-check used P⁻¹g_P in the linear slack objective, which omitted the contribution from the complement. This yielded a negative eigenvalue for the positive aligned trial; the corrected calculation independently obtains the full c0 by solving B(1)c0=g0. The control offset is 10⁻⁹. Trial offset 10⁻⁵ fell outside the chosen closeness check for the provisional coordinate calculation. These exploratory trials add no analytic annulus or neighborhood-width claim. The exact rejecting control H=1/4 remains in the final replay.

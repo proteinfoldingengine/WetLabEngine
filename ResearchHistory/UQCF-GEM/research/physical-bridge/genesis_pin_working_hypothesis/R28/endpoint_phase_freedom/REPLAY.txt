@@ -1,0 +1,5 @@
+PASS aligned endpoint: optimal h threshold in (226/1000,228/1000); both signs and zero attach
+PASS rejecting control h=1/4: even optimal first-order Schur slack is below -5/1000
+PASS tilted endpoint: every finite h attaches by linear solve, slack rate > 87/1000
+PASS six full-Gram endpoint cases, with two moments, gauge, permutation and cycle controls
+PASS optimized rejecting tangent at aligned endpoint: trace-matched Gram has a negative eigenvalue
