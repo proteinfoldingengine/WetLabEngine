@@ -1,0 +1,11 @@
+Rejected exploratory center at 12f359a3874cc3da823e8c8a1aa2ea77c1da49e1. Command: python -I exact.py. Exit 1.
+Positive weights and normalized first-moment gap > 1/20.
+Traceback (most recent call last):
+  File "/workspace/scratch/ac89238d80d4/trip/exact.py", line 65, in <module>
+    assert max(map(abs,Y))<Q(1,10**19)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+The explored h,y | a,b,z fit omitted the −1 in both D²+E²+4D−1 and H²+I²+4H−1. It gives squared overlaps ab, az near 4/15 instead of 1/3. The frozen verifier used the actual W and rejected it. This also withdraws the tentative alternate split from the exploration disclosure in §5.10.10's packet as evidence. That section's proved construction and minima do not rely on that fit.
+
+Corrected deterministic search: same 404 seed, mask order 7 then 3 on the first start, raw squared targets ab=az=5. Test all ten normalized squared determinants > 10^-6 in the exploratory screening. Mask 3 (h,a | y,b,z) gave the new center, refined at 70 digits, rounded to 24 decimal places. Freeze new inputs and adjust the three moment equations, preweights and controls to that partition before verification. Set the target squared determinant floor at 1/500 from the corrected fit. Keep the same twelve equations by type, exact table, positivity, box radius and residual/contraction thresholds. The scope permitted other partitions. This is an adaptive witness search, not a held-out test.
