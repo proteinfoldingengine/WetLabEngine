@@ -32,7 +32,7 @@ def quantities(R):
     g=1-r*r
     s=np.trace(M@M).real
     d=np.trace(M@N).real
-    h=np.trace((N-K(I,C(R))/2)@(N-K(I,C(R))/2)).real
+    h=np.linalg.norm(N-K(I,C(R))/2,'fro')**2
     xi=2*(s+1j*d)/g-1
     chk(R@R-R)
     chk(s+h+k*k-g)
