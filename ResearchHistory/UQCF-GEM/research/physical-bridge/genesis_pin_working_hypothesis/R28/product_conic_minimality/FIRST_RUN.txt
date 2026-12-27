@@ -1,0 +1,9 @@
+Original five: conic dimension one, squarefree; every deletion: rank three and conic dimension two.
+Prior deletion-a witness exact Gram and ranks 1,2,1,1,1.
+Traceback (most recent call last):
+  File "/tmp/genesis-pcm/verify.py", line 47, in <module>
+    assert sm((phase*A*w).conjugate())==sm(w)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Diagnostic: at u=sqrt(2)*(-1-I)/2, separate simplifications have unequal syntax but their exact simplified difference is the zero vector. All other tested phase checks equal. Correction checks the exact difference; no numerical tolerance or criterion change.

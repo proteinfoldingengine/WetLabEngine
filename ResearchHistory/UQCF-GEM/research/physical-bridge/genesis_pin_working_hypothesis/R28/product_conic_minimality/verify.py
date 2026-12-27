@@ -44,7 +44,7 @@ assert ((A+B).H*(A+B)).eigenvals()=={1:2,0:1}
 v=s.Matrix([1,0,0])
 for u in (1,(1-I)/s.sqrt(2),-I,(-1-I)/s.sqrt(2),-1):
     w=u*v; phase=s.conjugate(u)**2
-    assert sm((phase*A*w).conjugate())==sm(w)
+    assert sm((phase*A*w).conjugate()-w)==s.zeros(3,1)
 assert sm((-v).H*(-v))==s.ones(1)
 print('Real-self-adjoint square and exact half-phase eigenvector controls; phase-loop topology proved analytically.')
 # Exact determinant template, boundary and interior Schmidt cases.
