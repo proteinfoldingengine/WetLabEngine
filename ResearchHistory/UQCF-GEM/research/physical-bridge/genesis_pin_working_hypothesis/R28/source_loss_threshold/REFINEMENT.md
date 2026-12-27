@@ -1,0 +1,5 @@
+# Additional analytical target before computation
+
+The following refinement arose after the first scope and before execution. It is prospective for the checks, not a blinded conjecture.
+
+Test D_AB + sqrt(D_AC² + D_AC D_BC + D_BC²) ≥ 2/3 and its permutations. Project onto even Pauli weight, then split opposite signs of the two overlapping pair terms. Spin-fixed two-qubit eigenvectors are maximally entangled. Opposite-sign lifted Bell supports for different pairs have squared overlap 1/4, suggesting the stronger bound via convexity. This would give 2/(3 sqrt(3)) at AB silence, without claiming the optimal value. A wrong overlap, phase convention, trace normalization or convexity direction would defeat the derivation. Check the four Bell choices on both edges, rational local rotations, exact overlap and trace norm identities, and each of the already planned numerical samples. Also test the distance to the C-twirled contrast and reject a weaker one-axis premise. No change to the primary question.
