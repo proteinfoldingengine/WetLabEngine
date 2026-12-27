@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/genesis-0018/separation.py", line 41, in <module>
+    run()
+  File "/tmp/genesis-0018/separation.py", line 35, in run
+    assert depth<16,(a,b)
+           ^^^^^^^^
+AssertionError: (Fraction(458751, 1048576), Fraction(7, 16))
