@@ -11,9 +11,9 @@ p,m = (J[:,0]+J[:,3])/root(2), (J[:,0]-J[:,3])/root(2)
 h, H, F, L = K(Z,Z), K(Z,I,Z), K(J,X), K(p*p.H,I)
 def check(d):
     if hasattr(d,"shape"):
-        assert all(s.simplify(x)==0 for x in d)
+        assert all(s.expand(x)==0 for x in d)
     else:
-        assert s.simplify(d)==0
+        assert s.expand(d)==0
 def ac(A):
     return s.Matrix(4,4,lambda u,w: sum(A[4*(u//2)+2*k+u%2,4*(w//2)+2*k+w%2] for k in range(2)))
 def tags(x,y):
@@ -41,7 +41,7 @@ for r in map(s.Rational,["1/3","3/5","4/5"]):
     W=K(J,s.diag(1,0))+K(c*J-j*d*K(Z,I),s.diag(0,1))
     check(W.H*W-E)
     pauli=[K(J,O) for O in (X,Y,Z)]
-    basis=[E]+[(W*O*W.H).applyfunc(s.simplify) for O in pauli]
+    basis=[E]+[(W*O*W.H).applyfunc(s.expand) for O in pauli]
     recovered=j*sum((comm(O,project(O)) for O in pauli),s.zeros(8))/(4*c*d)
     check(recovered-H)
     check(F*recovered*F+H)
@@ -66,9 +66,9 @@ for r in map(s.Rational,["1/3","3/5","4/5"]):
             # Same Gram matrix after flipping one tag phase. Extend by I off support.
             B=untwist(tags(x,y))*Z
             check(B.H*B-C.H*C)
-            V=(B*(C.H*C).inv()*C.H+J-p*p.H-m*m.H).applyfunc(s.simplify)
+            V=(B*(C.H*C).applyfunc(s.expand).inv()*C.H+J-p*p.H-m*m.H).applyfunc(s.expand)
             check(V.H*V-J)
-            U=(W*K(V,I)*W.H).applyfunc(s.simplify)
+            U=(W*K(V,I)*W.H).applyfunc(s.expand)
             check(U*Q*U.H-R)
             for O in basis[1:]:
                 check(comm(U,O))
