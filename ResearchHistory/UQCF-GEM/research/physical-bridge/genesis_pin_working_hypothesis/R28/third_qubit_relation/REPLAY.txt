@@ -1,0 +1,7 @@
+4 silent normal forms, spin support and residual axes passed
+rank 1 sharp at 2/3, noncovariant swap retains R and reaches 0
+6 rank 2/3 tensors, 18 interpolations, both determinant signs passed
+changed-spectrum control: every proper marginal fixed, zero C axes, purity +1/72
+hidden-phase controls: 3 interiors x both signs, 2 endpoint stabilizers passed
+seed 20261227, atol 1e-10: 64 cases each at ranks 0,1,2,3 passed
+64 hidden-axis inputs x both phases and 64 invariant outputs passed
