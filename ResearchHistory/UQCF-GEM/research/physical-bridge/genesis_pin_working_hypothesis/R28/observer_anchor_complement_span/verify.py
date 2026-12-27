@@ -11,7 +11,7 @@ def check(vs,j):
     assert (eye(n)-P)*L*P==zeros(n)
     assert 0<=p<=1
     assert simplify((Z.H*Z).trace()-p*(1-p))==0
-    assert Z.rank()==int(0<p<1)
+    assert Z.rank()==int(bool(0<p<1))
     assert (Q*h==h)==(p==1)
     assert (Q*h==zeros(n,1))==(p==0)
     return p
