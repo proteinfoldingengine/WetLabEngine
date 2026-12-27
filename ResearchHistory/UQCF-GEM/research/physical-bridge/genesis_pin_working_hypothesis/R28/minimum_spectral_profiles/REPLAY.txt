@@ -1,0 +1,8 @@
+Lower bound: unique tie, dimension bound and excess 23/7497 checked.
+Rank 3 all 10 overlaps and moments 0..2 pass; normalized second-moment gap at tie: -33/2312 + 149*sqrt(65)/30056
+Rank 4 all 10 overlaps and moments 0..3 pass; normalized second-moment gap at tie: -33/2312 + 29*sqrt(65)/6936
+Rank 5: positive Gram, swap and 4 row sums checked. Perturbation rejected.
+Eigenspace diagnostic: rank 3 pass.
+Eigenspace diagnostic: rank 4 pass.
+Eigenspace diagnostic: rank 5 pass.
+Repeated eigenvalue control: whole-block tie restored.
