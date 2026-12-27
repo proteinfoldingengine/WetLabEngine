@@ -1,0 +1,3 @@
+# Coordinator replay follow-up · 27 December 2026 UTC
+
+Exact frozen verify.py SHA256 3e6d2f3263c389c4519b3fa64a569758b44194f0bc1cb2dc0e8cbd147df55ad4. First buffered 90-second attempt timed out, recorded in receipt e6cecc31c9656aa88c711d1c0bfb23b685d786cf. A subsequent 240-second-budget unbuffered run completed exit 0; exact cmp to frozen REPLAY.txt passed; SHA256 c2621664d34ea9166dc672fc0cba8e756cc748bcdef98afaca946da788339357. This is coordinator repetition of author verifier, not independent scientific proof. No domain or verifier changes; independent reviewer verdict separately recorded in [8126750438](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8126750438).
