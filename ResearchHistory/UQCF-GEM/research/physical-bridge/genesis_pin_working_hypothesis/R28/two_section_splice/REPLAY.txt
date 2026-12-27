@@ -1,0 +1,5 @@
+PASS fixed-fiber splice 3/4: 286 cells with full coverage and exact seam guards
+PASS exact same roots as ref326 switch center and ref320 tilted slice
+PASS missing, duplicated, and substituted-cell controls
+PASS six direct full-Gram point controls, exact anchors, two trace checks and rephase/permutation covariance
+PASS forced phase-reset rejects cubic target; both anchored phase signs occur in the connected fiber
