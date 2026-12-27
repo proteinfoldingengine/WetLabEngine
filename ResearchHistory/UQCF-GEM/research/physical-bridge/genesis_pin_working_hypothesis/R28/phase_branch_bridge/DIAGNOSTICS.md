@@ -1,0 +1,5 @@
+# Exploratory failures and certificate changes
+
+No exploratory optimizer output is used as a universal or exact feasibility test. The bounded continuation of the inherited positive branch toward v=0 has negative sampled factored slack on some knots. Near v=0 positive endpoint sections are already known from ref322. The direct large-negative continuation toward v=1 also encountered negative slack and coefficient bounds. The backward small-negative path supplied the second point direction near v=7/8. It is not certified as a section here. The deterministic fits, trial dual and premise-removal coordinate searches are included as diagnostic source.
+
+The first naive interval test used an inherited benchmark antipode margin 1/5; that numerical margin is too strong in the late slab, whose endpoints already refute it. Direct interval inversion and a subtractive dual also overestimated at small cells. The final proof uses the valid centered inverse lower envelope, subtracts the completed square by a separate Hessian lower bound, and uses margins 1/6 and 1/100. The failed approaches do not support a physical or chart-wide infeasibility conclusion.
