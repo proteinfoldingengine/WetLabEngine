@@ -1,0 +1,7 @@
+PASS continuous phase endpoint match, Cayley denominator positive
+POINT 7/16 envelope moving/antipode (True, True) direct True
+POINT 31/64 envelope moving/antipode (True, True) direct True
+POINT 17/32 envelope moving/antipode (True, True) direct True
+FIXED [17/32,23/32] 179
+MOVING [7/16,17/32] ('NOT CERTIFIED', (Fraction(139015, 262144), Fraction(278033, 524288)))
+PASS failed interval reproduced, midpoint excluded by both cuts 556063/1048576
