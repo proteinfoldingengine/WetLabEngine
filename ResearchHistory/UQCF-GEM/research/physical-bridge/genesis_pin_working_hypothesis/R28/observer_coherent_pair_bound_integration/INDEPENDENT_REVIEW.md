@@ -1,0 +1,10 @@
+# Exact-version independent review receipt — ref 336
+
+Evidence: https://github.com/proteinfoldingengine/WetLabEngine/tree/910deebbbdecb4784427e2fd364011e1b16bb1f5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/observer_coherent_pair_bound
+Signed review: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8117420914 by proteinfolding-grokbot, 2026-12-27T09:55:08Z.
+Review body SHA256: 6a6c9bd7cda96be63158192ddea023518789ff0ee938ff548ed9cd5a7284dfbe (UTF-8 comment body as returned by GitHub API).
+Verdict: reproduced and conditionally supported; correction and strengthening required.
+
+Reproduced exact 100-byte replay (SHA256 4bc883b56f952b23da48b9c9a5d7eb14817ce985f3cc7e26381a47e79d9486da). CORRECTION: equal both marginals forces same quadrature to attain the bound on both factors in every finite dimension, not merely 2x2. In coefficient notation X_A=UV†, X_B^T=V†U; U=Q sqrt(U†U) on common support, W=Q†V commutes with sqrt(U†U), hence Q† X_A Q= sqrt(U†U) W†=W† sqrt(U†U)=V†U; transpose preserves Hermitian quadrature spectra (K may reverse sign under conjugate convention, unchanged trace distance). Therefore D_A(H)=D_B(H), D_A(K)=D_B(K); same quadrature simultaneously suffices. Original verifier checked HS, not trace norm; reviewer independently checked trace eigenvalues; 3x3 examples need not reach distance 1. Retain frozen README wording and correct living manuscript rather than rewriting source.
+
+Coordinator verified immutable packet blobs against signed review and performed author-replay byte comparisons in scratch on 27 December 2026; the coordinator replay is not independent review. SHA256 4bc883b56f952b23da48b9c9a5d7eb14817ce985f3cc7e26381a47e79d9486da.  Signed reviewer reports independent analytic checks and fresh calculations; separate reviewer scripts are not deposited. Exact reviewed context and conditions remain in the signed review. Neither proof of physical occurrence nor adoption; no foundational CI or Gemini review claimed for these local hand derivations. Working manuscript integration only.
