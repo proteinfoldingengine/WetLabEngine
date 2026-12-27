@@ -34,7 +34,7 @@ assert poly==Q(1498,45)+Q(3,5)*t+Q(97,20)*t*t
 vals=[]
 for A0,B0 in [(1,1),(1,-1),(-1,1),(-1,-1)]:
  u=I*A0;v=I*B0;V=cols(u,v,s.conjugate(u),s.conjugate(v));G=gram(V)
- check(W,G);assert G.extract(perm,perm)==G.conjugate() and V[:,:3].det()!=0
+ check(W,G);assert matz(G.extract(perm,perm)-G.conjugate())==s.zeros(5) and V[:,:3].det()!=0
  vals.append(cubic(G))
  assert vals[-1]==(Q(184,5) if A0*B0==1 else Q(176,5))
 D=s.diag(1,I,-1,-I,1)
@@ -43,7 +43,7 @@ for T in [s.sqrt(Q(8,15)),-s.sqrt(Q(8,15))]:
  a=s.sqrt(AA);b=AB/a;assert z(b*b-BB)==0
  for sign in (1,-1):
   u=-T/4+I*sign*a;v=T/2+I*sign*b;V=cols(u,v,s.conjugate(u),s.conjugate(v));G=gram(V)
-  check(W,G);assert V[:,:3].det()!=0 and G.extract(perm,perm)==G.conjugate()
+  check(W,G);assert V[:,:3].det()!=0 and matz(G.extract(perm,perm)-G.conjugate())==s.zeros(5)
   # Frame equality plus exact cubic avoids brittle radical expansion
   assert matz(V*V.H-F.subs(t,T))==s.zeros(3)
   val=z(poly.subs(t,T));assert z(val-(Q(8072,225)+Q(3,5)*T))==0
