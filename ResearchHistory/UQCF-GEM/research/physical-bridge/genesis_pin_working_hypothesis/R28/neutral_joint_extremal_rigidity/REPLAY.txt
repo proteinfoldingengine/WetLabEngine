@@ -1,0 +1,22 @@
+Exact two-run receipt: frozen source 98161f8533af49fd03a1a4033e7687c8c090aad8, first proof/control checkpoint 91a7a739f8f83738f0e198a09725f81aba181620; original syntax error RED_1.txt preserved. Python3 / SymPy 1.14.0. Commands: python3 generate.py > records.json; python3 verify.py records.json; python3 generate.py > records2.json; cmp records.json records2.json; python3 verify.py records2.json; sha256sum records.json records2.json. Successful exit 0. 
+SymPy 1.14.0; source freeze 98161f8533af49fd03a1a4033e7687c8c090aad8 after preserved RED_1 syntax-only amendment. First exact matrix run completed; second launched, not yet reported at this checkpoint.
+6f9f25fd85ed8749673ba3fca38dd565b511ca3dbd85aec0b651bd7e3227a28c  SCOPE.md
+1d4141407f8c88edf994fa98de42d0f6bd7f1c980c6aad595a5608230e1fe498  generate.py
+4925a4620908f7d11b405c5e5d4d13b88da81923451db10f3e8975db018e8672  verify.py
+
+real	3m18.706s
+user	3m17.264s
+sys	0m0.756s
+independent scalar universe 36 matching records; 4 corrupted universes rejected; sha256 01d6099258c1c0f8d414d0d36127f21dd52c8e4ad1ff9e69b3e9b6e56eb8a317
+Exact independent scalar control (author-written) passed. Author replay, not peer review.
+
+Second run and byte-identical cmp succeeded:
+
+real	4m22.008s
+user	4m20.132s
+sys	0m0.794s
+independent scalar universe 36 matching records; 4 corrupted universes rejected; sha256 01d6099258c1c0f8d414d0d36127f21dd52c8e4ad1ff9e69b3e9b6e56eb8a317
+01d6099258c1c0f8d414d0d36127f21dd52c8e4ad1ff9e69b3e9b6e56eb8a317  records.json
+01d6099258c1c0f8d414d0d36127f21dd52c8e4ad1ff9e69b3e9b6e56eb8a317  records2.json
+
+36 bounded exact matrix records, independently authored scalar universe (not independent peer), 4 corrupted universes rejected in both runs, scope controls passed; no external scientific verdict. No Git operations or CI claimed.
