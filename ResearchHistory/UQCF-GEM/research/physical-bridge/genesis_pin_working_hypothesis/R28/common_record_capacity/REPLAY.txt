@@ -1,0 +1,15 @@
+Python 3.12.16, SymPy 1.14.0. Source retrieved at immutable committed SHA, Git blob and byte equality checked before execution. No randomness.
+Initial verifier verify.py frozen b159a439d97dea8e7cad57bec39dce6519eba753; blob c1297030ae764e56f8a2c4d76a5814ed6aa447c2, SHA256 df1b5719cf80f7ddb544f869384dd350398a1828a48bb007cfd4301c904637f4. Two initial runs exited 1, 102-byte stdout SHA256 889bfdd2d6c55d3dcbf09f644eb4a7964a434ec78a86b00a56731efd6697eca4, stderr SHA256 f564169190c46d02b5a6dc173f1ff5c78eb10a8f1425b07e5b5cd15c37c20404. Output:
+positive common distances: within 0, cross 1/3
+internal phase i common distances: within 0, cross 5/9
+AssertionError at line 54 checking (tstar+1/3).is_positive and (1/3-tstar).is_positive. Checked both are None (symbolic engine did not decide); no inequality failure established. Original retained. Revised exact verifier uses factorizations and already justified positive alpha bounds, and exact algebraic identities for interval interior and transported metric projectors.
+verify_exact.py frozen eaf69e809c255e8dad999a5f015e38f0edfb1000, blob 4d50f05943062fa2067b0247c3f4412d515f5680, SHA256 1787a5d53eeacb67720b1d388aaaa506e039f1617c8a6ccc459baaa4290ff0f0. Two matching ordinary python3 -u verify_exact.py runs on exact retrieved bytes, exit 0, stdout 411 bytes SHA256 f7740d163fe59cb089813717e1659d28691f1999a60a1345c9397733f85b947c:
+--- stdout ---
+positive common distances: within 0, cross 1/3
+internal phase i common distances: within 0, cross 5/9
+positive dual vector and exact Schur interval certified; rank-four boundary excluded
+rank-two cross fixture strictly positive, scalar-only capacity 0
+120 role permutations; rephase, exchange, conjugation, identity; four rejecting controls
+within both coarse groups D=0; across D=p, never 1; no exercised read
+--- end ---
+Author/coordinator exact checks, not independent scientific review. No CI or foundational stage closure claimed.
