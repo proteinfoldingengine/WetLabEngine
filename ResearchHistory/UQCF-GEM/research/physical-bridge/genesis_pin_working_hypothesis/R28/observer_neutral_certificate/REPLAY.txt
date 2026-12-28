@@ -1,0 +1,7 @@
+leaky Q: (1/2, 1/4, 1/4, 1/4, 1, 1/4)
+complex nonorthogonal: (sqrt(73)/10, 1/4, 73/100, 73/100, 73/100, 73/100)
+fixtures 20 covariance checks 40
+reject missing products: PASS
+duplicate-answer zero certificate: PASS
+reject phase/decoder-only rival outside premises: PASS
+All specified exact fixture checks passed; no physical occurrence tested.
