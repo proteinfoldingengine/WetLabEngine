@@ -1,0 +1,10 @@
+Python 3.13.5; SymPy 1.14.0.
+Two runs of python verify.py; cmp stdout files identical.
+Verifier SHA256 6a106aca8810c537eaeaf7f47d20c6502d57ba173e9093d204745fbc4ae5be87
+Scientific stdout SHA256 961192192e7311465cce133c7365de0ccd6d7de43cdf0afe67a5652f1f550e4a
+Initial exploratory verification used an implicit constant-decoder control; replaced it with explicit computation before the two final runs. Both initial replays also matched, no failed scientific run. Both implementations use SymPy; this is author checking, not independent review.
+--- scientific stdout ---
+loss fixed decoder 1/2,3/4,1,3/4
+never fixed decoder 1/2,1/2,1/2,1/2
+basis images 512 fixed law checks 32 complex Gram entries 16 damage controls 4
+same full endpoint density and identity composite on all 64 inputs; both nonconstant midpoints
