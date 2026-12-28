@@ -1,0 +1,19 @@
+# NECF exact supplementary replay
+Original scope b688fc64af15636542a3a5066dc6c50349893e37; resource amendment df84b09a8cb071ba9e25d736cb79d38217d39ba0.
+Environment Python 3.12.16, SymPy 1.14.0. Initial compiled generate.py/verify.py, original production interrupted after approximately 4 minutes, exit 130; zero bytes stdout/stderr, no records or second run. Original source and prospective RESOURCE_AMENDMENT.md preserved; initial failure is resource/coverage, not a rejecting mathematical result.
+Supplementary commands:
+python3 -m py_compile fast_matrix.py
+python3 fast_matrix.py > fast1.json
+python3 verify.py fast1.json
+python3 fast_matrix.py > fast2.json
+cmp fast1.json fast2.json
+python3 verify.py fast2.json
+wc -c fast1.json
+sha256sum fast1.json
+Exit 0; actual output:
+24 exact scalar records match; 4 corrupt universes rejected
+24 exact scalar records match; 4 corrupt universes rejected
+1818 fast1.json
+25bff60decc5221619aef74ec2bd5254daca97b48fd5e53bade34d14e542ded4  fast1.json
+
+Supplementary run confirms row compression, exact projector identities, overlap equality, noncommutation, row-only swap, isometry and projection defect, domain/degenerate checks. Full original explicit radical intertwiner and matrix-unit graph transport controls not completed; analytic proof establishes those properties independently of fixtures. The scalar verifier is separate author implementation, not independent review. No CI, Gemini or physical closure.
