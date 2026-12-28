@@ -1,0 +1,7 @@
+Python 3.12.16, SymPy 1.14.0. Commands python3 -u verify.py > run1.txt and run2.txt; cmp. Two matching local exact runs. No randomness. First number-field attempt verify_slow_first.py timed out after 85s (exit 124, stdout empty); retained. Code SHA256 506b6dbb438e6bfbd6225edbfbbeb42686b809b4520b6ad570cb3ebca8a543e2; first attempt SHA256 3d24a7f3392c886f2c900f64e364c03d47e7ea9fd0af00446fd4d1efc1c474d4; stdout 430 bytes SHA256 0dc1c05da6271fb47ed90d238e7ae57b6972028ff122d33f24ecfce54a11ffc0.
+--- stdout ---
+positive 31 positive minors; cross rank 1 exact commutant dimension 2 modular rank 12
+internal b/z phase i 31 positive minors; cross rank 1 exact commutant dimension 2 modular rank 12
+cross h/b phase 31 positive minors; cross rank 2 exact commutant dimension 1 modular rank 13
+120 role permutations x 3 fixtures; cross-rank invariance
+rephase/conjugation, exchange and stationary identity controls pass; no actual read or history
