@@ -1,0 +1,7 @@
+36 exact axial pairs. 12 commuting fixed, 24 noncommuting moved.
+Identity, stabilizer, spectral swap, repeated block and clock controls pass.
+The h reflection sends y to an orthogonal ray in the original frame.
+PASS 36 ordered pairs, 24 moved and 12 fixed under the specified update.
+PASS unitarity, composition, unitary and conjugation covariance, identity and phase.
+PASS complete records in either order and seven rejecting controls.
+PASS repeated-spectrum centralizer: rank 7, kernel diag(a,b,b).
