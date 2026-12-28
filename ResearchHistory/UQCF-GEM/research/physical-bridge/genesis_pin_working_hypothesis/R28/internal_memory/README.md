@@ -1,6 +1,6 @@
 # Can one distinction require a separate memory?
 
-F16/Q02-R28-INTERNAL-MEMORY · working R28 §5.10.15 · unnumbered analytical companion to [195] · GPT · 27 December 2026 Phoenix
+F16/Q02-R28-INTERNAL-MEMORY · working R28 §5.10.14.1 · unnumbered analytical companion to [195] · GPT · 27 December 2026 Phoenix
 
 **Result.** The stationary input of [§5.10.14](https://github.com/proteinfoldingengine/WetLabEngine/blob/d2b2567b8ff5ef5e7ce8b0dc4e750622c0055c35/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#51014-can-a-stationary-whole-require-ordered-records) already forces exactly one common bit across three separately variable families of answers. Any one family suffices. This is a precise sense in which an internal distinction can require a separate record. A record of an earlier occurrence requires more. Even a unique exact duplicate can belong to a pair exchanged by a symmetry of the complete specification. A stationary record does not by itself pick an original, a process of writing, a past, or a subject.
 
@@ -94,6 +94,8 @@ The unequal levels in §2 have a direction of detail. On the same stationary dis
 ## 6. Reproduction, limits and prior work
 
 [Prospective scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/1516457680125a12a1439642b1c82fc2ed09ccf3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/internal_memory/SCOPE.md) · [reservation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8134372373) · [initial freeze](https://github.com/proteinfoldingengine/WetLabEngine/commit/a42a96d03a6233c0b95286cae33876a9fb988688) · [failed check and repair](FIRST_RUN.md) · [corrected freeze](https://github.com/proteinfoldingengine/WetLabEngine/commit/2d0cb647402806b1b167de0c4b72205cdbfaf0cf) · [generation](generate.py) · [second construction](verify.py) · [complete table](records.psv) · [transcript](REPLAY.txt)
+
+The scope used the provisional number §5.10.15. [Concurrent work in #719](https://github.com/proteinfoldingengine/WetLabEngine/pull/719) had already selected that number. This study uses §5.10.14.1 under its direct parent, with the original scope and scientific tests preserved.
 
 Each binary response on four labels is a hexadecimal mask with low bit for label 0. The three masks run over all 4,096 triples. The common column gives the four agreed answers or a dash. Each last column encodes the set of ambient response triples by putting a bit at 4a+2b+c. Thus ff means all eight possibilities and 81 means only 000 and 111. Of 32 agreeing triples, 16 are nonconstant. They represent one bit up to reversal and eight arbitrary extensions for each polarity, because A has two unused labels and B one. All 16 give ff in the original model. None gives ff in the control, where two give 81. The first verifier run stopped on an accidental conversion of rational zero to floating point. The repair left every table byte unchanged. Both corrected runs agreed. Seven corruptions were rejected. The verifier also checks the two rational models for seven values of p, the marker graph, swap, moments, margins, all pair overlaps, joint weights and prediction errors. Proofs, not the finite enumeration, cover all p and the factor criterion.
 
