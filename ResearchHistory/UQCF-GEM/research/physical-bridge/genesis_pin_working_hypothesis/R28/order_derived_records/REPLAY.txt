@@ -1,0 +1,8 @@
+Python 3.12.16 / SymPy 1.14.0; two exact identical 362-byte runs
+verify.py SHA256 2c6dcc1cbc75722cb64efd6d82f0b0007092af983840fb568ed656caa0419768
+stdout SHA256 3168a4a0d8e74d3a31f8523ffc01736b24177ad6f8584154bed8a8673ddd2422
+all 120 permutations preserve 20 directed comparisons and four classes
+exact bounds: max residual > 1/120; middle > 1/60; inverse error > 1/120
+positive Gram: both b,z occupy three branches; opposite endpoint projections do not commute
+anchor deletion and orthogonal symmetry: strict singleton prefix lost
+identity preserves full Gram; exact retention is static
