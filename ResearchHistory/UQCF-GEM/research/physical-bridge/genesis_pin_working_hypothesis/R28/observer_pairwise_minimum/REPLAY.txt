@@ -1,0 +1,8 @@
+72 canonical exact fixtures; two marginal methods agree; 4 corruption controls rejected
+qutrit_blind: WA,WE,AE match=(True, True, True); D=1 vs 0
+qutrit_rational: WA,WE,AE match=(True, True, True); D=1 vs 527/625
+parallel: WA,WE,AE match=(True, True, True); D=1 vs 1
+independent: WA,WE,AE match=(True, True, True); D=1 vs 1
+qubit_reject: WA,WE,AE match=(False, False, True); D=1 vs 0
+one_dim: WA,WE,AE match=(False, False, True); D=1 vs 1
+All W-dephased WAE matrices match; qutrit blind full coherent WAE differs.
