@@ -1,0 +1,5 @@
+real symmetries 2 antiunitary 1 fixed_rank 1 / 2 probes 3
+conjugation exchange symmetries 2 antiunitary 1 fixed_rank 1 / 2 probes 3
+unitary-only swap symmetries 2 antiunitary 0 fixed_rank 2 / 4 probes 5
+asymmetric complex symmetries 1 antiunitary 0 fixed_rank 4 / 4 probes 5
+PASS; exact finite controls, not physical dynamics
