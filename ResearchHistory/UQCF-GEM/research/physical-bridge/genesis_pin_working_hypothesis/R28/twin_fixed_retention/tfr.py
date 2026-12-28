@@ -71,7 +71,7 @@ def direct(V):
         for j,x in enumerate(X.T):
             delta.append(sum(np.linalg.norm((I-P(x))@k@x)**2 for k in K))
             score+=sum(np.linalg.norm((L-w[j]*I)@k@x)**2 for k in K)
-        near(delta,[1-np.vdot(x,phi(P(x))).real for x in X.T])
+        near(delta,[1-np.vdot(x,phi(P(x))@x).real for x in X.T])
         near(score,(np.trace(adj(L)@L@phi(S))-2*np.trace(L@phi(T)).real+np.dot(w,w)).real)
         if n==0:near([score,*delta],0);score=0.;delta=[0.]*3
         if n:assert min(delta)>0 and score>0
