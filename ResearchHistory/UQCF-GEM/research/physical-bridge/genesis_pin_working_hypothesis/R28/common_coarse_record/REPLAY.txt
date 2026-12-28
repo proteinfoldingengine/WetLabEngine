@@ -1,0 +1,14 @@
+Commands: python -u verify.py > run1.txt; python -u verify.py > run2.txt; cmp run1.txt run2.txt. Python 3.12.16; SymPy 1.14.0.
+Local exact stdout SHA256 7f5207079130188b81533b053800df38dca1ff9f51dd5afedc7931c2a5934fa8
+Local verify.py SHA256 896df9dbb0da630ab7357c6c4789a2115e540c28b74ce549827079b07fcd928d
+--- stdout ---
+120 role permutations preserve class membership
+inherited phase 1 class components, shared dimension, coarse projectors (1, 1, 2)
+inherited phase I class components, shared dimension, coarse projectors (1, 1, 2)
+disconnected classes (3, 3, 8)
+orthogonal classes with supplied order (4, 4, 16)
+orthogonal common-witness tie: one class (no proper prefix)
+rank-loss control (1, 2, 4)
+identity preserved throughout; no read, prior access or physical succession
+--- failure history ---
+verify_slow_first.py: interrupted after >2 min, exit 130, zero bytes stdout; no result claimed. verify_fast_first.py: positive and complex fixture results 1,1,2, then AssertionError disconnected test at comparison of swapped tuple ordering. Diagnostics graph correct (3 components, 8 assignments); corrected reversal tuple order, same math. Two corrected runs matched.
