@@ -1,0 +1,18 @@
+# Exact replay receipt — flag context recovery
+Scope f614172a3f676c08b3857e339ee4af6d43664db9; proof daea646517d8f80bf96a01ddd16f62ad7ac09582; verifier bb7f6f288c9ca9aaccaab2206722e55b0dac7f22; independent small-coordinate controls 830b5a8f00d8b505c10c480b5c3e5a149bd8d5fd.
+Python 3.12.16, SymPy 1.14.0. `python3 -u verify.py > run1.txt` and same for run2.txt; both exit 0, byte comparison exact (872 bytes each); `python3 independent_controls.py > control.txt`, exit 0 (174 bytes). No random seed, no floating-point acceptance test; direct exact positivity via singleton and 2x2 Schur, rank2 leading minors. Code contains labeled diagnostic print statements after assertions, counts refer to inspected loop domains, not empirical events. The independent control implementation uses the corresponding three-ray subspace, not a separate reconstruction of full W. No independent external verdict, complete foundational stack or stage closure.
+
+e07773f7672db77c41e06ce6c2caf516a0043ae9afd89fee597b07d6376cc1ef  verify.py
+944d6a32c0d63113876fb3b3738ff27dceda91870333a64e0fe131c2036184ee  independent_controls.py
+aeff35af5fb4cf0666317dd4dbf06f049a9b77bda6d4754b2d57a77dd8a462fc  run1.txt
+aeff35af5fb4cf0666317dd4dbf06f049a9b77bda6d4754b2d57a77dd8a462fc  run2.txt
+9afab759ec30b153a5458288b158d398160acba352b6b5c1782ab25f8910d04b  control.txt
+real real phase: fixed original algebra blind; no normalized detector
+imag four cuts exact; singleton q=1/3; A supports neutral blind/nonzero imperfect contrast; zero mass rejected
+conj four cuts exact; singleton q=1/3; A supports neutral blind/nonzero imperfect contrast; zero mass rejected
+interior four cuts exact; singleton q=1/3; A supports neutral blind/nonzero imperfect contrast; zero mass rejected
+interior_conj four cuts exact; singleton q=1/3; A supports neutral blind/nonzero imperfect contrast; zero mass rejected
+singleton_phase four cuts exact; singleton q=1/3; A supports neutral blind/nonzero imperfect contrast; zero mass rejected
+rank2 outside aligned-equality theorem; boundary zero Schur and negative real infeasible
+PASS: 5 nonreal rank1 fixtures x 4 cuts; one real blind control; 120 role permutations, gauge/exchange/conjugacy; no physical history
+independent 3-ray coordinate control: q=1/3; common effect commute; exact eigenvalues 0,+/-norm; blind mass 1/2, complement gap sqrt(1/2); wrong sign/target/overlap rejected
