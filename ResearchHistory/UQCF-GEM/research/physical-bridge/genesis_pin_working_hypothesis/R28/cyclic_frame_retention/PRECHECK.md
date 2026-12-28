@@ -1,0 +1,3 @@
+# Pre-execution clarification for CFR
+
+The analytical lead now includes a resolvent sum of squares, using three shifts 1, 2, 3 solely as algebraic tests. The direct suite will compare both sides for identity and loss of frame retention. It will compare the same decoder for the identity and deletion controls. The symbolic check tests a proposed same-W completion from the smallest singleton eigenvalue and the triangle of its eigenvector component moduli, with target product (99+i√199)/300. These proposals arise from reasoning before any run. The original domain and rejection criteria stand. Intermediate exact arguments and computations are coordinator work and require separate independent review.
