@@ -169,8 +169,14 @@ def extras():
             assert roots_min(N,H)+ATOL>=float(F(cert[j][2]))
     # Equal row weights: reflection fixes S,T and moves individual projectors.
     X=np.vstack([psqrt((np.eye(3)+np.ones((3,3)))/2),np.zeros((2,3))]); S=X@adj(X)
-    v=unit(X.sum(axis=1)); U=I-2*P(v); near(U@S@U,S); near(U@(2*S)@U,2*S)
-    assert np.linalg.norm(U@P(X[:,0])@U-P(X[:,0]))>.1
+    v=unit(X.sum(axis=1)); U=I-2*P(v)
+    weights=np.sum(abs(adj(X)@X)**2,axis=1)
+    near(weights,1.5)
+    T=X@np.diag(weights)@adj(X)
+    near(T,1.5*S); near(U@S@U,S); near(U@T@U,T)
+    L=T@np.linalg.pinv(S,hermitian=True)
+    near(np.trace(adj(L)@L@U@S@U)-2*np.trace(L@U@T@U).real+np.trace(L@T),0)
+    near(1-abs(np.diag(adj(X)@U@X))**2,8/9)
     assert rejects(lambda:trace_budget([2*I]))==1
     return cert
 if __name__=="__main__":
