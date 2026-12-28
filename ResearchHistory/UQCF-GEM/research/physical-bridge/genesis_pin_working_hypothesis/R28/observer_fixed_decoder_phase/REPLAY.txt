@@ -1,0 +1,3 @@
+PASS 72 exact fixtures; tensor reconstruction and scalar contrast agree
+D^2 example: ['0', '1', '1/2', '1/2', '1/5', '4/5']
+Fixed decoder preserved; diagonal contrast invariant; two invalid-cut controls rejected
