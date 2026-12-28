@@ -1,0 +1,4 @@
+256 support masks; 4 exact valid context/decoder orientations; minimal 6 occupied cells
+exact vs blind D=1,0; success=1,1/2; W independent of X and A individually
+8 relabelings; duplicate, partial, skew-prior, inherited-target controls passed
+pure rank 1 vs diagonal rank 6; equal commuting statistics only; static pure rival identical full state
