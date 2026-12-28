@@ -1,0 +1,7 @@
+phase cases 256 relabel/conjugation checks 768
+D_squared 0 L_squared 1/4 count 64
+D_squared 1/2 L_squared 1/8 count 128
+D_squared 1 L_squared 0 count 64
+original coherent branch: D=0 L=1/2; phase-only rival D=1 L=0
+mixed-sector marginal control passed; diagonal global purity 3/16
+four rejecting controls passed
