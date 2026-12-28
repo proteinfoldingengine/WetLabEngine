@@ -1,0 +1,16 @@
+Python 3.12.16
+12d698adc0c4a1c34dcd64d47500297a33520e8dbec97eb2356d892731651cce  generate.py
+1ca1d3708b8b2464b4223134e207b417dcfed98b686892e11034669ba25af1f5  verify.py
+rows 1287 bytes 46086 sha256 537eb744c8862cb61d6144cdf373b351769da23107d31eff62174f21d05cdac3
+regimes [('baseline', 272), ('collision', 39), ('gain', 937), ('rank2', 39)]
+baseline equality 12
+REJECT missing
+REJECT duplicate
+REJECT substitution
+REJECT invalid t
+REJECT provenance
+REJECT wrong determinant
+REJECT false coverage
+B functions: (A,C) errors in quarters [((0, 0), 4), ((1, 0), 4)]
+matched spectra, margins, ten overlaps; A,B errors (0,3/11) (3/11,0) (3/11,3/11)
+rank four at 2/3: equal spectra locally, second bias PSD singular
