@@ -1,0 +1,19 @@
+t=1/2 c=0 s=1 D=0 fixed=1/2 Q=1/2 P=1/2
+t=1/2 c=1 s=0 D=1 fixed=1 Q=1/2 P=0
+t=1/2 c=3/5 s=4/5 D=3/5 fixed=17/25 Q=1/2 P=1/2
+t=1/2 c=4/5 s=3/5 D=4/5 fixed=41/50 Q=1/2 P=1/2
+t=1/2 c=-3/5 s=4/5 D=3/5 fixed=17/25 Q=1/2 P=1/2
+t=1/2 c=3/5 s=-4/5 D=3/5 fixed=17/25 Q=1/2 P=1/2
+t=1/3 c=0 s=1 D=0 fixed=1/2 Q=1/2 P=1/2
+t=1/3 c=1 s=0 D=1 fixed=1 Q=1/2 P=0
+t=1/3 c=3/5 s=4/5 D=3/5 fixed=17/25 Q=1/2 P=1/2
+t=1/3 c=4/5 s=3/5 D=4/5 fixed=41/50 Q=1/2 P=1/2
+t=1/3 c=-3/5 s=4/5 D=3/5 fixed=17/25 Q=1/2 P=1/2
+t=1/3 c=3/5 s=-4/5 D=3/5 fixed=17/25 Q=1/2 P=1/2
+t=2/3 c=0 s=1 D=0 fixed=1/2 Q=1/2 P=1/2
+t=2/3 c=1 s=0 D=1 fixed=1 Q=1/2 P=0
+t=2/3 c=3/5 s=4/5 D=3/5 fixed=17/25 Q=1/2 P=1/2
+t=2/3 c=4/5 s=3/5 D=4/5 fixed=41/50 Q=1/2 P=1/2
+t=2/3 c=-3/5 s=4/5 D=3/5 fixed=17/25 Q=1/2 P=1/2
+t=2/3 c=3/5 s=-4/5 D=3/5 fixed=17/25 Q=1/2 P=1/2
+PASS: 18 exact fixtures; coherent WE collisions; two marginal algorithms; relabel/conjugation, wrong-decoder and dephasing controls
