@@ -1,0 +1,12 @@
+# Author exact bounded replay
+Scope 9d583aace49ce1968c0507ff4fe13944d8b22191. Python 3.12.16, SymPy 1.14.0. Two local deterministic runs capped 120s each, both exited zero and byte identical. No seed, no simulation, no inherited CI or independent review claim. 
+verify.py SHA256 3def3cf4d39bbf543da8a1199bb0afff4dcff76c054a6682b8baa223c0210b5b
+Both stdout SHA256 9837e1259c662665a557f56179e2e33d516b7f3d9701f8ba9db5feb3d27f5d6c
+STDOUT:
+12 exact support fixtures: conjugate g, three cuts, fixed-rule label exchange, separate phase gauges.
+PSD, fixed marginals, H/full neutrality, H factorization and algebraic full optimum verified.
+g=i/3, q=1/3: ('sqrt(2)/3', 'sqrt(6)/3', '2*sqrt(2)/3', '3/4', '1/4', '1/8', '3/8', '2/3')
+All 12: CCW fixed binary witness gap strictly below global T; new joint gap equals T.
+Wrong support / nonneutral column, three invalid premises, four corrupt records rejected.
+Digest ebe2b686a201e61024a391ebe7a8a220e25bdebce59f3621ce5f8a8d9e84ef45
+No physical operation or prior access inferred.
