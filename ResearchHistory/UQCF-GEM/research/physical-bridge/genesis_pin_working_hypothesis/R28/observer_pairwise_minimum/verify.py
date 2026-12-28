@@ -40,6 +40,7 @@ def flat(i,dims):
     x=0
     for a,n in zip(i,dims): x=x*n+a
     return x
+
 def reduce_matrix(rho,dims,keep):
     rem=tuple(i for i in range(len(dims)) if i not in keep); kd=[dims[i] for i in keep]; rd=[dims[i] for i in rem]
     ks=indices(kd); rs=indices(rd)
