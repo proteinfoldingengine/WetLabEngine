@@ -66,7 +66,7 @@ def quantum():
         u,w=(r,0,0,1),(0,1,1,0)
         neg=mat(lambda i,j:F(u[i]*u[j]+w[i]*w[j],d))
         grams=[]
-        for state,loss in [(pos,0),(neg,q)]:
+        for state,loss in [(pos,F(0)),(neg,q)]:
             assert rev(state)==state
             assert margin(state)==margin(rev(state))==((p,0),(0,q))
             power=state
