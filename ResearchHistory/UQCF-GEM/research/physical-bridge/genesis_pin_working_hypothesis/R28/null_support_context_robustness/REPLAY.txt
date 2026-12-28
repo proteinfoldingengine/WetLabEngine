@@ -1,0 +1,8 @@
+python3 generate.py > records.json
+python3 generate.py > second.json
+cmp records.json second.json
+python3 verify.py records.json
+PASS 27 exact ordered rows, four corrupted universes rejected
+2629 records.json
+d9cf9404ca96205aac0195f71f758c38a6257d27b62e1ef6774bc65d81081f1a  records.json
+All commands exited 0; frozen scope/source 8218d1054a9f1b788ff2b9a769b830d50fcfcc85. Independent review pending.
