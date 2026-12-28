@@ -1,0 +1,17 @@
+3.12.16 2.3.5
+matched controls 36
+144 independently reconstructed rows
+REJECT missing
+REJECT duplicate
+REJECT substitution
+REJECT invalid t
+REJECT wrong value
+REJECT provenance
+REJECT coverage
+     36 2|3|1
+    108 3|3|1
+24a1c397c7892d7e28b94b08a8046065ed4249567a48ec7ad4a3f1dd2f157a6b  direct.py
+da4aed32210a9ada7830c9a75f5f86f4458bbdd1aa9ad58cd1975bafc04cceca  verify.py
+45dedf22a80ff70c3010c4c70b6509316721ad7f45c3ed628d79feab92c91d40  1.psv
+b8df727ddf7ff2d278992124180907ac2e5bc2d57b9c5bc7a110d6688b1005b2  1.err
+b0be994351fc0d2fd2cea641f5a69622162ff4d7be587a2bb77bb773eacba1da  1.log
