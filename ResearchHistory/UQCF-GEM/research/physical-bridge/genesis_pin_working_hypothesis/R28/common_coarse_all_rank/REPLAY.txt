@@ -1,0 +1,8 @@
+F16/Q02-R28-COMMON-COARSE-ALL-RANK
+Python 3.12.16 / SymPy 1.14.0. No seeds or sampled trials; finite symbolic branch identities and exact fixtures. Two matching runs, stdout length 497 bytes, SHA256 73703afc65f8a0e2ebfb479442c6af6e1a271af80c17ab3f7eef10f463efbde7. verify.py SHA256 0104a6389994f1825f01e03078e47dd69d51a92c0a8613078a57f001c791cbd6. First exploratory exact Schur sign calculation and initial complete verifier succeeded; no failed execution observed. Author checks only. No numbered-stage closure or foundational CI claimed.
+
+symbolic phase branches: t=2 or 2/17; neither admissible; perpendicular residual products incompatible
+rank-four W: B positive definite, Schur diagonal positive, cos in (-1,1), determinant zero; positive-phase full rank control
+B determinant 4/9 ; Schur diagonals -1 + sqrt(2) , -4/5 + 2*sqrt(10)/5
+rank-four relaxed cross-overlap control: shared projector onto e4, count 8 ; exchange, rephase and unitary transport agree
+PASS (author exact algebra and controls; no history or independent review)
