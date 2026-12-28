@@ -11,7 +11,7 @@ def require_mat(A,B): assert all(eq(x) for x in A-B)
 r=S.Matrix([1,0,0]); Q=r*r.T
 p=[S.diag(0,1,0),S.diag(0,0,1)]
 E=[P+Q/2 for P in p]
-patterns={"single":((R(1),),(R(1),)),"unequal":((R(1,3),R(2,3)),(R(1),)),"zero_split":((R(1,4),R(3,4),R(0)),(R(1,6),R(1,3),R(1,2))}
+patterns={"single":((R(1),),(R(1),)),"unequal":((R(1,3),R(2,3)),(R(1),)),"zero_split":((R(1,4),R(3,4),R(0)),(R(1,6),R(1,3),R(1,2)))}
 def vec_prob(J,u): return simp(S.expand_complex((u.conjugate().T*J*u)[0]))
 def tv(a,b): return simp(sum(S.Abs(simp(x-y)) for x,y in zip(a,b))/2)
 def pos(J,i):
