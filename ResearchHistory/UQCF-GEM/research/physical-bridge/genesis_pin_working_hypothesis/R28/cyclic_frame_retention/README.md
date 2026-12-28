@@ -1,0 +1,69 @@
+# When do aggregate constraints force each individual record to survive?
+
+F16/Q02-R28-CYCLIC-FRAME-RETENTION (CFR), geometry · 28 December 2026 UTC · proposed companion to [195] in [#395](https://github.com/proteinfoldingengine/WetLabEngine/pull/395). [Reservation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8162320824) · [working parent](https://github.com/proteinfoldingengine/WetLabEngine/blob/b38037003dd427ac0e169682832c95188276f4ed/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [FCR](https://github.com/proteinfoldingengine/WetLabEngine/blob/3c84dd12e5a9b68f9ffa385e709c16b5986c197d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/flag_context_recovery/README.md) · [CPR](https://github.com/proteinfoldingengine/WetLabEngine/blob/c8d66c4be6cfa148a57c8104c489d82683200395/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/common_phase_rigidity/README.md) · [CPR review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8161607905).
+
+## Setting and answer
+
+Use finite complex QM. Retain the strict rank-one cross geometry of §5.10.16.15. The squared overlaps W of the three singleton rays have off-diagonal entries 4/5, 1/2, 2/5 in positions 12,13,23. Each has squared overlap 1/3 with each twin, whose mutual squared overlap is 1/9. The full five-ray complex Gram is positive definite. Row signatures select each singleton role and the unordered twin pair. Write Y for the three singleton columns x_j, P_j for their projectors, A for their span and H its orthogonal complement in the occupied V. Use the same letters for the projectors. S=YY† is their unordered sum, generally unequal to A. Align the twin representatives so their A projections agree, √q r, with unit r and 0<q<1. The aligned twin product g is nonreal. The normalized H projections are u,v with 0<s=|⟨u,v⟩|<1, d=√(1−s²).
+
+As in §5.10.16.38 supply one jointly PSD five-by-five block comparison B_ij with Tr B_ij=⟨x_j,x_i⟩ for all five labels. Since these vectors are a basis, a single CPTP assignment Φ(|x_i⟩⟨x_j|)=B_ij exists by the basis congruence or by the factorization in CPR. This mathematical consistency assumption is stronger than separate output positivity. Express Φ by Kraus matrices K_i with ΣK_i†K_i=I. No unitality, realized transformation, added physical state or transition is assumed. A channel description would not on its own prove global preservation. Here all original overlaps are retained in the joint factorization, which is isometric, and the original whole remains available unchanged.
+
+**Result.** Fixing S and the shared ray P_r suffices precisely when r is cyclic for S on A. Both outcomes occur at the very same W. A different pair of aggregates intrinsic to these singleton roles gives an exact scalar test independent of cyclicity. Its saturation is an additional premise equivalent here to fixing the three projectors. This reduces the comparison data needed, without deriving retention from W.
+
+## 1. Cyclicity is the exact dividing line
+
+Let C=span{r,Sr,S²r}. It reduces S by self-adjointness and Cayley–Hamilton on A. Suppose Φ(P_r)=P_r. Purity and trace preservation permit a change of Kraus coordinates with K_0 r=r and all other K_i r=0. Put D_i=K_i−δ_i0 I. For any t>0 and v_t=(S+tI)⁻¹r,
+
+    ⟨v_t,(Φ(S)−S)v_t⟩ = Σ_i ||S^(1/2) D_i† v_t||² + t Σ_i ||D_i v_t||².
+
+Expand Φ(S)−S into its quadratic term and D_0 S + S D_0†. Use Sv_t=r−t v_t, D_0 r=0 and D_0+D_0†=−ΣD_i†D_i. Thus Φ(S)=S forces every D_i to kill every v_t. Even a nonpositive sum of the three left sides for distinct positive shifts suffices. These vectors span C: project r onto the distinct active eigenspaces of S and use the Cauchy matrix 1/(λ+t). Any linear combination of m≤3 such reciprocal functions vanishing at three distinct positive shifts has a numerator of degree at most m−1, so is identically zero and all residues vanish. Consequently Φ fixes every operator on C. This argument does not require knowing a Kraus representation physically.
+
+If C≠A, split A into C and A⊖C and erase cross terms between them while leaving H intact and separated. This positive trace-preserving pinching fixes S and P_r. Some singleton has components in both pieces. Otherwise all must lie in C since ⟨r,x_j⟩ is nonzero for every j, contradicting that they span A. That projector changes. This example retains both original H readings. Hence the iff concerns what **every** admitted comparison forces.
+
+Even an arbitrary unitary mixture can be excluded as an explanation for some kernels at D=d in the noncyclic case. Use C, A⊖C and the two sign rays of Z=(P_u−P_v)/d as four sectors. Multiply sector corners by the Gram correlations of the unit flags (1,0), (1,1)/√2, (0,1), (1,i)/√2. This is the [credited Li–Tam construction used in CPR](https://github.com/proteinfoldingengine/WetLabEngine/blob/2e3a5218ada13d0001921d0850e46048e76fee4f/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/common_phase_rigidity/ATTRIBUTION.md). The flags span two dimensions, their projectors span the four real Hermitian directions, and the correlation is extreme: any two PSD summands of its midpoint decomposition are supported on its range and the four fixed diagonal equations determine their Hermitian coefficient matrices uniquely. Every ray inside each sector is fixed, forcing each unitary in any mixture to be scalar there. The rank-two extreme correlation cannot be a convex sum of rank-one phase matrices. This preserves S, P_r, Gram traces and sign populations. It does not require the neutral reading N=s.
+
+## 2. Same W, different answers
+
+Take the real positive-entry singleton Gram G with diagonal 1 and off-diagonals a=√(4/5), b=√(1/2), c=√(2/5) in the order above. Its leading minors are 1, 1/5 and 1/10. Put e=(1,1,1)ᵀ. The common cross column h=Y†(√q r) gives q=h†G⁻¹h. Since Y†S=G Y†, cyclicity is exactly independence of h,Gh,G²h. For h=e/√3 the determinant before normalization is ±2(a−b)(a−c)(b−c)≠0.
+
+Keep G. Let p be the root in (0.9013,0.9014) of p³−1.7p+0.8=0, set X=p². The polynomial is det(G−I+pI), has opposite endpoint signs and is increasing there. The adjugate is rank one with positive diagonal X−0.4, X−0.5, X−0.8. Its first-row off-diagonals bc−ap, ac−bp are negative. Thus an eigenvector at 1−p is proportional to (m,−n,−k) with m,n,k the positive square roots of these diagonal entries. Their bounds (0.642,0.643), (0.558,0.560), (0.110,0.112) ensure a strict triangle. Choose unit complex y,z with ny+kz=m, e.g. Re y=(m²+n²−k²)/(2mn), Im y positive, z=(m−ny)/k. Set h=(1,y,z)ᵀ/√3 for both columns. It is orthogonal to this eigenvector, so C is proper. Rephasing singleton representatives to align the cross column also transforms G and leaves this rank unchanged.
+
+For completeness let R=h†Gh. Expanding the triangle gives
+
+    R = 1 + [a(X−.1)/(mn) + b(X−.7)/(mk) + c(.9−X)/(nk)]/3 > 2.24.
+
+Use .8123<X<.81253 and a>.894, b>.707, c>.632. The two remaining eigenvalues have sum 2+p and product X+p−.7 by the characteristic polynomial. On their span the inverse is ((2+p)I−G)/(X+p−.7), giving q=(2+p−R)/(X+p−.7)<13/20. In both examples take g=(99+i√199)/300. Its modulus is 1/3. The Schur determinant 8/9−2q(1−Re g)>0 and 1−q>0 give full rank. For the positive case q=(13−4√5−2√2)/3. Both completions therefore realize the same W, g and unordered roles with opposite cyclicity outcomes. They do **not** have the same full complex Gram. The comparison holds within each completion separately.
+
+## 3. A second aggregate removes the cyclicity exception
+
+After the initial test, consider the permutation-invariant sum
+
+    T = Σ P_j S P_j = Σ w_j P_j,     w_j=Tr(P_j S) ∈ {23/10,22/10,19/10}.
+
+These weights are fixed by W. With S⁺ inverse on A and zero elsewhere put L=T S⁺. Since Y†S⁺Y=I, Lx_j=w_j x_j and L vanishes on H. L need not be Hermitian. Define a real statistic of two output aggregates
+
+    E = Tr[L†L Φ(S)] − 2 Re Tr[L Φ(T)] + Tr[T S⁺ T].
+
+Using LS=SL†=T, LSL†=TS⁺T and trace preservation yields
+
+    E = Σ_i ||(L K_i − K_i L) S^(1/2)||_HS²
+      = Σ_ij ||(L − w_j I) K_i x_j||² ≥ 0.
+
+If E=0 every K_i x_j lies in the simple w_j eigenspace, precisely the ray x_j. No leakage to H is possible. Trace preservation fixes each projector. Conversely a fixed pure output forces every Kraus image of its input to be collinear, hence E=0. Connected overlap then forces a common Kraus coefficient vector by equality of inner products, so Φ is identity on the full algebra on A. Equivalently, preserving S and T gives E=0 by substitution, and pointwise preservation fixes both. This proof also works for any independent family with distinct nonzero weights. It needs no P_r retention premise, explicit subsystem or preferred order. The score uses two calibrated aggregate comparisons, with the real part corresponding to the Hermitian part of L. It does not assert availability of a single physical readout.
+
+**Audit.** The pair S,T already encodes the rays via L. Thus the scalar condition is an equivalent certificate in this class, not weaker underlying information or an independent reason to impose it. For a tied-weight control take singleton Gram (I+ee†)/2, with e the all-ones column. All weights coincide and reflection about the symmetric eigenline preserves S,T while moving the three rays. A single positive aggregate supported on A cannot generally force pointwise retention even at D=d. A comparison can pinch A from H, replace the A input by its trace times the normalized aggregate, and leave H unchanged. A common CP assignment is essential to the squares proof. Arbitrary independent positive outputs do not establish that premise.
+
+## 4. Implication for prior access
+
+Under either sufficient condition, CPR applies if the signed contrast D=Tr[Z(B_bb−B_zz)]/[2(1−q)] also equals d. One phase ensemble then accounts for all 25 blocks. Restoring N=s as in CPR locks the two sign phases. The [observer FGPCO packet](https://github.com/proteinfoldingengine/WetLabEngine/blob/79fc8583af3e05bb2513a52f008d048dbc5dc9bc/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/observer_full_gram_phase/README.md) exhibits a common phase orbit even at unchanged Gram. The [initiation countermodel](https://github.com/proteinfoldingengine/WetLabEngine/blob/06d23a5f2ec3b20efe74ab641953493b5445df37/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/prior_access_rivals/README.md) addresses matched endpoint data. Here the same unchanged whole with no prior read satisfies the identity comparison, and comparing a static kernel adds no occurrence predicate. No claim that the specific endpoint loops realize all kernels. On the original fixed carrier the A conditionals are identical for every effect, whereas the H rule has imperfect success (1+d)/2 above one half. Failure of one rule to beat guessing is weaker than total blindness. Neither a retained answer copy nor a static capability difference establishes earlier independent access. Relabeling, b/z exchange with sign reversal, unitary transport and conjugation preserve the tests. At rank loss, mismatched cross columns or vanishing pair contrast the FCR/CPR implications need separate analysis.
+
+For broader context see Koashi and Imoto, [What is Possible Without Disturbing Partially Known Quantum States?](https://arxiv.org/abs/quant-ph/0101144). Their state-preservation framework predates this application. No claim of priority for fixed-point theory or matrix methods. Next test whether an independently required compatibility relation forces the score to vanish without supplying the equivalent aggregate data. An explicit witness of E>0 preserving that relation defeats the proposal. A positive occurrence claim would still need a reason to exclude the never-read interpretation.
+
+## Reproducibility and status
+
+[Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/711b1dc21e67ee608713cb366442aa5cfed1b2a1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/cyclic_frame_retention/SCOPE.md), [direct and symbolic freeze](https://github.com/proteinfoldingengine/WetLabEngine/tree/ffd8a6a0f5499cdc87308e2db8c316cf03ae6d5e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/cyclic_frame_retention), [second scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/201c551c684b94c894dc1625a65f19ba9c940385/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/cyclic_frame_retention/FRAME_TEST_SCOPE.md), [supplement freeze](https://github.com/proteinfoldingengine/WetLabEngine/blob/95558011ee6b29e80342e5105efc5d296b658540/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/cyclic_frame_retention/frame.py). From this directory under CPython 3.12.16, NumPy 2.3.5, SymPy 1.14.0, assertions enabled:
+
+    (python3 -I direct.py && python3 -I exact.py) | diff - REPLAY.txt
+    python3 -I frame.py | diff - FRAME_REPLAY.txt
+
+Both local passes per suite agreed bytewise. See SHA256SUMS. First suite 144 representations of six products, 432 comparisons. Second suite adds the triangle completion, 168 representations and 1,008 comparisons. These are repeated descriptions and controls, not separate experiments. Direct basis and independent Gram moments, exact rational interval checks, and a separate least-squares basis residual check the constructions. Each suite rejects six corruptions or inadmissible inputs. The four-sector obstruction uses a proof and a projector-span check, not an exhaustive channel search. No independent verdict at freeze, inherited Actions certification, physical validation, adoption or scientific merge claimed.
