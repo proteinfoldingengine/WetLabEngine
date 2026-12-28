@@ -1,0 +1,14 @@
+Reference environment: Python 3.13.5
+Commands: python3 -I verify.py > run1.txt; python3 -I verify.py > run2.txt; cmp run1.txt run2.txt
+verify.py SHA256 21a121f7bbc18d915eeaf71971c6fc4b7711ff4c6b53a023cfa660001e0d2ecd
+stdout bytes 457; SHA256 012a01c51bc47c6a396a3958f5e2f70ac92e6df8ddf19127b0e3ffe98c0a8283
+--- scientific stdout ---
+matrices 3003 equal_margins 159 marginal_vectors 28
+equal_margin_monotone 28 all_diagonal True
+equal_margin_nonzero_tight 11 unequal_margin_monotone_nonzero 434 tight_TV 22
+all marginal ascent maxima and quantile rotations exact
+identity p q u d tv drift (2, 2, 2) (2, 2, 2) 0 0 0 0
+cycle p q u d tv drift (2, 2, 2) (2, 2, 2) 4 2 0 0
+reverse p q u d tv drift (2, 2, 2) (2, 2, 2) 2 4 0 0
+unequal p q u d tv drift (3, 2, 1) (2, 2, 2) 2 0 1 2
+damage rejects 4
