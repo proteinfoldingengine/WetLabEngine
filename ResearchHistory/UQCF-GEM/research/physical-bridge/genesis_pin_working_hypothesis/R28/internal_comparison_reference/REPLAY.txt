@@ -1,0 +1,9 @@
+p,q = 3/4 7/10 interchanged pairs: 3, joint score -1, target-only score +1
+p,q = 3/4 3/4 interchanged pairs: 3, joint score -1, target-only score +1
+Exact reference tests: 576 all pass
+Rejected ambiguous triple
+Rejected wrong sign
+Rejected missing record
+Rejected duplicate record
+Rejected substituted record
+Commuting signs interchangeable on the same state. Identity admissible.
