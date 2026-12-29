@@ -1,0 +1,7 @@
+n 2 B parity True single cases 192 pair cases 240 pairs 15 least-source pairs 1 size ties 6
+n 2 B parity False single cases 192 pair cases 240 pairs 15 least-source pairs 15 size ties 6
+n 4 B parity True single cases 5120 pair cases 11520 pairs 45 least-source pairs 1 size ties 15
+n 4 B parity False single cases 5120 pair cases 11520 pairs 45 least-source pairs 45 size ties 15
+PASS. 17072 original assignments and 17072 controls. Exact matrices for n=2.
+Three noise weights. Pair margin 1/2 at RT and 0 elsewhere before noise.
+No physical history inferred.
