@@ -1,0 +1,9 @@
+3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ] 2.3.5
+252 rows verified by independent Gram formulas. Dropped-edge test checks joint failure only.
+Rejected missing row, reversed order, wrong mask and false score.
+252 rows verified by independent Gram formulas. Dropped-edge test checks joint failure only.
+Rejected missing row, reversed order, wrong mask and false score.
+65097da9daaa38c1e6674ff715d6a441fb9d6c5d1528c7a85b64d594b80e9929  direct.py
+54e8f7f49e74f266a314f90fb28150cfb715e862d854315a8d6577be1f6ed8f7  verify.py
+9c205559f9927208970942aa0fd0a91630f3440f46abf78fd0d85d9c35712e0e  records.psv
+9c205559f9927208970942aa0fd0a91630f3440f46abf78fd0d85d9c35712e0e  second.psv
