@@ -1,0 +1,9 @@
+Original endpoint check used Python integers 0 and 1. Dividing by 3 produced a Python float on the comparison side. Replacing those endpoints with SymPy integers restored exact comparison. No mathematical inputs changed. The initial trace is reproduced below with the scratch path removed.
+
+Eight sectors, common multiplicity 128. Deficit sums: [0, 1, 1, 2, 1, 2, 2, 3]
+Balanced coherent witness: charpoly = lambda^6 (lambda^2-t), each deficit t/3.
+Traceback (most recent call last):
+  File "stasis.py", line 39, in <module>
+    assert d**2==z and e==[z/3]*3
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
