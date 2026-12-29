@@ -1,0 +1,8 @@
+First run on Python 3.12.16 with SymPy 1.14.0, verify.py via stdin. After the independent word-table equality check the count display tried to add symbolic Booleans.
+Traceback (most recent call last):
+  File "<stdin>", line 61, in <module>
+  File "sympy/logic/boolalg.py", line 249, in _noop
+    raise TypeError('BooleanAtom not allowed in this context.')
+TypeError: BooleanAtom not allowed in this context.
+
+Correction to display only: replace sum(len(w)==k and d>0 for w,d in rows) with sum(1 for w,d in rows if len(w)==k and d>0). No test changed.
