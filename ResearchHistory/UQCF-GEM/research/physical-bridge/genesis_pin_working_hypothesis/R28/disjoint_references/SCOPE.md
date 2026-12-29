@@ -1,0 +1,11 @@
+# Disjoint reference test plan
+
+F16/Q02-R28-DISJOINT-REFERENCES · analytical companion to [195] · working R28 §5.10.14.12 · 29 December 2026
+
+Parent [§5.10.14.11](https://github.com/proteinfoldingengine/WetLabEngine/blob/e39930b008bc52966e30a6827db98dad6e955ccd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101411-can-the-relationships-supply-their-own-comparison-reference), e39930b008bc52966e30a6827db98dad6e955ccd. Test the same §4.11 quartet without extra states or labels. Compare the real vector spaces of Hermitian outputs fixed by every unitary preserving each input subset as an unordered set. Require exact equality on the given carrier. Separate this mathematical test from an identification of distinct physical moments.
+
+**Question.** Can two disjoint groups recover an oriented operator, and does it discriminate an untouched member or compel a change? To avoid counting an input as its own prediction, report separately every split leaving at least one member unused. Do not prescribe a particular partition.
+
+**Exploration disclosed.** Algebra already suggests a common direction from centered squares when p>q and its loss at p=q. A blanket no-go at equal weights would overlook the singleton leaf versus complementary triple, since the triple reconstructs the singleton. We expect these three full-coverage controls to be exceptional. The common sector direction might be blind to every unused leaf sign. Only the following checks are prospective.
+
+**Domain and stopping rule.** Prove or refute the exact intersection classification for all 0<q≤p<1. Enumerate each unordered pair of disjoint nonempty subsets of the four existing matrices, with no omitted cases. At (p,q)=(3/4,7/10) and (3/4,3/4) compare the analytic predictions to exact independent linear algebra. Construct the generated matrix algebras or double commutants and enforce the actual exchange or cycle symmetries. Cross-check the universe via independent enumeration. Test deletion, permutation, common conjugation, target reversal, identity and equal magnitudes. Reject missing, repeated, substituted and wrong-value rows and at least one proposed overclaim. Preserve actual failures. Stop after proof and these checks. No numbered closure, physical process, adoption, or empirical claim.
