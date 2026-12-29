@@ -1,0 +1,9 @@
+Eight sectors, common multiplicity 128. Deficit sums: [0, 1, 1, 2, 1, 2, 2, 3]
+Balanced coherent witness: charpoly = lambda^6 (lambda^2-t), each deficit t/3.
+D = 0 deficits [0, 0, 0]
+D = 1/3 deficits [1/27, 1/27, 1/27]
+D = sqrt(2)/2 deficits [1/6, 1/6, 1/6]
+D = 4/5 deficits [16/75, 16/75, 16/75]
+D = 1 deficits [1/3, 1/3, 1/3]
+Rejected wrong sign, wrong weights, wrong trace and wrong rank.
+Without spectrum: pure vector in original joint block has zero deficits and D = 127/128
