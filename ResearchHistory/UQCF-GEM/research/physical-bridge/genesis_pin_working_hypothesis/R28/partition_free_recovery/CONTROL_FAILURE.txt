@@ -1,0 +1,21 @@
+Initial control failure before publication
+
+Run the original check by removing the five lines starting with "# Check independence BEFORE" through "assert len(signatures)==8" in verify.py. Output through the range controls was identical. The malformed exterior triple was accepted because appending the two record tags made the generators independent. The corrected verifier rejects the malformed input before appending the tags. This corrected the validation routine. No model, theorem or range changed.
+
+Python 3.12.16
+2U: 256 orthogonal columns, squared norm 4. All 768 intertwining checks passed.
+Deleting CX(3,8) rejected.
+original least sets as masks [782, 781, 779, 775, 224, 208, 176, 112, 15, 15]
+original min 4 joint bits across 256 subsets [(0, 240), (2, 16)]
+split least sets as masks [306, 305, 712, 708, 483, 467, 700, 636, 51, 204]
+split min 8 joint bits across 256 subsets [(0, 225), (1, 30), (2, 1)]
+five min 5 joint bits across 256 subsets [(0, 222), (1, 25), (2, 9)]
+six min 6 joint bits across 256 subsets [(0, 228), (1, 24), (2, 4)]
+seven min 7 joint bits across 256 subsets [(0, 216), (1, 37), (2, 3)]
+eight min 8 joint bits across 256 subsets [(0, 225), (1, 30), (2, 1)]
+Traceback (most recent call last):
+  File "verify.py", line 156, in <module>
+    reject(lambda:words([P[0],P[0],P[2]]))
+  File "verify.py", line 102, in reject
+    raise ValueError("undetected corruption")
+ValueError: undetected corruption
