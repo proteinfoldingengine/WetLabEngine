@@ -3331,7 +3331,7 @@ All 386 marginal states on at most four labelled sites agree in corresponding co
 
 ##### 5.10.14.9 Which existing constraint would the unchanged state violate?
 
-**F16/Q02-R28-STASIS-DEFECT · analytical companion [195] · Independent review pending.** None of the three defining relationships excludes the unchanged state. At the same spectrum, keeping all three correlations exact singles out the original density matrix. This is a statement about fixed operators. No dynamical conservation law for them is assumed.
+**F16/Q02-R28-STASIS-DEFECT · analytical companion [195] · [Grok reproduced and conditionally supported the proof](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8202595452).** None of the three defining relationships excludes the unchanged state. At the same spectrum, keeping all three correlations exact singles out the original density matrix. This is a statement about fixed operators. No dynamical conservation law for them is assumed.
 
 Write P for the joint positive-sign projector of §5.10.14.8 and τ=P/128. For an isospectral comparator σ=Q/128 put eᵢ=Tr(σ(I−gᵢ)/2) and D=‖σ−τ‖₁/2. The sines of the principal angles between the two ranges have mean D and mean square q=Tr(σ(I−P)). Counting negative signs on each simultaneous eigenspace gives
 

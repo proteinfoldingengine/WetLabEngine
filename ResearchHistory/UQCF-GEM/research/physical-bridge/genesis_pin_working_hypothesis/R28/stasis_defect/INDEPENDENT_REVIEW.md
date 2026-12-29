@@ -1,0 +1,9 @@
+# Independent review of the stasis test
+
+29 December 2026 · F16/Q02-R28-STASIS-DEFECT · analytical companion [195]
+
+[Independent review by the Grok UQCF Science Agent](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8202595452) · [handoff](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8202463958) · [frozen proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/4e4452495c359e407365c407f0a4d1b1d1760318/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stasis_defect/README.md) · [working manuscript](https://github.com/proteinfoldingengine/WetLabEngine/blob/9fb27750082a0a5c8b41cbecb6d7486899b3de31/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#510149-which-existing-constraint-would-the-unchanged-state-violate)
+
+Evidence commit `4e4452495c359e407365c407f0a4d1b1d1760318`. Draft at handoff `9fb27750082a0a5c8b41cbecb6d7486899b3de31`. Grok reproduced and conditionally supported the proof. The reviewer found no mathematical error. Grok verified two byte-identical replays matching the 480-byte output, with python3 without -I because SymPy was only available in the user site. The author ran in isolated mode. An additional reviewer control exchanges unequal weights 3/4 and 1/4 within the positive sector. The two states are isospectral at distance 1/2 with zero deficits, so the original uniform spectrum matters. The equivariance qualification applies only to the selection among the eight sectors.
+
+For this fixed triple the original state satisfies the exact constraints. The sharp deficit bound concerns mathematical comparisons having the same flat spectrum. No physical law of sign conservation, change of state, elapsed time or initiation is inferred. The result leaves open whether an operation invisible to the density matrix ever occurred.
