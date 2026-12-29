@@ -1,0 +1,4 @@
+CR joint ['ABDE', 'ABDT'] separate ['ABD'] ['ABDE', 'ABDT']
+CT joint ['ABDE', 'BDER'] separate ['ABD', 'BDR'] ['ABDE', 'BDER']
+RT joint ['ABDE'] separate ['ABDE', 'ACDE'] ['ABDE', 'BCDE']
+PASS. 672 pair/group choices. All singles fair. RT uniform. 18 pairs have no joint reader.
