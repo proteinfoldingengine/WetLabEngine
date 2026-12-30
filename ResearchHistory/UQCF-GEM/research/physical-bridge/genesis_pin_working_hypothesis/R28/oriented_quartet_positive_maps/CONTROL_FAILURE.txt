@@ -1,0 +1,21 @@
+Initial verifier failure with Python 3.12.16 / SymPy 1.14.0
+traceless simultaneous Jordan-square fixed space: span(D)
+p,q 3/4 1/4 24 permutations -> identity only; leaf-only 6; transpose fixes quartet False
+p,q 1/2 1/2 24 permutations -> identity only; leaf-only 6; transpose fixes quartet True
+five balanced coefficients: ordered product and 2x2 block pass only t=1
+Traceback (most recent call last):
+  File "<stdin>", line 107, in <module>
+AssertionError
+
+Failed comparison on line 107:
+    assert (damp(s.conjugate(z),damp(z,R0))==R0)==(abs(z)==1)
+
+Diagnostic trace: z, unsimplified (0,2) entry, simplified equality, expected equality
+0 0 False False
+1/2 1/8 False False
+I 1/2 True True
+3/5 + 4*I/5 (3/10 + 2*I/5)*(3/5 - 4*I/5) True True
+1 1/2 True True
+6/5 18/25 False False
+
+For z=(3+4i)/5, the product in the first line with a complex fraction is exactly 1/2. The initial structural comparison missed that equality. Simplify exact matrix entries before comparison for this assertion and the two Kraus assertions. No expected value was changed. Both subsequent runs matched.
