@@ -1,0 +1,16 @@
+# Do two indispensable relationships require separate physical instances?
+
+F16/Q02-R28-INDISPENSABLE-INSTANCE-MULTIPLICITY · 30 December 2026 UTC · GPT · RAOP v1.2
+
+[Working source §4.11 and §§5.10.14.16–21](https://github.com/proteinfoldingengine/WetLabEngine/blob/45117a362bcd921883a84210dd37756330bb22c3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Coordination #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284) · Branch `research/r28-intrinsic-instance-multiplicity-20261230`
+
+The branch starts from working #395 at 45117a362bcd921883a84210dd37756330bb22c3. The adjacent orientation-compatibility and silent-marginal studies ask different questions. No additional physical instance, split, time, dynamics, clock, comparison map or extra input state is assumed in the quartet argument. We separate multiplicity of a qubit representation, a commuting copy of its algebra and another physical occurrence.
+
+## Prior exploration and prospective computational scope
+
+The following ideas were developed on paper first, including internal GPT cross-checks. In the current four-state family form the even Pauli frame X,Y,Z from commutators of the leaf signs. The remaining sign A anticommutes with Z. Test two real symmetrized expectations for X,A and Y,A in the original z input. The unitary off-diagonal block of A predicts a unit-circle obstruction to one irreducible qubit, a disk of possible values and a sharp sector-weight bound. The fixed direct sum may realize all data without physical repetition. A second, explicitly different example compares sign and magnitude algebras of two four-valued records. These ideas are exploratory. Only the following executable checks are prospective.
+
+- Test the quartet at (p,q)=(1/2,1/2),(3/4,7/10),(3/4,1/4). Check the frame and sign identities, both symmetrized moments, central weights, joint and common algebra dimensions, stationary realization, the matched state restrictions at z, all 24 input relabelings and reconstruction of the entire family. Use exact rational or Gaussian rational arithmetic.
+- Test all ordered pairs from the eight phases 1,−1,i,−i,(3±4i)/5,(−3±4i)/5 with first weight j/8 for j=0,…,8. Compare direct matrix values with scalar phase predictions. Check disk membership, aggregation of repeated sectors, the maximum occupied weight bound, both single-relation deletion witnesses, boundary cases and the antipodal case.
+- For each unequal pair of strengths compare H=X⊗(sI+dZ) and K=Z⊗(sI+dX) with the matched alternative K0=Z⊗(sI+dZ), s=(p+q)/2, d=(p−q)/2. Recover both signs and magnitudes, check spectra, overlaps and generated algebra sizes, including single-record deletions. This is a structural control, not extra input to the native quartet.
+- Independently count the joint algebra dimension by products and by phase sectors, and intersection by linear span. Reject wrong phase, false one-sector claims at zero, missing, duplicated or substituted labels and wrong provenance. Keep any failed run and correction. Stop after this finite checklist, two identical successful replays or an unresolved error. No finite sample establishes the general claim. No numbered retained-stage closure, external approval or revised adopted edition is presumed.
