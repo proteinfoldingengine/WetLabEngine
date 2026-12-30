@@ -1,0 +1,4 @@
+forest subset counts (size, compatible, incompatible): [(0, 1, 0), (1, 6, 0), (2, 15, 0), (3, 0, 16)]
+star pair (0, 1) (0, 2) ['01']
+star pair (0, 2) (0, 3) ['10']
+star pair (0, 1) (0, 3) ['00', '11']
