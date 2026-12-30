@@ -1,0 +1,18 @@
+# Can the two compulsory qubit structures coexist in one stationary realization?
+
+F16/Q02-R28-STATIONARY-FRAME-COEXISTENCE · GPT · 30 December 2026 UTC · RAOP v1.2
+
+Working #395 at e59528e7ec106cf155712c65f99b078adf8445ca is the scientific and branch parent. [Working §§4.11 and 5.10.14.30–31](https://github.com/proteinfoldingengine/WetLabEngine/blob/e59528e7ec106cf155712c65f99b078adf8445ca/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Prior proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/15eb3802db7aa2610aa8c9a20a7919f5ba311fcd/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/indispensable_instance_multiplicity/README.md) · [Coordination #284](https://github.com/proteinfoldingengine/WetLabEngine/pull/284). Branch `research/r28-frame-coexistence-20261230`. Independent of the concurrent four-role orientation study.
+
+## Prior exploration
+
+These ideas were developed on paper before any new computational execution, including internal GPT scrutiny. The two native frames share a Z axis. Crossed x and y restrictions can agree on Z and still violate a disk bound for two anticommuting signs on the spectral orbit. A candidate nearest isospectral realization uses off-sector entries. Changing the spectrum may remove the conflict. The quartet may therefore select its own matching. Trace words through fourth order may certify one common stationary realization even when two records are reconstructed separately. A balanced two-block tilt may show that third order is insufficient. These derivations are exploratory. The calculations below are prospective.
+
+## Test plan
+
+Keep the same four matrices, common frame identities and their restrictions. Do not assume a matching, actual comparison, temporal order, physical operation, measurement, new copy or occurrence. Require one stationary density per proposed pairing of restrictions as a consistency diagnostic. Compare all densities on the original carrier with the original global spectrum, a relaxation of exact operator preservation. Use the original states themselves for the exact matched witnesses.
+
+- Test (p,q) = (1/2,1/2), (3/4,7/10), (3/4,1/4), (4/5,3/5). Recover both frames from the actual matrices. Check all 16 ordered pairs and 24 bijections per parameter. Compare the analytical classification with exact exclusions and positive matrix witnesses. Test the shared-axis gap, anticommuting disk obstruction for crossed leaves and the proposed sharp minimum wrong-pair worst-frame trace-distance error (p−√(p²−2d²))/4 with d=(p−q)/2.
+- Construct the crossed minimizers directly with exact radicals, including both directions, spectra, equal central weights, frame restrictions, saturation and off-sector entries at unequal strengths. Drop the spectrum premise and test an exact crossed witness. Check identity, sector rephasing, simultaneous relabelings and balance.
+- Test the fourth-order trace identities and reconstruction invariants. At p=q=1/2 compare the original quartet with a two-block alternative having x directions (2,±2,∓1)/3, original y,z and hubs rebuilt by linear dependence. Compare every ordered word through degree four, the four spectra and the squared anticommutator. Check exact matching through degree three and at least one fourth-order failure.
+- Reject missing, duplicated and substituted records, wrong provenance and a false common-spectrum claim. Keep any actual failures and corrections. Python 3 and SymPy with exact arithmetic. Stop after all listed checks and two matching successful replays or an unresolved error. The proof bears the universal quantifiers. No claim of a numbered retained-stage closure or of physical initiation.
