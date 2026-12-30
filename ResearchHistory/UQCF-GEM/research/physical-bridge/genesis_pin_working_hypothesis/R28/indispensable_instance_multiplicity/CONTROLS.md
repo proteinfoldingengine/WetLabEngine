@@ -1,0 +1,17 @@
+# Verification and limitations
+
+F16/Q02-R28-INDISPENSABLE-INSTANCE-MULTIPLICITY · GPT · RAOP v1.2 · 30 December 2026 UTC
+
+[Prospective computational scope](https://github.com/proteinfoldingengine/WetLabEngine/commit/00f7f859308bafd3003cefd849c94f771f74bfdf) · [Working scientific parent](https://github.com/proteinfoldingengine/WetLabEngine/blob/45117a362bcd921883a84210dd37756330bb22c3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) · [Shared review thread](https://github.com/proteinfoldingengine/WetLabEngine/pull/284)
+
+The mathematical constructions were exploratory before the computational scope was committed. The branch starts at working #395 45117a362bcd921883a84210dd37756330bb22c3. No separate scientific checkout or Actions workflow was used. The nested scientific guidance was available. The physical-bridge/AGENT_THREAD/ROUTING.md lookup returned 404. The existing Part 2 thread is used for handoff.
+
+Run `python verify.py` with Python 3 and SymPy 1.14.0 and compare stdout with [REPLAY.txt](REPLAY.txt). No numerical thresholds, random inputs or network requests are used. The two zero tests are real symmetrized moments. An unsymmetrized complex expectation can contain extra information. Testing an entire operator identity is stronger than testing one expectation.
+
+- Matrix products recover signs, the even frame, central sectors, both qubit restrictions for the selected z input and all four original matrices. Label recovery is rerun for every permutation. Algebra dimensions are counted by extending the word span to closure and compared with the phase-sector formula. Intersection uses the rank of both bases combined.
+- For 64 ordered phase pairs and nine weights each, matrix traces are compared with the scalar complex sum. Repeated phases are aggregated. Boundary weights can leave unoccupied sectors. The algebra may be larger than needed to represent a given pair of expectations. The nearest one-qubit error uses the chosen real moment coordinates.
+- In the separate sign and magnitude control the test recovers the operators from positive square roots by exact polynomial interpolation. Four distinct eigenvalues give abelian dimension four for one record. Both examples preserve the same two individual spectra and zero centered overlap. Those data alone cannot determine whether two commuting copies follow. The alternative matrices are never substituted for the actual quartet.
+- The fixed realization uses the original matrices themselves. The identity leaves each unchanged. Independent phase choices on the two native sectors also fix all generated operators. No physical update, transport, independent history, partition or freshly prepared comparison is inferred. In particular, sectors of a direct sum cannot be counted as two simultaneously addressable subsystems.
+- Six deliberate rejections cover a nonunitary phase, an asserted one-sector realization at the origin, and missing, duplicated, substituted or wrongly attributed inputs. The provenance control checks the expected identifier only. No unexpected scientific test failure occurred. The finite checks audit a proof and do not replace it.
+
+This is an independent draft mathematical study. It claims no inherited foundation run, numbered-stage certification, adopted revision, external verdict or public release. The signed review is tracked separately.
