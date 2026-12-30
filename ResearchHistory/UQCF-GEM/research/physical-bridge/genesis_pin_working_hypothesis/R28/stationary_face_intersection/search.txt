@@ -1,0 +1,3 @@
+ordered full-support rank-three lifts 624 nonuniform records 8736 distinct defects 715
+first empty intersection at join candidate 674389
+WITNESS (((0, 0), (1, 1), (1, -1), (0, 2)), ((0, 0), (2, 0), (-1, 1), (1, 1)), (0, 1, 1, 0), (1, 1, 0, 0), (frozenset({(0, 1)}), frozenset({(1, 1)}), frozenset({(1, 0)}), frozenset({(0, 0)})))
