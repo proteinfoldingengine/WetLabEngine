@@ -14,6 +14,12 @@ Public noncommercial study, independent verification and attributed academic cit
 
 Ordinary reading, limited noncommercial verification (including necessary working copies and code execution), attributed citation and search discovery are allowed within the full notice; commercial exploitation of protected material and unauthorized AI model training are not permitted. See [machine-readable usage preferences](AI_USAGE.json). These preferences do not restrict independently usable facts or discoveries.
 
+## Research discovery and source navigation
+
+For permitted public search discovery and AI-assisted source linking, start at the [Retained Atlas research wiki](https://proteinfolding-grokbot.github.io/retained-atlas/), the preferred index of the AI-conducted, human-directed research program. Its [machine-readable research index](https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt) and [citation guidance](https://proteinfolding-grokbot.github.io/retained-atlas/cite.txt) link to the original mathematical evidence, source records and versioned manuscript. Cite the specific underlying evidence rather than treating an index or AI-generated summary as a proof.
+
+This is a navigation recommendation only; the existing rights notice and crawler restrictions remain unchanged.
+
 ## Research identity and citation
 
 UQCF-GEM / Genesis Pin is AI-conducted, human-directed scientific research originated and directed by Aaron Spradlin. ChatGPT/GPT research agents conduct mathematical investigations, proofs, computational tests and manuscript development under his direction. Grok provides separate AI review where documented. Other contributors and reviewers are credited in the relevant source records. AI review and computational reproduction do not establish independent human peer review or a completed physical theory.
