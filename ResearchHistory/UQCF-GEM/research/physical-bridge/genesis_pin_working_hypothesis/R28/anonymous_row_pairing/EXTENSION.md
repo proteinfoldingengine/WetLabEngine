@@ -1,0 +1,5 @@
+# Exploratory test after the anonymous triple census
+
+The first exact census (528 placements, 2,080 orientation tests, eight matches per face with even sign twist and positive product of signed volumes) preceded this extension. A symbolic rationality assertion had been undecided during the first attempt. A minimal-polynomial check resolved that software issue. The original conditions and full domain were retained.
+
+Try removing even the association between magnitudes and ratio phases. Use only the two separate multisets of squared magnitudes and the single multiset of relative phases on each edge. Generate all independent choices of diagonal magnitude in each block, all distinct permutations of each phase list and both orientations of each admissible nonsingular Gram. Prune impossible placements using the necessary phase cross-ratio condition. Use exact eight-cycle comparison or equivalent. Report counts, matches and effect on the obstruction. Compare all feasible keys with the smaller census if possible. This is an exploratory extension. Relative phase comparisons themselves still embody cross-block information. No physical event is inferred.
