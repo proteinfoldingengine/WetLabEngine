@@ -1,0 +1,23 @@
+Face-specific parity checks for both phase models 2048
+Distinct common representative / face-edge tests 1472
+Extra fits from arbitrary edge scalars 0
+One-split witness 15 (exceptional face, split role, shared, local) (2, 0, (0, 0, 15), (0, 0, 0))
+One-split witness 25 (exceptional face, split role, shared, local) (3, 0, (0, 0, 0), (0, 0, 7))
+One-split witness 27 (exceptional face, split role, shared, local) (3, 0, (0, 0, 0), (0, 0, 7))
+One-split witness 29 (exceptional face, split role, shared, local) (3, 0, (0, 0, 0), (0, 0, 7))
+One-split witness 30 (exceptional face, split role, shared, local) (0, 2, (0, 0, 4), (0, 0, 0))
+One-split witness 39 (exceptional face, split role, shared, local) (1, 2, (0, 0, 4), (0, 0, 13))
+One-split witness 47 (exceptional face, split role, shared, local) (2, 0, (0, 0, 15), (0, 0, 0))
+One-split witness 51 (exceptional face, split role, shared, local) (0, 1, (0, 0, 4), (0, 0, 6))
+One-split witness 52 (exceptional face, split role, shared, local) (1, 0, (0, 0, 0), (0, 0, 13))
+One-split witness 53 (exceptional face, split role, shared, local) (1, 0, (0, 0, 0), (0, 0, 13))
+One-split witness 54 (exceptional face, split role, shared, local) (1, 0, (0, 0, 0), (0, 0, 13))
+One-split witness 57 (exceptional face, split role, shared, local) (3, 0, (0, 0, 0), (0, 0, 7))
+One-split witness 60 (exceptional face, split role, shared, local) (1, 0, (0, 0, 0), (0, 0, 13))
+Full six upper bound 0 [(0, 0, 0), (0, 0, 13), (0, 0, 0), (0, 0, 7)]
+Full six upper bound 1 [(0, 0, 0), (0, 0, 13), (0, 0, 0), (0, 0, 7)]
+Full six upper bound 2 [(0, 0, 0), (0, 0, 13), (0, 0, 0), (0, 0, 7)]
+Full six upper bound 3 [(0, 0, 0), (0, 0, 13), (0, 0, 0), (0, 0, 7)]
+Minimum 4 count 45 masks [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 28, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 56, 58]
+Minimum 5 count 13 masks [15, 25, 27, 29, 30, 39, 47, 51, 52, 53, 54, 57, 60]
+Minimum 6 count 6 masks [31, 55, 59, 61, 62, 63]
