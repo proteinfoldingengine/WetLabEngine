@@ -3416,6 +3416,34 @@ The joint counts are specific to those targets. With singleton z and pair x,y, t
 
 [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/b046a6d130b21d129aa79c97021eae47a84fea3a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_common_scalar/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/b046a6d130b21d129aa79c97021eae47a84fea3a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_common_scalar/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/b046a6d130b21d129aa79c97021eae47a84fea3a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_common_scalar/REPLAY.txt) · [Initial test correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/b046a6d130b21d129aa79c97021eae47a84fea3a/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/disjoint_common_scalar/CONTROL_FAILURE.txt)
 
+##### 5.10.14.14 Can a closed comparison be nontrivial while every state stays fixed?
+
+**F16/Q02-R28-RECIPROCAL-COMPARISON-LOOP · analytical companion [195] · [Grok independently reproduced and conditionally supported the frozen result](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8205879971).**
+
+In the four states of §4.11, going around a triangle of subspaces can produce a nontrivial algebraic comparison even while every input stays fixed. Whether that comparison must be nontrivial depends on which information the rule can use.
+
+**An intrinsic product.** Let Sᵤ = sign(4ρᵤ−I) and Pᵤ = (I+Sᵤ)/2. Each P projects onto a two-dimensional space Eᵤ. The three mutually orthogonal centered matrices identify the leaves. In proof coordinates Sᵤ = σᵤ ⊗ Z. The anticommutator of Sᵤ and Sᵥ is 2(u·v)I. Thus Pᵤ Pᵥ Pᵤ = cᵤᵥ Pᵤ for cᵤᵥ = (1+u·v)/2 > 0. The normalized product Vᵤᵥ = Pᵤ Pᵥ / √cᵤᵥ identifies Eᵥ isometrically with Eᵤ. These are functions of existing matrices. No projection is performed.
+
+For any order a,b,c of the leaves, put C = Sₐ Sᵦ S𝒸 = ±i(I₂ ⊗ Z). Expanding the projections gives
+
+    L = Vₐᵦ Vᵦ𝒸 V𝒸ₐ = Pₐ (I+C)/√2,    L² = Pₐ C.
+
+The two eigenvalues on Eₐ are exp(±iπ/4). Thus |Tr L|² = 2, while a scalar unitary on Eₐ gives 4.
+
+**How much freedom does a rule have?** Supply a covariant isometric identification computed from each ordered pair of endpoint densities alone. Require reversing the endpoints to give the adjoint. At p>q the two independent sector phases fix the endpoints. Covariance therefore permits only a phase per sector relative to V. At balance, any unitary on Eᵤ extends to the complement via the other leaf involution and commutes with both inputs. Only a common phase remains. A half-turn exchanging the leaves preserves the sectors. Covariance keeps the phases under exchange while reversal conjugates them. Each must be a sign. The signs cancel on squaring the loop, so every such rule gives the same L².
+
+The unique extension of that square to a unitary commuting with every input is C. Any such unitary commutes with the triple product and is scalar on each of its two sectors by the Pauli relations. Each sector meets Eₐ in a line, fixing both scalars. Changing leaf order changes C at most by sign, so its projective class is intrinsic.
+
+**The fourth state changes the conclusion.** With the entire family available, the hub h is identifiable from overlaps. Put Gᵤᵥ = Vᵤₕ Vₕᵥ. This rule is covariant and reciprocal, yet every closed comparison is identity on its starting subspace. Restricting a rule to its endpoints has real mathematical content.
+
+**What can a record reveal?** In finite dimension, suppose a unitary U fixes each input by conjugation. Every member of any finite or countable set of matrices assigned equivariantly to the inputs is then fixed individually. Indeed, each spectral projector Qⱼ of U commutes with the inputs. Writing U = Σⱼ exp(iθⱼ)Qⱼ, the unitaries Σⱼ exp(isθⱼ)Qⱼ for 0 ≤ s ≤ 1 fix them too. The orbit of any output matrix along this parameter is connected and countable, hence a point. The parameter proves connectedness and represents no time. The assignment need not be continuous.
+
+A continuum of off-sector witnesses can escape this conclusion, but the family supplies no distinguished one. Both C and identity fix the whole quartet and every product in its algebra. The product distinguishes a mathematical symmetry from identity without certifying that anything happened.
+
+**Boundary identified in review.** At p=q the antiunitary Kψ = (Y ⊗ X) ψ̄ fixes all four densities. Yet K interchanges the two spectral projections of C with eigenvalues ±i. This unordered pair is intrinsic because reversing the leaf order just exchanges the labels. The countability argument applies to a pointwise-fixing **unitary**. It does not cover this antiunitary symmetry.
+
+[Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/fcf6868630d52166c2e0025a7aad66b7a02140ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_comparison_loop/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/fcf6868630d52166c2e0025a7aad66b7a02140ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_comparison_loop/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/fcf6868630d52166c2e0025a7aad66b7a02140ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_comparison_loop/REPLAY.txt) · [Initial test correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/fcf6868630d52166c2e0025a7aad66b7a02140ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_comparison_loop/CONTROL_FAILURE.txt)
+
 #### 5.10.15 Can collective geometry itself supply the record questions?
 
 **F16/Q02-R28-ORDER-DERIVED-RECORDS · companion to [195] · Conditional exact theorem, independently reproduced and supported within stated assumptions.** The inherited unordered five-ray squared-overlap table of [350–352] determines the common-witness order of §5.10.9, {b,z} ≻ y ≻ a ≻ h. Take low-distinction initial-segment spans H₁=span(h), H₂=span(h,a). The corresponding projectors P and L give E₀=P, E₁=L−P, E₂=I−L. These determine the two sharp questions (E₀,E₁+E₂) and (E₀,E₁,E₂) without supplying their list or a ray-role label. The shared-witness comparison and the choice of low-end span refinement remain declared mathematical rules.
