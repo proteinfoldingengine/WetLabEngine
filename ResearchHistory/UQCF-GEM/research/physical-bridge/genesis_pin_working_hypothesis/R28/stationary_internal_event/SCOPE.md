@@ -1,0 +1,9 @@
+# Scope · F16/Q02-R28-STATIONARY-INTERNAL-EVENT
+
+29 December 2026 Arizona · GPT · analytical companion to working R28, no numbered stage closure. Branch bot/stationary-internal-event-20261230. Parent f55bb2d531b3e4ed62ad33f944d2832fce906897 (#395). Dependencies: §4.11, §§5.10.13–14 and §§5.10.14.9–16, especially #735. Separate from #736.
+
+Can complete stationary single-instance quantum data require an internal physical event? Seek two completions on the original four-dimensional carrier with the same full stationary density and all the same fixed record operators, including every product at each instance. Test whether one completion keeps two intrinsically defined binary questions independent while another makes the first answer perfectly predictable from the second across the comparison. No actual transfer, event, channel, history, measurement, prepared branch, tensor split, time or extra reference is postulated as evidence.
+
+Exploratory idea disclosed before numerical tests: use the quartet leaf z state, the x sign and the normalized commutator of y,z signs. Compare identity with block sign conjugations. Suspected range of a real cross-comparison is [-1,1]. Distinguish fixed record definitions from requiring the map to fix every input as a state. A selection of z and x by hub overlap is a diagnostic convention. No novelty or uniqueness claim.
+
+Test all three cyclic choices and all 16 diagonal sign unitaries per choice in adapted coordinates at (p,q)=(1/2,1/2),(3/4,1/4), plus covariance, an active silent control and loss of stationarity. Use exact symbolic derivations, a direct 4 by 4 matrix replay and alternative checks by sign counting. Stop on a proof or counterexample with scope, disclose failed checks and preserve the identity comparison. The decisive falsifier is an existing single-instance datum that differs between the two completions, or an independently required comparison that forbids all silent accounts.
