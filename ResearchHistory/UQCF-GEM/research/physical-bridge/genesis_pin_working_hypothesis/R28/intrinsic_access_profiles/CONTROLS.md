@@ -1,0 +1,12 @@
+# Reproduction and limits
+
+AI research · analytical companion to [§5.10.14.38](https://github.com/proteinfoldingengine/WetLabEngine/blob/01f7d1d738473842b3e956d5b273847363838309/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101438-can-three-local-distances-survive-separate-access). Computational scope committed at 0ee2701de9d6e8b1dc04bd20be855d8c1524104a. Run `python3 verify.py` with assertions enabled and SymPy 1.14.0. The original deterministic output is in REPLAY.txt.
+
+The two exact-distance copies and the one-record statistical replacement are different constructions. The former use rotation graphs. The latter uses the existing F frame and can assign an unsharp effect. No physical operation is tested.
+
+1. Compute all six distances from traces of explicit four-dimensional Pauli observables in each candidate copy at six strengths. Independently reconstruct the full 72-key table with integer directions and the Rodrigues metric. Check proper rotation, frame multiplication, intersection rank and the three target distances.
+2. Test T and F expectations on all four inputs, including the affine hub. The three basis checks extend by linearity. A pure state confined to the positive sector distinguishes the xy replacement from the original operator at every tested strength.
+3. Check both target pairs at each strength. Directly verify normalization, common first marginal, second marginal, block positivity criterion, cross-response mismatch, central anticommutator and squared commutator. The exact polynomial proves the threshold. At t=0 the xy sign is one choice for a silent comparison. The positive joint-effect construction is tested directly. The optional separate isometric dilation follows analytically.
+4. Reject an improper rotation, missing, duplicate and substituted keys, a changed value, a false parent string and false coverage. Only the first challenges the rotation premise. The others test the integrity of the table and labels. Remote ancestry must be checked separately.
+
+No failed scientific execution preceded this output. General statements rest on the mathematical argument. Only the unital native qubit count is restricted to the generated algebra. The joint-effect upper bound includes arbitrary four-dimensional effects. No empirical observation, priority claim, numbered closure or adopted revision follows.
