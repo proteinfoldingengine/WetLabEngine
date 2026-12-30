@@ -1,0 +1,6 @@
+native matrix units reconstructed; 24/24 unordered relabelings
+balance 1/2: 3 x 4368 matched moments through length 3; four-cycle=3/8*phase; identity/silent/covariance controls pass
+balance 3/4: 3 x 4368 matched moments through length 3; four-cycle=7/16*phase; identity/silent/covariance controls pass
+unequal 3/4,1/4: four distinct weights; swap rejected
+unequal 4/5,3/5: four distinct weights; swap rejected
+all exact checks passed
