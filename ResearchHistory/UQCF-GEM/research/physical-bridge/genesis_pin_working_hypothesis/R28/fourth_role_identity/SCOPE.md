@@ -1,0 +1,13 @@
+# Six assignments and fourth-role identity
+
+F16/Q02-R28-FOURTH-ROLE-IDENTITY · 30 December 2026 UTC · AI research · working companion to [195]
+
+Scientific base #395 834dc7b9bb5a0ea2d5cd2b744808e819b34e735b §5.10.14.42, matched to [#764](https://github.com/proteinfoldingengine/WetLabEngine/pull/764) at 301575d300183f37e06a497237fe8bd3122f3e11 and [review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8232440641). Same dense pair classes, two full labeled rank-three Bloch Grams as lift templates, two 2-dimensional blocks, row conventions, face labels and stationary density. Sharing three particular roles is a conditional test. No new equalities for products across different faces.
+
+**Prior exploration.** The six-assignment argument, all four shared triples and a stand-alone matrix check are already known. Preliminary work also suggests two split roles can suffice, 16 minimal patterns, a reflection formula and a squared projector distance minimum 8/25. Exploratory calculations include partition, Gram and matrix checks. Only the new combined execution is prospective.
+
+**A.** Recheck 64 subsets and four orientations. Enumerate all 5^4 partitions of the three appearances per role. Reject patterns that already contain one representative per role covering all six pair classes. At the surviving minimum, construct and check every pattern against all four faces, pair magnitudes, complex ratios, operator identities, unitarity and exact density. Compare against an independent enumeration of three-edge trees on the four faces.
+
+**B.** Test fourth-role identity for each reference face. Compute 24 squared first-row projector trace distances by explicit operator alignment and reconstruct the same keyed table from the two Grams and triangle orientations. Check all 24 role relabelings of the Gram calculation. Test nonzero triple volumes and omitted-anchor deviations. Check unchanged identity and factorized invertibility. Distinguish inconsistency from a physical event.
+
+**Controls and stopping.** Exact Python integer phases and SymPy matrices. Test changed phase data, a compatible uniform control, wrong values, missing, duplicate and substituted keys and false provenance or coverage. Complete the finite domains with no optional stopping. Require two identical successful outputs. Report failed executions and repairs. No executed measurement, new physical frame, extra state, process, optimization principle, numbered-stage certification or adoption. A smaller completion, a different minimum pattern or a zero distance under the stated identification would refute the corresponding result.

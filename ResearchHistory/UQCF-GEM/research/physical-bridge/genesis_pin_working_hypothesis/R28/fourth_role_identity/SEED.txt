@@ -1,0 +1,7 @@
+Orientation checks 256
+Subsets passing / failing 26 38
+Minimal rejecting degree patterns {(1, 1, 1, 3): 4, (1, 1, 2, 2): 12}
+Shared roles [0, 1, 2] | remaining role 3 | distinct versions 3 | assignments 6
+Shared roles [0, 1, 3] | remaining role 2 | distinct versions 3 | assignments 6
+Shared roles [0, 2, 3] | remaining role 1 | distinct versions 3 | assignments 6
+Shared roles [1, 2, 3] | remaining role 0 | distinct versions 3 | assignments 6
