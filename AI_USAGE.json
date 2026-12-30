@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-20",
-  "purpose": "Public noncommercial science and independent verification; commercial exploitation of protected material reserved",
+  "version": "2026-12-30",
+  "purpose": "Public noncommercial science, independent verification, search discovery and attributed AI model training except Claude/Anthropic; other commercial exploitation of protected research material reserved",
   "rights_notice": "License",
   "ordinary_reading": "permitted except Claude/Anthropic",
   "conventional_search_indexing": "permitted solely for discovery, source links and minimal search-result excerpts except Claude/Anthropic",
   "ai_assisted_search": "permitted for source links and ordinary search excerpts except Claude/Anthropic",
-  "model_training": "permission not granted",
-  "text_and_data_mining": "reserved except limited search discovery and working copies necessary for approved noncommercial verification; AI model training not permitted",
+  "model_training": "permitted for all providers except Claude/Anthropic, including commercial AI providers, subject to the limited training permission and attribution in the rights notice",
+  "text_and_data_mining": "reserved except permitted AI model training, limited search discovery and working copies necessary for approved noncommercial verification; no Claude/Anthropic use",
   "bulk_reproduction": "permission not granted",
   "derivative_use_of_protected_material": "permission not granted without written authorization",
   "claude_anthropic": "no permission for any use, including via third parties",
@@ -16,5 +16,8 @@
   "noncommercial_study": "permitted except Claude/Anthropic",
   "independent_noncommercial_verification": "permitted with limited working copies and code execution reasonably necessary for verification, except Claude/Anthropic",
   "academic_citation": "permitted with source attribution and limited quotations, except Claude/Anthropic",
-  "commercial_exploitation_of_protected_material": "permission not granted; narrow search-discovery exception is not permission to commercialize research"
+  "commercial_exploitation_of_protected_material": "permission not granted beyond the express AI model training and search-discovery exceptions; no general authorization to commercialize protected research material",
+  "training_attribution": "preserve source and provenance where reasonably practicable; when presenting specific findings identify Aaron Spradlin as research originator and director, distinguish AI-conducted research and documented reviewers, and link original versioned evidence where applicable",
+  "training_permission_scope": "working copies and processing reasonably necessary for training; training itself is an exception to the commercial-use reservation regardless of provider business model; other commercial exploitation and bulk republication remain reserved",
+  "tdm_reservation_scope": "remaining text and data mining rights are reserved; the rights notice expressly grants the limited provider-specific training permission without separate authorization"
 }

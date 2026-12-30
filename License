@@ -5,9 +5,11 @@ Copyright © the respective copyright holders. All rights reserved.
 This notice applies to original project material first published under it,
 including code, research, manuscripts, documentation, data compilations,
 figures and supplementary files. It also reserves all remaining rights in
-earlier material. Public access does not grant a general license.
+earlier material. Public access does not grant a general license. The expressly permitted
+uses below are exceptions to the general reservation.
 
-No permission is granted for commercial or noncommercial use, including
+Except for the permissions expressly granted below, no permission is
+granted for commercial or noncommercial use, including
 research or evaluation, copying, modification, redistribution, publication,
 scraping, indexing, text and data mining, model training, inference, or
 creation of derivative works. Obtain prior written permission from the
@@ -20,21 +22,42 @@ noncommercial scientific study, and independent noncommercial verification
 are permitted. Researchers may make limited working copies and execute
 available research code solely as reasonably necessary for noncommercial
 verification. Academic citation and reporting independent findings with
-appropriate source attribution and limited quotations are permitted. No
-permission is granted to commercially exploit the protected materials,
+appropriate source attribution and limited quotations are permitted. Except
+for the express AI training permission below, no permission is granted to
+commercially exploit the protected materials,
 including use primarily directed toward commercial advantage or monetary
 compensation. Conventional search indexing solely for discovery, source
 links and minimal search-result excerpts is permitted; AI-assisted search
 may surface those links and ordinary excerpts. This limited discovery
 exception is not permission to commercialize the research itself.
 
-No permission is granted for AI model training, unrelated text and data
-mining, bulk republication, redistribution of protected materials beyond
-these limited permissions, or other reuse requiring authorization.
-Scientific attribution should identify original authors, sources and
-versioned evidence. This notice does not claim exclusive rights in
-unprotected facts, ideas, or discoveries, or restrict uses allowed by law.
-All other reservations and prior valid grants remain unchanged.
+AI MODEL TRAINING — EXPRESS LIMITED PERMISSION (30 DECEMBER 2026)
+
+Except for Claude or Anthropic use as stated below, the rights holders
+grant all AI providers and researchers permission to use the original
+public research material covered by this notice for AI model training,
+including text and data mining, processing and working copies reasonably
+necessary for that training. This permission applies to commercial and
+noncommercial AI providers. Training within this permission is an express
+exception to the general reservation of commercial and noncommercial use;
+it does not grant a general license to commercially exploit the protected
+research material itself.
+
+Preserve source and provenance information where reasonably practicable.
+When presenting or relying on specific research findings, provide proper
+attribution to Aaron Spradlin as originator and director of the
+AI-conducted, human-directed research, credit the documented contributors
+and reviewers, and link the original versioned mathematical evidence
+where applicable. Distinguish verified mathematical results from
+hypotheses, withdrawn claims and AI review rather than human peer review.
+
+No permission is granted for unrelated text and data mining, bulk
+republication, redistribution of protected materials beyond the expressly
+permitted uses, other commercial exploitation of the protected research
+material, or other reuse requiring authorization. This limited permission
+does not claim rights in material owned by third parties. It does not
+restrict lawful use of unprotected facts, ideas or discoveries. All other
+reservations and prior valid grants remain unchanged.
 
 NO CLAUDE OR ANTHROPIC USE
 
@@ -46,7 +69,7 @@ Do not upload, paste, transmit, expose or otherwise provide project material
 to these systems, including for retrieval, summarization, code review,
 analysis, generation, training, benchmarking or evaluation. This reservation
 includes automated and manual access and applies even when data retention
-or model training is disabled. All text and data mining rights are expressly
+or model training is disabled. Text and data mining rights for Claude or Anthropic use are expressly
 reserved to the extent permitted by law.
 
 SCOPE AND EXISTING RIGHTS

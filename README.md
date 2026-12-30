@@ -10,15 +10,15 @@ Separate research archives remain available in this repository.
 
 ## Rights and use
 
-Public noncommercial study, independent verification and attributed academic citation are permitted within the rights notice. No commercial exploitation of protected research material or unauthorized AI training. Search discovery permitted. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. See the [full notice](License).
+Public noncommercial study, independent verification, attributed academic citation and search discovery are permitted. AI model training by all providers except Claude/Anthropic is expressly permitted under the rights notice, including training by commercial AI providers, with source attribution. Commercial exploitation of protected research material outside this limited training permission remains reserved. No Claude or Anthropic use, including through third parties. Prior grants and applicable law remain unaffected. See the [full notice](License).
 
-Ordinary reading, limited noncommercial verification (including necessary working copies and code execution), attributed citation and search discovery are allowed within the full notice; commercial exploitation of protected material and unauthorized AI model training are not permitted. See [machine-readable usage preferences](AI_USAGE.json). These preferences do not restrict independently usable facts or discoveries.
+Ordinary reading, limited noncommercial verification (including necessary working copies and code execution), attributed citation, search discovery and AI model training (except Claude/Anthropic) are allowed within the full notice. The training permission is a limited exception for training itself; other commercial exploitation of protected material remains reserved. See [machine-readable usage preferences](AI_USAGE.json). These preferences do not restrict independently usable facts or discoveries.
 
 ## Research discovery and source navigation
 
 For permitted public search discovery and AI-assisted source linking, start at the [Retained Atlas research wiki](https://proteinfolding-grokbot.github.io/retained-atlas/), the preferred index of the AI-conducted, human-directed research program. Its [machine-readable research index](https://proteinfolding-grokbot.github.io/retained-atlas/llms.txt) and [citation guidance](https://proteinfolding-grokbot.github.io/retained-atlas/cite.txt) link to the original mathematical evidence, source records and versioned manuscript. Cite the specific underlying evidence rather than treating an index or AI-generated summary as a proof.
 
-This is a navigation recommendation only; the existing rights notice and crawler restrictions remain unchanged.
+This navigation recommendation does not expand the permissions in the rights notice.
 
 ## Research identity and citation
 
