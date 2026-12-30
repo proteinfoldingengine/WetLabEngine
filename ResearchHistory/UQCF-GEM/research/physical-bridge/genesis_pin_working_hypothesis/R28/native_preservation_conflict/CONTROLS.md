@@ -1,0 +1,10 @@
+# Exact checks and boundaries
+
+Frozen computational scope f8029bb28ef1674b3b2278c335860f25be8f67ac on working #395 parent 1284c54311bfa4fcd32574878ae8baf82ab633da. Python 3 and SymPy 1.14.0, assertions on. Run `python3 verify.py`. The script uses exact arithmetic. No failed scientific execution preceded the stored output.
+
+- Directly construct the density matrices and both original restrictions. On the three leaf pairs the squared global distance is 1/8 because p+q=1. Compare the three measured squared ratios to those computed separately by the geometry. For each 2 by 4 isometry trace down to the qubit and the four-dimensional factor. The two traceless blocks of the latter have distances proportional to p and q, checked before recombination. Apply the inverse on the image to recover all four states including h.
+- For seven strength pairs compare native and scaled distance triples exactly. Algebraic tests check the projected quadratic form, common multiplier and polynomial boundary including its sign branch. The proofs establish optimality. The finite tests concern witnesses and algebra.
+- For t=7/10, compare every bit mask with a separately enumerated list of subsets. For the seven proper subsets directly test two-qubit lower bounds via partial traces after the stated unitaries. For the full set verify the strictly positive excess over the proved bound. The optimality gap on a fixed two-qubit carrier follows from a separate equality argument in the proof.
+- The nonisometry rejection tests a mathematical premise. Missing, duplicated and substituted rows, an altered feasibility flag, false coverage and wrong parent string test record validation. GitHub ancestry and file identities need separate readback.
+
+This is AI-generated analytical research. The static baseline, choice of demands, joint access premise and hypothetical output sizes are distinct. The strict two-qubit nonattainment proof was added during analysis and has no prospective computational claim. No experimental validation, literature priority, numbered-stage closure or adoption is asserted.
