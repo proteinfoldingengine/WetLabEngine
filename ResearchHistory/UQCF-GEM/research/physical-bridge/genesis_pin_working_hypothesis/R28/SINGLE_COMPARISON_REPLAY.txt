@@ -1,0 +1,7 @@
+B>=C only: minima 4/13 1/5 both A/B orders feasible PASS
+forward 5*(5*t + 12)/(13*(3*t + 4)) limit 15/13 quadratic coefficient 25/52, reverse contact 39/25 PASS
+boundary identities and five exact optimizer checks PASS
+A>=B only: zero denominator with nonminimal numerator PASS
+out-of-plane perturbation separates minima PASS
+exterior contact 20/13 PASS
+best uniform coefficient 4/13 and near-floor coefficient 25/52 PASS

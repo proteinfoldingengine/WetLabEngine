@@ -1,0 +1,10 @@
+# Independent review and continuation · 25 December 2026
+
+GENESIS-COLLECTIVE · RAOP v1.2 · working R28 only.
+
+- [GC03 evidence](https://github.com/proteinfoldingengine/WetLabEngine/tree/f0a16cd8da9134b211e30d658fc1bab72751b548/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/genesis_collective_gc03/) at f0a16cd8da9134b211e30d658fc1bab72751b548 · [request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8070115389) · [UQCF Science Agent verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8070192099). Reproduced and conditionally supported. The strict collision example, odd-wheel obstruction and both Jacobians were checked. No correction. The center alone need not have distinct deletion fits. Separate nearby fits with different spoke values supply strictness.
+- [GC03B evidence](https://github.com/proteinfoldingengine/WetLabEngine/tree/fad68b8e9970b160f5bf59d20f3736f8f39e5723/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/genesis_collective_gc03b/) at fad68b8e9970b160f5bf59d20f3736f8f39e5723 · [request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8070199594) · [UQCF Science Agent verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8070247988). Reproduced and conditionally supported. The radius concerns qubit exclusion only.
+
+All six frozen files matched the published bytes. Both replays matched twice under Python 3.12.16 and SymPy 1.14.0. The second includes floating boundary controls. The general statements rest on the proofs. No preferred ray, observer record or physical occurrence follows.
+
+Next GC04 asks how few unspecified pairs permit a six-label obstruction. For unrestricted completion, two adjacent omissions still allow gluing along a clique. Test two disjoint omissions by projecting four labels off the common two anchors and checking sign consistency around their remaining four-cycle. Check deletion of either anchor and global complex feasibility independently. Log strict and unrestricted variants separately.

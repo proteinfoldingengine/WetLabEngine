@@ -1,0 +1,8 @@
+n 2 nonempty subsets 63 single/pair assignments 192 240
+equal singleton screens RT only. Least nonempty pair sources by entropy budget [1, 0, 0]
+matched input alternatives 2 B-only entropy cases [1] fair independent pair/outsider bypasses 60
+n 4 nonempty subsets 1023 single/pair assignments 5120 11520
+equal singleton screens RT only. Least nonempty pair sources by entropy budget [1, 0, 0]
+matched input alternatives 4 B-only entropy cases [1, 2] fair independent pair/outsider bypasses 360
+PASS. Assignments and independent pair/outsider bypasses (17072, 420)
+Exact matrices for n=2. Static gains at signal 0, 1/2, 1. No realized event inferred.

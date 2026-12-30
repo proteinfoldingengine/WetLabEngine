@@ -1,0 +1,48 @@
+{
+  "order": [
+    "quiet_x/0",
+    "quiet_in_plane/0",
+    "quiet_in_plane/3"
+  ],
+  "pointer_entries": [
+    "xx",
+    "xu/sqrt(3)",
+    "uu"
+  ],
+  "densities": [
+    [
+      "36/41",
+      "-4/41",
+      "5/41"
+    ],
+    [
+      "53/80",
+      "-7/160",
+      "27/80"
+    ],
+    [
+      "5/14",
+      "1/7",
+      "9/14"
+    ]
+  ],
+  "determinant": "-437/18368",
+  "numerator": [
+    7011,
+    -7360,
+    2534
+  ],
+  "denominator": 2185,
+  "target_pass": [
+    "24/41",
+    "53/120",
+    "5/21"
+  ],
+  "threshold": "2/3",
+  "lower_bound_max_return_error_at_d_3_over_5_with_exact_skips": "19/2205",
+  "replay": {
+    "histories": 8,
+    "flag_models": 2,
+    "absolute_tolerance": 1e-12
+  }
+}

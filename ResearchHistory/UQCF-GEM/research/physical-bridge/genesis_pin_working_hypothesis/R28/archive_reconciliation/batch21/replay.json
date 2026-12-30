@@ -1,0 +1,207 @@
+{
+  "alternative_saturated": {
+    "cover_switches": 0,
+    "modes": {
+      "common": 4
+    },
+    "pair_switches": 2,
+    "transient_intervals": 0
+  },
+  "failures": 0,
+  "graph_cases": 65536,
+  "graph_feasible": 45855,
+  "graph_rejected": 19681,
+  "moving_cover": {
+    "cover_switches": 4,
+    "modes": {
+      "new": 10,
+      "old": 10
+    },
+    "pair_switches": 0,
+    "transient_intervals": 0
+  },
+  "real": [
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        0
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        1
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        0,
+        1
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        0,
+        2
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        1,
+        2
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        0,
+        3
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        1,
+        3
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "certificate": {
+        "cover_switches": 0,
+        "modes": {
+          "common": 4
+        },
+        "pair_switches": 2,
+        "transient_intervals": 1
+      },
+      "slack": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "real_feasible": 12,
+  "real_fixed_cover_profiles": 16,
+  "transient": {
+    "cover_switches": 0,
+    "modes": {
+      "common": 4
+    },
+    "pair_switches": 2,
+    "transient_intervals": 1
+  }
+}

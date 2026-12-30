@@ -1,0 +1,14 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+eps=-1 d=5/63 (30, 7, True, True, False, True, 2, 1, 9/28, 61/126) (1037/326592 - 17*sqrt(15)/122472, 1037/326592 - 17*sqrt(5)/40824)
+eps=-1 d=10/63 (30, 7, True, True, False, True, 2, 1, 9/28, 41/126) (697/326592 - 17*sqrt(15)/61236, 697/326592 - 17*sqrt(5)/20412)
+eps=1 d=5/63 (30, 7, True, True, False, True, 2, 1, 9/28, 61/126) (17*sqrt(15)/122472 + 1037/326592, 17*sqrt(5)/40824 + 1037/326592)
+eps=1 d=10/63 (30, 7, True, True, False, True, 2, 1, 9/28, 41/126) (17*sqrt(15)/61236 + 697/326592, 17*sqrt(5)/20412 + 697/326592)
+uncompensated (30, 7, False, True, False, True, 2, 1, 9/28, 41/126) (697/326592 - 17*sqrt(15)/61236, 697/326592 - 17*sqrt(5)/20412)
+phase t (22, 6, False, True, False, True, 2, 1, 41/252, 41/126) (697/326592, 697/326592)
+off z (26, 7, True, True, False, False, 2, 1, 9/28, 41/126) (697/326592 - 17*sqrt(15)/61236, 697/326592 - 17*sqrt(5)/20412)
+Exact endpoint chain and author beyond-bound necessary inequality corroborated; relaxed PSD only, not full-domain sharpness.
+linear first-anchor comparison span rank 4, all four real null trace components.

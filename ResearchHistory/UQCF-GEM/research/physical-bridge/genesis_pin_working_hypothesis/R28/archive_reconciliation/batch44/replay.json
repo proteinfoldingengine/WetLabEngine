@@ -1,0 +1,60 @@
+{
+  "repository": "proteinfoldingengine/WetLabEngine",
+  "commit": "7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0",
+  "prefix": "ResearchHistory/UQCF-GEM/research/physical-bridge/",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "command": "OPENBLAS_NUM_THREADS=1 python -EB <script>",
+  "runs_per_script": 2,
+  "same_host_stdout_identical": true,
+  "scripts": [
+    {
+      "script": "stopped_record_correction/record_correction.py",
+      "checks": 534,
+      "maximum_reported_residual": 7.549516567451064e-15,
+      "frozen_result": "stopped_record_correction/result.json",
+      "frozen_blob": "bcdcba4f07379b85851f63b49efd96f5ae3df305",
+      "frozen_bytes": 7333,
+      "frozen_sha256": "b4ccaacf337c59fef5a81595679e6df0ea13130de24b61373c98952cd3f03807",
+      "stdout_sha256": "b4ccaacf337c59fef5a81595679e6df0ea13130de24b61373c98952cd3f03807",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    },
+    {
+      "script": "stopped_record_correction/necessity.py",
+      "checks": 265,
+      "maximum_reported_residual": 7.551662420897691e-16,
+      "frozen_result": "stopped_record_correction/necessity-result.json",
+      "frozen_blob": "e54d93aea20a36db961c78196fa69ae1f2f1a63a",
+      "frozen_bytes": 565,
+      "frozen_sha256": "ff043d2c314bdca18352edd221e1062d3228d4c87d43fad3ec41e82f194a93fa",
+      "stdout_sha256": "ff043d2c314bdca18352edd221e1062d3228d4c87d43fad3ec41e82f194a93fa",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    },
+    {
+      "script": "stopped_record_correction/fixed_point.py",
+      "checks": 10,
+      "maximum_reported_residual": 2.6761121554707713e-15,
+      "frozen_result": "stopped_record_correction/fixed-point-result.json",
+      "frozen_blob": "d6df1195c5229b50afc46c50fd47e32a40a15d7a",
+      "frozen_bytes": 323,
+      "frozen_sha256": "a4f0f67d18ec677d61ffd14958483814bed5ba5d3e80e3ec5073a56008dbc93d",
+      "stdout_sha256": "a4f0f67d18ec677d61ffd14958483814bed5ba5d3e80e3ec5073a56008dbc93d",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    },
+    {
+      "script": "fixed_record_continuation/continuation.py",
+      "checks": 867,
+      "maximum_reported_residual": 6.5503158452884236e-15,
+      "frozen_result": "fixed_record_continuation/result.json",
+      "frozen_blob": "9b2cca8e889b2e48d1b052e72fcb7468d334d1c8",
+      "frozen_bytes": 328,
+      "frozen_sha256": "068285c522bb2551f1516a22cc33ad8a80cb3f48df884a29f6396abd461cee16",
+      "stdout_sha256": "068285c522bb2551f1516a22cc33ad8a80cb3f48df884a29f6396abd461cee16",
+      "stdout_identical_to_frozen": true,
+      "maximum_absolute_numeric_difference_from_frozen": 0.0
+    }
+  ]
+}

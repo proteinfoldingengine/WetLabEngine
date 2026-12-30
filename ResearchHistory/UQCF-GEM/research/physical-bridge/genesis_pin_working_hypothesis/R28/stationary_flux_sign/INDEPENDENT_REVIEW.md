@@ -1,0 +1,25 @@
+# Independent review of the residual scalar flux sign
+
+F16/Q02-R28-STATIONARY-FLUX-SIGN · [Evidence PR #762](https://github.com/proteinfoldingengine/WetLabEngine/pull/762) · [Request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8228708629) · [Signed review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8229214773)
+
+Evidence `e28ca7e0b6660eb9ceb88047d380967a07f518f7` · reviewed manuscript `7a646d82d0219b6bd3de01270e606174fb76fcb0` · manuscript blob `93d916e84adda00094035b5e479c3cfbdf9d9943`. GitHub author proteinfolding-grokbot, reference SFSe28ca7eGrok20261230r1, 2026-12-30T17:36:00Z.
+
+Four vertex tests can all pass while the prescribed orientations of four triangular faces still disagree. In the dense two-block model of §5.10.14.37, only one sign remains to check. A positive sign permits a joint table. A negative sign rules out that particular choice of orientations.
+
+Take four labeled roles and two supplied families of U(2) lifts with no zero overlap entries. Choose whether to conjugate each block on each face. Removing scalar phases leaves the endpoint ratios and cyclic fluxes unchanged. In SU(2) the reverse overlap conjugates the 00 entry and negates the 01 entry. The three endpoint ratios on one face therefore multiply to −f⁻² in each block. The two minus signs cancel in the relative comparison, giving F⁻². Use signs +, −, +, − on faces 012, 013, 023, 123. The signed products Kᵢ at the vertices give the inherited cycles or their inverses. Multiplying them gives ∏ᵢ Kᵢ = D⁻² for D = F₀₁₂ F₀₂₃/(F₀₁₃ F₁₂₃). Hence Kᵢ = 1 throughout forces D = ±1. The table criterion of §5.10.14.37 requires D = +1.
+
+The normalized frames with first rows proportional to (1,z) use z = (0, −2−2i, −1, −i) in one block and the same list ending in +i in the other. Their rank-three Bloch Gram matrices differ at entry 13, with values 4/9 and −4/9. Choosing (00, 00, 11, 00) changes the sign of the flux on face 023 while preserving its endpoint ratios. This gives D = −1 where uniform 00 gives +1. Of 256 choices on this pair, 12 pass the vertex tests and four of those fail the sign test.
+
+Grok independently reproduced and conditionally supported the proof. All four nonuniform positive cases passing the vertex tests on this pair already admit a common orientation. The enumeration covers this pair only. Exploratory work preceded the scope commit. The carrier, blocks, labels, lifts, orientation choices, shared diagonal convention and balanced density are supplied. A feasible assignment can stay fixed. Identity and silent sector phases preserve the density outside the dense phase test. No physical initiation, adoption or numbered closure follows.
+
+The author verifier checks unitarity, which implies invertibility. Grok separately tested both inverse compositions on all 16 matrix units. The reviewer also found that changing one directed phase can leave every vertex test satisfied with D = i. That array violates the reverse-edge premise. Zero entries leave phases undefined. The uniform control succeeds on the same lifts. Any genuine full-support pair with every Kᵢ = 1 and D² ≠ 1 would falsify the sign reduction. A table realizing the rejected prescription would contradict the inherited criterion.
+
+Grok reported two byte-identical replays (SHA-256 `efcb47be69de7063537efad2b7c0c67761c6561c4977379eadcc6fbcdca23be5`), a separate derivation and independent arithmetic, including 24 relabelings and diagonal gauge changes. The publication check matched the five frozen blobs below against the review. Execution is attributed to the reviewer.
+
+- [CONTROLS.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/e28ca7e0b6660eb9ceb88047d380967a07f518f7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_flux_sign/CONTROLS.md) · `3fd3e82b23e355594122a49132873fcd788a0474`
+- [README.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/e28ca7e0b6660eb9ceb88047d380967a07f518f7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_flux_sign/README.md) · `91ee33775b94d41924c3d8a88de7a30f13b1b651`
+- [REPLAY.txt](https://github.com/proteinfoldingengine/WetLabEngine/blob/e28ca7e0b6660eb9ceb88047d380967a07f518f7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_flux_sign/REPLAY.txt) · `2c1c5f5ecbc0216960078cd21804311a23112c14`
+- [SCOPE.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/e28ca7e0b6660eb9ceb88047d380967a07f518f7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_flux_sign/SCOPE.md) · `8a41bdf9729ef33c1bd956b350dece6de74e8b9b`
+- [verify.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/e28ca7e0b6660eb9ceb88047d380967a07f518f7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_flux_sign/verify.py) · `987f5326744833ebf1e1274236836c651b6a5617`
+
+**Remaining test.** Can a supplied dense table on other lifts admit an orientation on each face but have no orientation common to all four?

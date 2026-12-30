@@ -1,0 +1,26 @@
+# When a herald certifies some retained single-photon events
+
+**F16/Q02-R28-PHOTON-MOMENT-RETENTION · finite-QM probability bound and public source-row audit.** [Scope](https://github.com/proteinfoldingengine/WetLabEngine/commit/87a526cf9fd85e37e31d876f38619564b0a82049). The older [polarization QND report](https://doi.org/10.1103/PhysRevLett.92.190402) and its [reply](https://doi.org/10.1103/PhysRevLett.95.048902) separate polarization readout from independent occupation. [Niemietz et al.](https://doi.org/10.1038/s41586-021-03290-z) supplies a stronger candidate: a cavity-atom herald and a separate outgoing optical count measurement. This packet asks what the released statistics identify at one input setting.
+
+## Sharp retention certificate
+
+Supply a defined outgoing optical mode or number-register boundary, the herald H, and calibrated summaries for the same herald-conditioned pulse population. Let h=P(H), μ=E[N|H] and ν=E[N(N−1)|H]=g²₀ μ², where g²₀ denotes the second-order correlation g^(2)(0), not a squared fit parameter. For a nonnegative integer N, the pointwise inequality 1_{N=1}≥N−N(N−1) gives
+
+    P(N=1 | H) ≥ max(0, μ−ν),
+    P(H and N=1) ≥ h max(0, μ−ν).
+
+The notation g²₀ uses the published normalization. Multiplication uses the definition of conditional probability and needs no independence between H and N. The floor is sharp for 0≤ν≤μ≤1, attained by probabilities (1−μ+ν/2, μ−ν, ν/2) at N=0,1,2. At these μ,ν, the upper bound μ is a supremum: putting the multiphoton component at k≥2 gives p_k=ν/[k(k−1)] and p_1=μ−ν/(k−1). For ν>0 the upper endpoint is not attained without additional restrictions. If only the mean is given, p_2=μ/2 and p_0=1−μ/2 leave p_1=0 at the same mean; their g^(2)(0)=1/μ. The measured factorial-moment premise is the discriminator.
+
+A target one-photon polarization can enter the same certificate only with an appropriate same-population measurement. If η=E[N_target|H] is separately calibrated as the mean photon number in a specified polarization, then 1_{N=1,N_target=1}≥N_target−N(N−1) gives P(N=1 and target | H)≥max(0,η−ν). Pooled click-conditioned polarization fidelities are not, by themselves, this calibrated number-weighted statistic.
+
+## Exact public-source readback
+
+Primary experimental references: [published report](https://doi.org/10.1038/s41586-021-03290-z), [author preprint, Fig. 3 and Supplement](https://arxiv.org/html/2103.14677v1), and [author dataset](https://doi.org/10.5281/zenodo.4381767). The [dataset browser preview for Figure3_data.csv](https://zenodo.org/records/4381767/preview/Figure3_data.csv?include_deleted=0) was opened; the record advertises MD5 057da5b8392ab42b435502634b678729. The CSV preview columns have no textual headings. Their assignments below follow the order and data series of Fig. 3a,b and separately match the reported maximum at the distinct 0.127 row. The record's original archive bytes were not checksum-recomputed and full attempt records were not inspected.
+
+At the nominal input mean 0.202 row, the plotted-precision values are h=0.150 (reported error 0.004), μ=0.561 (0.031), and g^(2)(0)=0.086 (0.086). The adjacent 0.771 (0.022) is herald probability conditioned on a nonvacuum output; it is not multiplied into this calculation. The narrative's rounded mean 0.56±0.02 is left separate from the archive's plotted row and uncertainty. The maximum herald efficiency near 0.127 is also separate. See the source row in SOURCE_ROW.txt.
+
+Interpreting the calibrated summary central values as the matched conditional moments, the sharp model-agnostic central floors are 0.533933994 per herald and 0.0800900991 per attempt. Crossing the published error endpoints descriptively gives 0.4816852 and 0.0703260392, respectively. These are point estimates and descriptive sensitivity bounds, not a joint confidence statement, a fresh calibration of dark counts, or evidence that all estimators share a shot-level tape. The caption describes different error conventions for the series. Systematic detector bias and joint coverage would need to be propagated before claiming a confidence-certified floor. The optical output and herald categories belong to the authors' real supplied apparatus. The proof does not identify a probability for a phase-retentive or polarization-dependent receiver response.
+
+## Nulls and next test
+
+Number moments commute with photon-number dephasing. The pair √(1−p)|0⟩+√p|1⟩ and its diagonal mixture has identical counts, while an isometric global number tag can realize the dephased local alternative preserving information in the joint system. A one-photon sector with unchanged polarization and a one-photon sector routed to an orthogonal polarization likewise have identical total number moments. A herald can depend on presence alone without distinguishing polarization. These are identifiability controls, not competing claims to model all the optical paper's separate tomography. None requires a native trigger. The decisive next record is matched, per-input attempted groups with joint herald, calibrated outgoing photon-number and polarization or phase-sensitive readout, enough to compare an occupancy-only or source-disturbing alternative directly.

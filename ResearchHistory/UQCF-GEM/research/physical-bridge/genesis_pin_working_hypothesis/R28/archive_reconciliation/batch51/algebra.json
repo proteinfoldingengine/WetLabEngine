@@ -1,0 +1,69 @@
+{
+  "grid_7": {
+    "minimal_factors_constant_first": [
+      [
+        -4,
+        1
+      ],
+      [
+        -1,
+        6,
+        -5,
+        1
+      ],
+      [
+        -8,
+        -8,
+        2,
+        1
+      ],
+      [
+        -1,
+        -1,
+        2,
+        1
+      ]
+    ],
+    "rank_powers_0_to_9": 10,
+    "rational_block_dimensions": [
+      2,
+      12,
+      12,
+      24
+    ],
+    "idempotents_including_zero": {
+      "real": 1024,
+      "rational": 16
+    },
+    "tested_nonempty_sector_unions_without_origin": 511,
+    "zero_far_coefficients": 0,
+    "corner_3_3_of_powers_0_to_9": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      70,
+      630,
+      2268
+    ],
+    "normalized_positive_laws": 2
+  },
+  "three_laws": {
+    "5": {
+      "cycle_dimension": 26,
+      "rank_of_three_controls": 3
+    },
+    "7": {
+      "cycle_dimension": 50,
+      "rank_of_three_controls": 3
+    },
+    "9": {
+      "cycle_dimension": 82,
+      "rank_of_three_controls": 3
+    }
+  },
+  "grid_9_nonscalar_idempotent_radius": 6
+}

@@ -1,0 +1,7 @@
+# Scope · F16/Q02-R28-PHOTON-HERALD-CONTRAST
+
+Question: Can the reported herald–nonvacuum comparison and heralded photon-number moments force single-photon enrichment when the public counts do not directly resolve N=1? This follows §4.36.18 and is distinct from the observer matched-reference line and collective rank-gap line.
+
+Supplied: one identified outgoing mode and attempted pulse population with h=P(H), q=P(H|C), μ=E[N|H], and ν=E[N(N−1)|H]. Test both ideal nonvacuum C and a common calibrated detector response. Do not infer the statistical common-population or response calibration from the CSV headings or from algebra. No supplied new coupling, carrier identity, phase reference, time, or actor. Every numerical check uses the public Fig. 3 row already identified in §4.36.18, exact rational arithmetic, and deterministic analytic controls; no sweep or inference from simulated runs.
+
+Success: an attained exact extremum or decisive silent counterexample, with same-marginal/different-response and static preparations, common efficiency limits, exact endpoint checks, and explicit conditions for transporting the comparison to the empirical setting. Failure: equal single-photon fractions under the claimed response premises, or missing independent common-population calibration, which blocks empirical identification. The test concerns an association with an accessible number statistic; causal use by a downstream native process remains separate.

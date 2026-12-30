@@ -1,0 +1,50 @@
+{
+  "checks": 114,
+  "controls": [
+    "label_rank_removed",
+    "support_removed",
+    "pair_discrimination_removed",
+    "silent_dimension_expanded",
+    "complex_coordinate_covariance"
+  ],
+  "raw_model_diagnostic_J": [
+    "3/5",
+    "17/55"
+  ],
+  "raw_model_mixed_prior_J": "5/11",
+  "scope": "symbolic finite named checks; universal inequality analytic; no physical pair execution",
+  "source_pair": [
+    {
+      "exact_pair_floor": "3/145",
+      "first": 0,
+      "label": 1,
+      "lambda": "2/15",
+      "p": "2/5",
+      "p_other": "18/55"
+    },
+    {
+      "exact_pair_floor": "2/95",
+      "first": 0,
+      "label": 2,
+      "lambda": "1/5",
+      "p": "3/5",
+      "p_other": "12/55"
+    },
+    {
+      "exact_pair_floor": "6/385",
+      "first": 1,
+      "label": 1,
+      "lambda": "9/110",
+      "p": "18/55",
+      "p_other": "2/5"
+    },
+    {
+      "exact_pair_floor": "12/605",
+      "first": 1,
+      "label": 2,
+      "lambda": "4/55",
+      "p": "12/55",
+      "p_other": "3/5"
+    }
+  ]
+}

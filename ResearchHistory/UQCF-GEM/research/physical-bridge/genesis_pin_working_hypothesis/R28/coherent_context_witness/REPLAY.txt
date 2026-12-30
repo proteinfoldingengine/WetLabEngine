@@ -1,0 +1,11 @@
+# Exact bounded local replay (author controls; not independent external review)
+Python 3.12.16, SymPy 1.14.0. Prospective scope aec066ecefc5974fc1d260e40d1530c12e41283a. Two exact deterministic runs each capped 120s, both exited 0; byte-identical stdout. No seeds, no simulation or repository foundational-stack claim. 24 = four g phases/conjugates × three q cuts (below/equal/above threshold) × two label exchanges on same fixed operators. Direct matrix principal minors, density traces vs independent scalar formula, support-rejecting control and malformed premise/coverage controls. Analytic theorem covers the stated full class; fixtures bound only replay.
+verify.py SHA256 30939c3d06d8e5b5edf82d553e2d09a5a37941f00aaf72b21371fd7f972dd82c
+Both stdout SHA256 ace13f28cc753d3d6f76135e9e07040841070a878ab585a99bb0387e08aa4b73
+STDOUT:
+24 exact 3D support fixtures; conjugation, fixed-rule exchange, gain / equality / no-gain cuts
+all joint atoms PSD, marginals fixed; neutrality on H/R/full; H factorization; full visibility saturates bound
+g=i/3 q=1/3: d_H²=1/2, neutral visibility=sqrt(2)/6, full old gap=sqrt(2)/3, joint gap=2/3
+pinched hypothetical comparison loses extra gain; wrong support, 3 invalid premises, 4 record corruptions rejected
+record digest 6be09a806e13d7ac30cb3c313fe933a69559cd436359f97fcd612342d372e1c0
+Global pair unchanged; no occurrence/history inferred.

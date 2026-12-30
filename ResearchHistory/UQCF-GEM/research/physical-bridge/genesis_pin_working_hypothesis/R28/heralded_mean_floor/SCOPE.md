@@ -1,0 +1,15 @@
+# Prospective scope — F16/Q02-R28-HERALDED-MEAN-FLOOR
+
+Question: With the antipodal-probe difference and phase-odd constraints of §4.36.6 discarded, what exact successful receiver distinction can still be certified from the weighted mean, basis success rates and basis source errors alone? Can independent deterministic uncertainty intervals give the exact worst-case floor?
+
+Starting point: working R28 40395109f6aab23ce8a1f623cb56edbe69a25d4b; §4.36.6 frozen d4a4ea7648a9dd4008dd90950b2efb0e2f010f51 and signed review 8063495215. This tests the reduced calibration problem, distinct from the active reversible-observer-channel investigation 93166d68a9f3700314d3f87c633259616714060c. No C3, new physical apparatus, new numerical campaign or empirical activation claim.
+
+Supplied: standard finite dimensional quantum mechanics, one common completely positive success instrument, source qubit and readout basis, successful basis source-error rates e,f, nonzero basis-success rates s0,s1, a common receiver contraction (or corresponding binary outcomes), antipodal probes, and attempted-trial normalization to form their success-weighted mean parity K. Confidence coverage and any dependence between empirical estimates would be inputs.
+
+Already known at freeze by analytic exploration: for fixed successful receiver expectation x or y the best individual parity is a unit tent centered at 1−2e or 2f−1. The expected joint optimum depends on the cheaper of the two success weights. Candidate sharp floor is max(0, |1−e−f|−(1−|K|)/(2 min(s0,s1)/(s0+s1))). No replay performed at freeze.
+
+Success criteria: exact general necessity and a positive, globally isometric attaining realization, including failure, for all allowed summaries. Verify reduction to balanced and perfect-retention cases, asymmetric errors including e+f>1, the silent equality threshold, negative parity, and invariance under complete relabeling. Prove sharpness of independent crossed intervals or identify the obstruction. Do not infer absence from a zero floor. A valid reduction-compatible instrument below the candidate floor, or any unattainable bound, rejects it.
+
+Replay: deterministic exact arithmetic, no data/seed/dependencies. Exhaust every pair of 2×2 nonnegative row tables with row totals 4 and 5 considered separately. For each row total N, check equal weights and 1:3, 3:1, 2:3, 3:2 weight ratios. Independently construct the maxima from integer counts and compare to the predicted envelope at each integer distance budget 0..N and all error-rate pairs; object key coverage must match. Include explicit binary examples, invalid duplicate/missing/substituted keys and impossible count rejection. Stop after two matching executions, or preserve failure and diagnose. This bounded replay is a control; the analytic proof carries the continuum result.
+
+Next evidence needed: matched experimental success totals and joint source/meter outcome counts with defensible intervals. This procedure cannot supply a receiver or operation, infer laboratory full-record retention, or establish native initiation.

@@ -1,0 +1,545 @@
+{
+  "cases": [
+    {
+      "case": 1,
+      "coarse": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "fine": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "owners": [
+        {
+          "nullity": 2,
+          "owner": [
+            0
+          ],
+          "post_response_row": [
+            "5/9",
+            "5/9",
+            "-4/9",
+            "-4/9"
+          ],
+          "pre_response_row": [
+            "22/49",
+            "22/49",
+            "-27/49",
+            "-27/49"
+          ],
+          "pushed_grade_rows_in_pre_span": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "27/49",
+              "1"
+            ],
+            [
+              "22/49",
+              "-1"
+            ]
+          ],
+          "rank": 2,
+          "stacked_rank": 2
+        },
+        {
+          "nullity": 2,
+          "owner": [
+            1
+          ],
+          "post_response_row": [
+            "-4/9",
+            "-4/9",
+            "5/9",
+            "5/9"
+          ],
+          "pre_response_row": [
+            "-27/49",
+            "-27/49",
+            "22/49",
+            "22/49"
+          ],
+          "pushed_grade_rows_in_pre_span": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "22/49",
+              "-1"
+            ],
+            [
+              "27/49",
+              "1"
+            ]
+          ],
+          "rank": 2,
+          "stacked_rank": 2
+        }
+      ],
+      "removed": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "case": 2,
+      "coarse": [
+        [],
+        [
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "fine": [
+        [],
+        [
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "owners": [
+        {
+          "nullity": 1,
+          "owner": [
+            0
+          ],
+          "post_response_row": [
+            "2/9",
+            "-1/9",
+            "-1/9"
+          ],
+          "pre_response_row": [
+            "7/36",
+            "-11/36",
+            "-11/36"
+          ],
+          "pushed_grade_rows_in_pre_span": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "11/18",
+              "2"
+            ],
+            [
+              "7/18",
+              "-2"
+            ]
+          ],
+          "rank": 2,
+          "stacked_rank": 2
+        },
+        {
+          "nullity": 1,
+          "owner": [
+            0,
+            0
+          ],
+          "post_response_row": [
+            "-1/9",
+            "5/9",
+            "5/9"
+          ],
+          "pre_response_row": [
+            "-11/36",
+            "7/36",
+            "7/36"
+          ],
+          "pushed_grade_rows_in_pre_span": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "7/18",
+              "-2"
+            ],
+            [
+              "11/18",
+              "2"
+            ]
+          ],
+          "rank": 2,
+          "stacked_rank": 2
+        }
+      ],
+      "removed": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "case": 3,
+      "coarse": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "fine": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "owners": [
+        {
+          "nullity": 1,
+          "owner": [
+            1
+          ],
+          "post_response_row": [
+            "11/16",
+            "11/16",
+            "-5/16"
+          ],
+          "pre_response_row": [
+            "17/49",
+            "17/49",
+            "-25/49"
+          ],
+          "pushed_grade_rows_in_pre_span": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "25/42",
+              "7/6"
+            ],
+            [
+              "17/42",
+              "-7/6"
+            ]
+          ],
+          "rank": 2,
+          "stacked_rank": 2
+        },
+        {
+          "nullity": 1,
+          "owner": [
+            2
+          ],
+          "post_response_row": [
+            "-5/16",
+            "-5/16",
+            "11/16"
+          ],
+          "pre_response_row": [
+            "-25/49",
+            "-25/49",
+            "31/49"
+          ],
+          "pushed_grade_rows_in_pre_span": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "31/56",
+              "-7/8"
+            ],
+            [
+              "25/56",
+              "7/8"
+            ]
+          ],
+          "rank": 2,
+          "stacked_rank": 2
+        }
+      ],
+      "removed": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "case": 4,
+      "coarse": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "fine": [
+        [],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "owners": [
+        {
+          "nullity": 0,
+          "owner": [
+            0,
+            0
+          ],
+          "post_response_row": [
+            "6/5",
+            "-4/5"
+          ],
+          "pre_response_row": [
+            "1",
+            "-1"
+          ],
+          "pushed_grade_rows_in_pre_span": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "-1/2"
+            ]
+          ],
+          "rank": 2,
+          "stacked_rank": 2
+        },
+        {
+          "nullity": 0,
+          "owner": [
+            1,
+            0
+          ],
+          "post_response_row": [
+            "-4/5",
+            "6/5"
+          ],
+          "pre_response_row": [
+            "-1",
+            "1"
+          ],
+          "pushed_grade_rows_in_pre_span": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1/2",
+              "-1/2"
+            ],
+            [
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "rank": 2,
+          "stacked_rank": 2
+        }
+      ],
+      "removed": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "cross_fiber_ordered": 18,
+    "initial_receiver_grade_equal": 30,
+    "nonzero_nullity_tests": 6,
+    "nullspace_basis_vectors": 8,
+    "numeric_column_checks": 81,
+    "owner_rank_tests": 8,
+    "pre_response_distinguishes": 30,
+    "same_fiber_ordered": 8,
+    "single_source": 12
+  },
+  "gemini_called": false,
+  "historical_run": {
+    "case_count": 4,
+    "fine_response_coarse_map": "RETRACTION_FIBER_MEAN",
+    "fitted_parameters": false,
+    "max_projective_response_mismatch": 0.24785662045906803,
+    "max_source_pushforward_error": 0.0,
+    "min_projective_response_mismatch": 0.06702061843354655,
+    "per_case_projective_mismatch": [
+      0.06702061843354655,
+      0.24785662045906803,
+      0.21951049458484548,
+      0.08380894550612024
+    ],
+    "verdict": "SYSTEMATIC_MISMATCH"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "original_blob": "937325efc761d988d3cf34eb3378035a610e0773",
+  "scope": "original four Task 30 fixtures, removed-only equal-total contrasts, assumed access to pre-pruning scalar response"
+}

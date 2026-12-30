@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/genesis-ppr/verify.py", line 20, in <module>
+    assert R*q==s.zeros(5,1)
+           ^^^^^^^^^^^^^^^^^
+AssertionError

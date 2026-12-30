@@ -1,0 +1,8 @@
+Actual two faithful priors, fifteen direct 27D stock effects, all signed phase matrices and global Gram retained.
+At t=1/100 anchor witness=443/450 < 1; full coefficient rank; tag0 pointer rank 3 (not silent).
+Identity t=0, co-permuted pointer, phase-uncompensated and Gram-uncompensated, prior M0 and weighted swap controls.
+Exact assertions: 400
+t=1/25: stocks, signed phases, Gram, full rank, J=17/4032; witness=211/225
+t=5/88: stocks, signed phases, Gram, rank 5, J=17/4032; witness=361/396
+Reviewer extension t=3/44: stocks, signed phases, Gram, full rank, determinant squared=115/432, J=17/4032; witness=59/66
+All three point checks preserve non-silent tag0 rank 3; no arbitrary-M conclusion.

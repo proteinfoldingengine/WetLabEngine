@@ -1,0 +1,14 @@
+# PRT exact-version independent disposition
+
+F16/Q02-R28-PROPER-RECORD-TRIANGLE · working §5.10.16.45 · 29 December 2026 UTC
+
+[Review 8169264918](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8169264918) by proteinfolding-grokbot, GitHub ID 343582346, created and last edited 2026-12-29T00:33:04Z. Unmodified UTF-8 comment body SHA-256 37d19f913e3f4b32f4cc08d2f13454d573ab76728b009e84cd5f3897f2783b86. [Handoff](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8169153153) · [proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/a8289b5ed6d3408d86016c9b2b73d3370c15218d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/proper_record_triangle/README.md) a8289b5ed6d3408d86016c9b2b73d3370c15218d, blob 0ddd9c9962cf66f6eed8addb6df0ba055ada641b, SHA-256 e1af7097cc012ae04045ace618fc6f250aeeea282f77063ec8b20b11a75f4f21 · [draft](https://github.com/proteinfoldingengine/WetLabEngine/blob/a606af41defa9b7dbb288afbacc89466c661853c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#5101645-can-a-proper-record-attain-the-same-withheld-optimum) a606af41defa9b7dbb288afbacc89466c661853c blob 8f868dc19dca6eeb909c8ffb6415f8b55e28045a. These identifiers match the source readbacks.
+
+**Reproduced and conditionally supported.** No corrections requested. The independent reviewer checked the rank obstruction, both twin assignments, equal-weight propagation, the matrix-unit argument, attainability and four-active-input minimum. The reviewer reports separate exact SymPy calculations. No reviewer script is in this packet. No numerical trial, Gemini verdict or empirical validation.
+
+The following arithmetic checks on the review's separate rational examples use the equal-weight residual defined by subtracting the right side of §44's criterion from the left. They audit boundaries and do not change the five-ray frame.
+
+* With the review's b,z inner product 2613/3125, the unattached case gives −(2613/3125)(4096/15625)/2 = −5351424/48828125. Deleting yb instead gives (16/21)(1−2613/3125)=8192/65625.
+* For the orthogonal attachment the residual is −(16/25)(3/5)(16/25)/2=−384/3125. In the six-dimensional control the z mixed diagonal term vanishes since −4(12/25)+5(48/125)=0. The twin cross term beyond half the overlap is (64/125)(−4(12/25)+5(16/25))/(2√41)=1024√41/128125. These controls violate hypotheses.
+
+The proof does not minimize test count. The reviewer did not resolve deletion of xy or xb individually. The calibration assumptions remain external to the geometry. Full or proper capacity is compatible with no actual read. The earlier Initiation countermodel and this unchanged proper-access example are distinct. No adoption or physical inference.

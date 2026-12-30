@@ -1,0 +1,9 @@
+# Batch 81 follow-up · Scope of the joint-count review
+
+[Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8037579763) reproduced and conditionally supported both arguments. No corrections were required.
+
+- The reviewer checked the [frozen three-event proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/197e821843e47c467fcf007c4d289da2a11d609c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch81/MIXED.md) at `197e821843e47c467fcf007c4d289da2a11d609c`, replayed the 45 cases and distinguished restricting the full reachability order from recomputing reachability within each group. The former includes paths outside the group. This additional correspondence is an observation assumption.
+- The reviewer also examined the joint-count argument against the [short-path construction](https://github.com/proteinfoldingengine/WetLabEngine/blob/aba1de3a077289e1bd10e706771977b23201e2a3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch81/depth/README.md) at `aba1de3a077289e1bd10e706771977b23201e2a3`. The review covered the supplied argument and the degree-color exception. It included separate counts for k = 2 and 3. The [written derivation](depth/JOINT.md) and [coordinator replay](depth/mixed_depth.py) were added separately and were outside the frozen file review.
+- In a reviewer control, changing one sink's degree failed to separate the two-event counts when the two source degrees still matched. At k = 2 and t = 2, the source degrees already differ and the same change to a sink exposed the distinction. This controls the role of degree symmetry.
+
+The two graph families use different structures. The size-three conclusion applies to the first family with the joint record. No source credit, claim of physical access, adoption or physical conclusion is added.

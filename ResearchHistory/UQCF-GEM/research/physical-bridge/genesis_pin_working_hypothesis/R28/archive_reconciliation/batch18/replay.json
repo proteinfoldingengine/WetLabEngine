@@ -1,0 +1,139 @@
+{
+  "X50": [
+    {
+      "attempts": 1,
+      "m": 8,
+      "moving_pairs": 4,
+      "relay": 6,
+      "roots": 117,
+      "toggles": 576
+    },
+    {
+      "attempts": 1,
+      "m": 10,
+      "moving_pairs": 5,
+      "relay": 0,
+      "roots": 370,
+      "toggles": 2070
+    },
+    {
+      "attempts": 1,
+      "m": 12,
+      "moving_pairs": 6,
+      "relay": 2,
+      "roots": 894,
+      "toggles": 5388
+    }
+  ],
+  "X51": [
+    {
+      "alternative_two_cover": true,
+      "h": 2,
+      "roots": 906,
+      "toggles_per_leg": 36,
+      "unique_cover_count": 3
+    },
+    {
+      "alternative_two_cover": true,
+      "h": 3,
+      "roots": 3382,
+      "toggles_per_leg": 48,
+      "unique_cover_count": 4
+    }
+  ],
+  "X52": [
+    {
+      "attempts": 3,
+      "m": 8,
+      "moving_pairs": 1,
+      "omitted": 1,
+      "rho": 14,
+      "roots": 120,
+      "toggles": 582
+    },
+    {
+      "attempts": 2,
+      "m": 10,
+      "moving_pairs": 1,
+      "omitted": 1,
+      "rho": 27,
+      "roots": 374,
+      "toggles": 2078
+    },
+    {
+      "attempts": 1,
+      "m": 12,
+      "moving_pairs": 1,
+      "omitted": 1,
+      "rho": 44,
+      "roots": 899,
+      "toggles": 5398
+    }
+  ],
+  "X53": [
+    {
+      "attempts": 1,
+      "m": 8,
+      "moving_pairs": 4,
+      "omitted": 4,
+      "rho": 11,
+      "roots": 117,
+      "toggles": 576
+    },
+    {
+      "attempts": 1,
+      "m": 8,
+      "moving_pairs": 2,
+      "omitted": 2,
+      "rho": 13,
+      "roots": 119,
+      "toggles": 580
+    },
+    {
+      "attempts": 1,
+      "m": 10,
+      "moving_pairs": 5,
+      "omitted": 5,
+      "rho": 23,
+      "roots": 370,
+      "toggles": 2070
+    },
+    {
+      "attempts": 1,
+      "m": 10,
+      "moving_pairs": 2,
+      "omitted": 2,
+      "rho": 26,
+      "roots": 373,
+      "toggles": 2076
+    },
+    {
+      "attempts": 1,
+      "m": 12,
+      "moving_pairs": 6,
+      "omitted": 6,
+      "rho": 39,
+      "roots": 894,
+      "toggles": 5388
+    },
+    {
+      "attempts": 1,
+      "m": 12,
+      "moving_pairs": 2,
+      "omitted": 2,
+      "rho": 43,
+      "roots": 898,
+      "toggles": 5396
+    }
+  ],
+  "failures": 0,
+  "weighted_example": {
+    "counts": {
+      "0": 20,
+      "4": 5,
+      "5": 5
+    },
+    "valid_orders": 30,
+    "weighted_mean": "1/2"
+  }
+}

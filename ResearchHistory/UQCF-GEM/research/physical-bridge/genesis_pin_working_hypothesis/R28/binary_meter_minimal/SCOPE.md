@@ -1,0 +1,7 @@
+# Prospective exact replay scope
+
+F16/Q02-R28-BINARY-METER-MINIMAL. Dependency: working R28 §4.36.2 at 195779234644692da06d6ccc821d0af4ebea0acd, frozen bound 48111972300d7cc42bcf0e61f74bc5e3a46fec62, signed review 8058504871. This is an unnumbered conditional companion. The preliminary sign-alignment idea was known before freezing this scope; the replay is prospective.
+
+Question: is the published four-dimensional attainment witness necessary? For a common finite-QM isometry from a calibrated input qubit into a designated source qubit and prescribed receiver, test the smallest receiver dimension that achieves the sharp worst-case proxy bias. Compare a fixed binary Pauli readout, a scalar receiver even with unrestricted discarded environment, and a fixed scalar observable. Inputs and bias conventions are inherited. The source split, calibration and readout are supplied. No actual interaction, physical time or triggering is inferred.
+
+Success: prove universal binary attainment for each calibrated pair with no auxiliary environment and derive the exact scalar comparison, including singular boundary and zero-bias exceptions. Seek a valid Gram constraint or endpoint that defeats the witness. Controls: balanced, asymmetric clipped and interior rational pairs, axes relabeling, zero and full flips, scalar observable, unitary completion and fixed readout. No sampling; admissible domain all e,f in [0,1], replay fixed exact cases. Verify the observed K and D directly through reduced states, independently of the Gram spectral expression.

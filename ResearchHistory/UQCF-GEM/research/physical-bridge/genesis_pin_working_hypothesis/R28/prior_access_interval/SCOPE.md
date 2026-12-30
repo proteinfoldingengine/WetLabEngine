@@ -1,0 +1,11 @@
+# Prospective scope for prior access and loss
+
+F16/Q02-R28-PRIOR-ACCESS-INTERVAL · Proposed working §5.10.14.3 · 28 December 2026 Phoenix
+
+Parent [working R28](https://github.com/proteinfoldingengine/WetLabEngine/blob/697ebd31ec9c5e6292784b193fde5d8df21bdec1/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md), [thread through the proper-record review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8169298099). This is an unnumbered analytical companion to [195], outside adoption and numbered-stage certification.
+
+**Question.** Can a stationary whole alone require that the same internal record formerly had better access to the same binary distinction? Distinguish conditional recovery, actual occurrence and historical evidence. Separate an unchanged complete physical specification from an unchanged endpoint, mean or conditional family.
+
+**Ideas known before computation.** The constant extension is inherited. We anticipate an interval of possible earlier peaks for a fixed record and freely varying reversible rival paths, based on the spectral sums at the projection ranks of the record algebra. A commutant path may move the alternatives while never improving the score. We also anticipate a stationary three-context example where either neighbor is capable but the middle is blind. These are exploratory deductions, not predictions made without knowledge of the constructions.
+
+**Checks to run.** Use exact finite arithmetic for the inherited twin overlaps and a minimal witness, at least one mixed pair with a restricted projection rank, a nonconstant blind reversible rival, both three-site clock controls and both edge orientations. Verify normalization, orthogonality or overlap, identity return, all six conditional scores and the stationary propagation constraints. Test failure under a single-capable-neighbor variant and under permission to stay fixed. Try to invalidate the spectral characterization and the inference of earlier access. The general claims require proof. No random search, parameter fitting, claim of exhaustive physical histories or experimental data. Two clean script runs with assertions and byte comparison. Preserve substantive failures and resolve them explicitly. Submit immutable evidence and working text for Grok review on PR #284.

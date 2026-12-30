@@ -1,0 +1,134 @@
+{
+  "two_level": [
+    {
+      "k": 2,
+      "target_pairs": 1,
+      "moving_peak": 1,
+      "fixed_peak": 1,
+      "swap_lengths": [
+        8,
+        10
+      ],
+      "reachable_states_and_targets": {
+        "RV_1": [
+          42,
+          1
+        ],
+        "R_1": [
+          9,
+          0
+        ],
+        "V_0": [
+          1,
+          0
+        ],
+        "V_1": [
+          28,
+          1
+        ]
+      }
+    },
+    {
+      "k": 3,
+      "target_pairs": 25,
+      "moving_peak": 1,
+      "fixed_peak": 2,
+      "swap_lengths": [
+        8,
+        16
+      ],
+      "reachable_states_and_targets": {
+        "RV_1": [
+          2268,
+          25
+        ],
+        "R_2": [
+          343,
+          0
+        ],
+        "V_1": [
+          210,
+          0
+        ],
+        "V_2": [
+          2652,
+          25
+        ]
+      }
+    },
+    {
+      "k": 4,
+      "target_pairs": 529,
+      "moving_peak": 1,
+      "fixed_peak": 3,
+      "swap_lengths": [
+        8,
+        22
+      ]
+    },
+    {
+      "k": 5,
+      "target_pairs": 1,
+      "moving_peak": 1,
+      "fixed_peak": 4,
+      "swap_lengths": [
+        8,
+        28
+      ]
+    },
+    {
+      "k": 6,
+      "target_pairs": 1,
+      "moving_peak": 1,
+      "fixed_peak": 5,
+      "swap_lengths": [
+        8,
+        34
+      ]
+    },
+    {
+      "k": 7,
+      "target_pairs": 1,
+      "moving_peak": 1,
+      "fixed_peak": 6,
+      "swap_lengths": [
+        8,
+        40
+      ]
+    },
+    {
+      "k": 8,
+      "target_pairs": 1,
+      "moving_peak": 1,
+      "fixed_peak": 7,
+      "swap_lengths": [
+        8,
+        46
+      ]
+    },
+    {
+      "k": 9,
+      "target_pairs": 1,
+      "moving_peak": 1,
+      "fixed_peak": 8,
+      "swap_lengths": [
+        8,
+        52
+      ]
+    },
+    {
+      "k": 10,
+      "target_pairs": 1,
+      "moving_peak": 1,
+      "fixed_peak": 9,
+      "swap_lengths": [
+        8,
+        58
+      ]
+    }
+  ],
+  "fork_symmetry": {
+    "viable_first_moves": 2,
+    "invariant_first_moves": 0
+  }
+}

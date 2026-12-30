@@ -1,0 +1,22 @@
+{
+  "seed": 4922,
+  "tolerance": 1e-10,
+  "witness_pairs": 864,
+  "flagged_tests": 1728,
+  "exact_examples": [
+    "1/20 -> 31/50",
+    "1/10 -> 7/25"
+  ],
+  "sector_ranks": [
+    1,
+    2,
+    3
+  ],
+  "reference_dims": [
+    1,
+    2
+  ],
+  "leaky_isometries": 1000,
+  "phase_inputs": 8000,
+  "positive_lower_bounds": 512
+}

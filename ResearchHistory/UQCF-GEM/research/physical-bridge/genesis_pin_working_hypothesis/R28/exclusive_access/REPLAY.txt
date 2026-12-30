@@ -1,0 +1,9 @@
+qubit pair: P success 13/16 twice, generated dimension 4, commutant dimension 4 and blind
+central control: tied balanced optima intersect only in scalars, all-prior center success 2/3
+joint readout: dual and primal agree, each 177/224, loss 5/224
+partial swaps: both intersections scalar, marginal contraction exact
+group 2 : 3 proper subsets blind, same code action, orthogonal off-code outputs
+group 3 : 7 proper subsets blind, same code action, orthogonal off-code outputs
+bypass error: (1-D_B)/2 tight at 1/10, 1/4 and 1/2
+qubit placements: 48 diagonal arrangements, residuals 1/10 and 0
+PASS. Exact finite controls only. No transmission or earlier cut inferred.

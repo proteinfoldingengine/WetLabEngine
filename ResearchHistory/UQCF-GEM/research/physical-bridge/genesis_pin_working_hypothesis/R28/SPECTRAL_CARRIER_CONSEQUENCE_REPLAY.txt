@@ -1,0 +1,11 @@
+original before joint-max 11/14 pointer-max sqrt(2)/7 + 1/2
+original focus joint-max sqrt(1705)/110 + 1/2 pointer-max sqrt(1385)/110 + 1/2
+altered before joint-max sqrt(10)/7 + 1/2 pointer-max 11/14
+altered focus joint-max sqrt(2665)/110 + 1/2 pointer-max sqrt(1705)/110 + 1/2
+settled before joint-max 11/14 pointer-max 11/14
+settled focus joint-max sqrt(1705)/110 + 1/2 pointer-max sqrt(1705)/110 + 1/2
+altered pre lower: -2/7 + sqrt(10)/7
+altered focus upper: -sqrt(2665)/110 - sqrt(1705)/110 + 1
+forced decrease > 1/100 certified by rational 103/9625
+stationary original control: carrier diag(3/4,1/4) at both endpoints
+symbolic checks passed: 109

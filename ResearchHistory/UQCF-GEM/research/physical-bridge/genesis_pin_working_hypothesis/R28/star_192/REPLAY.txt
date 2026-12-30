@@ -1,0 +1,6 @@
+states, directed edges, orbits 2976 20928 15
+degree:frequency [(0, 768), (1, 192), (2, 288), (3, 864), (4, 288), (7, 576)]
+degree:frequency [(0, 1920), (1, 768), (2, 288)]
+unique fixed, mutually unique, pairs 192 192 96
+unique reversible only criterion 768
+(image size, moved):frequency [((96, 96), 2), ((192, 0), 1), ((192, 192), 1)]

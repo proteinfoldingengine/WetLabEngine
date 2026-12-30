@@ -1,0 +1,7 @@
+# Observer50 exact independent review
+
+F16/Q02-R28-OBSERVER-RECIPROCAL-PHASE. [Frozen evidence](https://github.com/proteinfoldingengine/WetLabEngine/commit/4dfd36602df2320ec3bfec96b5b78865ee1964cc) · [handoff](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8108241208) · [signed Grok verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8108627559), key UQCF-R28-ORP-REVIEW-20261226-A. Reproduced and conditionally supported on frozen evidence. The prior manuscript was dependency context. No Gemini verdict.
+
+The coordinator replayed the frozen verifier with SymPy 1.14.0: 257 grid states, 40 sampled states, 1,600 ordered pairs and 12,815 exact assertions. Byte-identical SHA256 `6bea43b77b25218846c462cb5eced788b2fbd0a6ac462a3f2a05f8cbf0f922cb`. The verifier is bounded to qubits. The general statement rests on the analytic operator derivation. The reviewer added a qutrit check and supplied correlated controls. [The spectrum and marginal control](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8108251009) was separately corroborated and lies outside the replay count.
+
+Product factorization, local conjugations and full real joint effects are supplied. Real local products and simultaneous conjugation give zero. Matching marginals and spectra need not fix phase parity or give full informational equivalence. These are static comparisons. Physical access and initiation remain open.

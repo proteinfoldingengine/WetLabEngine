@@ -1,0 +1,1 @@
+First author run failed on predicted kernel rate: AssertionError: -5627/117824. The prediction incorrectly dropped the common prior diagonal a=9/14 after whitening; actual J uses the unweighted logical row times B. Corrected the predicted rate, not the model or tested input.

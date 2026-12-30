@@ -1,0 +1,125 @@
+{
+  "input_locations": 41,
+  "tests": 116,
+  "v15.25": {
+    "tests": 28,
+    "model_equals_replay": true,
+    "html_payload_matches": true,
+    "sha256": {
+      "pretime_gravity_canary.html": "92d07fcf8aae3168b2cbf90c42b22ec37371ab66690c331c5523b5446860b625",
+      "replay_data.json": "b1798d0ebc5aedcbdad1cdf5a4d8b2d04452dd1ad8a72aa0446129eff6275b86",
+      "verification.json": "734e2d9130bdad89164fc0d6b894f19d58a9ef576c9102701f2b7bbe6c43d12e"
+    },
+    "results": {
+      "closure_residual": 2.513671182413689e-15,
+      "global_response_fraction": 0.8673469387755102,
+      "remote_noncommuting_holonomy": 0.0021978017554637884,
+      "remote_shell": {
+        "face_count": 44,
+        "min_distance": 2,
+        "noncommuting_rms": 0.01403257803313628,
+        "noncommuting_max": 0.054939541195339295,
+        "commuting_rms": 6.266567327429446e-17,
+        "commutator_rms": 7.055149438593827e-05
+      },
+      "face_epsilon_scaling_ratio": 1.9999999969810398,
+      "commutator_epsilon_scaling_ratio": 3.9999999731374256,
+      "local_cancellation_closure_residual": 0.0,
+      "local_cancellation_support": 1,
+      "local_cancellation_remote_holonomy": 0.0
+    }
+  },
+  "v15.26": {
+    "tests": 26,
+    "model_equals_replay": true,
+    "html_payload_matches": true,
+    "sha256": {
+      "replay_data.json": "360b145c9ff6b44fbdd0f982f23d1c7ea97c323b992fe35dc12ef486e62eb990",
+      "selector_rank.html": "7149eace129b10222e58a7191eabeaa15319bfd32b4fef26d01429b3d378a8cc",
+      "verification.json": "c35fb4dedf5fcc1da80bb2d47e1a689b99e7278389f508426d832eae7e0c5535"
+    },
+    "results": {
+      "rank_B1": 48,
+      "cycle_dimension": 50,
+      "face_response_rank_on_cycle_space": 48,
+      "full_response_rank_on_cycle_space": 50,
+      "full_response_sigma_min": 0.8677674782351158,
+      "max_common_source_residual": 7.011497860528648e-15,
+      "hodge_period_target": [
+        -0.8571428571428577,
+        9.71445146547012e-17
+      ],
+      "zero_full_target_current_distance_from_hodge": 0.8571428571428588,
+      "targets": {
+        "HODGE_TARGET": {
+          "edges": 85,
+          "loop": 0.0021978017554637884
+        },
+        "MICROSCOPIC_TARGET": {
+          "edges": 1,
+          "loop": 0.0
+        },
+        "CYCLE_SHIFT_TARGET": {
+          "edges": 86,
+          "loop": 0.19980349444203518
+        }
+      }
+    }
+  },
+  "v15.27": {
+    "tests": 27,
+    "model_equals_replay": true,
+    "html_payload_matches": true,
+    "sha256": {
+      "replay_data.json": "f5cfe5ecbde88eedfa0b79ce175ff4f26ab881dfd4f62d6dac6b8815a4d5754c",
+      "target_origin.html": "e5ffb403d093dd63b55a41fb3808a5976c51ab7b4bf5e7d9b208e7e9a849b3e3",
+      "verification.json": "9259b5385466d206e9ca16a437a072177da926d855417bef10f1f91f043f187e"
+    },
+    "results": {
+      "factorization_obstruction_dimension": 50,
+      "same_q_error": 4.757065991401635e-17,
+      "same_q_response_difference": 1.118033988749895,
+      "microscopic_q_equivalence_error": 0.0,
+      "microscopic_target_drift": 4.47213595499958,
+      "topology_family_max_source_error": 7.0198934390155015e-15,
+      "topology_family_target_spread": 3.3166247903554,
+      "homology_basis_reconstruction_error": 2.4047829345597733e-15
+    }
+  },
+  "v15.28": {
+    "tests": 35,
+    "model_equals_replay": true,
+    "html_payload_matches": true,
+    "sha256": {
+      "coupling_space.html": "c2f22e0f4279da2859b4e3b6288e174a351bf8675af1f0234a967b6ad8dd8083",
+      "replay_data.json": "a94c9fb883fe4b8691b2bffffb6e80f0cd5e41389cc911379a12e019373c7f27",
+      "verification.json": "757fbd46c2a2daca3d4888a3b40b564fc4dba0119f19ad6a8a0f1048d3bbb654"
+    },
+    "results": {
+      "q_control": {
+        "basis_hashes": [
+          "f6edf2364eee9eb97d4e789fd27a4a6dd99625bb49268f1763ca40cd73bd2535",
+          "c60c412d08549f2d0ad533b48fa87a08e505c1148e7f1071056d5058e9479689",
+          "9e3f479547d39a6204225127949edb8469cc31713de44817eb5f7d1acf572735"
+        ],
+        "character_dimension": 3,
+        "dimension": 3,
+        "eligibility": "ELIGIBLE_EXACT_COUPLING_AUDIT",
+        "key": "source-quotient-q-control",
+        "metadata": {
+          "character_spotcheck_exact": true,
+          "constraint_rank": 9,
+          "orbit_count": 12,
+          "response_coordinate_recovery_error": 2.3573953383175846e-14
+        },
+        "orbit_dimension": 3,
+        "role": "BASELINE_CONTROL",
+        "status": "EQUIVARIANT_COUPLING_MULTI_DIMENSIONAL",
+        "stop_reason": null
+      },
+      "eligible_candidate_count": 0,
+      "blocked_candidate_count": 5,
+      "gravity_observables_evaluated": false
+    }
+  }
+}

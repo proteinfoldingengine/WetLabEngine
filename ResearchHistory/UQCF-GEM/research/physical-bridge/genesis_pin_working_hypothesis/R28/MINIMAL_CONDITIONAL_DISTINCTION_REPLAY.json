@@ -1,0 +1,19 @@
+{
+  "checks": 199,
+  "complex_covariance": "1",
+  "compression": "[z]",
+  "domain": "fixed one-qutrit five-leg isometry; exact named controls; analytic arbitrary complex POVM theorem",
+  "fixed_binary_quiet_safe_maxima": {
+    "both_full": "5/9",
+    "minus": "25/27",
+    "plus": "7/9",
+    "soft_plus": "11/18",
+    "u": "23/27",
+    "x": "8/9",
+    "z": "2/3"
+  },
+  "identity_binary": "1",
+  "modified_isometry_binary": "1",
+  "range_intersection": "span(z)",
+  "three_branch": "1"
+}

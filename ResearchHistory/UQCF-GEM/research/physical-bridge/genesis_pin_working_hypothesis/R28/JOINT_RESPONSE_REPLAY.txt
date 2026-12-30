@@ -1,0 +1,13 @@
+precursor 2/11 1/22 0
+no_writer 0 0 0
+focus 3/55 17/1320 1/110
+quiet_inside 0 0 0
+quiet_perp 0 0 0
+complex 1/42 17/3024 1/252
+unread 1/56 17/4032 1/336
+focus conditional t endpoints 1/530 and 1/2, joint G 1/29150 and 1/110 PASS
+repeatable lower instrument, repeatable reset and nonrepeatable leakage PASS
+matched complete marginals and global spectra, joint G 1/110 vs 0 PASS
+joint relabeling and complex covariance PASS
+same three outcome masses, prepared continuation 0 vs J0/3 PASS
+conditional leakage necessary for silent focus with preserved closure 1/18 PASS

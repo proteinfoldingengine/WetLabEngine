@@ -1,0 +1,5 @@
+Exact weighted-Gram bounds: ||C_x||^2 >= 23/63; E_u=0 requires incompatible 3/7 <= Au <= 45/112.
+Identity passes full calibration but not silence; inherited M0 is silent and fails oriented Kxu. Both pass anchor bounds.
+Dropping Gram admits C_x=0 or E_u=0 with correct anchor stocks/nulls.
+Both rank-one supports reject the actual target in this control; changed target completes. Common pointer rotation invariant.
+No fully calibrated silent candidate constructed or excluded in all strata; exact assertions: 155

@@ -1,0 +1,27 @@
+{
+  "angles": {
+    "angles": 24,
+    "tagged_outputs": 72,
+    "original": "0",
+    "quarter_turn": "1/sqrt(3)"
+  },
+  "fields": {
+    "orthogonal_fields": 924,
+    "signed_fields": 1848
+  },
+  "stock": {
+    "branch_matrix_units": 45,
+    "original": [
+      "9/16",
+      "1/16"
+    ],
+    "physical_flip": [
+      "1/16",
+      "9/16"
+    ],
+    "co_transformed": [
+      "9/16",
+      "1/16"
+    ]
+  }
+}

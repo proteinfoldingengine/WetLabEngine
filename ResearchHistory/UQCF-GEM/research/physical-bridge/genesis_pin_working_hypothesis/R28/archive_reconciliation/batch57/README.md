@@ -1,0 +1,13 @@
+# Batch 57 · What does an exact prediction cost?
+
+- [3216 · ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/README.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/README.md) (previously screened)
+- [3217 · ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/docs/PLAN.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.19-linear-prediction/docs/PLAN.md) (unread)
+- [3218 · ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/README.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/README.md) (unread)
+- [3219 · ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/docs/PLAN.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/docs/PLAN.md) (unread)
+- [3220 · ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/docs/REPORT.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/7c65bf4a13d2ebcde363f8ff28c50c0c27d7acc0/ResearchHistory/UQCF-GEM/demos/v15.20-physical-predictor/docs/REPORT.md) (previously reviewed)
+
+The v15.19 fully pinched seed under six supplied motions has a reported numerical predictor dimension of 255 including identity. Commutation protects the missing Y⊗4 parity direction, but symmetry alone only gives the upper bound. Two unpinched or less pinched masks 0000 and 0001 require 256.
+
+In the v15.20 diagnostic channel, parity gain t and common other traceless Pauli gain λ in [0,1] require 2λ ≤ 1+t for complete positivity. At t=0, direct projection with λ=1 fails. At λ=1/2 the channel erases parity and retains half of each visible Pauli mean. Doubling a ±1 readout restores the ensemble mean a, with variance 4−a² versus 1−a². The additive cost is three per independent shot for this estimator. Fourfold variance applies at zero mean. Neither a universal shot ratio nor recovery of the original state follows. The carrier still has four qubits. This is a conditional calculation without experimental validation or a derived physical selection rule.
+
+Run `python check.py` for an independent integer Pauli character transform on 441 grid points and three rational mean controls. No rerun of the historical Krylov or full simulation suites is claimed. The plan files describe intentions only. Rows 3222 and 3223 duplicate 3218 and 3219 respectively.

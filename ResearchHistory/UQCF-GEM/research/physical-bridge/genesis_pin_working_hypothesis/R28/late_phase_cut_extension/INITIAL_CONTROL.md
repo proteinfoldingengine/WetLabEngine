@@ -1,0 +1,1 @@
+Initial witness control failed at the assertion -1/2 < q < 0 for the inherited tilted table row at v=3/4. The table actually has positive phase there; the separate ref326 negative switch witness represents the tilted-connected negative side. Exact cut cover and aligned witness had already passed. Corrected verifier checks all three distinct witnesses.

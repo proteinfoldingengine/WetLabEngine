@@ -1,0 +1,181 @@
+{
+  "denominator": 500,
+  "guards": [
+    {
+      "name": "psi16",
+      "abc": [
+        400,
+        97,
+        202
+      ],
+      "plus": [
+        100,
+        101,
+        202,
+        97
+      ],
+      "minus": [
+        100,
+        101,
+        97,
+        202
+      ],
+      "flags": [
+        true,
+        false
+      ],
+      "interiorZeroControls": [
+        -4,
+        4,
+        12
+      ]
+    },
+    {
+      "name": "psi8",
+      "abc": [
+        400,
+        99,
+        202
+      ],
+      "plus": [
+        100,
+        99,
+        202,
+        99
+      ],
+      "minus": [
+        100,
+        99,
+        99,
+        202
+      ],
+      "flags": [
+        false,
+        true
+      ],
+      "interiorZeroControls": [
+        -4,
+        0,
+        4
+      ]
+    },
+    {
+      "name": "S4",
+      "abc": [
+        400,
+        40,
+        240
+      ],
+      "plus": [
+        100,
+        120,
+        240,
+        40
+      ],
+      "minus": [
+        100,
+        120,
+        40,
+        240
+      ],
+      "flags": [
+        true,
+        false
+      ],
+      "interiorZeroControls": [
+        -80,
+        80,
+        240
+      ]
+    },
+    {
+      "name": "S5",
+      "abc": [
+        400,
+        120,
+        160
+      ],
+      "plus": [
+        100,
+        120,
+        160,
+        120
+      ],
+      "minus": [
+        100,
+        120,
+        120,
+        160
+      ],
+      "flags": [
+        false,
+        true
+      ],
+      "interiorZeroControls": [
+        80,
+        0,
+        -80
+      ]
+    }
+  ],
+  "closedConeGrid": {
+    "tested": 15625,
+    "allowed": 777,
+    "separating": 0,
+    "fixedNonadd": 0
+  },
+  "nonzeroPrefixSupportMasks": [
+    1,
+    3,
+    7,
+    11,
+    15
+  ],
+  "marginsNumeratorDenominator": [
+    [
+      1,
+      4,
+      20
+    ],
+    [
+      2,
+      16,
+      125
+    ],
+    [
+      3,
+      36,
+      500
+    ],
+    [
+      10,
+      400,
+      51005
+    ],
+    [
+      100,
+      40000,
+      500100005
+    ]
+  ],
+  "rotationWitness": {
+    "order3SquaredCosNumerator": [
+      4,
+      1,
+      1
+    ],
+    "denominator": 20,
+    "order4Numerator": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "order4Denominator": 5
+  },
+  "fixedBinaryEffectControl": {
+    "sameDiagonalExpectations": true,
+    "expectationNumerator": "lambda0+lambda1",
+    "denominator": 2
+  }
+}

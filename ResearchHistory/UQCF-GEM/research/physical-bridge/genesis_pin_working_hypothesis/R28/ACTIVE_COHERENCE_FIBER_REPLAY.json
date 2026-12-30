@@ -1,0 +1,50 @@
+{
+  "D": "55/56",
+  "controls": {
+    "complex_cross": {
+      "h": "sqrt(61)/4",
+      "p": "3/220"
+    },
+    "idle": {
+      "h": "9/2",
+      "p": "0"
+    },
+    "lower_positive": {
+      "h": "18/25",
+      "p": "9/1375"
+    },
+    "near_cancellation": {
+      "h": "1/50",
+      "p": "16/1375"
+    },
+    "optimal": {
+      "h": "3/2",
+      "p": "1/55"
+    },
+    "partial": {
+      "h": "3/2 + 3*sqrt(2)/2",
+      "p": "1/110"
+    },
+    "silent_phase_flip": {
+      "h": "3/2",
+      "p": "0"
+    },
+    "silent_quadrature": {
+      "h": "3*sqrt(5)/2",
+      "p": "0"
+    },
+    "upper_sharp": {
+      "h": "181/50",
+      "p": "16/1375"
+    },
+    "zero_coherence": {
+      "h": "0",
+      "p": "3/220"
+    }
+  },
+  "coordinate_covariance": true,
+  "eta": "3/55",
+  "removed_quiet_constraint_identity_hit": "1/11",
+  "source_active_population_and_joint_weight_match": true,
+  "source_coherence": "27/110"
+}

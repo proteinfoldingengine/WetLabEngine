@@ -1,0 +1,180 @@
+{
+  "X54": [
+    {
+      "both_end_cover_failures": 1,
+      "cover_identities": 3,
+      "exceptional_pairs": [
+        [
+          0,
+          2
+        ]
+      ],
+      "labels": 10,
+      "m": 10,
+      "primitives": 300,
+      "roots": 60,
+      "shared_edge_count": 15,
+      "t": 1,
+      "types": 60
+    },
+    {
+      "both_end_cover_failures": 2,
+      "cover_identities": 3,
+      "exceptional_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "labels": 29,
+      "m": 10,
+      "primitives": 900,
+      "roots": 90,
+      "shared_edge_count": 15,
+      "t": 2,
+      "types": 60
+    }
+  ],
+  "X55": [
+    {
+      "both_end_cover_failures": 1,
+      "cover_identities": 3,
+      "exceptional_pairs": [
+        [
+          0,
+          2
+        ]
+      ],
+      "labels": 14,
+      "m": 14,
+      "primitives": 116,
+      "roots": 20,
+      "shared_edge_count": 5,
+      "t": 1,
+      "types": 20
+    },
+    {
+      "both_end_cover_failures": 2,
+      "cover_identities": 3,
+      "exceptional_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "labels": 41,
+      "m": 14,
+      "primitives": 348,
+      "roots": 30,
+      "shared_edge_count": 5,
+      "t": 2,
+      "types": 20
+    }
+  ],
+  "X56": [
+    {
+      "both_end_cover_failures": 1,
+      "cover_identities": 3,
+      "exceptional_pairs": [
+        [
+          0,
+          2
+        ]
+      ],
+      "labels": 16,
+      "m": 16,
+      "primitives": 46,
+      "roots": 8,
+      "shared_edge_count": 0,
+      "t": 1,
+      "types": 8
+    },
+    {
+      "both_end_cover_failures": 2,
+      "cover_identities": 3,
+      "exceptional_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          16,
+          18
+        ]
+      ],
+      "labels": 47,
+      "m": 16,
+      "primitives": 140,
+      "roots": 12,
+      "shared_edge_count": 0,
+      "t": 2,
+      "types": 8
+    }
+  ],
+  "X56_with_X57_order": {
+    "both_end_cover_failures": 0,
+    "cover_identities": 2,
+    "exceptional_pairs": [
+      [
+        0,
+        2
+      ]
+    ],
+    "labels": 16,
+    "m": 16,
+    "primitives": 46,
+    "roots": 8,
+    "shared_edge_count": 0,
+    "t": 1,
+    "types": 8
+  },
+  "X57": [
+    {
+      "both_end_cover_failures": 0,
+      "cover_identities": 2,
+      "exceptional_pairs": [
+        [
+          0,
+          2
+        ]
+      ],
+      "labels": 20,
+      "m": 20,
+      "primitives": 48,
+      "roots": 8,
+      "shared_edge_count": 0,
+      "t": 1,
+      "types": 8
+    },
+    {
+      "both_end_cover_failures": 0,
+      "cover_identities": 2,
+      "exceptional_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          20,
+          22
+        ]
+      ],
+      "labels": 59,
+      "m": 20,
+      "primitives": 144,
+      "roots": 12,
+      "shared_edge_count": 0,
+      "t": 2,
+      "types": 8
+    }
+  ],
+  "failures": 0
+}

@@ -1,0 +1,270 @@
+[
+  {
+    "depth": 0,
+    "forks": 3,
+    "aligned_agreements": [
+      6,
+      0
+    ],
+    "orbit_sizes": [
+      3,
+      6,
+      6,
+      6,
+      6
+    ],
+    "candidate_unions": 32,
+    "bounds": {
+      "0": {
+        "states": 2,
+        "minimum_peak": {
+          "any": 12,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 12
+        }
+      },
+      "1": {
+        "states": 4,
+        "minimum_peak": {
+          "any": 12,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 12
+        }
+      },
+      "2": {
+        "states": 4,
+        "minimum_peak": {
+          "any": 12,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 12
+        }
+      },
+      "3": {
+        "states": 5,
+        "minimum_peak": {
+          "any": 6,
+          "one_sign": 6,
+          "one_orbit": 6,
+          "one_depth": 6
+        }
+      },
+      "unbounded": {
+        "states": 11,
+        "minimum_peak": {
+          "any": 6,
+          "one_sign": 6,
+          "one_orbit": 6,
+          "one_depth": 6
+        }
+      }
+    },
+    "ordered_single_edit_steps": 12
+  },
+  {
+    "depth": 1,
+    "forks": 9,
+    "aligned_agreements": [
+      18,
+      0
+    ],
+    "orbit_sizes": [
+      3,
+      6,
+      9,
+      18,
+      18,
+      18,
+      18
+    ],
+    "candidate_unions": 128,
+    "bounds": {
+      "0": {
+        "states": 2,
+        "minimum_peak": {
+          "any": 36,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 36
+        }
+      },
+      "1": {
+        "states": 6,
+        "minimum_peak": {
+          "any": 36,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 36
+        }
+      },
+      "8": {
+        "states": 6,
+        "minimum_peak": {
+          "any": 36,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 36
+        }
+      },
+      "9": {
+        "states": 7,
+        "minimum_peak": {
+          "any": 18,
+          "one_sign": 18,
+          "one_orbit": 18,
+          "one_depth": 18
+        }
+      },
+      "unbounded": {
+        "states": 15,
+        "minimum_peak": {
+          "any": 18,
+          "one_sign": 18,
+          "one_orbit": 18,
+          "one_depth": 18
+        }
+      }
+    },
+    "ordered_single_edit_steps": 36
+  },
+  {
+    "depth": 2,
+    "forks": 27,
+    "aligned_agreements": [
+      54,
+      0
+    ],
+    "orbit_sizes": [
+      3,
+      6,
+      9,
+      18,
+      27,
+      54,
+      54,
+      54,
+      54
+    ],
+    "candidate_unions": 512,
+    "bounds": {
+      "0": {
+        "states": 2,
+        "minimum_peak": {
+          "any": 108,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 108
+        }
+      },
+      "1": {
+        "states": 8,
+        "minimum_peak": {
+          "any": 108,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 108
+        }
+      },
+      "26": {
+        "states": 8,
+        "minimum_peak": {
+          "any": 108,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 108
+        }
+      },
+      "27": {
+        "states": 9,
+        "minimum_peak": {
+          "any": 54,
+          "one_sign": 54,
+          "one_orbit": 54,
+          "one_depth": 54
+        }
+      },
+      "unbounded": {
+        "states": 19,
+        "minimum_peak": {
+          "any": 54,
+          "one_sign": 54,
+          "one_orbit": 54,
+          "one_depth": 54
+        }
+      }
+    },
+    "ordered_single_edit_steps": 108
+  },
+  {
+    "depth": 3,
+    "forks": 81,
+    "aligned_agreements": [
+      162,
+      0
+    ],
+    "orbit_sizes": [
+      3,
+      6,
+      9,
+      18,
+      27,
+      54,
+      81,
+      162,
+      162,
+      162,
+      162
+    ],
+    "candidate_unions": 2048,
+    "bounds": {
+      "0": {
+        "states": 2,
+        "minimum_peak": {
+          "any": 324,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 324
+        }
+      },
+      "1": {
+        "states": 10,
+        "minimum_peak": {
+          "any": 324,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 324
+        }
+      },
+      "80": {
+        "states": 10,
+        "minimum_peak": {
+          "any": 324,
+          "one_sign": null,
+          "one_orbit": null,
+          "one_depth": 324
+        }
+      },
+      "81": {
+        "states": 11,
+        "minimum_peak": {
+          "any": 162,
+          "one_sign": 162,
+          "one_orbit": 162,
+          "one_depth": 162
+        }
+      },
+      "unbounded": {
+        "states": 23,
+        "minimum_peak": {
+          "any": 162,
+          "one_sign": 162,
+          "one_orbit": 162,
+          "one_depth": 162
+        }
+      }
+    },
+    "ordered_single_edit_steps": 324
+  }
+]

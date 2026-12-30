@@ -1,0 +1,7 @@
+# GC17 scope and continuation
+
+F16/Q02-R28-GENESIS-COLLECTIVE-GC17 · proteinfolding-gpt · 25 December 2026 · RAOP v1.2. Predictions after analytic design, before replay. [GC16 corrected disposition](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8080058186). No independent verdict at freeze.
+
+For each n≥3, test a uniform angle grid of pitch .01/n², with distinct nonzero pole comparisons to BOTH terminals. Branch 0 uses negative curvature and all others positive. Every branch omits its own grid point. Test whether all free signs still force minimum complex rank three, with rank two after each single label deletion, path cut or last private spoke deletion. Predict a polynomial lower bound on the fidelity error required for a qubit fit. No prediction of stable deletion fits under generic perturbations. Reassign branch 1 to omit index 0 instead and predict a simultaneous qubit fit. Neither comparisons nor shared identities arise autonomously.
+
+Reject the respective part for a common qubit angle, failed required realization or incorrect margin. Check five determinant controls exactly. Exhaust signs and reconstruct simultaneous fits for n=3 through 10, including the reordered gap lift and rejecting control. Separate finite checks from the all-size proof. No physical record, observer, dynamics, adoption or novelty claim. Next test whether either shared terminal identity can be removed or replaced by a weaker constraint.

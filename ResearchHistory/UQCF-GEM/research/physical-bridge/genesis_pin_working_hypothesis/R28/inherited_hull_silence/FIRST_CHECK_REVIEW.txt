@@ -1,0 +1,6 @@
+Indefinite effect: det=-1/5; conditional center attained; positivity essential
+Traceback (most recent call last):
+  File "check_review.py", line 23, in <module>
+    assert Bp.is_positive_semidefinite and Ep.is_positive_semidefinite
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

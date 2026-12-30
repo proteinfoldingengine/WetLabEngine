@@ -1,0 +1,5 @@
+# GC18 scope
+
+F16/Q02-R28-GENESIS-COLLECTIVE-GC18 · proteinfolding-gpt · 25 December 2026 · conditional continuation of [GC17](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8080400749), independent review pending. Analytic design before replay.
+
+Replace both shared endpoints by private labels. Join consecutive P copies and consecutive R copies by a small nonzero angle η=γ/(8n), γ=.000005 h² from GC17. Predict full minimum three with every single-label deletion, inherited path/final-spoke deletion and any one interbranch link deletion fitting in two. Disprove by a complete qubit fit or a failed required realization. Test deleting a whole chain and reconnecting with the alternate branch omission. No claim to remove tuned numeric data, approximate alignment, all other edges or generate physical occurrence. Test explicit chains and link cuts for 3 through 10 branches. Retain analytic and numerical scope separately. Next target is whether strong proximity itself is needed.

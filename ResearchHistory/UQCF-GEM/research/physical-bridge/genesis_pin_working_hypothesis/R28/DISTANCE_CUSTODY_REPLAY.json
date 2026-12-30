@@ -1,0 +1,66 @@
+{
+  "cases": {
+    "archived_focus": {
+      "D": "55/56",
+      "J": "17/1320",
+      "delta2": "243/11858"
+    },
+    "complex_nonmatched": {
+      "D": "1",
+      "J": "17/3024",
+      "delta2": "1/98"
+    },
+    "identity_selected": {
+      "D": "1/2",
+      "J": "0",
+      "delta2": "0"
+    },
+    "matched_conjugate": {
+      "D": "7/8",
+      "J": "17/2352",
+      "delta2": "18/2401"
+    },
+    "matched_open": {
+      "D": "7/8",
+      "J": "17/2352",
+      "delta2": "18/2401"
+    },
+    "matched_quiet_upper": {
+      "D": "5/4",
+      "J": "0",
+      "delta2": "18/1225"
+    },
+    "real_both": {
+      "D": "6/7",
+      "J": "17/2592",
+      "delta2": "17/1764"
+    },
+    "same_density_quiet": {
+      "D": "55/56",
+      "J": "0",
+      "delta2": "19683/296450"
+    },
+    "u": {
+      "D": "29/28",
+      "J": "0",
+      "delta2": "6075/82418"
+    },
+    "x": {
+      "D": "41/28",
+      "J": "0",
+      "delta2": "6075/164738"
+    }
+  },
+  "method": "direct exact tensor matrices plus nonorthogonal inverse and 2x2 determinant; no RNG",
+  "prior_change": {
+    "D": "35/43",
+    "J": "17/1680"
+  },
+  "relative_effect_ratio": "1 +/- 2*s/sqrt(15), s=3*a/(1+3*a)",
+  "strength_removal": {
+    "D": "21/44",
+    "J": "221/12544",
+    "eta": "8/11"
+  },
+  "sympy": "1.14.0"
+}

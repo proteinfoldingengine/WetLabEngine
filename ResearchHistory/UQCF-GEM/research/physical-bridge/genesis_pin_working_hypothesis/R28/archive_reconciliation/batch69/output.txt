@@ -1,0 +1,32 @@
+3.2 min 0.003176455756002329 0.02149913259705603 0.020641391905036978
+0.005 5 0
+0.01 25 0
+0.02 1522 0
+0.05 5249 2607
+0.1 11246 5590
+radius total eligible cross-seed lag range 25 25 0 1 1
+counts above one: natural commonA commonB switchA switchB [25 25 25  0  4]
+medians [1.05851291 1.06071684 1.06053574 0.01185682 0.01247392]
+splits erased both, persist both, mixed 0 25 0
+max natural minus worse common -0.0014327307929802302
+phase total eligible cross-seed lag range 1106 1106 0 1 1
+counts above one: natural commonA commonB switchA switchB [100 100 100   0   0]
+medians [0.92021426 0.92036001 0.92037409 0.00544374 0.00550974]
+splits erased both, persist both, mixed 0 100 0
+max natural minus worse common 0.0024197383193760302
+3.4 min 0.003176455756002329 0.022130122301470084 0.021932913115558516
+0.005 5 0
+0.01 10 0
+0.02 1506 0
+0.05 5005 2501
+0.1 10785 5485
+radius total eligible cross-seed lag range 10 10 0 1 1
+counts above one: natural commonA commonB switchA switchB [10 10 10  0  4]
+medians [1.66047865 2.35009094 2.26145783 0.65180823 0.73127902]
+splits erased both, persist both, mixed 0 10 0
+max natural minus worse common -0.441965820961413
+phase total eligible cross-seed lag range 1004 1004 0 1 1
+counts above one: natural commonA commonB switchA switchB [100 100 100   0   0]
+medians [0.94225004 0.9425491  0.94252296 0.00576541 0.00579265]
+splits erased both, persist both, mixed 0 100 0
+max natural minus worse common 0.0018048871219966678

@@ -1,0 +1,68 @@
+{
+  "main": {
+    "duplicate": 450,
+    "momentum_keys": 2420,
+    "raw": 2830,
+    "tests_all_keys": 17862020,
+    "tests_k0": 17566780,
+    "unique": 2380
+  },
+  "modes": {
+    "[0,0,0]": {
+      "archived": 432,
+      "fail_diagonal": 17566780,
+      "full_sha256": "99b0680c49935cd8ed03b497ad7348082b7235fdb0070751ef73f3b8254b2daf",
+      "matched_prefix": 432,
+      "new": 1948,
+      "suffix_sha256": "97ce95d8f85ea849135bb5bb20b4bfc38a4bc517a311cbee5f7d07d73c2cb6f6",
+      "tv_x121": 3
+    },
+    "[0,3,7]": {
+      "archived": 471,
+      "fail_diagonal": 17566780,
+      "full_sha256": "8e154de7f366768024828167c4d7b0e58ed596f5bfd76d4c17097cf799aadf76",
+      "matched_prefix": 471,
+      "new": 1909,
+      "suffix_sha256": "b39d52de82a160395f2269ace62888f5d143b048c3301a244932700ed3af8404",
+      "tv_x121": 1
+    },
+    "[1,2,3]": {
+      "archived": 417,
+      "fail_diagonal": 17566780,
+      "full_sha256": "2bf0de11fcab72a31857ea2f8c495dd31fcb0cc703a8f99ace0e2e4b0d658213",
+      "matched_prefix": 417,
+      "new": 1963,
+      "suffix_sha256": "19424d121dfa0b8cb4d9dc1958f44b570707a2c460572b4c1bb3988cd55bcaf6",
+      "tv_x121": 3
+    },
+    "[4,4,4]": {
+      "archived": 430,
+      "fail_diagonal": 17566780,
+      "full_sha256": "a11c3740b2f1160da25b0812a7a465ca8c2a20e13fe798dfe0e3c18b0ba7d775",
+      "matched_prefix": 430,
+      "new": 1950,
+      "suffix_sha256": "7a2178a482fd286c857b2b78736087c16172a6800da945d49e0eb0685da7508a",
+      "tv_x121": 3
+    },
+    "[7,6,5]": {
+      "archived": 447,
+      "fail_diagonal": 17566780,
+      "full_sha256": "468dabaab683f7ea10500eda1c8b966bb987d29d739b06f063298781149b0d8a",
+      "matched_prefix": 447,
+      "new": 1933,
+      "suffix_sha256": "8aa88006686fc3adf27517ed1d1277e048153bd3e2cab920e7b51ffa34771a25",
+      "tv_x121": 3
+    }
+  },
+  "tv_numerator_counts_all_ordered_triples": {
+    "1": 168,
+    "3": 344
+  },
+  "variants": {
+    "archived": 2197,
+    "new": 9703,
+    "tests_all": 87833900,
+    "tests_archived": 16216057,
+    "tests_new": 71617843
+  }
+}

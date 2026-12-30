@@ -1,0 +1,4 @@
+path-4 tested 8 valid 5 seed (0, 2) closed [(0, 2), (0, 3)]
+path-5 tested 64 valid 9 seed (0, 2) closed [(0, 2), (0, 3), (0, 4), (1, 4)]
+two-components tested 128 valid 4 seed (0, 2) closed [(0, 2)]
+path-4 singleton fails; two-edge nonmatching completion passes; empty/stationary passes

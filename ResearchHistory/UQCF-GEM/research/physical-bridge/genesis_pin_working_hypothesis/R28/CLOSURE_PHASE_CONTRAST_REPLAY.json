@@ -1,0 +1,60 @@
+{
+  "cases_delta_response_closure_precursor_u": {
+    "i_phase": [
+      "0",
+      "1/6",
+      "29/72",
+      "0"
+    ],
+    "no_precursor_closure": [
+      "1/4",
+      "0",
+      "0",
+      "0"
+    ],
+    "no_precursor_silence": [
+      "11/36",
+      "0",
+      "1/4",
+      "1/2"
+    ],
+    "real_-1": [
+      "-1/3",
+      "1/6",
+      "41/72",
+      "0"
+    ],
+    "real_-3/5": [
+      "-1/5",
+      "3/50",
+      "13/40",
+      "0"
+    ],
+    "real_0": [
+      "0",
+      "0",
+      "1/8",
+      "0"
+    ],
+    "real_1": [
+      "1/3",
+      "1/6",
+      "17/72",
+      "0"
+    ],
+    "real_3/5": [
+      "1/5",
+      "3/50",
+      "1/8",
+      "0"
+    ],
+    "silent_retests": [
+      "0",
+      "0",
+      "17/72",
+      "0"
+    ]
+  },
+  "checks_passed": 90,
+  "source": "raw d+ only; settled zero; twin not a supported success ray"
+}

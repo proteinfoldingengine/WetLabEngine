@@ -1,0 +1,5 @@
+# F16 / Q02-R28-JOINT-RESPONSE-WITNESS · scope before checker execution
+
+21 December 2026 MST. Baseline [§§5.6.12–13](https://github.com/proteinfoldingengine/WetLabEngine/blob/58297a7c2423d0b2215ff73684d638f98493c886/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md).
+
+Can the paired J0 and JL scalar masses already force strictly positive weight for the inherited Z ⊗ K2 branch even when exact reconstruction fails? Does this force a continuation? Analytic hypothesis from the compressed two-by-two block: focus bounds 1/29150 through 1/110. Test on unrestricted pair, compare old source support, and distinguish static compression from a retained outcome. Require exact endpoint witnesses, precursor and quiet controls, tilted/complex cases, silent or altered continuations and the actual archived call path. In particular test whether repeatable J0 alone suffices and what preservation of JL adds. No invocation, independent receiver, dynamics or minimum probability may be assumed in the unconditional conclusion. No simulation or physical claim. This records hypotheses after analytical scoping, before executing new controls.

@@ -1,0 +1,4 @@
+Initial deterministic run stopped at averaged-effect test for A0=I[:,[2,0,1]].
+Output: 15 exact direct compressed effects agree with closed formula; four isolated row projectors, pair sum, three complex phase contrasts.
+AssertionError: (Matrix([[1, sqrt(3)/3], [sqrt(3)/3, 1]]), Matrix([[1, 0], [0, 1]]))
+This invalid control mistakenly matched source row xx and uu at the same pointer. Preserved as explicit rejecting control in final verifier. Correction: A0=I[:,[2,1,0]], which places xx and uu at distinct pointers while still routing both selected columns to tag1. No change to universal necessity or sufficiency argument.

@@ -1,0 +1,16 @@
+Frozen preregistration ae4869c5d2066b1a7577bacb11ca9ade333cd53b
+First execution: compile-only failure; no controls ran. Exact output (scratch path omitted):
+1.14.0
+6f9f25fd85ed8749673ba3fca38dd565b511ca3dbd85aec0b651bd7e3227a28c  SCOPE.md
+5a0f6c2094943d56910054fa462c0548146934b21eee0559bbf585fe324528b9  generate.py
+4925a4620908f7d11b405c5e5d4d13b88da81923451db10f3e8975db018e8672  verify.py
+  File "generate.py", line 14
+    patterns={"single":((R(1),),(R(1),)),"unequal":((R(1,3),R(2,3)),(R(1),)),"zero_split":((R(1,4),R(3,4),R(0)),(R(1,6),R(1,3),R(1,2))}
+                                                                                                                                      ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '('
+
+real	0m0.026s
+user	0m0.026s
+sys	0m0.000s
+
+Correction: close missing outer tuple parenthesis in patterns literal; no mathematical or domain changes. Freeze amendment before replay.

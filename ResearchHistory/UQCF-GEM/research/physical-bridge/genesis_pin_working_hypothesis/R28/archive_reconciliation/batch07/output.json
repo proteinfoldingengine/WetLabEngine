@@ -1,0 +1,82 @@
+{
+  "guard": [
+    [
+      false,
+      true
+    ],
+    [
+      true,
+      false
+    ],
+    [
+      false,
+      false
+    ]
+  ],
+  "retainedContrastBeforeAfter": [
+    12,
+    12
+  ],
+  "retainedContrastDenominator": 60,
+  "countingReset": {
+    "denominator": 60,
+    "before": [
+      3,
+      -9
+    ],
+    "after": [
+      8,
+      -4
+    ],
+    "common": 5,
+    "threshold": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "fibers": [
+    2,
+    2
+  ],
+  "unequal": [
+    1,
+    2,
+    1
+  ],
+  "countermodel": {
+    "denominator": 500,
+    "plus": [
+      95,
+      101,
+      202,
+      102
+    ],
+    "minus": [
+      95,
+      101,
+      102,
+      202
+    ],
+    "zeroExtendedNewLeaf": 5,
+    "rootByAddedLeaves": [
+      [
+        19,
+        0
+      ],
+      [
+        20,
+        -5
+      ],
+      [
+        50,
+        -155
+      ]
+    ]
+  }
+}

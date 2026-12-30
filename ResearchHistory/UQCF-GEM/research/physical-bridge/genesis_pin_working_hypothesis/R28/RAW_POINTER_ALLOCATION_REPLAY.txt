@@ -1,0 +1,5 @@
+pure old tags and full fixed-pop pointer marginals: sharp J interval [0, 17/2592]
+source N J=17/4032; silent third pointer mass=7/120
+B2=I/2 exact feasible mass interval [7/216, 7/120]; threshold delta=1/60
+sharp J lower bound a*h*max(0, 1/24 - 5*delta/2)
+exact assertions: 230

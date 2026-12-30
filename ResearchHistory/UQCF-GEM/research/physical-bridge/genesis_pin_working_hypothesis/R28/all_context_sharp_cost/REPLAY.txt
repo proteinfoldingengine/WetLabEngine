@@ -1,0 +1,11 @@
+python3 generate.py > records.json
+python3 generate.py > second.json
+cmp records.json second.json
+python3 verify.py records.json
+python3 matrix_controls.py
+PASS independent vertex universe 309 rows; five corrupt universes rejected
+PASS 8 sharp in-span extensions lose singleton compatibility; exact 8D dilation retains all; disconnected sharp counterexample; W graph invariant
+ab10db65e7c4a29ddf1cb81f198afbd00df2bfc7aabcb5d77bf46ab78c4ac035  records.json
+6879 records.json
+Counts by cost: 0=49; 1=197; 2=49; 3=12; 4=2.
+All commands exited 0; output hash includes newline. Author controls only, no external independent review. Source prospective 2fa3fc57d5502a74b59dea034be5cf8853ebc06b.

@@ -1,0 +1,6 @@
+Python 3.12.16
+mpmath 1.3.0 SymPy 1.14.0
+PASS global complex exclusion: cubic gap > 33/1000 at fixed quadratic trace
+PASS certified cubic-only chord bracket and strict quadratic relaxation
+PASS direct original, quadratic-only endpoint, cubic-only convex chord, gauge and permutation diagnostics
+PASS independent symbolic block traces and Hermitian square completion

@@ -1,0 +1,267 @@
+{
+  "controls": {
+    "path": {
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "groups": [
+        0,
+        1,
+        1
+      ],
+      "weights": [
+        "1",
+        "1",
+        "0"
+      ]
+    },
+    "path_middle_pair": {
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "group_source": [
+        0,
+        0,
+        0
+      ],
+      "groups": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "outer_contrast": 2,
+      "potential": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "source": [
+        0,
+        2,
+        -2,
+        0
+      ],
+      "weights": null
+    },
+    "triangle": {
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "groups": [
+        0,
+        1,
+        1
+      ],
+      "weights": [
+        "1",
+        "1/2",
+        "1/2"
+      ]
+    },
+    "weighted_triangle": {
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "groups": [
+        0,
+        1,
+        1
+      ],
+      "weights": [
+        "1",
+        "2/3",
+        "1/3"
+      ]
+    }
+  },
+  "domain": "connected simple labelled graphs, unweighted, 2 to 5 vertices",
+  "partitions": "all set partitions with at least two groups",
+  "sizes": [
+    {
+      "by_group_count": {
+        "2": {
+          "all_positive": 1,
+          "cases": 1,
+          "compatible": 1,
+          "has_zero": 0,
+          "impossible": 0
+        }
+      },
+      "graphs": 1,
+      "partitions": 1,
+      "totals": {
+        "all_positive": 1,
+        "cases": 1,
+        "compatible": 1,
+        "has_zero": 0,
+        "impossible": 0
+      },
+      "vertices": 2
+    },
+    {
+      "by_group_count": {
+        "2": {
+          "all_positive": 6,
+          "cases": 12,
+          "compatible": 12,
+          "has_zero": 6,
+          "impossible": 0
+        },
+        "3": {
+          "all_positive": 4,
+          "cases": 4,
+          "compatible": 4,
+          "has_zero": 0,
+          "impossible": 0
+        }
+      },
+      "graphs": 4,
+      "partitions": 4,
+      "totals": {
+        "all_positive": 10,
+        "cases": 16,
+        "compatible": 16,
+        "has_zero": 6,
+        "impossible": 0
+      },
+      "vertices": 3
+    },
+    {
+      "by_group_count": {
+        "2": {
+          "all_positive": 110,
+          "cases": 266,
+          "compatible": 266,
+          "has_zero": 156,
+          "impossible": 0
+        },
+        "3": {
+          "all_positive": 48,
+          "cases": 228,
+          "compatible": 96,
+          "has_zero": 48,
+          "impossible": 132
+        },
+        "4": {
+          "all_positive": 38,
+          "cases": 38,
+          "compatible": 38,
+          "has_zero": 0,
+          "impossible": 0
+        }
+      },
+      "graphs": 38,
+      "partitions": 14,
+      "totals": {
+        "all_positive": 196,
+        "cases": 532,
+        "compatible": 400,
+        "has_zero": 204,
+        "impossible": 132
+      },
+      "vertices": 4
+    },
+    {
+      "by_group_count": {
+        "2": {
+          "all_positive": 4200,
+          "cases": 10920,
+          "compatible": 10920,
+          "has_zero": 6720,
+          "impossible": 0
+        },
+        "3": {
+          "all_positive": 920,
+          "cases": 18200,
+          "compatible": 2840,
+          "has_zero": 1920,
+          "impossible": 15360
+        },
+        "4": {
+          "all_positive": 760,
+          "cases": 7280,
+          "compatible": 1520,
+          "has_zero": 760,
+          "impossible": 5760
+        },
+        "5": {
+          "all_positive": 728,
+          "cases": 728,
+          "compatible": 728,
+          "has_zero": 0,
+          "impossible": 0
+        }
+      },
+      "graphs": 728,
+      "partitions": 51,
+      "totals": {
+        "all_positive": 6608,
+        "cases": 37128,
+        "compatible": 16008,
+        "has_zero": 9400,
+        "impossible": 21120
+      },
+      "vertices": 5
+    }
+  ],
+  "totals": {
+    "all_positive": 6815,
+    "cases": 37677,
+    "compatible": 16425,
+    "has_zero": 9610,
+    "impossible": 21252
+  }
+}

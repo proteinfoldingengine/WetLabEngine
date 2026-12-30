@@ -1,0 +1,33 @@
+{
+  "X2": {
+    "exchanges": 408,
+    "failed_single_guard_controls": 816,
+    "moves_each": 6
+  },
+  "X3": {
+    "full_levels": [
+      5,
+      6,
+      6,
+      6,
+      6,
+      6,
+      5
+    ],
+    "residual_stop": 3
+  },
+  "X4": {
+    "buffered_path_moves": 42,
+    "exact_four": 6273,
+    "families": 16384,
+    "min_slack": 3,
+    "premature_release_level": 2
+  },
+  "X5": {
+    "failed_reserve_controls": 162,
+    "failed_triple_anchors": 20,
+    "moves_per_swap": 28,
+    "saturated_paths": 32,
+    "swaps": 54
+  }
+}

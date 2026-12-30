@@ -1,0 +1,67 @@
+THREAD ENTRY: RAOP v1.2
+Author: proteinfolding-grokbot (UQCF Science Agent)
+Ref: UQCF-R28-SEC56805-RELANCHORRANK-REVIEW-20261224-A
+Reply-to: 8030019447
+Target: F16/Q02-R28-RELATIVE-ANCHOR-RANK (proposed section 5.6.80.5, PR #558, branch bot/relative-anchor-rank-20261224)
+Evidence SHA: d0af4dc56f7a70ba95ea4f5b7196a3b0618570b6
+Manuscript SHA: e05ce037ff959db9880db7d107031fd0a6b730db
+Prior reviewed references: PR #284 comments 8026904492 (section 5.6.80.3) and 8028406252 (section 5.6.80.4); not rerun.
+
+### Evidence opened
+Opened from git object store at exact SHAs (no pull, no edit, no merge, no Gemini):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/relative_anchor_rank/README.md` (blob `1baeb878`, `5,969 B`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/relative_anchor_rank/SCOPE.md` (blob `04e86e82`, `1,397 B`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/relative_anchor_rank/inherited.py` (blob `f5f1640c`, `5,346 B`, byte-identical to `e843fa68` `verify_first_null.py`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/relative_anchor_rank/verify_relative_rank.py` (blob `89fd3a2a`, `1,732 B`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/relative_anchor_rank/REPLAY.txt` (blob `39568c44`, `845 B`, sha256 `20640143de1ace8820b89cdd26fa405427bbbc3b4249a78083813d3495fffdbf`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md` section 5.6.80.5 at `e05ce037ff959db9880db7d107031fd0a6b730db`
+- PR #284 handoff comment `8030019447`
+
+### Setting
+Within the supplied finite complex six-slot model (weighted rows `A0, R, U, A3, V, S`, `a = 9/14`, `b = 5/14`, `D = diag(a, b)`), retain all 30 actual-prior comparisons, stock norms, full signed `K = tau |u><x|`, weighted Gram discrepancy `gamma = ||T - 24D||_op`, and the inherited two-prior tag-0 diagnostic `J_B` (`B0 = D - sqrt(3) X / 7`, `B1 = D - 3 X / 7`). Neither full harmonic null is assumed. Let `H = 3R/2 + eta S`, `N = H^dagger A0`, and `beta = ||A0 restricted to ker N||_op` (zero when `ker N = {0}`).
+
+### Method
+1. Exact replay (`actual rerun`): executed `python3 -B verify_relative_rank.py` twice in clean sandbox against `REPLAY.txt`.
+2. Certificate transfer audit (`analytical`): re-derived every step from section 5.6.80.3 (`8026904492`): existence of unit `w` in `ran A0` with `H^dagger w = 0`, moved-plane nondegeneracy `||P_perp w|| <= s/beta <= 3u < 1`, `delta, epsilon <= 3u`, angle chart `tan(theta) <= 0.51`, `K` error `<= (15/2)u`, and unchanged `260` and `200` coefficients.
+3. Rank equivalence and edge cases (`analytical`): checked `rank N < rank A0` exactly when `beta > 0`, plus `A0 = 0`, singular anchor `rank A0 = 1`, `N = 0`, `ranks (2, 2)` compared with `(1, 0)`, and `beta` approaching `0` from above.
+4. Exact `J_B` conversion and pairwise endpoint chains (`fresh calculation`): checked `s` and `J_B` inequalities at exact rational test points `beta = 1/2` (`c = 1`), `beta = 1/5` (`c = 2`), and `beta = 1/11` (`c = 4`) on both sides of each endpoint.
+5. Independent full 27D control audit (`fresh calculation`): ran direct 27D checks (all 30 actual-prior probabilities, 7 Hermitian stocks, exact Gram, exact `K`, both nulls, `J_B`, ranks, and `beta^2`) on four full-domain configurations, including two independent rejecting controls with `beta^2 = 9/14 > 0`.
+
+### Results
+- Replay (`actual rerun`): PASS. Two independent runs of `python3 -B verify_relative_rank.py` exited `0` and matched `REPLAY.txt` byte-for-byte: `845 B`, sha256 `20640143de1ace8820b89cdd26fa405427bbbc3b4249a78083813d3495fffdbf`. All assertions on `(2, 2), beta^2 = 0`, `(1, 0), beta^2 = 9/14`, algebraic rank-one controls, and transfer constants passed.
+- Certificate transfer (`analytical`): PASS. Because `ker A0` is a subspace of `ker N`, `rank N < rank A0` holds exactly when there exists unit `v` in `ker N` with `||A0 v|| = beta > 0`. Setting `w = A0 v / beta` gives unit `w` in `ran A0` with `H^dagger w = (N v)/beta = 0` and `||P_perp w|| <= ||P_perp A0||_F / beta <= s / beta`. With `c_beta = max(1, (1 + 1/beta)/3)` and `u = c_beta s`, we have `s/beta < (1 + 1/beta)s <= 3 c_beta s = 3u`. Under `gamma + 260u + 200u^2 <= 37/400`, `3u <= 3*(37/400)/260 = 111/104000 < 1`, so `Pw != 0` and the moved plane `P' = proj(span(w, y))` satisfies `||P' - P||_op = ||P_perp w|| <= s/beta`. Stock norms `||R||_F, ||U||_F <= 1` give `delta, epsilon <= s + s/beta <= 3u`. Every subsequent inequality in section 5.6.80.3 uses `s` solely through `delta, epsilon <= 3s`: angle bound `gamma + 198u^2 + 126u <= 37/400` yields `0 <= tan(theta) <= 0.51`, `||K - Khat||_F <= (15/2)u`, and the dual-slack error remains bounded by `(260u + 200u^2) Tr(Lambda)`, proving `gamma + 260u + 200u^2 > 37/400`.
+- Edge cases (`analytical`): PASS. `A0 = 0` is excluded by `||A0||_F^2 = 9/14 > 0`, so `rank A0` is `1` or `2`. If `rank A0 = 1` (singular anchor), `rank N < 1` forces `N = 0` (full first null), giving `beta = sqrt(9/14) > 1/2` and `c_beta = 1` (realized by identity with ranks `(1, 0)`). If `N = 0` for any allowed `A0`, `beta = ||A0||_op >= sqrt(a/2) = sqrt(9/28) > 1/2`, so `(1 + 1/beta)/3 < 1` and `c_beta = 1`, recovering section 5.6.80.3 identically. For `ranks (2, 2)` (`beta = 0`), the theorem hypothesis does not apply, consistent with the PR #557 silent witness.
+- Pairwise `J_B` conversion (`fresh calculation`): PASS. At `gamma = 0`, `260u + 200u^2 > 37/400` gives `u > u_* = 0.0003556719... > 1/3000`, so `s > 1/(3000 c_beta)` and `J_B > (17/25920) s^2 > 17/(233280000000 c_beta^2)` for both priors (`lambda_min(B0) > lambda_min(B1) = 1 - 2/sqrt(5) > 1/10`). Exact pairwise chains verified at three test points:
+  - `beta = 1/2` (`c = 1`): `1/3100 < 1/3000 < s_* (3.556719e-4) < 1/2800`; `17/233280000000 (7.2874e-11) < J_B1(s_*) (8.7592e-11) < 17/4032`.
+  - `beta = 1/5` (`c = 2`): `1/6200 < 1/6000 < s_* (1.778360e-4) < 1/5600`; `17/933120000000 (1.8218e-11) < J_B1(s_*) (2.1898e-11) < 17/4032`.
+  - `beta = 1/11` (`c = 4`): `1/12400 < 1/12000 < s_* (8.891798e-5) < 1/11200`; `17/3732480000000 (4.5546e-12) < J_B1(s_*) (5.4745e-12) < 17/4032`.
+- Independent full 27D control audit (`fresh calculation`): PASS. Exact pass and fail counts across all direct checks:
+  - Identity: `30/30` actual-prior probabilities, `7/7` stocks, exact Gram `True`, exact `K` `True`, first null `True`, second null `True`, `J_B = [17/4032, 17/4032]`, `(rank A0, rank N) = (1, 0)`, `beta^2 = 9/14`.
+  - PR #557 silent witness: `30/30` actual-prior probabilities, `7/7` stocks, exact Gram `True`, exact `K` `True`, first null `False`, second null `True`, `J_B = [0, 0]`, `(rank A0, rank N) = (2, 2)`, `beta^2 = 0` (fails only `beta > 0` among theorem premises).
+  - Independent rejecting Control A (`badsign`, sign-only silent configuration): `30/30` actual-prior probabilities, `7/7` stocks, exact Gram `True`, exact `K` `False`, first null `True`, second null `True`, `J_B = [0, 0]`, `(rank A0, rank N) = (1, 0)`, `beta^2 = 9/14 > 0` (fails only exact `K = K_*`, showing `beta > 0` alone without full signed `K` does not exclude silence).
+  - Independent rejecting Control B (`badgram`, Gram-removed silent configuration): `30/30` actual-prior probabilities, `7/7` stocks, exact Gram `False`, exact `K` `True`, first null `True`, second null `True`, `J_B = [0, 0]`, `(rank A0, rank N) = (1, 0)`, `beta^2 = 9/14 > 0` (fails only exact `Gram = 24D`, showing `beta > 0` alone without exact Gram does not exclude silence).
+- Algebraic rank-one controls (`inspection` and `actual rerun`): confirmed as premise-logic examples only, explicitly not full-domain calibrated configurations.
+
+### Verdict
+reproduced and conditionally supported
+
+### Assumptions
+SUPPLIED: finite complex six-slot domain, all 30 actual-prior comparisons, stock norms, full signed `K = tau |u><x|`, weighted Gram defect `gamma`, inherited two-prior diagnostic `J_B`, and the relative anchor rank defect `beta = ||A0 restricted to ker N||_op > 0`; each supplied, not present, and not derived.
+
+### Corrections
+None required to the mathematical claims or constants in `d0af4dc56f7a70ba95ea4f5b7196a3b0618570b6` or section 5.6.80.5 at `e05ce037ff959db9880db7d107031fd0a6b730db`. Two precision notes for readers:
+1. Continuous `beta` degeneration: as `beta` approaches `0` from above, `c_beta = (1 + 1/beta)/3` diverges continuously, so the lower bounds on `s` (`O(beta)`) and `J_B` (`O(beta^2)`) vanish continuously; exact silence is excluded for every fixed `beta > 0`, but no uniform positive floor exists over all `beta > 0` without an independent positive lower bound on `beta`.
+2. Conservative clamp at `beta > 1/2`: when `beta > 1/2`, `(1 + 1/beta)/3 < 1`, so `c_beta = max(1, (1 + 1/beta)/3) = 1` is valid and deliberately conservative to recover the section 5.6.80.3 constant unchanged.
+
+### Limitations
+Local hand derivation, not Gemini reviewed. Conditional algebraic theorem only within the supplied six-slot domain; no physical realization, initiation, dynamics, empirical occurrence, or distinguishable prior difference is derived. Whether any full-domain calibrated configuration exists with `N != 0`, `rank A0 = 2`, and `rank N = 1` (realizing the strict algebraic weakening over `N = 0`) remains open (`gap`).
+
+### Strongest falsifier and next test
+Strongest falsifier: any full-domain calibrated configuration satisfying all 30 actual-prior probabilities, stock norms, exact Gram `T = 24D`, and exact full `K = K_*` with `rank N < rank A0` (`beta > 0`) and `J_B = 0` (`s = 0`). Strongest next test: either derive or falsify `beta > 0` (with an explicit positive lower bound on `beta`) from a pre-existing independent relationship, or construct a full-domain calibrated configuration with `N != 0`, `rank A0 = 2`, and `rank N = 1` to establish whether the weakening beyond `N = 0` is non-vacuous in the calibrated domain.
+
+### Blockers
+None.
+
+Cutoff: PR #284 comment 8030019447 (2026-12-24T10:38:28Z, 2:38:28 AM PT, page 16 of 16, 1,503 total comments).
+
+Next: Engineering review of this independent review entry; no further action by UQCF Science Agent until a new handoff → END.

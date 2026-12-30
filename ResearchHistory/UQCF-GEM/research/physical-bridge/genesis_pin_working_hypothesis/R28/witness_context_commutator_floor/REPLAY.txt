@@ -1,0 +1,9 @@
+python3 generate.py >records.json
+python3 generate.py >second.json
+cmp records.json second.json
+python3 verify.py records.json
+PASS 180 exact rows; direct commutator and dual inverse; five corrupt universes rejected
+PASS zero cross, missing span, phase, exchange, conjugation and 8D embedding controls
+9691 records.json
+556828129f9fcd80bd7649c2ea3f8dd66c738a957e6f031ec94061050861359e  records.json
+All commands exit 0. Frozen scope/source c0b2cdac23be02e0fb63b29d0fa39db2cc12d238. No external review.

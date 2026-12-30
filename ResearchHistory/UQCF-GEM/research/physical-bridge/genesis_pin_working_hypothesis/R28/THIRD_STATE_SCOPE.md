@@ -1,0 +1,9 @@
+# Can a spectral difference force a difference with a third state?
+
+F16/Q02-R28-THIRD-STATE · Genesis Pin · 22 December 2026, Arizona
+
+Start with the [whole-matrix result, 261](https://github.com/proteinfoldingengine/WetLabEngine/blob/9256d94130169711e91a21ee90fe02411cbc2dd7/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/UNSPLIT_SPECTRUM.md) and the [remainder certificate, 238](https://github.com/proteinfoldingengine/WetLabEngine/blob/e9e200427afc46acfebd400b6b36bd5ffc9686ed/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/BLIND_REMAINDER.md). Use the same four inputs, including just one logical Y endpoint. The other endpoint is an alternative case. No fifth preparation, positive subpart, ensemble, selected outcome, receiver, dynamical operation or coupling is added.
+
+Ask whether an input with the highest second moment among 0, 1, 2 must differ from Y in its relation to the same untouched third member of the four. Test off-diagonal overlaps and trace distance, with one index rule fixed in advance for the proof. Check whether even the third member can be held fixed across remainders. Distinguish the static implication from any claim of communication, a changed physical state or observation.
+
+Try to falsify the same-index claim, including rank three, either sign, normalization, small contrast, a third member outside the specified pairs and a different four-state family. In particular the trace-distance calculation cannot assume the two-dimensional formula at rank three. Check whether knowing just the spectral inequality can force the claimed relationships. The numerical search for rational certificates and an exploration of control examples preceded this scope. Use exact arithmetic for the final tests. No priority, empirical or adoption claim.

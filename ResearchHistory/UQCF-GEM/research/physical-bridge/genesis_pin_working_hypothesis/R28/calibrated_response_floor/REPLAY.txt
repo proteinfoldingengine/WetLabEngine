@@ -1,0 +1,11 @@
+Exact closed interval 0 2/125 PD, coefficient bounds and strict gap
+Exact closed interval 2/125 4/125 PD, coefficient bounds and strict gap
+Exact closed interval 4/125 13/200 PD, coefficient bounds and strict gap
+Exact closed interval 13/200 4/25 PD, coefficient bounds and strict gap
+Exact closed interval 4/25 51/100 PD, coefficient bounds and strict gap
+Verified robustness constants: gamma + 260*s + 200*s^2 > 37/400
+Exact Gram: s > 1/3000; either actual prior J > 17/233280000000
+identity: both nulls, 30/30 actual priors, diagnostic, exact Gram/K and complex pointer covariance checked
+removed Gram: both nulls, 30/30 actual priors, diagnostic, exact Gram/K and complex pointer covariance checked
+removed full K: both nulls, 30/30 actual priors, diagnostic, exact Gram/K and complex pointer covariance checked
+Complex plane rotation, projected null, exact K/W perturbation identities checked

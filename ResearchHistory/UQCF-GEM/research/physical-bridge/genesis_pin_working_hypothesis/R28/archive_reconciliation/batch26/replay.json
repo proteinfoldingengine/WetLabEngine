@@ -1,0 +1,289 @@
+{
+  "X26": [
+    {
+      "base_tokens": 35,
+      "t": 0,
+      "trial": [
+        0,
+        180,
+        118,
+        4,
+        1
+      ]
+    },
+    {
+      "base_tokens": 32,
+      "t": 1,
+      "trial": [
+        0,
+        176,
+        108,
+        4,
+        1
+      ]
+    },
+    {
+      "base_tokens": 29,
+      "t": 2,
+      "trial": [
+        0,
+        164,
+        102,
+        4,
+        1
+      ]
+    },
+    {
+      "base_tokens": 26,
+      "t": 3,
+      "trial": [
+        0,
+        112,
+        94,
+        4,
+        1
+      ]
+    },
+    {
+      "base_tokens": 23,
+      "t": 4,
+      "trial": [
+        0,
+        120,
+        86,
+        4,
+        1
+      ]
+    },
+    {
+      "base_tokens": 20,
+      "t": 5,
+      "trial": [
+        0,
+        88,
+        68,
+        4,
+        1
+      ]
+    },
+    {
+      "base_tokens": 17,
+      "t": 6,
+      "trial": [
+        0,
+        44,
+        38,
+        4,
+        1
+      ]
+    },
+    {
+      "base_tokens": 14,
+      "t": 7,
+      "trial": [
+        0,
+        32,
+        58,
+        4,
+        1
+      ]
+    }
+  ],
+  "X27": {
+    "7/7": {
+      "exact_compact_endpoints_unordered": 30,
+      "low_families": 30,
+      "lower": [
+        52,
+        4
+      ],
+      "min_high": 1,
+      "min_low": 2
+    },
+    "7/8": {
+      "exact_compact_endpoints_unordered": 1050,
+      "low_families": 30,
+      "lower": [
+        52,
+        4
+      ],
+      "min_high": 1,
+      "min_low": 2
+    },
+    "8/3": {
+      "exact_compact_endpoints_unordered": 0,
+      "low_families": 0,
+      "min_high": null,
+      "min_low": null
+    },
+    "8/4": {
+      "exact_compact_endpoints_unordered": 0,
+      "low_families": 0,
+      "min_high": null,
+      "min_low": null
+    },
+    "8/5": {
+      "exact_compact_endpoints_unordered": 0,
+      "low_families": 0,
+      "min_high": null,
+      "min_low": null
+    },
+    "eight_low_access": [
+      0,
+      32,
+      56,
+      4,
+      1
+    ]
+  },
+  "X28": {
+    "counts": [
+      18,
+      12,
+      84,
+      3,
+      1
+    ],
+    "lower": [
+      144,
+      4
+    ],
+    "maps": 720,
+    "orbit": 30
+  },
+  "X29": [
+    [
+      3,
+      0,
+      [
+        7,
+        7,
+        35,
+        2,
+        1
+      ]
+    ],
+    [
+      4,
+      0,
+      [
+        105,
+        35,
+        455,
+        6,
+        1
+      ]
+    ],
+    [
+      5,
+      0,
+      [
+        1085,
+        155,
+        4495,
+        14,
+        1
+      ]
+    ],
+    [
+      5,
+      1,
+      [
+        1084,
+        159,
+        4495,
+        13,
+        1
+      ]
+    ],
+    [
+      6,
+      1,
+      [
+        9764,
+        655,
+        39711,
+        29,
+        1
+      ]
+    ],
+    [
+      6,
+      4,
+      [
+        9761,
+        667,
+        39711,
+        26,
+        1
+      ]
+    ]
+  ],
+  "X30": {
+    "constructors": [
+      [
+        4,
+        0,
+        [
+          105,
+          36,
+          455,
+          6,
+          1
+        ]
+      ],
+      [
+        5,
+        0,
+        [
+          1085,
+          156,
+          4495,
+          14,
+          1
+        ]
+      ],
+      [
+        5,
+        1,
+        [
+          1084,
+          160,
+          4495,
+          13,
+          1
+        ]
+      ],
+      [
+        6,
+        1,
+        [
+          9764,
+          656,
+          39711,
+          29,
+          1
+        ]
+      ],
+      [
+        6,
+        4,
+        [
+          9761,
+          668,
+          39711,
+          26,
+          1
+        ]
+      ]
+    ],
+    "distinct_defect_lower_moves": 842,
+    "missing_avoider_reject_tau": 2,
+    "noncompact_compact_restore_moves": 2,
+    "shared_patch_lower": [
+      8,
+      4
+    ]
+  },
+  "scope": "bounded coordinator replay, preliminary LOWER paths only except exact compaction and full swaps; inherited A/M/O1 algorithms and historical campaigns not recertified"
+}

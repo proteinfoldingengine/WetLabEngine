@@ -1,0 +1,32 @@
+{
+  "B2": {
+    "moves_per_buffered_order": 36,
+    "obstructions": 18,
+    "supports_by_number_of_safe_orders": [
+      3934,
+      82,
+      1
+    ],
+    "visible_before_replacement": 9
+  },
+  "O1": {
+    "endpoint_pairs": 3600,
+    "exclusive_roots_insufficient": 1272
+  },
+  "R3": [
+    {
+      "adaptive_only": 2,
+      "example_moves": 14,
+      "fixed_possible": 18,
+      "floor": 1,
+      "neither": 4
+    },
+    {
+      "adaptive_only": 2,
+      "example_moves": 42,
+      "fixed_possible": 18,
+      "floor": 3,
+      "neither": 4
+    }
+  ]
+}

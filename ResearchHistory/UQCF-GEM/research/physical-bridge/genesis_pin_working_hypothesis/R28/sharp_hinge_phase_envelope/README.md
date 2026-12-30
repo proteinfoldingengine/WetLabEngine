@@ -1,0 +1,28 @@
+# Sharp phase envelope with the other complex overlaps fixed
+
+F16/Q02-R28-SHARP-HINGE-PHASE-ENVELOPE · 26 December 2026 · author proof awaiting exact-version independent review. [Prospective scope](https://github.com/proteinfoldingengine/WetLabEngine/commit/c321fe8047a6d2f6acbfb7aee196b69c61447d4a) · [reservation](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8100082781). Depends on [ref305's all-arc real witness](https://github.com/proteinfoldingengine/WetLabEngine/commit/fb7ac2b073a2960f14a2b4c0e47cc1770c0a1090) and [reviewed ref306 complex construction](https://github.com/proteinfoldingengine/WetLabEngine/commit/456ac64a6f5628cb6706429ee3d07e14cd1d03b7). The calibration, baseline arc, endpoints, cubic target and designated hinge–y overlap are supplied. Every other complex overlap follows the baseline exactly. The optimization covers arbitrary complex changes on the designated entry, including changes whose phase varies along the path.
+
+## Exact result
+
+Let p=G_hy>0 and write the correction w=−x−iy with real x,y. Keep the ref306 Schur pivot (z,a,b), and write D=Aσ, where σ is the hinge's squared residual and A>0 is the original residual proportionality. At an interior point D>0, and positivity is equivalent to x²+y²≤2Dx. Let E be the baseline cubic excess, e=E/6, a=Re Q, and b=−Im Q for the constant Q=Σ_j G_yj G_jh outside the altered pair. The calibration gives a,b>0 and 2D≤2A<p because σ≤1. Matching the cubic takes e=(2p+a)x+b y−x²−y², or e=δ+a x+b y where δ=2p x−x²−y² is the fidelity loss. Define C=2(p−D)+a.
+
+The all-arc ref305 real witness satisfies e=(2p+a)η−η² with 0<η<2D. The right-hand expression increases on [0,2D] since 2p>4D. Thus 0<e<2DC in the interior. At Schur saturation set y=√(2Dx−x²) and solve e=f(x):=Cx+b√(2Dx−x²). On [0,2D] the function is strictly concave, with f(0)=0, f(2D)=2DC>e. Its first crossing lies on its strictly increasing portion and is the only crossing within [0,2D]. The cancellation-free root and loss are
+
+    x* = e² / (e C + b² D + b √(2e C D + b² D² − e²))
+    δ* = 2(p−D) x*.
+
+This point is feasible and makes the Schur determinant zero. The discriminant is strictly positive and the chosen root obeys e−Cx*=b√(2Dx*−x*²)>0. To prove optimality, any feasible candidate with loss δ satisfies δ≥2(p−D)x≥0. If 0≤δ<δ*, then X=δ/[2(p−D)] is below x* and x≤X<p. For this fixed δ, y²=2px−δ−x² increases with x below p, so y≤√(2pX−δ−X²)=√(2DX−X²). As a>0, the achievable restoration is at most δ+aX+b√(2DX−X²)=f(X)<e. This contradiction proves the sharp pointwise minimum. With equality the upper bounds force x=x* and y=√(2Dx*−x*²), so the phase contact is unique in this chart. Negative imaginary handedness is calibrated to Q; conjugating the whole chart reverses both signs.
+
+## Continuity, rank and minimax
+
+Choose the pointwise optimizer at each interior parameter. Its formula is continuous there. At the aligned endpoint D tends to zero, and |w|≤2D forces w→0. At the tilted endpoint E tends to zero and D remains positive, and the same smaller root tends to zero. Both originally specified end matrices are recovered. The positive matrix square root gives continuous ray representatives. The Schur block has rank one in the interior, with positive diagonal and zero determinant. Thus the occupied rank is 3 at the start and 4 throughout the interior and at the end. Rank four is also the least possible peak rank because the tilted endpoint has rank four. If strict rank-five interior is additionally required, the rank-four optimizer is outside that narrower admissibility class.
+
+Since every phase path pays at least δ* pointwise, and the optimizer is a single continuous path, the exact minimum of the worst loss is max δ* on the closed arc. The analytical reduction leaves a scalar maximum, enclosed by the deterministic dyadic interval cover: **0.01247922 < minimax < 0.01248000**. The dyadic point 851/2048 of the normalized arc certifies the lower bound, and outward interval enclosure on every accepted cell certifies the upper bound. The cover uses r=e/D with the common vanishing chord canceled before evaluation. No sampled maximum or sampled PSD test establishes the proof. This is approximately 22.5% below the independently reviewed ref306 peak and needs one fewer occupied dimension along the interior.
+
+## Controls and scope
+
+- An independent calculation path in the verifier assembles 13 full Gram matrices from the calibration, checks ranks, all nine fidelities, cubic invariance, conjugation and permutation. Zero correction and the wrong handedness restore neither the cubic excess nor its sign on the same interior nodes. If the cubic target is removed, zero correction has zero cost. If all comparisons are only required at one static state, its identity remains admissible.
+- The path restores the cubic while changing Tr(G²), so a common global-unitary realization of the tuple is not obtained on this route. The calibrated gauge selects a complex entry; this proof does not produce an intrinsic reference, a comparison operation, receiver, occurrence, or exclusion of stasis.
+- Strongest falsifier: a feasible cubic-restoring correction with lower δ at any interior parameter, or an interval cell with a larger loss than the certified upper bound. Next: which parts of the phase-sensitive obstruction survive freeing another complex entry or removing a supplied anchor while preserving the stipulated aggregate information?
+
+Run `python3 verify.py` (mpmath and SymPy) and compare with `REPLAY.txt`. The proof and finite replay are distinct controls. The dyadic leaf count is a verifier receipt, not the scope of the all-phase theorem.

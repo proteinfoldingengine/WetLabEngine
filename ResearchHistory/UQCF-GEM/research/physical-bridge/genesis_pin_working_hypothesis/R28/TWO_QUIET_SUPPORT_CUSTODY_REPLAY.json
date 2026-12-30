@@ -1,0 +1,20 @@
+{
+  "coherence": "-1/7",
+  "determinants": [
+    "41/196",
+    "410/1849"
+  ],
+  "first_marginal": "Matrix([[9/14, -1/7], [-1/7, 5/14]])",
+  "identity_matrix_units": 9,
+  "original_weights": [
+    "0",
+    "0",
+    "17/1320"
+  ],
+  "outside_local_scope_quiet": "5/344",
+  "reflection_quiet": "136/26961",
+  "reset_focus": "0",
+  "scope": "conditional common CPTP pointer map; no native occurrence; no RNG",
+  "second_marginal": "Matrix([[18/43, -2*sqrt(10)/43], [-2*sqrt(10)/43, 25/43]])",
+  "transverse_overlap": "3*sqrt(10)/10"
+}

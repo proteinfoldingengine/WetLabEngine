@@ -1,0 +1,56 @@
+{
+  "moving": {
+    "sources": 90,
+    "cases": 180,
+    "vertices": 42720,
+    "edges": 183870,
+    "coverTargetJobs": 3426,
+    "anyPersistent": 99,
+    "anyMoving": 0,
+    "anyUnreachable": 81,
+    "prescribedPersistent": 477,
+    "prescribedMoving": 24,
+    "prescribedUnreachable": 411
+  },
+  "private": {
+    "sources": 319,
+    "cases": 638,
+    "vertices": 3543,
+    "edges": 8877,
+    "residualVertices": 3543,
+    "residualEdges": 8877,
+    "reachable": 343,
+    "unreachable": 295,
+    "maximalOnlyNoVacancy": 14,
+    "positiveControls": 2
+  },
+  "role": {
+    "sources": 7200,
+    "protected": 4442,
+    "exchanges": 17768,
+    "slices": 159208,
+    "maxPeak": 3
+  },
+  "deficit": {
+    "sources": 4096,
+    "protected": 3088,
+    "exchanges": 18528,
+    "slices": 190592,
+    "maxPeak": 3,
+    "tauRiseExchanges": 2624
+  },
+  "controls": {
+    "alternatingTau": 5,
+    "batchedTau": 4,
+    "batchedPersistentCoverTau": 5,
+    "deficitPeak": 1,
+    "deficitPersistentCoverTau": 5,
+    "hiddenDeficitTau": [
+      3,
+      4
+    ],
+    "anonymousVacancyNotPrescribed": true,
+    "mandatorySourceCovers": 2,
+    "mandatoryEndpointPersistentCovers": 0
+  }
+}

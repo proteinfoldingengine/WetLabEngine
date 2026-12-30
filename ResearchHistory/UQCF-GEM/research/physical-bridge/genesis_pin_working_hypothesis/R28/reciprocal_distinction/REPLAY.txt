@@ -1,0 +1,9 @@
+L and H: same pair overlaps. L zero. H V=1/18, S=1/6, Delta=1/sqrt(2) off diagonal.
+H: own 1/2,1/2. Other 3/8 +/- 1/(2 sqrt(2)), residual 1/4. First commutator silent.
+Inactive incompatible ray, repeated ray, six permutations and complex unitary passed.
+Pauli +X,+Y,+Z: every all-distinct cubic residual zero. Reciprocal score positive.
+Asymmetric triple: each smaller squared gap 15/29 < 9V. Only the geometric mean has this floor.
+Both bounds saturated for m=2,3,4,5,7 and common inner products 1/2,1/5.
+Mixed spectator: L V'=3/256 with complete silence. H Delta unchanged despite changed V.
+Disconnected recovery: component mass 2/3 -> 16/21, full 4 by 4 Delta unchanged.
+All exact checks passed.

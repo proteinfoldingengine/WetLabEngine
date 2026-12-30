@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "first_stress.py", line 39, in <module>
+    assert np.allclose(inspect(np.kron(a,unit(2))),[1,0,0],rtol=0,atol=tol)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

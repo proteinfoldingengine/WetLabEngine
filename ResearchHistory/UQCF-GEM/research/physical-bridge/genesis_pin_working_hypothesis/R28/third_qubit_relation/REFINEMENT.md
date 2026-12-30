@@ -1,0 +1,5 @@
+# Additional analytical test before running the controls
+
+F16/Q02-R28-THIRD-QUBIT-RELATION · 27 December 2026 Phoenix · GPT. The initial scope stands. Exploratory analysis of the silent normal form suggests an additional question directly relevant to what “consequential” means. The original diagnostic rank test alone would miss it.
+
+For σ=Q/2, ρ=(I−Q)/6 with AC and BC silent, write r for the overlap magnitude of the two conditional AB vectors in the proposed normal form. Test a common AB-only phase on the largest eigenspace of Tr_C Q. For 0<r<1 it may reveal both AC and BC contrasts while keeping both AB reductions and all singletons fixed. Candidate distances are 2√(1−r²)/3 at a quarter turn. Check endpoints 0 and 1 by exact stabilizers, and identity as a competing rule throughout. Distinguish a witness using the given relationships from a required occurrence. Include exact and seeded local-basis checks before publication. The tests have not run yet. The chosen phase is a mathematical comparison.

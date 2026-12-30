@@ -1,0 +1,87 @@
+{
+  "survey_by_leaf_count": {
+    "2": {
+      "trees": 1,
+      "tuples": 120,
+      "covers": 112,
+      "common_covers": 48,
+      "strict_refinements_from_covers": 284,
+      "preserving": 264,
+      "common_to_common_cover": 78,
+      "changed_h_among_preserving": 78,
+      "answer_classes_by_size": {
+        "1": 4,
+        "2": 22
+      }
+    },
+    "3": {
+      "trees": 4,
+      "tuples": 2680,
+      "covers": 2098,
+      "common_covers": 598,
+      "strict_refinements_from_covers": 10635,
+      "preserving": 8361,
+      "common_to_common_cover": 1791,
+      "changed_h_among_preserving": 2466,
+      "answer_classes_by_size": {
+        "1": 82,
+        "2": 126,
+        "3": 88
+      }
+    },
+    "4": {
+      "trees": 26,
+      "tuples": 58320,
+      "covers": 35544,
+      "common_covers": 8384,
+      "strict_refinements_from_covers": 280482,
+      "preserving": 179586,
+      "common_to_common_cover": 34668,
+      "changed_h_among_preserving": 40482,
+      "answer_classes_by_size": {
+        "1": 1488,
+        "2": 1296,
+        "3": 672,
+        "4": 572
+      }
+    }
+  },
+  "controls": {
+    "cover_after_local_edit_with_other_I": true,
+    "cover_after_local_edit_with_other_p": false,
+    "crossing_atom_unique_parent": false,
+    "incompatible_pair_h": 2,
+    "overlapping_sums_h": 2,
+    "atomic_deletion_h": [
+      1,
+      2,
+      3
+    ]
+  },
+  "qubit": [
+    {
+      "removed": "0",
+      "selected_probability": "1",
+      "diagonal_distance": "0",
+      "pure_distance_squared": "0"
+    },
+    {
+      "removed": "1/4",
+      "selected_probability": "3/4",
+      "diagonal_distance": "1/4",
+      "pure_distance_squared": "1/4"
+    },
+    {
+      "removed": "1/2",
+      "selected_probability": "1/2",
+      "diagonal_distance": "1/2",
+      "pure_distance_squared": "1/2"
+    },
+    {
+      "removed": "3/4",
+      "selected_probability": "1/4",
+      "diagonal_distance": "3/4",
+      "pure_distance_squared": "3/4"
+    }
+  ]
+}

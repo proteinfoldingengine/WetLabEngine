@@ -1,0 +1,8 @@
+Common third alternatives: 9 strict comparisons, 1 tie. Omit-self: 6 strict.
+First moments: 8/17 tie, 541 weak orders, 120 strict, 75 with b=z.
+Positive Gram: all five top weights equal at a simple majority. Later steps strict.
+Complete spectral-profile tie excluded: overlap excess 23/7497.
+Reference h: 7/15, >1/600, >=sqrt(2/3)-2/3.
+PASS 541 weak orders per construction, 75 with b=z, 5410 pair checks
+PASS 3 frames, 6 anchored pairs
+PASS 2 perturbed flat orders rejected, tolerance 1e-9

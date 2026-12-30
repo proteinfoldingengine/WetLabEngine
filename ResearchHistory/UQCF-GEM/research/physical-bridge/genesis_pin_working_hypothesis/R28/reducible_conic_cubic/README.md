@@ -1,0 +1,29 @@
+# One cubic excludes the entire dependent-triple product-completion branch
+
+F16/Q02-R28-REDUCIBLE-CONIC-CUBIC · 27 Dec 2026 UTC · conditional exact theorem; independent review pending. Scope d4ecfc885f9fd66dd3e2749d8fc0f6aade4b1cbc, verifier 16e0b3a608ce5f2d1036dc1ab12de046059bbe66, thread reservation 8132187667. Dependencies [350–356].
+
+**Question.** In finite standard QM, take five distinct normalized complex rays with W_ha=4/5, W_hy=1/2, W_ay=2/5, W_bz=1/9 and the six anchor–sibling weights 1/3. Supply occupied rank three and a hypothetical common isometry into a candidate finite bipartite cut whose five outputs are products. Supply the original equal-weight cubic Tr((sum P_i)^3)=194/5 as an additional test, not a new dynamical law. Does it exclude every both-varying product completion having a dependent triple?
+
+**Theorem.** Yes. If both local factors vary and any three rays are linearly dependent, the cubic is necessarily 2131/60+89 sqrt(65)/260, strictly below 194/5. Equivalently, any both-varying product completion of W, rank three and the original cubic must have every triple independent. No assertion of existence or impossibility for the latter branch.
+
+## 1. Geometry in arbitrary factor dimensions
+
+No four listed rays span at most dimension two. Indeed such a four-ray family is representable by pure qubit Bloch vectors; its real Gram (2W_ij−1) must have rank ≤3. The five principal four-label determinants in lexicographic order of the label list (h,a,y,b,z) are 32/75, 32/75, −128/2025, −32/81, −128/225, all nonzero (exact verifier). This uses only squared overlaps.
+
+A dependent triple consists of three distinct product rays in a two-plane. Its two independent products must share one local ray, since a nontrivial linear combination of products with independent first AND second factors has Schmidt rank two. Hence their entire two-plane M is U⊗β up to interchange, dim U=2. A listed fourth ray outside M has form α⊗γ. If γ∥β then the rank-three occupied space is entirely constant in B, contrary to both-varying. Thus β,γ independent. Every product in M+span(α⊗γ) outside M has form x⊗β+cα⊗γ with c≠0; productness forces x∥α or x=0. If α∉U, only the single outsider ray is possible. There must be two outsiders since no four in M, so α∈U. The whole occupied product locus is therefore the union of exactly two planes U⊗β and α⊗span(β,γ), intersecting in the root α⊗β. This argument requires no supplied qubit dimension or basis. In local two-qubit coordinates the determinant form is −YZ; no other two-varying dependent-triple branch is omitted.
+
+## 2. All label assignments
+
+If a root is itself a listed ray, the remaining four must split 2+2 (each plane has at most three listed rays), and all cross weights W_ij=W_ir W_rj where r is root. The exact finite test rejects all such assignments (5 choices of root, 3 unordered 2+2 splits each). If root not listed, the five rays split 3+2. For opposite branches cross weights factor as W_ij=r_i q_j where r_i,q_j are squared overlaps with the appropriate local root. Thus every 2×2 cross minor vanishes. The 10 candidate three-label sets leave only {h,a,y}|{b,z}. The same test across all 120 permutations gives identical assignment by labels; side interchange is implicit. All six cross weights equal 1/3, so each r_i=r and each q_j=q with rq=1/3.
+
+## 3. Unique populations and cubic
+
+The three anchor Bloch vectors span real R³: their exact Gram G=(2W−1) on h,a,y is positive definite with det>0. If n is the unit root Bloch vector, all dot products u_i·n=k=2r−1. Invertibility gives ||n||²=k² 1^T G^{-1}1=13 k²/5=1. Thus k=±sqrt(5/13). Negative k gives r<1/3 (since 5/13>1/9), incompatible with rq=1/3 and q≤1. Therefore r=(1+sqrt(5/13))/2 and q=(13−sqrt(65))/12. These are realized in [356]; its latitude witness makes the branch nonempty absent the cubic.
+
+For pure qubit projectors P_i the real triple trace is (W_ij+W_jk+W_ki−1)/2, obtained by multiplying Pauli matrices; this holds regardless of orientation or conjugation. In a mixed triple of two anchors and one sibling, the real global trace is q(W_ij+2r−1)/2; for one anchor and two siblings it is r(W_bz+2q−1)/2. For the all-anchor triple it is 7/20. Trace of the cube =5+6 sum of ten W+6 sum of ten real cyclic traces. Substitution gives 2131/60+89 sqrt(65)/260. The deficit from original 194/5 is 197/60−89 sqrt(65)/260>0 by squaring positive sides. The quadratic trace 568/45 is fixed by W. Thus chirality, arbitrary unitary/rephasing, root orientation and side swap cannot remove this deficit. Unlike checking one witness, this certifies the whole dependent-triple branch.
+
+## 4. Controls and limitation
+
+Exact symbolic verifier uses no random seeds or numerical sampling. It exhausts all possible splits, root cases, and label orders, checks all four-ray rank exclusions, Gram inversion, root sign rejection and exact cubic. Separate premise-removal control: release cubic and the explicit [356] two-varying product witness survives; release both-varying and a constant-factor embedding of the original rays retains the original cubic. A dependent triple itself is not supplied for the full hypothesis: conclusion is a necessary condition for any hypothetical two-varying completion with original cubic. A nonsingular conic can have no dependent triple; its W/cubic feasibility remains open. No actual physical partition, receiver, measurement, accessibility, operation, dynamics, event, or exclusion of static identity follows. This is not a globally preserving transformation between distinct original and W-only Gram completions. No adopted change.
+
+**Next falsifier:** an exact W/rank/cubic-matching both-varying isometric product realization with an irreducible conic (all triples independent), or theorem excluding that class. Work is distinct from the unnumbered §5.10.11 spectral-profile companion, which does not certify tensor-product completion.

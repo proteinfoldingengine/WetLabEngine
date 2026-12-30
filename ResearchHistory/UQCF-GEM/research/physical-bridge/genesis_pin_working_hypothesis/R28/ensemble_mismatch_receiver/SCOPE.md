@@ -1,0 +1,9 @@
+# Prospective scope · F16/Q02-R28-ENSEMBLE-MISMATCH-RECEIVER
+
+25 December 2026 · RAOP v1.2. Analytic expectation precedes computational controls. Independent review of §§4.36.9–11 is a dependency rather than verdict transfer.
+
+Question: In the existing four-preparation heralded receiver test, can we replace exact equality of the two preparation ensembles with an independently bounded mismatch of their density-operator sums? Can calibration of the average ensemble replace control of round-specific mismatch if the response drifts? Success requires a rigorous dimension-independent bound, a saturating family and an exact adverse cancellation fixture.
+
+Supplied: standard finite quantum mechanics; four labeled density operators in one declared preparation space per attempt; one common possible response within each attempt (finite effects for source and receiver signs, plus failure); full attempt accounting; externally justified trace-distance mismatch budget; conditional assignment and stopping premises from §4.36.11 when used. Derived: the smallest worst-case correction to the existing four-row score under these quantities, preserving both the individual and pooled receiver conclusions separately. Controls: exact ensemble equality, balanced and imbalanced success, an attained nonzero-mismatch silent configuration, a globally preserving dilation check and a pair of label-swapped configurations with zero mean density mismatch but nonzero mean score defect. Trivial zero or identity, no matched experimental counts, and no initiation/source-factor inference. No numerical campaign. Exact rational fixtures with no random seeds.
+
+A same-interface counterexample violating the deterministic or stopped-time bound falsifies the corresponding claim. A physically admissible construction using less assumed preparation information would resolve a distinct empirical question. Collective sparse-table and observer side-record studies remain outside scope.

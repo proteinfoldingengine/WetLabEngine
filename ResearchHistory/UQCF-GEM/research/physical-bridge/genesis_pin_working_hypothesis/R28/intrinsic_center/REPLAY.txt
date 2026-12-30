@@ -1,0 +1,7 @@
+Triple: real loop -1/8 P = 1/2, V = 0 occupied dimension 2
+Triple: real loop 1/8 P = 1/2, V = 1/18 occupied dimension 3
+Positive loop: all three commutator norms 1/3. Minimum trace distance to center 1/3.
+Duplicates, padding, complex rotation and singular optimum with an inactive state pass.
+Tetrahedron: V = 0. Each face has V = 2/81. Identical pure outputs center only on their line.
+Silent spectator changes V from 0 to 3/256 and preserves each trace distance.
+Uniform spectator: mixed triples have V = 0 and 1/72. Exact checks passed.

@@ -1,0 +1,64 @@
+{
+  "torch_version": "2.8.0+cpu",
+  "numpy_version": "2.3.5",
+  "source_sha256": "659a1489b9c2a46a56440808a0ac19e3f1be8bd44ffb70cfbab575ea1bd95e93",
+  "calibration_seed": 11797,
+  "source_cutoff": 0.9993856998953944,
+  "source_flag_plus_minus_all_modes": [
+    1,
+    0
+  ],
+  "full_flag_plus_minus_by_mode": {
+    "valid_label_transported": [
+      1,
+      0
+    ],
+    "raw_c_only_shift": [
+      0,
+      0
+    ],
+    "retained_order_shuffle": [
+      1,
+      0
+    ],
+    "source_event_shuffle": [
+      1,
+      0
+    ],
+    "geometry_matched_counterfeit": [
+      0,
+      0
+    ],
+    "genesis_valid_source_shuffled": [
+      1,
+      0
+    ]
+  },
+  "parity_inputs": 40,
+  "parity_shared_flags": {
+    "omega_certified": false,
+    "genesis_pin_pass": true,
+    "residual_certified": false,
+    "source_alignment_certified": false,
+    "flow_alignment_certified": false,
+    "closure_certified": false,
+    "full_certified": false,
+    "registry_matches": true,
+    "root_matches": true,
+    "quorum_valid": true,
+    "append_valid": true,
+    "circular_bootstrap_detected": false
+  },
+  "parity_max_abs": {
+    "source_alignment": 1.629819945669908e-09,
+    "flow_alignment": 8.115274674480588e-09
+  },
+  "parity_nonzero_float_ranges": {
+    "B_like_rms": 1.1920928955078125e-07,
+    "source_alignment": 3.259639891339816e-09,
+    "flow_alignment": 1.6230549348961176e-08,
+    "closure_margin": 3.394097838338439e-06,
+    "dimensionless_margin": 1.131365946704932e-06
+  },
+  "parity_distinct_float_records": 40
+}

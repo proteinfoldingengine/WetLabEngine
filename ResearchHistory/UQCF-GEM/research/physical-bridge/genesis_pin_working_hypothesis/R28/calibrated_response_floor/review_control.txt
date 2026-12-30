@@ -1,0 +1,7 @@
+identity: both nulls, 30/30 actual priors, diagnostic, exact Gram/K and complex pointer covariance checked
+removed Gram: both nulls, 30/30 actual priors, diagnostic, exact Gram/K and complex pointer covariance checked
+removed full K: both nulls, 30/30 actual priors, diagnostic, exact Gram/K and complex pointer covariance checked
+Complex plane rotation, projected null, exact K/W perturbation identities checked
+Grok Check 7: seven stock matrices / exact Gram / K / second null / silence confirmed
+Full actual prior ray comparisons: 26 / 30; changed: [(3, 0, 27/28), (3, 1, 27/28), (4, 0, -27/28), (4, 1, -27/28)]
+First-null removal control does not retain all 30 actual probabilities; not independence within full remaining domain.

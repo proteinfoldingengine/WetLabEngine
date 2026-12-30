@@ -1,0 +1,25 @@
+# FIVE-REL · Can one principle explain five properties and compel an event?
+
+**Conditional common principle.** A fact is determined by retained data exactly when it agrees across all compatible completions. This is elementary deterministic factorization. No novelty or universal physical law is claimed.
+
+## Minimal in what sense?
+
+Let X be a nonempty set of admissible descriptions, R a record function on X and T a target function. An exact decoder on the image of R exists iff R(x)=R(y) implies T(x)=T(y). Necessity is substitution. For sufficiency assign each attained value its unique compatible target. For a fixed list of tasks the joint target partition is therefore the unique coarsest sufficient partition. Every sufficient record refines it, and it suffices itself. This is relative to X, R and the questions, with no assumption of computational feasibility or available physical decoder. It does not select tasks. On two distinct descriptions one can request a constant or a separating task, which have different minima. For a partially specified continuation, take the set of all compatible answers as target. Determining a set need not select a member.
+
+## One simultaneous static witness
+
+Supply three oriented real unit vectors with signed pairwise inner products r a, r b, r c, the signs a,b,c in {+1,-1}, and r=3/4. The Gram determinant is 1-3r²+2r³abc. All 2 by 2 principal minors are 7/16. The determinant is 5/32 for product +1 and -49/32 for -1. Thus precisely four assignments exist, all rank three. Equivalently, a 3 by 3 correlation matrix with these entries is feasible exactly in the positive case. Pairwise feasibility alone would allow eight. For general 0<r<1 the negative-product determinant is (1+r)²(1-2r), so the exclusion begins strictly above 1/2. At r=1/3 all eight exist.
+
+1. Carrier substitution. Put (a,b) on one pair of classical registers and (b,c) on a disjoint pair. Either determines the entire assignment by multiplication. Replacing one description by the other preserves all sign information. This is interchangeable encoding, not an executed transfer or a proof of a safe physical handover.
+2. Geometry. Conditioning on any two signs leaves only one third sign compatible with a Gram realization. Rank three is forced within the supplied real-vector model. Geometry was assumed as a feasibility test.
+3. Access. A alone cannot determine c, whereas a and b together do. Under the optional uniform ensemble the two c classes have identical single-register distributions on a and on b separately, but disjoint joint support. Orthogonal classical encodings therefore have marginal trace distance zero and joint trace distance one. A fixed discarded register cannot supply this distinction.
+4. Possible continuations. Distinct admissible assignments differ at exactly two positions. In a comparison where a differs and b is held fixed, c must differ. No change of exactly one coordinate preserves feasibility. No successor, order or occurrence has been deduced.
+5. Missing relation. Any sign is recovered from the other two by their product. This deduces a value even if no third register exists. Algebraic dependence is not independent corroboration.
+
+The signed overlaps are classical parameters with fixed orientations. Independent sign changes of vector representatives relate all four triples. The signs are not phase-independent observables of quantum rays. The witness does not reconstruct the historical studies, supply the quantum measurement class, or derive geometry from information. The factorization principle alone does not imply any particular constraint on X.
+
+## What must follow?
+
+The exclusion and the disjoint joint supports are compulsory structural consequences of the model. A separate record need not differ. One can append a constant memory without altering any of the five facts. Every valid assignment can be static. If a comparison rule is requested, identity is reversible and respects every constraint. More generally any satisfiable collection of static conditions on descriptions admits a no-event expansion when occurrence is an unconstrained additional predicate (interpret it as empty). If permitted transitions are included as possibilities, leave those relations unchanged. This argument does not cover laws already quantifying over actual events or constraints requiring an event. Treating possible actions as executed or insisting on distinct endpoints would add that missing bridge. An identity channel supplies the same counterexample for static quantum states. This is a scoped impossibility of inference, not a universal impossibility of physical initiation.
+
+Run python verify.py and compare REPLAY.txt. The program checks exact finite controls, including all 256 record assignments into four symbols for eight coordinate task lists. Factorization, gauge dependence, the trace-distance interpretation and the no-event expansion are analytical arguments. Related archived examples are analogies across distinct models.

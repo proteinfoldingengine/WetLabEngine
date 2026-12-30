@@ -1,0 +1,8 @@
+p=1/2 q=1/2: 24 relabelings, 4 states rebuilt, sectors (1/2,1/2), dimensions [4, 4, 8, 2]
+p=3/4 q=7/10: 24 relabelings, 4 states rebuilt, sectors (1/2,1/2), dimensions [4, 4, 8, 2]
+p=3/4 q=1/4: 24 relabelings, 4 states rebuilt, sectors (1/2,1/2), dimensions [4, 4, 8, 2]
+Phase checks: 576 boundary: 184 interior: 392
+Single tests admit one qubit: (0,1) and (1,0).
+p=3/4 q=7/10: generated dimensions 16 vs 8, single-record 4 abelian
+p=3/4 q=1/4: generated dimensions 16 vs 8, single-record 4 abelian
+6 rejection controls passed.

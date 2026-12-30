@@ -1,0 +1,4 @@
+Synthetic complex rank-one residual: support, Gram and spectrum PASS
+Finite and infinity PSD tests reject: -135/392, -5/6, -99/784 times positive factors
+Independent trace inequality 3*sqrt(3)/14 < 9/14 PASS
+Both abstract determinant identities PASS; no calibrated anchor or occurrence inferred

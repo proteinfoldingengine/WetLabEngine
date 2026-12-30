@@ -1,0 +1,21 @@
+Line endpoints at -4.011322223461096 1.2792714158922578 • ranks 3 3
+Readings (rows are inputs)
+ [[0.04636635 0.14538773]
+ [0.01012201 0.18163207]]
+Ratios [0.21830505 1.24929436] • block sizes [2, 4] • fixed mass 0.04166666666666679
+Matched small blocks, score, ratios and 10 anonymous basis changes.
+100 hidden directions across four compatible maps passed.
+One record only • B0, J 0.00421627 to 0, other RO mismatch 0.151089
+One record only • B1, J 0.00421627 to 0, other RO mismatch 0.212002
+Independent silent realizations violate the common support test. Mixture rank 4 • third-moment residual 0.011921434008331344
+Visible unitary and Gram verified. P, O preserved on the line. PO rank 6 to 3, endpoint R rank 6 to 3, named weight 17/4032 to 0.
+350 tolerance checks • maximum absolute residual 1.818e-14
+471 active, 12 isolated, 15741 edges, 651 without a triangle, 15090 in one triangle, 5030 triangles
+471 distinct length-six closed-walk counts. Only isolates permute.
+471 vertices, 7206 edges, maximal cliques by size {3: 18, 4: 130, 5: 637, 6: 10, 7: 24, 8: 18, 9: 168}
+220 vertices, 2970 edges, maximal cliques by size {4: 495, 10: 66}
+66 vertices, 660 edges, maximal cliques by size {3: 220, 11: 12}
+Codegree ranges by recovered overlap 0–3 [(0, 1), (1, 5), (6, 15), (24, 35)]
+Active column sizes [152, 154, 156, 156, 157, 157, 158, 158, 158, 158, 160, 160]
+Both fixtures match up to coordinate permutation. Eight isolated assignments differ on the identical graph.
+All checks passed. The proofs give the exact claims.

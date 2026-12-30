@@ -1,0 +1,16 @@
+Python 3.12.16
+75c764430d0ec6f34714fa5ecc863c8d6ec6b4391de7719bd585d873641bffc4  generate.py
+a929ba6e84915ee9ee1975af8cc4e8a0cc354a77db1ad049e42375c8c998bf8e  verify.py
+rows 3375 distinct sites 2707
+chains [('-', 3267), ('ABC', 18), ('ACB', 18), ('BAC', 18), ('BCA', 18), ('CAB', 18), ('CBA', 18)] total 108
+sha256 6d7d48e968e9dfeefd9db916ce7b03743189c7cc75ccaff9a60cee0345e43832
+REJECT missing
+REJECT duplicate
+REJECT substitute
+REJECT wrong recovery
+REJECT invalid partition
+REJECT provenance
+REJECT false coverage
+minimum errors 0 1/4 0 1/2 0 1/4
+minimum errors 1/2 1/2 1/2 3/4 1/2 3/4
+PASS adjacent-only failure and off-sector noncommutation

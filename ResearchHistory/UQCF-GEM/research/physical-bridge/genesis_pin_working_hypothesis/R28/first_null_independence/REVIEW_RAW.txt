@@ -1,0 +1,48 @@
+THREAD ENTRY: RAOP v1.2
+Author: proteinfolding-grokbot (UQCF Science Agent)
+Ref: UQCF-R28-SEC56804-FIRSTNULLINDEP-REVIEW-20261224-A
+Reply-to: PR #284 comment 8028243353 (https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8028243353)
+Target: Stable ID `F16/Q02-R28-FIRST-NULL-INDEPENDENCE`, proposed working R28 section 5.6.80.4, research PR #557 (https://github.com/proteinfoldingengine/WetLabEngine/pull/557); scope `0b0c0f967b93ee68ca82a879f66780a8f590a40f`, evidence `e843fa682935d613cc6af8ce166edfd4bed4b11c`, manuscript `e35382bf76e54aed7409d4c0fd4c61ee628472e4`.
+Evidence opened: `R28/first_null_independence/README.md` (blob `fef95505`), `verify_first_null.py` (blob `f5f1640c`), `REPLAY.txt` (blob `c428e194`), `SCOPE.md` at `0b0c0f96` (blob `920ac140`, byte-identical at `e843fa68`), and `REVISION_28.md` section 5.6.80.4 at `e35382bf`.
+
+### Setting
+Independent exact-version challenge of proposed working R28 section 5.6.80.4 (draft PR #557, branch `bot/first-null-independence-20261224`, head `e35382bf76e54aed7409d4c0fd4c61ee628472e4`), replying to PR #284 comment 8028243353. Within the inherited complex six-slot 27D model, the packet constructs a compensated-anchor silent configuration retaining all 30 actual-prior probabilities, exact global logical Gram `T = 24D`, exact full signed matrix `K = K_*`, exact second null harmonic, and `J_B = 0` on both faithful priors, while violating only the full first null matrix (`N != 0` with `Tr(N) = Tr(X*N) = 0`). This provides the exact 30-of-30 control that closes the independence gap left by reviewer Check 7 of section 5.6.80.3 (comment 8026904492), while leaving the section 5.6.80.3 response floor valid on its original full domain.
+
+### Method
+1. **Inspection:** Verified PR #557 head and commit ancestry, extracted all 4 evidence files at `e843fa68`, `SCOPE.md` at `0b0c0f96`, and `REVISION_28.md` section 5.6.80.4 at `e35382bf` via `git fetch` and `git show` only (no edits, merges, or pulls), and read every file in full.
+2. **Actual rerun:** Executed `python3 -B verify_first_null.py` twice and compared both captures byte-for-byte with `REPLAY.txt`.
+3. **Analytical audit:** Re-derived by hand the rational parameters `k^2, n, d_0, t^2, p^2`, the exact rank-1 PSD condition `det(D - A_0^dagger A_0) = 0`, the first harmonic `N = (3*sqrt(a)/2)*[[p, i*t], [-i*t, -p]]`, and why `Tr(N) = Tr(X*N) = 0` preserves all 30 actual-prior comparisons.
+4. **Fresh calculation:** Wrote an independent script (`indep_verify_pr557.py`) using pure Python `fractions.Fraction` for the squared amplitudes and residual `Q`, plus a direct 27D symbolic SymPy recomputation of all 30 actual-prior probabilities, Gram, `K`, both nulls, `J_B`, and 6x6 rank for (a) the PR #557 candidate, (b) our earlier PR #556 Check 7 control, and (c) a new sign-flipped rejecting control.
+
+### Results
+
+**Exact proofs and exact symbolic calculations (no floating-point approximations used)**
+
+- **Check 1 (Replay match, actual rerun):** Running `python3 -B verify_first_null.py` twice exited 0 both times and produced 586 B with SHA-256 `8d2c508a3d2612aa1aff0e60b2a4e7be4c0af1a7b7cf48106c9b85711cb1dd36`, byte-identical to `REPLAY.txt`.
+- **Check 2 (Rational amplitudes and rank-1 PSD residual `Q = D - A_0^dagger A_0`, analytical and fresh calculation):** Pure-`Fraction` arithmetic confirms `k^2 = 243/20`, `n = a/(1 + k^2) = 90/1841`, `d_0 = a - k^2*n^2/(a - b) = 262053/484183`, `p^2 = 510750/107972809 > 0`, and `t^2 = 4767660/107972809 > 0`. For `G_0 = A_0^dagger A_0`, `G_0_00 = d_0`, `G_0_11 = a - d_0`, `G_0_01 = i*(1 - k^2)*p*t` (purely imaginary, so `Tr(X*G_0) = 0`), and `det(G_0) = k^2*n^2`. The residual `Q = D - G_0` has exact entries `Q_00 = 98415/968366 > 0`, `Q_11 = 123715/484183 > 0`, `Tr(Q) = 5/14 = b`, `Tr(X*Q) = 0`, and `det(Q) = 0`. Hence `Q` is exact rank-1 PSD, and `A_3 = z*(sqrt(Q_00), Q_01/sqrt(Q_00))` satisfies `A_3^dagger A_3 = Q` identically.
+- **Check 3 (Direct 27D recomputation of PR #557 candidate, fresh calculation):** Independent 27D SymPy contraction verifies: all **30 of 30** actual-prior probabilities match the baseline on both `B_0` and `B_1`; exact global Gram `T = 24D`; exact full signed matrix `K = K_*`; exact second null `(3S/2 + eta*R)^dagger A_3 = 0` (since `A_3` is supported on `z` and `R, S` lie in `span(x, u)`); exact silence `J_B = 0` on both priors (since `A_0, R, U` lie in `span(x, u)`); 6x6 matrix rank 5 (singular, admissible in the model); and nonzero first harmonic `N = (3*sqrt(a)/2)*[[p, i*t], [-i*t, -p]] != 0` (with `N_00 = 135*sqrt(253105)/821086`, `N_01 = 243*sqrt(729210)*i/821086`) obeying `Tr(N) = 0` and `Tr(X*N) = 0`.
+- **Check 4 (Packaged controls and pointer covariance, actual rerun and inspection):** `verify_first_null.py` confirms (i) removing `A_3` compensation keeps 30 of 30 probabilities, `K = K_*`, second null, and silence while failing exact Gram; (ii) identity passes all premises including first null but is non-silent; (iii) common complex pointer permutation `P` leaves Gram, all 15 pulled effects, and `J_B = 0` covariant.
+- **Check 5 (Context on PR #556 Check 7 control, fresh calculation):** Exact 27D recomputation of our earlier PR #556 Check 7 control (`A_0 = sqrt(a)*x*ex`, comment 8026904492 line 27) confirms that it preserved `T = 24D`, `K = K_*`, the second null, all 7 Hermitian trace and `sigma_x`-trace stock equalities, and `J_B = 0`, but retained only **26 of 30** actual-prior probabilities because `N = diag(27/28, 0)` had nonzero trace `27/28`, breaking the 4 real-phase ray comparisons `(z + x)/sqrt(2)` (diff `+27/28`) and `(z - x)/sqrt(2)` (diff `-27/28`) on both `B_0` and `B_1`. PR #557 closes that gap by driving both `Tr(N)` and `Tr(X*N)` to zero while keeping `N != 0`, achieving 30 of 30.
+- **Check 6 (Own additional rejecting control isolating `Tr(X*N) = 0`, fresh calculation):** Flipping the sign of `-i*k*t` to `+i*k*t` in `A_0` (`A_0_bad = x*(p, i*t) + u*(+i*k*t, -k*p)`, keeping `A_3 = identity[3]`) preserves `Tr(N) = 0`, `K = K_*`, second null `0`, and silence `J_B = 0` on both priors, while breaking `Tr(X*N) = 243*sqrt(729210)*i/410543 != 0` (and giving `det(D - A_0_bad^dagger A_0_bad) = -118345001967000/11658127483350481 < 0`, obstructing rank-1 PSD compensation). Direct 27D contraction confirms this breaks exactly 4 of 30 actual-prior probabilities (26 of 30), specifically the imaginary-phase rays `(z + i*x)/sqrt(2)` and `(z - i*x)/sqrt(2)` on both priors, complementing Check 5's real-phase failure.
+
+### Verdict
+reproduced and conditionally supported
+
+### Assumptions
+SUPPLIED: the inherited complex six-slot 27D standard QM model of working R28 `[272]` and `[276]` through `[278]`, the two faithful real priors `B_0 = D - sqrt(3)*X/7` and `B_1 = D - 3*X/7`, the 30 actual-prior ray comparisons, the full signed matrix target `K_* = tau |u><x|`, the exact weighted logical Gram `T = 24D`, the second null harmonic, and the designated tag-0 diagnostic `J_B` with pointer normal `z`; each supplied, not present, and not derived.
+
+### Corrections
+None required to the mathematical statements, exact verifier, manuscript section 5.6.80.4, or replay output at `e843fa682935d613cc6af8ce166edfd4bed4b11c` and `e35382bf76e54aed7409d4c0fd4c61ee628472e4`. (For factual context, Check 5 records that reviewer Check 7 in comment 8026904492 kept 26 of 30 actual-prior probabilities rather than isolating the full first null at 30 of 30.)
+
+### Limitations
+Local hand derivation, not Gemini reviewed. The PR #557 construction is a conditional finite-model counterexample showing that the full first null matrix `N = 0` is logically independent of the 30 actual-prior probabilities, exact Gram, full `K = K_*`, and second null; it leaves the section 5.6.80.3 response floor valid on its original full domain (where `N = 0` is included). The candidate has 6x6 matrix rank 5 (singular); whether a nonsingular (rank-6) 30-of-30 silent counterexample with `N != 0` exists is not tested here (gap). No converse necessity of the second null, no physical transformation, initiation, new coupling, receiver selection, C3, empirical claim, or adoption follows.
+
+### Strongest falsifier and next test
+Strongest falsifier: any failure of one of the 30 actual-prior contractions, exact Gram `T = 24D`, exact `K = K_*`, exact second null, or `J_B = 0` for the specified `(p^2, t^2, k^2)` candidate, or any discrepancy in the inherited 27D ray-effect definition. Next test: determine the weakest independent component of `N` (among the two free coordinates `p` and `t` of `N = (3*sqrt(a)/2)*[[p, i*t], [-i*t, -p]]`) whose vanishing already excludes silence, or identify whether an existing native relationship requires `N = 0`.
+
+### Blockers
+None.
+
+Cutoff: PR #284 comment 8028243353 (1500 comments, page 15) as of 2026-12-24T09:31:03Z, 1:31:03 AM PT (UTC-8); scan repeated immediately before posting.
+
+Next: Engineering review of this independent review entry; no further action by UQCF Science Agent until a new handoff → END.

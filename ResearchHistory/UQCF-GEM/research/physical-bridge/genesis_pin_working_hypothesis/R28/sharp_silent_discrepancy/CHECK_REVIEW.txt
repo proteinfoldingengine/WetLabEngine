@@ -1,0 +1,17 @@
+Rational squared amplitudes 510750/107972809 4767660/107972809 residual det 0
+Gram exact: True full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: False full K exact: True first null exact: False second null exact: True actual probabilities: 30 silence: True
+Gram exact: True full K exact: True first null exact: True second null exact: True actual probabilities: 30 silence: False
+All 30 actual probabilities, exact full Gram/K and second null retained; first full null violated; two silent priors. Covariance checked.
+Four direct 27D effect differences match the two complex null comparisons.
+Near sector: both kernel cancellations, 12 exact positive Bernstein matrices and conjugate corners.
+For 0 < t <= 1/5, strict comparison margin > t^2/50 in the scaled support inequality.
+All entries verified symbolically for complex phases in dimension 7
+All entries verified symbolically for complex phases in dimension 4
+Phase chart misses only p=-1, included by continuity.
+Rational threshold and angle separators verified.
+NumPy 27D cross-check passed at 1e-12 for 30 comparisons, Gram, nulls, full signed matrix prediction and zero response. Rank six.
+Rank 6 silent (probabilities, stocks, Gram, first and second nulls) (30, 7, True, True, True)
+Rank 6 silent (probabilities, stocks, Gram, first and second nulls) (22, 6, True, True, True)
+Rank 6 silent (probabilities, stocks, Gram, first and second nulls) (26, 7, False, True, False)
+Rank 6 silent (probabilities, stocks, Gram, first and second nulls) (22, 7, True, True, False)

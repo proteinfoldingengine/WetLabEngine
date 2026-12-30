@@ -1,0 +1,21 @@
+Python 3.12.16
+e8df2c21e0b827408155569d44564c938036dc6d34873c812f662f681c06aa1a  generate.py
+551283f37f4d5eb9d9117af62165aefcf2cefb8bc1331d9a23670f5e8349e04b  verify.py
+rows 4096 bytes 57490 sha256 1151f6c53665569ebdbfb11153f200e6c4507fdd6713bc82aa25ef93da1779a2
+patterns [('-', 4064), ('0000', 8), ('0011', 8), ('1100', 8), ('1111', 8)]
+nonconstant 16 all eight signatures 16 0
+globally identical 0 2
+REJECT missing
+REJECT duplicate
+REJECT substitution
+REJECT invalid
+REJECT provenance
+REJECT wrong value
+REJECT false coverage
+matched 2 p 5/7 errors 0 2/7 joint 5/7 4/7
+matched 3 p 5/6 errors 0 1/6 joint 5/6 3/4
+matched 4 p 17/19 errors 0 2/19 joint 17/19 16/19
+matched 5 p 13/14 errors 0 1/14 joint 13/14 25/28
+matched 6 p 37/39 errors 0 2/39 joint 37/39 12/13
+matched 7 p 25/26 errors 0 1/26 joint 25/26 49/52
+matched 8 p 65/67 errors 0 2/67 joint 65/67 64/67

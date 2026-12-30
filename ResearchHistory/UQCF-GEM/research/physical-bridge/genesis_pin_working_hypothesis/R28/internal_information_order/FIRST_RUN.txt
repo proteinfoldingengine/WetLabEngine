@@ -1,0 +1,57 @@
+First execution of 4c0374d44527a77009c02feea321cd1cd4c527c9 with path prefixes removed. Only the exact program failed.
+exact:1
+stress:0
+Traceback (most recent call last):
+  File "exact.py", line 46, in <module>
+    T=tables(kron(proj(Matrix([1,0,0,1])),eye(2)))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 27, in tables
+    A=red(R/2,s)
+      ^^^^^^^^^^
+  File "exact.py", line 18, in red
+    return Matrix(2**n,2**n,lambda i,j:sum(M[idx(i,t),idx(j,t)] for t in range(2**(3-n)))).applyfunc(simplify)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sympy/matrices/repmatrix.py", line 567, in __new__
+    return cls._new(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sympy/matrices/repmatrix.py", line 578, in _new
+    rows, cols, flat_list = cls._handle_creation_inputs(*args, **kwargs)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sympy/matrices/matrixbase.py", line 3999, in _handle_creation_inputs
+    [cls._sympify(op(cls._sympify(i), cls._sympify(j)))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 18, in <lambda>
+    return Matrix(2**n,2**n,lambda i,j:sum(M[idx(i,t),idx(j,t)] for t in range(2**(3-n)))).applyfunc(simplify)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 18, in <genexpr>
+    return Matrix(2**n,2**n,lambda i,j:sum(M[idx(i,t),idx(j,t)] for t in range(2**(3-n)))).applyfunc(simplify)
+                                             ^^^^^^^^
+  File "exact.py", line 15, in idx
+    a=iter(format(i,"0%db"%n))
+           ^^^^^^^^^^^^^^^^^^
+  File "sympy/core/expr.py", line 418, in __format__
+    return super().__format__(format_spec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to Zero.__format__
+seed 2026122707 | 240 general + 120 fixed-AB family | tolerance 1e-9
+17640 ordered comparisons | all breakpoints | all purity and chain checks passed
+Sun Dec 27 17:10:51 UTC 2026
+
+Second attempt at a46c01d65b0f93146e5236c03587f549203d203d with path prefixes removed. Exact stdout before failure
+exception: 2 levels | unequal Schmidt and repetition: 3 each
+equal two-body weights: all six embedded purity gains = 1/24
+crossing: D = 2/7, 3/7, 6/7 | BC dominates AB and AC | AB and AC incomparable
+equal-weight tie: D_AB = D_A = 2/5 with AB strictly above A
+Traceback (most recent call last):
+  File "exact.py", line 80, in <module>
+    T=model(Z,sqrt(3)*X,3*X+sqrt(3)*Y)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 76, in model
+    return tables((P*(eye(4)+J)*P.H/2).applyfunc(simplify))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "exact.py", line 23, in tables
+    assert (R*R-R).applyfunc(simplify)==zeros(8) and R==R.H and R.trace()==2
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Isolated checks on this projector gave idempotence True, structural equality R==R.H False, trace 2 and simplify(R-R.H) entrywise zero. The final program checks the exact residual.

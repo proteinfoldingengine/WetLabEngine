@@ -1,0 +1,33 @@
+First frozen program run, d2d1b2f949981587277c8cf8d2da5429d703aa7c. Workspace prefix removed from paths.
+Python 3.12.16
+1.14.0 2.3.5
+6447ac7dc69a4eeb0f4de3a1e4bbeaf852e4a160b0563cb585131040b82089f4  exact.py
+c51fa228734082d59e562e879db34bd9979e04a20eb359c7f42b957448b655e4  stress.py
+numeric=1
+240 random complex subspaces, rotated frames, antipodes and marginal twins OK
+stress.py:48: RuntimeWarning: invalid value encountered in sqrt
+  chk(norm(A@T-T@A)-k*np.sqrt(h))
+Traceback (most recent call last):
+  File "stress.py", line 90, in <module>
+    chk(quantities(W@(np.eye(4)+H)@adj(W)/2)[0]-xi)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "stress.py", line 48, in quantities
+    chk(norm(A@T-T@A)-k*np.sqrt(h))
+  File "stress.py", line 16, in chk
+    assert np.max(np.abs(d))<1e-9
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exact=0
+r 1/3 11 exact cases: Gram, pairs, commutator, half turn, hidden separation OK
+r 3/5 11 exact cases: Gram, pairs, commutator, half turn, hidden separation OK
+r 4/5 11 exact cases: Gram, pairs, commutator, half turn, hidden separation OK
+degenerate endpoints and wrong cross sign OK
+
+Separate diagnostic with the failing input printed before the assertion
+diagnostic:51: RuntimeWarning: invalid value encountered in sqrt
+240 random complex subspaces, rotated frames, antipodes and marginal twins OK
+negative at 0.33333333333333304 2.220446049250313e-16 -5.874441566149832e-35 Frobenius squared 5.874441566149832e-35 point (1+0j)
+antiHerm 1.532898113528728e-17
+assertion failure reproduced
+
+At Xi=1 the exact h is zero. tr(U^2) for a theoretically Hermitian residual U returned a tiny negative with finite-precision anti-Hermitian noise. Use tr(U†U) via squared Frobenius norm for h. No clipping, test removal or tolerance change. The exact checker was unaffected.

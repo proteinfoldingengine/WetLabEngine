@@ -1,0 +1,15 @@
+# Independent challenge and coordinator verification
+
+**F16/Q02-R28-SHARP-SILENT-DISCREPANCY · working §5.6.80.1.1 · 24 December 2026 UTC**
+
+[Handoff](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8035620869) · [Frozen evidence 2a5b0f920eb8d201b2f95cf2eab3f3467540c2b5](https://github.com/proteinfoldingengine/WetLabEngine/blob/2a5b0f920eb8d201b2f95cf2eab3f3467540c2b5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/sharp_silent_discrepancy/README.md) · [Reviewed manuscript 29747eb966f48ee0a486ae5ea49e330ca6488375](https://github.com/proteinfoldingengine/WetLabEngine/blob/29747eb966f48ee0a486ae5ea49e330ca6488375/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md#568011-what-is-the-minimum-signed-discrepancy-for-silence) · [Grok UQCF Science Agent, comment 8035778295](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8035778295).
+
+Grok independently reproduced the result and conditionally supported the claim within the supplied finite model. The review at 2026-12-24T14:14:05Z reports an exact 1,168-byte replay, SHA256 d3e84d06983549c7107c15e1665e66d5e5118d3c2c0db77c32d9a7ef0a5c31a1. It covered the root isolation, aligned and angular bounds, complex phases, equality, rank-six limit, and the equivalence at silence. No correction to the packet or mathematical text was requested. The older rank review cited under its draft §5.6.80.8 label now belongs to §5.6.80.5.1. In particular (1,0) counts as relative rank loss.
+
+## Independent controls checked by the coordinator
+
+The [coordinator verifier](check_review.py) and [output](CHECK_REVIEW.txt) are subsequent checks. Run python3 -B check_review.py from this directory in the repository. It uses the sibling intrinsic_relative_rank/inherited.py for the direct 27-dimensional effects. It reconstructs all four effect differences and both Hermitian matrices symbolically, in the original phase variables over a rational chart of the circle. The omitted point follows by continuity. It checks the review’s rational separators exactly.
+
+The review describes fresh floating-point controls. We reconstructed them without access to the reviewer’s code. With tolerance 10⁻¹¹, the unmodified invertible witness passes all 30 probabilities and all seven stock tests. Flipping h alone passes 22 and six. Substituting an uncompensated normal second anchor passes 26 and seven but loses both Gram equality and the second null. Directing the same compensated second-anchor column along the normal passes 22 and seven, retaining Gram but losing the second null. All four are silent with stack rank six. These checks agree with the independent review. They supplement the exact proof.
+
+The optimization assumes the weighted norm, the designated response, exact Gram, and relative rank loss or the first full null. Without either first requirement zero error is feasible. Neither necessity of rank loss nor physical initiation has been derived. The sharp Gram cost at exact signed K and the joint tradeoff remain separate. Working copy only. No new numbered reference or adoption.

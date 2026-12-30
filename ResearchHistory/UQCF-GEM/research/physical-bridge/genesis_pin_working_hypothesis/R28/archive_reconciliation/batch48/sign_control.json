@@ -1,0 +1,26 @@
+{
+  "basis_indices_start_at": 1,
+  "u": 1,
+  "v": 2,
+  "density_relative_to_Haar": [
+    {
+      "w": 1,
+      "full_density": "3/2",
+      "last_only_density": "3/4",
+      "full_minus_last": "3/4"
+    },
+    {
+      "w": 3,
+      "full_density": "0",
+      "last_only_density": "3/4",
+      "full_minus_last": "-3/4"
+    },
+    {
+      "w": 2,
+      "full_density": "3/2",
+      "last_only_density": "3/2",
+      "full_minus_last": "0"
+    }
+  ],
+  "positive_sign_identity": true
+}

@@ -1,0 +1,2 @@
+PASS 128 closed cells: max two-edge loss < 0.010001; scaled Schur determinant > 0.0078
+PASS 15 direct Gram matrices, ranks 3 then 5 then 4, cubic, eight other fidelities, conjugation and second-edge deletion

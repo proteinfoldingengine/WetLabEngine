@@ -1,0 +1,13 @@
+quiet axes () residual 1 bound 17/12096
+quiet axes (0,) residual 8/9 bound 17/10752
+quiet axes (1,) residual 8/9 bound 17/10752
+quiet axes (2,) residual 8/9 bound 17/10752
+quiet axes (0, 1) residual 5/6 bound 17/10080
+quiet axes (0, 2) residual 2/3 bound 17/8064
+quiet axes (1, 2) residual 5/6 bound 17/10080
+quiet axes (0, 1, 2) residual 2/3 bound 17/8064
+seven flag strong alpha 1/48 beta 19/240
+seven flag focus_only alpha 1/72 beta 11/120
+seven flag silent alpha 0 beta 7/60
+focus unnormalized 17/1344 record subweight 17/12096 sharp restricted lower 17/8064 archived N 17/4032
+exact assertions 215

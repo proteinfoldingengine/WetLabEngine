@@ -1,0 +1,16 @@
+{
+  "arithmetic": "exact rational Haar moments and symbolic stock matrices",
+  "input_output_block_pairs": 81,
+  "coefficients_per_pair": 3,
+  "factor": "b*(3*a+b)/135",
+  "factor_at_half": "2/135",
+  "survival": "1037/1044",
+  "pointer_xu": "-11/348 + sqrt(3)/522",
+  "carrier_skew": "sqrt(3)/1044",
+  "product_both_marginals_preserved": true,
+  "product_carrier_skew": "0",
+  "h": "-11/23490 + sqrt(3)/35235",
+  "weak_bin_tv_per_input": "11/93960 - sqrt(3)/140940",
+  "weak_bin_tv_given_survival": "11/93330 - sqrt(3)/139995",
+  "weak_bin_tv_given_survival_decimal": 0.00010548911884303813
+}

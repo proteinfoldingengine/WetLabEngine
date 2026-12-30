@@ -1,0 +1,6 @@
+dim=3 each: 81D total, 24D charge-two; T spectrum -1(9),0(6),1(9); all 24 permutation checks
+common complex, two pairs of different directions, sign flip: fixed effect +1/8,+1/24,-1/8; optimum remains 1/8
+dim=5 each: four orthogonal active directions; fixed effect zero, balanced optimum 1/8
+triple Haar marginal integer determinants: [1, -1, -1, 1]
+charge-2 premise removal: first relative moment zero; second relative moment one
+three-record no-common-charge control: all pair first moments zero; unbalanced third moment one

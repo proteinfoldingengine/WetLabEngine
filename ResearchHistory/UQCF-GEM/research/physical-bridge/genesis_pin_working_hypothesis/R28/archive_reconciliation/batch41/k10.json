@@ -1,0 +1,77 @@
+{
+  "counterexample": {
+    "reduced_difference": [
+      [
+        "-1/2",
+        "0"
+      ],
+      [
+        "0",
+        "1/2"
+      ]
+    ],
+    "laws": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "reduced_trace_distance": "1/2",
+    "central_TV": "1/2"
+  },
+  "fixed_reference": [
+    {
+      "reduced_difference": [
+        [
+          "-1/2",
+          "0"
+        ],
+        [
+          "0",
+          "1/2"
+        ]
+      ],
+      "laws": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "reduced_trace_distance": "1/2",
+      "central_TV": "1/2"
+    },
+    {
+      "reduced_difference": [
+        [
+          "0",
+          "-1/2"
+        ],
+        [
+          "-1/2",
+          "0"
+        ]
+      ],
+      "laws": [
+        [
+          "3/4",
+          "1/4"
+        ],
+        [
+          "3/4",
+          "1/4"
+        ]
+      ],
+      "reduced_trace_distance": "1/2",
+      "central_TV": "0"
+    }
+  ],
+  "rotation": "same mean, D_A = 1/2, TV = abs(cos(2 theta))/2"
+}

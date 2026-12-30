@@ -1,0 +1,9 @@
+Equal partners: K = +I/32. Optimal score 3/32. Witness sqrt(3)/2.
+  Both score tests: 12 distinct, all 66 overlaps nonzero. Unmoved span 4.
+Orthogonal partners: K = -I/32. Optimal score 3/32. Witness sqrt(3)/2.
+  Both score tests: 12 distinct, all 66 overlaps nonzero. Unmoved span 4.
+For maximum ray distance <= 1/1000000: gap > 247/1000,
+  K change < 9/1000, aligned rotation change < 34/100,
+  every crossing distance > 85/100 in every nearest division.
+Rank-two and rank-one competing optima checked.
+All exact checks passed.

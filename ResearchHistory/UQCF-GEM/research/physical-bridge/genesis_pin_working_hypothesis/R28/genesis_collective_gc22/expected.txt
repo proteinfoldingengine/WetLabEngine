@@ -1,0 +1,21 @@
+triples 3 2 3 2 impossible | rational .08 margin OK
+n edge-cuts label-cuts
+3 13 8 OK
+5 21 12 OK
+7 29 16 OK
+9 37 20 OK
+11 45 24 OK
+13 53 28 OK
+15 61 32 OK
+17 69 36 OK
+19 77 40 OK
+21 85 44 OK
+23 93 48 OK
+25 101 52 OK
+27 109 56 OK
+29 117 60 OK
+31 125 64 OK
+51 205 104 OK
+101 405 204 OK
+15 even controls OK
+duplicate, missing, substituted cut, nonunit, false full fit rejected

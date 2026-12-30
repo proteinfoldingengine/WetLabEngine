@@ -1,0 +1,4122 @@
+{
+  "scope": "Within-interval comparisons, 1-4 vertices, 1-4 distinct initial prefix views, 0-5 removals, final views may repeat. Intervals counted once.",
+  "convention": "Excess is the sum of class size minus one. Pair counts instead use unordered pairs. Components have fixed labels and are evaluated with zero baseline. Order relations are fixed per interval.",
+  "totals": {
+    "intervals": 4397,
+    "states": 36178,
+    "tau_classes": 7241,
+    "component_classes": 7253,
+    "tau_excess": 28937,
+    "component_excess": 28925,
+    "recovered_classes": 12,
+    "intervals_with_split": 12,
+    "split_tau_classes": 12,
+    "states_in_split_classes": 30,
+    "intervals_with_tau_collision": 3987,
+    "intervals_with_component_collision": 3978,
+    "intervals_restored_to_injective": 9,
+    "tau_colliding_pairs": 152973,
+    "component_colliding_pairs": 152952
+  },
+  "class_sizes": {
+    "tau": {
+      "1": 1000,
+      "2": 1873,
+      "3": 289,
+      "4": 1862,
+      "5": 78,
+      "6": 317,
+      "7": 44,
+      "8": 974,
+      "9": 22,
+      "10": 37,
+      "11": 69,
+      "12": 184,
+      "13": 9,
+      "14": 63,
+      "15": 1,
+      "16": 247,
+      "18": 5,
+      "21": 24,
+      "22": 27,
+      "23": 12,
+      "24": 53,
+      "28": 36,
+      "32": 15
+    },
+    "components": {
+      "1": 1018,
+      "2": 1870,
+      "3": 289,
+      "4": 1859,
+      "5": 78,
+      "6": 317,
+      "7": 44,
+      "8": 974,
+      "9": 22,
+      "10": 37,
+      "11": 69,
+      "12": 184,
+      "13": 9,
+      "14": 63,
+      "15": 1,
+      "16": 247,
+      "18": 5,
+      "21": 24,
+      "22": 27,
+      "23": 12,
+      "24": 53,
+      "28": 36,
+      "32": 15
+    }
+  },
+  "by_size": [
+    {
+      "vertices": 1,
+      "views": 1,
+      "removals": 0,
+      "intervals": 1,
+      "states": 1,
+      "tau_classes": 1,
+      "component_classes": 1,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 2,
+      "views": 1,
+      "removals": 0,
+      "intervals": 1,
+      "states": 1,
+      "tau_classes": 1,
+      "component_classes": 1,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 2,
+      "views": 2,
+      "removals": 0,
+      "intervals": 1,
+      "states": 1,
+      "tau_classes": 1,
+      "component_classes": 1,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 3,
+      "views": 1,
+      "removals": 0,
+      "intervals": 2,
+      "states": 2,
+      "tau_classes": 2,
+      "component_classes": 2,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 3,
+      "views": 2,
+      "removals": 0,
+      "intervals": 6,
+      "states": 6,
+      "tau_classes": 6,
+      "component_classes": 6,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 3,
+      "views": 2,
+      "removals": 1,
+      "intervals": 5,
+      "states": 10,
+      "tau_classes": 7,
+      "component_classes": 7,
+      "tau_excess": 3,
+      "component_excess": 3,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 3,
+      "intervals_with_component_collision": 3,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 3,
+      "component_colliding_pairs": 3
+    },
+    {
+      "vertices": 3,
+      "views": 3,
+      "removals": 0,
+      "intervals": 5,
+      "states": 5,
+      "tau_classes": 5,
+      "component_classes": 5,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 3,
+      "views": 3,
+      "removals": 1,
+      "intervals": 9,
+      "states": 18,
+      "tau_classes": 13,
+      "component_classes": 13,
+      "tau_excess": 5,
+      "component_excess": 5,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 5,
+      "intervals_with_component_collision": 5,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 5,
+      "component_colliding_pairs": 5
+    },
+    {
+      "vertices": 3,
+      "views": 3,
+      "removals": 2,
+      "intervals": 4,
+      "states": 16,
+      "tau_classes": 7,
+      "component_classes": 7,
+      "tau_excess": 9,
+      "component_excess": 9,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 4,
+      "intervals_with_component_collision": 4,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 13,
+      "component_colliding_pairs": 13
+    },
+    {
+      "vertices": 3,
+      "views": 4,
+      "removals": 0,
+      "intervals": 1,
+      "states": 1,
+      "tau_classes": 1,
+      "component_classes": 1,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 3,
+      "views": 4,
+      "removals": 1,
+      "intervals": 4,
+      "states": 8,
+      "tau_classes": 6,
+      "component_classes": 6,
+      "tau_excess": 2,
+      "component_excess": 2,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 2,
+      "intervals_with_component_collision": 2,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 2,
+      "component_colliding_pairs": 2
+    },
+    {
+      "vertices": 3,
+      "views": 4,
+      "removals": 2,
+      "intervals": 4,
+      "states": 16,
+      "tau_classes": 7,
+      "component_classes": 7,
+      "tau_excess": 9,
+      "component_excess": 9,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 4,
+      "intervals_with_component_collision": 4,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 13,
+      "component_colliding_pairs": 13
+    },
+    {
+      "vertices": 4,
+      "views": 1,
+      "removals": 0,
+      "intervals": 4,
+      "states": 4,
+      "tau_classes": 4,
+      "component_classes": 4,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 4,
+      "views": 2,
+      "removals": 0,
+      "intervals": 28,
+      "states": 28,
+      "tau_classes": 28,
+      "component_classes": 28,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 4,
+      "views": 2,
+      "removals": 1,
+      "intervals": 40,
+      "states": 80,
+      "tau_classes": 53,
+      "component_classes": 53,
+      "tau_excess": 27,
+      "component_excess": 27,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 27,
+      "intervals_with_component_collision": 27,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 27,
+      "component_colliding_pairs": 27
+    },
+    {
+      "vertices": 4,
+      "views": 2,
+      "removals": 2,
+      "intervals": 19,
+      "states": 71,
+      "tau_classes": 30,
+      "component_classes": 30,
+      "tau_excess": 41,
+      "component_excess": 41,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 19,
+      "intervals_with_component_collision": 19,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 61,
+      "component_colliding_pairs": 61
+    },
+    {
+      "vertices": 4,
+      "views": 3,
+      "removals": 0,
+      "intervals": 70,
+      "states": 70,
+      "tau_classes": 70,
+      "component_classes": 70,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 4,
+      "views": 3,
+      "removals": 1,
+      "intervals": 214,
+      "states": 428,
+      "tau_classes": 278,
+      "component_classes": 278,
+      "tau_excess": 150,
+      "component_excess": 150,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 150,
+      "intervals_with_component_collision": 150,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 150,
+      "component_colliding_pairs": 150
+    },
+    {
+      "vertices": 4,
+      "views": 3,
+      "removals": 2,
+      "intervals": 273,
+      "states": 1076,
+      "tau_classes": 424,
+      "component_classes": 427,
+      "tau_excess": 652,
+      "component_excess": 649,
+      "recovered_classes": 3,
+      "intervals_with_split": 3,
+      "split_tau_classes": 3,
+      "states_in_split_classes": 6,
+      "intervals_with_tau_collision": 273,
+      "intervals_with_component_collision": 270,
+      "intervals_restored_to_injective": 3,
+      "tau_colliding_pairs": 1044,
+      "component_colliding_pairs": 1041
+    },
+    {
+      "vertices": 4,
+      "views": 3,
+      "removals": 3,
+      "intervals": 169,
+      "states": 1311,
+      "tau_classes": 308,
+      "component_classes": 308,
+      "tau_excess": 1003,
+      "component_excess": 1003,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 169,
+      "intervals_with_component_collision": 169,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 2723,
+      "component_colliding_pairs": 2723
+    },
+    {
+      "vertices": 4,
+      "views": 3,
+      "removals": 4,
+      "intervals": 41,
+      "states": 633,
+      "tau_classes": 86,
+      "component_classes": 86,
+      "tau_excess": 547,
+      "component_excess": 547,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 41,
+      "intervals_with_component_collision": 41,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 2779,
+      "component_colliding_pairs": 2779
+    },
+    {
+      "vertices": 4,
+      "views": 4,
+      "removals": 0,
+      "intervals": 87,
+      "states": 87,
+      "tau_classes": 87,
+      "component_classes": 87,
+      "tau_excess": 0,
+      "component_excess": 0,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 0,
+      "intervals_with_component_collision": 0,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 0,
+      "component_colliding_pairs": 0
+    },
+    {
+      "vertices": 4,
+      "views": 4,
+      "removals": 1,
+      "intervals": 433,
+      "states": 866,
+      "tau_classes": 552,
+      "component_classes": 552,
+      "tau_excess": 314,
+      "component_excess": 314,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 314,
+      "intervals_with_component_collision": 314,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 314,
+      "component_colliding_pairs": 314
+    },
+    {
+      "vertices": 4,
+      "views": 4,
+      "removals": 2,
+      "intervals": 926,
+      "states": 3685,
+      "tau_classes": 1402,
+      "component_classes": 1408,
+      "tau_excess": 2283,
+      "component_excess": 2277,
+      "recovered_classes": 6,
+      "intervals_with_split": 6,
+      "split_tau_classes": 6,
+      "states_in_split_classes": 12,
+      "intervals_with_tau_collision": 926,
+      "intervals_with_component_collision": 920,
+      "intervals_restored_to_injective": 6,
+      "tau_colliding_pairs": 3740,
+      "component_colliding_pairs": 3734
+    },
+    {
+      "vertices": 4,
+      "views": 4,
+      "removals": 3,
+      "intervals": 1083,
+      "states": 8564,
+      "tau_classes": 1889,
+      "component_classes": 1892,
+      "tau_excess": 6675,
+      "component_excess": 6672,
+      "recovered_classes": 3,
+      "intervals_with_split": 3,
+      "split_tau_classes": 3,
+      "states_in_split_classes": 12,
+      "intervals_with_tau_collision": 1083,
+      "intervals_with_component_collision": 1083,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 18887,
+      "component_colliding_pairs": 18875
+    },
+    {
+      "vertices": 4,
+      "views": 4,
+      "removals": 4,
+      "intervals": 719,
+      "states": 11348,
+      "tau_classes": 1423,
+      "component_classes": 1423,
+      "tau_excess": 9925,
+      "component_excess": 9925,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 719,
+      "intervals_with_component_collision": 719,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 51186,
+      "component_colliding_pairs": 51186
+    },
+    {
+      "vertices": 4,
+      "views": 4,
+      "removals": 5,
+      "intervals": 248,
+      "states": 7842,
+      "tau_classes": 550,
+      "component_classes": 550,
+      "tau_excess": 7292,
+      "component_excess": 7292,
+      "recovered_classes": 0,
+      "intervals_with_split": 0,
+      "split_tau_classes": 0,
+      "states_in_split_classes": 0,
+      "intervals_with_tau_collision": 248,
+      "intervals_with_component_collision": 248,
+      "intervals_restored_to_injective": 0,
+      "tau_colliding_pairs": 72026,
+      "component_colliding_pairs": 72026
+    }
+  ],
+  "split_intervals": [
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              2
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 8,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 5,
+        "component_excess": 4,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 4,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 1,
+        "intervals_restored_to_injective": 0,
+        "tau_colliding_pairs": 8,
+        "component_colliding_pairs": 4
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 8,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 5,
+        "component_excess": 4,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 4,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 1,
+        "intervals_restored_to_injective": 0,
+        "tau_colliding_pairs": 8,
+        "component_colliding_pairs": 4
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              2
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 8,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 5,
+        "component_excess": 4,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 4,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 1,
+        "intervals_restored_to_injective": 0,
+        "tau_colliding_pairs": 8,
+        "component_colliding_pairs": 4
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    },
+    {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              3,
+              2
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    }
+  ],
+  "controls": {
+    "archived_collision": {
+      "parents": [
+        -1,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "final": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 2,
+        "tau_classes": 1,
+        "component_classes": 1,
+        "tau_excess": 1,
+        "component_excess": 1,
+        "recovered_classes": 0,
+        "intervals_with_split": 0,
+        "split_tau_classes": 0,
+        "states_in_split_classes": 0,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 1,
+        "intervals_restored_to_injective": 0,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 1
+      }
+    },
+    "separated": {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "final": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "parent": 0,
+          "events": [
+            [
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            1,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            0,
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1,
+            0
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0,
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 4,
+        "tau_classes": 3,
+        "component_classes": 4,
+        "tau_excess": 1,
+        "component_excess": 0,
+        "recovered_classes": 1,
+        "intervals_with_split": 1,
+        "split_tau_classes": 1,
+        "states_in_split_classes": 2,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 0,
+        "intervals_restored_to_injective": 1,
+        "tau_colliding_pairs": 1,
+        "component_colliding_pairs": 0
+      }
+    },
+    "all_background_cubic": {
+      "parents": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "initial": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "final": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "components": [
+        {
+          "parent": 0,
+          "events": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      ],
+      "states": [
+        {
+          "views": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            2
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            2
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            2
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "h": 3,
+          "g": [
+            2
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "h": 2,
+          "g": [
+            1
+          ]
+        },
+        {
+          "views": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "tau": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "h": 1,
+          "g": [
+            0
+          ]
+        }
+      ],
+      "counts": {
+        "intervals": 1,
+        "states": 8,
+        "tau_classes": 3,
+        "component_classes": 3,
+        "tau_excess": 5,
+        "component_excess": 5,
+        "recovered_classes": 0,
+        "intervals_with_split": 0,
+        "split_tau_classes": 0,
+        "states_in_split_classes": 0,
+        "intervals_with_tau_collision": 1,
+        "intervals_with_component_collision": 1,
+        "intervals_restored_to_injective": 0,
+        "tau_colliding_pairs": 9,
+        "component_colliding_pairs": 9
+      }
+    }
+  }
+}

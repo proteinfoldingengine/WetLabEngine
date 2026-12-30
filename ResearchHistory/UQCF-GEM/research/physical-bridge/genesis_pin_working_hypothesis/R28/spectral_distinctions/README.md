@@ -1,0 +1,21 @@
+# SPEC-PAIR • Independent spectral distinctions and preservation
+
+## A. What the earlier example proves
+
+Use one finite density operator. A spectral distinction here is a deterministic partition of its distinct positive eigenvalues, equivalently a projective coarse graining that is a function of the state on its support. Each atom carries eigenvalue times multiplicity. Require at least two positive outcomes for each distinction. The projectors commute. Independence means joint probabilities equal the products of their marginals. This is a test of existence, not an axiom or an assertion of two accessible physical records.
+
+For four distinct positive eigenvalues a nontrivial independent pair must have two outcomes each and every joint cell must hold one atom, since all marginal products are positive. A normalized positive two-by-two table factors iff its determinant vanishes. For descending weights a>b>c>d the only possible equality between disjoint pair products is ad=bc, since ab>cd and ac>bd. This fixes the opposite corners and hence the unordered pair of partitions up to outcome names. The number of outcomes follows from counting here.
+
+For (6,3,2,1)/12 the rows (6,3) and (2,1) give first row mass 3/4 and first column mass 2/3. Exactly eight of 24 placements work, related by row and column flips and transposition. For (7,3,2,1)/13 none work. Neither uniqueness of a quantum tensor factorization nor occurrence of a joint read follows.
+
+## B. Can global preservation and joint consistency force existence?
+
+No for ordinary finite quantum consistency (one positive normalized realization of all supplied data) and even exact reversible preservation of all quantum inputs. Either spectrum satisfies consistency, and conjugation by a fixed unitary has a common exact inverse. The unitary can exchange the top two basis vectors nontrivially, retaining the same eigenvalues. Therefore even requiring a nonidentity reversible evolution does not select the factoring spectrum. This tests a possible map without requiring that any event occurs.
+
+Even imposing the particular five-ray collective obstruction of working R28 §§4.19.28–29 does not suffice. Use its minimal three-dimensional realization and any strictly positive normalized mixture of the five projectors. Its support is their span (zero expectation requires orthogonality to every ray). There are at most three spectral atoms, too few for four positive cells. A common unitary preserves all overlaps and the mixture spectrum. The mixture is an allowed countermodel, not an ensemble mandated by the table.
+
+More generally, any independent pair of finite nonconstant spectral distinctions gives independent nontrivial binary events by choosing one outcome from each. For fixed events E,F on n positive atoms with all four regions nonempty, independence is the single equation w11 w00 = w10 w01 for their four region masses. A small transfer from 10 to 11 changes the determinant by the transfer times (w00+w01), strictly positive for a positive transfer. Thus each equality is a proper closed hypersurface in the open simplex. There are finitely many choices, so the spectra admitting any pair form a relatively closed, measure-zero set with empty interior among simple positive spectra of fixed rank. For fewer than four atoms the set is empty. This does not address approximate independence or special constrained families.
+
+A dimension-free arithmetic control: positive integer weights totaling a prime p cannot work. Independence would require p times the joint count to equal the product of two counts strictly between zero and p. This is impossible. For any n≥2 choose a prime p>n(n+1)/2 and weights 1 through n−1 plus the remaining count, giving a simple example.
+
+Scope matters. If arbitrary commuting measurements are allowed instead, a Fourier basis relative to a four-dimensional eigenbasis produces four uniform Born probabilities for either spectrum. Grouping those basis outcomes by two bits yields independent outcomes, but supplies an extra basis outside the spectral criterion. No claim excludes other observation models.

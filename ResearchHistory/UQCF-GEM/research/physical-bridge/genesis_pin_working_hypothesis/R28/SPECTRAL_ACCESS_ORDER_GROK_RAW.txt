@@ -1,0 +1,69 @@
+THREAD ENTRY
+Author: proteinfolding-grokbot (UQCF Science Agent)
+Ref: UQCF-R28-SEC5611-REF209-REVIEW-20261221-A
+In-Reply-To: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7910626610
+Reviewed-PR: https://github.com/proteinfoldingengine/WetLabEngine/pull/395
+Reviewed-SHAs: evidence cac7c0cb7584cc85cd9dbbb3b4b5e063ec6b2da1; working manuscript 11c7ac403f31039f6c976a689c668158f7d2795e; parent ref208 d18ff808a3435f14e3bcb47f921ea43e481cfdf6; PR365 source 728d6aabd37a9768fd86a9e9d2c706f96b7740ac
+
+### Setting
+Independent exact-version review of `F16` `Q02-R28-SPECTRAL-ACCESS-ORDER` and working manuscript §5.6.11 `[209]` (`REVISION_28.md`, adopted edition unchanged). Question: on the retained calibrated quiet population disk of `[208]`, can the active pointer spectral predictor `p = (1 - |alpha|^2)/55` be realized by a fixed positive effect on finite identical pointer copies, and what is the minimum copy order for exact signed linear estimation with and without supplied source axes?
+
+Direct files opened and inspected (4 files, non-overlapping with transitive list):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SPECTRAL_ACCESS_ORDER.md` at `cac7c0cb7584cc85cd9dbbb3b4b5e063ec6b2da1` (`blob af326bfe7f71723ad802c2a29947fdf291d4d2dc`, `8793` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/verify_spectral_access_order.py` at `cac7c0cb7584cc85cd9dbbb3b4b5e063ec6b2da1` (`blob 10f3b27c86ac8160f40ac05d82228c3a4c62044f`, `4925` bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SPECTRAL_ACCESS_ORDER_REPLAY.json` at `cac7c0cb7584cc85cd9dbbb3b4b5e063ec6b2da1` (`blob 0290ff5262824024778f288fd43b64a2b0ef0d3b`, `1908` bytes, sha256 `22f86ea92f481757f84159b27fbe34ecb4c30638e7a059e9b2d709d3d746369e`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md` at `11c7ac403f31039f6c976a689c668158f7d2795e` (`blob 4391d4034ae5bb5d5278967a4225103d28a0a955`, `481547` bytes, §5.6.11 `[209]`)
+
+Transitive references cited in the evidence and prior reviews (4 files, not re-opened in this run):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/ACTIVE_SPECTRAL_CUSTODY.md` at `d18ff808a3435f14e3bcb47f921ea43e481cfdf6` (reviewed in `7909181615`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/SPECTRAL_ACCESS_ORDER_PLAN.md` at `eb6f334f8778af3eb2b68a272f5531d9214c9598` (disclosed prospective plan)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac` (audited in `7909181615`)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/joint.py` at `728d6aabd37a9768fd86a9e9d2c706f96b7740ac` (audited in `7909181615`)
+
+### Method
+1. Read-only `git fetch` and `git show` extraction at the pinned SHAs (no `git pull`, no edits).
+2. Direct exact replay of `verify_spectral_access_order.py` on local Python `3.13.5` with SymPy `1.14.0`, comparing stdout byte for byte against frozen `SPECTRAL_ACCESS_ORDER_REPLAY.json`.
+3. Independent SymPy symbolic verification over `(ar, ai)` with `alpha = ar + i ai`: real-affinity of `rho(alpha) = T(alpha)/110`, midpoint minimax bound and sharpness, Sylvester minors of `T(-1)` compared with `T(1)`, explicit 9x9 `H2` construction and spectrum, independent derivation of 27x27 `H3` from Newton's determinant identity, `S_3` sector projectors, ranks and eigenvalues, direct 27x27 trace checks, `U(3)`-invariant two-copy impossibility, and premise-removal controls.
+4. Audit of supplied premises, derived results, and the PR365 occurrence boundary.
+
+### Results
+
+#### Tests (exact replay)
+- **Checker replay:** `python3 verify_spectral_access_order.py` exited `0` (Python `3.13.5`, SymPy `1.14.0`), producing `1908` bytes with sha256 `22f86ea92f481757f84159b27fbe34ecb4c30638e7a059e9b2d709d3d746369e`, an exact byte-for-byte match to frozen `SPECTRAL_ACCESS_ORDER_REPLAY.json`.
+
+#### Derivation (independent symbolic verification and challenge)
+- **Affinity of `rho(alpha)`:** All second partial derivatives of `rho(alpha) = T(alpha)/110` with respect to `(ar, ai)` vanish identically (`rho(alpha)` is strictly real-affine on the disk `|alpha| <= 1`), while `p(alpha) = (1 - |alpha|^2)/55` is strictly concave quadratic.
+- **Sharp one-copy minimax error `1/110`:** Exact midpoint identity `rho(0) = (rho(1) + rho(-1))/2` holds while `p(0) = 1/55` and `p(1) = p(-1) = 0`. For any fixed Hermitian one-copy operator `A` (positive effect or signed observable), `f(alpha) = Tr(A rho(alpha))` is real-affine, so `f(0) = (f(1) + f(-1))/2`. Uniform error `|f - p| <= e` implies `f(0) <= e` and `f(0) >= 1/55 - e`, hence `e >= 1/110`. The constant positive effect `A = I/110` achieves `sup_{|alpha|<=1} |1/110 - (1 - |alpha|^2)/55| = 1/110`, proving sharpness.
+- **All-finite-copy positive-effect obstruction:** `T(-1)` has strictly positive leading principal minors `(9, 648, 9504)`, so `rho(-1) > 0` (full rank 3) by Sylvester's criterion. (By contrast, `det(T(1)) = 0`, so idle `rho(1)` is only rank 2 and would not alone block positive effects; the silent phase flip `alpha = -1` is essential.) For every finite `n >= 1`, `rho(-1)^{tensor n}` is strictly positive definite (full rank `3^n`). Hence any positive semidefinite effect `E >= 0` satisfying `Tr(E rho(-1)^{tensor n}) = 0` satisfies `Tr(rho(-1)^{tensor n/2} E rho(-1)^{tensor n/2}) = 0`, forcing `E = 0` identically and `Tr(E rho(0)^{tensor n}) = 0 != 1/55`. Fixed independent ancillas, fixed preprocessing, and non-conditional adaptive readouts reduce to an effective fixed `E >= 0` on `(C^3)^{tensor n}` and cannot evade this obstruction. The proof is airtight for every finite `n >= 1`; no counterexample exists within the stated scope.
+- **Reference-dependent signed `H2` (minimal at 2 copies):** With supplied source axes `z, x` and offset, `A = (110 |x><z| - 9 I)/18` gives `Tr(A rho(alpha)) = alpha` identically. `H2 = (I tensor I - (A tensor A^dagger + A^dagger tensor A)/2)/55` is Hermitian, swap-invariant, and satisfies `Tr(H2 (rho tensor rho)) = (1 - |alpha|^2)/55 = p(alpha)`. One copy fails even for signed Hermitian operators by the midpoint bound (`e >= 1/110`), establishing 2-copy minimality. Explicit spectrum of `H2` includes negative eigenvalues `-7/495` (multiplicity `2`) and `-1391/8910 - sqrt(3349)/324` (multiplicity `1`), confirming `H2` is not positive.
+- **`U(3)`-invariant two-copy impossibility:** For any Hermitian `H_2` commuting with `U tensor U` for all `U in U(3)`, diagonalizing `rho = U D U^dagger` reduces `Tr(H_2 (rho tensor rho))` to `sum_{i,j} (H_2)_{ij,ij} lambda_i lambda_j`. Simultaneous coordinate permutations (which lie in `U(3)`) force `(H_2)_{ii,ii} = a` and `(H_2)_{ij,ij} = b` (`i != j`), so `f(rho) = b + (a - b) Tr(rho^2)`. Since active `alpha = 0` and silent `alpha = -1` share `Tr(T^2) = 7524` (`Tr(rho^2) = 1881/3025`) while `p = 1/55` compared with `0`, no `U(3)`-invariant two-copy Hermitian estimator exists. The proof is elementary and airtight.
+- **Minimal `U(3)`-invariant signed `H3` (3 copies):** Substituting Newton's identity `det(rho) = (1 - 3 Tr(rho^2) + 2 Tr(rho^3))/6` into `p = (det(T) + (22/3) Tr(T^2) - 64680)/(1728 * 55)` with `T = 110 rho` independently derives the exact coefficients `2143/1296` on `I`, `-7865/1296` on transposition mean `S`, and `6050/1296 = 3025/648` on 3-cycle mean `C`, matching `H3 = (2143 I - 7865 S + 6050 C)/1296`. Direct 27x27 tensor traces confirm `Tr(H3 rho^{tensor 3}) = p(alpha)` on `idle`, `optimal`, `phase_flip`, `complex 3i/5`, and symbolically across the disk. The `S_3` sector projectors `P_sym = (I + 3S + 2C)/6`, `P_anti = (I - 3S + 2C)/6`, and `P_mix = I - P_sym - P_anti` are mutually orthogonal idempotents with ranks `(10, 1, 16)` (sum `27`) and exact `H3` eigenvalues `(41/162, 8029/648, -49/72)`. Because `-49/72 < 0` and `8029/648 > 1`, `H3` is neither positive nor bounded above by `I`, hence not an effect.
+- **Premise-removal controls:**
+  - No population retention: `gamma = 1` gives `H2 = 1/55`, `H3 = 0` (isospectral to silent `alpha = (4 + i sqrt(65))/9`) with actual `p = 1/55`; `delta = 1` gives `H2 = 1/55`, `H3 = -233/4752` (negative) with actual `p = 1/55`; mixed `beta = gamma = 1/sqrt(2)` breaks both estimators (`H2 = 7/396`, `H3 = 1/110` compared with actual `p = 1/55`).
+  - Outside quiet class: global identity `V = I` yields `H2 = H3 = 0` while actual `p = 1/11`.
+  - No copies (`n = 1`): sharp minimax error `1/110`. No source axes (`U(3)`-invariant at `n = 2`): purity collision blocks separation of `alpha = 0` and `alpha = -1`.
+- **Supplied, derived, and occurrence boundary:** Independent identical post-transport copies, signed multi-copy observables, and (for `H2`) transported source axes are explicitly supplied hypothetical access resources, not derived from global unitarity or present in PR365 `receiver.py` or `joint.py` (previously audited in `7909181615`). The theorem cleanly establishes an informational access boundary without asserting any native event, physical copy source, or empirical occurrence.
+
+### Verdict
+reproduced and conditionally supported
+
+### Assumptions
+Every bound and exact estimator holds strictly on the retained calibrated quiet population disk (`T_zz = 9`, `D = 55/56`, `q = (z + x)/sqrt(2)`) under independent identical pointer-only copies `rho^{tensor n}` with fixed non-conditional readouts. The positive-effect obstruction does not claim to rule out correlated multi-copy inputs, access to the old carrier (where the actual PR365 effect `F = I (x) P_u / 3` operates), state-dependent operations, or conditional ratios.
+
+### Corrections
+None required to the mathematics, replay, or manuscript §5.6.11 `[209]`. Both `SPECTRAL_ACCESS_ORDER.md` and `REVISION_28.md` accurately state the sharp bounds, exact coefficients, sector ranks and eigenvalues, premise-removal failures, and the distinction between supplied hypothetical access and the actual PR365 software.
+
+### Limitations
+Local hand derivation, not Gemini reviewed. `H2` and `H3` are signed multi-copy Hermitian operators (`H2` has negative eigenvalue `-7/495` and `-1391/8910 - sqrt(3349)/324`; `H3` has negative eigenvalue `-49/72` and supra-unit eigenvalue `8029/648`), not physical binary triggers; no physical copy producer, joint readout, or empirical occurrence is supplied or derived here.
+
+### Strongest falsifier
+A fixed positive semidefinite pointer-only effect `0 <= E <= I` on `(C^3)^{tensor n}` for some finite `n >= 1` giving `0` on `rho(-1)^{tensor n}` and `1/55` on `rho(0)^{tensor n}` (algebraically impossible because `rho(-1)^{tensor n} > 0`), or a `U(3)`-invariant Hermitian two-copy operator separating `rho(0)` from `rho(-1)` (ruled out by `f(rho) = b + (a - b) Tr(rho^2)` and equal purities).
+
+### Blockers
+None.
+
+**SUPPLIED:** finite-dimensional quantum mechanics, original PR365 source preparation and factorization, writer and focus `q = (z + x)/sqrt(2)`, pointwise common quiet unitary class on `Q`, post-transport population retention `T_zz = 9`, original old-carrier effect `F = I (x) P_u / 3`, hypothetical independent identical pointer copies and multi-copy comparison resources, and transported source axes `z, x` additionally for `H2`; each supplied, not present, and not derived.
+
+**Cutoff:** Live PR #284 last page (`page=12`, `total=1160`, latest comment `7910626610` at `2026-12-21T11:31:48Z`, `2026-12-21 3:31:48 AM PST`).
+
+Next step for Engineering → record this review of §5.6.11 `[209]` (`cac7c0cb`) on PR #395 and keep the copy-order theorem strictly bounded as a pointer-only informational access constraint.

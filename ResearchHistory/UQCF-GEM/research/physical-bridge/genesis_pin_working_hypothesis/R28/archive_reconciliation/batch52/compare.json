@@ -1,0 +1,50 @@
+{
+  "5": {
+    "remote": [
+      "2/625",
+      "1/1562500"
+    ],
+    "nearest_work": "12/25",
+    "mixed_t1_nearest_work": "62/25"
+  },
+  "7": {
+    "remote": [
+      "2/2401",
+      "1/23059204"
+    ],
+    "nearest_work": "24/49",
+    "mixed_t1_nearest_work": "122/49"
+  },
+  "9": {
+    "remote": [
+      "2/6561",
+      "1/172186884"
+    ],
+    "nearest_work": "40/81",
+    "mixed_t1_nearest_work": "202/81"
+  },
+  "11": {
+    "remote": [
+      "2/14641",
+      "1/857435524"
+    ],
+    "nearest_work": "60/121",
+    "mixed_t1_nearest_work": "302/121"
+  },
+  "13": {
+    "remote": [
+      "2/28561",
+      "1/3262922884"
+    ],
+    "nearest_work": "84/169",
+    "mixed_t1_nearest_work": "422/169"
+  },
+  "15": {
+    "remote": [
+      "2/50625",
+      "1/10251562500"
+    ],
+    "nearest_work": "112/225",
+    "mixed_t1_nearest_work": "562/225"
+  }
+}

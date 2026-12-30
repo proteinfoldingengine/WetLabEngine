@@ -1,0 +1,35 @@
+{
+  "v51": {
+    "widths": 72,
+    "ids": 2592,
+    "total": 92352,
+    "peak_one": 1213,
+    "peak_zero": 1379,
+    "no_steps": 259,
+    "longest": 194
+  },
+  "v52": {
+    "widths": 172,
+    "directed": 7236,
+    "reported_moves": 263927,
+    "reported_unit": 3491
+  },
+  "v53": {
+    "records": 2863,
+    "reported_moves": 34234,
+    "unsafe_q2": [
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "unsafe_q3": [
+      3,
+      2,
+      2,
+      1,
+      1
+    ]
+  }
+}

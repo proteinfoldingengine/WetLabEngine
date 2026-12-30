@@ -1,0 +1,6 @@
+PR365 partial-flag access: 16 binary coherence subsets; exact cuts and valid state pairs
+joint (flag only, flag+carrier) complex ranks: [((0, 0), 1), ((0, 2), 1), ((1, 1), 3), ((1, 2), 3), ((2, 2), 8)]
+single anchor-to-survival coherence: flag=0, joint min/max squared = 29/72 - sqrt(265)/72 sqrt(265)/72 + 29/72
+full coherence: joint fraction=1; record squared bounds = 13/36 - sqrt(61)/36 sqrt(61)/36 + 13/36
+complex fractional overlaps, all 24 leg permutations, coordinate covariance, malformed leg controls PASS
+carrier and further record silent; copied-flag, FE, CE, identity and phase-sign controls PASS

@@ -1,0 +1,5 @@
+strict witness Tdagger T = Matrix([[1, 0], [0, 1]])
+direct full RO equality for two inputs, midpoint, endpoints; J=17/4032, S=0
+record dimensions 3+3=6; A,P independent, no nonzero pure-old-output ray
+unbalanced projector rejects physical isometry, Tbad Gram = Matrix([[23/216, 0], [0, 313/120]])
+PASS 35 exact assertions

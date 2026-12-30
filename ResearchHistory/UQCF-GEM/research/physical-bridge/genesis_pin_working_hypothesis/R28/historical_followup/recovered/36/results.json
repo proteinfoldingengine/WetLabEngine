@@ -1,0 +1,52 @@
+{
+  "classification": "conditional exact readout restriction and sharp separable-POVM bounds; coordinator controls; independent review pending",
+  "seed": 20261219,
+  "states": 20,
+  "conditioned_measurement_controls": 1314,
+  "noisy_povm_grid": 301,
+  "maximum_discrepancies": {
+    "distance_bell": 1.6653345369377348e-16,
+    "distance_sep_opt": 1.1102230246251565e-16,
+    "fixed_lower_ratio_violation": 5.551115123125783e-17,
+    "fixed_absolute_lower_violation": 5.551115123125783e-17,
+    "fraction_sum_violation": 0.0,
+    "sep_upper_violation": 0.0,
+    "probability_completeness": 4.440892098500626e-16,
+    "no_signal": 0.0,
+    "conditional_separable_decomp": 5.551115123125783e-17
+  },
+  "equal_axes": {
+    "joint_axis_distance": 0.4330127018922194,
+    "fixed_separable_axis_distance": 0.14433756729740646,
+    "known_diagonal_joint": 0.375,
+    "known_diagonal_separable": 0.25,
+    "fixed_min_fraction": 0.3333333333333333
+  },
+  "fully_separable_global_example": {
+    "v": [
+      0.07462686567164178,
+      0.07462686567164178,
+      0.7425373134328358
+    ],
+    "l1": 0.8917910447761194,
+    "matched_global_spectrum": [
+      0.03125,
+      0.03125,
+      0.03125,
+      0.03125,
+      0.21875,
+      0.21875,
+      0.21875,
+      0.21875
+    ],
+    "balanced_direction": [
+      0.705327938135207,
+      0.705327938135207,
+      0.07088722996333739
+    ],
+    "known_direction_joint": 0.07895461994050823,
+    "known_direction_separable": 0.052636413293672135,
+    "ratio": 1.5000000000000004
+  },
+  "source": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7878630421"
+}

@@ -1,0 +1,10 @@
+1705 exact envelope cells from 21805 paired count tables across 10 designs
+Six adverse controls rejected
+Silent threshold, unequal/balanced success, negative parity and relabeling verified
+Traceback (most recent call last):
+  File "RED_FIRST_VERIFY.py", line 110, in <module>
+    run()
+  File "RED_FIRST_VERIFY.py", line 102, in run
+    assert p0 * F(19, 25) + p1 * F(6, 25) == F(7, 10)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

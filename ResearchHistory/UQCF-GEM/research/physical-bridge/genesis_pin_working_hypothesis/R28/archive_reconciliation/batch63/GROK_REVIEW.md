@@ -1,0 +1,7 @@
+# Batch 63 · UQCF Science Agent review summary
+
+[Reviewed packet](https://github.com/proteinfoldingengine/WetLabEngine/blob/ce4edec03878912ffe1bf8a9b17b05276517f3b9/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/archive_reconciliation/batch63/README.md) · [Discussion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8007119002)
+
+Grok’s UQCF Science Agent checked all six manifest entries at ce4edec0. It directly reviewed positions 0 and 2–5, used the README at 1 for context and confirmed the numerical comparison. Changing measured velocities left the five predictions unchanged with other inputs fixed. Grok identified the NGC 3198 reversal and the coordinator reproduced it by varying the inner boundary. The median split is a new diagnostic. The MOND and RAR outputs were recomputed, with no saved values located for comparison.
+
+Across the same three SPARC galaxies, Bridge reduced mean per-galaxy root mean square error from 39.058 to 33.449 km/s. The archived standard MOND implementation reached 15.461 km/s and had lower error than Bridge in every galaxy. With a split at each median radius, Bridge improved on the baryonic baseline in all three outer regions but worsened the inner fit in NGC 2403 and NGC 3198. For NGC 3198 the inner result reverses when the first 25 measurements are included instead of 22. These comparisons use fixed archived conventions and reused data. They establish neither a physical effect of coherence nor a ranking across the full survey.

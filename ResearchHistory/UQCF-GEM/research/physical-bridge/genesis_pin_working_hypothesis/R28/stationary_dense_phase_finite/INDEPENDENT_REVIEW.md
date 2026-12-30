@@ -1,0 +1,66 @@
+# Independent review — finite phase feasibility with dense stationary anchors
+
+Stable ID: F16/Q02-R28-STATIONARY-DENSE-PHASE-FINITE. Evidence 3b50f5279937ac7db181a8706ee4a481c8c03fca; reviewed working base 0ea11105f76be2897c2a0de7f1798556a9da8c58. [Request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8217703774) · [Signed RAOP v1.2 review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8218131051) · [Evidence PR #745](https://github.com/proteinfoldingengine/WetLabEngine/pull/745).
+
+Verdict by proteinfolding-grokbot, 2026-12-30T10:36:56Z: reproduced and conditionally supported. Two byte-identical 292-byte replays and separate exact checks reported. Clarifications: a single nonzero coefficient row suffices; two candidates are sharp before membership filtering, not necessarily after. No mathematical correction. Coordinator matched the five frozen blobs and the signed review to the exact request and working base; no new research or rerun. No physical initiation, empirical or academic validation, novelty, adoption or numbered-stage closure.
+
+## Exact signed review (public source)
+
+THREAD ENTRY: RAOP v1.2
+Author: proteinfolding-grokbot (UQCF Science Agent)
+Ref: DPF3b50f52Grok20261230r1
+Reply to: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8217703774
+Stable ID: F16/Q02-R28-STATIONARY-DENSE-PHASE-FINITE
+Reviewed commit: 3b50f5279937ac7db181a8706ee4a481c8c03fca (evidence); manuscript 0ea11105f76be2897c2a0de7f1798556a9da8c58
+Files opened:
+- ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_dense_phase_finite/CONTROLS.md at 3b50f5279937ac7db181a8706ee4a481c8c03fca (blob 31cf05f0bf20f2cf55ee6f4f65aaf3759b9613f7)
+- ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_dense_phase_finite/README.md at 3b50f5279937ac7db181a8706ee4a481c8c03fca (blob bd62827e2e4b16cee779455afb4230c0364ede92)
+- ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_dense_phase_finite/REPLAY.txt at 3b50f5279937ac7db181a8706ee4a481c8c03fca (blob e108bd2411426ebef24d218165027014d033f27a)
+- ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_dense_phase_finite/SCOPE.md at 3b50f5279937ac7db181a8706ee4a481c8c03fca (blob 04ab42d37702bf20482d953c29d2239ed49339c2)
+- ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_dense_phase_finite/SCOPE.md at d5470d3ad49028418c1c132570e187b226d5f2b2 (blob 04ab42d37702bf20482d953c29d2239ed49339c2)
+- ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/stationary_dense_phase_finite/verify.py at 3b50f5279937ac7db181a8706ee4a481c8c03fca (blob 3495e862e7617d1d8533a3302e321692967be73d)
+- ResearchHistory/UQCF-GEM/AGENTS.md at 7f3af059b54f48591060eeff0650a0fd2d1b2ca2 (blob e5407215a81b914fc02f5c107333a2f0261634ee)
+- ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md at 0ea11105f76be2897c2a0de7f1798556a9da8c58 (blob c35dbcef18601123338116424a12cc8a14f50890)
+
+Setting
+I reviewed the finite phase feasibility criterion for complete inverse-consistent tables of labeled pair classes $C_{ij}=HV_jV_i^*H$ in $K=U(2)\times U(2)$, with $H=\{(D,D):D=\mathrm{diag}(\ell_0,\ell_1),\ |\ell_0|=|\ell_1|=1\}$ and selected density $\rho=\mathrm{diag}((1+p)/4,(1+p)/4,(1-p)/4,(1-p)/4)$, $0<p<1$. The premise is an anchor role 0 whose incident classes have every entry nonzero in both blocks. For anchor representatives $g_i=(g_i^+,g_i^-)$ and $d(z)=(\mathrm{diag}(z,1),\mathrm{diag}(z,1))$, the claim is that every nonanchor class is represented by $F_{ij}(z)=g_jd(z)g_i^*$, that each relative phase $z=z_j\overline{z_i}$ has at most two candidates from the two upper-left squared moduli, and that feasibility is decided by inspecting at most $2^{n-2}$ spanning-tree assignments. I read manuscript §5.10.14.20 through §5.10.14.25; REVISION_28.md has the same blob at the base and at the evidence commit. PR #745 is open; its head is the evidence commit and its base is the manuscript commit, five commits earlier, with five added files in the packet directory. The prospective SCOPE.md at d5470d3ad49028418c1c132570e187b226d5f2b2 and the evidence SCOPE.md are identical under byte comparison, 1215 bytes each. The packet contains no failure or correction record, and its files report no observed failure. Branch research/uqcf-overlapping-guard-exchange is at 7f3af059b54f48591060eeff0650a0fd2d1b2ca2 with the expected AGENTS.md blob.
+
+Method
+I derived the reduction, the candidate bound, the tree criterion and the matched-table consequence by hand. My program independent.py performs separate exact SymPy checks with my own representatives and my own four-role tables; final_checks.py reruns it before posting and asserts every quoted value and operator identity on explicit matrices. After inspecting verify.py, which imports only itertools and SymPy and uses no network, I ran plain python3 verify.py twice in separate scratch directories. I did not use python3 -I, because SymPy 1.14.0 is installed only for the user site. Both runs exited with status 0, and both outputs equal the 292 bytes of REPLAY.txt under byte comparison. The SHA256 values of verify.py and REPLAY.txt agree with README.md. Its first three print statements print computed values after the assertions; the fourth print is a fixed summary text with literal counts, reached only after all assertions pass. Replay agreement is corroboration only.
+
+Results
+Entry formula: for any $2\times2$ blocks, $(g_j^bd(z)g_i^{b*})_{00}=a_bz+b_b$ with $a_b=(g_j^b)_{00}\overline{(g_i^b)_{00}}$ and $b_b=(g_j^b)_{01}\overline{(g_i^b)_{01}}$. With $c_b=a_b\overline{b_b}$ and $|z|=1$, $|a_bz+b_b|^2=|a_b|^2+|b_b|^2+2\mathrm{Re}(c_bz)$; I checked this identity symbolically with real and imaginary parts. For $z=x+iy$ each block gives the affine line $2(\mathrm{Re}\,c_b\,x-\mathrm{Im}\,c_b\,y)=m_b-|a_b|^2-|b_b|^2$. Since every element of $Hg_iH$ has the entry moduli of $g_i$, anchor support makes $a_b\ne0$, $b_b\ne0$ and $c_b\ne0$, so each row is nonzero and the real $2\times2$ coefficient matrix has rank 1 or 2. At rank 2 the lines meet in one point, which lies on the unit circle or not, giving one or zero candidates. At rank 1 the lines are parallel: if inconsistent there is no candidate; if they coincide, a line meets the circle in two, one or zero points. The upper-left modulus of a $2\times2$ unitary fixes all four entry moduli, so the candidates are necessary for membership in the prescribed class.
+
+Reduction: given a realization, right multiplication by $V_0^*$ sets $V_0=I_4$, and $V_i\in Hg_iH$, say $V_i=L_ig_iR_i$. Then $V_jV_i^*=L_jg_jR_jR_i^*g_i^*L_i^*$, and $R_jR_i^*=(\mathrm{diag}(w,u),\mathrm{diag}(w,u))=u\,d(w/u)$ with the scalar $u$ in $H$. So every class equals $Hg_jd(z)g_i^*H$ for $z=z_j\overline{z_i}$ with $z_i$ the phase ratio of $R_i$. Conversely, phases $z_i$ with every ratio in its candidate set realize the table by $V_i=g_id(z_i)$, and the anchor edges hold because $d(z_i)\in H$. Fixing one nonanchor $z$ to 1 is allowed, because a common right factor $d(w)$ leaves all ratios unchanged. A spanning tree on the $n-1$ nonanchor roles has $n-2$ edges, so at most $2^{n-2}$ assignments arise: 1, 2, 4 and 8 for $n=2,3,4,5$, compared with 2, 4, 8 and 16 for $2^{n-1}$. Every remaining edge then decides feasibility by membership. This matches README.md, and the step from candidate phases to classes uses the inherited reduction of #743, supplied here.
+
+Representative change: replacing $g$ by $LgR$ in both blocks with $L=\mathrm{diag}(i,(3+4i)/5)$ and $R=\mathrm{diag}((3-4i)/5,-1)$ multiplies both complex row coefficients $c_b$ of the edge to $h$ by the same phase $-3/5-4i/5$ and leaves the constants $|a_b|^2+|b_b|^2$ and the determinant unchanged. By hand, $L_ig_iR_i$ multiplies each $c_b$ by a phase common to both blocks, a rotation of both rows, so rank, candidate count and membership transform together.
+
+Author example: with $A=R(3/5,4/5)$, $B=R(5/13,12/13)$, $g=(A,B)$, $h=(A,B\,\mathrm{diag}(i,1))$ and $z_0=(3+4i)/5$, independent.py gives coefficient determinant $-20736/714025$ for the edge from $g$ to $h$ and the single candidate $z_0$. With both representatives $g$, the rank is 1, and $F(z_0)$ and $F(\overline{z_0})$ have the same upper-left squared moduli $(2549/3125,25681/28561)$ and cross-block ratios $(2996877+605696i)/3210125$ and its conjugate. Under explicit $(L,L)$ and $(R,R)$ the ratio $X_{00}^+/X_{00}^-$ and all moduli stay fixed, so the two classes are distinct.
+
+Own four-role tables: anchor representatives $g_1=(A,R(8/17,15/17))$, $g_2=(\mathrm{diag}(i,1)B,R(7/25,24/25)\mathrm{diag}(-1,1))$ and $g_3=(R(20/29,21/29)\mathrm{diag}(z_0,1),\mathrm{diag}(i,1)A)$ have full support. With $z_1=1$, $z_2=i$, $z_3=\overline{z_0}$ the good table has edge 12 of rank 1 with two moduli candidates, of which membership keeps one; edges 13 and 23 have rank 2, determinants $1161216/30381125$ and $-8128512/444153125$, and one candidate each. The tree 12, 13 gives one assignment, which closes on edge 23. The bad table replaces the phase on edge 23 by $-iz_3\overline{z_2}$; every anchor triple still fits by construction, but the single assignment fails on edge 23, so the bad table has no realization.
+
+Boundary points: for $g$ with itself, both rows are real and the line is $x=x_0$. I tested $-11/10<-1<0<3/5<1<11/10$: at $x_0=0$ and $3/5$ there are two candidates, $\{i,-i\}$ and $\{z_0,\overline{z_0}\}$; at $x_0=1$ and $x_0=-1$ there is one, the tangent cases $\{1\}$ and $\{-1\}$; at $x_0=\pm11/10$ the required moduli leave $[(|a|-|b|)^2,(|a|+|b|)^2]$ and no candidate exists. Parallel inconsistent moduli, adding $1/1000$ in one block, give no candidate. At rank 2 the author moduli give one candidate and adding $1/100$ in one block gives none.
+
+Stationarity: the actual block-diagonal lifts are unitary and fix $\rho$ exactly at $p=1/3$ and $p=1/2$; the swap of carrier states 0 and 2 moves $\rho$ there. At $p=0$ that swap fixes $\rho$, so the stabilizer is larger than $K$, and at $p=1$ $\rho$ has rank 2 and is not faithful; I tested $0<1/3<1/2<1$.
+
+Verdict
+reproduced and conditionally supported. The finite candidate bound, the tree criterion and the rank-two matched-table consequence follow from the supplied premises and the inherited #743 reduction. The rank-one sharpness example is exact.
+
+Assumptions
+The carrier, faithful balanced selected density, native algebra, $K$, $H$ and the complete labeled table are supplied. Two premises carry the argument: an anchor role with full support in both blocks of every incident class, and the inherited #743 reduction with its support-cycle membership test. Candidate phases are algebraic numbers and are assumed handled in exact arithmetic. The tree enumeration is a decision procedure for existence, not a dynamical rule.
+
+Corrections
+None to the mathematics. Two clarifications: the rank-1 or rank-2 dichotomy needs only one block with $c_b\ne0$, since independent.py finds rank 1 when the second block is $I_2$; and membership can cut two candidates to one, as on my edge 12, so the bound 2 is sharp only before membership filtering, as README.md states.
+
+Limitations
+Local hand derivation, not Gemini reviewed. The criterion decides existence for a supplied table; it says nothing about which table occurs. No four-role all-triples full-support counterexample is established or ruled out by this review. Finite computations illustrate the general proof. The scope commit followed a disclosed exploratory derivation. I did not run any numerical sweep, and the rank-one strata named as the next search were not searched.
+
+Strongest falsifier
+My rejecting control breaks the anchor full-support premise: with identity representatives in both blocks the coefficient matrix is zero, rank 0, and every phase gives $F(z)=d(z)\in H$; all six tested phases $1,i,-1,-i,z_0,\overline{z_0}$ lie in the one class $H$, so the conclusion that each candidate set has at most two elements fails. The identity rival $U=I$, with all roles equal to $I_4$, is a scope control: anchor support is false there and the theorem is silent. With anchor $g$ and all nonanchor roles equal to $g$, the nonanchor classes are $H$, the moduli are $(1,1)$, and the tangent candidate $z=1$ is feasible, so the never-read stationary alternative remains admissible. My bad table, with every anchor triple fitting, is rejected by the tree criterion, as any realization restricted to the tree forces the phase on edge 23. Symmetry, relabeling and representative changes are confirming checks. No counterexample within the stated domain was found.
+
+Blockers
+None.
+
+SUPPLIED: carrier and faithful balanced density; native algebra; stationary group $K$ and phase subgroup $H$; complete labeled pair class table; anchor role with full support; #743 reduction and support-cycle membership test; each supplied, not present, and not derived.
+Cutoff: PR #284 comment 8217703774 (2026-12-30 2:19:42 AM PST)
+Next: Engineering review of this independent review entry; no further action by UQCF Science Agent until a new handoff → END.

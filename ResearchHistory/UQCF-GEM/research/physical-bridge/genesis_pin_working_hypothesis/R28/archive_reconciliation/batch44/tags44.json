@@ -1,0 +1,21 @@
+{
+  "stopped_tag_phase_distance": "1/sqrt(2)",
+  "logical_matrix_units_checked": 4,
+  "exact_uses_per_map": 3,
+  "uses_tested_per_map": 13,
+  "damped_use4_anchor_population": 1,
+  "damped_use4_squared_anchored_coherence": "1/2",
+  "unitary_use4_anchor_population": "1/2",
+  "distance_each_of_first_three": 1,
+  "maximin_signed_gap_fixed_reader_known_orientation": "1/sqrt(3)",
+  "same_reader_stopped_gap": "1/sqrt(6)",
+  "initially_blind_effect_gaps": [
+    0,
+    1,
+    0,
+    0
+  ],
+  "maximin_signed_gap_both_orientations": 0,
+  "mixed_equal_population_distance_stopped": "1/(2 sqrt(2))",
+  "mixed_equal_population_maximin": "1/(2 sqrt(3))"
+}

@@ -1,0 +1,3 @@
+# Rejected diagnostics and exact scope
+
+The initial fit indexed a length-two result at position two and was rejected before obtaining any result. The unsplit wide interval cover failed to obtain sufficient slack enclosure at cell 25. Subdividing the independent scalar root parameter resolves interval dependency; the final certificate certifies all 13377 left and 716 right cover leaves. An attempted broader phase-separation band could not be certified with the trial depth/bounds (separation.out). The frozen theorem asserts the exact benchmark obstruction only. The smoothed tail fit did not supply a proved splice. Floats used for direction selection are not proofs.

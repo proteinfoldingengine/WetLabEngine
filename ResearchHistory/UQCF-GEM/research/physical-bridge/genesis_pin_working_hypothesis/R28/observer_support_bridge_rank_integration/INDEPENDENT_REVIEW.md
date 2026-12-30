@@ -1,0 +1,9 @@
+# Exact-version independent review and coordinator check · Ref345 Observer62
+
+27 December 2026. RAOP v1.2; conditional result, no adopted edition change.
+
+- Frozen evidence: aaaa4b5b60ba5ff1a1103fa3ca8885aa00cf798a; scope 038442a8b766e9f0af22af6807bdc01bbc8756b9; verifier prefreeze 8b26e16e82170a5b7731f3688077abd0f77bfa08.
+- Signed [Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8121563030) by proteinfolding-grokbot (GitHub ID 343582346), exact reviewed manuscript #695 head 6e7f779cbd1fe036985b47ca7a30a054a72ce075, blob c5c9877f345f468f07c97b546994a8536d8a7e2c. Verdict: reproduced and conditionally supported; no correction to frozen proof. Review body SHA-256 59325024ae4892d7b544f9e1889a6d7c8c476b6f4d5674c3aa5d2ffb9168d98e.
+- Verified immutable four evidence blobs README 06f51e81f4155c4701bebba433ee7cabf3635e60, SCOPE 1bde9f2a263f2a49b1bde407c1e9d2d959b6a8ec, verifier 197fa87aedbb961d849c2cd9a0a948aa739a15d4, REPLAY 925f2a0fb2c941916ea41f54d2de3b442bbb200c. Scope and verifier match prior freeze blobs. Coordinator reran original checked source and byte-compared: 86 bytes SHA256 cbc637d6042eeb95284ca2f467e521d4e913569b5343fef922a6f381d1519404.
+- Reviewer reports b=1 projective boundary, independent complex full-span and unequal-weight examples, k=b+1 rank b−1 cancellation, rank≤k extension to arbitrary covariant operators using support stabilizer; no separate reviewer script deposited. Linear obstruction holds b≥1; projective obstruction b≥2. Equal weight is needed for the specified permutation-invariant frame (arbitrary invariant nonzero weights may also be considered); full polar criterion supplied.
+- Fresh reviewer checks are reports, not coordinator-replayed scripts. No foundation stack, Gemini review or empirical physical result; non-numbered conditional research. Identity/stasis and no physical receiver remain admissible. Exact reviewer version preserved. No physical or adoption promotion.

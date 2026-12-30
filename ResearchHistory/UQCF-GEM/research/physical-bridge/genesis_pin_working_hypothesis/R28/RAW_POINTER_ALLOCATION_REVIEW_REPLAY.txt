@@ -1,0 +1,8 @@
+alpha 0 J 0 t2 7/120
+alpha 1/96 J 17/16128 t2 13/240
+alpha 1/20 J 17/3360 t2 23/600
+alpha 7/108 J 17/2592 t2 7/216
+delta 49997/3000000 lower 17/67200000
+delta 1/60 lower 0
+delta 50003/3000000 lower 0
+PASS: four complex marginal allocations; exact threshold neighbors

@@ -1,0 +1,352 @@
+{
+  "X21_budget_control": {
+    "D_max": 2,
+    "Dk_max": 26,
+    "M": 4,
+    "S": 27
+  },
+  "X21_small_modules": [
+    [
+      2,
+      1,
+      9
+    ],
+    [
+      3,
+      1,
+      10
+    ],
+    [
+      4,
+      1,
+      11
+    ],
+    [
+      5,
+      2,
+      19
+    ],
+    [
+      6,
+      2,
+      20
+    ],
+    [
+      7,
+      2,
+      21
+    ],
+    [
+      8,
+      2,
+      22
+    ],
+    [
+      9,
+      3,
+      30
+    ]
+  ],
+  "X21_wide_access": [
+    [
+      2,
+      7,
+      {
+        "compaction_moves": 2,
+        "lower_max_tau": 4,
+        "lower_moves": 8,
+        "overlap": 1,
+        "swap_moves": 24
+      }
+    ],
+    [
+      3,
+      10,
+      {
+        "compaction_moves": 3,
+        "lower_max_tau": 4,
+        "lower_moves": 17,
+        "overlap": 1,
+        "swap_moves": 32
+      }
+    ],
+    [
+      4,
+      13,
+      {
+        "compaction_moves": 3,
+        "lower_max_tau": 4,
+        "lower_moves": 37,
+        "overlap": 1,
+        "swap_moves": 40
+      }
+    ],
+    [
+      5,
+      16,
+      {
+        "compaction_moves": 4,
+        "lower_max_tau": 4,
+        "lower_moves": 50,
+        "overlap": 1,
+        "swap_moves": 72
+      }
+    ],
+    [
+      6,
+      19,
+      {
+        "compaction_moves": 4,
+        "lower_max_tau": 4,
+        "lower_moves": 70,
+        "overlap": 0,
+        "swap_moves": 64
+      }
+    ]
+  ],
+  "X22_coupled_paths": [
+    {
+      "lower_max_tau": 4,
+      "lower_moves": 27,
+      "outside_capable": 1,
+      "overlap": 1,
+      "swap_moves": 44
+    },
+    {
+      "lower_max_tau": 4,
+      "lower_moves": 32,
+      "outside_capable": 2,
+      "overlap": 0,
+      "swap_moves": 40
+    }
+  ],
+  "X22_cube": {
+    "blockers": 210,
+    "choices": 27,
+    "max_missed": 8,
+    "three_bound": 24
+  },
+  "X22_mask_placement": {
+    "no_capable_outside_rejected": 1092,
+    "positive": 13308
+  },
+  "X22_private_union": {
+    "max_tau": 4,
+    "moves": 8
+  },
+  "X23_eight_module": {
+    "full_tau": 4,
+    "guard_tau": 3,
+    "missed_by_at_least_one": 56,
+    "triples": 56
+  },
+  "X23_grouped": {
+    "covers": 11,
+    "triples": 10
+  },
+  "X23_high_padding": {
+    "M": 4,
+    "S": 23,
+    "grade_trials": [
+      {
+        "compaction_moves": 1,
+        "lower_max_tau": 4,
+        "lower_moves": 26,
+        "overlap": 1,
+        "swap_moves": 32
+      },
+      {
+        "compaction_moves": 1,
+        "lower_max_tau": 4,
+        "lower_moves": 26,
+        "overlap": 1,
+        "swap_moves": 32
+      },
+      {
+        "compaction_moves": 1,
+        "lower_max_tau": 4,
+        "lower_moves": 30,
+        "overlap": 1,
+        "swap_moves": 32
+      },
+      {
+        "compaction_moves": 1,
+        "lower_max_tau": 4,
+        "lower_moves": 36,
+        "overlap": 0,
+        "swap_moves": 32
+      }
+    ]
+  },
+  "X24_mixed_control": {
+    "S": 28,
+    "degrees": [
+      4,
+      4,
+      4,
+      3,
+      4,
+      3,
+      3,
+      3
+    ],
+    "tau": 4
+  },
+  "X24_pair_partition": {
+    "capacity": 21,
+    "feasible_pair_partitions": 0,
+    "four_block_pairs": 595,
+    "high_incidence_available": 20,
+    "high_incidence_required": 24,
+    "single_intersection_candidates": 70
+  },
+  "X25_full_hubs": [
+    {
+      "S": 52,
+      "r": 15,
+      "small": 8,
+      "trials": [
+        {
+          "compaction_moves": 0,
+          "lower_max_tau": 4,
+          "lower_moves": 48,
+          "overlap": 1,
+          "swap_moves": 56
+        },
+        {
+          "compaction_moves": 0,
+          "lower_max_tau": 4,
+          "lower_moves": 50,
+          "overlap": 1,
+          "swap_moves": 44
+        },
+        {
+          "compaction_moves": 0,
+          "lower_max_tau": 4,
+          "lower_moves": 40,
+          "overlap": 1,
+          "swap_moves": 36
+        },
+        {
+          "compaction_moves": 0,
+          "lower_max_tau": 4,
+          "lower_moves": 46,
+          "overlap": 1,
+          "swap_moves": 44
+        },
+        {
+          "compaction_moves": 0,
+          "lower_max_tau": 4,
+          "lower_moves": 50,
+          "overlap": 1,
+          "swap_moves": 44
+        },
+        {
+          "compaction_moves": 0,
+          "lower_max_tau": 4,
+          "lower_moves": 50,
+          "overlap": 1,
+          "swap_moves": 56
+        },
+        {
+          "compaction_moves": 0,
+          "lower_max_tau": 4,
+          "lower_moves": 36,
+          "overlap": 1,
+          "swap_moves": 36
+        },
+        {
+          "compaction_moves": 0,
+          "lower_max_tau": 4,
+          "lower_moves": 60,
+          "overlap": 1,
+          "swap_moves": 56
+        }
+      ]
+    },
+    {
+      "S": 47,
+      "r": 14,
+      "small": 9,
+      "trials": [
+        {
+          "compaction_moves": 2,
+          "lower_max_tau": 4,
+          "lower_moves": 44,
+          "overlap": 1,
+          "swap_moves": 36
+        },
+        {
+          "compaction_moves": 2,
+          "lower_max_tau": 4,
+          "lower_moves": 52,
+          "overlap": 1,
+          "swap_moves": 36
+        },
+        {
+          "compaction_moves": 2,
+          "lower_max_tau": 4,
+          "lower_moves": 36,
+          "overlap": 1,
+          "swap_moves": 36
+        },
+        {
+          "compaction_moves": 2,
+          "lower_max_tau": 4,
+          "lower_moves": 40,
+          "overlap": 1,
+          "swap_moves": 28
+        },
+        {
+          "compaction_moves": 2,
+          "lower_max_tau": 4,
+          "lower_moves": 48,
+          "overlap": 1,
+          "swap_moves": 28
+        },
+        {
+          "compaction_moves": 2,
+          "lower_max_tau": 4,
+          "lower_moves": 44,
+          "overlap": 1,
+          "swap_moves": 36
+        },
+        {
+          "compaction_moves": 2,
+          "lower_max_tau": 4,
+          "lower_moves": 36,
+          "overlap": 1,
+          "swap_moves": 36
+        },
+        {
+          "compaction_moves": 2,
+          "lower_max_tau": 4,
+          "lower_moves": 62,
+          "overlap": 1,
+          "swap_moves": 36
+        }
+      ]
+    }
+  ],
+  "X25_minimum_guard": {
+    "four_triple_multisets": 73815,
+    "three_covers": [
+      "123",
+      "126",
+      "127",
+      "147",
+      "156",
+      "167",
+      "234",
+      "235",
+      "246",
+      "247",
+      "256",
+      "257",
+      "345",
+      "347",
+      "356"
+    ]
+  },
+  "scope": "New bounded diagnostics: exact witnesses, covers, original-floor compaction, compatible full swaps and LOWER paths only; inherited A/M/O1/F/J/AE/X15 full implementations and campaigns not rerun. Lower paths may exceed four."
+}

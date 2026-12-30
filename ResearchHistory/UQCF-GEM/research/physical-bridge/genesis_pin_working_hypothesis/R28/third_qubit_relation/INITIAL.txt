@@ -1,0 +1,9 @@
+4 silent normal forms, spin support and residual axes passed
+Traceback (most recent call last):
+  File "initial.py", line 66, in <module>
+    assert ds(move(r1,H0,u))==((one+max(one,2*c))/3,0,0)
+              ^^^^^^^^^^^^^
+  File "initial.py", line 30, in move
+    assert u.H*u==E and comm(g,u)==z(8)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

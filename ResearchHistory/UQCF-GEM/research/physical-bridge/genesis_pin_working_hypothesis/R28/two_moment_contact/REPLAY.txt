@@ -1,0 +1,5 @@
+Python 3.12.16
+mpmath 1.3.0 SymPy 1.14.0
+PASS full real interval: 2 no-circle leaves, 75 leaves with both conditional Schur det < -1/100
+PASS six direct controls: both moments, negative eigenvalue, determinant factor, relabeling/conjugation and uncorrected baseline/identity
+PASS independent symbolic full-matrix trace subtraction and mixed term

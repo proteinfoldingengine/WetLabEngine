@@ -1,0 +1,66 @@
+{
+  "batch": 50,
+  "review": "https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7980257342",
+  "screening_blob": "8451d9165ed895c06d3872060b08b2befdab5aab",
+  "columns": [
+    "row",
+    "blob",
+    "previous",
+    "current"
+  ],
+  "changes": [
+    [
+      3231,
+      "e5d50358dce92b0691da78b7bf1681fb6c32b847",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3233,
+      "cc31665dd6aae023aefa0d2de7eae7c10215aae1",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3235,
+      "414f704b61b0caac2794876edecc3b9f2f66786f",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3237,
+      "1ea6c653dd45b2c01da1bb5a09f629bd2d12e67d",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3238,
+      "b88bebfc14e6094722dad8cf454aa2846e1b5aed",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3239,
+      "074c941af768d1341755be94d871738149cbc2d8",
+      "screened_historical",
+      "review_supported"
+    ],
+    [
+      3240,
+      "5cee545f4dda5ee683e58de6e82a7be705ac9abc",
+      "screened_historical",
+      "review_supported"
+    ]
+  ],
+  "counts": {
+    "1": 100,
+    "2": 134,
+    "3": 614,
+    "4": 434,
+    "5": 32,
+    "6": 767,
+    "alias_only": 16,
+    "review_supported": 305,
+    "screened_historical": 872
+  }
+}

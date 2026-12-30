@@ -1,0 +1,3 @@
+Initial exploratory checker, before final evidence freeze:
+AssertionError: ('raw-dy', 9/98)
+The direct full-joint calculation rejected the diagonal-only old P0 shift formula at q=(x+u)/sqrt(2) for the original raw prior. Missing phase-dependent cross term in the SELECTED DENSITY p(q), not a failure of the raw source. Replaced with the full H operator before final two exact matching runs. No scientific result was published at the incorrect version.

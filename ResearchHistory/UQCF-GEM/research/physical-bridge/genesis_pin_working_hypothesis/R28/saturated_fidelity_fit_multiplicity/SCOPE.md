@@ -1,0 +1,9 @@
+# Prospective scope — multiplicity of saturated fidelity fits
+
+F16/Q02-R28-SATURATED-FIT-MULTIPLICITY · 26 December 2026. Integrated parent 2e5dffc5426e8212bcaecf780d5129940a8a6e95. Reviewed §4.19.56/ref299 8091275030; #284 read through 8091840919, position 1832. Observer36 investigates finite joint records. This scope concerns only geometric reconstruction and its dependence on imposing occupied rank.
+
+**Question.** For complete tables at site saturation admitting aligned anchors, find a sharp upper bound on the number of labeled complex rank-three fits modulo rephasing and common unitary. Compare allowing any finite dimension. Success requires an exact parametrization, sharpness or explicit gap, and at least one control for the effect of removing rank three. Preserve distinction from receiver or onset.
+
+**Exploration before freeze.** The two site comparisons per anchor appear to solve for real part and squared modulus of each projected overlap. At prescribed signs of their imaginary parts the last comparison is a circle in the residual overlap, intersected with the unit circle in rank three. This suggests at most eight unitary classes, with a possible zero center to exclude. The previous lower-endpoint construction may give a transverse crossing allowing a rank-four continuum, and nearby nonreal phases may saturate eight. These are candidate arguments, not preregistered results.
+
+**Controls and limits.** Deterministic symbolic/rational identities only, no numerical survey. Check phase-gauge uniqueness, reality/conjugation and tangent cases, center-zero exclusion, saturation removal as domain boundary, and stationary identity. Stop after sharp bound, rank comparison or a specific falsifier. Supplied standard pure-ray QM, five-ray incidence, six fidelity calibrations, exact site saturation and a table admitting alignment. No physical availability or temporal rule implied.

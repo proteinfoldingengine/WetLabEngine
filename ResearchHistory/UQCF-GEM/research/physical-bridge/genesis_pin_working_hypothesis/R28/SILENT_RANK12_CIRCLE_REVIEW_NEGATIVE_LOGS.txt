@@ -1,0 +1,16 @@
+{
+  "initial": {
+    "chunk_id": "2a8070",
+    "wall_time_seconds": 0.000028174,
+    "exit_code": 1,
+    "original_token_count": 99,
+    "output": "Traceback (most recent call last):\n  File \"/tmp/genesis24/review_controls.py\", line 30, in <module>\n    eq(alpha,3*rt(3)/14);eq(beta,9*rt(2)/28);eq(gamma,rt(3)/3)\n                         ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/genesis24/review_controls.py\", line 18, in eq\n    else: assert simp(x-y)==0,(x,y)\n                 ^^^^^^^^^^^^\nAssertionError: (sqrt(209/588 - 25*sqrt(3)/294), 9*sqrt(2)/28)\n"
+  },
+  "second": {
+    "chunk_id": "36e7be",
+    "wall_time_seconds": 0.000030678,
+    "exit_code": 0,
+    "original_token_count": 194,
+    "output": "Traceback (most recent call last):\n  File \"/tmp/genesis24/review_controls.py\", line 33, in <module>\n    eq(quad,3*rt(3)/448); print(\"Actual uniform linear bound\",lin,\"; reviewer linear bound\",3*rt(30)/112);assert bool(lin < 3*rt(30)/112)\n                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\nExact beta sqrt(627 - 150*sqrt(3))/42 review stated 9*sqrt(2)/28 ; actual 0.456244391674702 review 0.454568645048495\nActual uniform linear bound sqrt(870 - 150*sqrt(3))/168 ; reviewer linear bound 3*sqrt(30)/112\n2923f251dc195b2fd429c40fafc38a6186d6c910f12ec0c7cc5f20743c1ce4da  review_controls.py\n2e9d0429072c0bb227334153381573f20689c2edbf6a93f14ee47e833dec311b  review_controls.txt\n"
+  }
+}

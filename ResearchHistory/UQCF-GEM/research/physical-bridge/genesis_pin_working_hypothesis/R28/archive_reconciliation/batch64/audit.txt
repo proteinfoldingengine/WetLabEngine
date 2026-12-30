@@ -1,0 +1,27 @@
+inverse max error 4.773959005888173e-15
+R2 correlation, sign, RMSE gain, onset, macro F1, balanced accuracy
+morphology_only [0.04669  0.070952 0.043154 0.035829 0.450986 0.45929 ]
+combined_old [0.017346 0.049427 0.003901 0.115913 0.433737 0.437846]
+combined_new [0.188465 0.425167 0.281964 0.18545  0.715111 0.720663]
+without_two [ 0.057297  0.195689 -0.284593  0.129205  0.64104   0.646416]
+displacement_added [ 0.009077 -0.086855 -0.186876  0.113148  0.632138  0.637731]
+no_displacement [0.068506 0.28888  0.076933 0.204566 0.583785 0.610545]
+NGC2403 73 displacement, selectivity before/after 0.09204142742554107 0.03569816990273877 -0.03569816990273877
+NGC3198 43 displacement, selectivity before/after 0.08165402906320608 0.031249187219087954 -0.031249187219087954
+NGC6503 31 displacement, selectivity before/after 0.051087737151625665 0.10549340110237392 -0.10549340110237392
+['mean_outer_delta_v_bridge'] 0.622927
+['mean_outer_delta_v_mond'] 0.476171
+['mean_outer_delta_v_bridge', 'mean_outer_delta_v_mond'] 0.645229
+['ratio'] 0.650505
+['ratio', 'coherence_displacement_index'] 0.661446
+['mean_outer_delta_v_bridge', 'mean_outer_delta_v_mond', 'coherence_displacement_index'] 0.647625
+residual_class
+strong_positive    87
+mixed              62
+overboosted        26
+Name: count, dtype: int64
+20 means [0.428771 0.62647  0.629857 0.636087 0.639223]
+1 0 higher, tied, lower 20 0 0 mean 0.197699
+2 1 higher, tied, lower 11 0 9 mean 0.003387
+3 1 higher, tied, lower 14 0 6 mean 0.009617
+4 3 higher, tied, lower 14 1 5 mean 0.003136

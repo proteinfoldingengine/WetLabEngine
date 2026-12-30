@@ -1,0 +1,22 @@
+CELL 139015/262144 278033/524288 LEFT TERMINAL 139015/262144 71175683/134217728 MID 556063/1048576
+PRECISION 55 FEASIBLE control valid duals 6 direct original 6
+Traceback (most recent call last):
+  File "/tmp/genesis_poly/polynomial_moving_schur/verify.py", line 144, in <module>
+    key,anti,mins=test(a,b)
+                  ^^^^^^^^^
+  File "/tmp/genesis_poly/polynomial_moving_schur/verify.py", line 98, in test
+    B,d,A,e,N,T,anti=chart(a,b);t=M([-1,1])
+                     ^^^^^^^^^^
+  File "/tmp/genesis_poly/polynomial_moving_schur/verify.py", line 78, in chart
+    total=sum((x.real**2+x.imag**2) for x in map(C,g))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/genesis_poly/polynomial_moving_schur/verify.py", line 78, in <genexpr>
+    total=sum((x.real**2+x.imag**2) for x in map(C,g))
+                                             ^^^^^^^^
+  File "/tmp/genesis_poly/polynomial_moving_schur/verify.py", line 16, in C
+    def C(x): return iv.mpc(x)
+                     ^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/mpmath/ctx_iv.py", line 157, in __new__
+    y._mpci_ = re._mpi_, im._mpi_
+               ^^^^^^^^
+AttributeError: 'ivmpc' object has no attribute '_mpi_'. Did you mean: '_mpci_'?

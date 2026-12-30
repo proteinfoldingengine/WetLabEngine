@@ -1,0 +1,7 @@
+All 15 stocks reconstructed; span rank 13, not 12; x/u extra η(E24+E42).
+Reduced rank-removal example: residual rank 2 becomes 1, but extra stock can fail.
+Deficient support rejects incompatible corner; rank-two residual completion passes both means.
+Exact phase equations checked for both priors; affine-circle ranks 0/1/2 and inconsistency tested.
+Synthetic exact reduced-only kernel: unique trace-saturating completion fails both stock means.
+Inherited fixed identity and M0 anchors cannot complete silently even in the reduced kernel.
+No universal silent exclusion or existence; no physical occurrence. Exact assertions: 205

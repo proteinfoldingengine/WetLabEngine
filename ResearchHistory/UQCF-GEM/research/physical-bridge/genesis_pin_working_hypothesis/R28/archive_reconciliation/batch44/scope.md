@@ -1,0 +1,9 @@
+# Batch 44 · What does the writer supply?
+
+Historical recovery on 22 December 2026. The first source, replay and tag checks are exploratory. Four old NumPy programs already reproduced their archived outputs. We already found discrimination of g versus −g by an existing V1172 flag, 40 distinct floating records sharing their Boolean outputs, injectivity of the stopped tag, gaps of zero, (√5−1)/4 and 1/2 for three corrections, the three-use fixed-reader limit and a proposed quarter-turn control. This receipt precedes the following additional checks. No numbered stage is being closed.
+
+1. On the original two-label writer apply a physical sign flip to tag 0 while holding the reader fixed. Expect the probabilities 9/16 and 1/16 to swap. Verify all five branch operations on all nine input matrix units and test a simultaneous change of frame as a control.
+2. In the anchored construction with successive tag directions d,f,exp(iθ)a, test the best worst signed gap subject to this single reader initially seeing zero. Predict |sin θ|/√(1+2 sin² θ). Include θ = kπ/12 for k = 0 through 23, opposite orientations, the unchanged phase and the quarter turn. Check the first three outputs by repeated action and by direct construction. Grant a known frame, one fixed operation, fixed reader per model and no call index. Measure each use on a separate run.
+3. Check the analytic family of 924 orthogonal sign fields on the 8⁶ grid using all tensor choices from four period-four patterns, total periodic Laplacian eigenvalue −12. Expect the same ideal field certificate for both signs. Enumerate the finite family using exact integer factors. Keep the archived calibration and floating comparison separate.
+
+Fail on any mismatch. Report observations with scope and any failed checks. These are small, local diagnostics and mathematical controls. No claim of autonomous interaction, new physical stage, or end-to-end GPU replication.

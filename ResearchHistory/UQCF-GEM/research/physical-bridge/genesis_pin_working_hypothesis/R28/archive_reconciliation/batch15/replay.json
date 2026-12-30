@@ -1,0 +1,49 @@
+{
+  "probe": {
+    "families": 399,
+    "contexts": 1134,
+    "outcomes": 4536
+  },
+  "controls": {
+    "localAbsenceUnsafe": true,
+    "prematureReuseUnsafe": true,
+    "fixedCoreIndistinguishable": true,
+    "coupledIsolatedTau": 2,
+    "coupledFullTau": 3
+  },
+  "host": {
+    "empty6": {
+      "paths": 0,
+      "firstTwo": {}
+    },
+    "empty8": {
+      "paths": 6,
+      "firstTwo": {
+        "+w4,-d4": 6
+      }
+    },
+    "nonempty6": {
+      "paths": 6,
+      "firstTwo": {
+        "-d4,+d1": 3,
+        "-d4,+d3": 3
+      }
+    },
+    "freshHosts": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "shared": {
+    "canonicalSources": 4096,
+    "canonicalProtected": 2117,
+    "canonicalExchanges": 8468,
+    "goalCases": 9216,
+    "protectedGoalCases": 6768,
+    "goalExchanges": 11280,
+    "maxExchanges": 3,
+    "slices": 177732
+  }
+}

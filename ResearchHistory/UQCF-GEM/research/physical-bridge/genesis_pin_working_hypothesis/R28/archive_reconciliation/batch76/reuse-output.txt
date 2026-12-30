@@ -1,0 +1,11 @@
+strict relations 34825 via an event 28508 covers 6317 nonempty middle rectangles 266
+targets [286, 273, 260, 256, 229] valid nonempty rectangles by size [(1, 20), (2, 40), (3, 20), (4, 5)]
+one unrestricted state adds 30 minimum exact states 5, deterministic 10
+via recorded middle 4 direct covers 16 largest recorded rectangle 1 realized full target stars 0
+targets [266, 282, 307, 323, 332] valid nonempty rectangles by size [(1, 20), (2, 40), (3, 20), (4, 5)]
+one unrestricted state adds 30 minimum exact states 5, deterministic 10
+via recorded middle 9 direct covers 11 largest recorded rectangle 2 realized full target stars 0
+five incompatible covers [(192, 286), (180, 273), (204, 260), (212, 256), (111, 229)]
+remaining column sizes [2, 4, 3, 3, 4]
+five incompatible covers [(161, 266), (147, 282), (238, 307), (126, 323), (210, 332)]
+remaining column sizes [4, 1, 3, 2, 1]

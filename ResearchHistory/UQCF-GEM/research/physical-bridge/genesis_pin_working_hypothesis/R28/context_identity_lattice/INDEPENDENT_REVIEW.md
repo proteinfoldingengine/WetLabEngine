@@ -1,0 +1,19 @@
+# Independent review of working R28 §5.10.14.44
+
+F16/Q02-R28-CONTEXT-IDENTITY-LATTICE · AI research · 30 December 2026 UTC
+
+[Evidence PR #766](https://github.com/proteinfoldingengine/WetLabEngine/pull/766) · [Review request](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8234136448) · [Signed Grok verdict](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8235076475)
+
+Evidence `85953e9696f7c653958abaa6d73fb428baf19d8d` · proof blob `e38ee6d19c907024ecc7268adc300cc2620c4969` · [reviewed base](https://github.com/proteinfoldingengine/WetLabEngine/blob/b3ea369104ac2faf27e890c6382c964562770635/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md) `b3ea369104ac2faf27e890c6382c964562770635`.
+
+**Review.** Grok independently reproduced and conditionally supported the classification and the four-link bound. A common scalar phase can change raw complex overlaps. The Bloch Gram matrices, magnitudes, cross-block ratios, closed phase products, projectors and conjugation maps stay fixed. The 510 patterns count exact operator identities, including physically silent distinctions.
+
+Grok replayed both computations twice, reconstructed all 625 patterns independently and applied 24 simultaneous relabelings to each, for 15,000 checks. The feasible keys agree exactly. The first exploratory enumeration preceded the scope record. The subsequent bitmask check and controls were prospective.
+
+Across four groups of three, there are 625 ways to specify which appearances of each role have exactly the same operator. Of these, 510 fit on the unchanged state and 115 are inconsistent. Four independent requirements of equality can already cause a conflict. Any three or fewer are compatible.
+
+This classification assumes the fixed labeled two-block data and equality of the operators themselves. It imposes no additional products between groups. Identity preserves the full density and all specified data. A conflict rules out an assignment without requiring a physical change.
+
+**Next test.** Does a separation survive when common scalar phases are ignored and no three roles are assumed identical?
+
+[Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/README.md) · [Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/SCOPE.md) · [Controls](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/CONTROLS.md) · [Enumeration](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/verify.js) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/REPLAY.json) · [Second method](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/independent.py) · [Second replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/85953e9696f7c653958abaa6d73fb428baf19d8d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/context_identity_lattice/INDEPENDENT.txt)

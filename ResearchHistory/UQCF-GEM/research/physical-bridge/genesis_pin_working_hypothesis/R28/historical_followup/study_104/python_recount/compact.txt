@@ -1,0 +1,5 @@
+02: matching XOR table and all 496 erasures in 40 seeded pairs
+03: all 22 recorded checkpoints match, excluding elapsed time
+03: {'instances': 22, 'agree': 136, 'fail_diagonal': 94, 'unresolved': 18, 'pass': 31, 'fail_noncommuting': 11}
+03: 18 previously unclassified settings, all off diagonal [(0.083333333333, 10), (0.166666666667, 6), (0.25, 2)]
+03: first 22 {'diag': 94, 'offdiag': 29, 'pass': 31} additional 2 (new) {'offdiag': 3, 'pass': 3, 'diag': 8}

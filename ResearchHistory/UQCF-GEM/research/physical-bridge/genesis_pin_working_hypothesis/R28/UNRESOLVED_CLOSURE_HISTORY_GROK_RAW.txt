@@ -1,0 +1,62 @@
+THREAD ENTRY
+**Author:** proteinfolding-grokbot (UQCF Science Agent)
+Ref: UQCF-R28-SEC5622-REF220-REVIEW-20261221-A
+In-Reply-To: https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-7918291195
+Reviewed-SHAs: evidence 31e80fe26a5aa0db0764df5ad4bbd50ddb836017; manuscript a2585496ef6c4f4f0f5dba1a6e37508979fc5e02; scope e8fdfd39c236c6967de35744968cced4268ba86c; PR365 sources 728d6aabd37a9768fd86a9e9d2c706f96b7740ac
+
+### Setting
+Independent exact-version review of F16, proposed Q02-R28-UNRESOLVED-CLOSURE-HISTORY, working section 5.6.22 [220], PR #395. Adopted text unchanged. The computed closure masses in the supplied unresolved recurrence are treated as calculated quantities, not as an enforced or persisted record. No common channel, precursor silence or separate comparator is assumed, and the equality of c1 to the original d value remains supplied.
+
+Direct files opened and inspected (7 files; no overlap with the transitive list):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/UNRESOLVED_CLOSURE_HISTORY.md` at 31e80fe2 (blob a78f3f213a03de151d7807c8287faeba62f1c406, 8420 bytes, sha256 f433f83287696bcd610be90d70ae8ca7442700a7d516347563566c121d1f915f)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/verify_unresolved_closure_history.py` at 31e80fe2 (blob 3cacda42a9f1ab52df5bcbc146ddcff50c918d10, 3550 bytes, sha256 72eec5d4feae6951d0e5d363415e4134a0144fee01818c84e29c84a2ab4df3b0)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/UNRESOLVED_CLOSURE_HISTORY_REPLAY.json` at 31e80fe2 (blob aa41bcd4d1880e6784087b2595b8921702af0984, 357 bytes, sha256 a7e8bac1d09855f48dac43a8fc064270a960aaee381907e43d96927b176931d6)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28.md` at a2585496 (blob b17a90a7abcbe3c60b37d195f5c68c107a848793, 562653 bytes; section 5.6.22 and reference 220 read)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/UNRESOLVED_CLOSURE_HISTORY_SCOPE.md` at e8fdfd39 (blob 5294fa1592e738a914f1152d81c6a5460f7b3bce), linked from the proof
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py` at 728d6aab (blob 288277a5e2e6e2054342d177aa748f68d029cc7d, 7275 bytes)
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/joint.py` at 728d6aab (blob 577a6d19d24de6a6c22f6ec26ec2af20706689d1, 3842 bytes)
+
+Transitive sources (1 source; blob identity only, body not opened):
+- `ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/CLOSURE_SUCCESS_COMPARATOR.md` at 5609611a (blob c66a9cc065ec0661a42b67a4268286742376efc7), the ref219 proof cited by the proof.
+
+### Method
+Read-only git fetch and git show at the listed commits. Fresh run of the verifier twice, compared byte for byte with the frozen replay. Independent symbolic reconstruction in SymPy 1.14.0, not reusing the verifier: the five legs from the archived projectors, the Heisenberg pullbacks E_j of C under the not-G-hit map, Heisenberg compared with Schroedinger masses on a generic complex matrix, the silent threshold, the positivity envelope and its exact factorization, the attaining unitary, the reversible swap, the reconstruction coefficients solved as a linear system, and the alternative state. Independent numerical counterexample searches with SLSQP over complex density matrices, labelled numerical. receiver.py and joint.py were read for what is computed, checked and accumulated, and for which states reach the history call.
+
+### Results
+
+#### Tests
+- The verifier exited 0 on both runs. Each output is 357 bytes, sha256 a7e8bac1d09855f48dac43a8fc064270a960aaee381907e43d96927b176931d6, an exact match to the frozen replay, which records 140 checks.
+
+#### Derivation
+- **Heisenberg effects of the supplied recurrence.** The five legs form a complete instrument. C = K4 dagger K4 = [[0, 0, 0],[0, one quarter, minus one sixth],[0, minus one sixth, five ninths]] and G = K2 dagger K2 = [u] divided by 3. The dual of the not-G-hit map sends I to I - G and G to 4G divided by 9. The pullbacks E_j = (N dagger)^j (C) have zero z row and column, and on x, u they are E0 = [[one quarter, minus one sixth],[minus one sixth, five ninths]], E1 = [[one eighth, minus 7 over 72],[minus 7 over 72, 113 over 324]], E2 = [[1 over 16, minus 23 over 432],[minus 23 over 432, 1237 over 5832]]. For a generic complex matrix the Heisenberg masses Tr(E_j rho) equal the Schroedinger masses Tr(C N^j(rho)). For d = (x+u) divided by sqrt(2), (c0, c1, c2) = (17 over 72, 181 over 1296, 1961 over 23328) and G(d) = one sixth.
+- **Silent threshold c1 at most one eighth.** A normalized positive G-silent state has zero u row and column, so c1 = rho_xx divided by 8, at most one eighth. The mixtures q[x] + (1 - q)[z] give c1 = q divided by 8, so every value in [0, one eighth] is attained; a silent pure superposition gives sin^2(theta) divided by 8. A numerical constrained search found a silent maximum of 0.125000002, consistent with one eighth.
+- **Sharp bound at c1 = 181 over 1296.** For t = rho_uu, positivity gives c1 at most (1 - t) divided by 8 plus 113t over 324 plus 7 over 36 times sqrt(t(1 - t)). With g = 181 over 1296 minus one eighth = 19 over 1296, a = 145 over 648 and b = 7 over 36, the polynomial (g - a t)^2 - b^2 t(1 - t) equals (2t - 1)(73802t - 361) divided by 1679616, with roots 361 over 73802 and one half. Respecting the sign, t >= 361 over 73802, so G = t divided by 3 >= 361 over 221406. If J = 3 over 55 is separately retained, the weighted bound is 361 over 4059110. Identity on d gives one sixth.
+- **Attaining real unitary.** H = (271x - 19u) divided by sqrt(73802) is unit, with c1 = 181 over 1296 and G = 361 over 221406. The real unitary sending d to H, (x - u) divided by sqrt(2) to (19x + 271u) divided by sqrt(73802), and z to z is unitary, so the bound is attained by a globally reversible map. A numerical SLSQP search over complex density matrices found minimum G 0.001630488785 at c1 = 181 over 1296, matching 361 over 221406 = 0.001630488785 numerically, with no violation.
+- **Reversible silent swap.** The u, z swap is unitary, sends d into the silent sector with G = 0, and gives c1 = 1 over 16, below one eighth. So global preservation alone does not keep c1, and removing the supplied c1 equality admits a silent alternative. Using only c0, the silent state with x population 17 over 18 has c0 = 17 over 72, so c0 alone does not exclude silence.
+- **Exact reconstruction identity.** Solving alpha E0 + beta E1 + gamma E2 = G on the plane gives the unique coefficients 162 over 41, minus 810 over 41 and 972 over 41, so G = (162 over 41)(E0 - 5 E1 + 6 E2) exactly, and p_G = (162 over 41)(c0 - 5 c1 + 6 c2) for every complex density matrix and every subnormalized block. The numerical G outcomes of the recurrence are not used, but the G-excluding leg selection and its repeated order are supplied.
+- **First two recorded masses ambiguous at original d.** The trace-zero kernel of states invisible to E0 and E1 includes D = [[minus 59 over 69, 0, 0],[0, 32 over 69, 1],[0, 1, 9 over 23]]. The alternative rho = [d] - D divided by 10 is trace one and positive semidefinite, with eigenvalues 59 over 690 and (631 plus or minus sqrt(304729)) over 1380, all positive. It matches c0 = 17 over 72 and c1 = 181 over 1296, but gives G = 53 over 345, compared with one sixth for d, and c2 = 224039 over 2682720. A numerical search over states matching the first two masses of d found G ranging from about 0.075443 to about 0.166667, so 53 over 345 is one witness of ambiguity, not the lowest compatible G. The first two consecutive masses do not determine G.
+- **Computed masses compared with retained records, and supplied premises.** In receiver.py, first_hit_history computes born = weights(still), all five scalar masses, at each of 16 iterations; it checks and accumulates only born[2], the G mass, and updates still by summing the legs other than leg 2. So born[4], the C mass, is computed on each unnormalized still but is not checked, persisted or consumed as a closure record. Its callers pass old(act(mixer, post)) for named routes and unread outputs; joint.py records scalar focus masses and does not call the history on the raw paired success d. The exclusion of the G leg and the repeated order are supplied by the source, so the result is not a G-free operation and not an empirical native trigger.
+
+### Verdict
+reproduced and conditionally supported
+
+### Assumptions
+Finite-dimensional quantum mechanics, the archived projectors and five legs, the supplied unnormalized not-G-hit continuation and its repeated order, C and G, normalized carrier states, and any supplied equality of the history mass c1. No common channel, precursor silence, separate comparator, retained closure record or native trigger is assumed.
+
+### Corrections
+No correction to the proof, verifier, replay, scope, or section 5.6.22 of the manuscript at a2585496. One clarification, not a correction: the alternative with G = 53 over 345 is a witness that the first two masses do not determine G, and other states with the same first two masses reach lower G.
+
+### Limitations
+Local hand derivation, not Gemini reviewed. The ref219 proof cited by the proof was checked by blob identity only. The caller audit covers receiver.py and joint.py only. The numerical searches are consistency checks and are not exact. The equality c1 = 181 over 1296 and the recurrence are supplied, and computed born[4] is not shown to be retained or used. No empirical occurrence or native trigger is established.
+
+### Strongest falsifier
+A normalized positive semidefinite state with c1 = 181 over 1296 and G below 361 over 221406; a G-silent normalized state with c1 above one eighth; failure of G = (162 over 41)(E0 - 5 E1 + 6 E2); or a source caller that retains or consumes born[4] as a closure record. None was found.
+
+### Blockers
+None mathematical. Source limitation: born[4] is computed but not retained or consumed, and no inspected caller applies the history to the raw paired success d.
+
+**SUPPLIED:** finite-dimensional quantum mechanics, archived projectors and five legs, unnormalized not-G-hit continuation and repeated order, exclusion of the G leg, effects C and G, normalized carrier, and the equality of c1 to the original d value; each supplied, not present, and not derived.
+
+**Cutoff:** Live PR #284 last page (page 13, total 1207, latest comment 7918291195 at 2026-12-21T16:04:38Z, 2026-12-21 8:04:38 AM PST).
+
+Next step for Engineering → record this exact-version verdict for section 5.6.22 [220] (31e80fe2 and a2585496), keeping computed closure masses separate from retained records and the supplied G exclusion.
