@@ -1,0 +1,5 @@
+Six commutator signs: 64 candidates, 2 Gram-compatible, 1 with native triple identity; leaf-only Gram: 8; disjoint pairs: zero.
+24 relabelings plus non-sector-preserving unitary: same two Gram assignments.
+p=1/2,q=1/2: trace-reversal mismatches by lengths 1..4 = [0, 0, 0, 0]
+p=3/4,q=1/4: trace-reversal mismatches by lengths 1..4 = [0, 0, 24, 0]
+Coherent opposite multiplication retains triple identity; fixed native multiplication rejects global sign flip. Identity fixes every input and word.
