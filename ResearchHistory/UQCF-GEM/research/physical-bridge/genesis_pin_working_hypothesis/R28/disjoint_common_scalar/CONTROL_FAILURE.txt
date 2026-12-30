@@ -1,0 +1,1 @@
+First author run failed in coordinate-covariance control at line 61: assert refl(P*a.cross(P*b))*P==P*F. Python parsed this as P*(a.cross(P*b)), rotating one argument before the cross product and then rotating the result. Correct expression refl((P*a).cross(P*b))*P==P*F. No theorem or count changed. The first run stopped before reporting counts.

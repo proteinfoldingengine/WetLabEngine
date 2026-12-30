@@ -1,0 +1,40 @@
+# Disjoint references: agreement on the full orientation sphere
+
+F16/Q02-R28-DISJOINT-COMMON-SCALAR · analytical companion to [195] · 29 December 2026 Phoenix. Base 2d04338a8ff7209a8ab40ffa18c0eba967a1d16c, working §5.10.14.12; prior proof bf72bbf26a7d3bdeb1092df8babcc317817dfa96; signed prior review #284 comment 8204240323. This is a new conditional mathematical diagnostic, not a numbered stage or physical event.
+
+## Domain and question
+Use only the inherited §4.11 quartet B_v=4ρ_v−I=σ_v⊗diag(p,−q), 0<q≤p<1, with v in {x,y,z,h}, h=−(2x+3y+6z)/7. Tensor coordinates are proof coordinates, not inputs to the tests. Hold out one of these four members; all nonempty disjoint pairs of unordered anchor subsets drawn from the other three: 12 singleton/singleton and 12 singleton/pair splits overall. Extend the test argument B_w over the unit sphere w, as a mathematical variable only, with p,q fixed. No second physically realized state. Two scalar rules (not assumed continuous) may differ in their definitions, but each uses only its own unordered anchors and B_w, is invariant under simultaneous unitary conjugation, and must return equal values for every w. Ask whether their common function on the sphere is nonconstant and signed. This is not a reproof of the common-operator result.
+
+## Complete classification
+| Split | Number | Common scalar for both p>q and p=q |
+|---|---:|---|
+| Singleton/singleton | 12 | Constant |
+| Singleton/pair, held-out leaf | 9 | Constant |
+| Singleton/pair, held-out h | 3 | Arbitrary function of the unsigned axial component |
+
+A singleton B_v admits all rotations about v via a common unitary on proof coordinates. Its scalar is therefore f(v·w), with f arbitrary on [-1,1]. If a second singleton uses a different axis, the common function is invariant under rotations around both axes. Two nonparallel axial circle groups generate SO(3) exactly: conjugating the second circle by a suitable rotation of the first yields a third axis linearly independent of the first two; the product map from three angles has full-rank derivative at zero. The generated subgroup contains a neighborhood of the identity and is all of the connected group. Thus the common function is constant by transitivity. No continuity of the scalar is used.
+
+For a pair {a,b}, the half-turn R about s=a+b exchanges its members: R=2ss^T/(s·s)−I. Its scalar is invariant under this exchange. Consequently the common scalar f(v·w) is also invariant under rotations about Rv, by conjugation. If Rv is not parallel to v it is constant by the same argument. If Rv=−v it must be even. If Rv=v the group argument alone leaves signed values possible, but that case never arises in this quartet.
+
+When h is held out, the singleton and the other two leaves are orthogonal; Rv=−v. An actual common unsigned function, including all its possible refinements, is realized by
+  g_v(w) = (v·w)^2 = 1−(a·w)^2−(b·w)^2.
+Each dot product is the invariant normalized Hilbert–Schmidt product Tr(B_u B_w)/sqrt(Tr(B_u²)Tr(B_w²)). The pair expression is permutation-invariant, needs no choice of orientation/basis, and works at p=q as well. It is evaluated from the test argument, never used to calibrate a reference from the anchors. Thus all even functions of v·w are achievable on both sides. For a held-out leaf, if v=h and a,b are leaves, v has both nonzero parallel and perpendicular components relative to a+b. If v is a leaf and the pair includes h and another leaf, v·(a+b)≠0 and v is not parallel to that sum. All nine are constant. The full family's absolute overlap graph uniquely identifies the hub, but the three possible singleton choices for it are all valid; equality of the common quantity does not itself select one. The three magnitudes at the original h are 4/49, 9/49, 36/49 (squared), so they are not a common choice-independent scalar across the three splits.
+
+## Stronger separation: joint identifiability need not imply a common scalar
+This is a different mathematical question: retain the complete separate invariants for each group plus test, and intersect the compatible orientation sets, on the inherited common carrier. No assumed physical communication or common identification across independent coordinate descriptions.
+
+A singleton orbit has fixed v·w. Two singleton axial scores determine the in-plane projection; reflection in their plane gives the other possible orientation. Every original held-out target lies outside the plane of the two anchors, so all 12 splits have two candidates.
+
+For a pair, p>q fixes the larger-square sector by the centered square. The two labeled normalized overlaps and the oriented volume (from the imaginary trace of the product of the three centered matrices restricted to that sector) determine w. Unordering the pair gives exactly {w,Rw}; exchange implements the second. At p=q, the sector sign is unavailable. Unordered overlaps determine the in-plane projection up to exchange, and the fixed unit norm fixes the absolute normal component. The reflection F across the pair plane is actually implemented by σ_n⊗X, n the unit normal, since conjugation of T reverses its sign. Thus the full pair orbit on the sphere is exactly {w,Rw,Fw,RFw}, with duplicates removed. This is an exact orbit characterization, not an approximation or statistical sufficiency claim. Intersect this orbit with v·y=v·w. For the actual quartet the exact enumeration gives:
+
+| Regime | Singleton/pair joint singleton fiber | Joint fiber of size two |
+|---|---:|---:|
+| p>q | 12 | 0 |
+| p=q | 9 | 3 (held-out h) |
+
+In the balanced hub case the ambiguity exchanges its two unequal in-plane components while retaining the signed normal component. In the unequal case all 12 joint fibers are singletons, including the nine splits with no nonconstant independently shared scalar. Unique joint reconstruction does not imply redundant autonomous access to a signed orientation; the two properties must not be conflated. No converse implication is asserted. The count is for the actual quartet, not all w.
+
+## Preservation, adversarial controls, limitations
+All diagnostic B_w have the same spectrum by single-matrix unitary equivalence, but replacing one member alone need not preserve the full relational family or any global physical information. The exchange/reflection unitaries are simultaneous conjugation witnesses for the relevant anchor/test tuples, preserving all matrix products, traces, spectra and relational information of those tuples. No physical occurrence of those comparisons is asserted. For the original full family the identity preserves every full density exactly and all relations, not just spectra. The unsigned invariant can distinguish some mathematical orientations but cannot tell w from −w; no rule compels a different value, and joint unique recovery only restricts possible descriptions. No assumed additional state, clock, interaction, receiver, readout, direction of change, physical partition, optimization or compulsory departure. Parallel-axis control shows the group argument requires nonparallel axes. Equal p,q and all split relabelings are essential controls. See verify.py, REPLAY.txt and CONTROL_FAILURE.txt. Author exact replay uses Python 3 and SymPy, assertions enabled; two outputs matched. Analytical classification covers every positive admissible p,q, finite matrix checks use two representative regimes. Independent review pending. No public release or adopted edition change requested.
+
+Next falsifier: if two groups each possess only an independently evaluable static invariant, can *any* intrinsic agreement or disagreement predicate distinguish identity from a nontrivial relation-preserving comparison without supplying a cross-description identification? Investigate the common quotient of the independent orbit relations versus their joint refinement, and whether an existing relational datum can canonically distinguish a nonidentity loop even with unchanged total density and family. Test static controls rather than treating holonomy as an event.
