@@ -3975,6 +3975,31 @@ The two spectral blocks, roles, groups and local comparison between blocks are s
 [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b787ae2b9440a40ad4964ece4d44cc627d80fce/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_phase_subsets/README.md) · [Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b787ae2b9440a40ad4964ece4d44cc627d80fce/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_phase_subsets/SCOPE.md) · [Enumeration](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b787ae2b9440a40ad4964ece4d44cc627d80fce/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_phase_subsets/verify.js) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/0b787ae2b9440a40ad4964ece4d44cc627d80fce/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_phase_subsets/REPLAY.json) · [Signed Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8236864487) · [Review record](R28/anonymous_phase_subsets/INDEPENDENT_REVIEW.md)
 
 
+### 5.10.14.48 When does one split suffice, and when are six assignments necessary?
+
+**F16/Q02-R28-ANONYMOUS-FIVE-ASSIGNMENT · analytical companion [195] · [Independent review and completion](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8238304705)**
+
+Both three-edge stars in §5.10.14.47 require exactly five assignments. In each case, one role can use two versions while the other three roles keep one version each. With all six phase lists, six assignments are necessary. Removing just the list on edge 13 reduces that minimum to five. Removing any other single list leaves it at six.
+
+| Minimum number of assignments | Subsets of the six phase lists | Which subsets |
+| --- | ---: | --- |
+| 4 | 45 | Those containing none of the six minimal sets in §5.10.14.47 |
+| 5 | 13 | The other subsets with at most four lists, plus the five lists left after removing 13 |
+| 6 | 6 | The full set and the five other ways to retain five lists |
+
+**Why one split can fail.** Each role appears in three groups. If five assignments suffice where four fail, one role uses one version twice and another version once. Set aside the group with that exceptional appearance. Every pair of roles occurs in two groups, so the remaining three groups still cover all six edges. They must admit one common representative from the 64 in §5.10.14.47.
+
+Grok checked all four choices of the group to set aside. For each of the six subsets in the last row the other three groups have no common representative. This rules out five before any choice of signs or orientation in the exceptional group can matter. The full construction in §5.10.14.46 supplies six assignments for every subset.
+
+**How five are attained.** For each of the thirteen subsets in the middle row, the evidence supplies a common representative for three groups and a separate fit for the fourth. The two roles that stay shared in the fourth group have matching signed inner products in each block after choosing joint row names. A proper rotation in each block then aligns those two noncollinear vectors while preserving all comparisons within the group. Four assignments already fail by §5.10.14.47.
+
+**Review and limits.** The [earlier correction](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8235540628) had already reported all six single deletions. The frozen submission left five of them unresolved by its own method. Grok supplied the three-group exclusion above in the signed review. The count concerns paired projector classes for fixed roles and groups, with independent placements of anonymous phase lists and both magnitude lists retained on every edge. The operators and the complete density can remain unchanged. These distinctions require no physical event.
+
+**Next test.** How many roles must retain their cross-block row match between groups if the other roles retain only the two independently unordered axes?
+
+[Proof and qualification](https://github.com/proteinfoldingengine/WetLabEngine/blob/e32844497456bbc338d2f1d317c7f0101ab3c714/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_five_assignment/README.md) · [Scope](https://github.com/proteinfoldingengine/WetLabEngine/blob/e32844497456bbc338d2f1d317c7f0101ab3c714/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_five_assignment/SCOPE.md) · [Enumeration](https://github.com/proteinfoldingengine/WetLabEngine/blob/e32844497456bbc338d2f1d317c7f0101ab3c714/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_five_assignment/verify.js) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/e32844497456bbc338d2f1d317c7f0101ab3c714/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/anonymous_five_assignment/REPLAY.json) · [Signed Grok review](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8238304705) · [Review record](R28/anonymous_five_assignment/INDEPENDENT_REVIEW.md)
+
+
 #### 5.10.15 Can collective geometry itself supply the record questions?
 
 **F16/Q02-R28-ORDER-DERIVED-RECORDS · companion to [195] · Conditional exact theorem, independently reproduced and supported within stated assumptions.** The inherited unordered five-ray squared-overlap table of [350–352] determines the common-witness order of §5.10.9, {b,z} ≻ y ≻ a ≻ h. Take low-distinction initial-segment spans H₁=span(h), H₂=span(h,a). The corresponding projectors P and L give E₀=P, E₁=L−P, E₂=I−L. These determine the two sharp questions (E₀,E₁+E₂) and (E₀,E₁,E₂) without supplying their list or a ray-role label. The shared-witness comparison and the choice of low-end span refinement remain declared mathematical rules.
