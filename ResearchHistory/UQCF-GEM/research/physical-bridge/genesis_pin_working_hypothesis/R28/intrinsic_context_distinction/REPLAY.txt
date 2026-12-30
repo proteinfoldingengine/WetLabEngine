@@ -1,0 +1,21 @@
+Orientation checks 256
+Subsets passing / failing 26 38
+Minimal rejecting degree patterns {(1, 1, 1, 3): 4, (1, 1, 2, 2): 12}
+2025 k by edge [((0, 1), 351), ((0, 2), 225), ((0, 3), 603), ((1, 2), 75), ((1, 3), 1089), ((2, 3), 175)]
+2025 L by (role, omitted) [((0, 1), 828), ((0, 2), 954), ((0, 3), 576), ((1, 0), 1164), ((1, 2), 1440), ((1, 3), 426), ((2, 0), 250), ((2, 1), 400), ((2, 3), 300), ((3, 0), 1264), ((3, 1), 778), ((3, 2), 1692)]
+Minimum overall and within role 26/2025 2/81
+Equal-weight distinct scores 7
+Block 0 given [I, sqrt(2)*(-1 + I)/2, sqrt(2)*(1 - I)/2] product -1
+Block 0 uniform [I, sqrt(2)*(-1 - I)/2, sqrt(2)*(1 + I)/2] product 1
+Block 1 given [sqrt(2)*(-1 + I)/2, I, sqrt(2)*(1 - I)/2] product -1
+Block 1 uniform [sqrt(2)*(-1 - I)/2, I, sqrt(2)*(1 + I)/2] product 1
+24 simultaneous relabelings, including both traversal directions, passed
+Lower bound per block -sqrt(5)/12 + sqrt(29)/12
+Seven data/metadata mutations rejected
+Order forgotten jointly and independently [[2, 2, 2, 2], [1, 1, 1, 1]]
+Free role 0 counts first/second/ordered pair/joint quotient [[3, 1, 1, 1], [3, 1, 1, 1], [3, 1, 1, 1], [3, 1, 1, 1]]
+Free role 1 counts first/second/ordered pair/joint quotient [[1, 3, 1, 1], [1, 3, 1, 1], [1, 3, 1, 1], [1, 3, 1, 1]]
+Free role 2 counts first/second/ordered pair/joint quotient [[1, 1, 3, 1], [1, 1, 3, 1], [1, 1, 3, 1], [1, 1, 3, 1]]
+Free role 3 counts first/second/ordered pair/joint quotient [[1, 1, 1, 3], [1, 1, 1, 3], [1, 1, 1, 3], [1, 1, 1, 3]]
+All four roles individually made identical, then reversed on one face
+All exact checks passed

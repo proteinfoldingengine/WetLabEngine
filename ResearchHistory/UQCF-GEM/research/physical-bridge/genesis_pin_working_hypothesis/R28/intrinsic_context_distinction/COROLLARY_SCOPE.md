@@ -1,0 +1,5 @@
+# Exploratory corollary after the two main runs
+
+The completed runs of verify.py gave identical output (SHA-256 77852a38af76f2aae3cb3fe6fd32a48ebfd8a5ab9942348e4bf82456cf38878c). Their results will remain unchanged. After those runs, a hand enumeration of the eight common face signs suggested a bound for a weaker comparison that also forgets simultaneous row reversal. In units of π/4, the two principal angles were (4,4), (0,2), (2,0) or (2,2).
+
+Additional check. Enumerate the eight sign choices by conjugating the exact complex rotations of SUPPLEMENT.md. Test that at least one product always has principal angle at least π/2, verify the multiplicities and check sin(π/12)/√5 < 1/6. Look for a choice giving two unit products if signs can instead vary independently by block. Compare with a proof based on consistent signs at the three appearances of the center, followed by sign constraints on the three other shared roles. Treat this as exploratory only. Preserve failures. No new criterion of physical identity is asserted.
