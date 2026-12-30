@@ -1,0 +1,5 @@
+Distinct admissible placements by edge [2, 8, 2, 8, 4, 8]
+F 0 [('orientations', 1024), ('placements', 256)] matches 8 [((0, 1), 8)]
+F 1 [('orientations', 512), ('placements', 128)] matches 8 [((0, 1), 8)]
+F 2 [('nonPSD', 8), ('orientations', 32), ('placements', 16)] matches 8 [((0, 1), 8)]
+F 3 [('orientations', 512), ('placements', 128)] matches 8 [((0, 1), 8)]

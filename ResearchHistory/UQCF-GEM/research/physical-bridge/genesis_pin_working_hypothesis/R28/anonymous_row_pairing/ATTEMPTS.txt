@@ -1,0 +1,28 @@
+Distinct admissible placements by edge [2, 8, 2, 8, 4, 8]
+F 0 [('orientations', 1024), ('placements', 256)] matches 8 [((0, 1), 8)]
+Traceback (most recent call last):
+  File "census.py", line 106, in <module>
+    counts,answers=census(k)
+                   ^^^^^^^^^
+  File "census.py", line 89, in census
+    if raw==target(g,h,signs):
+            ^^^^^^^^^^^^^^^^^
+  File "census.py", line 62, in target
+    return tuple(ray_or_none(triangle(h,q*sqrt(e),bits)*
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "census.py", line 62, in <genexpr>
+    return tuple(ray_or_none(triangle(h,q*sqrt(e),bits)*
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "census.py", line 53, in ray_or_none
+    assert t.is_rational is False
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+F 0 independent row fits 16 matched orbit 8
+Traceback (most recent call last):
+  File "independent.py", line 213, in <module>
+    main()
+  File "independent.py", line 201, in main
+    assert canonical(matched)==canonical(orbit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
