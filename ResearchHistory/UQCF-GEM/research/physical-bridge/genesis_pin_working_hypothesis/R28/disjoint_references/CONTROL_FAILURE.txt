@@ -1,0 +1,21 @@
+Exact matrix equality controls, 29 Dec 2026. Python via stdin. Three pre-freeze structural comparisons encountered algebraically equal but unexpanded symbolic entries. No tolerance was used.
+
+1. Pair exchange unitarity before expanding V.H*V
+Traceback (most recent call last):
+  File "<stdin>", line 80, in <module>
+  File "<stdin>", line 43, in upper
+AssertionError
+
+2. After expanding that product, the cyclic permutation unitarity comparison failed for the same reason.
+Traceback (most recent call last):
+  File "<stdin>", line 80, in <module>
+  File "<stdin>", line 47, in upper
+AssertionError
+
+3. After expanding both unitarity products, the square of the rotated balanced hub required expansion. Its (0,0) entry before expansion was 9/196 + (-9/14 - 9*I/28)*(-9/14 + 9*I/28) = 9/16.
+p,q 3/4 7/10 dimension:count [(2, 22), (4, 3)] unused target [(2, 18)]
+Traceback (most recent call last):
+  File "<stdin>", line 99, in <module>
+AssertionError
+
+The final comparisons expand both unitary products and the balanced squares before exact equality. No domain, expected value, or test changed.

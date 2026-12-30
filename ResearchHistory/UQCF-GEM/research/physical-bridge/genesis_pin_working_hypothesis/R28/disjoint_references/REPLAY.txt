@@ -1,0 +1,9 @@
+p,q 3/4 7/10 dimension:count [(2, 22), (4, 3)] unused target [(2, 18)]
+p,q 3/4 3/4 dimension:count [(1, 22), (2, 3)] unused target [(1, 18)]
+Rejected missing split
+Rejected duplicate split
+Rejected substitution
+Rejected wrong dimension
+Rejected balanced square is directional
+Rejected no exception at balance
+All 50 spaces match. Permutation, conjugation, residual and sign controls pass.
