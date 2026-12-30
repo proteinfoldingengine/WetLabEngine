@@ -1,0 +1,9 @@
+# Reciprocal comparisons on the §4.11 quartet
+
+F16/Q02-R28-RECIPROCAL-COMPARISON-LOOP · 29 December 2026 Arizona · analytical companion [195]. Parent 2d04338a8ff7209a8ab40ffa18c0eba967a1d16c (working §5.10.14.12). Follow-up to the question at [#732](https://github.com/proteinfoldingengine/WetLabEngine/pull/732), frozen b046a6d130b21d129aa79c97021eae47a84fea3a. Its new classification is not assumed here.
+
+**Question.** Can the existing four matrices determine a non-scalar closed comparison while every density stays fixed? Distinguish a product of projections from an event. Compare two classes of mathematical identifications between positive centered eigenspaces. The first uses only the ordered endpoints, is unitary covariant, isometric onto and reciprocal. The second can use the whole quartet.
+
+**Exploration before this file.** I expect the normalized projection product on the orthogonal leaves to have eigenvalues exp(±iπ/4). Pair exchange may restrict the freedom to sector signs, whereas comparison through the hub may remove the loop. These ideas preceded the test. No claim of blind discovery.
+
+**Prospective exact checks.** Test both (p,q)=(3/4,1/4) and (1/2,1/2), all 24 input orders, the six ordered leaf triples, all directed distinct edges, and all reciprocal sector signs permitted by the pair symmetries. Check unitarity on the indicated subspaces, the loop spectrum by independent matrix identities, simultaneous conjugation mixing sectors, and whether a nonidentity extension fixes all four original matrices. Adverse controls include a flat rule using the entire family, changing reciprocity, and an identity realization. Reject malformed edge and loop data. Stop after exact finite tests and a separate domain proof or counterexample. Preserve failed runs. No simulated evolution, physical law, extra state or numbered-stage certification.
