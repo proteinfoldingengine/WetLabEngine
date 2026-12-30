@@ -3462,6 +3462,36 @@ The sector exchange W reverses all four Sᵥ. Every reversing unitary differs fr
 
 [Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/6196ec30ae7d8daf08ca116b5a62513a431ac77e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/offsector_reversal_orbit/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/6196ec30ae7d8daf08ca116b5a62513a431ac77e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/offsector_reversal_orbit/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/6196ec30ae7d8daf08ca116b5a62513a431ac77e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/offsector_reversal_orbit/REPLAY.txt) · [Source checksum correction](https://github.com/proteinfoldingengine/WetLabEngine/pull/734#issuecomment-8206283461)
 
+##### 5.10.14.16 Can a map change a record while fixing all four states?
+
+**F16/Q02-R28-ORIENTED-QUARTET-POSITIVITY · analytical companion [195] · [Grok independently reproduced and conditionally supported the frozen result](https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8206374161).**
+
+Retain all four actual density matrices from §4.11, with their orientation and spectral magnitudes. Ask what a positive complex-linear trace-preserving map Φ on the same carrier can do if it takes this unordered set onto itself. This is a compatibility test. No map is assumed to take place.
+
+**What the inputs force.** Write Bᵥ = 4ρᵥ−I = diag(pσᵥ,−qσᵥ) and Sᵥ = sign(Bᵥ) in sector-first proof coordinates. The trace norm of a difference ρᵤ−ρᵥ is (p+q)|u−v|/2. Positivity and trace preservation imply contraction on Hermitian matrices by separating their positive and negative parts. A permutation of the inputs has finite order. Contraction around each cycle forces equality. The distances distinguish all four states, so Φ fixes each one. Their weighted average with weights (2,3,6,7)/18 in the order x,y,z,h is I/4. Thus Φ(I)=I.
+
+For a fixed Hermitian H the positive difference Φ(H²)−Φ(H)² has trace zero, so H² is fixed. Applying the same inequality to H+sX for both signs of a real number s gives
+
+    Φ(HX+XH) = HΦ(X) + Φ(X)H.
+
+At p>q, Bᵥ² separates the two sectors. The identity above isolates both Pauli triples, forcing Φ to fix the entire generated algebra M₂ ⊕ M₂.
+
+**The exception at balance.** Let D = diag(I₂,−I₂). At p=q the map fixes the three leaf signs. Applying their symmetrized multiplications twice shows Φ(D) commutes with all three signs. Its trace and the positivity of Φ(I±D) then give
+
+    Φ(D)=tD,    Φ(DSⱼ)=tDSⱼ,    −1 ≤ t ≤ 1.
+
+This determines the restriction to the generated algebra. Every t occurs by mixing identity with the positive transpose map H ↦ (X ⊗ Y)Hᵀ(X ⊗ Y)†. Here X,Y are Pauli matrices. The transpose endpoint reverses multiplication order. It fixes every input, yet sends the existing Hermitian record C = i[Sₓ,Sᵧ]/2 = −DS_z to −C. Recomputing C from the four unchanged inputs would always return C. Applying Φ to the product and recomputing the product are different tests.
+
+**One extra condition.** Put L=Sₓ+iSᵧ. The block with rows (I,L) and (L†,L†L) is positive. Positivity after applying Φ to each entry requires
+
+    Φ(L†L) − L†L = 2(t−1)C ≥ 0.
+
+Both signs occur in the spectrum of C, so t=1. Preserving C directly also suffices. The block condition is stronger than ordinary positivity and follows from two-positivity. It is an additional mathematical requirement, not a mechanism derived from a physical event.
+
+Every positive map fixing the generated algebra multiplies the two off-diagonal sector blocks by z and its conjugate, |z|≤1. All these maps are completely positive. Only |z|=1 allows positive trace-preserving recovery on the entire carrier. This last statement concerns maps that fix the algebra. The transpose endpoint is invertible in the larger positive class but is not a quantum channel. Identity remains admissible throughout.
+
+[Proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/3b1f5599b09791b86d0d9422313885c712e23fb0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/oriented_quartet_positive_maps/README.md) · [Exact checks](https://github.com/proteinfoldingengine/WetLabEngine/blob/3b1f5599b09791b86d0d9422313885c712e23fb0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/oriented_quartet_positive_maps/verify.py) · [Replay](https://github.com/proteinfoldingengine/WetLabEngine/blob/3b1f5599b09791b86d0d9422313885c712e23fb0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/oriented_quartet_positive_maps/REPLAY.txt) · [Initial test correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/3b1f5599b09791b86d0d9422313885c712e23fb0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/oriented_quartet_positive_maps/CONTROL_FAILURE.txt)
+
 #### 5.10.15 Can collective geometry itself supply the record questions?
 
 **F16/Q02-R28-ORDER-DERIVED-RECORDS · companion to [195] · Conditional exact theorem, independently reproduced and supported within stated assumptions.** The inherited unordered five-ray squared-overlap table of [350–352] determines the common-witness order of §5.10.9, {b,z} ≻ y ≻ a ≻ h. Take low-distinction initial-segment spans H₁=span(h), H₂=span(h,a). The corresponding projectors P and L give E₀=P, E₁=L−P, E₂=I−L. These determine the two sharp questions (E₀,E₁+E₂) and (E₀,E₁,E₂) without supplying their list or a ray-role label. The shared-witness comparison and the choice of low-end span refinement remain declared mathematical rules.
