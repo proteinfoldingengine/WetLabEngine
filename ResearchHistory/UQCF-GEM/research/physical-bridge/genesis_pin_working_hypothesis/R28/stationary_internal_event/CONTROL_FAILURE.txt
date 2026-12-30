@@ -1,0 +1,7 @@
+Initial uncommitted verifier, Python 3.12.16, SymPy 1.14.0:
+Traceback (most recent call last):
+  File "<stdin>", line 51, in <module>
+  File "<stdin>", line 24, in compare
+AssertionError
+
+Line 24 originally used (1+a*b*k)/4. For Python integer k=0 in the identity control, this produced a float instead of the exact SymPy rational expected by structural equality. Replaced that expression by s.Rational(1+a*b*k,4). No inputs or mathematical claims changed. Two corrected replays matched exactly.
