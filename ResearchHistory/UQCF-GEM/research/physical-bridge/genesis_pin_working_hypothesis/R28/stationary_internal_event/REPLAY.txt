@@ -1,0 +1,4 @@
+p=1/2, q=1/2: three cyclic roles x 16 sign unitaries, (-1,0,1) counts = [12, 24, 12]
+p=3/4, q=1/4: three cyclic roles x 16 sign unitaries, (-1,0,1) counts = [12, 24, 12]
+Rows ++,+-,-+,--: identity (1/4,1/4,1/4,1/4), positive endpoint (1/2,0,0,1/2), negative endpoint (0,1/2,1/2,0).
+Stationarity, fixed probes, rotated coordinates, active silence, family stabilizers, nonstationary rejection and noncommuting half scores passed.
