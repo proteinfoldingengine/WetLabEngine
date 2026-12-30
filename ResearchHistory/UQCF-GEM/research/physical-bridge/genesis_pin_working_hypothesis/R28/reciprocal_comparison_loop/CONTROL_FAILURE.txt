@@ -1,0 +1,9 @@
+Initial author run with Python 3.12.16 and SymPy 1.14.0. The verifier asked SymPy to order unsimplified complex expressions for real trace products. The first failure was on the ordering check, before the edge tests. Local environment paths omitted.
+
+Traceback (most recent call last):
+  File "<stdin>", line 41, in <module>
+  SymPy relational comparison
+    raise TypeError(
+TypeError: cannot determine truth value of Relational: 3*I*(-3/14 + 9*I/28)/5 - I*(1/14 - 3*I/28)/5 + I*(1/14 + 3*I/28)/5 - 3*I*(-3/14 - 9*I/28)/5 < -2/7
+
+The only correction was to wrap s.trace(B[a]*B[b])/s.trace(B[a]**2) in s.simplify when constructing gram. No mathematical condition or expected value changed.
