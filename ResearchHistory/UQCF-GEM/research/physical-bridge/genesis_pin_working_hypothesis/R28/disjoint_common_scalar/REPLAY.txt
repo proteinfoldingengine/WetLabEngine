@@ -1,0 +1,3 @@
+p,q 3/4 1/4 common [('singleton-pair constant', 9), ('singleton-pair unsigned', 3), ('singleton-singleton constant', 12)] joint [('singleton-pair 1', 12), ('singleton-singleton two', 12)]
+p,q 1/2 1/2 common [('singleton-pair constant', 9), ('singleton-pair unsigned', 3), ('singleton-singleton constant', 12)] joint [('singleton-pair 1', 9), ('singleton-pair 2', 3), ('singleton-singleton two', 12)]
+exact checks passed; identity comparison preserves each full density and every relation
