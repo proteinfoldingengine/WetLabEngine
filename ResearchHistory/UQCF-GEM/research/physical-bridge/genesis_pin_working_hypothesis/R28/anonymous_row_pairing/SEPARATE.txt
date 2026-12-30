@@ -1,0 +1,9 @@
+Phase permutations after cross-ratio check [1, 4, 1, 8, 4, 8]
+F 0 [('phaseTables', 256), ('signs', 64), ('tests', 256)] solutions 16 extra 8
+Volume products [(1, 16)]
+F 1 [('phaseTables', 32), ('signs', 64), ('tests', 256)] solutions 8 extra 0
+Volume products [(1, 8)]
+F 2 [('nonPSD', 48), ('phaseTables', 4), ('signs', 64), ('tests', 64)] solutions 8 extra 0
+Volume products [(1, 8)]
+F 3 [('phaseTables', 32), ('signs', 64), ('tests', 256)] solutions 8 extra 0
+Volume products [(1, 8)]
