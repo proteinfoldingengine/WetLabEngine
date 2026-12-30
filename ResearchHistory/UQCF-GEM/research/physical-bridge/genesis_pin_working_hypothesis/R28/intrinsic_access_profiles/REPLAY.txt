@@ -1,0 +1,8 @@
+Two rotations and common axis, affine determinant, metric and positivity polynomial verified.
+t = 0 common profile tests feasible | distance floors feasible
+t = 1/3 common profile tests feasible | distance floors feasible
+t = 1/2 common profile tests feasible | distance floors feasible
+t = 3/5 common profile tests incompatible | distance floors feasible
+t = 7/10 common profile tests incompatible | distance floors incompatible
+t = 9/10 common profile tests incompatible | distance floors incompatible
+72 metric rows, 12 joint tests, profile controls, outside-state counterexamples and seven mutations verified.
