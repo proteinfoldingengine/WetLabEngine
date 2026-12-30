@@ -12,12 +12,14 @@ def diag(*xs): return Matrix.diag(*xs)
 def rot(i,j,c,s):
     M=eye(4); M[i,i]=M[j,j]=c; M[i,j]=s; M[j,i]=-s
     return M
+
 def fingerprint(V):
     Bs=[beta(V,A) for A in N]
     local=tuple(B[i,j] for B in Bs for i,j in keys)
     z=[B[j,k] for B in Bs for j,k in edge]
     G=tuple(clean(x*conjugate(y)) for x in z for y in z)
     return local,G
+
 def double_coset(V,W):
     # Independently solve W=C V D, C,D scalar on native sectors.
     adj=[[] for _ in range(4)]
