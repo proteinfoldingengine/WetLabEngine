@@ -1,5 +1,13 @@
 # The Genesis Pin within quantum mechanics
 
+**[Revision 29 · Consequential relational retention](REVISION_29_ADOPTED.md)** · Adopted working hypothesis · 31 December 2026
+
+In the archived phase family, two quantum dimensions preserve pairwise distinguishability and six are needed for exact state recovery. In a separate four-qubit model, a diagonal record for one fixed mixed input needs eleven pure complementary dimensions. Readiness and conditional order remain compatible with a stationary whole. Physical initiation remains open.
+
+[Adoption and verification](R29/ADOPTION.md) · [Technical appendix](R29/appendix/README.md) · [Independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8264452948) · [Historical Revision 28](https://github.com/proteinfoldingengine/WetLabEngine/blob/52282e9b13ddda766132ca2ca889f6eb64b79df3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_28_ADOPTED.md)
+
+## Historical R28 overview
+
 **Revision 28 · Adopted working hypothesis · 20 December 2026**
 
 [Read the adopted manuscript](REVISION_28_ADOPTED.md) · [Adoption record](R28/ADOPTION.md) · [Verification ledger](https://github.com/proteinfoldingengine/WetLabEngine/tree/b8a90e69c4f8080095952ee51889db50655ea7d5/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/historical_followup/reconciliation/)
