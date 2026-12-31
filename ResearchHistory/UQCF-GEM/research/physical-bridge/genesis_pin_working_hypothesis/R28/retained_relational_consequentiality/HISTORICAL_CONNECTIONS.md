@@ -114,6 +114,12 @@ The original code explicitly supplies its selected qutrit ray. The guarded relat
 
 Actual access of that old guard to the token's two operator-coordinate factors remains unproved. Formal conjugate covariance is not evidence of physical invocation.
 
+### K. The actual old same-occurrence exchange can partially route a phase (§72)
+
+The [new exact stock-exchange analysis](https://github.com/proteinfoldingengine/WetLabEngine/blob/7183f0a97db46fd45aeace452d1d9e3c23fa1aea/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) uses the original PR358 reflection and actual original PR365 K2 receiver on the paired N1 source. The old exchange is identity outside one dual-marker sector, so it cannot supply the entire reciprocal token. Granting an available relative carrier phase, an echo of that original exchange exposes a one-entry phase-bearing token on an existing K2 outcome with probability 2/33. That outcome consumes the old carrier distinction; the unread token does not program the exact return universally. The old Julia guard can furnish a squared phase through a closed word, but all closed label-permutation words have even phase exponent. Thus the original signed phase remains unresolved.
+
+This is another precise connection between the old exchange, receiver, Julia and phase-provenance studies, with the supplied phase access and remaining native premises kept visible.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -125,7 +131,7 @@ Actual access of that old guard to the token's two operator-coordinate factors r
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test the actual same-occurrence exchange operation for a source-bound reason why the original guard acts on the writer token's ket and dual coordinates with the required reciprocal phase. Shared-gate algebra is now explicit, but physical factor access and invocation remain open.
+The next investigation should test whether existing coherent label recombination can remove the even-phase constraint of closed guard words, while respecting original intact-record preservation and avoiding an assumed reference. Partial phase routing via the old K2 already has a precise scope, not a completed receiver handoff.
 
 ## 4. Evidence and scientific interpretation
 
