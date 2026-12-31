@@ -3825,4 +3825,100 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.originalTwoRoundPredictiveRecord=results;
 }
 
+
+// §102: actual original writer-range relation can't remain intact after a second intact writer.
+// Old compressed guard is blind to the real predictive source component of §101.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ mulR=(A,B)=>A.map(r=>Array.from({length:B[0].length},(_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ adj=A=>Array.from({length:A[0].length},(_,i)=>A.map(r=>conj(r[i]))),act=(A,r)=>mulR(mulR(A,r),adj(A)),
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ I3=id(3),I9=id(9),I27=id(27),z=[C(1),C(),C()],x=[C(),C(1),C()],u=[C(),C(),C(1)],
+ vecI=Array.from({length:9},(_,i)=>C(i%4===0?1/Math.sqrt(3):0)),A=kron(out(vecI,vecI),I3),
+ n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ Az=transport(n1,z),Ax=transport(n2,z),blocks=[Az,Ax,I3],
+ cov=[[C(9/14),C(-Math.sqrt(12)/14)],[C(-Math.sqrt(12)/14),C(5/14)]],
+ matV=(A,v)=>A.map(r=>r.reduce((s,a,i)=>add(s,mul(a,v[i])),C())),
+ writer=eta=>{let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3;return {kap,h,k,V:Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));}))};},
+ focus={};
+ for(let eta1 of [.25,.5,.75,1]){
+  let {kap:k1,h,k,V}=writer(eta1),p=1-8*k1/3,q=1-p,S=mulR(V,adj(V)),
+   U=mSc(mSub(mulR(A,V),mSc(V,p)),1/Math.sqrt(p*q)),Q=mulR(U,adj(U)),D=mSub(mSub(I27,S),Q);
+  nearM(mulR(adj(U),U),I3,'old compressed face isometry');
+  nearM(mulR(adj(V),U),mSc(I3,0),'old range and compressed alternative orthogonal');
+  nearM(mMul(mMul(mSub(I27,S),A),mSub(I27,S)),mSc(Q,q),'actual PR343 compressed guard from inherited A,S');
+  nearM(mMul(A,D),mSc(I27,0),'old common complement killed by scalar sector');
+  nearM(mMul(S,D),mSc(I27,0),'common complement killed by first range');
+  for(let eta2 of [.25,.5,.75,1]){
+   let {kap:k2,V:V2}=writer(eta2),alpha=1-3*k2,beta=3*k2*(1-3*k1),gamma=k1*k2,
+    all=Array.from({length:9},(_,t)=>kron(I9,V2.slice(3*t,3*t+3))),
+    H=all.map(M=>mMul(mMul(dag(M),S),M)).reduce(mAdd),formula=mAdd(mAdd(mSc(S,alpha),mSc(A,beta)),mSc(I27,gamma)),
+    max=gamma+(alpha+beta+Math.sqrt((alpha-beta)**2+4*alpha*beta*p))/2,
+    min=gamma+(alpha+beta-Math.sqrt((alpha-beta)**2+4*alpha*beta*p))/2,
+    h11=gamma+alpha+beta*p,h22=gamma+beta*q,h12=beta*Math.sqrt(p*q);
+   nearM(H,formula,'actual second intact writer pullback of first range exact');
+   nearM(mulR(mulR(adj(V),H),V),mSc(I3,h11),'exact previous first range retention on intact code');
+   nearM(mulR(mulR(adj(U),H),U),mSc(I3,h22),'old alternative range block');
+   nearM(mulR(mulR(adj(V),H),U),mSc(I3,h12),'actual two-code overlap offdiagonal block');
+   nearM(mMul(H,D),mSc(D,gamma),'old common complement pulls back with exact scalar eigenvalue');
+   let e=[h12,max-h11],norm=Math.hypot(...e);e=e.map(x=>x/norm);
+   let maxV=mAdd(mSc(V,e[0]),mSc(U,e[1]));
+   nearM(mulR(adj(maxV),maxV),I3,'sharp maximal common-range witness normalized');
+   nearM(mulR(H,maxV),mSc(maxV,max),'sharp maximal overlap eigenvalue attained');
+   test(max<1-8*k1*k2+1e-12,'strict disjointness of intact first/second writer support');
+   test(min>=gamma-1e-12,'full exact spectrum ordered');
+   near(1-h11,k1*k2*(16-24*k1),'exact minimum first range loss if old scalar probability retained');
+   if(eta1===.5&&eta2===.5)Object.assign(focus,{jointMax:max,jointGap:1-max,firstIntactAfter2:h11,firstRangeLoss:1-h11});
+   // The actual conditional §101 earlier u branch stays in the common complement, not the compressed guard.
+   let D_x=Array.from({length:9},(_,i)=>C((i%4===0?k:0)+(i===4?h:0))),a_t=Array.from({length:9},(_,i)=>C(+(i===7))),
+    normX=1-2*k1,m=k1*k2*cov[1][1][0],n=k2*normX*cov[0][0][0],
+    probS=(1-3*k1)**2/normX,probQ=p*(3*k1)**2/(q*normX),probD=1-probS-probQ,r=matV(Ax,z);
+   for(let pointer of [0,2]){
+    let e=I3[pointer],fX=D_x.flatMap(v=>e.map(w=>sc(mul(v,w),1/Math.sqrt(normX)))),fU=a_t.flatMap(v=>e.map(w=>mul(v,w))),
+     pred=(E,f)=>tr(act(E,out(f,f)))[0];
+    near(pred(S,fX),probS,'earlier x branch first range probability exact');near(pred(Q,fX),probQ,'earlier x branch compressed face probability exact');near(pred(D,fX),probD,'earlier x branch common complement probability exact');
+    near(pred(S,fU),0,'consequential earlier u branch outside first writer range');near(pred(Q,fU),0,'old compressed guard blind to consequential earlier u branch');near(pred(D,fU),1,'consequential earlier u branch wholly in old common complement');
+    let sX=matV(blocks[pointer],z),sU=matV(blocks[pointer],r),
+     F=Array.from({length:81},(_,i)=>[sc(mul(fX[Math.floor(i/3)],sX[i%3]),Math.sqrt(k2*normX)),sc(mul(fU[Math.floor(i/3)],sU[i%3]),Math.sqrt(k1*k2))]);
+    for(let [name,E,w] of [['S',S,probS],['Q',Q,probQ],['D',D,probD]]){
+     let G=mulR(kron(E,I3),F),J=act(G,cov),mass=tr(J)[0],targetHit=Array.from({length:27},(_,i)=>J[3*i+(pointer===2?2:0)][3*i+(pointer===2?2:0)][0]).reduce((s,v)=>s+v,0)/(pointer===2?3:1),
+     expectedMass=n*w+(name==='D'?m:0),expectedHit=pointer===2?(name==='D'?m/9:0):n*w/2;
+     near(mass,expectedMass,'actual old prior range/face outcome probability conditional on same later marker');
+     near(targetHit,expectedHit,'exact old receiver read joint with inherited face');
+     if(eta1===.5&&eta2===.5&&pointer===2){
+      if(name==='D'){near(targetHit/mass,8/153,'old common-complement conditioning gives 8/153 active K2');focus.DconditionalK2=targetHit/mass;}
+      if(name==='Q')near(targetHit,0,'old Q guard falsely treats only earlier silent source component as positive');
+      if(name==='S')near(targetHit,0,'old first range also carries only the locally K2-silent source');
+     }
+    }
+    if(eta1===.5&&eta2===.5){near(probS,147/176,'exact stock prior x branch S probability');near(probQ,3/22,'exact stock prior x branch Q probability');near(probD,5/176,'exact stock prior x branch common complement probability');Object.assign(focus,{priorX_S:probS,priorX_Q:probQ,priorX_D:probD});}
+   }
+  }
+ }
+ // Source-specific earliest departure in the unmodified PR367 two-round loop.
+ {
+  let {kap:k1,V}=writer(.5),S=mulR(V,adj(V)),p=1-8*k1/3,q=1-p,
+   Ualt=mSc(mSub(mulR(A,V),mSc(V,p)),1/Math.sqrt(p*q)),Q=mulR(Ualt,adj(Ualt)),D=mSub(mSub(I27,S),Q),
+   raw=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?n2[i%3]:C(),Math.floor(i/3)===2?z[i%3]:C()]),
+   execute=F=>F.map((_,row)=>{let s=row%3,p=Math.floor(row/3)%3,b=row-s;return [0,1].map(c=>blocks[p][s].reduce((v,a,j)=>add(v,mul(a,F[b+j][c])),C()));}),
+   F0=Array.from({length:81},(_,row)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[t*3+p][j],raw[j*3+s][c])),C()));}),
+   F1=execute(F0),F2=Array.from({length:729},(_,row)=>{let a=Math.floor(row/81),b=Math.floor(row/9)%9,p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[b*3+p][j],F1[9*a+3*j+s][c])),C()));}),
+   F3=execute(F2),
+   reduceFirst=F=>Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>{let w=C(),a=Math.floor(i/3),b=Math.floor(j/3),pi=i%3,pj=j%3,has2=F.length===729;
+     for(let t=0;t<(has2?9:1);t++)for(let s=0;s<3;s++){
+      let i0=has2?81*a+9*t+3*pi+s:9*a+3*pi+s,j0=has2?81*b+9*t+3*pj+s:9*b+3*pj+s;
+      for(let k=0;k<2;k++)for(let l=0;l<2;l++)w=add(w,mul(mul(F[i0][k],cov[k][l]),conj(F[j0][l])));
+     }return w;})),
+   vals=[F0,F1,F2,F3].map(F=>{let J=reduceFirst(F),rs=tr(mMul(S,J))[0],rq=tr(mMul(Q,J))[0],rd=tr(mMul(D,J))[0];near(rs+rq+rd,1,'actual old first record support decomposition complete');near(tr(mMul(A,J))[0],p,'first scalar token weight preserved by all actual P,S actions');return {S:rs,Q:rq,D:rd};});
+  near(vals[0].S,1,'fresh original first writer intact');
+  test(vals[1].S<1-1e-5,'actual original first target coupling already moves first relation out of code');
+  near(vals[2].S,(1-3*k1)*vals[1].S+k1*(3*p*p+k1*q),'actual second original writer first-range departure exact');
+  focus.actualSourceStages=vals;
+ }
+ counts.firstWriterIncompatibility={...focus};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
