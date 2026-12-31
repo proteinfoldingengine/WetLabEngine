@@ -2746,4 +2746,56 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.evenDoubleContinuationControls=24;
 }
 
+
+
+// Exact integer Choi-rank capacity of the actual two stopped stacks, with and without old joint exchange.
+{
+ const K=[[[6,0,0],[0,0,0],[0,0,0]],[[0,3,0],[0,3,0],[0,0,0]],[[0,0,2],[0,0,2],[0,0,2]],[[0,-3,-2],[0,0,0],[0,0,0]],[[0,0,0],[0,3,-2],[0,0,4]]],
+ idx=(a,b,c)=>(3*a+b)*3+c,a=idx(2,1,0),b=idx(0,1,2),
+ basis=i=>Array.from({length:27},(_,j)=>+(i===j)),
+ L=(k,v)=>Array.from({length:27},(_,i)=>[0,1,2].reduce((s,j)=>s+K[k][i%3][j]*v[3*Math.floor(i/3)+j],0)),
+ R=v=>v.map((x,i)=>i===a?v[b]:i===b?v[a]:x);
+ // Exact fraction-free elimination with full row pivot and integer divisibility check.
+ function rank(rows){
+  let M=rows.map(r=>r.map(BigInt)),n=M.length,m=M[0].length,ri=0,div=1n,piv=[];
+  for(let c=0;c<m&&ri<n;c++){let p=M.findIndex((r,i)=>i>=ri&&r[c]!==0n);if(p<0)continue;[M[ri],M[p]]=[M[p],M[ri]];let x=M[ri][c];
+   for(let i=ri+1;i<n;i++){for(let j=c+1;j<m;j++){let num=x*M[i][j]-M[i][c]*M[ri][j];if(num%div!==0n)throw Error('integer exact elimination failed');M[i][j]=num/div}M[i][c]=0n;}div=x;ri++;piv.push(c);}
+  return {rank:ri,piv};
+ }
+ function det(rows){
+  let M=rows.map(r=>r.map(BigInt)),n=M.length,div=1n,sign=1n;
+  for(let c=0;c<n-1;c++){let p=M.findIndex((r,i)=>i>=c&&r[c]!==0n);if(p<0)return 0n;if(c!==p){[M[c],M[p]]=[M[p],M[c]];sign=-sign;}let x=M[c][c];
+   for(let i=c+1;i<n;i++){for(let j=c+1;j<n;j++){let num=x*M[i][j]-M[i][c]*M[c][j];if(num%div!==0n)throw Error('integer determinant failed');M[i][j]=num/div;}M[i][c]=0n}div=x;}
+  return sign*M[n-1][n-1];
+ }
+ const ranges={full:Array.from({length:27},(_,i)=>i),marker:Array.from({length:9},(_,i)=>idx(Math.floor(i/3),1,i%3)),tokenAxes:[0,2].flatMap(t=>[0,1,2].map(c=>idx(t,1,c))),typed:[idx(0,1,0),idx(0,1,1),idx(2,1,0),idx(2,1,1)],even:[idx(0,1,0),idx(2,1,1)],odd:[idx(0,1,1),idx(2,1,0)]},
+ single=Array.from({length:5},(_,i)=>Array.from({length:27},(_,k)=>L(i,basis(k)))),
+ make=exchange=>Array.from({length:25},(_,ij)=>{let i=Math.floor(ij/5),j=ij%5;return Array.from({length:27},(_,k)=>L(j,exchange?R(L(i,basis(k))):L(i,basis(k))))}),
+ row=(cols,inputs)=>inputs.flatMap(k=>Array.from({length:27},(_,out)=>cols.map(B=>B[k][out]))),
+ same=make(false),withR=make(true),names=Object.keys(ranges),rank1=[5,5,5,3,3,3],rank0=[6,6,6,3,3,3],rankR=[19,19,19,10,6,5];
+ for(let k=0;k<names.length;k++){
+  let inputs=ranges[names[k]];
+  near(rank(row(single,inputs)).rank,rank1[k],'exact original one-stack integer Choi rank');
+  near(rank(row(same,inputs)).rank,rank0[k],'exact two original stacks without joint exchange integer Choi rank');
+  near(rank(row(withR,inputs)).rank,rankR[k],'exact joint-exchanged two original stack integer Choi rank');
+ }
+ let active=row(withR,ranges.even).filter(r=>r.some(x=>x)),G=active.map(r=>active.map(t=>r.reduce((s,v,k)=>s+v*t[k],0))),
+ want=[[1296,0,0,0,0,0],[0,144,72,72,54,0],[0,72,144,-72,0,-54],[0,72,-72,360,0,108],[0,54,0,0,324,162],[0,0,-54,108,162,324]];
+ near(active.length,6,'even source Choi support exactly six nonzero rows');
+ for(let i=0;i<6;i++)for(let j=0;j<6;j++)near(G[i][j],want[i][j],'exact even-source normalized Choi numerator');
+ near(G.reduce((s,r,i)=>s+r[i],0),2592,'even source normalized Choi trace one');
+ let below=G.map((r,i)=>r.map((v,j)=>5000*v-(i===j?63*2592:0))),above=G.map((r,i)=>r.map((v,j)=>10000*v-(i===j?127*2592:0)));
+ for(let k=1;k<=6;k++)test(det(below.slice(0,k).map(r=>r.slice(0,k)))>0n,'exact Sylvester lower eigenvalue certificate 0.0126');
+ test(det(above)<0n,'exact upper eigenvalue certificate 0.0127');
+ // Numeric spectral indication, exact bracket above is the rigorous certificate.
+ let A=G.map(r=>r.map(v=>v/2592));for(let it=0;it<100;it++){let p=0,q=1,max=0;
+  for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)if(Math.abs(A[i][j])>max){max=Math.abs(A[i][j]);p=i;q=j;}if(max<1e-15)break;
+  let t=.5*Math.atan2(2*A[p][q],A[q][q]-A[p][p]),c=Math.cos(t),s=Math.sin(t),x=A[p][p],y=A[q][q],z=A[p][q];
+  for(let i=0;i<6;i++)if(i!==p&&i!==q){let ap=A[i][p],aq=A[i][q];A[i][p]=A[p][i]=c*ap-s*aq;A[i][q]=A[q][i]=s*ap+c*aq;}
+  A[p][p]=c*c*x-2*c*s*z+s*s*y;A[q][q]=s*s*x+2*c*s*z+c*c*y;A[p][q]=A[q][p]=0;
+ }
+ let eigs=A.map((r,i)=>r[i]).sort((a,b)=>a-b);near(eigs.reduce((s,z)=>s+z,0),1,'even source Choi eigenvalue normalization');test(eigs[0]>.0126&&eigs[0]<.0127,'numeric smallest Choi eig agrees with exact bracket');
+ counts.oldTwoStackCapacityRanks={single:rank1,withoutExchange:rank0,withExchange:rankR,evenSmallestChoiEigenvalue:eigs[0]};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
