@@ -370,3 +370,37 @@ Concrete supplied equal-coordinate ray diagnostic at η=.5: |det C_+K|P|=.154508
 **Disposition:** DERIVED: actual selected generic weak support (conditional on the old law) breaks central equivalence and makes both intrinsically existing central target projections full-rank admissible, with no separate explicit ray record required to define the current support. This extends the target-menu audit and qualifies uniqueness in §14. CONDITIONAL: actual weak occurrence, availability of selected support and central projections, and a subsequent constructor call. RULED OUT: treating the sign-only complement as globally unique newly opened target when the native central projections are also admitted; assuming a D-commuting transformation can achieve central routing from original E_v alone. NOT_DERIVED: choosing between the two central sectors, whether coherence is physically accessible, invocation, first actor. Next: can conservation or the old operation's own state information distinguish these two newly admissible central targets without selecting one by an added preference, threshold or magnitude optimization?
 
 **Numerical controls:** 2,417 assertions after equal-coordinate rank/normalization check. Maximum residual 7.78×10⁻¹⁶. Proof is analytical; not independent peer review or old Python execution.
+
+
+## 18. Post-freeze continuation — binary central relation consumes retained distinction for every nonsharp weak ray
+
+**Added December 31, 2026, 03:08 UTC.** Instead of selecting between the two central sectors of §17, use their joint binary relation. C_+ and C_-=I−C_+ are intrinsic spectral projections of the original unequal-magnitude states. The historical minimal_face_path at its sharp endpoint accepts a projector and its complement; nonselective completion does not pick a sector in advance. Applying that old interface to C_+ is a source-derived mathematical operand, not evidence of an already existing native caller.
+
+For two different retained source states on P_v, let σ_w=w|e_+><e_+|+(1−w)|e_-><e_-| in the two original sector lines. Their trace distance is a=|w−w'|. Consider one actual selected nonsharp weak ray r, K=bI+c|r><r|, dη=2bc+c². Define A=|<e_+|r>|², B=|<e_-|r>|², g=||C_+r||² and D_+=b²+dηA, D_-=b²+dηB (the squared norms of K e_±).
+
+The central + probabilities of the individually normalized K e_+ and K e_- states satisfy exactly:
+```text
+r_+ = 1−c² A(1−g)/D_+
+r_- = c² B g/D_-
+r_+−r_- ≥ 1−c²/(dη)=2b/(2b+c)>0   for 0<η<1 .
+```
+This follows by upper-bounding each nonnegative subtraction term using D_+≥dηA and D_-≥dηB; zero overlaps cause no issue. Thus for **every possible ray**, not just generic or selected special rays, the retained source sector still affects this native central read. On normalized Kσ_wK† the probability is r_-+(r_+−r_-)π_w with π_w=wD_+/(wD_++(1−w)D_-). Since D_±∈[b²,b²+dη],
+```text
+|π_w−π_w'| = D_+D_- |w−w'| / [(wD_++(1−w)D_-)(w'D_++(1−w')D_-)]
+          ≥ [b²/(b²+dη)] a .
+```
+Combining,
+```text
+|Pr(C_+|w,r)−Pr(C_+|w',r)| ≥ a × [b²/(b²+dη)] × [2b/(2b+c)] >0 .
+```
+At d=4, η=.5 this factor is .12360679775, so the maximally separated h-prune pair has guaranteed conditional read contrast ≥.00439400703 for **any same submitted ray**. No particular ray, orientation choice or maximum-overlap rule is needed. The bound is not claimed optimal. The binary central outcome law differs; it does not require choosing its outcome beforehand.
+
+More strongly if the first weak outcome is entirely unresolved, the same old two-outcome central interface has probability
+```text
+Pr(C_+|Λ(σ_w)) = 1/2+λ(w−1/2),
+```
+so contrast = λa=.03011697222 at η=.5. This is a real bounded mass, not a weak Haar density requiring a cell. A central read is one possible mathematically native consumer of the retained source magnitude, independent of the explicit ray record. It uses the algebraically intrinsic central projections as operands of an existing binary operation rather than constructing a new reader state. But the prior stock sign-only continuation did not take these central operands; the operation's **actual use here** remains the missing source-to-consumer correspondence. The guarantee is for identical ray condition or the declared unread law, not arbitrary differently selected ray pairs.
+
+**Disposition:** DERIVED: uniform positive conditional central contrast for every nonsharp weak ray, and exact unresolved-ray finite mass contrast. CONDITIONAL: actual prior pruning, weak call and central binary operation on these native spectral projections. RULED OUT: necessity of selecting a particular weak ray or introducing new memory solely to obtain this central outcome contrast. NOT_DERIVED: intrinsic physical instruction to perform the central rather than sign-only operation, actual branch realization, use as another participant's record, first actor. Next: look for a native principle that invokes the central division from the already existing retained state without specifying it as a measurement target. Binary completeness avoids choosing either output but does not justify invoking the binary operation.
+
+**Numerical controls:** 3,444 assertions, including 1,024 seeded Haar-weight samples testing the uniform bound against directly calculated central probabilities. Proof above is exact; sample controls are not a proof or a physical experiment. Max residual 7.78×10⁻¹⁶. No new external review or original Python runtime replay.
