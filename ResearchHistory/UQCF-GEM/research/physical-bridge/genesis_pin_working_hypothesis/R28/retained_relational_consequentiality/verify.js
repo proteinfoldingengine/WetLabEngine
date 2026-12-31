@@ -780,4 +780,67 @@ for(let strength of [.1,.5,1]){
  counts.recognizedGeometryFineDensityControls=n;
 }
 
+
+
+// Unordered full four-ray law distinguishes phase geometry even when every
+// pair and every ordered triple fine density match. Gram determinant identity.
+{
+ const d=4, J=Array.from({length:d},(_,i)=>Array.from({length:d},(_,j)=>C(i===j?1:0)));
+ const tr=X=>X.reduce((s,row,i)=>add(s,row[i]),C()),conj=z=>[z[0],-z[1]],abs2=z=>z[0]**2+z[1]**2;
+ const pairs=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]],r0=[.502,.505,.508,.511,.514,.517],
+ ph0=[C(1),C(1),C(1),C(0,1),C(0,1),C(0,1)],ph1=[C(1),C(1),C(1),C(0,-1),C(0,1),C(0,-1)];
+ const perms=A=>A.length?A.flatMap(x=>perms(A.filter(y=>x!==y)).map(p=>[x,...p])):[[]];
+ const p4=perms([0,1,2,3]),cycles=[[0,1,2,3],[0,1,3,2],[0,2,1,3]],triples=[[0,1,2],[0,1,3],[0,2,3],[1,2,3]];
+ const loop=(R,inds)=>inds.reduce((z,x,i)=>mul(z,R[x][inds[(i+1)%inds.length]]),C(1));
+ const sum4=R=>cycles.reduce((s,c)=>s+loop(R,c)[0],0);
+ function gram(scale,phase){
+  const R=J.map(row=>row.map(z=>[...z]));
+  pairs.forEach(([i,j],k)=>{R[i][j]=sc(phase[k],r0[k]*scale);R[j][i]=conj(R[i][j]);});
+  return R;
+ }
+ function chol(G){
+  const L=G.map(row=>row.map(()=>C()));
+  for(let i=0;i<d;i++)for(let j=0;j<=i;j++){
+   let z=G[i][j];for(let k=0;k<j;k++)z=add(z,sc(mul(L[i][k],conj(L[j][k])),-1));
+   if(i===j){test(z[0]>0,'four-ray full-rank Gram pivot');near(z[1],0,'real pivot');L[i][j]=C(Math.sqrt(z[0]));}
+   else L[i][j]=sc(z,1/L[j][j][0]);
+  }
+  return {V:dag(L),det:L.reduce((s,row,i)=>s*abs2(row[i]),1)};
+ }
+ const projectors=V=>Array.from({length:d},(_,i)=>V.map(row=>V.map(col=>mul(row[i],conj(col[i])))));
+ let n=0;
+ for(const scale of [.4,.6,.7]){
+  const R0=gram(scale,ph0),R1=gram(scale,ph1),a=chol(R0),b=chol(R1),Q0=projectors(a.V),Q1=projectors(b.V),delta4=sum4(R0)-sum4(R1);
+  test(delta4>0,'four-cycle contrast');near(a.det-b.det,-2*delta4,'Gram volume difference determined by four cycles');
+  for(const [i,j] of pairs)near(abs2(R0[i][j]),abs2(R1[i][j]),'all pair overlaps matched');
+  for(const t of triples)near(loop(R0,t)[0],loop(R1,t)[0],'all real triangular invariants matched');
+  for(const [R,w] of [[R0,0],[R1,1]]){
+   const arg=t=>Math.atan2(loop(R,t)[1],loop(R,t)[0]);
+   const W=(arg([1,2,3])-arg([0,2,3])+arg([0,1,3])-arg([0,1,2]))/(2*Math.PI);
+   near(W,w,'matched real triangle winding distinction');
+  }
+  for(const eta0 of [.01,.1,.5,.8,1]){
+   const bb=Math.sqrt(1-eta0),cc=Math.sqrt(1+3*eta0)-bb,e=d*eta0,K=Q=>mAdd(mSc(J,bb),mSc(Q,cc));
+   function z(Q,w){
+    const U=w.reduce((A,i)=>mMul(K(Q[i]),A),J);
+    return tr(mMul(U,dag(U)))[0]/d;
+   }
+   for(const t of triples)for(const p of perms(t))near(z(Q0,p),z(Q1,p),'every ordered triple density matches');
+   let z0=0,z1=0;
+   for(const [i,j,k,l] of p4){
+    const a0=z(Q0,[i,j,k,l]),a1=z(Q1,[i,j,k,l]);
+    const diff=(loop(R0,[i,l,k,j])[0]+loop(R0,[i,j,l,k])[0])-(loop(R1,[i,l,k,j])[0]+loop(R1,[i,j,l,k])[0]);
+    near(a0-a1,2*bb**2*cc**2*e**2*diff/d,'ordered four-density cycle contrast');
+    z0+=a0;z1+=a1;n++;
+   }
+   const expected=4*bb**2*cc**2*e**2*delta4/(3*d);
+   near((z0-z1)/24,expected,'unordered all-four density contrast');
+   near((z0-z1)/24,-2*bb**2*cc**2*e**2*(a.det-b.det)/(3*d),'unordered likelihood versus Gram determinant');
+   if(scale===.6&&eta0===.5)near(expected,.017787806021594327,'historical ratio scaled four-density gap');
+   if(eta0<1)test(expected>0,'nonsharp phase-sensitive fourth density');
+  }
+ }
+ counts.allFourUnorderedGeometryDensityControls=n;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
