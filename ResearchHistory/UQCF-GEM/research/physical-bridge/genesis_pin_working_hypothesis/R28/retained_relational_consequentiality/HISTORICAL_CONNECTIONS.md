@@ -5,7 +5,7 @@
 
 ## Why this record exists
 
-The recent investigation uncovered a connected sequence of older mathematical results from December 3–13. The important point is not that all of the ingredients are new. The new work identifies how independently developed ingredients fit together, what follows from their composition, and where the old explanations relied on a hidden premise. This is a continuity record for the research, not a replacement for the original papers.
+The recent investigation uncovered a connected sequence of older mathematical results from December 2–13. The important point is not that all of the ingredients are new. The new work identifies how independently developed ingredients fit together, what follows from their composition, and where the old explanations relied on a hidden premise. This is a continuity record for the research, not a replacement for the original papers.
 
 [Full current research paper, §§47–67](https://github.com/proteinfoldingengine/WetLabEngine/blob/0166378d3a8dfb19cf8e24fa783cccd0e556bf57/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) | [Pinned verification program](https://github.com/proteinfoldingengine/WetLabEngine/blob/0166378d3a8dfb19cf8e24fa783cccd0e556bf57/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/verify.js)
 
@@ -14,7 +14,7 @@ The recent investigation uncovered a connected sequence of older mathematical re
 | Original date / source | What the original work established | What it did not establish |
 |---|---|---|
 | Dec 3 — [original Julia recurrence](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/julia_recurrence.py) | A canonical unitary dilation of a contraction, including positive defect operators. For a projection P, the same formula reduces to a binary involution with blocks P and I−P. | That a physical process invokes the same coherent gate twice; a reused flag is not permanent history. |
-| Dec 3 — [atomic actualization](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/atomic_actualization.py) | Exact branch CP repeatability/idempotence at the Choi level; positive path to a sharp projection. | That the full live/idle *relational* branch is a single coherent amplitude rather than two separate outcomes. |
+| Dec 2 local (Dec 3 archive) — [atomic actualization](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/atomic_actualization.py) | Exact branch CP repeatability/idempotence at the Choi level; positive path to a sharp projection. | That the full live/idle *relational* branch is a single coherent amplitude rather than two separate outcomes. |
 | Dec 3 — [writer phase and correlation](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/WRITER_PHASE_GAUGE_AND_CORRELATION_FUEL.md) | Identical labeled CP branch maps can have different coherent phase implementations. The same carrier closure consumes prior correlation. | A physically enforced phase frame, writer coupling or renewal. |
 | Dec 3 — [geometric transport](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/event_geometry.py) | Canonical ray transport from existing nonorthogonal projectors, without arbitrary external rotation axis. | That the physical system supplies those operands and invokes transport. |
 | Dec 12 — [PR348 defect custody](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md) | Exact original stopped amplitudes; controlled old transports settle failure rays to the original anchor while retaining a full logical quantum defect in the existing loss pointer. The derived loss-plane normal is chi=(sqrt(3),sqrt(2),sqrt(6))/sqrt(11). | Native access to that coherent stopped record, or physical initiation of the transport. The claimed absorbing-channel equivalence is on the initial active domain. |
@@ -88,6 +88,14 @@ This establishes the required shared phase without assuming its numerical value,
 
 The old atomic work, phase-gauge work, coherent defect custody and full absorber now converge on one exact question: does the original informational relationship intrinsically require the whole guarded event to be a single coherent atomic amplitude?
 
+### G. The original retained-state nondisturbance criterion and record/geometry tradeoff now give an exact route to coherence (§68)
+
+The December 2 [primitive-systemhood theorem](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/PRIMITIVE_SYSTEMHOOD.md) establishes uniqueness of a sharp Lüders branch from its effect, retained output and nondisturbance of every retained state. The old [record/geometry tradeoff](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/RECORD_GEOMETRY_TRADEOFF.md) distinguishes a preserved record from an exact central record.
+
+The [new §68 proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/68f6d037c9ee746971cc01e204d81632808a86c0/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) shows that the three original live projectors plus idle anchor generate M3 ⊕ C if the entry record remains separate. Access to the SAME original Julia guard instead generates all M4 on the existing guarded relation. Thus if the older retained-state nondisturbance rule applies on that complete accessible face, alpha=1 follows without adding a separate coherent-atomicity postulate. The original raw N1 ray and existing guard-return/P1 read distinguish the adverse alpha=0 alternative with exact changes of 1/3, 1/3 and 2/5 across P1,P2,P0. Separated reads and retention alone cannot distinguish it.
+
+The actual physical guard return, and access to the complete old face, remain conditional. This redirects the next test to native guard access rather than another phase-calibration rule.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -99,7 +107,7 @@ The old atomic work, phase-gauge work, coherent defect custody and full absorber
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test the original sharp actualization/record-identity criterion on the *actual complete relational branch*. Do not assume coherence by declaring the two supports one outcome; derive that identity or preserve the adverse alternative. This is the smallest remaining unsupported step in the specific historical construction, and it avoids re-running the earlier generic stationarity no-go.
+The next investigation should test whether the actual existing guard relationship makes the same coherent return physically available and requires it to preserve the complete retained relational face. Do not infer invocation from generated algebra closure or assume coherence merely by grouping the supports. This is now the narrower unsupported step in this construction.
 
 ## 4. Evidence and scientific interpretation
 
