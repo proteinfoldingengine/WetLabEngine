@@ -70,3 +70,56 @@ Three additional GPT calculations clarify what follows from the same operators. 
 3. The even map can be implemented by measuring the input basis and preparing one of two different output states. With unrestricted two-stage processing and no side resources, two intermediate levels are necessary and sufficient. The pure discarded dimension is still six. Preserving the original record correlations would be a different task.
 
 **What would advance the thesis?** Derive a restriction from the existing source that selects a non-idle continuation, then identify an observable whose prediction differs from an admissible rival under the same starting information. An unexplained choice of interaction would simply assume the missing step.
+
+### 8. Relationship to established physics
+
+The project began this calculation by asking what the archived receiver and exchange could reveal about a phase that had been invisible to either record alone. We reused the original five outcome operators, varied the exchange and restricted the input to the two parity sectors. We then asked how many independent amplitudes survived. This route explains why we compared these particular channels.
+
+The language and methods come from established theory. Stinespring’s dilation theorem [1], Kraus representations [2] and Choi’s characterization [3] underpin the argument. For the finite-dimensional minimum in §3 see Watrous [4, Corollary 2.27]. The Holevo–Helstrom result [5–6] gives the optimal binary discrimination probability, as presented in [4, Theorem 3.4]. Mixed initial environments require a separate resource count [7].
+
+| Earlier work | What the Genesis Pin example illustrates | Limit of the comparison |
+| --- | --- | --- |
+| Laine, Piilo and Breuer [8, Eq. 7] and Modi et al. [9] | Identical individual records can coexist with phase contrast in their joint state. Here the joint trace distance is the absolute sine of half the phase separation divided by three. | The controlled-NOT example in [8] reveals local contrast. Our original read uses both registers. The restricted phase family does not mask arbitrary unknown states. |
+| Bisio et al. [10], Pollock et al. [11] and Liu and Han [12] | The same reduced even channel needs two intermediate levels under unrestricted factorization and six discarded levels for a pure dilation. | Between-stage memory, a test of history dependence and final discarded dimension answer different questions. The even map erases off-diagonals, so [12, Proposition 1] for invertible maps does not apply directly. |
+| Ezzell, Holmes and Coles [13, Theorem 2] | The state approximation bound is attainable here by truncating one output block and restoring its trace. | A generic low-rank state approximation need not preserve the Choi input marginal. The block structure supplies that extra check. |
+| Page and Wootters [14] and Connes and Rovelli [15] | These proposals motivate asking how relationships within a stationary description can support dynamics. | Conditional clock descriptions and thermal time use different premises. Neither is used to derive the ranks or to establish a first event. |
+
+### 9. Independent research provenance
+
+Aaron Spradlin originated and directed this investigation. GPT performed the calculations and drafted the text. Grok supplied separate AI reviews. Here “independent” refers to a documented derivation from the program’s own operators before the recorded comparison with related papers. It does not establish priority, exclude prior knowledge or imply endorsement by the cited authors.
+
+| 31 December 2026, UTC | Evidence and scope |
+| --- | --- |
+| 16:34:28 | [Frozen supplement, §§79–84](https://github.com/proteinfoldingengine/WetLabEngine/blob/898e7c062679fee956206c1f4c9baa6d2a2ac9db/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) records the original exchange, phase recovery, eight rank comparisons and lower bound. Section 84 explicitly uses the existing Kraus-span rule. |
+| 16:44:10 | [First proposed R29](https://github.com/proteinfoldingengine/WetLabEngine/commit/8a0f1531e96a4174ad09b4d15f392c1a1b853ba3) states the candidate principle and ranks before the formal prior-art audit. |
+| 16:59:21 | [Corrections following the first Grok review](https://github.com/proteinfoldingengine/WetLabEngine/commit/62da2e0d85a542097695a3ce20162a1b304d62f8) narrow the pure-record claim and clarify dephasing. |
+| 17:15:50 | [Documented literature comparison and added controls](https://github.com/proteinfoldingengine/WetLabEngine/commit/0242909f14718856f49527bd99c61efa26a3d30f) include attainability, record recoding and the two-level factorization. These arose during the audit. We do not present them as predating the literature comparison. |
+| 17:19:06 | [Integration into R29](https://github.com/proteinfoldingengine/WetLabEngine/commit/4e73940e8bfd8fbe9e4ffa31926098a3a365c9bb) records the novelty assessment and distinguishes Grok’s reviewed scope from later calculations. |
+
+The times are repository commit times. They date the public research record, not the first moment of discovery or a researcher’s first exposure to a publication. The earlier calculations are reproducible without importing numerical results from [8–15]. Those works help interpret the examples and identify limits.
+
+### 10. Original contributions, limitations and novelty criteria
+
+The contribution we can document is the calculation for this explicit instrument, exchange and choice of accessible records. The source-specific six-versus-five asymmetry and the controls in §7 provide examples that other researchers can reproduce. We have no evidence of publication priority for the examples. The general rank and discrimination results belong to established quantum information theory.
+
+For a stronger claim, first fix the initial structure, allowed operations, record preparation and readout. Derive a restriction from that structure which excludes an otherwise allowed rival, including identity. Specify an observable and calculate both predictions before testing. If both descriptions give the same accessible statistics, the proposed distinction fails that test. Deriving a selection principle within quantum theory and predicting a departure from quantum theory would be separate achievements. Neither has been established.
+
+### 11. Formal bibliography
+
+Numbers are local to R29. R28 keeps its existing numbering. The linked audit identifies additional comparisons and the specific passages used.
+
+1. W. F. Stinespring (1955). [Positive functions on C*-algebras](https://doi.org/10.1090/S0002-9939-1955-0069403-4). *Proceedings of the American Mathematical Society* **6**, 211–216.
+2. K. Kraus (1971). [General state changes in quantum theory](https://doi.org/10.1016/0003-4916(71)90108-4). *Annals of Physics* **64**, 311–335.
+3. M.-D. Choi (1975). [Completely positive linear maps on complex matrices](https://doi.org/10.1016/0024-3795(75)90075-0). *Linear Algebra and its Applications* **10**, 285–290.
+4. J. Watrous (2018). [The Theory of Quantum Information](https://doi.org/10.1017/9781316848142). Cambridge University Press, chapters 2–3.
+5. A. S. Holevo (1973). [Statistical decision theory for quantum systems](https://doi.org/10.1016/0047-259X(73)90028-6). *Journal of Multivariate Analysis* **3**, 337–394.
+6. C. W. Helstrom (1976). [Quantum Detection and Estimation Theory](https://shop.elsevier.com/books/quantum-detection-and-estimation-theory/helstrom/978-0-12-340050-5). Academic Press. ISBN 9780123400505.
+7. B. M. Terhal, I. L. Chuang, D. P. DiVincenzo, M. Grassl and J. A. Smolin (1999). [Simulating quantum operations with mixed environments](https://doi.org/10.1103/PhysRevA.60.881). *Physical Review A* **60**, 881. [Preprint](https://arxiv.org/abs/quant-ph/9806095).
+8. E.-M. Laine, J. Piilo and H.-P. Breuer (2010 issue). [Witness for initial system-environment correlations in open-system dynamics](https://doi.org/10.1209/0295-5075/92/60010). *EPL* **92**, 60010. [Preprint](https://arxiv.org/abs/1004.2184).
+9. K. Modi, A. K. Pati, A. Sen(De) and U. Sen (2018). [Masking Quantum Information Is Impossible](https://doi.org/10.1103/PhysRevLett.120.230501). *Physical Review Letters* **120**, 230501. [Preprint](https://arxiv.org/abs/1608.01695).
+10. A. Bisio, G. M. D’Ariano, P. Perinotti and M. Sedlák (2012). [Memory cost of quantum protocols](https://doi.org/10.1103/PhysRevA.85.032333). *Physical Review A* **85**, 032333. [Preprint](https://arxiv.org/abs/1112.3853).
+11. F. A. Pollock, C. Rodríguez-Rosario, T. Frauenheim, M. Paternostro and K. Modi (2018). [Operational Markov Condition for Quantum Processes](https://doi.org/10.1103/PhysRevLett.120.040405). *Physical Review Letters* **120**, 040405. [Preprint](https://arxiv.org/abs/1801.09811).
+12. K. Liu and D. Han (2026). [Intermediate memory costs of quantum channel synthesis with a protected subsystem](https://arxiv.org/abs/2610.20536). Preprint, arXiv:2610.20536.
+13. N. Ezzell, Z. Holmes and P. J. Coles (2022). [The quantum low-rank approximation problem](https://arxiv.org/abs/2203.00811). Preprint, arXiv:2203.00811.
+14. D. N. Page and W. K. Wootters (1983). [Evolution without evolution: Dynamics described by stationary observables](https://doi.org/10.1103/PhysRevD.27.2885). *Physical Review D* **27**, 2885–2892.
+15. A. Connes and C. Rovelli (1994). [Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories](https://doi.org/10.1088/0264-9381/11/12/007). *Classical and Quantum Gravity* **11**, 2899. [Preprint](https://arxiv.org/abs/gr-qc/9406019).
