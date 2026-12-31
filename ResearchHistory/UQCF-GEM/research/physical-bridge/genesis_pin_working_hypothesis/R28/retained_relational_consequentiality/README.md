@@ -1412,3 +1412,61 @@ For further work, start from that distinction rather than another static-geometr
 **Disposition:** DERIVED: exact local centered-radius and purity relations in the same-capacity centroid-preserving two-conservation family; one original source's local purity or exact spectral gap suffices for full local geometry, but these do not follow from global preservation and local centroid. CONDITIONAL: two locally conserved pair distances, fixed local four-dimensional centroid in the audit control. RULED OUT: equating original static spectral invariants with their physical local conservation; inferring full local purity from global spectrum and centroid. AUDIT RESULT: no native local-availability premise established in the inspected R28 source, weak caller or cited prior results; broad first-actor question is not advanced by repeating conditional versions. NOT_DERIVED: occurrence, intrinsic local record availability, or physical coupling. Next: pursue new evidence for the actual native operation-to-record association under its separately declared empirical starting condition, or a truly independent no-stasis premise. Do not repackage prior conditional constructions as new bridges.
 
 **Numerical controls:** 133,067 assertions PASS, including 28 local spectral controls across seven central-record distinguishabilities and all four native directions, exact block-square, trace and purity identities; Bell placement verified. Maximum residual 1.77×10⁻¹⁴. No original runtime replay or new independent review claimed.
+
+
+## 42. Unreviewed continuation — direct type-compatible quantum event-to-record trace with a zero-bypass control
+
+**Added December 31, 2026, 05:00 UTC.** The §41 audit redirected the bounded investigation from another static localization theorem to the first unsupported handoff in an original operation-to-record path. The October P1 [source correspondence](https://github.com/proteinfoldingengine/WetLabEngine/blob/6423103576573f8024473b5b19dcdf376548e8d6/ResearchHistory/UQCF-GEM/research/physical-bridge/constructions/receiver_identification/single_transfer/SOURCE_CORRESPONDENCE.md) and [draft 28 §33](https://github.com/proteinfoldingengine/WetLabEngine/blob/6423103576573f8024473b5b19dcdf376548e8d6/ResearchHistory/UQCF-GEM/research/physical-bridge/constructions/receiver_identification/CONSTRUCTION.md) already show that formal grade contraction and conserved read ledgers do not themselves establish actual owned records. The later [R27 relay](https://github.com/proteinfoldingengine/WetLabEngine/blob/59390c6000ba3af12a8e19e6ea78741de97834d6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R27/RELAY.md) exhibits a conditional fixed onward interaction but for the entangled probe its local blank is silent and the signal is joint with a supplied spectator. Avoid re-proving those results.
+
+Instead connect two **original, explicitly typed quantum operations** on the same qutrit carrier, with a new matched-preparation and bypass test. This does not identify a quantum branch with an extensive P1 grade, assume the occurred branch, or reinterpret a Haar density as a finite probability.
+
+### Native source trace
+
+The archived [v15.11 ontology audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/9823002929442aa4ef2246bfd970fb57e1931ccc/ResearchHistory/UQCF-GEM/v15/v15.11/ontology_continuity_audit.py) implements `pinch(ρ,projectors)` and `select_record(ρ,projectors,record)`. The latter requires a supplied positive-weight record, validates a normalized density, returns the normalized selected state, and discards the branch weight. It explicitly does not supply selection/actuality. The later pinned [predictive_consumer.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/predictive_consumer.py) implements the original rank-two qutrit event projectors
+```text
+P_j=I−|n_j><n_j|,
+n_0=e_0, n_1=(e_0+e_1)/√2, n_2=(e_0+e_1+e_2)/√3.
+```
+It supplies the three native probabilities Tr(P_jρ) and the original ordered closure amplitude B=P_0P_2P_1P_0:
+```text
+B = [ 0   0     0   ]
+    [ 0   1/2  -1/3 ]
+    [ 0   0     2/3 ].
+```
+Its existing success effect is E=B†B, with active block [[1/4,−1/6], [−1/6,5/9]]. The [original tests](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/test_predictive_consumer.py) validate this full closure against a canonical qutrit lift. That lift accepts a finite subnormalized active state, which the v15.11 selected record does not by itself provide. The present trace instead uses the full qutrit closure directly on the output of the original normalized qutrit record operation, where B†B is a valid effect on this same three-dimensional state space. No reconstructed weight or new receiver register is passed. This is a new tested mathematical composition of original operations; inspection did not establish an existing runtime caller wiring these two functions together.
+
+### New matched preparation including the onward effect itself
+
+Define the real Hermitian traceless qutrit direction
+```text
+D0 = [ 0  -6   17 ]
+     [-6  12  -11 ]
+     [17 -11  -12 ],
+ρ_±=I/3 ± D0/144.
+```
+Both are full-rank normalized densities: row absolute sums bound ||D0||≤40, so their minimum eigenvalues exceed 1/3−40/144>0. No larger carrier or additional state variable is used. These are constructed admissible mathematical preparations; their native physical preparation is not established. Direct multiplication gives
+```text
+Tr(P_0 D0)=Tr(P_1 D0)=Tr(P_2 D0)=Tr(E D0)=0.
+```
+Consequently all three original individual event probabilities for both preparations are 2/3, and even the original onward closure probability is identical, Tr(Eρ_±)=29/108. In particular the full initial **declared probe menu** (the three pre-existing event probabilities plus the onward closure) is blind. This is not a claim of equality of the whole qutrit density operators or their full measurement algebra.
+
+Use the original P_2 event as the chosen diagnostic event, with valid binary resolution {P_2,I−P_2} in the actual-record function. Both preparations have the same success probability 2/3, so the selected event outcome itself does not statistically identify the source. But its normalized selected state
+```text
+σ_± = P_2 ρ_± P_2 / (2/3)
+```
+can be consumed directly by the existing full qutrit closure. Exact multiplication gives
+```text
+Tr(E P_2 D0 P_2)=11/6,
+Tr(E σ_+)−Tr(E σ_−)=11/288 ≈ .0381944444.
+```
+A **3.82 percentage point** difference in the original subsequent closure probability is conditional on this selected event. The same difference in absolute joint branch success per trial is 11/432≈.0254629630 because the chosen event has equal finite probability 2/3. No separate likelihood record is necessary to compare the conditional predictions. These are probabilities of a specified branch and a specified subsequent event, not Haar-ray likelihood densities.
+
+### Zero bypass and no-flag control
+
+The initial onward closure itself was included in the matched preparation constraints. Bypassing the intervening record operation gives exactly zero closure contrast, not merely an initially equal auxiliary observable. The complementary rank-one branch has identical unnormalized state `(I−P_2)ρ_±(I−P_2)` because its weight is the same. Therefore the original nonselective `pinch` with {P_2,I−P_2} gives the same onward absolute probability difference, 11/432, on all outcomes with no flag delivered. The distinction is carried in the changed qutrit state, not in a newly provided outcome bit. Native P_1 in the same test has selected signed gap −1/96 and unread gap −1/144; native P_0 has zero in both cases. Consequently one fixed existing event menu includes both effective and ineffective intervening operations for this same matched pair. This is a model-level causal bypass control: it holds the onward B and both preparations fixed, removes the intervening operation and predicts absence of the contrast. It does not decide which event occurs or whether the onward occurrence is physically available.
+
+**First unsupported handoff, now typed narrowly.** Unlike treating P1's extensive coordinate as an available quantum record, the normalized post-P_2 qutrit is directly a valid input to the actual existing full qutrit closure; equality of first branch weights avoids the earlier missing-weight problem for conditional comparison. The algebraic passage is derived without a new decoder, external detector, spectator or separate history register. The remaining unsupported association is physical: that this identified record actually participates in that later closure under the native law, and that the complete available initial restriction is no larger than the tested probe menu. The archived operation and the archived consumer are independent source files; no demonstrated native caller connects them. Treating the designed sequence as already physically occurring would repeat the error of the earlier relay. The empirical occurrence premise for this bounded investigation supplies an occurrence, not its selected outcome, the subsequent invocation, or the initial preparations.
+
+**Disposition:** DERIVED: a concrete exact same-carrier composition of existing record and consumer operations, initially matched three native event probabilities AND original closure probability, identical first selected probability, nonzero selected and all-outcome follow-on response, exact bypass silence, one native ineffective event control. CONDITIONAL: valid constructed qutrit preparations, prescribed use of one original event projector as diagnostic, supplied occurrence of corresponding record operation and subsequent original closure, and the stated probe menu as the accessible comparison interface. RULED OUT: the claim that a separate weight record, an intermediate outcome flag, a new spectator or an invented output-measurement operator is necessary for this conditional consequence; claiming the archive already calls this composition. NOT_DERIVED: actual event and source-to-consumer association, whole-receiver blindness beyond tested native probes, native preparation, selector or first physical actor. Next: audit whether the original consumer's available algebra is exactly the specified probe menu or already includes an observable separating the two inputs; test closure of the existing native read interface, not a new arbitrary detector. If this fails, identify the narrower actual available algebra needed for a genuine first consequential response.
+
+**Numerical controls:** 133,164 assertions PASS, including direct matrix simulations of all three original binary events, positivity and normalized density checks, equal initial closure, equal branch weights, selected and unread exact probability gaps and bypass control. Analytic numbers are rational; maximum residual 1.77×10⁻¹⁴. Original source functions inspected, not executed in their historical Python environment; no new independent review or physical experiment claimed.
