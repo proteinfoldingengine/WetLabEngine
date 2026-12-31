@@ -843,4 +843,60 @@ for(let strength of [.1,.5,1]){
  counts.allFourUnorderedGeometryDensityControls=n;
 }
 
+
+
+// Fixed-strength root law: no uniform lower event-overlap floor, despite
+// nontrivial one-step retention of the current quantum state.
+{
+ const epsilons=[.001,.05,.25,.5,.95],strengths=[0,.01,.1,.5,.9,1];
+ const F=x=>1-(1-x)**3,mu=x=>1.5*x*x-2*x**3+.75*x**4;
+ let tests=0;
+ for(const eta0 of strengths)for(const eps of epsilons){
+  const f=F(eps),m=mu(eps),floor=(1-eta0)*f+4*eta0*m;
+  test(floor>0,'strictly positive low-overlap conditional floor even sharp');
+  for(const x of [0,.1,.5,.9,1]){
+   const p=(1-eta0)*f+4*eta0*(x*m+(1-x)*(f-m)/3);
+   test(p>=floor-TOL&&p<=1+TOL,'conditional weak-overlap probability bound');
+   if(x===1)near(p,floor,'sharp attained floor');
+   tests++;
+  }
+ }
+ near(.5*F(.25)+2*mu(.25),.419921875,'inherited half strength low overlap below .5 amplitude');
+ near(4*mu(.25),.26171875,'sharp lowest-overlap probability');
+ for(const eta0 of [.01,.1,.5,.9]){
+  const b=Math.sqrt(1-eta0),a=Math.sqrt(1+3*eta0),c=a-b,min=4*a*b/(a+b)**2,t=b/(a+b);
+  const overlap=x=>(b+c*x)**2/(b*b+4*eta0*x);
+  near(overlap(t),min,'one-step pure-state retention optimum');
+  for(let i=0;i<=100;i++)test(overlap(i/100)>=min-TOL,'one-step fidelity lower bound');
+  for(const delta of deltas[3]){
+   const w=(1+delta)/2,initial=[[w,0,0],[0,1-w,0],[0,0,0]],r=[Math.SQRT1_2,0,Math.SQRT1_2];
+   const K=r.map((v,i)=>r.map((u,j)=>c*v*u+(i===j?b:0)));
+   const m=(X,Y)=>X.map(row=>Y[0].map((_,j)=>row.reduce((s,x,k)=>s+x*Y[k][j],0)));
+   let X=m(m(K,initial),K);
+   for(let n=0;n<7;n++){
+    const P=(X[0][0]+X[1][1])/(X[0][0]+X[1][1]+X[2][2]),A=w*(b+c/2)**2+(1-w)*b*b,C0=w*(c/2)**2;
+    const predicted=A/(A+C0*(a/b)**(2*n));
+    near(P,predicted,'old support population under repeated root rays');
+    if(eta0===.5&&delta===deltas[3][2]&&n===5)near(P,.00312183960786881,'archived extreme source old support after six events');
+    const diag=[b,b,a];X=X.map((row,i)=>row.map((v,j)=>v*diag[i]*diag[j]));
+   }
+  }
+ }
+ near(4*Math.sqrt(2.5)*Math.sqrt(.5)/(Math.sqrt(2.5)+Math.sqrt(.5))**2,.8541019662496844,'half-strength local fidelity guarantee');
+ // Direct independent determinant expansion, not a rescaling of the claimed answer.
+ const pairs=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]],rv=[.3012,.303,.3048,.3066,.3084,.3102];
+ const phases0=[C(1),C(1),C(1),C(0,1),C(0,1),C(0,1)],phases1=[C(1),C(1),C(1),C(0,-1),C(0,1),C(0,-1)];
+ const perm=p=>p.length?p.flatMap(x=>perm(p.filter(y=>y!==x)).map(a=>[x,...a])):[[]];
+ const ps=perm([0,1,2,3]);
+ function detScaled(s,ph){
+  const A=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(i===j?1:0)));
+  pairs.forEach(([i,j],k)=>{A[i][j]=sc(ph[k],s*rv[k]);A[j][i]=[A[i][j][0],-A[i][j][1]]});
+  return ps.reduce((sum,p)=>{let inv=0;for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)if(p[i]>p[j])inv++;return sum+(inv%2?-1:1)*p.reduce((z,j,i)=>mul(z,A[i][j]),C(1))[0]},0);
+ }
+ const deltaDet=detScaled(1,phases0)-detScaled(1,phases1);
+ near(deltaDet,-.06985362112473598,'original matched volume contrast');
+ for(const s of [.001,.1,.25,.5,1])near(detScaled(s,phases0)-detScaled(s,phases1),deltaDet*s**4,'independent scaled volume determinant difference');
+ counts.weakOverlapConditionalBoundControls=tests;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
