@@ -108,6 +108,12 @@ The adverse dephased guarded source gives W=0; its missing relation is not a cal
 
 The original code explicitly supplies its selected qutrit ray. The guarded relation is instead a joint carrier/entry-record ray. No unchanged source binding is yet demonstrated, so the token must not be counted as a physical bridge by renaming its carrier.
 
+### J. The original writer token and the original Julia gate have a precise reciprocal connection (§71)
+
+[The new phase-character proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/504fa9a4dbbd6bb55a308c2312d11ca252c52e17/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) evaluates the actual unguarded N1 token amplitudes, not a newly selected program. A shared reciprocal guard on the token's ket and dual coordinates gives the exact 2/3 return capacity; same-sign or independently phased factors give only 1/3. The same original Julia(P0) gate, with its two labels exchanged and the fixed original projector sign, implements the conjugate action exactly, without knowing the phase. This is an additional historical connection between the December 3 Julia and phase synchronization work and the December 13 paired writer.
+
+Actual access of that old guard to the token's two operator-coordinate factors remains unproved. Formal conjugate covariance is not evidence of physical invocation.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -119,7 +125,7 @@ The original code explicitly supplies its selected qutrit ray. The guarded relat
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test whether the original same-occurrence writer and earlier record supply a physically typed joint source-binding relation for this program on the guarded support. The exact capability difference is established, but the selected qutrit writer takes its source as an explicit operand. Do not infer that access or invocation follows from the mathematical match alone.
+The next investigation should test the actual same-occurrence exchange operation for a source-bound reason why the original guard acts on the writer token's ket and dual coordinates with the required reciprocal phase. Shared-gate algebra is now explicit, but physical factor access and invocation remain open.
 
 ## 4. Evidence and scientific interpretation
 
