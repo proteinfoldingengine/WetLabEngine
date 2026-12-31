@@ -3383,3 +3383,51 @@ The exact theorem is the source-specific relation between the amplitude span, re
 **Premise ledger:** DERIVED: exact original record-space ranks and even/odd asymmetry; full-channel rank-five approximation lower bound on the even input span. CONDITIONAL: intrinsic requirement to preserve the complete original input-output channel coherently, rather than a chosen contrast-only read; native token/carrier typing, repeated access, physical availability of the record space. RULED OUT: the old 25 history labels are all necessarily independent; one five-dimensional record reproduces the complete even-span original exchanged two-stack CP map exactly; the record cost is the same for both parity spans. NOT_DERIVED: the informational law compels the full continuation or creates/identifies the minimum capacity. Next: inspect original relative-commutant or active-quotient structure for the missing even-sector coherent direction, and distinguish native existing space from a supplied enlarged record or altered channel.
 
 **Verification:** six input supports, exact integer ranks with one stack, two idle-link stacks and actual joint exchange; precise 6×6 integer Choi numerator and exact rational eigenvalue brackets. Cumulative 1,992,293 assertions PASS, maximum residual 1.77×10⁻¹⁴. Original sources inspected; mathematical results independently derived here, not yet independently peer reviewed or replayed in the original historical runtime.
+
+
+## 85. Phase-only retention needs two coherent dimensions, not the six needed for complete consequential continuation (2026-12-31 16:38 UTC)
+
+The new candidate principle must distinguish two questions: preserving an accessible distinction and preserving the entire process that made it consequential. Sec.84 established a six-dimensional record requirement for the complete even-span original quantum channel, not for a single observable contrast. A source-specific control makes that difference exact, and identifies when a purely classical record cannot preserve even the phase-only informational geometry.
+
+### Exact source-derived two-dimensional phase support
+
+Use the actual original two stopped stacks with the archived [PR358 exchange](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py) between them, the [PR365 five original legs](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), and the original [coherent outcome-record stack](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0ce50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/record_dilation.py). In the even-sector two-outcome state of Sec.83 define the actual normalized old record directions
+
+    e=|0,0>,
+    a=(|1>−|3>)/sqrt(2),
+    b=(|2>−|3>)/sqrt(2),
+    v=a tensor b.
+
+Tracing the carrier and original token after the second coherent continuation gives exactly
+
+    rho_phi = rho_base + (e^{i phi}|v><e| + e^(−i phi)|e><v|)/6,
+
+where rho_base is independent of phi. There is no other phase-dependent component. These two orthogonal coherent modes are determined by the original signed Kraus amplitudes, not chosen freely. They account for the entire accessible phase-distance geometry D(rho_phi,rho_psi)=|sin((phi−psi)/2)|/3. In particular rho_base need not be simple or rank two.
+
+A phase-only compression can therefore project coherently onto span{e,v}, isometrically identify those two directions with a two-state record and send the remaining weight incoherently to one fixed diagonal state. Explicitly, with P=|e><e|+|v><v| and W e=|0>, W v=|1>, define
+
+    C(rho)=W P rho P W†+Tr((I−P)rho)|0><0|.
+
+This completely positive trace-preserving compression preserves EVERY phase trace distance exactly, because it preserves the entire varying off-diagonal term and alters only phase-independent information. It is an exact two-dimensional benchmark requiring joint access to the old records. It does not preserve the original full token/carrier CP map, every outcome label, or every future original continuation. Nor do we derive this compression as an actual native operation. A one-dimensional quantum record cannot retain any nonzero distinction, so two is the minimal quantum output dimension for exact retention of this phase-only distance family.
+
+Thus Sec.84's six-dimensional requirement is physically meaningful only under the full-continuation condition. If the law demands merely a distinguishable consequence and not complete preserved continuation, that count is not compelled. The distinction is important for parsimony and for avoiding an assumed growth law.
+
+### The phase can be compared with separate coherent local measurements, but not exactly preserved by a single fixed classical read
+
+Let X1=|0><a|+|a><0| and X2=|0><b|+|b><0| on the two actual old outcome records. Each has norm one; define the two sign POVMs (I+rX1)/2 and (I+tX2)/2 for r,t=±1. Their local phase bases are fixed by the old amplitude directions as mathematical data, but the physical coherent basis read remains supplied. Directly on the above exact source density,
+
+    Pr(r,t | phi) = (1+r t cos(phi)/3)/4.
+
+Both marginal signs are individually completely fair. The joint signs carry the cos(phi) distinction. In particular for aligned versus opposed phases 0 and pi the total variation distance is 1/3, exactly the full quantum phase trace distance. The corresponding relative quadrature read can expose sin(phi). Thus observation of this prior phase contrast does not automatically require a joint quantum detector: separate coherent reads plus their matched joint classical outcome suffice for this specified contrast. This is not the earlier nondisturbing parity instrument of Sec.78, and is not evidence that the physical old interface provides these two coherent reads or their matched association.
+
+There is nonetheless a sharp quantum-versus-classical distinction for preserving the ENTIRE phase-distance family in a single fixed record. For any fixed POVM {M_k} on the old outcome state, let m_k=<e|M_k|v>. Positivity and completeness imply
+
+    sum_k |m_k| <= sum_k sqrt(<e|M_k|e><v|M_k|v>) <= 1.
+
+For a phase pair with chord direction alpha=arg(e^{i phi}−e^{i psi}), the ratio of classical total variation distance to its full original quantum trace distance is exactly sum_k |Re(e^{i alpha}m_k)|. Averaging this ratio over alpha gives at most 2/pi, since each absolute cosine averages 2/pi. Hence the worst-direction ratio is no larger than 2/pi≈0.63662 for ANY fixed read, even one with arbitrarily many classical outcomes. This bound is sharp in the continuous covariant phase POVM limit on the two-dimensional support, which gives that ratio in every direction; equally spaced finite phase POVMs approach it. No single fixed classical read preserves every pairwise phase trace distance. A read adapted to one specified phase comparison can attain the full distance for that pair, but phase-independent state preservation on the entire continuum is different.
+
+This gives a precise parsimony distinction. There is a two-dimensional phase-only quantum record that retains every one of these phase comparisons. A fixed classical outcome register, regardless of size, loses some of their distinguishability. The complete source continuation demands six coherent record dimensions on the even span. Each bound corresponds to a different informational requirement and cannot be silently substituted for another.
+
+**Premise ledger:** DERIVED: exact original two-record phase-dependent support and two-dimensional phase-only compression benchmark, exact local coherent paired sign statistics, sharp 2/pi worst-direction loss for every fixed classical phase read, and minimal two-dimensional quantum output for full phase-distance preservation. CONDITIONAL: typed original stacks and exchange, physically available coherent old outcome modes and matched reads, and compression if used. RULED OUT: six coherent dimensions are required solely to retain this phase distinction; every phase comparison demands a joint quantum detector; a single classical read preserves all phase distances exactly. NOT_DERIVED: which of complete continuation, exact phase-distance preservation, or merely some observable contrast is natively compulsory; actual compression or coherent read invocation and physical initiation. Next: investigate whether the original event/relative-commutant law requires the whole continuation, or instead the smaller phase-preserving quantum relationship suffices and can be supplied by the same existing records. This distinction is a sharper test of consequential relational retention as a candidate physical principle.
+
+**Verification:** 48 phase settings with the actual integer-derived original leg amplitudes, full 25×25 old record matrices, two-dimensional compressed states, exact local sign statistics and finite fixed-POVM directional controls. Cumulative 2,052,930 assertions PASS, maximum residual 1.77×10⁻¹⁴. Internal independent mathematical suggestion was checked and extended here; no Grok or external peer review or full historical runtime replay.
