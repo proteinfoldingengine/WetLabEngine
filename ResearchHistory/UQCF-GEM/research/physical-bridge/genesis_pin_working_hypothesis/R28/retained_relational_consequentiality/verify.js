@@ -342,4 +342,40 @@ for(let strength of [.1,.5,1]){
  }
 }
 
+
+
+// Exact opposite-bin, distinct-source collisions of the entire normalized fine output.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb,k=bb/aa;
+ const ds=[...deltas[3]].sort((x,y)=>x-y),od=x=>(1+x)/(1-x);
+ const result=[];
+ for(let i=0;i<ds.length;i++)for(let j=i+1;j<ds.length;j++){
+  const low=ds[i],high=ds[j],s=Math.sqrt(od(high)/od(low));
+  const R1=(k-s*k*k)/(s-k),R2=k*k/R1,t1=R1/(1+R1),t2=R2/(1+R2);
+  const mid=(t1+t2)/2,yq=(.5-mid)/(1-mid);
+  test(0<t1&&t1<t2&&t2<1&&yq>0&&yq<1,'opposite-bin collision parameters');
+  const graph=t=>cc*Math.sqrt(t*(1-t))/(bb+cc*t);
+  near(graph(t1),graph(t2),'identical full support graph');
+  const amp=t=>bb*bb+4*eta*t;
+  near(od(high)*amp(t1),od(low)*amp(t2),'identical normalized output eigenvalue ratio');
+  function branch(t,delta){
+   const r=[Math.sqrt(t),0,Math.sqrt((1-t)*yq),Math.sqrt((1-t)*(1-yq))];
+   near(r.reduce((s,x)=>s+x*x,0),1,'unit fine ray');
+   const K=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>(i===j?bb:0)+cc*r[i]*r[j]));
+   const m=K.map((row,i)=>row.map((_,j)=>(1+delta)/2*K[i][0]*K[j][0]+(1-delta)/2*K[i][1]*K[j][1]));
+   const z=m.reduce((s,row,i)=>s+row[i],0);
+   return {state:m.map(row=>row.map(x=>x/z)),z,y:r[0]**2+r[2]**2};
+  }
+  const l=branch(t1,high),h=branch(t2,low);
+  test(l.y<.5&&h.y>.5,'opposite intrinsic central bins');
+  for(let x=0;x<4;x++)for(let y=0;y<4;y++)near(l.state[x][y],h.state[x][y],'all normalized density matrix entries coincide');
+  near(h.z/l.z,(1-low)/(1-high),'likelihood ratio distinguishes the two pathways if delivered');
+  test(h.z>l.z,'likelihood record differs');
+  result.push({low,high,t1,t2,y1:l.y,y2:h.y,z1:l.z,z2:h.z});
+ }
+ counts.oppositeBinFullStateCollisions=result.length;
+ near(result[2].y1,.47113249008605873,'extreme pair lower bin');
+ near(result[2].y2,.5288675099139413,'extreme pair upper bin');
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
