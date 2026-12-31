@@ -70,4 +70,29 @@ const quietGap=Math.abs((1-eta+d*eta*t)*wp/zp-(1-eta)*wp/zm);
 near(quietGap,.6487956730319345,'conditional reuse central contrast');
 function reader(p){let y0=p,y1=1/2,y2=2/3;return y0/4+11*y1/18+y2/2-23/36}
 near(reader(.1),.025,'old qutrit branch mass 1/10');near(reader(.5),.125,'old qutrit branch mass 1/2');
+
+// Post-freeze: finite mass retention and archived two-outcome face path.
+const h=u[3],cHz=(1+dot(h,u[2]))/2;
+const mz=(1+alpha*dot(h,u[2]))/2,mh=(1+alpha)/2;
+near(Math.abs((.5+(mz-.5)*dot(h,u[2]))-(.5+(mh-.5)*dot(h,u[2]))),.5770408163265306,'both-branch finite mass contrast');
+near(cHz,1/14,'selected-only continuation probability');
+for(let read=0;read<3;read++){
+ const others=[0,1,2].filter(k=>k!==read);
+ const want=read===1?.08877551020408161:.04438775510204081;
+ for(const strength of [0,.1,.5,1]){
+  const readings=others.map(k=>.5+(alpha/2)*((1-strength)*dot(u[read],u[k])+strength*dot(u[read],h)*dot(h,u[k])));
+  near(Math.abs(readings[0]-readings[1]),strength*want,'matched receiver contrast under old face path');
+ }
+}
+for(let s of [1,-1])for(let strength of [0,.1,.5,1]){
+ const P=mSc(mAdd(I,mSc(sig(h),s)),.5),Q=mSub(I,P),K=mAdd(P,mSc(Q,1-strength)),J=mSc(Q,Math.sqrt(2*strength-strength*strength));
+ matrixNear(mAdd(mMul(dag(K),K),mMul(dag(J),J)),I,'face-path trace preservation');
+ for(let v of u){
+  const t=s===1?p:-q,rho=mSc(mAdd(I,mSc(sig(v),t)),.25);
+  const output=mAdd(mMul(mMul(K,rho),dag(K)),mMul(mMul(J,rho),dag(J)));
+  const expected=mAdd(mSc(rho,1-strength),mSc(mAdd(mMul(mMul(P,rho),P),mMul(mMul(Q,rho),Q)),strength));
+  matrixNear(output,expected,'face-path exact unread partial dephasing');
+ }
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
