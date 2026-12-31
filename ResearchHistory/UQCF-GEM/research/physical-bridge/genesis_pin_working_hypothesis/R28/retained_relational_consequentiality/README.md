@@ -1127,3 +1127,66 @@ Exactly the same differences hold for each ordering of any given triangle. This 
 **Disposition:** DERIVED: original accumulated weak likelihood is sensitive to a real three-ray collective invariant without an external operator score or retention of order; explicit unequal-overlap reconstructed representatives of the old W=0 and |W|=1 classes have distinct native triple densities. This connects the earlier geometry result to a consequence already calculated by the existing weak law, not a new proof of the historical winding theorem. CONDITIONAL: these fine ray occurrences, their common anchored centroid, valid matched informational relationships and access to the unordered fine record; supplied absolute overlaps as before. RULED OUT: claiming matched pairwise geometry fully determines the native nonsharp three-ray likelihood, or claiming the sharp-limit law has that same phase sensitivity. NOT_DERIVED: whether native informational relationships force those absolute strengths to persist, actual fine-event invocation or delivery, general |W| reconstruction, or physical initiation. Next: determine whether the same old winding classes remain distinguishable in the **full unordered fine law** when individual triangle labels or their real products are no longer provided; investigate a general invariant separating |W| classes without selecting triangular subsets, while preserving the original supplied-premise ledger.
 
 **Numerical controls:** 130,387 assertions PASS, including exact-formula versus direct matrix-product controls for all six permutations of all four triangles at five strengths (120 comparisons), positive Gram Cholesky pivots, winding calculations and all six matching pairwise strengths. Maximum residual 1.77×10⁻¹⁴. No archival original-certificate replay or independent review claimed.
+
+
+## 37. Unreviewed continuation — full unordered four-ray likelihood distinguishes Gram volume even when all triple likelihoods agree
+
+**Added December 31, 2026, 04:32 UTC.** Section 36 tied the earlier winding examples to the original nonsharp weak likelihood, but each triangular subset already showed a distinction. Can the complete four-ray record express a collective geometric difference when **every pair and every ordered triple** already agrees, without choosing a triangle, an external score, or a particular output order? Work at the inherited stationary centroid I/d with d=4 and fixed root weak amplitude K_i=bI+cQ_i, B=b², e=dη=2bc+c².
+
+### General matched-lower-invariant identity
+
+For ordered fine record (1,2,3,4), write F=K_3K_2 and E_i=K_i². The archived cumulative density is
+```text
+d Z_1234 = Tr(E_4 F E_1 F†)
+          = B² Tr(FF†)
+            + B e [Tr(Q_4 FF†)+Tr(Q_1 F†F)]
+            + e² |<4|F|1>|².
+```
+The first term is a pair statistic. The mixed terms are three-ray statistics obtained by expanding the same root amplitudes; they depend only on pair overlaps and real triangular products. The final amplitude expands as
+```text
+<4|F|1> = b² a_41 + bc a_42 a_21
+                   + bc a_43 a_31 + c² a_43 a_32 a_21,
+a_ij=<i|j>.
+```
+On expanding its squared modulus, all single terms and all cross terms involving only three distinct ray indices are determined by the pair overlaps and real triangular products, sometimes multiplied by another pair overlap. The only remaining terms are the real four-cycle products between the direct and long path, and between the two paths with different middle rays. Consequently, for any two four-ray Gram realizations with all labeled pair magnitudes and all labeled real triangular products matched,
+```text
+Δ Z_1234 = (2 b² c² e²/d) Δ Re(T_1432+T_1243),
+T_ijkl=Tr(Q_i Q_j Q_k Q_l).
+```
+Here Δ is the difference between the two realizations, not the prior signed CP map. The two unoriented cycles selected by a particular occurrence order vary over permutations. On the complete unordered four-ray record, with density relative to product Haar pushed forward onto unordered sets, average the 24 ordered densities. Each of the three unoriented Hamiltonian cycles is included equally often (16 of 24 orders). With C_4=Re(T_1234+T_1243+T_1324), the complete order-erased contrast is
+```text
+Δ Z_set4 = (4 b² c² e²/(3d)) Δ C_4.
+```
+This relation has no chosen triangle or scored external native operator. Gram determinant expansion over permutations gives
+```text
+det G = 1−Σ_pairs p_ij + Σ_disjoint pairs p_ij p_kl
+          +2Σ_triangles Re(T_ijk) −2 C_4.
+```
+Thus when all pair and real triple invariants match, the native unordered four-ray likelihood is **directly proportional to the collective volume difference**:
+```text
+Δ Z_set4 = −(2 b² c² e²/(3d)) Δ det G.
+```
+The determinant is the squared volume of the four unit vectors in their common complex information space. It is invariant to unitary transformation, ray phase, relabeling, and global conjugation. At 0<η<1 a nonzero determinant difference produces a nonzero likelihood difference. This does not mean that the determinant alone identifies the entire Gram geometry or universally recovers winding; the lower-invariant matching condition is essential.
+
+### Match every lower-order record while changing winding and volume
+
+To avoid assuming the earlier sufficient absolute strength as an unexplained physical rule, take the same six overlap **ratios** reported in PR #375 and scale all magnitudes by 0.6. This is a constructed control, not the original strong-overlap certificate:
+```text
+r_12=.3012, r_13=.3030, r_14=.3048,
+r_23=.3066, r_24=.3084, r_34=.3102.
+```
+For both Hermitian Gram matrices choose their first-row off-diagonal entries real positive. Let G_0 have phases +π/2 on edges 23,24,34. Let G_1 have phases −π/2,+π/2,−π/2 as in the earlier winding witness. The Gram matrices are strictly positive by Gershgorin (each off-diagonal row sum below 1), so both are physically valid as ray geometries in the declared finite carrier. In G_0 all four principal triangle phases are +π/2, so W=0. In G_1 they have the winding arrangement (−π/2,+π/2,−π/2,+π/2) and W=1. Every real triangular product is zero in both, every pair strength matches, and consequently every **ordered** triple density is identical by §36, stronger than matching only their unordered averages.
+
+The real four-cycle products, in the order 1234,1243,1324, have signs (−,+,+) for G_0 and (−,−,−) for G_1, with equal corresponding moduli. The difference in C_4 is .03492681056236799 and Δ det G=−.06985362112473598. Their full unordered four-ray density difference at η=.5 is .017787806021594327. This is a likelihood-density difference, not a finite probability of the exact four-tuple. The collective contrast remains after all 24 occurrence orders are forgotten, while every two- and three-ray density is matched. It demonstrates a strictly higher-order geometric consequence in the existing score-free likelihood, not a proof that these weaker geometries are disconnected under all permissible changes. In particular it does not reproduce the old stronger overlap regime's topological exclusion certificate.
+
+### Sharp limit: the entire inherited fine law loses this phase distinction
+
+At η=1, K_i=√d Q_i. For a supplied word of n rank-one rays from the centroid,
+```text
+Z_{1...n}=d^(n−1) Π_{i=1}^{n−1} Tr(Q_i Q_{i+1}).
+```
+This follows by multiplying the rank-one amplitudes exactly. Every phase is absent at every order; permutation erasure cannot restore it. Thus two informational geometries with all pairwise overlaps matched are indistinguishable by the complete sharp fine likelihood for every word in their ray menus. The nonsharp original law is genuinely necessary for the new higher-order phase-sensitive likelihood identity. The choice of physical weak strength, occurrence, or delivered fine record has not been derived.
+
+**Disposition:** DERIVED: exact unordered four-ray native likelihood difference proportional to matched-lower-invariant Gram determinant difference; explicit same-pair, same-all-triple-density winding-class control with different complete unordered score-free four-ray density; all-length sharp-law phase blindness. CONDITIONAL: supplied root weak occurrences, stationary centroid and access to the unordered native fine record; constructed pair strengths are not derived. RULED OUT: assuming every lower-order fine record fixes the full four-ray consequence, or treating the sharp limit as equivalent in phase retention. NOT_DERIVED: unconditional topological disconnection at the scaled strengths, universal winding reconstruction, intrinsic preservation of absolute strengths, native record accessibility or initiation. Next: investigate whether this direct volume-sensitive likelihood can itself enforce or merely report geometric consistency/strength; test a matched family as overlaps weaken toward zero without introducing selection pressure or a prescribed threshold.
+
+**Numerical controls:** 131,240 assertions PASS; 360 ordered all-four density comparisons, all ordered triple equalities, three scaled-strength families and five weak strengths, exact Gram determinant relation and winding controls. Maximum residual 1.77×10⁻¹⁴. Independent review and original archival runtime replay pending.
