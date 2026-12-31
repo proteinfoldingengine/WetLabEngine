@@ -660,3 +660,42 @@ Thus d4,η=.5 allows the entire λ interval [−1/15, .8472135955], not only the
 **Disposition:** DERIVED: full covariant fine effects and unread channel can be specified by two native scalar relationships, and the sharp interval of covariance-compatible unread maps for given fine effects. CONDITIONAL: original complete U(d) covariance, fine outcome domain Haar normalization, actual tested scalar data; the lower endpoint admits nonatomic branches. RULED OUT: deriving λ_root solely from complete fine effects, full covariance and global preservation; claiming uniqueness without the unread scalar. NOT_DERIVED: η>0, λ_root equality as a physical requirement, actual occurrence/measurement or initiation. Next: restrict to an independently justified earlier condition such as atomic branch behavior and test which portion of the unread interval still survives; determine whether it excludes zero effect on a later native relationship without an optimization premise.
 
 **Numerical controls:** 3,683 assertions; scalar parameter recovery and sharp interval endpoints/mixture checks at several strengths. Maximum residual 2.28×10⁻¹⁵. Analytic interval proof, no independent review or original runtime replay.
+
+
+## 27. Post-freeze continuation — atomic covariance leaves phase freedom, yet a conditional source signal survives it
+
+**Added December 31, 2026, 03:31 UTC.** Section 26 admitted general CP branches. Now test the more restrictive historical atomicity condition (one Kraus amplitude per fine occurrence), not presumed as a newly derived physical axiom. Do not fix the old positive-root unread dynamics.
+
+### Classify the remaining atomic law
+
+For fixed nonsharp ray effect E_Q=(1−η)I+dηQ, an atomic branch K_Q is invertible. Under full U(d)-covariance of the CP map, a unitary in the connected stabilizer of Q conjugates K_Q to itself up to scalar phase. Invertibility and determinant preservation restrict that phase to dth roots of unity, and continuity on the connected stabilizer forces it to be unity. Hence K_Q commutes with the whole stabilizer and acts by two scalars on Q and I−Q. The effect fixes their absolute values. Transitivity on rays fixes the same relative phase across outcomes, so up to irrelevant overall branch phase all alternatives have form
+```text
+K_Q = b I + γ Q,   γ = a e^{iθ}−b,
+a=√(1+(d−1)η), b=√(1−η).
+```
+Consequently the possible unread depolarizing parameters are exactly
+```text
+1−(a+b)²/(d+1) ≤ λ_θ=1−|γ|²/(d+1) ≤1−(a−b)²/(d+1).
+```
+Every phase in this interval has the same fine effect law, atomicity, covariance and valid global dilation. The archival positive-root operation is the upper endpoint θ=0, not selected by atomicity. In d=4 the interval contains λ=0 precisely when (5−√5)/8 ≤ η ≤ (5+√5)/8, because (a+b)²≥5 is equivalent to 16η²−20η+5≤0. At η=.5 the exact atomic interval is [(2−√5)/5,(2+√5)/5]. An explicit erase-all-unread amplitude is K_Q=[I+(−3+i)Q]/√2 (cosθ=−2/√5, sinθ=1/√5); |Tr K_Q|²=1 gives F_e=1/16 and λ=0. Thus even nonzero atomic weak strength may completely erase the locally accessible unread distinction. This is an alternative historical-interface-compatible law, not a claim it is physically selected.
+
+### Conditional source contrast survives the phase freedom
+
+The original central-dominance region still has finite mass p_+(δ)=1/2+kδ, k=3η/16, because fine effects are unchanged. In the Haar integrated conditional sign expectation of §19, replacing real c by γ simply replaces bc by b Re γ and c² by |γ|², giving
+```text
+Tr[S_u E_+(σ_δ)] = (u·v)[λ_θ/2+g_θδ],
+g_θ=(3b Re γ)/32+|γ|²/64.
+```
+Use dη=2b Re γ+|γ|² at d=4. Then the exact identity survives:
+```text
+λ_θ k−g_θ = |γ|²(5−6η)/160.
+```
+For two source distinctions δ≠δ' on the same E_v and original P_u with x=u·v≠0, their normalized coarse R_+ conditional probability difference has absolute value
+```text
+|x(δ−δ')(g_θ−λ_θ k)| / [4(1/2+kδ)(1/2+kδ')].
+```
+At every η>0 except η=5/6 this is nonzero for all atomic phases. Indeed |γ|²≥(a−b)²>0, so the archival root case gives the *smallest* absolute coarse conditional contrast among these phases. This is a comparative mathematical bound, not a physical minimization axiom. The common exact blind strength 5/6 persists for every relative phase. At η=.5, even the phase with λ_θ=0 (unread state completely source-blind) exhibits nonzero source-dependent conditional old sign response when the central-dominance region is retained. The binary event relation can thus be consequential without uniquely selecting the unread channel within the atomic covariant family.
+
+**Disposition:** DERIVED: exact atomic covariant remaining phase interval, zero-unread boundary and phase-independent nonzero coarse-conditioned native response (except the single blind strength). This removes the positive-root/maximal-unread-fidelity premise for conditional existence of that particular retained consequence, but not the native fine law or atomicity premise. CONDITIONAL: actual fine weak occurrence, historical atomic/covariant interface, exact coarse-region retention and later native sign read. RULED OUT: deriving root phase from atomicity, or conflating zero unread signal with absence of conditional consequential relationships. NOT_DERIVED: why actual occurrence is atomic in this model, which η or θ is physical, retention/invocation of the coarse relation, first actor. Next: investigate whether the complete coarse event relation can be retained by an existing native process without assuming an explicit region-selector, and audit whether any inherited intrinsic condition supplies atomicity rather than simply requiring it.
+
+**Numerical controls:** 3,699 assertions after phase-interval endpoints and phase-robust conditional contrast checks. Maximum residual 2.28×10⁻¹⁵; analytic formulas exact, no original runtime replay or new peer review.
