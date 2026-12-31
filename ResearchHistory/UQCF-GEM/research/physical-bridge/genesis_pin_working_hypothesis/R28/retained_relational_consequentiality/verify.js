@@ -1725,4 +1725,38 @@ for(let strength of [.1,.5,1]){
  counts.fullSurvivorPhaseControls=576;
 }
 
+
+// Same-phase repeated complete original stopped records, including second-entry abort.
+{
+
+const M=[[.5,-1/3],[0,2/3]],S=[[0,0,0],[0,.5,-1/3],[0,0,2/3]],N=[[[0,.5,0],[0,.5,0],[0,0,0]],[[0,0,1/3],[0,0,1/3],[0,0,1/3]],[[0,-.5,-1/3],[0,0,0],[0,0,0]],[[1,0,0],[0,0,0],[0,0,0]]],I=[[1,0,0],[0,1,0],[0,0,1]],Z=I.map(r=>r.map(()=>0)),tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),dual=(K,X)=>mm(mm(tr(K),X),K),L=X=>N.map(K=>dual(K,X)).reduce(ad),active=X=>X.slice(1).map(r=>r.slice(1)),trace=A=>A[0][0]+A[1][1],det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],gap=A=>Math.hypot(A[0][0]-A[1][1],2*A[0][1]),score=A=>[A.reduce((s,x)=>s+(trace(x)+2*Math.sqrt(Math.max(0,det(x))))/4,0),A.reduce((s,x)=>s+(trace(x)-gap(x))/2,0)];
+let X=[I],values=[];
+ const nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg)));
+ nearM(ad(L(I),dual(S,I)),I,'all stopped outcomes complete including second-entry abort');
+for(let n=1;n<=64;n++){
+ let Y=Array.from({length:n+1},(_,j)=>ad(j<X.length?L(X[j]):Z,j?dual(S,X[j-1]):Z));X=Y;
+ nearM(X.reduce(ad),I,'all repeated branch charge effects conserve complete input');
+ const Q=active(X[0]);nearM(Q,[[2/3+Math.pow(4,-n)/3,1/6],[1/6,3/8+4/15*Math.pow(4,-n)+Math.pow(9,-n)/40]],'exact no-survivor fixed-point and transient coefficients');
+ const Sx=score(X.map(active));test(Sx[1]<=1-Math.sqrt(113)/24+1e-12,'depth-independent exact heralding obstruction');
+ test(Sx[0]<1,'phase-unknown deterministic logical recovery not restored');
+ if([1,2,3,4,8,16,32,64].includes(n))values.push({n,score:score(X.map(active)),zero:active(X[0]),all:active(X[n])});
+}
+
+ let sep=[L(L(I)),L(dual(S,I)),dual(S,L(I)),dual(S,dual(S,I))].map(active);
+ nearM(sep[0],[[11/16,1/6],[1/6,127/324]],'two loss charge exact');
+ nearM(sep[1],[[1/16,0],[0,17/324]],'loss first survivor second charge exact');
+ nearM(sep[2],[[3/16,-5/72],[-5/72,67/324]],'survivor first loss second charge exact');
+ nearM(sep[3],[[1/16,-7/72],[-7/72,113/324]],'two survivor charge exact');
+ let ind=score(sep),shared=score([sep[0],ad(sep[1],sep[2]),sep[3]]);
+ near(ind[0],.922134339082604,'independent occurrence phase fidelity');
+ near(ind[1],.5291078720595341,'independent occurrence phase exact heralding');
+ near(shared[0],.9238398064541952,'same phase occurrence fidelity');
+ near(shared[1],.5346357508841435,'same phase occurrence exact heralding');
+ test(shared[1]>ind[1]&&shared[0]>ind[0],'true shared phase collective recovery advantage');
+ let v=values.at(-1);
+ near(v.score[0],.9211208956726794,'64-occurrence numeric fidelity');
+ near(v.score[1],.5221095973114732,'64-occurrence numeric heralding');
+ counts.repeatedSamePhaseRecordControls=64;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
