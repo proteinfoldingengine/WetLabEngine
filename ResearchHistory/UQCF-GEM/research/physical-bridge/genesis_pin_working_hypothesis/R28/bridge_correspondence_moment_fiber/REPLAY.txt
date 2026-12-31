@@ -1,0 +1,4 @@
+checks [('alternate_inverse_recovery', 16), ('annulus', 34), ('circle', 34), ('density', 34), ('designated_match', 34), ('identity_fails_designated_map', 1), ('inner_radius', 3), ('inverse_recovery', 16), ('map_error_operator', 34), ('map_error_weighted', 34), ('mixed_c', 34), ('mixed_d', 34), ('native_expansion', 34), ('nonstationary_rejected', 1), ('outer_C', 13), ('outer_D', 13), ('pointwise_identity', 16), ('relabel', 2), ('silent_density', 1), ('silent_native', 3), ('unitarity', 34), ('witness', 2)]
+matrix units changed by selected correspondence 16
+matrix units distinguishing silent phase 8
+PASS
