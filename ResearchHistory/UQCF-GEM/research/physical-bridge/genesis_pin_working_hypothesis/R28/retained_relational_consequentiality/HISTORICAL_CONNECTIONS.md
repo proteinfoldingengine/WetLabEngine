@@ -126,6 +126,12 @@ This is another precise connection between the old exchange, receiver, Julia and
 
 This is a further constructive connection between old mechanisms; the physical shared label frame, operation selection, coherent availability and actual matched echo invocation are still conditional. It does not prove native physical initiation.
 
+### M. An original balanced raw ray supplies a same-occurrence Fourier reference (§74)
+
+[The new source-specific result](https://github.com/proteinfoldingengine/WetLabEngine/blob/b9ba29a7478c1c3a65e68dcbd95292bd4961a5ed/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) connects the original PR348 N1 loss ray, the entry Julia guard, the original Q1/P1 sharp events and the old Fourier reference. On the actual balanced N1 guarded pair, the old carrier's Q1 and P1 branches produce orthogonal unknown-phase reference rays |+_z> and |−_z> in the same record, each with one-half probability. They exactly mirror the corresponding pointer Fourier projectors on that joint state. The original N2 raw source is a rejecting control: its unequal entry weights make the corresponding logical mirror noncontractive and the reference rays nonorthogonal.
+
+This is conditional same-occurrence source access, not an externally prepared phase reference or a reusable Fourier unitary. The reference tracks its own guard phase, so a subsequent relative comparison requires the earlier physical record to remain available. The original complete stopped receiver has not been shown to apply the sharp carrier event to both guarded supports.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -137,7 +143,7 @@ This is a further constructive connection between old mechanisms; the physical s
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test whether the original process-phase and record geometry establish the shared physical Fourier label frame and actually require the matched echo operations. The old coherent composition now removes the even-phase barrier mathematically, but a chosen word and frame must not be counted as native.
+The next investigation should test original coherent history access to an earlier balanced source reference across a subsequent guard in the same source family. The original same-occurrence projector read now determines its phase basis conditionally, but no reusable Fourier operation or physically required recurrence is yet established.
 
 ## 4. Evidence and scientific interpretation
 
