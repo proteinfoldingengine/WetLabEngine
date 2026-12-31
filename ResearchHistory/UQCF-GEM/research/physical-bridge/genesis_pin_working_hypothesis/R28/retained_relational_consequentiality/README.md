@@ -3953,3 +3953,68 @@ The two distinct historical constructions clarify a common pattern. In v15.15 th
 **Premise ledger:** DERIVED: exact old two-coordinate normalized token block and coherence; marker exclusive to carrier z, exact old Q0 gain and K2 loss; old record and carrier reconstruct prior populations and exchange magnitude even with unknown strength; original intact-writer block is exactly silent. CONDITIONAL: historical q in span(x,z), supplied original selected pair and original exchange/receiver invocation, physical access to the token/receiver coordinates. RULED OUT: the old token reconstructs every arbitrary carrier coherence; the actual intact unread writer gives a nonzero response to this exchange; marker evidence requires a separate post-exchange write in this model. NOT_DERIVED: native selected-pair formation, compulsory occurrence or receiver-owned read access. No new primitive law or general physical initiation is established.
 
 **Verification:** 360 original weak-source/phase-plane controls, exact focused branch and token normalization, 32 phase-family exchanges, three intact-writer strengths, adverse orthogonal-carrier controls. New section 14,639 numerical assertions PASS; cumulative expected 5,608,762 assertions (full immutable replay below). No external review or archived Python runtime replay.
+
+
+## 97. An actual original coherent continuation opens the intact writer without selecting a weak ray (2026-12-31 20:07 UTC)
+
+Sec.96 established that the actual PR358 intact isometry has zero amplitude on both original exchange coordinates. Its old focused positive result therefore required a selected weak ray. Test the first unsupported selection arrow using only the [original intact writer and rank-one exchange](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), the [prior archive's original event projectors](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py), and the [actual complete stopped receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py). Take the original intact writer on the original mixed source, not the selected conditional pair. Insert one complete original carrier-local receiver before R, retaining the original token and all coherent outcome branches. This is an explicit conditional composition of existing operations, not a claim that the historical source code schedules this interface.
+
+### Exact opening without a supplied ray or selected receiver outcome
+
+In the notation of Sec.96 let h=sqrt(kappa), k=(sqrt(3−8 kappa)−h)/3. The intact original writer has matrix elements
+
+    V_(i,j,c),d = h delta_id delta_jc + k delta_ij delta_cd.
+
+Write the old five receiver Kraus legs L_j as
+
+    Q0, Q1 P0, Q2 P1 P0, Q0 P2 P1 P0, P0 P2 P1 P0,
+
+where the original normals are z, (z+x)/sqrt(2), (z+x+u)/sqrt(3). Put W_j=(I_token tensor L_j)V. The two rows that determine the original exchange are then exactly
+
+    (W_j)_a,d = h delta_ud (L_j)_zx,
+    (W_j)_b,d = h delta_zd (L_j)_ux,
+
+where a=|u,x,z> and b=|z,x,u>. For the actual five original legs, the row elements (L_j)_zx are (0,1/2,0,−1/2,0) while every (L_j)_ux=0. The exact unread complete receiver therefore produces population
+
+    m = (kappa/2) rho_uu
+
+on a and absolutely none on b, for EVERY original input density rho. Because R exchanges a,b, applying it now transfers that entire population. The order is consequential: R V=V before the old receiver, while R after the complete receiver changes the old carrier populations by
+
+    Delta sigma_zz = −m,
+    Delta sigma_uu = +m,
+    Delta sigma_xx = 0.
+
+This direction is OPPOSITE the original selected-pair response of Sec.96. It is crucial that the original old full receiver includes BOTH contributing stopped outcomes, j=1 and j=3, each with weight kappa rho_uu/4 in the exchange coordinate. Neither is chosen, and no weak ray q is prepared, read or selected at all. The exact result holds at any original eta for which kappa>0, not only on a chosen pure source.
+
+The original subsequent old K2 effect |u><u|/3 therefore gains m/3. For the actual original PR358 pre-event mixed carrier source rho_uu=5/14, eta=1/2 yields kappa=1/24, and
+
+    m = 5/672 = 0.00744047619047619,
+    old K2 probability with R before receiver = 85/1296 = 0.06558641975308642,
+    old K2 probability with R after receiver  = 85/1296 + 5/2016
+                                               = 0.06806657848324514.
+
+The signal is small (0.248015873 percentage points) but exact and positive, with no selective weak-ray calculation. The original old token a_t probability loses precisely m and the b_t probability gains m. For the historical source rho_zz=0, b_t was absent throughout the original intact writer and its carrier-local receiver, so b_t after R is itself a perfectly exclusive new token marker with probability m: that marker implies carrier u, hence subsequent joint (b_t,K2) probability m/3. Again no special marker-writing invocation follows R. The occurrence would be consequential to the existing receiver if the old token and carrier are jointly retained and R is actually invoked. The relevant token-coordinate projection is mathematically available in the same original basis; native physical access to it is not established.
+
+### The first TWO legal stopped projector stages suffice; the first alone is silent
+
+This does not require the entire old five-leg receiver to open the line. After its first complete stage the two legs are Q0 and P0: neither has a z,x or u,x element, and R still fixes the whole result. The first two original stages have the complete, UNSELECTED three-leg prefix
+
+    Q0, Q1 P0, P1 P0.
+
+Now the z,x elements are (0,1/2,−1/2) and all u,x elements remain zero. Its squared total is already 1/2. Hence after this shortest complete stopped prefix the same exact carrier gain m is available; completing the later old stages does not increase its diagonal gain. This is a specific earliest nonzero prefix in the fixed historical order, rather than a search that inserts an arbitrary selected operation. It still presupposes that the existing receiver prefix is invoked on the intact writer and that the same old record accompanies its output into R.
+
+### Preservation is exact with the original coherent outcome record, not by erasing it
+
+Because the sum of L_j† L_j is I, the coherent stack W=sum_j |j> tensor W_j on the old five-outcome register obeys W†W=I on the original three-dimensional input. Applying R without selecting ANY register coordinate preserves this full isometry. The original input, including its coherence, is recoverable by the mathematical adjoint on the occupied code. The preceding two-stage prefix likewise admits the original three-label coherent stopped representation. This uses the previously archived coherent outcome-register construction, not an assertion that a new physical record dimension is intrinsically generated.
+
+If the WHOLE receiver outcome register is instead discarded, exact universal input recovery cannot be claimed. In fact the single Knill-Laflamme necessary condition for j=0 fails on the intact writer code:
+
+    W_0† W_0 = (1−3 kappa) Q0 + kappa I,
+
+which is not scalar at the original strengths. This follows directly by summing the original writer matrix entries and distinguishes preserving total probability from preserving all input quantum information. Also the five stopped L_j are linearly independent: the minor with matrix-entry rows (z,z),(x,x),(z,x),(x,u),(u,u) has absolute determinant 1/12. The map L -> (I_token tensor L)V is injective for h>0, since any row with i!=j equals h L_cj delta_id. Thus the exact full unread map on the original input has Choi rank five, and needs a pure complementary record of at least five dimensions to retain that specified channel coherently; the old five-label register suffices. This is the exact model-specific retention cost, not a new fundamental dimension requirement. The original three-stage prefix representation is a shorter conditional construction.
+
+The scientific change relative to Sec.96 is narrow but real: **a supplied weak-ray selection is no longer necessary** to produce the already existing R consequence and its quantitative old token marker. Instead the original stopped receiver can supply the previously missing amplitude using all of its branches. This moves the earliest unresolved physical arrow to its actual receiver invocation and coherent token/carrier custody, rather than assuming the selected weak-ray preparation. It does not resolve the first-actor problem: the intact writer alone still permits identity, and no mathematical preservation requirement demonstrated here demands that the receiver prefix, R, or its later read actually be invoked.
+
+**Premise ledger:** DERIVED: exact unselected original intact-writer opening m, sign-reversed population transfer and old K2 signal; exclusive old marker on actual source; first complete stopped stage silent and second sufficient; full coherent global isometry; exact unread recovery obstruction and full-map complementary rank five. CONDITIONAL: actual initial old writer, original receiver prefix action/ordering on the carrier with token custody and coherent declared outcome record, R invocation and later read. RULED OUT: selected weak ray is necessary for every consequence of this original exchange; selecting one favorable old receiver outcome is necessary for this signal; discarding all old receiver outcome information guarantees exact universal recovery. NOT_DERIVED: the native physical action enabling the receiver on the intact writer, custody, or compulsory occurrence. Next: determine whether the earlier archived source already enforces this carrier-local prefix as part of an actual native continuation of its intact writer, rather than grafting together two standalone calls. If not, seek an inherited joint informational relation that requires the prefix, without adding a physical trigger or selection.
+
+**Verification:** exact original five-leg and prefix formulas, full-input writer/isometry identities, 48 arbitrary-input and actual-source cases at three strengths, all five stopped outcomes, token and carrier marginals, order controls, exact Kraus-rank minor and original-code error-correction obstruction. New 141,886 assertions PASS; cumulative expected 5,750,648 assertions pending immutable full replay. No historical Python runtime replay or external independent review.
