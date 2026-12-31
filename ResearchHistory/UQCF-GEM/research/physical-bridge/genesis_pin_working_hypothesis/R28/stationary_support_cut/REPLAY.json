@@ -1,0 +1,50 @@
+{
+  "collections": 1943,
+  "cases": 49699,
+  "feasible": 26807,
+  "infeasible": 22892,
+  "partitionChecks": 745485,
+  "cutChecks": 795184,
+  "coarseningChecks": 153529,
+  "histogram": {
+    "0": 14463,
+    "1": 10986,
+    "2": 1352,
+    "3": 6
+  },
+  "weightedCases": 124,
+  "graphCases": 491520,
+  "matrixUnits": 9,
+  "identityRecords": 5,
+  "relabel": 6,
+  "silent": 2,
+  "moved": [
+    true,
+    false,
+    true,
+    true,
+    false
+  ],
+  "d2": [
+    [
+      4,
+      4
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      16,
+      25
+    ],
+    [
+      0,
+      1
+    ]
+  ]
+}
