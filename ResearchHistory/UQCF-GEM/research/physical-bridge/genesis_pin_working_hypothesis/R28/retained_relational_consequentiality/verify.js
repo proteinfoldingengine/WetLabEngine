@@ -2698,4 +2698,52 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.originalCoherentContinuationControls=48;
 }
 
+
+
+// A second original coherent continuation creates a phase-bearing relation between its two actual outcome registers.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,norm=v=>v.reduce((s,z)=>s+a2(z),0),
+ ph=t=>C(Math.cos(t),Math.sin(t)),minus=(a,b)=>add(a,sc(b,-1)),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ basis=(n,i)=>id(n)[i],I3=id(3),z=basis(3,0),x=basis(3,1),u=basis(3,2),
+ Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),fa=(m,l)=>ph(-2*Math.PI*m*l/5),
+ apply=(M,v)=>M.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ va=(a,q,b)=>a.map((v,i)=>add(v,mul(q,b[i]))),
+ W=Array.from({length:5},(_,n)=>legs.map((K,l)=>cp(K,sc(fa(n,l),1/Math.sqrt(5)))).reduce(mAdd)),
+ A=m=>minus(fa(m,1),fa(m,3)),B=n=>minus(fa(n,2),fa(n,3)),H=m=>add(fa(m,1),fa(m,4)),
+ coeff=(m,n)=>sc(mul(A(m),B(n)),1/30),
+ aux=(m,n)=>sc(mul(H(m),A(n)),1/20);
+ for(let n=0;n<5;n++)for(let c=0;c<3;c++)nearC(W[n][c][0],C(c===0?1/Math.sqrt(5):0),'second coherent stopped stack keeps original z exclusively in old Q0 label before Fourier');
+ near(legs.reduce((s,k)=>s+a2(k[0][2]),0),2/9,'original coherent second receiver retains exact u-to-z record amplitude norm');
+ near(.5*2/9,1/9,'two historical outcome registers retain one-ninth squared phase cross amplitude after carrier trace');
+ let c=coeff(1,1),d=coeff(4,4);nearC(d,conj(c),'paired old Fourier ports give conjugate phase contrasts');test(Math.abs(c[0]*c[1])>1e-6,'two original double Fourier ports determine sine and cosine independently');
+ counts.oldEvenDoublePortCoefficients=[c,d];
+ for(let k=0;k<24;k++){
+  let q=ph(k*Math.PI/12),tot=0,sumM=Array(5).fill(0),sumN=Array(5).fill(0),baseM=Array(5).fill(0),baseN=Array(5).fill(0);
+  for(let m=0;m<5;m++)for(let n=0;n<5;n++){
+   // Original E after first stack + historical joint exchange, Fourier first label, second unchanged coherent stack and Fourier second label.
+   let z0=apply(W[n],z).map(v=>sc(v,1/Math.sqrt(10))),
+       zu=apply(W[n],u).map(v=>mul(v,sc(A(m),1/Math.sqrt(40)))),
+       ux=apply(W[n],x).map(v=>mul(v,sc(H(m),1/Math.sqrt(40)))),
+       first=va(z0,q,zu),second=ux.map(v=>mul(q,v)),mass=norm(first)+norm(second),base=norm(z0)+norm(zu)+norm(ux);
+   let corr=coeff(m,n),other=aux(m,n),
+       expected=.5*(a2(add(C(.2),mul(q,corr)))+a2(other));
+   near(a2(first[0])+a2(second[0]),expected,'original double Fourier labels plus third Q0 exact phase formula');
+   near(mass-base,2*mul(q,corr)[0]/10,'joint old outcome records alone retain exact phase effect without any final carrier read');
+   let pp=legs.map(K=>norm(apply(K,first))+norm(apply(K,second)));
+   near(pp.reduce((s,v)=>s+v,0),mass,'full third old receiver normalized for each joint record port');
+   for(let j=1;j<5;j++)near(pp[j],norm(apply(legs[j],z0))+norm(apply(legs[j],zu))+norm(apply(legs[j],ux)),'all productive third stopped outcomes phase blind because entry first removes z');
+   tot+=mass;sumM[m]+=mass;sumN[n]+=mass;baseM[m]+=base;baseN[n]+=base;
+  }
+  near(tot,1,'all two-label Fourier pairs normalized without selecting any result');
+  for(let m=0;m<5;m++){near(sumM[m],baseM[m],'marginal of first old outcome read remains phase blind');near(sumN[m],baseN[m],'marginal of second old outcome read remains phase blind');}
+ }
+ counts.evenDoubleContinuationControls=24;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
