@@ -1277,4 +1277,33 @@ for(let strength of [.1,.5,1]){
  counts.nativeFourierStoppedOrientationControls=8;
  }
 
+
+ // Original writer phase_gauge applied to the §48 exact conclusive read.
+ {
+ const plus=[[3,-2],[3,0],[0,2]],minus=[[3,0],[1,-2],[2,2]],phase=x=>C(Math.cos(x),Math.sin(x)),
+ prob=(rows,a,b,k=2)=>{const ds=[C(1),phase(a),phase(b)];let r=[0,1].map(j=>rows.reduce((s,row,i)=>add(s,sc(mul(ds[i],phase(-k*i*Math.PI/2)),row[j])),C()));return r.reduce((s,x)=>s+x[0]**2+x[1]**2,0)/576;};
+ for(let j=0;j<24;j++)for(let k=0;k<24;k++){
+  let a=j*Math.PI/12,b=k*Math.PI/12,A=Math.cos(a),B=Math.cos(b),C0=Math.cos(b-a),f=prob(plus,a,b),r=prob(minus,a,b);
+  near(f,(26-18*A-8*B)/576,'exact forward phase-dependent probability');
+  near(r,(22-6*A+12*B+4*C0)/576,'exact reverse phase-dependent probability');
+  near(r-f,(-1+3*A+5*B+C0)/144,'exact common-phase contrast');
+  near([0,1,2,3].reduce((s,l)=>s+prob(plus,a,b,l),0),13/72,'unread Fourier invariant forward');
+  near([0,1,2,3].reduce((s,l)=>s+prob(minus,a,b,l),0),11/72,'unread Fourier invariant reverse');
+ }
+ near(prob(plus,Math.PI/2,Math.PI/2),13/288,'coherent common loss phase counterexample forward');
+ near(prob(minus,Math.PI/2,Math.PI/2),13/288,'coherent common loss phase counterexample reverse');
+ for(let j=0;j<2;j++){
+  near(plus[0][j]-plus[1][j]+plus[2][j],0,'forward K1 pointer null relation');
+  near(minus[0][j]-minus[1][j]-minus[2][j],0,'reverse K1 pointer null relation');
+ }
+ const L=[[1/3,0],[1,1]], // exact relation under pointer sign flip computed below directly
+ A=plus.map(r=>r.slice()),B=minus.map((r,i)=>r.map(x=>i===2?-x:x));
+ // The two rank-two ranges coincide after flipping third pointer coordinate.
+ // Solve from rows 1 and 2: A1 * X = B1, A2 * X = B2.
+ const X=[[1/3,-2/3],[-1,-1]];
+ near(X[0][0]*X[1][1]-X[0][1]*X[1][0],-1,'invertible K1 postselected range relation');
+ for(let i=0;i<3;i++)for(let j=0;j<2;j++)near(A[i].reduce((s,x,k)=>s+x*X[k][j],0),B[i][j],'gauge-flipped pointer support equality');
+ counts.writerGaugePhaseGridControls=576;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
