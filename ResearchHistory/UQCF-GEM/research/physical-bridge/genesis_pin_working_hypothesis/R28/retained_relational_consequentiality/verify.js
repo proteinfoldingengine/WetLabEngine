@@ -2074,4 +2074,38 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.guardReturnSourceReferenceControls=2880;
 }
 
+
+// Ordinary guarded source versus exact original qutrit writer token as quantum program.
+{
+ const C0=C(),C1=C(1),I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),A=[[C1,C0,C0],[C0,C0,C0],[C0,C0,C0]],P=mSub(I,A),Z=I.map(r=>r.map(()=>C())),
+ conj=z=>C(z[0],-z[1]),cp=(M,z)=>M.map(r=>r.map(x=>mul(x,z))),ph=t=>C(Math.cos(t),Math.sin(t)),
+ nearM=(L,R,s)=>L.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],R[i][j][0],s);near(v[1],R[i][j][1],s);})),
+ rd=M=>M[0].map((_,j)=>M.map(r=>conj(r[j]))),
+ rect=(blocks)=>blocks[0].map((_,i)=>blocks.flatMap(B=>B[i])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>add(s,mul(x,B[k][j])),C()))),
+ apply=(blocks,zs)=>blocks.map((B,i)=>cp(B,zs[i])).reduce(mAdd),
+ out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ inner=(a,b)=>a.reduce((s,x,i)=>add(s,mul(conj(x),b[i])),C()),norm2=v=>v.reduce((s,z)=>s+z[0]**2+z[1]**2,0);
+ const ordinary=[A,P],token1=[A,P,Z],token2=[Z,A,P],K=rect(ordinary),T1=rect(token1),T2=rect(token2);
+ nearM(mm(K,rd(K)),I,'ordinary coherent-return program success contraction');
+ const PI=mm(rd(T1),T1),PJ=mm(rd(T2),T2);
+ for(let i=0;i<9;i++)for(let j=0;j<9;j++){const exp=(i===j&&((i<3&&i===0)||(i>=3&&i<6)||(i>=6&&i!==6)))?1:0;near(add(PI[i][j],PJ[i][j])[0],exp,'old token two success effects form positive contraction');}
+ const e0=[C1,C0,C0],e1=[C0,C1,C0],Q0=mSc(mAdd(out(e0,e0),out(e1,e1)),1/2),Qm=mSc(out(e0,e1),1/2),Qp=mSc(out(e1,e0),1/2),
+ Gblocks=[mSc(Qm,Math.SQRT2),mSc(Q0,Math.SQRT2),mSc(Qp,Math.SQRT2)],GP=rect(Gblocks);
+ nearM(mm(GP,rd(GP)),mSc(Q0,2),'sharp projector token program contraction');
+ const tokenM=mSc(Qm,2/Math.sqrt(3)),tokenP=mSc(Qp,2/Math.sqrt(3)),tokenC=mSc(mSub(mSc(Q0,6),I),1/(3*Math.sqrt(3)));
+ near(norm2(tokenM.flat()),1/3,'actual token negative Fourier norm');near(norm2(tokenP.flat()),1/3,'actual token positive Fourier norm');near(norm2(tokenC.flat()),1/3,'actual token zero mode norm');
+ for(let t=0;t<48;t++){
+   let z=ph(t*Math.PI/24),Q=mAdd(Q0,mAdd(cp(Qm,conj(z)),cp(Qp,z))),L=mAdd(cp(A,conj(z)),P),modes=[sc(conj(z),1/Math.sqrt(3)),C(1/Math.sqrt(3)),sc(z,1/Math.sqrt(3))];
+   nearM(mAdd(tokenC,mAdd(cp(tokenM,conj(z)),cp(tokenP,z))),mSc(mSub(mSc(Q,6),I),1/(3*Math.sqrt(3))),'actual original qutrit selected token Fourier coefficients');
+   nearM(apply(ordinary,[C(Math.SQRT1_2),sc(z,Math.SQRT1_2)]),cp(L,sc(z,Math.SQRT1_2)),'single ordinary program achieves exact return half probability');
+   nearM(apply(token1,modes),mSc(L,1/Math.sqrt(3)),'actual token first return success');
+   nearM(apply(token2,modes),cp(L,sc(z,1/Math.sqrt(3))),'actual token second return success');
+   nearM(apply(Gblocks,modes),mSc(Q,Math.sqrt(2/3)),'old token achieves exact guarded projector at two thirds coefficient');
+   for(let i=0;i<3;i++)for(let j=0;j<3;j++){let R=out(I[i],I[j]),V=apply(token1,modes),W=apply(token2,modes);
+     nearM(mAdd(mMul(mMul(V,R),rd(V)),mMul(mMul(W,R),rd(W))),mSc(mMul(mMul(L,R),rd(L)),2/3),'two token successes recover exact return CP map on all units');}
+ }
+ counts.ordinaryVsTokenGuardProgramControls=48;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
