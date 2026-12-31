@@ -319,4 +319,27 @@ for(let strength of [.1,.5,1]){
  }
 }
 
+
+// Full-covariant atomic phase family, unread erasure and phase-robust coarse signal.
+{
+ const lo=(5-Math.sqrt(5))/8,hi=(5+Math.sqrt(5))/8;
+ for(const strength of [lo,.5,2/3,hi]){
+  const aa=Math.sqrt(1+3*strength),bb=Math.sqrt(1-strength),min=1-(aa+bb)**2/5;
+  test(min<=TOL,'atomic unread zero feasible on derived interval');
+  if(strength===lo||strength===hi)near(min,0,'exact zero-erasure interval endpoint');
+ }
+ const aa=Math.sqrt(2.5),bb=Math.sqrt(.5),theta=Math.acos((aa*aa+bb*bb-5)/(2*aa*bb));
+ near(1-(aa*aa+bb*bb-2*aa*bb*Math.cos(theta))/5,0,'atomic zero unread at half strength');
+ let baseGap=null;
+ for(const phase of [0,.5,theta,Math.PI]){
+  const Re=aa*Math.cos(phase)-bb,C2=aa*aa+bb*bb-2*aa*bb*Math.cos(phase),l=1-C2/5,k=3*eta/16,g=3*bb*Re/32+C2/64;
+  near(l*k-g,C2*(5-6*eta)/160,'phase-robust conditional sign coefficient');
+  const f=x=>.5*(1+(-6/7)*(l/2+g*x)/(.5+k*x));
+  const gap=Math.abs(f(deltas[3][2])-f(deltas[3][3]));
+  if(phase===0)baseGap=gap;
+  test(gap>=baseGap-TOL,'root phase minimizes conditional sign contrast in atomic family');
+  if(phase===theta)test(gap>0,'coarse conditional consequence survives complete unread erasure');
+ }
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
