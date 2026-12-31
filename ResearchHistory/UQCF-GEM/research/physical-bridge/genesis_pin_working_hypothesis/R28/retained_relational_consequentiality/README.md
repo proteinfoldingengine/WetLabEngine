@@ -906,3 +906,56 @@ The fine event POVM on a minimal pure environment consists of rank-one densities
 **Disposition:** DERIVED: a no-intermediate-system-read environmental witness of the existing intermediate D expectation, an exact positive two-record covariance in the specified pure completion, and incompatibility of that sharp witness with exact simultaneous fine outcome registration. CONDITIONAL: two actual weak occurrences, a pure minimal coherent realization of their unread channels and access to its indicated record effects. RULED OUT: counting the deferred coherence read and complete fine ray label as freely coexisting compatible measurements on that minimal environment. NOT_DERIVED: native completion/record accessibility, selection of the two occurrences, or an explanation of physical initiation. Next: determine the greatest compatible unsharp version of the environmental witness available through the original fine event law, or locate a natively preserved relative observable that avoids needing both incompatible reads.
 
 **Numerical controls:** 9,268 assertions PASS, including 24 deferred-environment controls verifying the exact unread channel against the canonical Pauli completion, plus connected correlation identities for all four sources. Maximum residual 1.77×10⁻¹⁴. No original runtime replay or independent review claimed.
+
+
+## 33. Unreviewed continuation — no pure compatible coherence read, but native fine records retain the correlation
+
+**Added December 31, 2026, 04:01 UTC.** Section 32 constructed a deferred environmental central-coherence witness X_D, then proved its sharp binary read is incompatible with simultaneous exact fine-ray outcome registration. Determine whether attenuating X_D makes it a postprocessing of the original fine POVM, and whether the physical input dependence of the correlation can nevertheless be retained without that extra read.
+
+Work in the full four-dimensional carrier minimal pure complement for the *nonzero strength* archived root weak channel. Let the normalized operator basis contain I and D and three traceless Hermitian directions in each central sector, normalized to squared Hilbert–Schmidt norm four. The rest consists of the eight off-sector matrix directions. From the archival amplitude bI+cQ, the canonical fine environment rank-one effect density has coordinate vector v(Q) with scalar coordinate v_0=1 and traceless coordinate v_j=√5 Tr(U_j†Q), up to conventional conjugation. Indeed the amplitude coefficient on U_j is c Tr(U_j†Q)/4 and the corresponding minimal Kraus weight is p=c²/80; the identity amplitude coefficient b+c/4=√p_0. In particular v_D=√5 s where s=Tr(DQ)=2y−1, y=Tr(C_+Q).
+
+A bounded signed classical postprocessing of the fine POVM has observable
+```text
+H_f = ∫ f(Q)|v(Q)><v(Q)| dμ(Q),     −1≤f≤1.
+```
+Its compatible two-outcome effect is (I+H_f)/2. This form is necessary because any joint effect beneath a rank-one fine POVM density is proportional to it. To approximate a target κ X_D, 0≤κ≤1, average f and the corresponding observable over the two central-sector unitary groups, which fix the target. Antisymmetrize under sector interchange (which reverses the target). These norm-contractive averages leave an odd function f(s)=−f(−s) without increasing the worst-case operator error. They preserve the bound |f|≤1. For Haar rays in dimension four, s has density 3(1−s²)/4 on [−1,1].
+
+### Exact one-parameter compatible family after symmetry averaging
+
+Put M=E[f(s)s]. Then |M|≤E|s|=3/8, with either extreme attained by the original sign grouping. All values in the interval are attained by scaling that grouping. Conditional traceless components in the plus sector are √10 y times a uniform Bloch direction, whose second moment is I_3/3, and analogously in the minus sector. Since E[f(s)y²]=M/2, E[f(s)(1−y)²]=−M/2, and E[f(s)y(1−y)]=0, the exact averaged postprocess observable is
+```text
+H_f = M [ √5 X_D + (5/3)(Π_tr+ − Π_tr−) ].
+```
+The scalar diagonal entries vanish by odd symmetry, and the off-sector blocks vanish by the relative phase average and odd moment. The three-dimensional projectors Π_tr± act on the two sector-diagonal traceless amplitude spaces, not on separately prescribed physical subsystems. This reproduces §22's H spectrum for the maximal sign grouping: scalar eigenvalues ±3√5/8, traceless eigenvalues ±5/8 each threefold, eight zeros.
+
+Consequently no nonzero pure κ X_D, **even arbitrarily attenuated**, can be a postprocessing of the fine POVM: after averaging it would require (5/3)M=0 and √5 M=κ simultaneously. This strengthens §32's sharp incompatibility to all nonzero visibilities of the isolated coherence direction.
+
+There is also a sharp quantitative approximation limit. Scalar and traceless blocks are disjoint, so
+```text
+min_f ||H_f − κ X_D||_∞
+ = min_{|M|≤3/8} max(|√5 M−κ|, (5/3)|M|)
+ = κ (5/3)/(√5+5/3).
+```
+The minimizer M=κ/(√5+5/3) is feasible for the whole κ∈[0,1], and can be realized by scaled sign(s). At κ=1 the observable error is about 0.42705 (half that for the associated binary effects). The competing terms are inevitable; the optimization is a diagnostic bound on available statistics, not a dynamical law.
+
+### The native fine statistics themselves retain the input dependence
+
+Operator incompatibility is stronger than necessary for predicting the physical inputs of the inherited channel. Directly integrating its fine effects E_Q=(1−η)I+4ηQ shows for each odd invariant score:
+```text
+∫ f(s) Tr(E_Q τ) dμ(Q)=η M Tr(Dτ).
+```
+Indeed ∫ f Q=(M/4)D. The maximal source-contrast coefficient is k=3η/8, attained by the original central sign grouping, without a pure X_D measurement. This is exactly the §32 witness's input dependence (with coefficient k instead of S). The additional traceless-sector terms are unavoidable as operators on arbitrary environmental states; they do not prevent correct prediction of this restricted physical-input statistic.
+
+Hence for the actual two consecutive fine instruments, using only their original fine outcome law and grouping the two occurrences' recorded ray identities by central sign, the exact native statistical correlation is
+```text
+E[h_1 h_2]=k_1 k_2,          k_i=3η_i/8,
+E[h_1]=k_1 δ,               E[h_2]=k_2 λ_1 δ,
+Cov(h_1,h_2)=k_1 k_2(1−λ_1 δ²).
+```
+Here h_i=sgn(Tr(DQ_i)), δ=Tr Dρ, and initial ρ is block-diagonal in the two central sectors. The first equation follows from applying the second signed effect integral k_2 D to the first signed state difference Δ_1 of §20, for which Tr(DΔ_1)=k_1. Equivalently, all four joint probabilities are [1+a k_1 δ+b k_2 λ_1 δ+ab k_1 k_2]/4 for a,b∈{−1,+1}. At η_1=η_2=.5 the native sign correlation is 9/256=.03515625, with sign agreement probability 265/512=.517578125. This is slightly stronger than the .0339191 deferred isolated-coherence witness at those strengths. It persists for balanced δ=0. There is no need to insert an intermediate system read or introduce the extra environmental measurement of §32 to obtain this statistical prediction.
+
+These are event-law predictions about the joint outcomes of two specified occurrences. They do not claim the actual physical system realizes the central grouping or carries a receiver-owned record of the ray labels. The exact selected two-word collision of §30 is not undone by a statistic requiring access to those labels, and the archived caller still does not use the likelihood as a feedback signal or derive an outcome selection rule. This distinction preserves the supplied-premise audit.
+
+**Disposition:** DERIVED: the exact symmetry-reduced compatible postprocessing family; no nonzero pure X_D read at any visibility; sharp operator approximation bound; exact two-record central-sign correlation directly from original fine outcomes, including balanced source. CONDITIONAL: two actual root weak occurrences and native fine outcomes made available as records. RULED OUT: treating an attenuated isolated environmental coherence read as an exact postprocessing of the unchanged fine POVM, or inferring a physical feedback mechanism from joint statistics. NOT_DERIVED: intrinsic availability of the outcome relation or first actor. Next: investigate whether this native outcome correlation actually changes the original subsequent state law in a way not reducible to ordinary Markov retention, without supplying a retained fine label or new feedback coupling.
+
+**Numerical controls:** 10,343 assertions PASS, including 804 grid comparisons against the analytical minimax optimum and joint coarse probabilities/covariance for three strengths on each occurrence and all four source states. Maximum residual 1.77×10⁻¹⁴. Analytic derivation exact; no historical runtime replay or peer review claimed.
