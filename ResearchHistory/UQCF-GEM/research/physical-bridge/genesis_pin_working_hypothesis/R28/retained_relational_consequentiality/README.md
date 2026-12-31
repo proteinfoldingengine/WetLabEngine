@@ -2622,3 +2622,61 @@ This identifies a genuinely source-dependent alternative to handing the same Jul
 **Premise ledger:** DERIVED: original pre/post coherent source ray relationship determines the exact cross partial isometry, source-derived nonorthogonal midpoint and old canonical-return composition; uniqueness on the occupied code given existing live-plane and source-ray nondisturbance; exact failure of this route when the old guarded source is dephased. CONDITIONAL: actual coherent guarded ray G as an accessible operator (not just a known/prepared density), original source/label relationship and availability/enactment of existing projectors and canonical transport. RULED OUT: deriving the return phase from separated source populations or directly transporting the orthogonal endpoints by the old transport formula. NOT_DERIVED: the physical old record law makes the guarded ray projectively accessible and requires those exact relational operations to happen. Next: trace the inherited actualization rule for its treatment of an already produced pure state as an accessible *projector*; try to derive projector ownership from its existing quantum relationship rather than insert a state-dependent measurement. The remaining source-to-operation arrow is specifically G as an actually usable operand.
 
 **Verification:** 2,880 original-ray, unknown entry-phase and partial-coherence controls; exact operator product, source midpoint projector, pair of old canonical transports, active-plane preservation, correct entire occupied-code return and alpha=0 adverse control. Cumulative 983,292 assertions PASS; maximum residual 1.77×10⁻¹⁴. Primary source inspected; no historical runtime replay or independent review.
+
+
+## 70. An ordinary retained ray and the original quantum writer token have different operational power (2026-12-31 14:45 UTC)
+
+The source-determined return of Sec.69 requires the guarded ray G as an available operator. The original [weak_ray.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/weak_ray.py) explicitly validates and accepts a supplied rank-one projector. It does not accept an unknown quantum specimen and turn it into a projector operation. However the actual [PR358 paired writer](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py) uses a nine-dimensional operator-valued token in the original qutrit eigenframe. The code checks that the selected weak occurrence retains that same physical token together with its carrier; the token contains more than the carrier ray alone. Compare their exact information-use capabilities for the actual guarded phase family from Sec.69. This is a bounded mathematical test of the weakest remaining premise, not a newly discovered native programmable gate.
+
+### A single ordinary ray is insufficient to supply its exact projector operation
+
+For the original two-dimensional guarded support write g_z=(x+z a)/sqrt(2), |z|=1, and G_z=|g_z><g_z|. We ask whether a fixed quantum processor, with one such unknown ray as its program and a logically arbitrary target, can implement the exact trace-decreasing projector CP operation Ad_(G_z), up to a nonzero state-independent success coefficient. The program may be consumed. This is a stricter criterion than returning an output prepared in g_z after discarding the target: genuine implementation of the branch must preserve its quantum action on every input and independent reference.
+
+For any success Kraus C_j of a fixed processor, exactness implies
+
+    C_j(g_z tensor psi) = c_j(z) G_z psi
+
+for every input psi, since the desired CP operation has rank-one Choi support. The left side is an amplitude with z Fourier modes 0 and 1 only. The diagonal entries of G_z are nonzero constant, so each c_j(z) is a polynomial of modes 0 and 1. Its upper and lower off-diagonal entries contain z and z^(-1) respectively. To fit the same two allowed modes both coefficients of c_j must vanish. Hence a single ordinary copy of the guarded ray cannot program its exact projector, even on a nonzero universal heralded branch. Independent ancillary systems do not change this degree argument. This is a source-family-specific result, not a denial that a known classically described projector can be implemented.
+
+### The exact desired return is simpler than the full projector: a positive half-probability benchmark
+
+For the present research we need the return of the occupied guarded code (a,x,u) to (s,x,u), not necessarily an arbitrary implementation of G_z. Its unique required amplitude is
+
+    L_z=conj(z) A_return + P_live,
+    A_return=|s><a|, P_live=|x><x|+|u><u|.
+
+Its only Fourier modes are −1 and 0. The ordinary program g_z CAN enact this return probabilistically, if it really exists as an accessible additional program record alongside the arbitrary target. The same argument forces each success scalar c_j(z)=b_j z. In the program basis x,a, every success Kraus has blocks proportional to (A_return,P_live). Since these map orthogonal target sectors to orthogonal output sectors, contraction gives sum |b_j|²<=1/2. This is attained by the fixed valid success Kraus 
+
+    K=( <x|_program tensor A_return + <a|_program tensor P_live ).
+
+Then K(g_z tensor psi)=z L_z psi/sqrt(2). This has exactly one-half probability for every input and unknown z, with no relative phase estimate, no state-dependent basis and no loss of logical information on the successful output. K†K is the coherent test that the program and target have opposite live/idle records; no fine program outcome is read. This is a mathematical candidate on an already matched program/target pair, not native physical delivery of a second system or of the cross-sector success test. There is no evidence that the same single guarded specimen both owns the program and the entire independent target.
+
+### The actual original weak writer token can in principle program more
+
+In the old PR358 code the selected qutrit token in matrix vectorization is exactly phi(Q)=vec(6Q−I)/(3 sqrt(3)). Suppose, as a type-checked conditional comparison, the actual guarded two-plane were accessible inside that original qutrit writing domain and the same guarded ray were the already realized selected source. Then this original token (not a new copy of an ordinary ray) has three mutually orthogonal Fourier components of equal norm 1/sqrt(3):
+
+    phi_z=( z^(-1)|minus> + |zero> + z|plus> )/sqrt(3).
+
+The zero component is the vectorized diagonal (2,2,−1)/3, normalized, and the ± components are the two off-diagonal matrix units. The extra third Fourier mode is the precise information resource absent from one ordinary specimen.
+
+For the desired exact logical return L_z the coefficient c_j(z) of each success Kraus can now have the two modes 0 and +1; write c_j=a_j+b_j z. In the three program-mode coordinates its Kraus blocks are
+
+    sqrt(3) (a_j A_return, a_j P_live+b_j A_return, b_j P_live).
+
+Trace nonincrease restricted to either original target sector requires the two-by-two coefficient Gram matrix to be bounded above by I/3. Consequently
+
+    sum_j |a_j+b_j z|² <= 2/3
+
+for every unknown z. Two fixed success Kraus operators with blocks (A_return,P_live,0) and (0,A_return,P_live) attain that bound for every z; their success effects sum to a projection bounded by identity. They give the same return CP map, with distinct irrelevant overall phases. The exact total successful logical return probability is 2/3, independent of the old target and phase. There is no need to produce or measure a calibrated phase estimate.
+
+The same original token can even program the entire sharp G_z with a successful branch coefficient 2/3 multiplying Ad_(G_z). In this case each c_j is constant by the three-mode bandwidth argument. The three projector Fourier coefficient matrices are G_- and G_+ (rank-one off-diagonal matrices of amplitude one-half) and G_0=I_on_guarded_plane/2. Concatenating sqrt(2)(G_-,G_0,G_+) gives a contraction with exact output amplitude sqrt(2/3)G_z; its squared output operator norm is one on the guarded plane. The same rank-one Choi and contraction argument shows that 2/3 is the sharp uniform coefficient. Contrast with the ordinary ray's zero universal exact projector coefficient. These are exact fixed conditional processors whose success does not depend on knowing the value of z; their physical invocation is not in the original archive.
+
+### The actual source typing prevents us claiming this as a native return
+
+Inspecting the original PR358 code matters more than merely recognizing the token formula. Its writer uses the specific nine-dimensional record basis of a single qutrit, and pair(rho,q,eta,V) explicitly SUPPLIES the selected ray q to obtain the token and conditioned carrier. The guarded g_z of Sec.69 spans two joint carrier/entry-record directions of a four-dimensional guarded subspace, not the original individual qutrit. No unchanged caller identifies this physical guarded relation with the old qutrit writer domain, makes G_z its actual selected outcome, and delivers the corresponding same-occurrence token to the old target. Even the more general weak_ray.py helper validates an explicit projector operand. Simply calling it with the mathematical G_z would give the result the exact source-dependent operation it is meant to explain.
+
+Thus the old token genuinely has the right kind of phase-bearing information, unlike an ordinary specimen; its conditional use can give the desired return even without first programming the full G_z. But the original token factory in its actual source does not close the missing native entry relationship. Nor do the above processors keep the full original token unchanged: they consume the program in a successful operation. This is consistent with the earlier [same-occurrence reference study](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/README.md), which distinguishes emitting a separate reference while preserving the original pair from using its correlations directly. No new record mechanism or physical actor is established.
+
+**Premise ledger:** DERIVED: single ordinary guarded ray cannot program its exact rank-one projector; exact desired return is a strictly weaker task with sharp half-probability program benchmark; original selected qutrit token contains a third Fourier mode and conditionally supports sharp two-thirds exact-return and projector benchmarks; original archived source requires a supplied projector and a different physical qutrit domain. CONDITIONAL: source-appropriate, already accessible program record and distinct existing target relation; matched source phase; fixed coherent joint success processor (not an original complete caller). RULED OUT: treating one unknown prepared ray as a generally available projector operation; identifying the old qutrit token with the guarded joint relation by dimension alone; treating conditional benchmark success as an intrinsic physical invocation. NOT_DERIVED: the old actualization law supplies this guarded ray as its selected operator-valued record, physically connects it to the next receiver without supplying another source, or enacts the return. Next: inspect whether the original selected writer and prior same-occurrence record have a genuinely typed **joint source-binding relation** that delivers the program on the guarded support without first assuming G_z as an input. Prefer tracing a specific old operation over constructing another fixed processor.
+
+**Verification:** original token Fourier coefficient identities, exact contraction of all program Kraus benchmarks, 48 independent phase settings, return CP map on all target matrix units and exact programmed projector amplitude. Cumulative 995,508 assertions PASS; maximum residual 1.77×10⁻¹⁴. Original code inspected; no historical runtime replay or independent review.
