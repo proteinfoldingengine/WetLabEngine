@@ -1,10 +1,43 @@
+attenuation 1/4
+phase, settings, maximum, maximizers I 4096 15/128 128
+phase, settings, maximum, maximizers I 4096 15/512 256
+old read (+,-,star,avg), repeated face (star,avg) [79/256, 49/256, 1/4, 1/4] [21/64, 153/512]
+support constraint ranks [4, 9, 9]
+opposite span, scores (star,avg,mixed support,real) 4 [21/64, 153/512, 9/32, 39/128]
+attenuation 1/2
 phase, settings, maximum, maximizers I 4096 3/32 128
 phase, settings, maximum, maximizers I 4096 3/128 256
 old read (+,-,star,avg), repeated face (star,avg) [19/64, 13/64, 1/4, 1/4] [11/32, 41/128]
 support constraint ranks [4, 9, 9]
 opposite span, scores (star,avg,mixed support,real) 4 [11/32, 41/128, 5/16, 21/64]
+attenuation 3/4
+phase, settings, maximum, maximizers I 4096 7/128 128
+phase, settings, maximum, maximizers I 4096 7/512 256
+old read (+,-,star,avg), repeated face (star,avg) [71/256, 57/256, 1/4, 1/4] [23/64, 177/512]
+support constraint ranks [4, 9, 9]
+opposite span, scores (star,avg,mixed support,real) 4 [23/64, 177/512, 11/32, 45/128]
+attenuation 1/4
+phase, settings, maximum, maximizers -1 4096 0 4096
+phase, settings, maximum, maximizers -1 4096 15/512 512
+old read (+,-,star,avg), repeated face (star,avg) [63/256, 63/256, 3/16, 111/512] [21/64, 153/512]
+support constraint ranks [4, 9, 9]
+opposite span, scores (star,avg,mixed support,real) 2 [21/64, 153/512, 15/64, 21/64]
+attenuation 1/2
 phase, settings, maximum, maximizers -1 4096 0 4096
 phase, settings, maximum, maximizers -1 4096 3/128 512
 old read (+,-,star,avg), repeated face (star,avg) [15/64, 15/64, 3/16, 27/128] [11/32, 41/128]
 support constraint ranks [4, 9, 9]
 opposite span, scores (star,avg,mixed support,real) 2 [11/32, 41/128, 9/32, 11/32]
+attenuation 3/4
+phase, settings, maximum, maximizers -1 4096 0 4096
+phase, settings, maximum, maximizers -1 4096 7/512 512
+old read (+,-,star,avg), repeated face (star,avg) [55/256, 55/256, 3/16, 103/512] [23/64, 177/512]
+support constraint ranks [4, 9, 9]
+opposite span, scores (star,avg,mixed support,real) 2 [23/64, 177/512, 21/64, 23/64]
+PASS I 1/11 8 permutations, both opposite-block phases, ranks 2/3/4/16
+PASS I 1/2 8 permutations, both opposite-block phases, ranks 2/3/4/16
+PASS I 9/10 8 permutations, both opposite-block phases, ranks 2/3/4/16
+PASS -1 1/11 8 permutations, both opposite-block phases, ranks 2/3/4/16
+PASS -1 1/2 8 permutations, both opposite-block phases, ranks 2/3/4/16
+PASS -1 9/10 8 permutations, both opposite-block phases, ranks 2/3/4/16
+D2 symbolic 9x9 minor determinant -1 for arbitrary opposite phases
