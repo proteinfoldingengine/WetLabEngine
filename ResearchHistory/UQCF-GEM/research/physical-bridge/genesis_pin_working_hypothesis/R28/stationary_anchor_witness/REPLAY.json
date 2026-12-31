@@ -1,0 +1,24 @@
+{
+  "first": {
+    "grid": 25092,
+    "saturation": 28,
+    "stationarity": 36,
+    "mixed_words": 19584,
+    "relabel": 8262,
+    "recovery": 343,
+    "reject": 1,
+    "zero_weight": 18
+  },
+  "second": {
+    "grid": 25092,
+    "saturation": 28,
+    "stationarity": 36,
+    "mixed_words": 19584,
+    "relabel": 8262,
+    "recovery": 343,
+    "reject": 1,
+    "zero_weight": 18
+  },
+  "identical": true,
+  "runtime": "JavaScript BigInt exact Gaussian rational matrix arithmetic; same function invoked twice independently"
+}
