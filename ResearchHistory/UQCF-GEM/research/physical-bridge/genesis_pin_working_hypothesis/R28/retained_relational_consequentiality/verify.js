@@ -1440,4 +1440,49 @@ for(let strength of [.1,.5,1]){
  counts.completeRejectionCapacityControls=6;
  }
 
+
+ // Shared-family Julia embedding and exact phase-class capacity, no calibrated absolute phase.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ realI=[[1,0,0],[0,1,0],[0,0,1]],realP=[[1,0,0],[1,1,0],[1,1,1]].map(v=>realI.map((r,i)=>r.map((x,j)=>x-v[i]*v[j]/v.reduce((s,x)=>s+x*x,0)))),
+ Q=realP.map(A=>A.map((r,i)=>r.map((x,j)=>realI[i][j]-x))),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ cm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>add(s,sc(B[k][j],x)),C()))),
+ cadd=(A,B)=>A.map((r,i)=>r.map((x,j)=>add(x,B[i][j]))),cp=(A,z)=>A.map(r=>r.map(x=>mul(x,z))),
+ make=(A)=>A.map(r=>r.map(x=>C(x))),zero=(n)=>Array.from({length:3},()=>Array.from({length:n},()=>C())),
+ J=[[0,0],[1,0],[0,1]],blocks=(n,A)=>[make(A),...Array.from({length:n-1},()=>zero(A[0].length))],
+ step=(B,p,j,z)=>{let r=B.slice(),q=Q[p],P=realP[p];r[0]=cadd(cm(P,B[0]),cp(cm(q,B[j]),C(z[0],-z[1])));r[j]=cadd(cp(cm(q,B[0]),z),cp(cm(P,B[j]),C(-1)));return r;},
+ near3=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>x.forEach((v,k)=>near(v,B[i][j][k],msg)))),
+ W=[...vp.map(A=>A.map(r=>[0,...r])),[[6,0,0],[0,0,0],[0,0,0]]];
+ for(let k=0;k<24;k++){
+  const z=C(Math.cos(k*Math.PI/12),Math.sin(k*Math.PI/12));
+  for(const V of [vp,vm]){
+   let B=blocks(4,J);
+   for(let p of (V===vp?[1,2,0]:[2,1,0]))B=step(B,p,p===0?3:p,z);
+   for(let j=0;j<4;j++)near3(B[j],cp(make(V[j]),j===0?C(1/6):sc(z,1/6)),'original embedded Julia stopped record common failure phase');
+  }
+  let B=blocks(5,realI);for(let [p,j] of [[0,4],[1,1],[2,2],[0,3]])B=step(B,p,j,z);
+  for(let j=0;j<5;j++)near3(B[j],cp(make(W[j]),j===0?C(1/6):sc(z,1/6)),'complete second entry-abort Julia phase relation');
+ }
+ const chain=V=>V.flatMap(A=>W.map(B=>mm(B,A))),F=chain(vp),R=chain(vm),rows=(ids,sector=[0,1,2])=>ids.flatMap(t=>sector.map(i=>[...F[t][i],...R[t][i]])),
+ gcd=(a,b)=>b===0n?(a<0n?-a:a):gcd(b,a%b),
+ rank=A=>{if(!A.length)return 0;let X=A.map(r=>r.map(BigInt)),z=0;for(let c=0;c<X[0].length&&z<X.length;c++){let k=X.findIndex((r,i)=>i>=z&&r[c]!==0n);if(k<0)continue;[X[z],X[k]]=[X[k],X[z]];for(let i=z+1;i<X.length;i++)if(X[i][c]!==0n){let a=X[z][c],b=X[i][c];X[i]=X[i].map((v,j)=>v*a-X[z][j]*b);let g=X[i].reduce((s,x)=>gcd(s,x),0n);if(g!==0n)X[i]=X[i].map(x=>x/g);}z++;}return z;};
+ for(let c=0;c<3;c++){
+  let ids=[];for(let i=0;i<4;i++)for(let j=0;j<5;j++)if(Number(i!==0)+Number(j!==0)===c)ids.push(i*5+j);
+  let full=rank(rows(ids)),dark=rank(rows(ids,[0,1])),bright=rank(rows(ids,[2])),N=Math.max(Math.ceil(dark/2),bright);
+  [full,dark,bright,N].forEach((x,i)=>near(x,[[2,1,1,1],[4,4,2,2],[2,2,1,1]][c][i],'common loss phase charge ranks'));
+ }
+ let all=[];
+ function part(m){if(m.length<5){for(let k=0;k<=Math.max(...m)+1;k++)part([...m,k]);return;}
+  let groups=new Map();for(let i=0;i<4;i++)for(let j=0;j<5;j++){let a=m[i],b=m[j],k=a<b?a+','+b:b+','+a,ids=groups.get(k)||[];ids.push(5*i+j);groups.set(k,ids);}
+  let d=0,b=0,N=0;
+  for(let ids of groups.values()){let x=rank(rows(ids,[0,1])),y=rank(rows(ids,[2]));d+=x;b+=y;N+=Math.max(Math.ceil(x/2),y);}
+  all.push({g:Math.max(...m)+1,minimum:Math.max(Math.ceil(d/2),b),factor:N});
+ }
+ part([0]);near(all.length,52,'all equality partitions of five label phases');
+ for(let j=1;j<=5;j++){let a=all.filter(x=>x.g===j);near(Math.min(...a.map(x=>x.minimum)),[2,3,5,6,7][j-1],'min capacity by equality partition classes');near(Math.min(...a.map(x=>x.factor)),[2,3,5,8,13][j-1],'min pointer character capacity by partitions');}
+ counts.commonJuliaPhaseControls=24;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
