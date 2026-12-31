@@ -1190,3 +1190,63 @@ This follows by multiplying the rank-one amplitudes exactly. Every phase is abse
 **Disposition:** DERIVED: exact unordered four-ray native likelihood difference proportional to matched-lower-invariant Gram determinant difference; explicit same-pair, same-all-triple-density winding-class control with different complete unordered score-free four-ray density; all-length sharp-law phase blindness. CONDITIONAL: supplied root weak occurrences, stationary centroid and access to the unordered native fine record; constructed pair strengths are not derived. RULED OUT: assuming every lower-order fine record fixes the full four-ray consequence, or treating the sharp limit as equivalent in phase retention. NOT_DERIVED: unconditional topological disconnection at the scaled strengths, universal winding reconstruction, intrinsic preservation of absolute strengths, native record accessibility or initiation. Next: investigate whether this direct volume-sensitive likelihood can itself enforce or merely report geometric consistency/strength; test a matched family as overlaps weaken toward zero without introducing selection pressure or a prescribed threshold.
 
 **Numerical controls:** 131,240 assertions PASS; 360 ordered all-four density comparisons, all ordered triple equalities, three scaled-strength families and five weak strengths, exact Gram determinant relation and winding controls. Maximum residual 1.77×10⁻¹⁴. Independent review and original archival runtime replay pending.
+
+
+## 38. Unreviewed continuation — local retention is enforced by root positivity, but sustained geometric strength is not
+
+**Added December 31, 2026, 04:38 UTC.** The full unordered likelihood detects the collective volume difference in §37. Does the archived law require enough absolute relational strength to maintain the earlier disconnected geometry? Separate fine event-ray geometry from the evolving quantum state. They are not interchangeable.
+
+### Real collective distinction does not impose a positive contrast floor
+
+For either matched-lower-invariant Gram witness G_j of §37 define the uniformly weakened family G_j(s)=I+s(G_j−I), 0<s≤1. Both remain strictly positive by convexity. Every off-diagonal overlap magnitude scales by s, its phase is unchanged, and every matched lower invariant remains matched. The winding classes remain distinct for every nonzero s. Only four-cycle terms differ in the determinant expansion, hence
+```text
+Δ det G(s)=s⁴ Δ det G(1),
+Δ Z_set4(s)=s⁴ Δ Z_set4(1).
+```
+The exact visible distinction can become arbitrarily weak without disappearing for any s>0. In particular native likelihood sensitivity at a matched geometric distinction supplies no positive lower bound on the absolute strengths or the observable contrast. This does not claim that the stronger PR375 disconnection theorem remains valid throughout that weakened domain.
+
+### Conditional next-ray overlap cannot maintain a positive threshold
+
+The inherited fine probability density at normalized state ρ is `Tr(E_Q ρ)=(1−η)+dη Tr(Qρ)`. Fix any prior ray v, even if selected from the available earlier record. Write x=Tr(|v><v|ρ), t=|<v|r>|² for a candidate next ray r. Haar t has density (d−1)(1−t)^(d−2). Conditional Haar averaging transverse to v removes all relative phase terms, so the mean of Tr(Q_r ρ) at fixed t is tx+(1−t)(1−x)/(d−1).
+
+Let F(ε)=∫_0^ε(d−1)(1−t)^(d−2)dt and μ(ε)=∫_0^ε t(d−1)(1−t)^(d−2)dt. Then the exact probability, given the state and prior ray, of next overlap squared ≤ε is
+```text
+P_ε(x)=(1−η)F(ε)+dη[x μ(ε)+(1−x)(F(ε)−μ(ε))/(d−1)].
+```
+For every 0<ε<1, μ/F<1/d, so μ<(F−μ)/(d−1). The sharp lower bound over all current states is attained at x=1:
+```text
+P_ε(x) ≥ (1−η)F(ε)+dη μ(ε) > 0.
+```
+This is positive even at η=1, where the uniform pointwise density lower bound vanishes. In d=4, F=1−(1−ε)^3 and μ=3ε²/2−2ε³+3ε⁴/4. At the historical overlap-magnitude threshold 0.5 (ε=.25), every state has probability at least 215/512=.419921875 of a next ray below that threshold at η=.5; even the sharp limit has lower bound 67/256=.26171875. The same bound applies to a prior ray chosen adaptively from the history, because it holds uniformly over states and v. It is a conditional event-ray law, not a claim that any native R28 state relationship is physically replaced by an outcome ray.
+
+If successive weak events actually occur and are sampled by this fine law, the conditional chance of avoiding the low-overlap region for N consecutive transitions is at most (1−P_min)^N, by multiplying conditional bounds with no independence assumption. For any ε>0 an indefinitely continuing sequence almost surely has infinitely many such low-overlap transitions; a countable sequence ε→0 shows that no positive uniform adjacent-event overlap floor is enforced. This is an event-count statement, not a physical time or a prediction that events continue forever.
+
+At nonsharp 0<η<1, E_Q≥(1−η)I supplies an additional collective window control: for any normalized starting state, the next four fine outcomes' joint distribution dominates (1−η)^4 product Haar. Any open neighborhood of either valid winding-class witness therefore has positive block probability irrespective of earlier history. Their Gram matrices are strictly positive and triangle phases avoid the principal argument branch cut, so the classes each have nonempty open neighborhoods. Conditional probability to remain in one class across m disjoint four-outcome blocks is at most (1−(1−η)^4 μ_Haar^4(A))^m for any positive-measure neighborhood A of the alternative. It follows that the original nonsharp fine law does not enforce persistence of either collective event-window geometry under supplied repetitions. This is not a claim about a protected additional record, which was not part of this model.
+
+### A real local retention theorem, but no global state-support persistence
+
+The positive root K=bI+cQ nevertheless imposes a strong mathematical **state-to-state** one-step bound distinct from ray-to-ray overlap. For any normalized ρ and σ=KρK/z, z=Tr(ρK²), use squared quantum fidelity
+```text
+F(ρ,σ)=[Tr sqrt(√ρ σ √ρ)]² = (Tr(ρK))² / z.
+```
+The equality follows because √ρ KρK √ρ=(√ρ K√ρ)² and √ρ K√ρ is positive. With a=b+c, t=Tr(Qρ),
+```text
+F(ρ,σ)=(b+ct)²/[b²+(a²−b²)t] ≥ 4ab/(a+b)².
+```
+The scalar minimum is attained at t=b/(a+b); pure sources provide attainable witnesses, and the algebraic bound is valid for mixed states too. At the inherited η=.5 minimum one-step fidelity is .8541019662496844. This is a genuine local retention property of the archived root, not a postulated new memory mechanism. It says nothing about preservation of a fixed prior reference across arbitrarily many occurrences.
+
+Indeed, take any of the inherited h-pruned rank-two source states with ρ=w|e><e|+(1−w)|f><f| and w∈(0,1), P=span(e,f). Let q be a unit ray in P^⊥. First use the fine ray (e+q)/√2; then consider n supplied fine occurrences on q itself. The positive-root amplitudes of the two initial components after these occurrences are
+```text
+e component: b^n(b+c/2)e + a^n(c/2)q,
+f component: b^(n+1) f.
+```
+Consequently the final normalized population in the original P is
+```text
+Tr(Pσ_n) = A/[A+C_0(a/b)^(2n)],
+A=w(b+c/2)²+(1−w)b², C_0=w(c/2)²>0.
+```
+For 0<η<1, a/b>1, so this tends to zero. Although the rank and every one-step fidelity lower bound persist, the final state can have arbitrarily little population on its original support. For the extreme inherited δ≈−.0566038 at η=.5, after the first bridge occurrence and five repeated q occurrences, only .0031218396079 (about 0.31%) remains in P. Exact selected words individually are Haar-null; by continuity, any finite target threshold reached with strict inequality holds on a positive-measure neighborhood of such words, whose original nonsharp fine probability is strictly positive. They are reachability counterexamples, not an assumption that the law selects those words.
+
+**Disposition:** DERIVED: exact fourth-power weakening of the collective contrast; sharp state-uniform positive probability of arbitrarily small event-ray overlap even at sharp strength; conditional collective window escape bound; exact one-step root-state fidelity floor; explicit existing-source words driving old support population arbitrarily close to zero. CONDITIONAL: supplied occurrences obeying the inherited fine probability law. RULED OUT: identifying a nonzero geometric likelihood difference or high one-step fidelity with a law enforcing long-run absolute relational strength or persistence of a particular collective event-window class. NOT_DERIVED: intrinsic trigger, physical availability of a separate conserving record, or whether other unchanged native constraints actually rule out the weaken-and-escape paths. Next: ask which additional *already inherited* conservation or compatibility requirement could prohibit such drift without independently prescribing a strength threshold or directing outcome selection.
+
+**Numerical controls:** 131,980 assertions PASS. Includes 150 state/strength/threshold weak-overlap controls; one-step fidelity controls over four nonsharp strengths; direct matrix propagation for every inherited source over seven continuation lengths; independent Gram determinant expansion across five weakening factors. Maximum residual 1.77×10⁻¹⁴. Analytic proof exact; no historical runtime replay or independent external peer review claimed.
