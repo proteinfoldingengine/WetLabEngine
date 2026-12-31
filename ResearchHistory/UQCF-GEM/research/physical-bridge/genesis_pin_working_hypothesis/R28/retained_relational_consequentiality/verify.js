@@ -3652,4 +3652,75 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.actualUnreadContinuationCustody=results;
 }
 
+
+// §99: exact PR367 twice-unread source lift, original same-carrier R, correct old separate receiver.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ mulR=(A,B)=>A.map(r=>Array.from({length:B[0].length},(_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ adj=A=>Array.from({length:A[0].length},(_,i)=>A.map(r=>conj(r[i]))),act=(A,r)=>mulR(mulR(A,r),adj(A)),
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ I3=id(3),z=[C(1),C(),C()],x=[C(),C(1),C()],u=[C(),C(),C(1)],
+ n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),d=[C(),C(Math.SQRT1_2),C(Math.SQRT1_2)],
+ pr=v=>out(v,v),Q0=pr(z),Q1=pr(n1),Q2=pr(n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ K=[Q0,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),mMul(mMul(mMul(P0,P2),P1),P0)],
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ Az=transport(n1,z),Ax=transport(n2,z),Au=transport(d,x),
+ routes={original:[Az,Ax,I3],calibrated:[Az,mMul(Au,Ax),Au],idle:[Au,Au,Au]},
+ covariance=[[C(9/14),C(-Math.sqrt(12)/14)],[C(-Math.sqrt(12)/14),C(5/14)]],
+ raw=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?n2[i%3]:C(),Math.floor(i/3)===2?z[i%3]:C()]),
+ aT=7,bT=1,fresh=3,n=729,idx=(a,b,p,s)=>81*a+9*b+3*p+s,
+ perm=Array.from({length:n},(_,i)=>{let a=Math.floor(i/81),b=Math.floor(i/9)%9,p=Math.floor(i/3)%3,s=i%3;return a===aT&&p===0?idx(bT,b,2,s):a===bT&&p===2?idx(aT,b,0,s):i;}),
+ writer=eta=>{let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3;return {kap,V:Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));}))};},
+ rows=(F,i,j,rho)=>F[i].reduce((v,a,k)=>add(v,F[j].reduce((t,b,l)=>add(t,mul(mul(a,rho[k][l]),conj(b))),C())),C()),
+ reducePair=(F,rho)=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>Array.from({length:F.length/9},(_,k)=>rows(F,k*9+i,k*9+j,rho)).reduce(add,C()))),
+ reduceTarget=J=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:3},(_,k)=>J[k*3+i][k*3+j]).reduce(add,C()))),
+ depol=(J,kap)=>mAdd(mSc(J,1-3*kap),mSc(kron(I3,reduceTarget(J)),kap)),
+ execute=(F,blocks)=>F.map((_,row)=>{let s=row%3,p=Math.floor(row/3)%3,b=row-s;return [0,1].map(c=>blocks[p][s].reduce((v,a,j)=>add(v,mul(a,F[b+j][c])),C()));}),
+ oldMixer=blocks=>id(9).map((_,i)=>Array.from({length:9},(_,j)=>Math.floor(i/3)===Math.floor(j/3)?blocks[Math.floor(i/3)][i%3][j%3]:C())),
+ results={};
+ for(let eta1 of [.25,.5,.75])for(let eta2 of [.25,.5,.75]){
+  let {kap:k1,V:V1}=writer(eta1),{kap:k2,V:V2}=writer(eta2);
+  nearM(mulR(adj(V1),V1),I3,'first original weak writer isometry');
+  nearM(mulR(adj(V2),V2),I3,'second original weak writer isometry');
+  for(let [name,blocks] of Object.entries(routes)){
+   let F1=execute(Array.from({length:81},(_,row)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V1[t*3+p][j],raw[j*3+s][c])),C()));}),blocks),
+    F2=Array.from({length:n},(_,row)=>{let a=Math.floor(row/81),b=Math.floor(row/9)%9,p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V2[b*3+p][j],F1[9*a+3*j+s][c])),C()));}),
+    after=execute(F2,blocks),beforeR=execute(perm.map(i=>F2[i]),blocks),afterR=perm.map(i=>after[i]),
+    U=oldMixer(blocks),reference=act(U,depol(act(U,depol(act(raw,covariance),k1)),k2)),
+    S0=reduceTarget(reducePair(after,covariance)),S1=reduceTarget(reducePair(beforeR,covariance)),S2=reduceTarget(reducePair(afterR,covariance)),
+    m=k1*k2*covariance[1][1][0],r=blocks[1].map(row=>row[0]),
+    rz=blocks[0].map(row=>row.reduce((v,a,j)=>add(v,mul(a,r[j])),C())),ru=blocks[2].map(row=>row.reduce((v,a,j)=>add(v,mul(a,r[j])),C())),
+    prediction=mSc(mSub(pr(ru),pr(rz)),m);
+   nearM(mulR(adj(F1),F1),I,'first complete source lift isometry');
+   nearM(mulR(adj(F2),F2),I,'two original unread calls with both history tokens kept are isometric');
+   nearM(mulR(adj(beforeR),beforeR),I,'same-carrier R preserves coherent two-round source');
+   nearM(reducePair(after,covariance),reference,'full coherent two-record lift reproduces exact PR367 reduced two-round call');
+   nearM(S2,S0,'same R after second actual mixer cannot change separate old receiver');
+   nearM(mSub(S1,S0),prediction,'actual same-carrier R before second original mixer has exact spectator consequence');
+   let preMass=0,postMass=0,wrongLabel=0,wrongPointer=0;
+   for(let i=0;i<n;i++){
+    let a=Math.floor(i/81),b=Math.floor(i/9)%9,p=Math.floor(i/3)%3;
+    if(a===aT&&p===0){let w=rows(F2,i,i,covariance)[0];preMass+=w;if(b!==fresh)wrongLabel+=w;}
+    if(a===bT){near(rows(F2,i,i,covariance)[0],0,'original raw source has no first b token before exchange');let w=rows(beforeR,i,i,covariance)[0];postMass+=w;if(b!==fresh||p!==2)wrongPointer+=w;}
+   }
+   near(preMass,m,'second original weak writer opens first token exchange without selected ray');
+   near(postMass,m,'first token marker after actual R');
+   near(wrongLabel,0,'original opening necessarily has second token coordinate |x,z>');
+   near(wrongPointer,0,'first and second retained markers necessarily bind same moved carrier u');
+   if(eta1===.5&&eta2===.5){
+    let gains=K.map(L=>tr(act(L,mSub(S1,S0)))[0]),before=K.map(L=>tr(act(L,S0))[0]);
+    near(m,5/8064,'actual twice-original writer marker probability');
+    if(name==='original'){near(gains[0],m/3,'actual original old Q0 gain');near(gains[2],0,'actual original K2 remains silent to inserted R');}
+    if(name==='calibrated')near(gains[2],m/9,'authored calibration gives positive exact old K2 gain');
+    if(name==='idle')nearM(S1,S0,'idle coupling cannot deliver new distinction to separate target');
+    results[name]={m,before,after:before.map((x,i)=>x+gains[i]),gains};
+   }
+  }
+ }
+ counts.actualTwiceUnreadFirstToken=results;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
