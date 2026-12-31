@@ -2041,4 +2041,37 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.guardedRetainedFaceControls=1728;
 }
 
+
+// An existing coherent guarded copy of original N1 encodes the guard-return phase without a supplied inverse.
+{
+ const I=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),E=Array.from({length:4},(_,i)=>I.map((r,j)=>C(+(i===j)))),
+ s=E[0],x=E[1],u=E[2],a=E[3],conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(p=>w.map(q=>mul(p,conj(q)))),
+ S=out(s,s),A=out(a,a),X=out(x,x),Q=out(s.map((v,i)=>sc(add(v,x[i]),Math.SQRT1_2)),s.map((v,i)=>sc(add(v,x[i]),Math.SQRT1_2))),
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),ph=t=>C(Math.cos(t),Math.sin(t)),abs2=v=>v[0]**2+v[1]**2,
+ matv=(M,v)=>M.map(r=>r.reduce((p,w,i)=>add(p,mul(w,v[i])),C())),norm2=M=>M.flat().reduce((s,w)=>s+abs2(w),0),
+ nearM=(L,R,msg)=>L.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],R[i][j][0],msg);near(v[1],R[i][j][1],msg);})),
+ nearV=(L,R,msg)=>L.forEach((v,i)=>{near(v[0],R[i][0],msg);near(v[1],R[i][1],msg);}),
+ support=mAdd(S,A),T=(p,q)=>mAdd(mAdd(mSub(I,support),mSc(support,Math.SQRT1_2)),mSc(mSub(mMul(q,p),mMul(p,q)),Math.SQRT2)),
+ base=mSc(mAdd(X,A),1/2);
+ for(let k=0;k<24;k++){
+   let z=ph(k*Math.PI/12),ep=cp(out(x,a),conj(z));
+   for(let t=0;t<24;t++)for(let m=0;m<=4;m++){
+     let alpha=sc(ph(t*Math.PI/12),m/4),R=mAdd(base,mSc(mAdd(cp(ep,alpha),dag(cp(ep,alpha))),1/2)),
+     W=mSc(mMul(mMul(mMul(mMul(S,Q),X),R),A),4),want=cp(out(s,a),mul(alpha,conj(z)));
+     nearM(W,want,'original source projectors extract guarded coherence with no inverse');
+     near(norm2(W),abs2(alpha),'reconstructed cross amplitude squared norm exact');
+     if(m===0)continue;
+     let V=mSc(W,4/m),mid=mSc(mAdd(support,mAdd(V,dag(V))),1/2),
+     U=mMul(T(mid,S),T(A,mid));
+     nearM(mMul(mid,mid),mid,'source-derived midpoint is exact projector');
+     nearM(mMul(dag(U),U),I,'original canonical ray transports compose to unitary');
+     nearV(matv(U,x),x,'old guarded return preserves first active direction');nearV(matv(U,u),u,'old guarded return preserves second active direction');
+     nearV(matv(U,a.map(v=>mul(z,v))),s.map(v=>mul(ph(t*Math.PI/12),v)),'source-derived return matches physical phase of accessible cross amplitude');
+     if(t===0&&m===4)nearV(matv(U,a.map(v=>mul(z,v))),s,'pure inherited coherent guard return exact for any unknown initial phase');
+     nearM(mMul(U,mMul(A,dag(U))),S,'returns guarded anchor support to original carrier support');
+   }
+ }
+ counts.guardReturnSourceReferenceControls=2880;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
