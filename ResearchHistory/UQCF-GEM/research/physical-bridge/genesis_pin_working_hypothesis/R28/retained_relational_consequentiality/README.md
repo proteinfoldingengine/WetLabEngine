@@ -442,3 +442,35 @@ This is a concrete **conditional composition** of one old weak occurrence, its n
 **Disposition:** DERIVED: finite binary central-region mass and exact coarse conditional read formula; one special blind strength; no need to retain individual ray identities or invent a separate central measurement to obtain this mathematical consequence. CONDITIONAL: declared old weak instrument and actual occurrence, plus physical retention of the intrinsic coarse-region outcome and invocation of old sign read. RULED OUT: equating unresolved-all-outcome evolution with outcome-specific retention, or claiming the equality cut is physically acted on simply because it is mathematically canonical. NOT_DERIVED: native grouping/ownership, further selection, first actor. Next: test whether earlier Genesis record/actualization semantics already supply this binary relation without introducing a region register, and whether it can be stored in the same existing complementary structure.
 
 **Numerical controls:** 3,458 scalar assertions, with exact polynomial-moment evaluations and blind-strength controls. Maximum residual 7.78×10⁻¹⁶. No new independent review or full original runtime replay.
+
+
+## 20. Post-freeze continuation — same-carrier binary event record is inherently imperfect
+
+**Added December 31, 2026, 03:14 UTC.** Section 19 showed the original weak outcome law has an intrinsic central-dominance grouping with source-sensitive conditional sign reads. Can the group identity itself survive in the current quantum carrier, without an additional perfectly distinguishable record? For an actual weak ray with an unobserved precise identity, compare the two subnormalized coarse outputs E_+(ρ), E_-(ρ). Here assume input block-diagonal in the existing central sectors, as are the selected native pruned states. Write ρ=ρ_+⊕ρ_-, t_±=Tr ρ_±. They need not be maximally mixed or share a fixed within-sector state.
+
+For bin R_+, use integrals I_y=11/32, I_yy=39/160, I_z=5/32, I_zz=9/160, I_yz=1/10 over the half of the Beta(2,2) Haar measure. Sector integration as in §19 gives:
+```text
+E_+(ρ)|_{C+} = (b²/2+bc I_y+c² I_yy/6)ρ_+
+             + c²(I_yy t_+/6+ I_yz t_-/4)I_+
+E_+(ρ)|_{C−} = (b²/2+bc I_z+c² I_zz/6)ρ_-
+             + c²(I_zz t_-/6+ I_yz t_+/4)I_- .
+```
+E_- has swapped y/z coefficients. Cross-sector blocks vanish by native relative phase invariance. Every coarse output at η>0 is full rank on the existing carrier for any normalized block-diagonal input: each sector has positive scalar term, even if the opposite or own sector is the only initially populated one. Neither bin can be an exact orthogonal support record; perfect single-copy recovery of its identity is impossible.
+
+Subtract the two subnormalized states:
+```text
+E_+(ρ)−E_-(ρ)
+  = [(3bc/16+c²/32)ρ_+ +(c²/32)t_+ I_+]
+    ⊕ −[(3bc/16+c²/32)ρ_- +(c²/32)t_- I_-].
+```
+The optimal sign of that difference is **exactly the original central division D** (choose extensions on any zero eigenspaces). Its trace norm is (3/32)(2bc+c²)(t_++t_-)=3η/8 for d=4. Hence the exact optimal probability of correctly identifying the coarse outcome from only the post-event quantum state, with actual outcome priors p_+,p_-, is
+```text
+P_correct=1/2(1+||E_+(ρ)−E_-(ρ)||₁)=1/2+3η/16.
+```
+The existing C_± binary read achieves this bound for every block-diagonal input; no source-specific new detector is needed even if the label is unknown. At η=.5, optimal success is 19/32=.59375 and error 13/32=.40625; at η=1 success 11/16=.6875. At zero strength the two branch states coincide and success=1/2. A separate perfectly distinguishing memory cannot be inferred from this current-state statistical record alone. The optimal-read calculation is a diagnostic bound, not an assumption that nature must optimize.
+
+For the four actual h-prune source magnitudes at η=.5, the conditional central + population of R_+ lies between .57052 and .59962, and of R_- lies between .38351 and .41215. Thus the conditional density's central bias separates the two bins for this discrete source family at the level of exact ensemble-state descriptions, but cannot classify each single specimen without error. No direct proof of actual state tomography or a reader's ownership is implied.
+
+**Disposition:** DERIVED: exact same-carrier partial retention of a binary weak event; no perfect same-carrier record; uniformly optimal central read available within the native algebra. CONDITIONAL: actual weak event in the declared law, conceptual coarse outcome and physically available post-event state; reading C_± remains conditional. RULED OUT: describing a full-rank coarse output as an exact self-identifying support like §13, or assuming exact event registration follows from partial retention. NOT_DERIVED: actual native grouping/read, a required additional record, or operation initiation. Next: test whether the remaining uncertainty is forced into correlations under globally conserved realization of this *same coarse event*, and whether any existing joint relationship has independently accessible contrast without a new classical flag.
+
+**Numerical controls:** 3,586 scalar assertions, including 16 source/strength cases for full rank, event mass, correct Helstrom signs and success bound. Max residual 7.78×10⁻¹⁶. Analytic formulas exact; no new peer review or old Python replay.
