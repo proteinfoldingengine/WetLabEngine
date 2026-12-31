@@ -613,4 +613,59 @@ for(let strength of [.1,.5,1]){
  counts.fineScoreMinimaxGridControls=4*201;
 }
 
+
+
+// The entire original central-sign process closes on a two-state classical filter;
+// independent diagonal matrix coarse integration versus the reduced law.
+{
+ let histories=0,momentChecks=0;
+ const D=[1,1,-1,-1],Iyy=39/160,Izz=9/160,Iyz=1/10,Iy=11/32,Iz=5/32;
+ const sum=A=>A.reduce((a,b)=>a+b,0),sgn=A=>A.reduce((a,x,i)=>a+x*D[i],0);
+ for(const eta0 of [.01,.1,.5,.83,1]){
+  const b0=Math.sqrt(1-eta0),c0=Math.sqrt(1+3*eta0)-b0,la=1-c0*c0/5,k=3*eta0/8;
+  function coarse(R,h){
+   const tplus=R[0]+R[1],tminus=R[2]+R[3];
+   return R.map((x,i)=>{
+    const pos=i<2,yHigh=(pos&&h===1)||(!pos&&h===-1),iy=yHigh?Iy:Iz,iyy=yHigh?Iyy:Izz,t=pos?tplus:tminus,o=pos?tminus:tplus;
+    return (b0*b0/2+b0*c0*iy+c0*c0*iyy/6)*x+c0*c0*(iyy*t/6+Iyz*o/4);
+   });
+  }
+  function step(v,h){return [(v[0]+h*k*v[1])/2,(h*k*v[0]+la*v[1])/2]}
+  const N=7;
+  for(const delta of [0,...deltas[3]]){
+   const probs=[];
+   for(let mask=0;mask<(1<<N);mask++){
+    let R=[(1+delta)/2,0,(1-delta)/2,0],v=[1,delta],p=[(1+delta)/2,(1-delta)/2],signs=[];
+    for(let j=0;j<N;j++){
+     const h=mask&(1<<j)?1:-1;signs.push(h);
+     R=coarse(R,h);v=step(v,h);
+     p=[((1+la+2*h*k)*p[0]+(1-la)*p[1])/4,((1-la)*p[0]+(1+la-2*h*k)*p[1])/4];
+     near(sum(R),v[0],'integrated full diagonal trace matches reduced process');
+     near(sgn(R),v[1],'integrated central difference matches reduced process');
+     near(p[0]+p[1],v[0],'classical probability matches');
+     near(p[0]-p[1],v[1],'classical imbalance matches');
+     test(Math.min(...p)>=-TOL,'nonnegative hidden-state distribution');
+    }
+    probs.push({prob:v[0],signs});histories++;
+   }
+   near(sum(probs.map(r=>r.prob)),1,'entire sign-word law normalized');
+   for(let mask=1;mask<(1<<N);mask++){
+    let indices=[];for(let j=0;j<N;j++)if(mask&(1<<j))indices.push(j);
+    const n=indices.length,odd=n%2,exp=(odd?indices[0]:0)+indices.slice(odd).reduce((s,x,i,A)=>i%2?s+x-A[i-1]-1:s,0);
+    const explicit=probs.reduce((s,r)=>s+r.prob*indices.reduce((p,j)=>p*r.signs[j],1),0);
+    near(explicit,k**n*la**exp*(odd?delta:1),'exact arbitrary-order sign moment');
+    momentChecks++;
+   }
+  }
+  const q=k*k;
+  const pos=(q+q*la)/(1+q),neg=(q-q*la)/(1-q);
+  near(pos-neg,2*q*(la-q)/(1-q*q),'conditional next-event dependence on older sign');
+  test(la>q,'nonzero observed higher history dependence');
+ }
+ const la=1-(Math.sqrt(2.5)-Math.sqrt(.5))**2/5,k=3*.5/8;
+ near(k*k,.03515625,'nearest-neighbor stationary correlation');
+ near(-1/Math.log(la),6.031274428495133,'event-index e-folding');
+ counts.fullFineSignHistories=histories;counts.allOrderSignMomentControls=momentChecks;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
