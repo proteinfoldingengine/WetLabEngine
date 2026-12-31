@@ -1,0 +1,73 @@
+'use strict';
+// Numerical checks of the explicit finite-dimensional examples. Proofs are in README.md.
+// Node.js: node verify.js
+const TOL=1e-12;
+let checks=0,largest=0;
+function near(a,b,msg){const e=Math.abs(a-b);largest=Math.max(largest,e);checks++;if(!(e<TOL))throw Error(msg+': '+a+' != '+b+' ('+e+')')}
+function test(c,msg){checks++;if(!c)throw Error(msg)}
+const C=(r=0,i=0)=>[r,i], add=(a,b)=>[a[0]+b[0],a[1]+b[1]], mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]], sc=(a,s)=>a.map(x=>x*s);
+const I=[[C(1),C()],[C(),C(1)]], Z=[[C(),C()],[C(),C(1)]].map(r=>r.map(x=>sc(x,0)));
+const mAdd=(a,b)=>a.map((r,j)=>r.map((x,k)=>add(x,b[j][k]))), mSc=(a,s)=>a.map(r=>r.map(x=>sc(x,s))), mSub=(a,b)=>mAdd(a,mSc(b,-1)), mMul=(a,b)=>a.map((r,j)=>r.map((_,k)=>r.reduce((x,v,l)=>add(x,mul(v,b[l][k])),C()))), dag=a=>a.map((r,j)=>r.map((_,k)=>[a[k][j][0],-a[k][j][1]]));
+function matrixNear(a,b,msg){for(let j=0;j<2;j++)for(let k=0;k<2;k++)for(let z=0;z<2;z++)near(a[j][k][z],b[j][k][z],msg)}
+const sig=([x,y,z])=>[[C(z),C(x,-y)],[C(x,y),C(-z)]], dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),sub=(a,b)=>a.map((x,i)=>x-b[i]),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const u=[[1,0,0],[0,1,0],[0,0,1],[-2/7,-3/7,-6/7]],w=[2,3,6,7].map(x=>x/18),p=.75,q=.70,alpha=(p+q)/2,beta=(p-q)/2;
+const eta=.5,d=4;
+u.forEach(v=>near(dot(v,v),1,'unit direction'));for(let j=0;j<3;j++)near(u.reduce((a,v,k)=>a+w[k]*v[j],0),0,'weighted centroid');
+let counts={orderedSectorPairs:0,orderedSectorLoops:0};
+for(let s of [1,-1]){
+ const t=s===1?p:-q,rho=u.map(v=>mSc(mAdd(I,mSc(sig(v),t)),.25)),P=u.map(v=>mSc(mAdd(I,mSc(sig(v),s)),.5));
+ test((1-Math.abs(t))/4>0,'positive sector eigenvalues');
+ const V=(a,b)=>mSc(mMul(P[a],P[b]),1/Math.sqrt((1+dot(u[a],u[b]))/2));
+ const F=(a,b)=>mSc(mAdd(I,mMul(sig(u[a]),sig(u[b]))),1/Math.sqrt(2*(1+dot(u[a],u[b]))));
+ matrixNear(rho.reduce((a,r,k)=>mAdd(a,mSc(r,w[k])),Z),mSc(I,.25),'density centroid');
+ const triple=mMul(mMul(mSc(sig(u[0]),t),mSc(sig(u[1]),t)),mSc(sig(u[2]),t));
+ matrixNear(triple,I.map(r=>r.map(x=>mul(x,C(0,t**3)))),'signed cubic chirality');
+ for(let a=0;a<4;a++){matrixNear(mMul(mMul(I,rho[a]),I),rho[a],'stationary identity');for(let b=0;b<4;b++)if(a!==b){
+  counts.orderedSectorPairs++;let v=V(a,b),f=F(a,b),c=(1+dot(u[a],u[b]))/2;test(c>=1/14-TOL,'direct-rotation domain');
+  matrixNear(mMul(mMul(P[a],P[b]),P[a]),mSc(P[a],c),'partial comparison');
+  matrixNear(dag(v),V(b,a),'reciprocity');matrixNear(mMul(dag(v),v),P[b],'initial support');matrixNear(mMul(v,dag(v)),P[a],'final support');
+  matrixNear(mMul(mMul(f,rho[b]),dag(f)),rho[a],'full transport');matrixNear(mMul(f,dag(f)),I,'full unitarity');
+ }}
+ for(let a=0;a<3;a++)for(let b=0;b<3;b++)for(let c=0;c<3;c++)if(new Set([a,b,c]).size===3){
+  counts.orderedSectorLoops++;const parity=((b-a+3)%3===1)?1:-1,loop=mMul(mMul(V(a,b),V(b,c)),V(c,a)),f=mMul(mMul(F(a,b),F(b,c)),F(c,a)),iMult=(M,k)=>M.map(r=>r.map(x=>mul(x,C(0,k))));
+  matrixNear(mMul(loop,loop),iMult(P[a],parity*s),'partial loop square');matrixNear(mMul(f,f),iMult(sig(u[a]),parity),'full loop square');
+ }
+}
+let pairBounds=[],tripleOffsets=[];
+for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){
+ let m=0;for(let k=0;k<4;k++)if(k!==i&&k!==j)m=Math.max(m,alpha/2*Math.abs(dot(u[k],u[i])-dot(u[k],u[j])));
+ pairBounds.push(m);
+ for(let k=j+1;k<4;k++){const n=cross(sub(u[j],u[i]),sub(u[k],u[i])),c=Math.abs(dot(n,u[i])/Math.hypot(...n));test(c>0,'triple nonzero affine offset');tripleOffsets.push(c)}
+}
+near(Math.min(...pairBounds),.05178571428571428,'uniform spectator bound');
+const deltas=u.map(v=>u.map(w=>{let x=dot(v,w);return beta*x/(1+alpha*x)}));
+test(new Set(deltas[3].map(x=>x.toFixed(12))).size===4,'four h-prune source imbalances');
+let a=(Math.max(...deltas[3])-Math.min(...deltas[3]))/2;
+near(a,.035548263604047024,'max h-prune distance');near((p*p-q*q)*a,.0025772491112934118,'magnitude effect contrast');
+const b=Math.sqrt(1-eta),c=Math.sqrt(1+(d-1)*eta)-b,lambda=1-c*c/(d+1),r=(1-lambda)/d;
+near(lambda,.8472135954999579,'unread contraction');
+near(eta*a/2,.008887065901011756,'resolved ray TV');
+near(a*((d-1)*r+Math.sqrt(r*r+2*lambda*r)),.013218451244415433,'full complement trace contrast');
+near((1-lambda)*a,.005431291382282054,'joint contrast floor');
+let pauliRots=[[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]],centralSigns=[1,-1,-1,1],cov=0,ws=0;
+for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+ let x=(1-lambda)/16+(i===0&&j===0?lambda:0),m=Math.max(Math.abs(centralSigns[j]-lambda),Math.hypot(...u[3].map((v,k)=>(pauliRots[i][k]-lambda)*v)));ws+=x;cov+=x*m;
+}
+near(ws,1,'flag probabilities');near(cov*a,.012709756080517935,'mixed flag covariance contrast');
+const A=1-eta**2/(d+1),B=d*eta**2/(d+1),cum=[];
+for(let n of [1,2,3,5,10]){
+ let an=((A+B)**n+(A-B)**n)/2,bn=((A+B)**n-(A-B)**n)/2;
+ let means=deltas[3].map(x=>an+bn*(1+x*x)/2);
+ test(new Set(means.map(x=>x.toFixed(12))).size===4,'cumulative distinct means');
+ cum.push({n,spread:Math.max(...means)-Math.min(...means)});
+}
+near(cum[0].spread,.0003122824940726687,'first weak mean spread');near(cum[4].spread,.0031144278369961143,'tenth weak mean spread');
+near((1-eta)**2,.25,'quiet two-event cumulative density');near((1-eta)*(1+(d-1)*eta),1.25,'matched support two-event cumulative density');
+const delta=deltas[3][2],wp=(1+delta)/2,wm=(1-delta)/2,t=(1-dot(u[3],u[2]))/2;
+const zp=1-eta+d*eta*t*wp,zm=1-eta+d*eta*t*wm;
+near(t,13/14,'quiet ray reopened overlap');near(zp,1.376010781671159,'conditional reuse + likelihood');near(zm,1.4811320754716981,'conditional reuse − likelihood');
+const quietGap=Math.abs((1-eta+d*eta*t)*wp/zp-(1-eta)*wp/zm);
+near(quietGap,.6487956730319345,'conditional reuse central contrast');
+function reader(p){let y0=p,y1=1/2,y2=2/3;return y0/4+11*y1/18+y2/2-23/36}
+near(reader(.1),.025,'old qutrit branch mass 1/10');near(reader(.5),.125,'old qutrit branch mass 1/2');
+console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
