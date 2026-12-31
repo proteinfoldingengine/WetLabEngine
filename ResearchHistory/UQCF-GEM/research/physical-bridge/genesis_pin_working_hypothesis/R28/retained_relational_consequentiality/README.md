@@ -4362,3 +4362,76 @@ The distinction matters physically. Within a coherent retained source, different
 **Premise ledger:** DERIVED: actual same-source swapped history amplitudes and exact conditional port contrast; full two-token antisymmetric joint K2 contrast across every label pair, exact radical certificate; invariance under a common record phase/frame; no response to earlier raw cross-sector coherence. CONDITIONAL: original two prescribed recontacts, coherent retention and physical correspondence of both record slots after the original reduced caller, old antisymmetric port invocation and later original K2 access. RULED OUT: need for external absolute phase or additional chosen pair for this conditional internal-history phase contrast; the invariant same-record swap comparison can reveal the earlier cross-sector phase of Sec.103. NOT_DERIVED: native custody/port action or first act, reference lifting the raw source phase. Next: trace an actual original coherent comparison of corresponding record slots that acts without a separately supplied port or phase reference; distinguish invariant internal-history coherence from original cross-sector source coherence.
 
 **Verification:** complete actual original two-writer coherent source at four stock strengths, total antisymmetric and classical-coordinate-dephased joint K2 read, shared phase controls and full raw-source dephasing control. Exact arithmetic independently constructs the entire 729×2 amplitude map in Q(sqrt(2),sqrt(3)) and verifies the rational-radical totals above. 483 new numerical/exact-replay comparisons PASS; cumulative expected 6,587,531 pending immutable full replay. Old process_phase mathematical routine inspected, not proof of native coherent swap invocation. No independent external scientific review.
+
+
+## 105. A matched local-measurement statistic reconstructs the exact two-record port, but not its physical event (2026-12-31 21:38 UTC)
+
+The full §104 antisymmetric/K2 contrast is a joint effect on two nine-dimensional tokens and the unchanged separate receiver. Must an actual coherent two-token port be installed just to estimate that statistic? A finite matched-setting calculation gives a less demanding diagnostic, with explicit limitations. This is established quantum-information methodology, not a new fundamental law; compare Klappenecker and Rötteler, [Mutually Unbiased Bases are Complex Projective 2-Designs (2005)](https://arxiv.org/abs/quant-ph/0502031), and Elben et al., [Cross-Platform Verification of Intermediate Scale Quantum Devices (2019/2020)](https://arxiv.org/abs/1909.01282). Our specific matrix calculation uses the two correlated token records of the original §104 source and the joint old receiver outcome, not independently prepared copies.
+
+Split each formal vectorized qutrit token T_i into its original coordinates A_i,B_i. Choose the same uniformly sampled qutrit basis on A1,A2, and independently choose a common basis on B1,B2. A complete set of four bases is the coordinate basis and the three bases with vectors v_(a,b)(j)=exp[2 pi i (a j²+b j)/3]/sqrt(3), a,b,j=0,1,2 (each fixed a defines a basis). For two corresponding qutrits, write c=1 for equal observed labels, zero otherwise. Direct calculation yields the average same-label effect
+
+    D = (I + Swap)/4.
+
+Four bases are minimal for this exact coincidence construction: the swap moment contains a full eight-dimensional traceless operator correlation, whereas each basis can supply at most two traceless diagonal directions. Independently match the two qutrit pairs A and B. Let c_A,c_B be their same-label bits, and let k=1 only for the original receiver outcome K2. The signed score
+
+    X = k [1−(4c_A−1)(4c_B−1)]/2
+
+has exactly the mean of the original joint antisymmetric port and K2, because the independent matched settings represent the product of the two partial swaps, which is the full token swap. This holds for arbitrary correlated tokens and separate receiver. It is vital to include K2 failures as zero rather than normalize by K2 success. The possible nonzero scores are −4 and +2, not binary clicks. This is a reconstruction of the statistic, not a coherent physical action.
+
+For the original complete coherent and token-history-dephased sources in §104, direct contraction of the actual full two-round matrices with the partial swap effects reproduces means 0.00302573391599513 and 0.02337557715889209. The observed score variance is 0.2894127533039684 and 0.26245032596668677 respectively. The second moment identity is
+
+    E[X²] = Tr E_K2 [ (5/2 I)+(3/2)(Swap_A+Swap_B)+(1/2)Swap_T ],
+
+where E_K2 also includes the original complete state in the expectation. In an ideal independent-run benchmark, equal numbers of observations per source give an estimated five-standard-error separation at about 33,316 repetitions per arm. This is an ideal statistical estimate, not a physical experiment or a guarantee of finite-sample confidence. The signed statistic saves a joint coherent port but carries a real sampling cost.
+
+**Correction to an initial auxiliary suggestion:** independently drawing only these four fixed ordered bases between records DOES NOT in general yield isotropic label averaging. Direct calculation gives one diagonal element of the independent coincidence effect 3/8 rather than 1/3, because a fixed label convention still supplies correlation across settings. On the actual source the resulting, different statistic has means 0.02500463886617789 and 0.03020111180364566; it does not reproduce the swap, nor does it necessarily wash out all contrast. True independent uniform relabeling on one side (or an independent isotropic frame average) gives D_ind=I/3, hence the score mean (4/9)P(K2)≈0.03084998066354457 in both original arms. The matched setting and same-occurrence data association are essential to the exact identity.
+
+A single-shot actual antisymmetric click cannot in general be implemented by this local read and unsigned classical postprocessing. The partial transpose of (I−Swap_T)/2 has eigenvalue (1−9)/2=−4 on the normalized maximally entangled vector of the two token spaces. A positive separable effect cannot have this negative partial transpose. Thus the signed estimator cannot replace a port that must condition or cause a real subsequent operation or preserve the original corresponding post-measurement state. Individual local basis operations are also distinct supplied accesses; a common setting is not derived by noting the averaged effect's invariance. The result is diagnostic only, not a native caller, first act, or lifting of the earlier cross-sector phase.
+
+**Premise ledger:** DERIVED: exact matched-local statistical representation of the original joint swap/K2 effect, minimum four qutrit settings in this coincidence scheme, actual source means and variances, fixed-label independent control correction, actual random-relabeling washout and impossibility of a universal separable positive antisymmetric click. CONDITIONAL: availability of the original token factorization/access, matching settings and data for the same occurrence, local basis measurement and old receiver outcome. NOT_DERIVED: actual coherent port through this estimator, physical cause, native execution. Verification: 342 direct finite matrix and actual original source calculations PASS; no archived runtime replay or independent scientific review.
+
+
+## 106. Removing the separately supplied swap port: the two old writer-range tests already compare internal history phase through their common original carrier (2026-12-31 21:38 UTC)
+
+Sec.105 lowers the requirements to estimate a swap statistic, but adds local basis settings and is not an inherited physical event. Return instead to the original PR342 mathematical range test Pi=VV†, on each of the two ACTUAL PR367 writer records and their same carrier P. The first range Pi_1 acts on T1,P; the second Pi_2 acts on T2,P. The separate original receiver C is left intact. These are the old [PR342 range-face construction](https://github.com/proteinfoldingengine/WetLabEngine/blob/4db5d452cd7e3affdcfc235a29eff84c98a7b6e8/ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation/README.md), the original [atomic_actualization.minimal_face_path](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/atomic_actualization.py) and the original K2 on C. Their source-defined projectors need no selected weak ray, new phase frame or reference state. Actual physical invocation/order and access to the old intact records remain supplied.
+
+### Exact noncommuting face comparison of the two swapped histories
+
+Use the actual original §104 same-source history pair, |d,a,x> and |a,d,x> on T1,T2,P, with d=|z,z>, a=|u,x>. Both are actual full-source amplitudes. A single range test on either existing record and P has zero off-diagonal matrix element between these histories because the other untouched token is orthogonal. However consecutive old writer-range tests on the same carrier need not be independent, as the sharp incompatibility result of Sec.102 already suggested.
+
+Keep BOTH outcomes of the first range test and BOTH outcomes of the second. Denote Pi_i's branch operators by Pi_i^(+)=Pi_i and Pi_i^(−)=I−Pi_i. In the original positive-strength stock qutrit writer, first test T1,P then T2,P. For branch (+,+), the effect is Pi_1 Pi_2 Pi_1, not a freely selected swap projection. The exact off-diagonal matrix elements between the two original history coordinates are:
+
+| Existing range branch first/second | Matrix element |
+|---|---:|
+| +,+ | 343/41472 |
+| +,− | −343/41472 |
+| −,+ | −49/41472 |
+| −,− | 49/41472 |
+
+These rational numbers follow from the actual stock writer matrix V=sqrt(6) N/36, with entries N=3 delta_id delta_jc+7 delta_ij delta_cd, so each original range is N N^t/216 on its own token and the shared P. Integer contraction of the two range branch matrices on the two exact basis histories proves the numbers without assuming arbitrary unitary implementation of a swap. The sum is zero as required by completeness.
+
+In the actual original source the two amplitudes on C=u are kh times −1/sqrt(3) and −2/3, with common prior source weight 5/14. Thus their coherent contribution to the old (+,+,K2) joint probability over and above its two individual diagonal contributions is strictly positive,
+
+    (4/(9 sqrt(3))) (5/14) (kh)^2 (343/41472)
+    = 0.00000716422225628.
+
+This exact pair term is part of the full original state, not a separate pair selection or a claim that removing just this matrix element alone is a physical dephasing channel. The complete original token-coordinate-dephasing control below is a valid channel.
+
+### The full source responds without an inserted swap or selected history pair
+
+Apply the same two original range tests to the actual full two-round source, retaining all range outcomes, on the original two tokens and same P; jointly count the original terminal K2 on C. Compare with the complete two-token coordinate-dephased source as in Sec.104. Directly contract all 81 original record-coordinate pairs, not only the two exhibited above. The actual joint probabilities are:
+
+| Range outcomes, old K2 | Coherent source | Dephased source |
+|---|---:|---:|
+| +,+ | 0.041930486020 | 0.007190391569 |
+| +,− | 0.005333569744 | 0.014326410060 |
+| −,+ | 0.020406134607 | 0.016000267622 |
+| −,− | 0.001742266122 | 0.031895387242 |
+
+In both arms the unconditional K2 probability remains exactly the original 0.0694124564929753 when the range outcomes are unread. Local action on T1,T2,P cannot change the separate C marginal. But the actual correlation with the two range outcomes distinguishes coherent and dephased histories by a large exact-origin conditional signal: +,+,K2 changes by 0.0347400944505204 in probability. It is not a universal herald of coherent history or a deterministic phase measurement; each arm has nonzero weight. Nor is the old range pair an actual native caller; we have removed an inserted comparison apparatus, not the supplied invocation of the two existing tests.
+
+Both original range projectors commute with the simultaneous coordinate phases derived in Sec.103, so this new read is again strictly a comparison of WITHIN-sector histories, not a retrieval of the earlier source's cross-sector coherence. One old face applied to only one token cannot compare the explicit swapped histories, while two old source-determined faces on their common carrier suffice. This is a genuinely relational use of the common carrier in the mathematical model: the old code tests on the two records serve as the comparison without a specially introduced coherent two-token port or external relative phase setting. The earlier no-common-intact-code theorem still holds; a nonzero probability of successive range outcomes is not simultaneous membership in the two incompatible ranges.
+
+**Premise ledger:** DERIVED: exact rational cross matrix elements for two original range tests on the explicit same-source swapped histories; full actual source joint old receiver/face comparison and total K2 invariance; one-face zero control for the explicit pair; old shared-phase invariance. REMOVED for this conditional diagnostic: a dedicated antisymmetric comparison port or extra relative-phase basis, chosen history pair, extra receiver, selected weak ray. STILL CONDITIONAL: the complete original two writers/controlled target calls, access and custody of both original tokens and shared carrier, both original range test invocations and their order, physical old receiver and outcome access. NOT_DERIVED: why either code test must occur, native action, or a first physical event. Next: determine whether the retained earlier and later relationships themselves intrinsically require such a joint compatibility comparison, or can both the coherent and dephased predictions remain admissible without performing it. Keep the source's actual operation/custody arrows distinct.
+
+**Verification:** direct full original 729×2 amplitude map and 81 coordinate-history dephased control, both orders of old S,Q,A faces and all binary branch outcomes, exact integer two-range cross certificate and one-face negative controls. 46 new comparisons PASS; total expected cumulative after §§105–106 6,587,919 pending immutable full replay. Source formulas inspected; no independent external scientific review or full historic Python runtime replay.
