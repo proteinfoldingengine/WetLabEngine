@@ -234,3 +234,40 @@ If a strict loss of occupied support is empirically established in either actual
 **Disposition:** DERIVED: exact zero/positive/sharp strength classification and continuous sector-marker witness for the inherited two-branch law. RULED OUT: excluding s=0 by global reversibility, branch-mass preservation, covariance or exact unread repeatability alone. CONDITIONAL: actual strict support loss, which would certify s>0 (and potentially s=1) if observed in this specific inherited occurrence. NOT_DERIVED: reason for that occurrence or intrinsic choice of h. The previous October research boundary accepting an empirical measurement/pruning does not derive the Genesis first actor. Next: compare the old actualization and rank-access process law with this exact distinction between empirically supplied proper event and globally admissible identity; do not silently replace the former with a mathematical idempotence assertion.
 
 **Numerical controls:** 1,866 scalar assertions after adding rank/branch-mass, unread idempotence and sector-marker endpoint checks. Maximum residual remains 7.78×10⁻¹⁶. No external review or historical Python execution of this added section.
+
+
+## 13. Post-freeze continuation — selected support is a self-identifying relational record
+
+**Added December 31, 2026, 02:51 UTC.** The first-actor problem is still open. Distinguish the identity of an acknowledged proper projector occurrence from proof that such an occurrence took place.
+
+Take the existing eight oriented supports E_v=ran P_v for v∈{±x,±y,±z,±h}; the negative sign denotes the complementary branch, not a newly added state. Given a full-rank input and an actual strict Lüders branch P_v, its surviving state has support exactly E_v. Hence the support projector is mathematically recoverable from its density by spectral support, without a separate label register. More strongly, for every normalized density σ on E_v (including arbitrary allowed weights/coherence inside the support),
+```text
+Tr(P_u σ)=Tr(P_v P_u P_v σ)=(1+u·v)/2.
+```
+This is a native read, independent of pre-prune source magnitude or sector imbalance. Use u=h, the original unique all-overlap direction. The eight probabilities, sorted, are:
+| Retained support | Native h comparison probability |
+|---|---:|
+| −h | 0 |
+| z | 1/14 |
+| y | 2/7 |
+| x | 5/14 |
+| −x | 9/14 |
+| −y | 5/7 |
+| −z | 13/14 |
+| h | 1 |
+
+All differ, minimum gap exactly 1/14. Thus a single *existing* comparison setting distinguishes all eight possible selected supports statistically, without individual ray identity, new observable or separate memory register. This is not error-free single-copy label identification, and the actual comparison is not thereby invoked.
+
+Stronger geometric bound: for σ on E_v and τ on E_w, v≠w, put c=(1+v·w)/2. The native difference P_v−P_w has norm √(1−c) because (P_v−P_w)²=(1−c)I. Its expectation on σ is 1−c and on τ is −(1−c), so trace duality yields
+```text
+D_tr(σ,τ) ≥ √(1−c).
+```
+The bound is sharp for matched sector-line pure states (or equal sector-weight mixtures); along the eight actual directions the global minimum is √(1/14)=.2672612419. Although the normalized sign comparison itself need not implement that optimal measurement, the h read already provides nonzero contrast for all pairs.
+
+### Boundary: relational identity is not occurrence provenance
+
+An actual selected strict prune of full-rank input uniquely fixes its surviving support. But an initially prepared E_v state, or a common inherited Kato map of a matching source state on E_w to E_v, can have exactly the same final state and all read statistics. For nonantipodal w,v, F_vw transports the support and preserves sector weights. Thus the record identifies the current relational support, and conditionally the projector if the occurrence type is independently known; it cannot certify a historical occurrence or determine the first actor. In particular reapplying the same minimal_face_path to its surviving positive support acts as identity there, with no failure mass. Its self-identification does not force a different recipient or further change.
+
+**Disposition:** DERIVED: exact self-identifying selected support, robust native read gap, sharp lower bound distinguishing distinct support states. CONDITIONAL: actual strict pruning into this native family, and existing h read availability. RULED OUT: requiring a separate classical memory register to discriminate these support identities statistically; treating current support identity as unique historical provenance or inevitable renewal. NOT_DERIVED: why a proper branch occurs, how surviving support itself launches another relationship, or why a particular next target is compelled. Next: test whether the retained support intrinsically excludes stasis for another already native relationship without assuming that relationship is invoked.
+
+**Numerical verification:** the current companion adds all eight oriented support read values and both-sector compression identities across all four native read directions. 2,381 coordinate-wise numerical assertions, maximum residual 7.78×10⁻¹⁶. No new external review or archived Python replay.
