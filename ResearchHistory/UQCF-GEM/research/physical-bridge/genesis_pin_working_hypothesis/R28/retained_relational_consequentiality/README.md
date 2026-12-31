@@ -4115,3 +4115,80 @@ The earlier PR367 result already made two successive unread weak-writer-plus-tra
 **Premise ledger:** DERIVED: exact corresponding same-carrier opening m and two-record marker from the original two repeated writer calls; correct separate receiver consequence before but not after its existing mixer; exact original Q0 contrast and zero active K2 contrast; distinct authored calibration and idle controls. CONDITIONAL: the PR367 supplied successive calls/recontact, coherent preservation of T1,T2 beyond their reduced channel, insertion and invocation of original R on its correct carrier before the second U, actual receiver operation. RULED OUT: a supplied selected ray is required for the two-round opening; the original active K2 read automatically registers it; an exchange applied after both complete rounds changes the old separate receiver; the original idle route detects this same-carrier exchange. NOT_DERIVED: physical requirement or native trigger for recontact/R/receiver, independent record access, native origin of the two-round program. Next: investigate whether the retained source relation can force the existing distinct receiver to participate before it erases the new distinction, without requiring an externally inserted R or a supplied recontact schedule. In particular use the original PR367 old repeated channel as the actual adverse control rather than adding a selected measurement.
 
 **Verification:** exact actual PR367 two-round controlled-transport source lift with both original writer tokens; direct raw covariance, normalized source isometries; 27 combinations of nine original strength pairs and three routes; exact old original K2/Q0, authored calibration and idle controls, original same-source R before and after the second mixer, and two-record marker support. 8,637 new numerical assertions PASS; cumulative expected 5,780,331 pending immutable full replay. No independent review or complete historic Python runtime replay.
+
+
+## 100. The stock active read is delayed, not permanently blind, when the same unread pointer operation recontacts the source (2026-12-31 20:38 UTC)
+
+The original K2 blindness in Sec.99 was at the second-round boundary. Does the corresponding distinction become visible to this same active read under the actual inherited menu, without changing the receiver or adding the authored calibrated route? Retain the original PR367 source, original two-round construction and its inserted R comparison exactly as before. Do not read or collapse the receiver after round two. Grant one additional original unread local weak writer followed by the SAME original controlled transport of [PR367 audit.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py). This third occurrence is conditional and explicitly extends the old two-round schedule.
+
+The original two-round pointer-diagonal target blocks, in z,x,u order, differ between the R and no-R arms by
+
+    Delta B_z = −m |r_z><r_z|,
+    Delta B_x = 0,
+    Delta B_u = +m |r><r|,
+
+where m=5/8064, r=U_x z=(z−x−u)/sqrt(3), and r_z=U_z r=(−sqrt(2)x−u)/sqrt(3). This is the unique moved coordinate from Sec.99. The original unread writer of strength eta3 acts as (1−3 kappa3)X + kappa3 I_P tensor Tr_P X. Since the original U is controlled by P, the exact diagonal-block recurrence is
+
+    B'_i = U_i [(1−3 kappa3) B_i + kappa3 sum_j B_j] U_i†.
+
+Off-diagonal pointer blocks never contribute to this diagonal recurrence or the old S marginal, including under subsequent identical unread rounds. The old U_z and U_u both preserve S=u, and the initial u populations of r_z and r are identical. Thus their contribution to the added active contrast cancels. Only the newly populated x control block contributes:
+
+    Delta p_K2 = (m kappa3 / 3) [ |<u|U_x r>|² − |<u|U_x r_z>|² ]
+               = (m kappa3 / 3) [ 4/9 − (sqrt(2)(s−1)+1+s)^2/12 ],
+    s = 1/sqrt(3).
+
+The exact bracket is approximately 0.3644709962397259 and is strictly positive: its second term is below 1/3 because 0<sqrt(2)(s−1)+1+s<2. This shows that every strictly positive original third writer strength produces a positive active-read contrast, with exact linear dependence on kappa3. For the original eta3=1/2, kappa3=1/24, the two actual source probabilities are
+
+    no inserted R: 0.0879889985554365
+    inserted R:    0.0879921372565587
+    difference:    0.00000313870112227.
+
+The old active K2 is now responsive, but not because physical time passed. Repeating the old transport without pointer mixing ANY number of times keeps the z,u contribution K2-blind; the old writer alone leaves the separate S marginal exactly unchanged. Even the reversed additional word, transport then writer, remains blind. The order of the two specific existing relations controls whether the earlier distinction is exposed to the unchanged active read. This is a delayed-read benchmark on a supplied call sequence, not an autonomous event. The signal tends continuously to zero as the supplied third strength tends to zero, so it imposes no intrinsic positive detection threshold independent of the actual operation strength.
+
+**Premise ledger:** DERIVED: exact old diagonal-block recurrence, delayed original K2 increment, all positive third strengths, exact no-mixing and reversed-order controls, off-diagonal pointer blindness under those unread rounds. CONDITIONAL: the preceding supplied two-round R comparison and coherent custody, original third writer and target transport invocation without an intermediate read. RULED OUT: one-boundary active-read blindness establishes permanent blindness under the existing repeated pointer/target menu; added transport or writer alone makes this contrast active. NOT_DERIVED: compulsory third occurrence or any native first occurrence. The new conditional calculation is useful evidence about accessibility, not a first-actor signal.
+
+**Verification:** independently reconstructed original raw density, two-round recurrence and corresponding exact marker difference; six third strengths including zero, sixteen no-mixing transports, reversed operation, eight off-diagonal-block controls. 619 new numerical assertions PASS. No external independent review.
+
+
+## 101. Removing the inserted exchange: the earlier record already predicts different consequences in the original repeated source (2026-12-31 20:38 UTC)
+
+Sec.99 and Sec.100 tested the consequence of inserting an existing R, which was not in the original caller. The more parsimonious question is whether the original PR367 two-round sequence itself contains a retained earlier distinction that determines a later old receiver statistic, without inserting R AT ALL. Use the recovered original V1,U,V2,U computation on the original PR365 raw source, coherently retaining the two existing weak writer records as in Sec.99. It is the same original reduced prediction when these tokens are unread. No additional writer, coupling, selected weak-ray q, external trigger, or separately inserted R is used in the following conditional relationship.
+
+### Same later record and same present carrier, different earlier informational source
+
+The first original token has a diagonal vector D_x=(h1 |x,x> + k1 sum_i |i,i>) for original input P=x continued at P=x, with squared norm 1−2 kappa1. The notation h1=sqrt(kappa1) and k1=(sqrt(3−8 kappa1)−h1)/3 follows Sec.97. A different earlier input P=u writes the original off-diagonal a_t=|u,x> with amplitude h1, also continuing at P=x. These token vectors are exactly orthogonal. In the raw source their associated receiver states initially n2,z are transported by the same U_x to z,r respectively.
+
+Consider either of the EXISTING second token coordinates |x,z> or |x,u>. For a fixed such label, the second writer has consumed the same prior pointer coordinate x, and the present pointer P is identically z or u as specified by that label. No other current pointer value is possible in that mathematical block. Write p=z or u for that present pointer and retained second token label |x,p>. Directly applying the two intact writer matrices and both original controlled rotations yields the following exact two columns of the subnormalized first-token/receiver map from the same original logical raw pair:
+
+    original x component -> sqrt(kappa2) D_x tensor U_p z,
+    original u component -> sqrt(kappa1 kappa2) a_t tensor U_p r.
+
+The columns are orthogonal because the ORIGINAL first-token vectors are orthogonal; the two original S rays have squared overlap 1/3 under either common U_p. The earlier record therefore distinguishes the two source components even though the current P and second token are exactly the same. The original full quantum source coherence between the two columns remains present in the complete first-token/receiver state through the original raw covariance. Nothing here assumes the first or second record was actually measured. Conditioning is a mathematical comparison of existing record-coordinate effects, and native access to these effects remains unproved.
+
+For the actual historical raw source and eta1=eta2=1/2, the earlier u component has weight m=5/8064 and the earlier x component weight n=198/8064 in EITHER later second-token block. The total existing later-token block probability is 203/8064, and the conditional earlier-source weights are 5/203 and 198/203. This is not a selected favorable weak-ray preparation: the two columns belong to the full original coherent writer.
+
+### The old first record determines an existing receiver measurement distribution with no supplemental exchange
+
+Use only the ORIGINAL old target control U_z=R(n1,z), U_x=R(n2,z), U_u=I. For the existing second label |x,u>, the earlier x component yields S=z while the earlier u component yields S=r=(z−x−u)/sqrt(3). The old subsequent K2 effect |u><u|/3 has therefore the following exact conditional rates:
+
+| Same current P=u, same later token | Original K2 |
+|---|---:|
+| Earlier first token a_t (source u) | 1/9 |
+| Earlier first token D_x (source x) | 0 |
+| Later token alone, first token unread | 5/1827 |
+
+For the second label |x,z>, the original Q0 effect |z><z| instead gives:
+
+| Same current P=z, same later token | Original Q0 |
+|---|---:|
+| Earlier first token a_t (source u) | 0 |
+| Earlier first token D_x (source x) | 1/2 |
+| Later token alone, first token unread | 99/203 |
+
+These are the original receiver effects on the original receiver S, with no new pulse, read basis for S, or inserted R. The first token supplies precisely the earlier source distinction omitted by the second-token coordinate and current pointer alone. The old receiver rays themselves are not orthogonal, with trace distance sqrt(2/3), whereas the first token identifies the corresponding source components exactly in this conditional block. This demonstrates a concrete predictive reference held by an earlier informational relationship. It is more parsimonious than the extra-exchange test: the existing two-round law itself retains the possibility of that comparison. But access to the first record is still required to use its conditional prediction; the old reduced caller traces it out, and its target-only probabilities are the mixtures above.
+
+The distinction between this result and Sec.100 must be maintained. Sec.100 concerns delayed detection of an inserted-R change; Sec.101 demonstrates a different, source-conditioned active K2 distinction in the ORIGINAL two-round construction without R. Neither directly says physical activity must happen. The original writer and transport calls are still supplied, and there is no demonstration that an intact record must be accessed or that a first physical event follows. It does show one less supplied operation is needed for a mathematically genuine source-conditioned old receiver consequence.
+
+**Premise ledger:** DERIVED: exact two-column old retained map and orthogonal earlier-source record, nonorthogonal distinct final target states with common present pointer and later record, exact original conditional K2 and Q0 distributions, full no-R coherent source isometry. CONDITIONAL: original PR367 recontact and two calls, retaining both original tokens beyond the reduced trace, physical access to their existing coordinates and the existing receiver invocation. RULED OUT: extra R is required for all source-conditioned consequences on the correct old receiver; current pointer and later record alone determine the original source-specific conditional rate. NOT_DERIVED: compulsory recontact, native record access or first physical act. Next: seek an original constraint that requires this predictive relation to remain accessible in the native continuation, rather than providing its mathematically coherent representation or calling a new read.
+
+**Verification:** actual complete two-round coherent lift without R, orthogonal earlier-token and conditional receiver blocks at nine pairs of inherited strengths, exact original source weights and rates for both old labels, explicit unselected total isometry. 3,113 new numerical assertions PASS. Total §§100–101 expected cumulative 5,784,063 pending immutable full replay. No archived Python runtime replay or independent review.
