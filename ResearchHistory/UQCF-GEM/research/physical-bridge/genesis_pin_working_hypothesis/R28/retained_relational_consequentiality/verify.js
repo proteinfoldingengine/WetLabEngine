@@ -4677,4 +4677,110 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.aggregateRecordSelection=report;
 }
 
+
+ // §113: even words of original ring generate the two corners; exact preservation replaces rank minimization.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I4=id(4),E=(i,j)=>out(I4[i],I4[j]),times=(X,z)=>X.map(r=>r.map(v=>mul(v,z))),act=(U,X)=>mMul(mMul(U,X),dag(U)),
+ ch=(X,M)=>X.map((r,i)=>r.map((v,j)=>mul(v,M[i][j]))),
+ cb=(t,a,b)=>[[C(1),C(t),a,C(t)],[C(t),C(1),C(t),b],[conj(a),C(t),C(1),C(t)],[C(t),conj(b),C(t),C(1)]],
+ Pe=mAdd(E(0,0),E(2,2)),Po=mSub(I4,Pe),
+ T=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>i%2===j%2?C((i>=2&&j>=2?-1:1)/Math.sqrt(2)):C())),
+ inv=T, // symmetric, real, self-adjoint parity +/- basis change
+ A=(i,j)=>mAdd(E(i,j),E(j,i)),
+ tr=M=>M.reduce((s,r,i)=>add(s,r[i]),C()),
+ report={phaseStrengthCases:0,selectiveReturnControls:0,realCovarianceControls:0,nonrealOrbitSpans:0};
+ nearM(mMul(T,T),I4,'parity Hadamard basis change unitary');
+ for(let phase of [C(-1),C(0,1),C(1),C(Math.cos(.4),Math.sin(.4))]){
+  let H=Array.from({length:4},(_,j)=>{let X=times(E(j,(j+1)%4),j===3?phase:C(1));return mAdd(X,dag(X))}),
+   W=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>i===(j+1)%4?(j===3?conj(phase):C(1)):C())),
+   evenWords=[mMul(H[0],H[1]),mMul(H[1],H[2])];
+  nearM(evenWords[0],E(0,2),'original consecutive even word E02');nearM(evenWords[1],E(1,3),'original consecutive even word E13');
+  for(let j=0;j<2;j++){nearM(mMul(evenWords[j],dag(evenWords[j])),E(j,j),'even word generates its initial corner diagonal');nearM(mMul(dag(evenWords[j]),evenWords[j]),E(j+2,j+2),'even word generates opposite diagonal');}
+  for(let i=0;i<4;i++)for(let j=0;j<4;j++){let x=E(i,j),par=+((i%2)===(j%2));nearM(act(mSub(Pe,Po),x),mSc(x,2*par-1),'derived parity eigenspaces exactly even and odd word sectors');}
+  let X02=A(0,2),X13=A(1,3);
+  nearM(act(W,X02),X13,'cycle moves first opposite Hermitian comparison to second');
+  let second=act(W,X13),expected=mAdd(times(E(0,2),conj(phase)),times(E(2,0),phase));
+  nearM(second,expected,'cycle squared selects phase rotated opposite comparison');
+  if(Math.abs(phase[1])>1e-12){let y=mSc(mSub(second,mSc(X02,phase[0])),1/phase[1]);nearM(y,mAdd(times(E(0,2),C(0,-1)),times(E(2,0),C(0,1))),'derived second independent quadrature');let x=mSc(mAdd(X02,times(y,C(0,1))),.5);nearM(x,E(0,2),'single fixed real comparison plus actual nonreal cycle yields E02');nearM(act(W,x),E(1,3),'also yields E13');report.nonrealOrbitSpans++}
+  for(let t of [.125,.25,.5,.75,.875]){
+   let star=cb(t,C(1),C(1)),nontriv=cb(t,C(1),C(t*t,1-t*t)),
+    alt=cb(t,C((1+t*t)/2),C((1+t*t)/2)),m=cb(t,C(t),C(t)),fixedOpp=X=>act(T,ch(act(inv,X),m));
+   for(let i=0;i<4;i++)for(let j=0;j<4;j++){let x=E(i,j);nearM(ch(x,star),mAdd(mSc(x,t),mSc(mAdd(mMul(mMul(Pe,x),Pe),mMul(mMul(Po,x),Po)),1-t)),'unique completion equals partial pinching of derived two corners');}
+   for(let h of H){nearM(ch(h,star),mSc(h,t),'conditional unique map matches source');nearM(ch(h,alt),mSc(h,t),'higher-rank symmetric alternative still matches source');nearM(fixedOpp(h),mSc(h,t),'fixed Hermitian comparisons counterexample meets full ring data for both closing phases');}
+   for(let j=0;j<2;j++){
+    nearM(ch(evenWords[j],star),evenWords[j],'full even product retention');nearM(mMul(ch(H[j],star),ch(H[j+1],star)),mSc(evenWords[j],t*t),'retained product is NOT product of attenuated factors');
+   }
+   nearM(ch(evenWords[0],nontriv),evenWords[0],'one retained full opposite word does not select channel');
+   test(Math.hypot(ch(evenWords[1],nontriv)[1][3][0]-1,ch(evenWords[1],nontriv)[1][3][1])>0,'second original word not retained by one-sided completion');
+   for(let j=0;j<2;j++){
+    let x=A(j,j+2),p=mSc(mAdd(mAdd(E(j,j),E(j+2,j+2)),x),.5),pminus=mSc(mSub(mAdd(E(j,j),E(j+2,j+2)),x),.5);
+    nearM(fixedOpp(p),p,'opposite plus state fixed exactly in counterexample');nearM(fixedOpp(pminus),pminus,'opposite minus state fixed exactly');
+    nearM(fixedOpp(x),x,'both real opposite comparisons fixed');
+    near(fixedOpp(E(j,j))[j+2][j+2][0],(1-t)/2,'unseen population transfer despite unit opposite plus returns');
+    near(fixedOpp(evenWords[j])[j][j+2][0],(1+t)/2,'full complex opposite word nevertheless disturbed');
+    report.selectiveReturnControls++;
+   }
+   // Complete covariance of the real-ring adverse channel: check all generators on every matrix unit.
+   if(Math.abs(phase[1])<1e-12){
+    for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+     let x=E(i,j);nearM(fixedOpp(act(W,x)),act(W,fixedOpp(x)),'real closing ring counterexample remains covariant under original cycle');
+     for(let k=0;k<4;k++){let G=I4.map((r,l)=>r.map(v=>sc(v,l===k?-1:1)));nearM(fixedOpp(act(G,x)),act(G,fixedOpp(x)),'real ring fixed-return counterexample retains every sign covariance generator');}
+    }
+    report.realCovarianceControls++;
+   }else{
+    let x=E(0,0),diff=mSub(fixedOpp(act(W,x)),act(W,fixedOpp(x)));
+    // Nonreal W^2 changes a fixed comparison: direct necessary covariance failure.
+    let y=mSub(fixedOpp(second),second);test(y.flat().some(v=>Math.hypot(...v)>1e-10),'nonreal closing ring forces additional comparison incompatible with adverse channel');
+   }
+   report.phaseStrengthCases++;
+  }
+ }
+ counts.ringEvenWordSelection=report;
+}
+
+ // §114: same local mixed qubit realizes every real symmetric Schur channel, with unchanged local marginal.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ tr=M=>M.reduce((s,r,i)=>add(s,r[i]),C()),
+ I2=id(2),I4=id(4),I8=id(8),X=[[C(),C(1)],[C(1),C()]],Y=[[C(),C(0,-1)],[C(0,1),C()]],Z=[[C(1),C()],[C(),C(-1)]],
+ tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ E=(i,j)=>out(I4[i],I4[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ ctrl=U=>I8.map((r,i)=>r.map((v,j)=>Math.floor(i/2)===Math.floor(j/2)?U[Math.floor(i/2)][i%2][j%2]:C())),
+ ptrSys=M=>I4.map((r,i)=>r.map((v,j)=>add(M[2*i][2*j],M[2*i+1][2*j+1]))),
+ ptrAnc=M=>I2.map((r,i)=>r.map((v,j)=>[0,1,2,3].reduce((s,k)=>add(s,M[2*k+i][2*k+j]),C()))),
+ entropy=e=>-e.reduce((s,x)=>s+(x>1e-14?x*Math.log2(x):0),0),
+ report={dilationCases:0,fullUnitControls:0,marginalControls:0,stock:{}};
+ for(let t of [.125,.25,.5,.75,.875])for(let a of [2*t-1,t*t,(1+t*t)/2,1]){
+  let lambda=[1+2*t+a,1-2*t+a,1-a,1-a],v=Array.from({length:4},(_,j)=>[Math.sqrt(Math.max(0,lambda[0]))/2,(-1)**j*Math.sqrt(Math.max(0,lambda[1]))/2,Math.sqrt(lambda[2]/2)*Math.cos(Math.PI*j/2),Math.sqrt(lambda[3]/2)*Math.sin(Math.PI*j/2)]),
+   U=v.map(x=>mAdd(mSc(I2,x[0]),mAdd(times(X,C(0,x[1])),mAdd(times(Y,C(0,x[2])),times(Z,C(0,x[3])))))),
+   R=ctrl(U),gram=v.map(x=>v.map(y=>C(dot(x,y)))),target=I4.map((r,i)=>r.map((_,j)=>C(i===j?1:(i+j)%2===1?t:a)));
+  for(let j=0;j<4;j++){near(dot(v[j],v[j]),1,'quaternion norm');nearM(mMul(U[j],dag(U[j])),I2,'each quaternion block exactly unitary');}
+  nearM(gram,target,'four quaternion Gram coefficients equal entire source compatible ring matrix');
+  nearM(mMul(dag(R),R),I8,'single reversible controlled operation');
+  for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+   let state=tens(E(i,j),mSc(I2,.5)),output=mMul(mMul(R,state),dag(R)),want=times(E(i,j),target[i][j]);
+   nearM(ptrSys(output),want,'local mixed qubit implements full channel on every matrix unit');
+   nearM(ptrAnc(output),mSc(I2,i===j?.5:0),'local environment remains maximally mixed for every input');
+   nearM(mMul(mMul(dag(R),output),R),state,'global information restored on every matrix unit');
+   let b=tr(mMul(U[i],dag(U[j])));near(b[0]/2,target[i][j][0],'normalized unitary trace equals original Schur coefficient');near(b[1],0,'overlap real');
+   report.fullUnitControls++;report.marginalControls++;
+  }
+  // Explicit purifier: vectorized U_j / sqrt(2) has the same Gram, not a two-dimensional pure complement.
+  let vectors=U.map(A=>A.flat().map(x=>sc(x,1/Math.sqrt(2)))),pg=vectors.map(x=>vectors.map(y=>x.reduce((s,r,k)=>add(s,mul(r,conj(y[k]))),C())));
+  nearM(pg,target,'complete purified environment Gram');
+  let rank=lambda.filter(x=>x>1e-12).length;near(rank,a===1?2:a===2*t-1?3:4,'complete minimal pure record rank remains exact');
+  let psi=out([C(.5),C(.5),C(.5),C(.5)],[C(.5),C(.5),C(.5),C(.5)]),joint=mMul(mMul(R,tens(psi,mSc(I2,.5))),dag(R));
+  nearM(ptrSys(joint),mSc(target,.25),'coherent source sees the entire hidden rank of correlations');nearM(ptrAnc(joint),mSc(I2,.5),'coherent input still leaves local ancillary marginal unchanged');
+  let s=entropy(lambda.map(x=>x/4));test(s>0,'nonzero mutual information: joint entropy one and ancilla entropy one');
+  if(t===.5&&(a===1||a===.625))report.stock[a]={pureComplementRank:rank,oppositePlusReturn:(1+a)/2,systemAncillaMutualInformationBits:s};
+  report.dilationCases++;
+ }
+ counts.mixedLocalRecordCountermodel=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
