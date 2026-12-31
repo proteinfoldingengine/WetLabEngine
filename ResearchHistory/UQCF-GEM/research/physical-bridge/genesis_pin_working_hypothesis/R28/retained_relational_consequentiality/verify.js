@@ -1647,4 +1647,34 @@ for(let strength of [.1,.5,1]){
  counts.defectPhaseRecoveryControls=2880;
 }
 
+
+// PR348 raw-carrier reciprocal phase reference: exact character-sector obstruction.
+{
+ const chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],rays=[[1,1,0],[1,1,1],[1,0,0]].map(v=>v.map(x=>x/Math.hypot(...v))),
+ T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],
+ det=(A)=>A[0][0]*(A[1][1]*A[2][2]-A[1][2]*A[2][1])-A[0][1]*(A[1][0]*A[2][2]-A[1][2]*A[2][0])+A[0][2]*(A[1][0]*A[2][1]-A[1][1]*A[2][0]),
+ E=T.map(r=>[r[0]**2,r[0]*r[1],r[1]**2]);
+ near(det(E),-1/36,'exact independence of logical rank-one defect effects before invertible congruence');
+ for(let i=0;i<3;i++)for(let j=i+1;j<3;j++){
+   let h=dot(rays[i],rays[j]);near(h,[[1,Math.sqrt(2/3),1/Math.sqrt(2)],[0,1,1/Math.sqrt(3)]][i][j],'old source loss-ray overlap');
+   test(h>1/2,'all carrier ray overlaps exceed maximum two-character shared weight');
+ }
+ const combos=(A,k)=>{let o=[];function rec(s,i){if(s.length===k){o.push(s);return}for(;i<A.length;i++)rec([...s,A[i]],i+1)}rec([],0);return o};
+ const charGrids=[Array.from({length:11},(_,i)=>[i-5,0]),Array.from({length:25},(_,i)=>[Math.floor(i/5)-2,i%5-2])];
+ const charges=[[[0,0],[1,0]],[[0,0],[1,0],[0,1]]],key=v=>v.join(','),plus=(a,b)=>a.map((x,i)=>x+b[i]),minus=(a,b)=>a.map((x,i)=>x-b[i]);
+ let checksChar=0;
+ for(let p=0;p<2;p++)for(let k=1;k<=3;k++)for(let chars of combos(charGrids[p],k)){
+   let sets=charges[p].map(e=>new Set(chars.map(f=>key(plus(f,e))))),
+   common=chars.map(f=>plus(f,charges[p][0])).filter(h=>sets.every(s=>s.has(key(h))));
+   test(common.length<=(p===0?2:1),'original three-dimensional reciprocal character support bound');
+   if(p===0&&common.length===2){
+    const a=new Set(common.map(h=>key(minus(h,charges[p][0])))),b=new Set(common.map(h=>key(minus(h,charges[p][1]))));
+    near([...a].filter(x=>b.has(x)).length,1,'two shared charges force exactly one common carrier sector');near(new Set([...a,...b]).size,3,'three one-dimensional carrier sectors necessary');
+    for(let w=0;w<=20;w++){let t=w/20;test(Math.sqrt(t*(1-t))<=.5+1e-12,'maximum overlap with equal logical charge distributions');}
+   }
+   checksChar++;
+ }
+ counts.reciprocalPhaseCharacterControls=checksChar;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
