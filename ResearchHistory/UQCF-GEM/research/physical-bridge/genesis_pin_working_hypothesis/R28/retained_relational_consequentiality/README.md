@@ -161,3 +161,48 @@ Review requests:
 6. Specifically challenge the density-versus-mass mismatch rather than treating normalized state or output numbers as evidence of an actual handoff.
 
 **Review status:** independent GPT derivations, local matrix/scalar controls, historical source inspection. No independent Grok verdict, new physical experiment, full historical runtime replay, manuscript adoption, or proof of physical initiation. The companion `verify.js` recalculates the key numerical controls. Executed once in a JavaScript runtime after correcting the historical reader's y₁ expression: 1,502 scalar assertions, maximum residual 7.78×10⁻¹⁶; 24 directed sector-pair and 12 ordered sector-loop controls. Analytic claims rely on the proofs above, not floating-point samples.
+
+
+## 11. Post-freeze continuation — finite branch mass and the original sharp-actualization path
+
+**Added December 31, 2026, 02:42 UTC.** The initial peer-review packet remains frozen at [f5bc4ec16afdc0e1bfeb59e0155c65fb871c9724](https://github.com/proteinfoldingengine/WetLabEngine/commit/f5bc4ec16afdc0e1bfeb59e0155c65fb871c9724). This separately dated extension is unreviewed.
+
+### 11.1 Same-carrier mass consumption, without a new qutrit lift
+
+The native selected P_v projection has finite branch mass m=(1+α v·w)/2 and real rank-two subnormalized block. Unlike the weak-ray likelihood it is a number in [0,1]. The older qutrit closure effect M†M is nonscalar, with eigenvalues (29±√265)/72. Native sign-only selected chains on the current rank-two supports have scalar success effects, because their products are scalar times isometries. They cannot be identified with that nonscalar closure by an isometry preserving the readout algebra. But the original current carrier itself provides a simpler conditional route.
+
+Suppose an actual nonselective branch completion retains masses m and 1−m in P_v and Q_v=I−P_v and the output Ω is block-diagonal in these two ranges. Its internal blocks can be arbitrary. Because P_v P_u P_v=c_uv P_v and Q_v P_u Q_v=(1−c_uv)Q_v, a later original P_u read necessarily gives
+```text
+Tr(P_u Ω)=c_uv m+(1−c_uv)(1−m)
+         = 1/2+(m−1/2)u·v .
+```
+For v=h and original source labels z versus h, m=.1892857143,.8625. The read of P_z gives .7663265306,.1892857143, contrast .5770408163. The selected, normalized P_h-only continuation instead gives identical 1/14. No extra receiver, ray bin, separate register, or qutrit lift is needed for the both-branch state to carry a usable mass distinction. Off-diagonal coherence would contribute 2 Re Tr(P_u P_v Ω Q_v), so the block condition is material.
+
+### 11.2 A historical two-branch rule exactly implements that condition
+
+Recovered source: [atomic_actualization.py at a156bf922c029ddbbd50d643ef306650cc0baa10](https://github.com/proteinfoldingengine/WetLabEngine/blob/a156bf922c029ddbbd50d643ef306650cc0baa10/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/atomic_actualization.py), original `minimal_face_path`. The archived function on a projector P and strength s∈[0,1] supplies both Kraus operators:
+```text
+K_s=P+(1−s)Q, J_s=√(2s−s²)Q, Q=I−P.
+```
+It is trace preserving nonselectively because K_s†K_s+J_s†J_s=I. Direct expansion yields
+```text
+Λ_s(ρ)=K_sρK_s†+J_sρJ_s†
+      = (1−s)ρ+s(PρP+QρQ).
+```
+Thus the old rule itself gives partial branch dephasing; at s=1 it retains precisely both block masses. This recovers the two-branch completion as an already existing conditional operator family rather than inventing a new completion. The current note does not claim the old function is actually invoked by the native quartet.
+
+For the native P_v, the next P_u probability is
+```text
+r_u(w;s)=1/2+(α/2)[(1−s)u·w+s(u·v)(v·w)].
+```
+This produces a *matched receiver* control: take v=h, read u=y, compare original source x and z. Both initial P_y probability exactly 1/2, at s=1 outputs .5443877551 and .6331632653. Contrast = .0887755102 s **for every nonzero strength**, not a tuned threshold. Likewise the two other matched leaf receiver tests yield .0443877551 s. The operation that makes a difference consequential and the read are both historically existing mathematical operations. This is stronger than merely comparing preparations already distinguishable by the designated read. Nevertheless the matched initial receiver restriction here is the single P_u expectation, not a complete independently existing physical receiver state. The nonselective operation, its participant v, and physical availability of the subsequent read remain supplied.
+
+### 11.3 Why global information preservation alone is not enough
+
+Given selected sharp branch E_+(ρ)=PρP, any trace-preserving instrument completion has other Kraus operators K_j with Σ K_j†K_j=Q. Positivity implies K_jP=0, but their output can be anywhere. If the *local* mass Tr(P Λ(ρ)) is preserved for one full-rank native input, then Tr(P E_−(ρ))=0; QρQ is strictly positive on its support, so P K_j Q=0 for all j. Every failure output therefore lies in Q, yielding the two-branch block condition for every input. This also follows from two-sided repeatability (success and failure branches remain in their own ranges). A physical obligation to conserve this local branch mass or impose both repeatabilities is not derived merely from global information conservation.
+
+Counterexample: fix a unitary U that interchanges the two rank-two ranges; the two instruments with Kraus (P,Q) versus (P,UQ) have identical selected P branch and outcome probabilities. Both admit global isometries V=P⊗|+>+K_-⊗|−> with orthogonal records, preserving full global quantum information. First leaves both local masses; second sends every failure output into P, so any next native P_u read equals c_uv independent of original mass. The chosen global flags are mathematical witnesses, not a prescribed receiver mechanism. In particular selected-branch certainty alone cannot fix completion or later consequence. The archived minimal_face_path picks the first completion at s=1 but its enactment is not established. This is consistent with the older [PR225 completion and accessibility boundary](https://github.com/proteinfoldingengine/WetLabEngine/pull/225).
+
+**Post-freeze disposition:** DERIVED: same-carrier finite-mass readout under two complementary retained blocks; exact identity with historical two-outcome face path; matched receiver contrast at every supplied nonzero strength; local mass retention on one faithful input suffices to constrain failure support. CONDITIONAL: actual application of the earlier two-outcome rule; actual read and the specific related native P. RULED OUT: deriving that completion from selected branch probabilities and global preservation alone. NOT_DERIVED: why an actual occurrence in this model obeys that completion, why it takes place, or why another native relationship must use it. Continue to look for the empirical/physical obligation behind both-branch local mass retention rather than supply a new operation.
+
+**Post-freeze verification:** the repository companion now includes both-branch finite-mass checks, four strengths, all three matched leaf reads, and sector-wise trace-preservation/channel checks of the two-outcome path. Total 1,836 numerical assertions; maximum residual 7.78×10⁻¹⁶. This is an independent mathematical evaluation of source formulas, not a new execution of the old Python module or a peer-review verdict.
