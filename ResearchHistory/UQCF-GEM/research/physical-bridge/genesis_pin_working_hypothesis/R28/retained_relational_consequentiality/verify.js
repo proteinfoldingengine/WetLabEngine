@@ -477,4 +477,49 @@ for(let strength of [.1,.5,1]){
  counts.twoStepFullLikelihoodTranscriptCollisionHistories=matches;
 }
 
+
+
+// Intermediate existing signs resolve the class that final state+likelihood cannot;
+// exact scores do not imply a single-copy, nondisturbing native read.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb;
+ const mat=(n,f)=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>f(i,j)));
+ const traceR=(A,sign)=>A.reduce((s,row,i)=>s+sign[i]*row[i][0],0);
+ const quat=r=>r.map(x=>r.map(y=>mul(x,[y[0],-y[1]])));
+ const K=Q=>mat(4,(i,j)=>add(sc(Q[i][j],cc),C(i===j?bb:0)));
+ let n=0,minH=1,maxH=0,minD=1,maxD=0;
+ for(const delta of deltas[3]){
+  const wp=(1+delta)/2,wm=(1-delta)/2,m=Math.min(wp,wm)/2,tp=m/wp,tm=m/wm;
+  const z1=bb*bb+4*eta*m,Z=bb**4+2*bb*bb*4*eta*m;
+  const R=mat(4,(i,j)=>C(i===j?(i===0?wp:i===1?wm:0):0));
+  const D=[1,-1,1,-1],P=[1,1,0,0];
+  const gapH=cc*cc*m*Math.abs(tp-tm)/z1,gapD=4*eta*m/z1;
+  minH=Math.min(minH,gapH);maxH=Math.max(maxH,gapH);minD=Math.min(minD,gapD);maxD=Math.max(maxD,gapD);
+  for(const th of [0,.3,.76,Math.PI/4,1.1,Math.PI/2])for(const ph of [0,.6,2.2]){
+   const x=Math.cos(th),y=Math.sin(th),e=C(Math.cos(ph),Math.sin(ph));
+   const r=[C(x*Math.sqrt(tp)),sc(e,y*Math.sqrt(tm)),C(x*Math.sqrt(1-tp)),sc(e,y*Math.sqrt(1-tm))];
+   const s=[C(-y*Math.sqrt(tp)),sc(e,x*Math.sqrt(tm)),C(-y*Math.sqrt(1-tp)),sc(e,x*Math.sqrt(1-tm))];
+   const A=K(quat(r)),B=K(quat(s)),X1=mMul(mMul(A,R),dag(A)),X2=mMul(mMul(B,X1),dag(B));
+   const d1=traceR(X1,D),d2=traceR(X2,D),p1=traceR(X1,P)/z1,t=tp*x*x+tm*y*y;
+   near(d1,bb**2*delta+4*eta*m*Math.cos(2*th),'intermediate central expectation');
+   near(d2,bb**4*delta,'final central baseline');
+   near((d1-d2/(bb*bb))/(4*eta*m),Math.cos(2*th),'source-label-free recovered orientation');
+   near(p1,(bb**2+2*bb*cc*m+cc**2*m*t)/z1,'native h sign probability');
+   near((z1*p1-bb**2-2*bb*cc*m)/(cc**2*m),t,'recover first support overlap from native sign probability');
+   near((t-tm)/(tp-tm),x*x,'native sign identifies last class');
+   const hDist=X1.slice(2,4).reduce((sum,row)=>sum+row.slice(0,2).reduce((s,v)=>s+v[0]**2+v[1]**2,0),0);
+   test(hDist>0,'sharp intermediate h dephasing necessarily disturbs');
+   const sectorOff=X1[0][1],sectorAbs=Math.hypot(...sectorOff);
+   near(sectorAbs,Math.abs(x*y)*Math.sqrt(tp*tm)*(bb*cc+cc**2*m),'central dephasing cross-sector disturbance');
+   if(th>0&&th<Math.PI/2)test(sectorAbs>0,'generic central read not nondisturbing');
+   n++;
+  }
+ }
+ near(minH,.00169748954579474,'minimum inherited h probability endpoint gap');
+ near(maxH,.00993323538271777,'maximum inherited h probability endpoint gap');
+ near(minD,.4854368932038834,'minimum central endpoint gap');
+ near(maxD,.4977375565610859,'maximum central endpoint gap');
+ counts.intermediateRelationalReadControls=n;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
