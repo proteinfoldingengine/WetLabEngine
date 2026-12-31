@@ -997,4 +997,42 @@ for(let strength of [.1,.5,1]){
  counts.twoDirectionNormalFormPlacementControls=count;
 }
 
+
+
+// Audit: even original centroid preservation on same four-dimensional output
+// does not force local spectral radius gap. One extra local invariant would.
+{
+ const n1=sub(u[0],u[1]),n2=sub(u[2],u[3]),normal=cross(n1,n2),n=normal.map(x=>x/Math.hypot(...normal)),
+ purity0=(1+alpha**2+beta**2)/4,gap0=p*p-q*q;
+ let checks0=0;
+ for(const s of [0,.01,.25,.5,.75,.99,1])for(const v of u){
+  const vn=dot(v,n),vp=v.map((x,i)=>x-vn*n[i]),R=[];
+  for(const z of [1,-1]){
+   const tauP=(1+z*s)/2,tauM=(1-z*s)/2;
+   const sPlane=p*tauP+q*tauM,sNorm=p*tauP-q*tauM;
+   const spin=vp.map((x,i)=>sPlane*x+sNorm*vn*n[i]),A=mSc(mAdd(I,sig(spin)),.25);
+   const cent=mSub(mSc(A,4),I),square=mMul(cent,cent);
+   const rr=(alpha+z*beta*s)**2*(1-vn*vn)+(beta+z*alpha*s)**2*vn*vn;
+   matrixNear(square,mSc(I,rr),'centered local squared radius');
+   const A2=mMul(A,A);
+   R.push({rr,purity:A2[0][0][0]+A2[1][1][0]});
+  }
+  near(R[0].rr-R[1].rr,gap0*s,'local radius gap directly tracks central record distinguishability');
+  near(purity0-R[0].purity-R[1].purity,(1-s*s)*(beta*beta*(1-vn*vn)+alpha*alpha*vn*vn)/4,'single-source local purity deficit');
+  if(s<1)test(purity0>R[0].purity+R[1].purity,'single source local purity not conserved unless central supports separate');
+  else near(purity0,R[0].purity+R[1].purity,'orthogonal center records restore original spectral invariants');
+  checks0++;
+ }
+ near(gap0,.0725,'original R28 squared-radius split');
+ // Bell multiplicity realizes s=0 and fixed centroid; both source outputs are
+ // reproduced by the preceding block computation with tau+ = tau- = I/2.
+ const bplus=[Math.SQRT1_2,0,0,Math.SQRT1_2],bminus=[Math.SQRT1_2,0,0,-Math.SQRT1_2];
+ const W=[bplus,bminus];near(dot(W[0],W[1]),0,'Bell isometric center placement');
+ for(const v of W){
+  near(v[0]**2+v[1]**2,.5,'Bell multiplicity first population');
+  near(v[2]**2+v[3]**2,.5,'Bell multiplicity second population');
+ }
+ counts.localSpectralConservationAuditControls=checks0;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
