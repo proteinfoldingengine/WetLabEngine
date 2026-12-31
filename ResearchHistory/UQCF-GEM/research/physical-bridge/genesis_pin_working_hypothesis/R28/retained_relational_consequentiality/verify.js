@@ -259,4 +259,17 @@ for(let strength of [.001,.1,.5,5/6,1]){
 }
 near(3*Math.sqrt(5)/8,.8385254915624212,'full-carrier scalar effect split');
 
+
+// Probability-identical sharp environment outcome at eta=.5,
+// but a different CP map and no downstream sign response.
+{
+ const rr=(1-lambda)/4,A=lambda+rr/2,B=rr/2,k=3*eta/16,x=(.5-B)/(A-B);
+ const crossMax=2*Math.sqrt(A*B*x*(1-x)),cosPhi=k/crossMax;
+ test(x>0&&x<1&&cosPhi<1,'rank-one environment read feasible');
+ const up=A*x+B*(1-x)+crossMax*cosPhi,dn=A*x+B*(1-x)-crossMax*cosPhi;
+ near(up,.5+k,'same finite plus outcome probability coefficient');near(dn,.5-k,'same finite minus coefficient');
+ for(let delta of deltas[3])near(((1+delta)*up+(1-delta)*dn)/2,.5+k*delta,'probability equality on every retained source');
+ near(crossMax,.12744571774269603,'phase correction capacity');
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
