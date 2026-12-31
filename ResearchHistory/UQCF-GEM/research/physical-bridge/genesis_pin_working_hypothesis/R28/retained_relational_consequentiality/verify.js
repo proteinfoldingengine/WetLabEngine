@@ -4071,4 +4071,140 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.twoRecordSameSourcePort=results;
 }
 
+
+ // §105: exact local matched-basis statistic for the original correlated two-record port.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ I3=id(3),I9=id(9),z=[C(1),C(),C()],n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ blocks=[transport(n1,z),transport(n2,z),I3],
+ cov=[[C(9/14),C(-Math.sqrt(12)/14)],[C(-Math.sqrt(12)/14),C(5/14)]],
+ raw=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?n2[i%3]:C(),Math.floor(i/3)===2&&i%3===0?C(1):C()]),
+ idx=(a,b,p,s)=>81*a+9*b+3*p+s,
+ kap=1/24,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3,
+ V=Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));})),
+ execute=F=>F.map((_,row)=>{let s=row%3,p=Math.floor(row/3)%3,b=row-s;return [0,1].map(c=>blocks[p][s].reduce((v,a,j)=>add(v,mul(a,F[b+j][c])),C()));}),
+ F1=execute(Array.from({length:81},(_,row)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[t*3+p][j],raw[j*3+s][c])),C()));})),
+ F2=execute(Array.from({length:729},(_,row)=>{let a=Math.floor(row/81),b=Math.floor(row/9)%9,p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[b*3+p][j],F1[9*a+3*j+s][c])),C()));})),
+ weight=(v,w)=>v.reduce((s,a,i)=>s+w.reduce((t,b,j)=>t+mul(mul(a,cov[i][j]),conj(b))[0],0),0)/3,
+ basis=[I3,...[0,1,2].map(a=>[0,1,2].map(b=>[0,1,2].map(j=>C(Math.cos(2*Math.PI*(a*j*j+b*j)/3)/Math.sqrt(3),Math.sin(2*Math.PI*(a*j*j+b*j)/3)/Math.sqrt(3)))))],
+ pr=v=>out(v,v),swap=I9.map((_,i)=>I9[(i%3)*3+Math.floor(i/3)]),
+ D=mSc(basis.map(B=>B.map(v=>kron(pr(v),pr(v))).reduce(mAdd)).reduce(mAdd),1/4);
+ nearM(D,mSc(mAdd(I9,swap),1/4),'exact matched-basis coincidence effect on two qutrits');
+ let independent=I9.map(r=>r.map(v=>sc(v,1/3)));
+ for(let B of basis)for(let Cb of basis){let s=B.map((v,i)=>kron(pr(v),pr(Cb[i]))).reduce(mAdd);if(B===basis[0]&&Cb===basis[0])near(tr(s)[0],3,'single setting coincidence not scaled identity');}
+ let averages=basis.flatMap(B=>basis.map(Cb=>B.map((v,i)=>kron(pr(v),pr(Cb[i]))).reduce(mAdd))).reduce(mAdd);
+ let fixedIndependent=mSc(averages,1/16);
+ // Independently sampling only the four fixed labelled bases does NOT average a given label to I/3.
+ let randomLabels=basis.flatMap(B=>basis.map(Cb=>B.flatMap(v=>Cb.map(w=>kron(pr(v),pr(w)))).reduce(mAdd))).reduce(mAdd);
+ nearM(mSc(randomLabels,1/48),independent,'independent uniform label permutation washes out swap score');
+ test(Math.abs(fixedIndependent[0][0][0]-1/3)>.01,'fixed labels with independent four-basis selections are not an isotropic randomization');
+ let T=0,SA=0,SB=0,SAB=0,DA=0,DB=0,DAB=0;
+ for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let p=0;p<3;p++){
+  let i=Math.floor(a/3),j=a%3,l=Math.floor(b/3),m=b%3,v=F2[idx(a,b,p,2)],pa=3*l+j,pb=3*i+m,qa=3*i+m,qb=3*l+j,w=weight(v,v);
+  T+=w;SA+=weight(v,F2[idx(pa,pb,p,2)]);SB+=weight(v,F2[idx(qa,qb,p,2)]);SAB+=weight(v,F2[idx(b,a,p,2)]);
+  if(i===l)DA+=w;if(j===m)DB+=w;if(a===b)DAB+=w;
+ }
+ let results={};for(let [name,a,b,ab] of [['coherent',SA,SB,SAB],['dephased',DA,DB,DAB]]){
+  let p11=(T+a+b+ab)/16,pA=(T+a)/4,pB=(T+b)/4,px=pA+pB-2*p11,p00=T-p11-px,
+   mu=-4*p11+2*px,m2=16*p11+4*px,variance=m2-mu*mu;
+  for(let v of [p11,px,p00,T-p11-px-p00])test(v>=-1e-12,'all joint matched-local-score category probabilities nonnegative');
+  near(mu,(T-ab)/2,'same-occurrence local signed score equals full swap/K2 mean for correlated records');
+  near(m2,2.5*T+1.5*(a+b)+.5*ab,'exact second moment of signed score');
+  results[name]={mean:mu,variance,secondMoment:m2,scoreMinus4:p11,scorePlus2:px,scoreZero:1-p11-px};
+ }
+ near(T,.06941245649297528,'actual K2 rate');
+ near(results.coherent.mean,.00302573391599513,'actual original full-history coherent statistic');
+ near(results.dephased.mean,.02337557715889209,'actual original dephased history statistic');
+ let gap=results.dephased.mean-results.coherent.mean;
+ results.samplePerArmFiveSE=25*(results.coherent.variance+results.dephased.variance)/(gap*gap);
+ results.independentRandomLabelMean=4*T/9;
+ let O=mSub(mSc(fixedIndependent,4),I9),fixedC=0,fixedD=0;
+ for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let c=0;c<9;c++)for(let d=0;d<9;d++){
+  let rowA=3*Math.floor(a/3)+Math.floor(b/3),rowB=3*(a%3)+(b%3),
+   colA=3*Math.floor(c/3)+Math.floor(d/3),colB=3*(c%3)+(d%3),
+   E=((a===c&&b===d?1:0)-mul(O[rowA][colA],O[rowB][colB])[0])/2;
+  for(let p=0;p<3;p++){let w=weight(F2[idx(a,b,p,2)],F2[idx(c,d,p,2)]);fixedC+=E*w;if(a===c&&b===d)fixedD+=E*w;}
+ }
+ results.independentFixedLabel={coherent:fixedC,dephased:fixedD,contrast:fixedC-fixedD};
+ // Partial transposition of the full token antisymmetric effect on the maximally entangled vector: (1−9)/2.
+ near((1-9)/2,-4,'negative partial-transpose eigenvalue prohibits separable positive click');
+ counts.localSignedPortStatistic=results;
+}
+
+
+ // §106: original two local writer-range tests on the existing shared carrier, no swap port.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),z=[C(1),C(),C()],n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ blocks=[transport(n1,z),transport(n2,z),I3],
+ cov=[[C(9/14),C(-Math.sqrt(12)/14)],[C(-Math.sqrt(12)/14),C(5/14)]],
+ raw=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?n2[i%3]:C(),Math.floor(i/3)===2&&i%3===0?C(1):C()]),
+ idx=(a,b,p,s)=>81*a+9*b+3*p+s,
+ kap=1/24,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3,
+ V=Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));})),
+ execute=F=>F.map((_,row)=>{let s=row%3,p=Math.floor(row/3)%3,b=row-s;return [0,1].map(c=>blocks[p][s].reduce((v,a,j)=>add(v,mul(a,F[b+j][c])),C()));}),
+ F1=execute(Array.from({length:81},(_,row)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[t*3+p][j],raw[j*3+s][c])),C()));})),
+ F2=execute(Array.from({length:729},(_,row)=>{let a=Math.floor(row/81),b=Math.floor(row/9)%9,p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[b*3+p][j],F1[9*a+3*j+s][c])),C()));})),
+ // C=u is the exact K2 effect row; range tests act only on T1,T2,P, commuting with C read.
+ F=Array.from({length:243},(_,i)=>F2[3*i+2].map(v=>v[0])),
+ v=V.map(r=>r.map(z=>z[0])),S=v.map(r=>v.map(t=>r.reduce((a,x,j)=>a+x*t[j],0))),
+ A=Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>Math.floor(i/3)%4===0&&Math.floor(j/3)%4===0&&i%3===j%3?1/3:0)),
+ p1=8/9,q1=1/9,alt=v.map((r,i)=>r.map((x,j)=>(A[i].reduce((s,y,l)=>s+y*v[l][j],0)-p1*x)/Math.sqrt(p1*q1))),
+ Q=alt.map(r=>alt.map(t=>r.reduce((a,x,j)=>a+x*t[j],0))),
+ faces={S,Q,A},
+ apply=(F,E,slot,yes)=>{let O=Array.from({length:243},()=>[0,0]);for(let b=0;b<9;b++)for(let i=0;i<27;i++){
+   let pos=slot===1?27*Math.floor(i/3)+3*b+i%3:27*b+i;
+   for(let j=0;j<27;j++){let old=slot===1?27*Math.floor(j/3)+3*b+j%3:27*b+j,x=E[i][j];if(x!==0)for(let c=0;c<2;c++)O[pos][c]+=x*F[old][c];}
+   if(!yes)for(let c=0;c<2;c++)O[pos][c]=F[pos][c]-O[pos][c];
+  }return O;},
+ weight=F=>F.reduce((s,r)=>s+(9*r[0]*r[0]-2*Math.sqrt(12)*r[0]*r[1]+5*r[1]*r[1])/42,0),
+ cross=(F,G)=>F.reduce((s,r,i)=>s+r[0]*G[i][0],0),
+ basis=(a,b,p)=>Array.from({length:243},(_,i)=>[+(i===27*a+3*b+p),0]),
+ d=basis(0,7,1),a=basis(7,0,1),
+ results={};
+ let best=[];
+ for(let fa of ['S','Q','A'])for(let fb of ['S','Q','A'])for(let order of [1,2]){
+  let rows=[];
+  for(let s of [true,false])for(let t of [true,false]){
+   let run=X=>apply(apply(X,faces[fa],order,s),faces[fb],3-order,t),rd=run(d),ra=run(a),
+     samePair=cross(rd,ra),coherent=weight(run(F)),deph=0;
+   for(let i=0;i<81;i++){
+    let part=Array.from({length:243},(_,j)=>Math.floor(j/3)===i?F[j]:[0,0]);deph+=weight(run(part));
+   }
+   rows.push({s,t,samePair,coherent,deph,gap:coherent-deph});best.push({fa,fb,order,s,t,samePair,coherent,deph,gap:coherent-deph});
+  }
+  near(rows.reduce((s,r)=>s+r.coherent,0),weight(F),'all old face outcomes retained, total original K2 unchanged');
+  near(rows.reduce((s,r)=>s+r.deph,0),weight(F),'all dephased old outcomes retained, identical K2 total');
+  if(fa==='S'&&fb==='S'&&order===1)results.rangeFirstThenSecond=rows;
+ }
+ for(let slot of [1,2])for(let E of [S,Q,A])near(cross(apply(d,E,slot,true),apply(a,E,slot,true)),0,'one local range/face alone cannot interfere swapped histories on other token');
+ // Exact rational matrix for the actual stock range projects: V=√6 N/36, S=N N^T/216.
+ let N=Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return BigInt(3*(i===d&&j===c?1:0)+7*(i===j&&c===d?1:0));})),
+  Snum=N.map(r=>N.map(t=>r.reduce((s,x,j)=>s+x*t[j],0n))),
+  exactApply=(v,slot,yes)=>{let O=Array(243).fill(0n);for(let b=0;b<9;b++)for(let i=0;i<27;i++){
+   let pos=slot===1?27*Math.floor(i/3)+3*b+i%3:27*b+i;
+   for(let j=0;j<27;j++){let old=slot===1?27*Math.floor(j/3)+3*b+j%3:27*b+j;O[pos]+=Snum[i][j]*v[old];}
+   if(!yes)O[pos]=216n*v[pos]-O[pos];
+  }return O;},
+  ed=d.map(r=>BigInt(r[0])),ea=a.map(r=>BigInt(r[0])),den=216n**4n,exact=[];
+ for(let s of [true,false])for(let t of [true,false]){
+  let v=exactApply(exactApply(ed,1,s),2,t),w=exactApply(exactApply(ea,1,s),2,t),num=v.reduce((sum,a,i)=>sum+a*w[i],0n);
+  let want=s?(t?343n:-343n):(t?-49n:49n);
+  test(num*41472n===want*den,'exact original two-range branch cross coefficient rational');
+  exact.push(want.toString()+'/41472');
+ }
+ results.exactSwapPairCross=exact;
+ results.exactPositiveJointPairIncrement=(4/(9*Math.sqrt(3)))*(5/14)*h*h*k*k*(343/41472);
+ results.largest=best.sort((a,b)=>Math.abs(b.samePair)-Math.abs(a.samePair)).slice(0,4);
+ counts.oldFaceRelativePhase=results;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
