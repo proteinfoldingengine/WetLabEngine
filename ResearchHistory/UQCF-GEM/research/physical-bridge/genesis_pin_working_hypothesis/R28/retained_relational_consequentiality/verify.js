@@ -3021,4 +3021,51 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.familySpecificReadUniquenessControls=48;
 }
 
+// Even-sector phase-only compression vs full channel capacity; optimal classical comparison bound.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,ph=t=>C(Math.cos(t),Math.sin(t)),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),I5=id(5),I25=id(25),
+ z=basis(3,0),x=basis(3,1),u=basis(3,2),Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ apply=(M,v)=>M.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ dot=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),
+ tensor=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),
+ a=basis(5,1).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),
+ b=basis(5,2).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),e=basis(25,0),v=tensor(a,b),
+ // E' -> second original stack, amplitudes over two existing token roles, 25 outcome pair labels, 3 carrier directions.
+ amp=(phi)=>Array.from({length:2},(_,t)=>Array.from({length:25},(_,l)=>{
+   let i=Math.floor(l/5),j=l%5,delta0=+(i===0),f=(+(i===1)-+(i===3))/2,h=(+(i===1)+ +(i===4))/2,q=ph(phi);
+   let r=t===0?z.map((v,k)=>add(sc(v,delta0),mul(q,sc(u[k],f)))):x.map(v=>mul(q,sc(v,h)));
+   return apply(legs[j],r).map(v=>sc(v,Math.SQRT1_2));
+ })),
+ rho=phi=>{let A=amp(phi);return I25.map((r,i)=>r.map((_,j)=>A.reduce((s,t)=>add(s,dot(t[j],t[i])),C())))},
+ E=out(e,e),V=out(v,v),cross=out(v,e),P=mAdd(E,V),X=(q)=>mAdd(out(basis(5,0),q),out(q,basis(5,0))),
+ X1=X(a),X2=X(b),kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ base=mSc(mAdd(rho(0),rho(Math.PI)),.5),
+ compress=R=>{let a=dot(e,apply(R,e)),b=dot(v,apply(R,v)),off=dot(e,apply(R,v)),rem=tr(mMul(mSub(I25,P),R));return [[add(a,rem),off],[conj(off),b]];};
+ 
+
+ // The same exact family admits every phase displacement, including identity, with identical capacity/support.
+ const zDiag=t=>I25.map((r,i)=>r.map((v,j)=>i===j?(i===0?ph(t):C(1)):C())),
+ op=(U,R)=>mMul(mMul(U,R),dag(U));
+ for(let i=0;i<24;i++){
+  let theta=i*Math.PI/12,U=zDiag(theta);
+  nearM(mMul(dag(U),U),I25,'original phase family countermodel is globally reversible');
+  nearM(op(U,base),base,'original fixed mean invariant under every allowed phase orbit displacement');
+  for(let k=0;k<24;k++){
+   let p=k*Math.PI/12,cur=rho(p),nex=op(U,cur);
+   nearM(nex,rho(p-theta),'same original support state family closes under phase displacement including idle');
+   nearM(op(dag(U),nex),cur,'all original phase family states exactly reversibly recovered');
+   let diff=mSub(nex,cur),sq=diff.flat().reduce((s,z)=>s+a2(z),0);
+   near(sq,2*(Math.sin(theta/2)/3)**2,'phase orbit source-destination trace distance squared from rank-two difference');
+  }
+ }
+ counts.r29StaticPreservationOrbitControls=576;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
