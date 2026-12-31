@@ -4409,4 +4409,82 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.nativeFirstActionAudit={cases:countsM6,results};
 }
 
+
+ // §109: exact v16.43 endpoint-free packed normalizer, state-only equivariance and collective exception.
+{
+ const perms=a=>a.length===0?[[]]:a.flatMap((v,i)=>perms(a.filter((_,j)=>i!==j)).map(p=>[v,...p])),
+ range=n=>Array.from({length:n},(_,i)=>i),bit=i=>1<<i,pop=x=>{let n=0;for(;x;x&=x-1)n++;return n;},
+ eq=(a,b)=>a.length===b.length&&a.every((x,i)=>x===b[i]),
+ pack=p=>{let s=Array(p.length).fill(1);p.forEach((v,i)=>s[v]|=bit(i+1));return s;},
+ tau=(s,n)=>{let full=(1<<(n+1))-1,q=n+1;for(let m=1;m<(1<<n);m++){let union=0;for(let i=0;i<n;i++)if(m&bit(i))union|=s[i];if(union===full)q=Math.min(q,pop(m));}return q;},
+ cycleType=p=>{let seen=new Set(),lengths=[];for(let i=0;i<p.length;i++)if(!seen.has(i)){let j=i,l=0;do{seen.add(j);l++;j=p[j]}while(!seen.has(j));lengths.push(l);}return lengths.sort((a,b)=>a-b).join(',');},
+ normalizePacked=p=>{let n=p.length,s=pack(p),path=[s.slice()],holder=i=>s.findIndex(m=>m&bit(i+1)),active=[];
+  // Original normalize's support reduction and palette replacement are empty in packed m=k=q.
+  for(let i=0;i<n;i++){let a=holder(i);if(a===i)continue;let j=range(n).find(j=>holder(j)===i),b=i;active.push([i,j,a,b]);
+   for(let [v,c,add] of [[a,j,true],[b,i,true],[a,i,false],[b,j,false]]){s[v]=add?s[v]|bit(c+1):s[v]&~bit(c+1);path.push(s.slice());}
+  }return {path,active};},
+ actionSet=n=>range(n).flatMap(i=>range(n).filter(j=>j!==i).map(j=>[i,j])),
+ tform=(matrix,g,p)=>{let n=p.length,inv=range(n).map(i=>p.indexOf(i)),out=Array(n).fill(1);
+   for(let v=0;v<n;v++)for(let i=0;i<n;i++)if(matrix[v]&bit(i+1))out[p[g[inv[v]]]]|=bit(g[i]+1);return out;},
+ report={};
+ for(let n of [2,3,4,5]){
+  let ps=perms(range(n)),actions=actionSet(n),packed=0,adds=0,hist={},fixedCollective=[],endpointClasses={},allPathEdits=0;
+  for(let p of ps){
+   let chart=pack(p),route=normalizePacked(p),ct=cycleType(p);
+   near(tau(chart,n),n,'packed original exact q');
+   test(eq(route.path.at(-1),pack(range(n))),'original internally constructed packed target');
+   near(route.path.length-1,4*(n-ct.split(',').length),'original packed path length equals four times transposition distance');
+   hist[route.path.length-1]=(hist[route.path.length-1]||0)+1;allPathEdits+=route.path.length-1;packed++;
+   for(let i=0;i<route.path.length;i++){
+    test(tau(route.path[i],n)>=n-1,'original packed swap stays in old unit band');
+    if(i)near(route.path[i].reduce((s,v,j)=>s+pop(v^route.path[i-1][j]),0),1,'original packed path primitive');
+   }
+   for(let [i,j] of actions){
+    let chart2=chart.slice();chart2[p[j]]|=bit(i+1);
+    near(tau(chart2,n),n-1,'all legal initial additions lower packed cover exactly one');adds++;
+   }
+   // Every packed chart has all simultaneous paired permutations as a stabilizer, transitive on addition actions.
+   for(let g of ps)test(eq(tform(chart,g,p),chart),'paired child/view permutation preserves actual packed chart');
+   let orbit=new Set(ps.map(g=>[g[0],g[1]].join(',')));
+   near(orbit.size,actions.length,'packed stabilizer transitive on all ordered first additions');
+   for(let [i,j] of actions)test(ps.some(g=>g[i]!==i||g[j]!==j),'no individually invariant single first addition');
+   // Any alternative packed endpoint under equivariance must commute with every g after identifying holders via p.
+   let fixed=0;
+   for(let t of ps){let end=pack(t),ok=ps.every(g=>eq(tform(end,g,p),end));if(ok)fixed++;}
+   near(fixed,n===2?2:1,'exact deterministic equivariant packed endpoint count');
+  }
+  // Four simultaneous incidence masks invariant under full paired stabilizer (two orbits).
+  let id=range(n),full=(1<<(n+1))-1;
+  for(let diag of [false,true])for(let off of [false,true]){
+   let a=range(n).map(i=>1|(diag?bit(i+1):0)|(off?full^1^bit(i+1):0));
+   test(ps.every(g=>eq(tform(a,g,id),a)),'both incidence orbits generate invariant collective masks');
+   let union=a.reduce((s,r)=>s|r,0),q=union===full?tau(a,n):null;
+   if(q!==null&&Math.abs(q-n)<=1)fixedCollective.push({diag,off,q});
+  }
+  // Conjugacy classes classify every covariant packed endpoint distribution.
+  for(let p of ps)endpointClasses[cycleType(p)]=(endpointClasses[cycleType(p)]||0)+1;
+  report[n]={packed,adds,historyCounts:hist,totalOriginalPathEdits:allPathEdits,conditionalActionProbability:'a/'+actions.length,collectiveAllowed:fixedCollective,endpointClasses};
+ }
+ // Independent exhaustive full 3x3 membership matrix enumeration: exactly four invariant matrices.
+ let invariant=0,allowed=0,ps=perms(range(3));
+ for(let m=0;m<512;m++){
+  let a=range(3).map(i=>1|(((m>>(3*i))&7)<<1));
+  if(ps.every(g=>eq(tform(a,g,range(3)),a))){invariant++;if(a.reduce((s,r)=>s|r,0)===15&&Math.abs(tau(a,3)-3)<=1)allowed++;}
+ }
+ near(invariant,4,'exact complete 3x3 collective incidence symmetry enumeration');
+ near(allowed,2,'only packed identity and simultaneous complement in unit band for n3');
+ // A non-equivariantly chosen sequence reaches the compatible n=3 complement with exact minimum nine incidence edits.
+ let cur=pack(range(3)),route=[cur.slice()];
+ for(let [view,child,add] of [[1,0,true],[0,0,false],[0,2,true],[2,2,false],[2,1,true],[1,1,false],[0,1,true],[1,2,true],[2,0,true]]){
+  cur=cur.slice();cur[view]=add?cur[view]|bit(child+1):cur[view]&~bit(child+1);route.push(cur);
+  test(cur.reduce((a,b)=>a|b,0)===15&&tau(cur,3)>=2,'valid nonanonymous path to simultaneous complement');
+ }
+ test(eq(cur,[13,11,7]),'collective complement endpoint reachable through selected non-equivariant order');
+ near(route.length-1,9,'minimum endpoint Hamming distance attained for collective complement');
+ // Uniform add-then-undo maintains packed endpoint for any assigned a, including zero.
+ for(let [i,j] of actionSet(3)){let x=pack(range(3));x[j]|=bit(i+1);near(tau(x,3),2,'first stochastic arm legal unit band');x[j]&=~bit(i+1);test(eq(x,pack(range(3))),'every covariant conditional add-undo arm returns exact packed endpoint');}
+ report.collective3Path=route;
+ counts.endpointFreeFirstChoice=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
