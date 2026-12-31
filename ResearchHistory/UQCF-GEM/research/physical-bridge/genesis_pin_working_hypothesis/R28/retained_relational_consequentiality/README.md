@@ -1922,3 +1922,53 @@ The original PR348 construction computes chi from T in its common-anchor phase c
 **Premise ledger:** DERIVED: the old rank-two transported defect plane has a full-support unique excluded ray, preservation of that exact plane forces precisely one common loss phase, with the exact quantitative leakage formulas above; equality of forward and reverse defect planes instead fixes only relative inter-history phase; old record marginal preservation follows from locality of the subsequent TP map irrespective of its phase gauge. CONDITIONAL: actual coherent stopped writer, actual inherited controlled ray transport, and physical preservation of the *same* previously established defect plane across gauge-altered implementations; its projector is not a new assumed measurement in the algebraic proof. RULED OUT: replacing support custody with rank, eigenvalue, global reversible preservation, classical record stability or even prior-record marginal stability; treating mutual plane equality as sufficient to eliminate the common label-dependent phases. NOT_DERIVED: the original runtime requires preservation of a physically instantiated defect plane independent of the writer being tested, or that another existing relationship actually has access to the plane and must enforce it. The mathematical next step is to look for an already existing return/consumer whose accepted domain is that exact plane and whose fixed action would distinguish the rotated plane **without supplying a new reference**. If an existing domain is itself rebuilt from DT, the physical condition is circular and cannot count as derivation.
 
 **Verification:** exact original T identities, reverse transport relation, 576 independent phase pairs, common loss phase and inter-history common-shift controls, and the original identity-idle adverse case. Cumulative 153,152 assertions PASS, maximum residual 1.77×10⁻¹⁴. Original source inspected; no historic runtime replay or independent review.
+
+
+## 57. The archived consumer can recognize alignment, but its existing predictor cannot accept the defect plane (2026-12-31 12:00 UTC)
+
+**Original interfaces inspected:** [PR348 predictive_consumer.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py), [PR365 upstream.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py), and [original stopped native receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py). In the actual PR365 source the normalized defect pointer is first restricted to the original coordinate plane P0. It is not consumed directly by a native operation on the entire rank-two PR348 plane. The source passes an old-carrier reference to the receiver and supplies the weak event/coupling. Here investigate the possible **direct** handoff of the complete transported defect pointer to the archived qutrit consumer, with no new record or phase reference. This handoff is a conditional mathematical test, not an existing caller.
+
+### One original read can certify all loss-label phase ties on a fixed normalized logical input
+
+Let v=D chi be the occupied defect plane's normal from Sec.56, and sigma=(I−vv†)/2 be the normalized logical I2/2 encoded in that plane. PR348's unchanged event_readings function computes Tr(P_i sigma) for the old projectors. The third event P2=I−|n2><n2|, n2=(1,1,1)/sqrt(3), has
+
+    y2 = (1+|<n2,v>|²)/2
+       = 1/2 + |sqrt(3)d1+sqrt(2)d2+sqrt(6)d0|²/66.
+
+The triangle inequality gives equality with the canonical-phase value y2*=0.9744312740921277 iff all three loss phases are equal. This single old effect has the full phase-alignment sensitivity that the old null-plane proof requires, for the same logical mixed input. It uses no new null-ray observable and no numerical common phase. Equality with the original value is a diagnostic condition, not a claim that nature optimizes it or preserves the value.
+
+Without fixing the logical input, this single reading does NOT certify plane custody: for any v the attainable range of y2 on v-perp is [h,1], h=|<n2,v>|². This follows by compressing n2's rank-one projector to that plane. Since h<=h_canonical<y2*<1, a different logical state on every misaligned plane can reproduce the original reading. Hence the existing read alone cannot establish the needed calibration from unknown input.
+
+### The original predictor has an exact, unavoidable handoff error across every relative phase
+
+The same predictive_consumer.py contains the unchanged function next_success_weight_from_readings:
+
+    w_report = y0/4+11 y1/18+y2/2−23/36.
+
+Its proof uses a canonical qutrit lift with no anchor-to-active coherence and a real active block. The function is syntactically callable on any qutrit but that does not extend the mathematical domain of its prediction law. Use B=P0 P2 P1 P0, the original full closure, and compare with its actual success weight w_actual=Tr(B†B sigma). For general Hermitian trace-one sigma their exact difference is
+
+    w_report−w_actual=Tr(N sigma),
+    N = [[0,−17/36,−1/6],[−17/36,0,0],[−1/6,0,0]].
+
+The discrepancy thus sees precisely the anchor-to-active coherence that a canonical lifted state omits; it is not the imaginary part of the active coherence. On the complete transported defect plane v-perp the possible errors are expectations of the Hermitian compression N_v. Its two eigenvalues obey
+
+    det(N_v)=v† adj(N) v
+            =−|17 v_u/36−v_x/6|².
+
+The normal components have fixed magnitudes |v_x|=sqrt(2/11), |v_u|=sqrt(6/11). The reverse triangle inequality therefore yields a sharp uniform lower bound on the worst-case absolute prediction error over all normalized logical inputs, EVEN if we let the physical writer choose arbitrary relative phases:
+
+    ||N_v|| >= sqrt(−det(N_v))
+            >= (17 sqrt(6/11)−6 sqrt(2/11))/36
+            = 0.2776923189895726.
+
+The bound is attained by taking the x,u normal components with a common phase and the z component in quadrature: the determinant attains its minimum absolute value and the compressed trace vanishes, so its eigenvalues are opposite. In particular no phase choice makes the existing prediction law correct on the entire transported defect carrier. The compressed operator is indefinite on EVERY phase variant, so each variant contains logical states with positive error and others with negative error; testing one conveniently chosen state cannot establish a native handoff. The 27.77 percentage-point bound is a worst-case mathematical discrepancy over the whole source code subspace, not an error observed in the original calibrated runtime.
+
+This obstruction is stronger than simply observing a mismatch with its supplied input convention. It quantifies the **least possible worst-case error** across ALL writer phase gauges if the intact PR348 defect is handed directly to the unchanged predictive rule. A canonical lift that is valid for its original input is not a source-derived decoder for this different informational relationship.
+
+### The actual complete stopped receiver has less phase access than the isolated read
+
+The original first stopped operation has legs Q0 and K_i=L_i P0 for i=1..4. A phase on the z coordinate alone leaves Q0 sigma Q0 and each P0 sigma P0 unchanged as CP outputs (up to a scalar on the Q0 amplitude), hence every complete stopped-record branch state and every subsequent sequence acting on those classical branches is identical. This differs materially from calling P2 alone as a diagnostic: the latter is present as a native mathematical read but is preceded by P0 in the actual stopped receiver. The actual fixed classical stopped interface cannot certify all three loss phases, even after arbitrarily many later invocations. This assertion does NOT cover coherent recombination of the entire unmeasured history output.
+
+**Premise ledger:** DERIVED: a single archived P2 expectation on the same normalized full logical mixed defect is necessary and sufficient to distinguish coherent phase alignment relative to its canonical retained plane; unknown logical input defeats that criterion; exact old predictor error operator, strictly negative determinant on every defect plane and sharp uniform worst-case error floor; anchor-phase blindness of the complete classical stopped receiver. CONDITIONAL: physically identifying the transported loss pointer with the old qutrit's own existing read coordinates, access to the P2 read, and a fixed source logical input for the phase certificate. RULED OUT: direct full-code handoff to the unchanged three-reading predictor at ANY phase; obtaining full phase custody from complete classical stopped outputs; using one matching P2 statistic with freely varied input as proof of support custody. NOT_DERIVED: a native consumer independently enforces the original plane relation or actually invokes the isolated P2 read. Next: test whether a coherent extension of the original predictive operations can preserve both the full logical defect AND exact native prediction without selecting an external phase frame or discarding the indispensable coherence. Search the older original coherent writer/decoder for a source-matched transformation; no new prescribed decoder can count as native.
+
+**Verification:** 576 phase pairs across exact compressed determinant, uniform lower bound and original P2 read, explicit sharp minimax control, 24 anchor-phase controls across all five exact stopped branch matrices. Cumulative 158,213 assertions PASS; maximum residual 1.77×10⁻¹⁴. Source inspected, not historical replay or independent review.
