@@ -108,3 +108,27 @@ for mask in product([0,1],repeat=4):
     M.append(m.reshape(16,1))
 assert Matrix.hstack(*M).rank()==16
 print("Clifford 16 monomials span M4, antiunitary square -I")
+
+# Post-review checks, including the authors' exact angles
+from sympy import Rational, cos, sin, pi, simplify
+assert len(B[0].eigenvals())==4
+for x in G:
+    state=(2*eye(4)+x)/8
+    assert state.trace()==1 and state.is_positive_definite
+    assert state.eigenvals()=={Rational(1,8):2,Rational(3,8):2}
+print("All four state spectra 1/8 twice, 3/8 twice")
+for d in (3,4):
+    H=diag(*(cos(pi/(2*d)+2*pi*j/d) for j in range(d)))
+    L=zeros(d)
+    for j in range(d-1):
+        L[j,j+1]=L[j+1,j]=1
+    L[d-1,0],L[0,d-1]=I,-I
+    pair=[(eye(d)+x/4)/d for x in (H,L)]
+    assert len(pair[0].eigenvals())==d
+    assert all(simplify(x.trace())==1 and x.is_positive_definite for x in pair)
+    for l in range(1,2*d):
+        for w in product(range(2),repeat=l):
+            assert simplify(im(tr(pair,w)))==0
+    value=simplify(im(tr(pair,[0]*(d-1)+[1,0]+[1]*(d-1))))
+    assert simplify(value+d*sin(2*pi/d)/(2**(d-2)*(4*d)**(2*d)))==0
+    print("Original Prop 7",d,2**(2*d)-2,"real, imaginary part",value)
