@@ -3436,4 +3436,75 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.oldControllerIntervention={normal:ordinary,erased,change:erased-ordinary,mismatchWeight:pA,bound:pA*Math.abs(Math.sin(1.2))};
 }
 
+
+// §96: exact self-normalizing prior-carrier record in the actual PR358 exchange.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),I27=id(27),idx=(a,b,c)=>9*a+3*b+c,at=7,bt=1,a=idx(2,1,0),b=idx(0,1,2),
+ perm=Array.from({length:27},(_,i)=>i===a?b:i===b?a:i),rdT=r=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>[0,1,2].reduce((s,k)=>add(s,r[3*i+k][3*j+k]),C()))),
+ rdC=r=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:9},(_,k)=>r[3*k+i][3*k+j]).reduce(add,C()))),
+ source=[[C(),C(),C()],[C(),C(9/14),C(-Math.sqrt(12)/14)],[C(),C(-Math.sqrt(12)/14),C(5/14)]],
+ focus={},grid=[];
+ function run(q,rho,focused=false){
+  let Q=out(q,q),K=mSc(mAdd(I3,Q),1/Math.sqrt(2)),post=mMul(mMul(K,rho),dag(K)),den=tr(post)[0];post=mSc(post,1/den);
+  let t=mSc(mSub(mSc(Q,6),I3),1/(3*Math.sqrt(3))).flat(),T=out(t,t),joint=kron(T,post),R=joint.map((_,i)=>joint[perm[i]].map((_,j)=>joint[perm[i]][perm[j]])),
+   tok=rdT(R),car=rdC(R),w=T[bt][bt][0],m=w*post[2][2][0],
+   block=[at,bt].map(i=>[at,bt].map(j=>tok[i][j]));
+  near(T[at][at][0],0,'actual q in x,z plane has absent old token marker');
+  near(tr(R)[0],1,'unread actual old R preserves total mass');
+  nearM(rdC(joint),post,'before old R carrier matches actual weak branch');
+  nearM(block,mSc([[post[2][2],post[2][0]],[post[0][2],add(post[0][0],post[1][1])]],w),'exact self-normalizing old two-coordinate retained block');
+  near(tok[at][at][0],m,'old token marker probability equals native transfer mass');
+  near(tok[at][at][0]+tok[bt][bt][0],w,'original token coordinate mass remains the internal normalization');
+  near(car[0][0][0]-post[0][0][0],m,'original Q0 gain equals token marker probability');
+  near(post[2][2][0]-car[2][2][0],m,'old u loss equals token marker probability');
+  near(car[1][1][0],post[1][1][0],'old x population unchanged');
+  near(car[2][2][0]/3+tok[at][at][0]/3,post[2][2][0]/3,'original K2 lost probability exactly accounted for by token marker');
+  for(let i=0;i<3;i++)near(R[3*at+i][3*at+i][0],i===0?m:0,'new old-token marker exclusively carries carrier z');
+  if(w>1e-12)near(tok[at][at][0]/(tok[at][at][0]+tok[bt][bt][0]),post[2][2][0],'token-only conditional proportion recovers earlier carrier u without source calibration');
+  if(focused){near(den,55/56,'actual old focused density');near(w,1/3,'actual old token normalization');near(m,2/33,'actual old token marker');near(tok[bt][bt][0],3/11,'actual old surviving coordinate mass');near(post[2][2][0],2/11,'actual prior population recovered from old token');Object.assign(focus,{density:den,marker:m,survivingCoordinate:tok[bt][bt][0],priorU:post[2][2][0],postU:car[2][2][0],priorZ:post[0][0][0],postZ:car[0][0][0],retainedCoherence:block[0][1]});}
+ }
+ run([C(Math.SQRT1_2),C(Math.SQRT1_2),C()],source,true);
+ for(let k=0;k<=8;k++)for(let j=0;j<8;j++){
+  let th=k*Math.PI/16,ph=j*Math.PI/4,q=[C(Math.cos(th)),C(Math.sin(th)*Math.cos(ph),Math.sin(th)*Math.sin(ph)),C()];
+  for(let z of [0,.2,.7,1]){
+   let v=[C(),C(Math.sqrt(1-z)),C(Math.sqrt(z)*Math.cos(ph),Math.sqrt(z)*Math.sin(ph))];
+   run(q,out(v,v));grid.push(1);
+  }
+  run(q,source);grid.push(1);
+ }
+ // Exact adverse case: idle carries no prior u information in token; even R cannot recover all arbitrary-carrier coherence.
+ let q=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],Q=out(q,q),t=mSc(mSub(mSc(Q,6),I3),1/(3*Math.sqrt(3))).flat(),T=out(t,t);
+ const tokenAfter=s=>rdT(kron(T,s).map((_,i)=>kron(T,s)[perm[i]].map((_,j)=>kron(T,s)[perm[i]][perm[j]])));
+ let v=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],v2=[C(Math.SQRT1_2),C(-Math.SQRT1_2),C()];
+ let s1=out(v,v),s2=out(v2,v2);
+ nearM(rdT(kron(T,s1)),rdT(kron(T,s2)),'idle leaves prior carrier distinctions invisible to token');
+ nearM(tokenAfter(s1),tokenAfter(s2),'old R leaves orthogonal z,x carrier coherence invisible to token');
+ // Actual intact writer, expressed in the physical vectorized basis.
+ for(let eta of [.25,.5,.75]){
+  let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3,
+   V=Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));}));
+  for(let d=0;d<3;d++){near(V[a][d][0],0,'actual intact weak writer has zero a amplitude');near(V[b][d][0],0,'actual intact weak writer has zero b amplitude');}
+  V.forEach((r,i)=>r.forEach((x,j)=>near(x[0],V[perm[i]][j][0],'same R fixes entire intact original writer identically')));
+  for(let d=0;d<3;d++)for(let f=0;f<3;f++)near(V.reduce((s,r)=>s+r[d][0]*r[f][0],0),+(d===f),'full actual writer is isometric before branch selection');
+ }
+ // All original phase-family exchanges, including identity: internal conservation reconstructs the prior population even at unknown strength.
+ let weak=mSc(mAdd(I3,Q),1/Math.sqrt(2)),sig=mMul(mMul(weak,source),dag(weak));sig=mSc(sig,1/tr(sig)[0]);
+ let joint=kron(T,sig),w=T[bt][bt][0];
+ for(let j=0;j<32;j++){
+  let lam=C(Math.cos(j*Math.PI/16),Math.sin(j*Math.PI/16)),alpha=sc(add(C(1),sc(lam,-1)),.5),delta=sc(add(C(1),lam),.5),p=mul(alpha,conj(alpha))[0],
+   U=I27.map(r=>r.slice());U[a][a]=delta;U[b][b]=delta;U[a][b]=alpha;U[b][a]=alpha;
+  let J=mMul(mMul(U,joint),dag(U)),tok=rdT(J),car=rdC(J),m=tok[at][at][0],block=[at,bt].map(i=>[at,bt].map(k=>tok[i][k]));
+  nearM(block,mSc([[sc(sig[2][2],p),mul(alpha,sig[2][0])],[mul(conj(alpha),sig[0][2]),add(C(1),sc(sig[2][2],-p))]],w),'original phase family preserves exact self-normalizing record');
+  near(m,w*p*sig[2][2][0],'phase family token marker mass');
+  near(car[2][2][0]+m,sig[2][2][0],'token and carrier jointly recover prior u population independent of exchange strength');
+  near(car[0][0][0]-m,sig[0][0][0],'token and carrier jointly recover prior z population independent of exchange strength');
+  near(m/((tok[at][at][0]+tok[bt][bt][0])*(car[2][2][0]+m)),p,'same retained token and carrier identify unknown transfer magnitude without external calibration');
+ }
+ counts.oldRselfNormalizingRecord={...focus,grid:grid.length,phaseTests:32};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
