@@ -1925,4 +1925,45 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.absorberAnchorCompatibilityControls=312;
 }
 
+
+// Original entry guard uncomputation gives full coherent absorber with no fresh record.
+{
+ const I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),Q0=[[C(1),C(),C()],[C(),C(),C()],[C(),C(),C()]],P0=mSub(I,Q0),
+ M=[[C(),C(),C()],[C(),C(1/2),C(-1/3)],[C(),C(),C(2/3)]],
+ n1=[1/Math.sqrt(2),1/Math.sqrt(2),0],n2=[1/Math.sqrt(3),1/Math.sqrt(3),1/Math.sqrt(3)],n0=[1,0,0],
+ outer=(v,w)=>v.map(x=>w.map(y=>C(x*y))),P1=mSub(I,outer(n1,n1)),P2=mSub(I,outer(n2,n2)),Q1=mSub(I,P1),Q2=mSub(I,P2),
+ raw=[M,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),Q0],
+ rot=(v,w)=>{let A=mSub(outer(w,v),outer(v,w));return mAdd(mAdd(I,A),mSc(mMul(A,A),1/(1+dot(v,w))));},
+ settled=[M,mMul(rot(n1,n0),raw[1]),mMul(rot(n2,n0),raw[2]),raw[3],Q0],
+ zero=()=>I.map(r=>r.map(()=>C())),phase=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],B[i][j][0],s);near(x[1],B[i][j][1],s);})),
+ chan=(ks,X)=>ks.map(k=>mMul(mMul(k,X),dag(k))).reduce(mAdd),
+ unit=(i,j)=>{let A=zero();A[i][j]=C(1);return A;},
+ ideal=[mAdd(M,Q0),...settled.slice(1,4)],
+ guard=(blocks,p,j,z)=>{let q=mSub(I,p),a=blocks[0],b=blocks[j],O=blocks.slice();O[0]=mAdd(mMul(p,a),cp(mMul(q,b),conj(z)));O[j]=mSub(cp(mMul(q,a),z),mMul(p,b));return O;};
+ nearM(raw.map(k=>mMul(dag(k),k)).reduce(mAdd),I,'original five-label complete entry instrument TP');
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+   if((i===0)!==(j===0))nearM(chan(settled,unit(i,j)),zero(),'separate original entry abort kills anchor-live cross matrix units');
+   else nearM(chan(settled,unit(i,j)),chan(ideal,unit(i,j)),'separate abort agrees on original block law');
+ }
+ for(let k=0;k<24;k++){
+   let z=phase(k*Math.PI/12),loss=[phase((k+1)*Math.PI/13),phase((k+2)*Math.PI/17),phase((k+3)*Math.PI/19)],a=phase((2*k+1)*Math.PI/23);
+   // Coherent actual old entry guard, original P1,P2,P0 steps, controlled return of raw losses.
+   let B=guard([I,zero(),zero(),zero(),zero()],P0,4,z);
+   for(let [p,j] of [[P1,1],[P2,2],[P0,3]])B=guard(B,p,j,loss[j-1]);
+   B[1]=mMul(rot(n1,n0),B[1]);B[2]=mMul(rot(n2,n0),B[2]);
+   B=B.map(A=>cp(A,a)); // one common physical whole-stage scalar
+   let G=guard(B,P0,4,z); // same Julia guard acts as inverse projectively
+   nearM(G[0],cp(ideal[0],a),'same original Julia entry inverse merges idle/survivor amplitudes');
+   nearM(G[4],zero(),'complete entry abort coordinate returns exactly empty');
+   for(let j=1;j<4;j++)nearM(G[j],cp(ideal[j],mul(a,loss[j-1])),'all original loss amplitudes preserved including independent phase');
+   for(let i=0;i<3;i++)for(let j=0;j<3;j++)nearM(chan(G,unit(i,j)),chan(ideal,unit(i,j)),'full old absorber action every qutrit matrix unit');
+   // An independent mismatch of idle phase in the middle is not canceled by undoing entry guard.
+   let delta=phase(.31+k*Math.PI/12),X=B.slice();X[4]=cp(X[4],delta);let bad=guard(X,P0,4,z);
+   nearM(bad[0],cp(mAdd(M,cp(Q0,delta)),a),'guard inverse preserves adverse intermediate relative idle phase');
+   for(let i=1;i<3;i++)nearM(chan(bad,unit(i,0)),cp(chan(ideal,unit(i,0)),conj(delta)),'exact adverse cross coefficient');
+ }
+ counts.entryGuardUncomputeControls=24;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
