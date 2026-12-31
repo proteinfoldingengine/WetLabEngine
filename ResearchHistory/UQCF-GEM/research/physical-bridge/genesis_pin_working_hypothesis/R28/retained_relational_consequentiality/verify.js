@@ -2854,4 +2854,61 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.phaseOnlyCompressionControls=48;
 }
 
+// Even-sector phase-only compression vs full channel capacity; optimal classical comparison bound.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,ph=t=>C(Math.cos(t),Math.sin(t)),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),I5=id(5),I25=id(25),
+ z=basis(3,0),x=basis(3,1),u=basis(3,2),Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ apply=(M,v)=>M.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ dot=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),
+ tensor=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),
+ a=basis(5,1).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),
+ b=basis(5,2).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),e=basis(25,0),v=tensor(a,b),
+ // E' -> second original stack, amplitudes over two existing token roles, 25 outcome pair labels, 3 carrier directions.
+ amp=(phi)=>Array.from({length:2},(_,t)=>Array.from({length:25},(_,l)=>{
+   let i=Math.floor(l/5),j=l%5,delta0=+(i===0),f=(+(i===1)-+(i===3))/2,h=(+(i===1)+ +(i===4))/2,q=ph(phi);
+   let r=t===0?z.map((v,k)=>add(sc(v,delta0),mul(q,sc(u[k],f)))):x.map(v=>mul(q,sc(v,h)));
+   return apply(legs[j],r).map(v=>sc(v,Math.SQRT1_2));
+ })),
+ rho=phi=>{let A=amp(phi);return I25.map((r,i)=>r.map((_,j)=>A.reduce((s,t)=>add(s,dot(t[j],t[i])),C())))},
+ E=out(e,e),V=out(v,v),cross=out(v,e),P=mAdd(E,V),X=(q)=>mAdd(out(basis(5,0),q),out(q,basis(5,0))),
+ X1=X(a),X2=X(b),kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ base=mSc(mAdd(rho(0),rho(Math.PI)),.5),
+ compress=R=>{let a=dot(e,apply(R,e)),b=dot(v,apply(R,v)),off=dot(e,apply(R,v)),rem=tr(mMul(mSub(I25,P),R));return [[add(a,rem),off],[conj(off),b]];};
+ 
+ // Reconstructing the complete original phase-state family is stronger than preserving its distances.
+ // The fixed mean density couples its phase-bearing ray to all five continuation directions.
+ const M=base.map(r=>r.map(z=>{near(z[1],0,'old phase mean real');let a=Math.round(288*z[0]);near(z[0],a/288,'exact old mean density integer scale 288');return BigInt(a)})),
+ ve=v.map(z=>{near(z[1],0,'phase mode real');let a=Math.round(2*z[0]);near(z[0],a/2,'old phase support integer vector');return BigInt(a)}),
+ ee=e.map(z=>BigInt(z[0])),vecs=[ee,ve];
+ for(let i=0;i<4;i++){let w=vecs[vecs.length-1];vecs.push(M.map(r=>r.reduce((s,x,j)=>s+x*w[j],0n)))}
+ function det(rows){
+  let A=rows.map(r=>[...r]),n=A.length,div=1n,sg=1n;
+  for(let c=0;c<n-1;c++){let p=A.findIndex((r,i)=>i>=c&&r[c]!==0n);if(p<0)return 0n;if(p!==c){[A[p],A[c]]=[A[c],A[p]];sg=-sg;}let x=A[c][c];for(let i=c+1;i<n;i++){for(let j=c+1;j<n;j++){let num=A[i][j]*x-A[i][c]*A[c][j];if(num%div!==0n)throw Error('exact cyclic certificate');A[i][j]=num/div;}A[i][c]=0n;}div=x;}return sg*A[n-1][n-1];
+ }
+ const rows=[0,6,7,8,9,18].map(i=>vecs.map(w=>w[i]));
+ test(det(rows)===123532397568n,'exact old phase-family six-dimensional cyclic support determinant');
+ nearC(dot(e,apply(base,e)),C(.5),'old entry ray is a mean eigenvector');
+ nearC(dot(v,apply(base,v)),C(35/384),'old phase-bearing continuation direction mean weight');
+ let cyclic=apply(base,v).map((z,i)=>add(z,sc(v[i],-35/384)));
+ test(cyclic.reduce((s,z)=>s+a2(z),0)>.0016,'old phase ray couples beyond the phase-only qubit through fixed mean relationships');
+ // At most six support vectors: one branch e and five independent outputs from the other old component.
+ let oldA=amp(0),oldB=amp(Math.PI),support=[];
+ for(let t=0;t<2;t++)for(let j=0;j<3;j++){
+  let a=oldA[t].map((r,i)=>sc(add(r[j],oldB[t][i][j]),.5)),
+      b=oldA[t].map((r,i)=>sc(add(r[j],sc(oldB[t][i][j],-1)),.5));
+  if(a.reduce((s,z)=>s+a2(z),0)>1e-15)support.push(a);
+  if(b.reduce((s,z)=>s+a2(z),0)>1e-15)support.push(b);
+ }
+ near(support.length,6,'source mean at most six support directions from exact old branch amplitudes');
+ counts.recoverablePhaseFamilyRank=6;
+}
+
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
