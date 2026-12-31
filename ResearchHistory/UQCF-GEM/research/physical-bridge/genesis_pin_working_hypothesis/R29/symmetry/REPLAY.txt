@@ -1,0 +1,10 @@
+phase, settings, maximum, maximizers I 4096 3/32 128
+phase, settings, maximum, maximizers I 4096 3/128 256
+old read (+,-,star,avg), repeated face (star,avg) [19/64, 13/64, 1/4, 1/4] [11/32, 41/128]
+support constraint ranks [4, 9, 9]
+opposite span, scores (star,avg,mixed support,real) 4 [11/32, 41/128, 5/16, 21/64]
+phase, settings, maximum, maximizers -1 4096 0 4096
+phase, settings, maximum, maximizers -1 4096 3/128 512
+old read (+,-,star,avg), repeated face (star,avg) [15/64, 15/64, 3/16, 27/128] [11/32, 41/128]
+support constraint ranks [4, 9, 9]
+opposite span, scores (star,avg,mixed support,real) 2 [11/32, 41/128, 9/32, 11/32]
