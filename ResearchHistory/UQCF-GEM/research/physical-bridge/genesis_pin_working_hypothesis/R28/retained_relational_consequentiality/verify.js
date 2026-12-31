@@ -956,4 +956,45 @@ for(let strength of [.1,.5,1]){
  counts.twoPairComplementBoundControls=count;
 }
 
+
+
+// Exact two-direction normal form examples: center multiplicity controls
+// the independent normal distinction, including a purely joint center record.
+{
+ const n1=sub(u[0],u[1]),n2=sub(u[2],u[3]),cross0=cross(n1,n2),n=cross0.map(x=>x/Math.hypot(...cross0));
+ const plane=v=>v.map((x,i)=>x-dot(v,n)*n[i]);
+ const f0=(t,k)=>k===0?1:0, f1=(t,k)=>k===0?1-t:t;
+ let count=0;
+ for(const t of [0,.01,.1,.25,.5,.75,.99,1]){
+  const ratio=(p-q+2*q*t)/(p+q);
+  near((Math.abs(p-q*(1-t))+q*t)/(p+q),ratio,'normal retention from two weighted sector states');
+  if(t===0)near(ratio,beta/alpha,'minimum single logical register normal contrast');
+  if(t===1)near(ratio,1,'orthogonal output central records preserve full normal');
+  for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){
+   const v=sub(u[i],u[j]),vPlane=plane(v),dn=dot(v,n),nr=Math.hypot(...vPlane),input=alpha*Math.hypot(...v)/2;
+   const ds=[0,1].reduce((s,k)=>s+Math.sqrt((p*f0(t,k)+q*f1(t,k))**2*nr**2+(p*f0(t,k)-q*f1(t,k))**2*dn**2),0)/4;
+   test(ds<=input+TOL,'output trace distance contractive');
+   if((i===0&&j===1)||(i===2&&j===3))near(ds,input,'both conserved pair distances exact for every record placement');
+   else if(t<1)test(ds<input,'third independent direction not conserved unless center supports orthogonal');
+   if(t===1)near(ds,input,'all original geometry retained with orthogonal central output records');
+   count++;
+  }
+ }
+ // Bell center encoding: both reductions I/2, joint relative sign is perfect.
+ const bp=[Math.SQRT1_2,0,0,Math.SQRT1_2],bm=[Math.SQRT1_2,0,0,-Math.SQRT1_2],
+ proj=v=>v.map(x=>v.map(y=>x*y)),Pp=proj(bp),Pm=proj(bm);
+ const ptr=(A,which)=>Array.from({length:2},(_,i)=>Array.from({length:2},(_,j)=>[0,1].reduce((sum,k)=>sum+(which===0?A[2*i+k][2*j+k]:A[2*k+i][2*k+j]),0)));
+ for(const A of [Pp,Pm])for(const w of [0,1])ptr(A,w).forEach((row,i)=>row.forEach((x,j)=>near(x,i===j?.5:0,'Bell central marginals identical')));
+ const J=Pp.map((row,i)=>row.map((x,j)=>x-Pm[i][j]));
+ const crossExp=(A,B)=>A.reduce((s,row,i)=>s+row.reduce((a,x,j)=>a+x*B[j][i],0),0);
+ near(crossExp(J,Pp),1,'joint central role + perfectly identified');
+ near(crossExp(J,Pm),-1,'joint central role - perfectly identified');
+ for(const v of u){
+  const a=dot(v,n),joint=(p*crossExp(J,Pp)-q*crossExp(J,Pm))*a/2,marg=(p-q)*a/2;
+  near(joint,alpha*a,'joint normal signed expectation restores full contribution');
+  near(marg,beta*a,'logical marginal retains only small normal contribution');
+ }
+ counts.twoDirectionNormalFormPlacementControls=count;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
