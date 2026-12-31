@@ -343,3 +343,30 @@ For each c_k>0 the restriction Q W_k P/√c_k is an isometry, and its conditiona
 **Disposition:** DERIVED: exact conditional erasure channel, full logical complement retention in pure dilation, and an explicit mixed globally reversible completion in which the same conditional distinction is entirely joint. CONDITIONAL: actual unresolved weak calls and actual Q selection, specific global implementations for the full-complement and joint-preservation statements. RULED OUT: treating the completely silent Q marginal as evidence of destroyed total information, or inferring a new independently accessible receiver from local erasure and global preservation alone. NOT_DERIVED: physically owned complement/flag, existing jointly sensitive consumer, invocation, first actor. A promising next question is whether the *original native first proper pruning* inherently supplies a coherent or relational completion with an available complement, rather than requiring a new weak ray record or chosen encoder.
 
 **Numerical controls:** 2,414 assertions after adding conditional Pauli-flag mass and joint-preservation checks; maximum residual 7.78×10⁻¹⁶. Mathematical source-specific proofs, no original runtime replay or independent review.
+
+
+## 17. Post-freeze continuation — selected support can supply a central-relative reference
+
+**Added December 31, 2026, 03:02 UTC.** Revisit the newly admitted target menu, now including the central spectral projections C_±=(I±D)/2. These rank-two projections are intrinsic to the original native state magnitudes p≠q (Section 4), not added states. Section 14's uniqueness was deliberately limited to the eight oriented sign supports; it is not uniqueness among all native algebraic projections.
+
+Before a weak occurrence, selected rank-two P_v has one line e_± in each central sector and its ordinary complement Q_v has one line f_±. Thus each restriction C_±|P_v has rank one, not two. The original direct_rotation to either central sector rejects. In particular no unitary commuting with D can map P_v to C_+ or C_-; there is no internal routing from native sign support to a full central sector through a purely block-diagonal operation. A deterministic endpoint rule built solely and equivariantly from the original D-invariant data cannot break this central symmetry.
+
+One selected nonsharp weak occurrence changes that. In proof coordinates r=a_+e_++a_-e_-+b_+f_++b_-f_-, K=bI+c|r><r| (b>0,c>0). Its new occupied rank-two support is S'=K P_v. In basis e_+,f_+ of C_+, the matrix representing C_+K|P_v is
+```text
+[b+c|a_+|²,   c a_+ conj(a_-)]
+[c b_+ conj(a_+), c b_+ conj(a_-)]
+```
+with determinant b c b_+ conj(a_-). The analogous determinant in C_- has magnitude b c |b_- a_+|. For generic selected Haar ray all four components are nonzero, so both central target restrictions become rank two after one occurrence. The declared weak ray density is positive for nonsharp strength; these statements are almost sure under that conditional supplied law. The current full-rank-on-support state identifies S' by its support projector. Exact ray identity need not be separately retained to feed S' as a mathematical input to direct_rotation.
+
+More significantly, let q_P=P_v r,q_Q=Q_v r. The graph of S' over P_v is represented by
+```text
+G = c q_Q q_P† [bI_P+c q_P q_P†]⁻¹
+  = [c/(b+c||q_P||²)] q_Q q_P† .
+```
+Generic cross-sector entries of G are nonzero. If the support were invariant under D, this graph would intertwine the restrictions of D to the initial and complementary spaces, so those cross-sector entries would vanish. Thus [D,P_S']≠0 almost surely. The central phase orbit that fixed the original native data now moves the selected support. In this exact sense the actual selected support itself can carry a relative central-sector reference, rather than needing an additional explicit ray register. It does not identify which physical interaction produced it or make its coherence accessible by fiat.
+
+Concrete supplied equal-coordinate ray diagnostic at η=.5: |det C_+K|P|=.1545084972 on the unnormalized basis. With normalized logical input basis for S', the two squared singular values of each central restriction are .03291382052,.96708617948 (both positive). Existing Kato constructor mathematically admits mapping the current support to either central sector. That map would require an off-center unitary in the original carrier; no extra state is needed for the mathematical transport, but native algebra A alone does not supply the physical coupling. Unread weak outcome instead gives a full-rank local state with no selected support or central coherence; do not apply the selected-support constructor to that averaged description.
+
+**Disposition:** DERIVED: actual selected generic weak support (conditional on the old law) breaks central equivalence and makes both intrinsically existing central target projections full-rank admissible, with no separate explicit ray record required to define the current support. This extends the target-menu audit and qualifies uniqueness in §14. CONDITIONAL: actual weak occurrence, availability of selected support and central projections, and a subsequent constructor call. RULED OUT: treating the sign-only complement as globally unique newly opened target when the native central projections are also admitted; assuming a D-commuting transformation can achieve central routing from original E_v alone. NOT_DERIVED: choosing between the two central sectors, whether coherence is physically accessible, invocation, first actor. Next: can conservation or the old operation's own state information distinguish these two newly admissible central targets without selecting one by an added preference, threshold or magnitude optimization?
+
+**Numerical controls:** 2,417 assertions after equal-coordinate rank/normalization check. Maximum residual 7.78×10⁻¹⁶. Proof is analytical; not independent peer review or old Python execution.
