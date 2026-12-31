@@ -959,3 +959,58 @@ These are event-law predictions about the joint outcomes of two specified occurr
 **Disposition:** DERIVED: the exact symmetry-reduced compatible postprocessing family; no nonzero pure X_D read at any visibility; sharp operator approximation bound; exact two-record central-sign correlation directly from original fine outcomes, including balanced source. CONDITIONAL: two actual root weak occurrences and native fine outcomes made available as records. RULED OUT: treating an attenuated isolated environmental coherence read as an exact postprocessing of the unchanged fine POVM, or inferring a physical feedback mechanism from joint statistics. NOT_DERIVED: intrinsic availability of the outcome relation or first actor. Next: investigate whether this native outcome correlation actually changes the original subsequent state law in a way not reducible to ordinary Markov retention, without supplying a retained fine label or new feedback coupling.
 
 **Numerical controls:** 10,343 assertions PASS, including 804 grid comparisons against the analytical minimax optimum and joint coarse probabilities/covariance for three strengths on each occurrence and all four source states. Maximum residual 1.77×10⁻¹⁴. Analytic derivation exact; no historical runtime replay or peer review claimed.
+
+
+## 34. Unreviewed continuation — the complete binary record law has one retention scale
+
+**Added December 31, 2026, 04:04 UTC.** The recent intrinsic central sign statistics predict correlations even from a balanced source. The older research on selective retention and multiscale informational modes asks whether that feature is more than a repeated single-scale memory. Derive the full event-index law, without adding pink noise, time, feedback, an observer, or a history register. Occurrence indices here enumerate supplied weak events and do not denote physical elapsed time.
+
+For a subnormalized block-diagonal input ρ, let T=Trρ, d_0=Tr(Dρ). Use the original coarse maps E_±, unread map Λ, signed difference Δ=E_+−E_-. The exact identities of §§19–20 imply
+```text
+(T,d_0) under Λ -> (T, λ d_0),
+(T,d_0) under Δ -> (k d_0, k T),    k=3η/8,
+(T,d_0) under E_h -> ((T+h k d_0)/2, (h k T+λ d_0)/2),
+where h=±1 and λ=1−c²/5.
+```
+The maps preserve the block-diagonal input restriction, so this two-coordinate law is closed through *every* finite string of coarse event outcomes. It is not an approximation or a restriction just to two-point statistics. In normalized terms the conditional imbalance becomes
+```text
+δ' = (λδ+h k)/(1+h kδ),   Pr(h|δ)=(1+h kδ)/2.
+```
+The existing channel is therefore sufficient to make a previous sign influence future sign probabilities, without a separate feedback channel. The recurrence is conditional on the event record in the mathematical instrument, not an externally invoked physical update rule triggered by a score.
+
+### Exact classical representation of the observed binary process
+
+Write p_±=(T±d_0)/2 for the two central populations of a subnormalized state. The same branch maps are the nonnegative two-state matrices
+```text
+M_h = (1/4) [ 1+λ+2hk    1−λ
+              1−λ          1+λ−2hk ].
+```
+Their sum has stochastic columns and transition eigenvalues 1 and λ. For every original source and every finite sign word, the word probability is exactly (1,1) M_hn ... M_h1 p_initial. This is a classical hidden two-state realization of the entire binary coarse record process: an emission depends on the transition sector, with equal probability of either sign on switching sectors. It imposes no new classical state on the original quantum system; it is an equivalent statistical description, because the two populations already exist there. No claim is made that the larger quantum channel or its complete ray statistics is classical.
+
+### Every multipoint sign moment and its scale
+
+For arbitrary ordered distinct supplied occurrence indices i_1<...<i_j, summing over the unselected signs inserts Λ at the gaps and signed insertion Δ at the selected positions. The first trace component starts at 1, and the second at δ. The matrices for Λ and Δ are respectively diagonal (1,λ) and k times the coordinate swap. Thus exactly
+```text
+j even:
+E[h_i1 ... h_ij] = k^j λ^A,
+A=Σ_{r=1}^{j/2}(i_{2r}−i_{2r−1}−1).
+
+j odd:
+E[h_i1 ... h_ij] = δ k^j λ^B,
+B=i_1−1+Σ_{r=1}^{(j−1)/2}(i_{2r+1}−i_{2r}−1).
+```
+All odd moments vanish in the balanced δ=0 population process; even moments factor into nearest selected index pairs. At this stationary population initialization the exact sign autocorrelation for index separation ℓ≥1 is C_ℓ=k² λ^{ℓ−1}, C_0=1. The associated event-index spectral density (angular frequency ω on that index, not a physical frequency) is
+```text
+S(ω)=1 + 2 k² (cosω−λ)/(1−2λ cosω+λ²).
+```
+There is only one nontrivial retention eigenvalue. At η=.5, λ=.8472135954999579, C_1=.03515625, and the exponential e-folding separation is about 6.03 supplied occurrences. Higher-order correlations produce products of the same decay, not an independently distributed hierarchy of retention scales. This particular binary projection does not establish the multiscale behavior investigated in earlier lineage/fractal work. It would be scientifically incorrect to introduce pink noise as an explanation or infer a physical time scale from this calculation.
+
+Observed signs are nevertheless not a first-order Markov chain. For δ=0, let q=k². From the two- and three-point moments,
+```text
+E[h_3 | h_1,h_2] = q(h_2+λ h_1)/(1+q h_1 h_2).
+```
+Holding h_2=+1, changing h_1 shifts that conditional expectation by 2q(λ−q)/(1−q²), nonzero at every η>0 in this model. An earlier sign is statistically consequential for the observed sequence, even though the exact underlying two-state representation is Markovian. This distinguishes genuine partial retention from an independent fair-noise model, but not from a simpler hidden-state mechanism. No external memory register, optimizer, elapsed time, or new interaction-selection rule is required by the statistical representation.
+
+**Disposition:** DERIVED: exact closed binary-state law, classical two-state representation for every full sign word, all-order sign moments, single-scale autocorrelation and exact spectral density, and non-first-order-Markov observed signs. CONDITIONAL: original weak CP operations occur and the central-dominance record grouping is accessible. RULED OUT: claiming a native hierarchy of retention scales from these particular sign statistics, or identifying these statistics alone as evidence of uniquely quantum behavior. NOT_DERIVED: native origin of further events, intrinsic feedback selection or retention of the full quantum relationships beyond the binary projection. Next: examine the unused traceless within-sector and off-sector modes of the original fine law for a genuinely distinct hierarchy or proof that the fine process also collapses to a single-scale mechanism; avoid choosing a new reader merely to manufacture such a signal.
+
+**Numerical controls:** 125,555 assertions PASS. Independent full diagonal 4×4 coarse-map integration matches the two-state reduction in 3,200 seven-occurrence histories across five strengths and five source imbalances; all 3,175 arbitrary nonempty moment subsets agree with the exact formula. Maximum residual 1.77×10⁻¹⁴. Original Python runtime replay and independent review pending.
