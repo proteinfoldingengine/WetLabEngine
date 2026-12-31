@@ -291,4 +291,19 @@ near(3*Math.sqrt(5)/8,.8385254915624212,'full-carrier scalar effect split');
  }
 }
 
+
+// Fine ray effect plus exact unread channel pins the positive-root CP refinement.
+for(let strength of [.001,.1,.5,5/6,1]){
+ const aa=Math.sqrt(1+3*strength),bb=Math.sqrt(1-strength),cc=aa-bb,lambdaRoot=1-cc*cc/5,rootF=(aa+3*bb)**2/16;
+ near(rootF,(1+15*lambdaRoot)/16,'root fidelity equals inherited unread-channel fidelity');
+ for(let theta of [0,.3,Math.PI]){
+  const traceSq=aa*aa+9*bb*bb+6*aa*bb*Math.cos(theta);
+  const lam=1-(aa*aa+bb*bb-2*aa*bb*Math.cos(theta))/5;
+  near(traceSq/16,(1+15*lam)/16,'phase-twisted branch unread fidelity relation');
+  test(traceSq/16<=rootF+TOL,'positive-root fidelity upper bound');
+  if(strength<1&&theta>0)test(traceSq/16<rootF,'nontrivial relative phase strictly changes unread dynamics');
+ }
+}
+near(2*4*Math.sqrt(2.5)*Math.sqrt(2*Math.sqrt(2.5)/(Math.sqrt(2.5)+3*Math.sqrt(.5))),11.690009178779524,'robust fine-refinement bound coefficient');
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
