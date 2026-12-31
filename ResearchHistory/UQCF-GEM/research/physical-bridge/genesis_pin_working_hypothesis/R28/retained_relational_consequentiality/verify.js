@@ -272,4 +272,23 @@ near(3*Math.sqrt(5)/8,.8385254915624212,'full-carrier scalar effect split');
  near(crossMax,.12744571774269603,'phase correction capacity');
 }
 
+
+// Sector-covariant, probability-identical full-rank CP completion with erased sign response.
+{
+ const rr=c*c/20,ll=1-4*rr,kk=3*eta/16,gg=3*b*c/32+c*c/64;
+ const eps=(gg-ll*kk)/2;
+ near(eps,-rr/8,'half-strength exact covariant perturbation');
+ const eigPlus=13*rr/16+eps,eigMinus=3*rr/16-eps;
+ test(eigPlus>0&&eigMinus>0,'perturbed traceless blocks positive');
+ const jI=4*ll+rr,jD=rr,t=3*c*(4*b+c)/32;
+ const off=t/2-3*eps,lim=Math.sqrt(jI*jD)/2;
+ test(Math.abs(off)<lim,'perturbed scalar block strictly positive');
+ near(off/lim,.9177050983124843,'perturbed scalar positivity ratio');
+ near(gg-2*eps,ll*kk,'exact sign-read cancellation coefficient');
+ for(let delta of deltas[3]){
+  const signRead=(ll/2+(gg-2*eps)*delta)/(.5+kk*delta);
+  near(signRead,ll,'perturbed conditional sign response source independent');
+ }
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
