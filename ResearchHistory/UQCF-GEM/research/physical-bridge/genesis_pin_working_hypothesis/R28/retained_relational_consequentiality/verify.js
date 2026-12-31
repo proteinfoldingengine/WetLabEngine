@@ -189,4 +189,22 @@ for(let i=0;i<1024;i++){
  test(gap>=uniformFactor*a-TOL,'sampled outcome respects analytical bound');
 }
 
+
+// Coarse central-sector dominance event of original Haar weak instrument.
+const M0=.5,Iy=11/32,Iy2=39/160,Imy=5/32,Imy2=9/160;
+const binK=3*eta/16,binG=3*b*c/32+c*c/64;
+near(Iy+Imy,M0,'coarse Haar first moments');
+near(Iy2+Imy2,.3,'coarse Haar second moments');
+near(b*b/2+b*c/4+c*c/40,lambda/2,'coarse sign numerator constant');
+near(lambda*binK-binG,c*c*(5-6*eta)/160,'coarse sign blind-point factor');
+const binMass=x=>.5+binK*x,binRead=(x,uv)=>.5*(1+uv*(lambda/2+binG*x)/binMass(x));
+near(Math.abs(binMass(deltas[3][2])-binMass(deltas[3][3])),.006665299425758817,'finite coarse event mass distinction');
+near(Math.abs(binRead(deltas[3][2],-6/7)-binRead(deltas[3][3],-6/7)),.0005865724619349977,'coarse conditioned original sign response');
+for(let strength of [.1,.5,5/6,.95]){
+ const bb=Math.sqrt(1-strength),cc=Math.sqrt(1+3*strength)-bb,ll=1-cc*cc/5,kk=3*strength/16,gg=3*bb*cc/32+cc*cc/64;
+ near(ll*kk-gg,cc*cc*(5-6*strength)/160,'coarse sign response formula');
+ const diff=(ll/2+gg*deltas[3][2])/(.5+kk*deltas[3][2])-(ll/2+gg*deltas[3][3])/(.5+kk*deltas[3][3]);
+ if(strength===5/6)near(diff,0,'exact blind strength');else test(Math.abs(diff)>TOL,'nonzero coarse sign read away from blind strength');
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
