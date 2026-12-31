@@ -1597,4 +1597,54 @@ for(let strength of [.1,.5,1]){
  counts.defectConsumerPhaseControls=576;
 }
 
+
+// Original canonical transport and sharp phase-uncertain logical recovery limits.
+{
+ const chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],I=[[1,0,0],[0,1,0],[0,0,1]],e=[1,0,0],
+ T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],
+ tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),scm=(A,s)=>A.map(r=>r.map(x=>x*s)),
+ out=(a,b)=>a.map(x=>b.map(y=>x*y)),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),
+ eye2=[[1,0],[0,1]],trace=A=>A.reduce((s,r,i)=>s+r[i],0),
+ inv2=A=>scm([[A[1][1],-A[0][1]],[-A[1][0],A[0][0]]],1/(A[0][0]*A[1][1]-A[0][1]*A[1][0])),
+ sqrt2=A=>{const d=Math.sqrt(Math.max(0,A[0][0]*A[1][1]-A[0][1]*A[1][0]));return scm(ad(A,scm(eye2,d)),1/Math.sqrt(trace(A)+2*d));},
+ H=mm(tr(T),T),R=mm(T,inv2(sqrt2(H))),c=chi[0],
+ G=ad(out(e,chi),scm(out(chi,e),-1)),U=ad(ad(I,G),scm(mm(G,G),1/(1+c))),UR=mm(U,R);
+ nearM(mm(tr(R),R),eye2,'old defect normalized isometry');
+ nearM(mm(tr(U),U),I,'original canonical transport unitary');
+ nearM(mm(U,chi.map(x=>[x])),[[1],[0],[0]],'old normal moved to old anchor');
+ nearM([UR[0]],[[0,0]],'full defect retained in canonical active plane');
+ nearM(mm(tr(UR.slice(1)),UR.slice(1)),eye2,'exact no-loss relocation to active plane');
+ // Group-relative phase channels, optimal polar decoding of each group.
+ const partitions=[[[0,1,2]],[[0],[1,2]],[[1],[0,2]],[[2],[0,1]],[[0],[1],[2]]];
+ for(let p=0;p<partitions.length;p++){
+  let gs=partitions[p],rec=[],herald=[],expected=p===0?1:p===4?.5:(1+chi[p-1])/2,expectedH=p===0?1:p===4?0:chi[p-1]**2;
+  for(let g of gs){
+   let A=R.map((r,i)=>g.includes(i)?r:[0,0]),W=mm(tr(A),A),root=g.length===1?scm(W,1/Math.sqrt(trace(W))):sqrt2(W),
+   inv=g.length===1?scm(W,1/Math.pow(trace(W),1.5)):inv2(root),K=mm(inv,tr(A));
+   nearM(mm(K,A),root,'polar recovery reaches positive sector contraction');
+   rec.push(K);if(g.length>=2){let prob=p===0?1:chi[p-1]**2,X=scm(mm(inv2(W),tr(A)),Math.sqrt(prob));nearM(mm(X,A),scm(eye2,Math.sqrt(prob)),'optimal exact universal heralded filter');herald.push(X);}
+  }
+  if(p===0)rec.push([chi,[0,0,0]]);
+  let total=rec.map(K=>mm(tr(K),K)).reduce(ad);
+  nearM(total,I,'class-polar recovery complete CPTP');
+  for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let phases=[k*Math.PI/12,l*Math.PI/12,(k+2*l)*Math.PI/12],d=Array.from({length:3},(_,i)=>{let a=phases[gs.findIndex(g=>g.includes(i))];return C(Math.cos(a),Math.sin(a));});
+   let f=0;
+   for(let K of rec){
+    let z=C();for(let i=0;i<2;i++)for(let j=0;j<3;j++)z=add(z,sc(d[j],K[i][j]*R[j][i]));
+    f+=(z[0]**2+z[1]**2)/4;
+   }
+   near(f,expected,'sharp phase-uniform entanglement fidelity by partition');
+   let h=0;for(let K of herald){let Z=Array.from({length:2},(_,i)=>Array.from({length:2},(_,l)=>R.reduce((s,r,j)=>add(s,sc(d[j],K[i][j]*r[l])),C())));
+     near(Z[0][1][0],0,'heralded off-diagonal real zero');near(Z[0][1][1],0,'heralded off-diagonal imaginary zero');near(Z[1][0][0],0,'heralded off-diagonal real zero');near(Z[1][0][1],0,'heralded off-diagonal imaginary zero');
+     near(Z[0][0][0],Z[1][1][0],'heralded universal scalar real');near(Z[0][0][1],Z[1][1][1],'heralded universal scalar imaginary');h+=Z[0][0][0]**2+Z[0][0][1]**2;}
+   near(h,expectedH,'sharp universal exact heralded probability by partition');
+  }
+ }
+ counts.defectPhaseRecoveryControls=2880;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
