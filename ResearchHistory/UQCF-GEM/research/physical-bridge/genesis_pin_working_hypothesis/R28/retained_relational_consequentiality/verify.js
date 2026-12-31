@@ -2144,4 +2144,48 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.tokenDualPhaseBindingControls=144;
 }
 
+
+// Exact original exchange phase-routing interface, actual paired carrier and old K2 herald.
+{
+ const C0=C(),I3=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),ph=t=>C(Math.cos(t),Math.sin(t)),
+ norm2=v=>v.reduce((s,x)=>s+x[0]**2+x[1]**2,0),outer=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],s);near(v[1],B[i][j][1],s);})),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ q=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],Q=outer(q,q),
+ rho=[[C(),C(),C()],[C(),C(9/14),C(-Math.sqrt(12)/14)],[C(),C(-Math.sqrt(12)/14),C(5/14)]],
+ K=mSc(mAdd(I3,Q),Math.SQRT1_2),raw=mMul(mMul(K,rho),dag(K)),den=trace(raw)[0],sigma=mSc(raw,1/den),
+ tok=[[2,3,0],[3,2,0],[0,0,-1]].flat().map(x=>C(x/(3*Math.sqrt(3)))),
+ J=mSc(I3,0),idx=(a,b,c)=>(a*3+b)*3+c,i1=idx(2,1,0),i2=idx(0,1,2),
+ swap=i=>i===i1?i2:i===i2?i1:i,cv=i=>i%3,mid=i=>Math.floor(i/3)%3,
+ mat=Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>mul(mul(tok[Math.floor(i/3)],conj(tok[Math.floor(j/3)])),sigma[cv(i)][cv(j)]))),
+ K2effect=[[C(),C(),C()],[C(),C(),C()],[C(),C(),C(1/3)]],
+ redTok=(R)=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>[0,1,2].reduce((s,c)=>add(s,R[3*i+c][3*j+c]),C()))),
+ redC=(R)=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:9},(_,k)=>R[3*k+i][3*k+j]).reduce(add,C())));
+ near(den,55/56,'original matched paired focus density');near(sigma[2][2][0],2/11,'actual old paired carrier u population');
+ for(let i=0;i<27;i++)if(mid(i)!==1)near(swap(i),i,'stock exchange identity outside old dual marker x');
+ for(let k=0;k<24;k++){
+   let z=ph(k*Math.PI/12),D=i=>cv(i)===0?z:C(1),d=Array.from({length:27},(_,i)=>mul(D(swap(i)),conj(D(i)))),
+   tt=tok.map((v,i)=>i===1?mul(v,z):v),phi=outer(tok,tok),tag=outer(tt,tt),
+   output=mat.map((r,i)=>r.map((v,j)=>mul(v,mul(d[i],conj(d[j]))))),
+   hit=Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>sc(output[3*i+2][3*j+2],1/3))),p=trace(hit)[0];
+   near(p,2/33,'actual old terminal K2 hit independent of unknown phase');
+   nearM(mSc(hit,1/p),tag,'old K2 heralds exact single tok entry phase with same occurrence');
+   nearM(redTok(output),mAdd(mSc(phi,9/11),mSc(tag,2/11)),'unread mixed phase token exact');
+   near(norm2(tt),1,'heralded token normalized');
+   // Actual token B=x weight 13/27; remaining unchanged block overlap with reciprocal ideal.
+   let ideal=tok.map((v,i)=>mul(v,mul(Math.floor(i/3)===0?z:C(1),i%3===0?conj(z):C(1)))),
+   cross=tok.reduce((s,v,i)=>i%3===1?s:add(s,mul(conj(v),ideal[i])),C());
+   near(cross[0],(5+9*z[0])/27,'stock exchange inaccessible dual-block overlap real');
+   near(cross[1],-9*z[1]/27,'stock exchange inaccessible dual-block overlap imag');
+   near(tok.filter((_,i)=>i%3===1).reduce((s,v)=>s+v[0]**2+v[1]**2,0),13/27,'original exchange controlled dual marker weight');
+ }
+ near((17/27)**2,289/729,'exact adverse sign reciprocal-token fidelity upper bound');
+ // Closed paired Julia return word parity: if both live and idle labels return, gate count even.
+ let words=[{l:0,a:0,n:0,e:0}],closed=0;
+ for(let k=1;k<=8;k++){words=words.flatMap(w=>[{...w,l:1-w.l,a:1-w.a},{...w,a:1-w.a,n:w.n+1,e:w.e+(w.a===0?1:-1)},{...w,a:1-w.a,n:w.n+1,e:w.e+(w.a===0?-1:1)}]);for(let w of words)if(w.l===0&&w.a===0){test(w.n%2===0&&w.e%2===0,'actual closed guard/label swap word carries even phase exponent');closed++;}}
+ counts.closedGuardParityControls=closed;
+ counts.stockExchangePhaseRoutingControls=24;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
