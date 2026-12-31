@@ -1,0 +1,163 @@
+# Genesis Pin: retained relational identity and conditional consequentiality
+
+**Research note — December 31, 2026 UTC (December 30, Arizona).** Independent GPT research within Aaron Spradlin's UQCF-GEM / Genesis Pin program. AI-authored mathematical extension; **independent review pending; native physical initiation NOT_DERIVED.** This packet does not modify the adopted working hypothesis, claim a new physical law, or establish novelty against the literature.
+
+## Abstract
+
+The recent investigation separates (i) symmetric informational geometry, (ii) associative relational identity, (iii) retained predictive information, and (iv) actual consequential use. On the existing R28 four-density family, two descriptions with identical symmetric spectral geometry can differ in relative chirality; every pair admits exact common quantum mirror conversion, while every independent triple forbids it. The previously archived Kato direct-rotation constructor is exactly the full-state extension of the native positive-subspace comparison. Its algebraic return can change other native descriptions, but a stationary countermodel satisfies the complete tested comparison identities. Conditional on a selected pruning, a source-dependent central distinction survives subsequent native comparisons while being unreadable by those comparisons. The inherited weak instrument can encode the distinction statistically in its likelihood, even after cumulative multiplication; its update does not consume that scalar. A quiet earlier ray can become consequential under a common subsequent correspondence, but the identity of the earlier ray must remain available. These results narrow the proposed primitive law to *native actualization and source-bound consequential access*, not merely existence, retention, or conservation of information.
+
+## 1. Frozen scope and inherited sources
+
+- [R28 reciprocal comparison loop, fcf6868630d52166c2e0025a7aad66b7a02140ae](https://github.com/proteinfoldingengine/WetLabEngine/blob/fcf6868630d52166c2e0025a7aad66b7a02140ae/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/reciprocal_comparison_loop/README.md). Supplies the common complex carrier, quartet, positive-support partial isometries and an algebraic nontrivial return; explicitly does not supply enactment. A whole-family hub path flattens those returns.
+- [PR355 rank-access frontier, 1cb526840ef90b0f00dccafd82a09c64ae39c89d](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/README.md), [subspace_holonomy.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/subspace_holonomy.py), [weak_ray.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/weak_ray.py). Prior distinction between mathematical admissibility and invocation; exact old source inspected. Formula reevaluation below is not a new execution of the original Python runtime.
+- [PR333: event likelihood memory, 21a5a71458489d8e6bb28aefea916cc150f57d2e](https://github.com/proteinfoldingengine/WetLabEngine/blob/21a5a71458489d8e6bb28aefea916cc150f57d2e/ResearchHistory/UQCF-GEM/research/physical-bridge/event_likelihood_memory/README.md), [PR334: predictive scalar versus consequential relational direction](https://github.com/proteinfoldingengine/WetLabEngine/pull/334), [PR332: normalized versus absolute survival](https://github.com/proteinfoldingengine/WetLabEngine/pull/332). These are precedents: predictive scalar retention does not determine directional reuse or absolute branch mass.
+- [Original qutrit predictive consumer, 33710b92f7d89e6bdc73c31d49f0fe50c6010c38](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/predictive_consumer.py), an existing absolute-mass-sensitive readout, not an established receiver for the weak-ray record.
+- [October 21, 2026 course correction](https://github.com/proteinfoldingengine/WetLabEngine/blob/grok/agent-thread/ResearchHistory/UQCF-GEM/research/physical-bridge/DIRECTION_UPDATE_2026_10_21.md). An actual measurement/pruning occurrence was accepted as empirical input for the earlier bounded receiver-identification investigation. That does not establish the first occurrence, an occurrence-to-operator correspondence for this quartet, or inevitable renewal.
+
+### Native inputs
+
+In proof coordinates let
+```text
+u = x, y, z, h = −(2x+3y+6z)/7
+w = (2,3,6,7)/18
+ρ_u = [I + σ_u ⊗ diag(p,−q)]/4 ; p=3/4, q=7/10
+α = (p+q)/2 = 29/40 ; β = (p−q)/2 = 1/40
+S_u = σ_u⊗Z ; T_u=σ_u⊗I ; D=I⊗Z ; P_u=(I+S_u)/2 .
+```
+All four densities are full rank; weighted centroid ρ₀=I/4. Native algebra A=M₂⊕M₂. Proof coordinates are not asserted as independently existing physical subsystems. Trace distance is D_tr(ρ,σ)=||ρ−σ||₁/2; D without subscript denotes the central involution. The four labels are current mathematical descriptions; their simultaneous physical instantiation is not assumed.
+
+## 2. Geometry does not exhaust relational information
+
+Define the mirror family ρ'_u replacing −q by +q. The identity on the positive sector and the spin-flip map X↦σ_y Xᵀσ_y on the negative sector form a trace-preserving positive Jordan isomorphism. It preserves real linear combinations, their spectra, pairwise trace distances and recursively symmetrized products, but not the full associative product.
+
+For E_i=4(ρ_i−ρ₀) on the three orthogonal leaves, the antisymmetrized triple equals
+```text
+−i/6 Σ_π sign(π) E_{πx} E_{πy} E_{πz}
+  = I⊗diag(p³,−q³) .
+```
+The mirror instead has eigenvalues p³,q³. Changing real basis of the three difference directions multiplies the triple by the basis determinant; global complex conjugation reverses both orientations. Hence opposite versus equal sector chirality is invariant without choosing an absolute handedness. At native p,q the signed eigenvalues are 0.421875 and −0.343.
+
+**Exact two-versus-three conversion threshold.** Any pair of native directions lies in a plane through the origin. A π rotation about a normal to that plane on the negative sector, identity on the positive sector, maps both states to their mirrors. For any three linearly independent directions u_i, their affine plane has normal n and nonzero common offset c, u_i=v_i+cn, v_i⊥n. A block rotation F with π about n in the negative sector aligns the source optimal signs for two nonparallel pair differences with the target signs T_a,T_b. If a common CPTP map Φ converted all three states, the adjoint of Ψ=Φ∘Ad(F†) would fix both T_a,T_b: their signed trace-distance equalities saturate the dual contraction bound. As sharp unitaries they lie in the multiplicative domain, so Ψ† fixes the entire generated spin matrix algebra, including T_n. But the spin Bloch marginal of Fρ_iF† is αv_i+βcn and that of ρ'_i is αv_i+αcn. The difference qcn≠0 contradicts fixed spin marginal. All six native pairs are therefore feasible; all four triples are infeasible, without imposing sector preservation on Φ.
+
+This is a collective obstruction to a *hypothetical* conversion, not a requirement to convert. It applies established quantum-channel and antiunitary mathematics to the inherited model; general novelty is unassessed.
+
+## 3. An inherited comparison can have a nonlocal-in-description consequence, without proving that it occurs
+
+The original P_u P_v P_u=c_uv P_u, c_uv=(1+u·v)/2. The earlier `direct_rotation(P_v,P_u)` computes precisely
+```text
+F_uv = [P_uP_v+(I−P_u)(I−P_v)]/√c_uv
+     = (I+σ_uσ_v)⊗I / √[2(1+u·v)] .
+```
+The metric I−(P_u−P_v)²=c_uv I. All twelve distinct directed pairs are admitted, minimum c=1/14. Thus no new rotation rule or rank-domain selector is furnished by this family. It already has the old operation mathematically available at every pair.
+
+For orthogonal a,b,c in positive cyclic order,
+```text
+F_ab F_bc F_ca = (I+iσ_a)⊗I/√2
+(F_ab F_bc F_ca)² = iT_a .
+```
+It returns ρ_a to itself; the square conjugates ρ_b,ρ_c to ρ_−b,ρ_−c, each at trace distance α=.725 from its original. Restricting the square to ran P_a gives iD, consistent with the older partial-support result. The full extension is not the central silent extension. For the complete reciprocal endpoint-only covariant unitary interface at p>q, the four eigenvalue lines are distinct; a half turn exchanging endpoints and reciprocity force relative phase corrections to signs. These signs square away in the closed return, leaving ±iT_a. This interface is a diagnostic condition, not a physical law. A whole-family hub construction F_uh F_hv also maps complete endpoint states and is flat.
+
+Stronger premise reduction: if even one original positive-support correspondence is physically realized as Φ†(P_u)=P_v (a reversible full extension suffices), no full-state transport, locality or loop is needed to imply for every remaining label w
+```text
+D_tr(Φ(ρ_w),ρ_w) ≥ α |(v−u)·w|/2 .
+```
+Proof: evaluate existing effect P_u on these two states. Enumeration of all six pairs gives maximum spectator lower bounds .0517857143, .2071428571, .1553571429, .3107142857, .3107142857, .1553571429 for xy,xz,yz,xh,yh,zh. Thus any such correspondence, **if enacted**, would guarantee at least .0517857143 contrast somewhere else. No enactment follows from the equality of matrix functions.
+
+**Stationary control.** On H=C⁴ keep every density and native comparison matrix fixed. An actual-transition relation, if included, can be equality only. All the above static functions and their counterfactual unitary effects exist in this structure. Local complex-matrix controls checked 24 directed sector-pairs and 12 oriented sector-loops, including positivity, centroid, reciprocal isometry, full rotation and loop identities. Residuals ≤8×10⁻¹⁶. This excludes an inference of physical action from the tested static relations alone, not every conceivable extension of Genesis Pin.
+
+## 4. Source information survives a pruning yet the original comparison interface cannot consume it
+
+If an actual selected native Lüders projection P_v is separately established, its probability on ρ_w is (1+αx)/2, x=v·w. Input full rank gives rank-two support E_v. The normalized state σ_{v,w} has sector-line weights (1±δ)/2 where
+```text
+δ=β x/(1+αx) .
+```
+The four h-prune values for source x,y,z,h are −.009009009,−.015544041,−.056603774,+.014492754, all different, while each leaf-prune has a two-label collision. Same-support source-pair trace distance is half the difference in δ; maximum .035548263604. This is statistical source distinguishability, not deterministic one-copy identification.
+
+For any subsequent F_uv the two sector weights are unchanged. A selected P_u from E_v has conditional probability c_uv in both sectors and again retains those weights; the complement has analogous c_−u,v. Thus any finite possibly adaptive sign-only/rotation history after a fixed selected initial prune has identical conditional probabilities across initial source labels; the first prune's probability itself can differ. More generally the traceless real subspace span{D,T_x,T_y,T_z} is operationally blind: direct rotations preserve it and P_w D P_w=D P_w, P_w T_v P_w=(w·v)D P_w. All selected probabilities vanish on a difference in that space; the sign-only effect span is exactly real span{I,S_x,S_y,S_z}.
+
+This is not blindness of the full associative algebra. Under the antiunitary spin flip Θ, P_{u,−}=ΘP_{u,+}Θ⁻¹. Any real projector product, adjoint, or real spectral functional preserves the conjugate relation; applicable archived intersection, branch-product, polar-factor and holonomy calculations inherit it. More of the same cannot supply a D/T-sensitive read. Unequal native magnitudes already give A_u=(4ρ_u−I)²=p²P_++q²P_−; the raw positive effect A_u tests the maximum retained contrast by (p²−q²)×.035548263604=.002577249111, and its larger-eigenvalue projection would attain the full contrast. These are mathematical available observables, not demonstrated actual consumers.
+
+## 5. Weak likelihood is retained predictive magnitude, not yet a directional operand
+
+The old rank-one weak instrument in dimension d has effect (1−η)I+dηQ, K_Q=bI+cQ with b=√(1−η), c=√(1+(d−1)η)−b, and declared Haar base probability density z=Tr(K_Q²ρ). The source code returns z and the normalized state; `sequential_update` multiplies z into the accumulated density and forwards only normalized state to the next branch. The actual weak occurrence and ray law remain supplied premises.
+
+For same-support input difference Δ=a(e_+−e_−), Haar ray weights X_+,X_- obey E|X_+−X_-|=1/d. Total variation of the full ray probability laws is η|a|/2. The unread map is depolarizing:
+```text
+Λ(ρ)=λρ+(1−λ)Tr(ρ)I/d,   λ=1−c²/(d+1).
+```
+It scales Δ and preserves sign-interface blindness. At d=4, η=.5, λ=.8472135955; for maximum h-prune distance a=.035548263604 the full ray-law TV is .0088870659, but unread sign transcripts remain identical.
+
+**Ray identity need not be retained to preserve some source information.** On normalized rank-two σ_δ, Tr σ_δ²=(1+δ²)/2. The distribution of the already-emitted scalar z (as a random variable under its physical density law) depends on source magnitude: E_phys z=E_Haar z²=1+η²(d Tr ρ²−1)/(d+1). At d4 this is 1+η²(1+2δ²)/5; all four h-prune absolute δ values differ. It cannot distinguish hypothetical δ and −δ of equal magnitude.
+
+**Exact finite-count cumulative moment theorem.** For n supplied weak occurrences, let Z_n=Tr(ρ L_n), L_n=K₁⋯K_n²⋯K₁, relative to product Haar measure. Let F be the two-copy swap. Haar integration gives
+```text
+E[K²⊗K²]=A I+B F, A=1−η²/(d+1), B=dη²/(d+1).
+E[L_n⊗L_n]=(AI+BF)^n=a_n I+b_n F,
+a_n=((A+B)^n+(A−B)^n)/2,
+b_n=((A+B)^n−(A−B)^n)/2.
+E_phys Z_n=E_base Z_n²=a_n+b_n Trρ² .
+```
+Induction uses independence of the Haar base and commutation of K⊗K with F. For η>0, n≥1, b_n>0, so all four source magnitude laws remain distinct for every finite occurrence count without storing individual z or ray identity. Count is not physical time; raw moment spread is not increased recoverability (data processing caps full path statistical TV by input trace distance).
+
+Exact matched-state counterexample: on rank-two E_v, two weak rays orthogonal to support each act by b; two orthogonal support rays compose to b√(1+(d−1)η) times identity on support. Both return the same normalized state after two occurrences, with Z₂=(1−η)² versus (1−η)(1+(d−1)η)=.25 and 1.25 at η=.5. They are densities, not probabilities. Therefore an unchanged next weak update cannot respond differently merely because Z_n differs. Exact rays in this control are Haar-null; no generic exact occurrence claim.
+
+## 6. No initially blank or pure receiver is needed for a conditional relational information bound
+
+For Δ above, under any full pure isometric dilation of Λ the complementary marginal has trace distance
+```text
+|a| [(d−1)r+√(r²+2λr)], r=(1−λ)/d .
+```
+Proof: use Kraus sqrt(λ) I and sqrt(r)|i><j|. Complement difference has eigenvalues ±ar each d−1 times; the only other nonzero block has eigenvalues ±a√(r²+2λr). At d4, η=.5 this yields .3718452 of input contrast. However for reversible preservation with a mixed ancillary flag, a controlled unitary Pauli twirl with weights p₀=λ+(1−λ)/16, p_other=(1−λ)/16 realizes exactly Λ, with equal flag marginals for both inputs. Full global distinguishability is preserved in joint correlations; the flag's marginal is silent. Full pure complement and mixed physical flag are not interchangeable.
+
+Remove any assumption of initial blankness, purity, independence or equal auxiliary states. Suppose an actual common reversible action preserves full input/output trace distance D_global≥|a|, with local output difference λ|a|. Define output auxiliary marginal distance D_E, centered correlation operator C_i=Ω_i−ρ_i⊗τ_i, and D_C=||C_1−C_2||₁/2. Triangle inequality and trace norm multiplicativity on products give
+```text
+D_C+D_E ≥ D_global−λ|a| ≥ (1−λ)|a|.
+```
+If auxiliary marginal silent, mandatory centered joint-correlation contrast is at least .005431291382 for the maximum h-prune pair, 15.27864% of its original trace distance. This is an output distinction, not proof it was absent before. The Pauli-flag completion actually yields .01270975608 for this pair (compute |a| Σ_k p_k max(|s_k−λ|,||R_k v−λv||), since D/T commute and the Pauli flag acts by central sign s_k and spin rotation R_k), while every native sign-only transcript stays blind even with separately readable flag: each flag-conditioned difference remains in span{D,T_xyz}. Thus global preservation can require relational contrast while not making it accessible to the existing interface.
+
+## 7. Quiet relational identity can become consequential under existing operations
+
+PR334 already gave same-state/same-likelihood histories distinguished by their last ray and a supplied conditional reuse. The following extends that control to the current native geometry with an initially *quiet* weak event.
+
+After h-prune of source z, δ=−.056603773585 and w_±=(1±δ)/2. Take the two complementary eigenlines Q_+,Q_- of ρ_h in the two named sectors. Both are native spectral lines, perpendicular to E_h; hence either selected weak outcome has effect bI on the entire occupied support, returns the identical normalized state and likelihood 1−η. Both histories have the same restricted cumulative map; the full Kraus matrices differ outside occupied support. Now invoke the same archived F_zh in both histories: state still identical and support E_z. The old complementary rays now overlap their matching-sector E_z line with squared magnitude t=(1−h·z)/2=13/14.
+
+For the diagnostic conditional reuse of the original ray identity, the new likelihoods are z_s=1−η+4ηt w_s. At η=.5:
+- z_+=1.37601078167, z_-=1.48113207547 (gap .10512129380).
+- Positive-sector population after reuse of Q_+ is [(1−η)+4ηt]w_+/z_+; after reuse of Q_- it is (1−η)w_+/z_-.
+- Their absolute difference .64879567303 is a lower bound on the new states' trace distance.
+
+This is a substantial conditional change using inherited mathematical operations and intrinsically defined old spectral lines. It is not a proof of actual first weak outcome, rotation, retention, reuse or direction choice. If next ray is drawn from the unchanged Haar instrument without prior-ray routing, the equal current states have exactly identical new outcome laws. The selected ray controls are Haar-null. It demonstrates that information's capacity for consequence depends on relational alignment, not merely its surviving magnitude.
+
+## 8. Historical reader and the remaining interface obligation
+
+The pinned earlier qutrit reader already consumes an **absolute mass-bearing** active block τ=pσ with trace p≤1, with 1−p in its anchor. The original closure amplitude M has ||M e₁||²=1/4. For fixed active normalized first-basis state and supplied p=1/10 versus 1/2, its native projector readings are (p,1/2,2/3), yielding Tr(M†Mτ)=1/40 versus 1/8. The absolute read is y₀/4+11y₁/18+y₂/2−23/36. This is a positive control for reading physical active branch mass without state-shape change.
+
+But z and Z_n above are Haar densities, not finite-event masses, and may exceed one. An exact individual ray has zero Haar measure. Multiplying/relabeling a density as p is not a physical identification. A finite event mass is ∫_R z dμ for an actual event region R; a region or its representing register cannot be silently supplied. In addition, the old reader expects an actual real subnormalized two-dimensional block in a qutrit. The current native carrier and its support are not that established same-owner record. There is no verified handoff between these interfaces. A conditional composition that manually sets τ or selects a region does not close the bridge.
+
+## 9. Claim and supplied-premise ledger
+
+| Result | Disposition | Earliest remaining supplied premise |
+|---|---|---|
+| Native relative chirality; exact pair-vs-triple mirror obstruction | DERIVED in stated model | original common associative carrier; common channel only diagnostic |
+| Kato identity and full comparison consequence bounds | DERIVED algebraically; CONDITIONAL on enacted comparison | actual projector correspondence or unitary invocation |
+| Explicit stationary control | RULED OUT: physical initiation from tested static constraints alone | none for the countermodel; no claim about all possible physics |
+| Pruned sector distinction and sign-operation blindness | DERIVED conditional post-event state/operations | actual occurrence-to-P mapping; no native reader implied |
+| Weak outcome and cumulative likelihood spectral dependence | DERIVED for declared instrument law | actual weak occurrence, base measure, ownership/use of emitted scalar |
+| Complement/joint-correlation contrast | DERIVED conditional on complete reversible preservation and local contraction | actual global carrier/interaction; no pure/blank receiver needed for joint bound |
+| Quiet-then-consequential identity example | CONDITIONAL | exact diagnostic initial ray, invoked rotation, retained identity, reuse |
+| Earlier absolute-mass reader | DERIVED in historical supplied fixture | real branch mass, qutrit lift and same native object delivered |
+| Native occurrence, owner, access, directional selection and first actor | NOT_DERIVED | no additional physical law adopted |
+
+## 10. Recommended next investigation and independent challenge
+
+**Can the existing law produce an actual occurrence-owned finite informational mass or relational reference that is consumed by an unchanged operation, without supplying a region, a new register, a next target, or a caller?** This is narrower than constructing yet another possible decoder. Audit an inherited producer-to-consumer trace on the same object. If it fails, identify and preserve the first unsupported junction. Do not insert a new primitive simply because it would close a model.
+
+Review requests:
+1. Audit the three-state mirror impossibility without assuming sector preservation.
+2. Check the correspondence between old direct_rotation and full native comparison, and verify the exact conditional spectator lower bound.
+3. Check the post-prune central-weight formula, real projector antiunitary closure, and finite-count cumulative likelihood moment.
+4. Check complement trace calculation and the correlation bound without initial auxiliary assumptions.
+5. Check the quiet matched-history counterexample and conditional reuse probabilities; identify any already existing native ownership/caller, if supported by source.
+6. Specifically challenge the density-versus-mass mismatch rather than treating normalized state or output numbers as evidence of an actual handoff.
+
+**Review status:** independent GPT derivations, local matrix/scalar controls, historical source inspection. No independent Grok verdict, new physical experiment, full historical runtime replay, manuscript adoption, or proof of physical initiation. The companion `verify.js` recalculates the key numerical controls. Executed once in a JavaScript runtime after correcting the historical reader's y₁ expression: 1,502 scalar assertions, maximum residual 7.78×10⁻¹⁶; 24 directed sector-pair and 12 ordered sector-loop controls. Analytic claims rely on the proofs above, not floating-point samples.
