@@ -899,4 +899,61 @@ for(let strength of [.1,.5,1]){
  counts.weakOverlapConditionalBoundControls=tests;
 }
 
+
+
+// Two nonparallel preserved pair distinctions block complementary source leakage.
+// Explicit dephasing family tests sharp one-pair counterexample and stability bound.
+{
+ const ns=[];
+ for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){
+  const v=sub(u[i],u[j]),len=Math.hypot(...v);
+  ns.push({i,j,v,len,n:v.map(x=>x/len)});
+ }
+ const n1=ns.find(x=>x.i===0&&x.j===1),n2=ns.find(x=>x.i===2&&x.j===3);
+ const cos=Math.abs(dot(n1.n,n2.n));
+ near(cos,1/Math.sqrt(364),'two disjoint native pair directions almost orthogonal');
+ for(const n of ns){
+  const min= q*n.len/4,inputNorm=alpha*n.len;
+  near(inputNorm/min,4*alpha/q,'native difference full-rank minimum and norm ratio');
+ }
+ const axes=[...ns.map(x=>x.n),[1,0,0],[0,1,0],[0,0,1],[1,1,1].map(x=>x/Math.sqrt(3))];
+ let count=0;
+ for(const axis of axes)for(const r of [0,.001,.01,.1,.25,.5]){
+  const relativeLoss=s=>{
+   const proj=dot(axis,s.n),parallel=axis.map(x=>x*proj),perp=sub(s.n,parallel),out=parallel.map((x,i)=>x+(1-2*r)*perp[i]);
+   return Math.max(0,1-Math.hypot(...out));
+  };
+  const e1=Math.sqrt(8*alpha/q*relativeLoss(n1)),e2=Math.sqrt(8*alpha/q*relativeLoss(n2));
+  const bound=Math.min(1,Math.sqrt((e1*e1+e2*e2)/(1-cos)));
+  for(const s of ns){
+   const ratio=2*Math.sqrt(r*(1-r))*Math.abs(dot(axis,s.n));
+   test(ratio<=bound+TOL,'complement relative distance satisfies two-pair loss bound');
+   count++;
+  }
+  if(axis===axes[0]){
+   near(relativeLoss(n1),0,'one-pair dephasing preserves selected trace distance');
+   if(r===.5)near(2*Math.sqrt(r*(1-r))*Math.abs(dot(axis,n1.n)),1,'one-pair conservative counterexample leaks full distinction');
+  }
+ }
+ // Central-sector dephasing: all native block states unchanged; env depends only on equal central weights.
+ for(const v of u)for(const w of u){
+   near(tracesector(v,1),tracesector(w,1),'identical positive-sector mass');
+   near(tracesector(v,-1),tracesector(w,-1),'identical negative-sector mass');
+ }
+ function tracesector(v,s){const R=mSc(mAdd(I,mSc(sig(v),s===1?p:-q)),.25);return R[0][0][0]+R[1][1][0];}
+ near(Math.sqrt(16*alpha/(q*(1-cos))*.01),.41818717739501815,'one-percent illustrative upper bound');
+
+ // Two conserved pair distances need not protect remaining pair geometry.
+ const normal=cross(n1.n,n2.n),unit=normal.map(x=>x/Math.hypot(...normal));
+ for(const s of ns){
+  const nz=dot(s.n,unit),ratio=Math.sqrt(1-nz*nz+(beta/alpha)**2*nz*nz);
+  if(s===n1||s===n2)near(ratio,1,'two selected required pair distances stay exact');
+  else test(ratio<1,'other pair geometry can contract without complementary marginal leakage');
+ }
+ near(dot(unit,n1.n),0,'normal orthogonal to first pair');
+ near(dot(unit,n2.n),0,'normal orthogonal to second pair');
+
+ counts.twoPairComplementBoundControls=count;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
