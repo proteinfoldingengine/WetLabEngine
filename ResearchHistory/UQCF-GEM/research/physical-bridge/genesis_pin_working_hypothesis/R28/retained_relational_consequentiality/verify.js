@@ -248,4 +248,15 @@ for(let strength of [.1,.5,5/6,1])for(let delta of deltas[3]){
  }
 }
 
+
+// Minimum-environment coarse effect spectrum (analytic invariant subspaces).
+for(let strength of [.001,.1,.5,5/6,1]){
+ const bb=Math.sqrt(1-strength),cc=Math.sqrt(1+3*strength)-bb,rr=cc*cc/20,ll=1-cc*cc/5;
+ const m=(3*bb+cc)*Math.sqrt(20)/(16*Math.sqrt(2*ll+rr));
+ test(m<=5/(4*Math.sqrt(3))+TOL,'uniform selected-support complement effect spectral bound');
+ test(.5-Math.max(m,5/8)/2>0,'both effects strictly positive');
+ if(strength===.5){near(m,.6360493325347889,'selected effect split at half strength');near((1-m)/2,.18197533373260555,'selected effect low eigenvalue');near((1+m)/2,.8180246662673945,'selected effect high eigenvalue')}
+}
+near(3*Math.sqrt(5)/8,.8385254915624212,'full-carrier scalar effect split');
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
