@@ -699,3 +699,44 @@ At every η>0 except η=5/6 this is nonzero for all atomic phases. Indeed |γ|²
 **Disposition:** DERIVED: exact atomic covariant remaining phase interval, zero-unread boundary and phase-independent nonzero coarse-conditioned native response (except the single blind strength). This removes the positive-root/maximal-unread-fidelity premise for conditional existence of that particular retained consequence, but not the native fine law or atomicity premise. CONDITIONAL: actual fine weak occurrence, historical atomic/covariant interface, exact coarse-region retention and later native sign read. RULED OUT: deriving root phase from atomicity, or conflating zero unread signal with absence of conditional consequential relationships. NOT_DERIVED: why actual occurrence is atomic in this model, which η or θ is physical, retention/invocation of the coarse relation, first actor. Next: investigate whether the complete coarse event relation can be retained by an existing native process without assuming an explicit region-selector, and audit whether any inherited intrinsic condition supplies atomicity rather than simply requiring it.
 
 **Numerical controls:** 3,699 assertions after phase-interval endpoints and phase-robust conditional contrast checks. Maximum residual 2.28×10⁻¹⁵; analytic formulas exact, no original runtime replay or new peer review.
+
+
+## 28. Unreviewed continuation — opposite coarse event histories can leave exactly the same complete quantum state
+
+**Added December 31, 2026, 03:34 UTC.** The previous section established that a retained central-dominance event can change the conditional native sign response. Does the existing normalized state itself necessarily retain the event's identity, with neither source label nor a newly supplied record? Test the actual archived positive-root weak amplitude at η=1/2, on the four h-pruned R28 sources.
+
+Let e_+,e_- span P_h in the two central sectors; f_+,f_- span its complement, again in those sectors. Write σ_δ=w|e_+><e_+|+(1−w)|e_-><e_-|, w=(1+δ)/2. All four inherited σ_δ have different w in (0,1). Choose a common unit complement vector f=√y_q f_++√(1−y_q) f_-, and a fine ray r_t=√t e_++√(1−t) f. For K_t=bI+c|r_t><r_t|, b=√(1/2), a=√(5/2), c=a−b, exact action is
+```text
+K_t e_+ = (b+ct)e_+ + c√[t(1−t)] f,
+K_t e_- = b e_-,
+L(t) = ||K_t e_+||² = b²+4ηt.
+```
+The first output vector's normalized direction depends only on g(t)=c√[t(1−t)]/(b+ct). The two orthogonal output components have normalized weight ratio O(δ)L(t)/b², O(δ)=(1+δ)/(1−δ).
+
+### Exact collision construction
+
+For any distinct pair of the four source deltas δ_l<δ_h, put k=b/a and s=√[O(δ_h)/O(δ_l)]. Here 1<s<1/k. Define
+```text
+R_1=(k−s k²)/(s−k),  R_2=k²/R_1,
+t_i=R_i/(1+R_i).
+```
+Then 0<t_1<t_2<1; since g(t)=c√R/(b+aR), R_1 R_2=k² forces the directions to coincide. Also L(t)=(b²+a²R)/(1+R); direct substitution gives L(t_2)/L(t_1)=s². Therefore
+```text
+K_t1 σ_δh K_t1† / Tr(K_t1 σ_δh K_t1†)
+ = K_t2 σ_δl K_t2† / Tr(K_t2 σ_δl K_t2†).
+```
+This is equality of the entire four-dimensional density operator, not just a projection, spectrum, support, or native sign output.
+
+The two rays can be on opposite intrinsic central sides. Their C_+ weight is y(t)=t+(1−t)y_q. For all six pairs in this quartet, t_mid=(t_1+t_2)/2<1/2. Choose y_q=(1/2−t_mid)/(1−t_mid); then 0<y_q<1 and y(t_1)<1/2<y(t_2), using the same f in each matched pair. Hence the full normalized post-occurrence quantum state can coincide exactly for two distinct inherited sources, one in R_- and the other in R_+.
+
+For the extreme pair δ_l=−0.056603773584906 and δ_h=+0.0144927536231884:
+```text
+t_1≈0.2706207049, t_2≈0.3502450480;
+C_+ ray weights ≈0.4711324901 versus 0.5288675099;
+fine likelihood densities z_1≈0.7745427441 versus z_2≈0.8304198566.
+```
+Despite opposite coarse memberships, all 16 density entries agree. All six inherited source pairs admit this construction. The actual scalar likelihood density is *not* equal: z_2/z_1=(1−δ_l)/(1−δ_h)>1, because the untouched e_- component acquires the same normalized weight but a different initial weight. It therefore distinguishes these matched histories if retained and made accessible; it is a Haar density, not a finite outcome probability. This does not establish whether some general decoder using both output state and likelihood can recover the coarse relation for every history, nor imply that the likelihood alone identifies an unknown history.
+
+**Disposition:** DERIVED: exact opposite-bin collision of the complete normalized output state for all six distinct inherited source pairs, and necessary likelihood-density difference for this construction. CONDITIONAL: inherited h-pruned inputs and actual selected fine positive-root weak branch, but no source label or explicit region memory provided to the later reader. RULED OUT: universal exact reconstruction of the coarse-region identity from the normalized current state alone on this interface, even with arbitrary subsequent quantum operations on that state. The individual exact witnesses need not have positive Haar probability or eliminate statistical inference; neither global information erasure nor a generic impossibility of statistical memory is claimed. NOT_DERIVED: native event, retention/delivery of the likelihood distinction, any general joint-state/likelihood decoder, or requirement for a physical transition. Next: examine whether the already computed likelihood can close the ambiguity uniformly without a separate event label, or whether even the state-plus-likelihood interface has matched opposite-bin collisions.
+
+**Numerical controls:** 3,845 assertions PASS; maximum residual 2.28×10⁻¹⁵. All six collisions checked by direct real 4×4 matrix multiplication as well as the exact identities. Independent review and archival runtime replay pending.
