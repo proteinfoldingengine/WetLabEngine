@@ -132,6 +132,12 @@ This is a further constructive connection between old mechanisms; the physical s
 
 This is conditional same-occurrence source access, not an externally prepared phase reference or a reusable Fourier unitary. The reference tracks its own guard phase, so a subsequent relative comparison requires the earlier physical record to remain available. The original complete stopped receiver has not been shown to apply the sharp carrier event to both guarded supports.
 
+### N. Two successive original relationships retain relative information without individually revealing phase (§75)
+
+In [the new same-source comparison proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/1c922f156e4176d015f708ceccc1739b141df87e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md), the original balanced ray first produces a reference via the old guard and Q1/P1. The carrier itself after that event generates the later reference through the same old relation, without a separately prepared second ray. If the first carrier sign is unread, neither individual reference reveals any phase, yet the matched pair and last carrier sign encode relative alignment. The two original coherent-port forms distinguish exact alignment/opposition with half conclusive probability and no false conclusive result in the tested alternatives. The nonselective port read leaves the full original sign-unread relational density unchanged at exact alignment/opposition, unlike the individual pure-reference case.
+
+This is a conditional mathematical realization of Aaron's proposed direction: internal comparison, informational memory and relative change through existing relationships. It is not proof that physical occurrences or the joint read are natively compelled. The original exchange input roles still need an actual source-bound access derivation, and preservation of a purely locally unread density is not global protection of every record.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -143,7 +149,7 @@ This is conditional same-occurrence source access, not an externally prepared ph
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test original coherent history access to an earlier balanced source reference across a subsequent guard in the same source family. The original same-occurrence projector read now determines its phase basis conditionally, but no reusable Fourier operation or physically required recurrence is yet established.
+The next investigation should test whether the actual old same-occurrence joint operator can read the matched source-derived two-record relation without reassigning token and receiver roles, and whether the previous record is truly retained in the physical algebra. Mathematical relational comparison is now available in the conditional two-occurrence model; invocation, coherent record access and physical initiation remain open.
 
 ## 4. Evidence and scientific interpretation
 
