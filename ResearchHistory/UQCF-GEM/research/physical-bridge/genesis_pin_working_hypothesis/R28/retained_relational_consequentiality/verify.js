@@ -378,4 +378,65 @@ for(let strength of [.1,.5,1]){
  near(result[2].y2,.5288675099139413,'extreme pair upper bin');
 }
 
+
+
+// State plus already computed fine likelihood determines the generic ray;
+// the exact silent complement remains ambiguous.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb;
+ const multiply=(A,B)=>A.map(row=>B[0].map((_,j)=>row.reduce((s,x,k)=>s+x*B[k][j],0)));
+ const transpose=A=>A[0].map((_,j)=>A.map(row=>row[j]));
+ const matNear=(A,B,msg)=>A.forEach((row,i)=>row.forEach((v,j)=>near(v,B[i][j],msg)));
+ const det=P=>P[0][0]*P[1][1]-P[0][1]*P[1][0];
+ const inv=P=>[[P[1][1],-P[0][1]],[-P[1][0],P[0][0]]].map(row=>row.map(x=>x/det(P)));
+ const slice=(A,i,j)=>A.slice(i,i+2).map(row=>row.slice(j,j+2));
+ const tr=A=>A.reduce((s,row,i)=>s+row[i],0);
+ const fam=deltas[3];
+ let generic=0,boundary=0;
+ function event(r,delta){
+  const w=(1+delta)/2,Q=r.map(x=>r.map(y=>x*y));
+  const K=Q.map((row,i)=>row.map((v,j)=>cc*v+(i===j?bb:0)));
+  const X=K.map((row,i)=>row.map((_,j)=>w*K[i][0]*K[j][0]+(1-w)*K[i][1]*K[j][1]));
+  const z=tr(X);return {Q,X,z,state:X.map(row=>row.map(x=>x/z))};
+ }
+ for(const dlt of fam)for(const t of [.02,.15,.37,.65,.94])for(const th of [.1,.65,1.2])for(const ph of [.3,1.15]){
+  const r=[Math.sqrt(t)*Math.cos(th),Math.sqrt(t)*Math.sin(th),Math.sqrt(1-t)*Math.cos(ph),-Math.sqrt(1-t)*Math.sin(ph)];
+  const {Q,state,z}=event(r,dlt),X=state.map(row=>row.map(x=>x*z));
+  const tt=1-(4*eta/cc**2)*tr(slice(X,2,2))/(z-bb*bb);
+  near(tt,t,'recover P overlap from complete state plus likelihood');
+  const XP=slice(X,0,0),M=multiply(slice(X,2,0),inv(XP)),MT=transpose(M),g=Math.sqrt(tr(multiply(MT,M)));
+  const A=multiply(MT,M).map(row=>row.map(v=>tt*v/g**2)),D=multiply(M,MT).map(row=>row.map(v=>(1-tt)*v/g**2)),B=M.map(row=>row.map(v=>Math.sqrt(tt*(1-tt))*v/g));
+  const Qr=A.map((row,i)=>row.concat(transpose(B)[i])).concat(B.map((row,i)=>row.concat(D[i])));
+  matNear(Qr,Q,'complete ray projector reconstruction');
+  near(Qr[0][0]+Qr[2][2],Q[0][0]+Q[2][2],'central event reconstructed');
+  const vP=multiply(MT,M).map(row=>row.map(x=>x/g**2));
+  const Kinv=vP.map((row,i)=>row.map((x,j)=>(i===j?1/bb:0)+(1/(bb+cc*tt)-1/bb)*x));
+  matNear(multiply(multiply(Kinv,XP),Kinv),[[(1+dlt)/2,0],[0,(1-dlt)/2]],'source recovered');
+  generic++;
+ }
+ for(const dlt of fam)for(const th of [0,.3,.8,1.5]){
+  const {X,z}=event([Math.cos(th),Math.sin(th),0,0],dlt),XP=slice(X,0,0);
+  const dsq=1-4*det(XP)/(aa*aa*bb*bb);
+  near(dsq,dlt*dlt,'in-plane source identified by determinant');
+  test(fam.filter(x=>Math.abs(x*x-dsq)<1e-12).length===1,'unique inherited source by squared delta');
+  test(z>bb*bb,'in-plane occurrence above quiet density');
+  boundary++;
+ }
+ for(const dlt of fam){
+  const plus=event([0,0,1,0],dlt),minus=event([0,0,0,1],dlt);
+  matNear(plus.state,minus.state,'exact silent opposite bin state collision');
+  near(plus.z,minus.z,'exact silent opposite bin likelihood collision');
+  near(plus.z,bb*bb,'silent density');
+  for(const t of [.01,.0001,.000001]){
+   const p=event([Math.sqrt(t),0,Math.sqrt(1-t),0],dlt),m=event([Math.sqrt(t),0,0,Math.sqrt(1-t)],dlt);
+   near(p.z,m.z,'near-silent likelihood remains identical');
+   const L=bb**2+4*eta*t,rhoOverlap=(bb+cc*t)**2/L,w=(1+dlt)/2;
+   const dist=w*L/p.z*Math.sqrt(1-rhoOverlap**2);
+   test(dist<=Math.sqrt(2)*cc/bb*Math.sqrt(t)+TOL,'near-silent trace distance vanishes');
+   test(t<.5,'opposite bins stay opposite');
+  }
+ }
+ counts.genericStateLikelihoodRecoveries=generic;counts.inPlaneSourceRecoveries=boundary;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
