@@ -830,3 +830,43 @@ The scalar is still potentially consequential if a genuinely native mechanism re
 **Disposition:** DERIVED: a continuum of two-nonquiet-event words on each of the four known inherited sources with identical complete final density operator, identical first and second conditional likelihood densities, identical cumulative density, and different terminal central class. Inherited continuation preserves the ambiguity. CONDITIONAL: actual root weak branch occurrences and only the current state and likelihood transcript as accessible records. RULED OUT: universal final-event identification from even a complete scalar likelihood history and known initial state; universal recursive use of the §29 inverse without retaining intermediate support. NOT_DERIVED: native retention of intermediate support, event-specific coherent record, physical feedback or initiation. Next: determine the minimum relationship, not a prescribed memory register, that separates the indistinguishable words; examine whether the archival event geometry can supply it natively.
 
 **Numerical controls:** 7,801 assertions PASS, including 32 explicit two-event histories (eight basis angles for each of the four inherited sources). Maximum residual 1.77×10⁻¹⁴. Analytic proof covers every orthonormal basis of Π; no original runtime replay or independent review claimed.
+
+
+## 31. Unreviewed continuation — an existing intermediate relational expectation is sufficient, but not generally a passive record
+
+**Added December 31, 2026, 03:41 UTC.** Section 30 supplied a continuum of indistinguishable final records for two nonquiet occurrences. Identify a low-dimensional mathematical distinction using only the already existing native projector algebra, rather than adding a history register or a different weak instrument.
+
+Use §30 notation. For r=cosθ r_++e^{iφ}sinθ r_- and its orthogonal partner s, the first unnormalized state is X_1=K_rρK_r, final X_2=BρB. Write z_1=Tr X_1, Z=Tr X_2, σ_i=X_i/Tr X_i. The original central distinction D=C_+−C_- commutes with the prior source and both central components of Π. Since ΠρΠ=mΠ, one has Tr(DQ_rρ)=m cos(2θ), Tr(DQ_r)=cos(2θ). Thus
+```text
+Tr(D X_1)=b² δ+dηm cos(2θ),
+Tr(D X_2)=b⁴ δ.
+```
+Eliminating the source imbalance gives a direct relational identity:
+```text
+cos(2θ) = [ z_1 Tr(Dσ_1) − (Z/b²) Tr(Dσ_2) ]/(dηm),
+          m=(z_1−b²)/(dη).
+```
+The terminal ray has Tr(C_+Q_s)=sin²θ, so the sign of the displayed difference exactly determines its coarse class (zero is the known boundary). This needs neither branch label, phase reference, nor supplied initial source label. It does need the intermediate central expectation, along with the final central expectation and the existing likelihoods. The continuous angle dependence is phase-independent, so this single scalar expectation is sufficient for the binary terminal relation in the exhibited family. This is an algebraic information requirement, not proof that a single quantum specimen yields that scalar exactly.
+
+The terminal state, all likelihoods, and the initial source alone failed in §30. Accordingly at least a distinction not already a function of those records is necessary for universal exact class identification in this family. The displayed expectation difference is one possible sufficient statistic, not an assertion of a physical minimum number of memory degrees of freedom. At η=.5 the absolute difference between the intermediate C_+ probability at θ=0 and θ=π/2 is dηm/z_1, between 0.4854368932 and 0.4977375566 over the four inherited sources. Both measurement outcomes have positive probability at both endpoints, so this is a statistical contrast, not deterministic one-copy detection.
+
+### Even the original h-sign probability can distinguish the class
+
+No new central measurement need be supplied to establish a weaker mathematical signal. Let t_θ=t_+cos²θ+t_-sin²θ. Since Pρ=ρ, Tr(PQ_rρ)=m and Tr(PQ_r)=t_θ. The original native P=P_h sign probability after the first occurrence is therefore
+```text
+Tr(Pσ_1) = [ b²+2bc m+c² m t_θ ]/z_1.
+```
+For every nonzero inherited δ, t_+−t_- is nonzero. Hence this expectation alone, with the inherited source weights (or δ from final Tr(DX_2)/b⁴) and likelihood, determines cos²θ=(t_θ−t_-)/(t_+−t_-). Opposite terminal endpoints have intermediate P_h probability difference c²m|t_+−t_-|/z_1. Across the four actual sources at η=.5 that difference lies in [0.0016974895,0.0099332354], i.e. about 0.17–0.99 percentage points. This is an exact native-projector contrast, much weaker than the central contrast but sufficient to resolve the class at the level of exact expectations. It would vanish in the balanced δ=0 source; the D contrast does not require that imbalance.
+
+### Why an intermediate expectation is not automatically retained information
+
+For all angles the first event has 0<t_θ<1. The off-diagonal block P^⊥X_1P=c√(t_θ(1−t_θ))|w><v|ρ(P K_r P) is nonzero because ρ and P K_r P are invertible on P. Thus an unread sharp P_h measurement necessarily changes σ_1. For the central observable, the e_+,e_- entry has magnitude
+```text
+|<e_+|X_1|e_->| =
+  |cosθ sinθ| √(t_+t_-) (bc+c²m).
+```
+It is nonzero for interior θ, so an unread sharp central measurement also necessarily changes the intermediate state generically; it is nondisturbing at the two sector-pure endpoint words. The second selected K_s is invertible. If two normalized input states give the same normalized output for an invertible fixed K_s, multiplying through by K_s^−1 and taking the trace proves the inputs equal. Consequently any nonzero intermediate dephasing disturbance cannot disappear in that same selected second branch. Observing the intermediate step by inserting these projective operations can therefore destroy the very final-state collision under investigation. A predicted expectation cannot be counted as an already recorded, accessible value.
+
+**Disposition:** DERIVED: one intermediate central expectation relative to final state's central baseline recovers the binary final class in the matched family without knowing source label or phase; the existing P_h probability also suffices at the four inherited nonzero imbalances. Both signals require actual intermediate access, and generic sharp readings are disturbing. CONDITIONAL: two actual archived root weak occurrences and exact intermediate expectation retained or made available; family of constructed orthonormal ray pairs. RULED OUT: regarding either sharp measurement as a generally passive addition, or deriving actual intermediate memory from these algebraic identities. NOT_DERIVED: a native mechanism that preserves the distinguishing intermediate relationship without performing a supplied read, or why the first occurrence happens. Next: look for the same information in the pre-existing joint quantum completion of the two weak occurrences; a witness that is already present in conserved correlations would remove the extra intermediate-read premise, though its native accessibility would still need proof.
+
+**Numerical controls:** 8,429 assertions PASS, including 72 intermediate-read controls across four source states, six angles and three relative phases. Maximum residual 1.77×10⁻¹⁴. Historical runtime replay and independent review pending.
