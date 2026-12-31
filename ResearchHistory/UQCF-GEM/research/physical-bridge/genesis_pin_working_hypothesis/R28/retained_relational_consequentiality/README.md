@@ -404,3 +404,41 @@ so contrast = λa=.03011697222 at η=.5. This is a real bounded mass, not a weak
 **Disposition:** DERIVED: uniform positive conditional central contrast for every nonsharp weak ray, and exact unresolved-ray finite mass contrast. CONDITIONAL: actual prior pruning, weak call and central binary operation on these native spectral projections. RULED OUT: necessity of selecting a particular weak ray or introducing new memory solely to obtain this central outcome contrast. NOT_DERIVED: intrinsic physical instruction to perform the central rather than sign-only operation, actual branch realization, use as another participant's record, first actor. Next: look for a native principle that invokes the central division from the already existing retained state without specifying it as a measurement target. Binary completeness avoids choosing either output but does not justify invoking the binary operation.
 
 **Numerical controls:** 3,444 assertions, including 1,024 seeded Haar-weight samples testing the uniform bound against directly calculated central probabilities. Proof above is exact; sample controls are not a proof or a physical experiment. Max residual 7.78×10⁻¹⁶. No new external review or original Python runtime replay.
+
+
+## 19. Post-freeze continuation — original weak outcomes contain an intrinsic finite central event
+
+**Added December 31, 2026, 03:10 UTC.** Section 18 invoked a separate central binary operation as diagnostic. Here use the *existing continuous weak outcome space*, with its native central division already fixed by the original state magnitudes. Do not introduce a chosen diagnostic ray or arbitrary angular cell.
+
+Let y=Tr(C_+Q) be the central plus weight of the actual rank-one ray Q. The equality y=1/2 separates the two complementary dominance regions R_+:y>1/2 and R_-:y<1/2, defined by whether the ray's central weights are unequal in one direction or the other. In the complex d=4 Haar base, y∼Beta(2,2), with density f(y)=6y(1−y). The equality is measure zero. This is an intrinsic, dimension-balanced mathematical partition of the existing outcome space; **physically recording or conditioning on its region is an additional use, not asserted to be implemented by the stock caller**.
+
+For retained δ=Tr(Dσ_δ), conditional Haar averaging of the existing ray density at fixed y gives z̄(y)=1+ηδ(2y−1) by sector invariance. Hence the real finite event masses are
+```text
+p_+(δ)=∫_{1/2}^1 [1+ηδ(2y−1)] 6y(1−y)dy
+      = 1/2+3ηδ/16,    p_-=1−p_+ .
+```
+The two-event effect is E_+=I/2+(3η/16)D. This grouping retains 3/4 of the full-ray outcome law TV for the selected-support difference a(e_+−e_−): finite binary TV=3ηa/8, full ray TV=ηa/2. At η=.5 extreme h-prune source pair, p_+=.4946933962 versus .5013586957, gap .00666529943. No weak likelihood density was relabeled as probability and no separate central detector is necessary to *define* this observable property of the actual old outcome.
+
+### Conditional coarse event makes original sign-only read consequential
+
+Take input σ_δ on E_v and an original sign read S_u with x=u·v. Average K_Q σ_δ K_Q over just the region R_+, without retaining exact ray. Here b=√(1−η), c=√(1+3η)−b, λ=1−c²/5. Haar moments on that region are
+```text
+∫f=1/2, ∫yf=11/32, ∫(1−y)f=5/32,
+∫y²f=39/160, ∫(1−y)²f=9/160.
+```
+Within each dimension-two sector, the normalized ray is Haar and E[Q_s⊗Q_s]=(I+F)/6. Sector-wise expansion of the trace of S_u against b²σ+bc(Qσ+σQ)+c²QσQ gives the exact unnormalized expectation
+```text
+N_+(δ)=x [λ/2+gδ],     g=3bc/32+c²/64,
+conditional E[S_u|R_+]=(N_+(δ))/(1/2+kδ), k=3η/16.
+```
+Cross-sector terms vanish under the sector Haar average. Importantly
+```text
+λ k−g = c²(5−6η)/160.
+```
+Therefore, for x≠0, differing δ values give different conditional *original sign-read* probabilities for every nonzero weak strength except η=5/6, where the conditional response is exactly source-blind. At η=.5, v=h,u=z, extreme h-prune sources give original P_z probabilities .13644018812 versus .13702676058 after coarse R_+ selection (gap .00058657246). Before grouping, all subsequent sign-only probabilities after the unresolved old weak event are equal for the sources; grouping retains just this one binary property, not the full ray identity. At the special strength 5/6 all native sign effects agree on the two conditional states, and the previously proved closed sign-only effect span yields identical subsequent sign-only transcripts. No physical special strength is claimed.
+
+This is a concrete **conditional composition** of one old weak occurrence, its native central-weight outcome grouping, and the old sign comparison. It reduces a proposed ray record to a binary relational predicate, produces an actual finite event mass in the mathematical law, and makes a downstream originally blind interface source-sensitive. The additional step is exactly identifying/retaining the coarse event property and delivering the corresponding conditional state. Stock branch_update takes a ray and returns a density/state; it does not group rays by sector dominance or establish a physical receiver of that bit. Averaging both groups restores the original blind interface. No new temporal rule or additional physical state is inferred.
+
+**Disposition:** DERIVED: finite binary central-region mass and exact coarse conditional read formula; one special blind strength; no need to retain individual ray identities or invent a separate central measurement to obtain this mathematical consequence. CONDITIONAL: declared old weak instrument and actual occurrence, plus physical retention of the intrinsic coarse-region outcome and invocation of old sign read. RULED OUT: equating unresolved-all-outcome evolution with outcome-specific retention, or claiming the equality cut is physically acted on simply because it is mathematically canonical. NOT_DERIVED: native grouping/ownership, further selection, first actor. Next: test whether earlier Genesis record/actualization semantics already supply this binary relation without introducing a region register, and whether it can be stored in the same existing complementary structure.
+
+**Numerical controls:** 3,458 scalar assertions, with exact polynomial-moment evaluations and blind-strength controls. Maximum residual 7.78×10⁻¹⁶. No new independent review or full original runtime replay.
