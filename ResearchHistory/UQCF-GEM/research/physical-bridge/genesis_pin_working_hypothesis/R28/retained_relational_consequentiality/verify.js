@@ -1485,4 +1485,43 @@ for(let strength of [.1,.5,1]){
  counts.commonJuliaPhaseControls=24;
  }
 
+
+ // Minimal coherent transport compatibility and idle-phase condition.
+ {
+ const I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),
+ vec=[[1,0,0],[1,1,0],[1,1,1]].map(v=>v.map(x=>x/Math.hypot(...v))),outer=(v,w)=>v.map(x=>w.map(y=>C(x*y))),
+ P=vec.map(v=>mSub(I,outer(v,v))),Q=P.map(A=>mSub(I,A)),
+ rot=(v,w)=>{const A=mSub(outer(w,v),outer(v,w));return mAdd(mAdd(I,A),mSc(mMul(A,A),1/(1+dot(v,w))));},
+ phase=x=>C(Math.cos(x),Math.sin(x)),cp=(A,z)=>A.map(r=>r.map(x=>mul(x,z))),nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>x.forEach((v,k)=>near(v,B[i][j][k],s)))),
+ inner=(v,w)=>v.reduce((s,x,i)=>add(s,mul(C(x[0],-x[1]),w[i])),C()),vnorm=v=>v.reduce((s,x)=>s+x[0]**2+x[1]**2,0),
+ matv=(A,x)=>A.map(r=>r.reduce((s,a,k)=>add(s,mul(a,x[k])),C())),
+ z=phase(.79);
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++)if(i!==j){
+  const T=rot(vec[i],vec[j]);
+  nearM(mMul(T,P[i]),mMul(P[j],T),'old Kato survivor intertwining');
+  nearM(mMul(T,Q[i]),mMul(Q[j],T),'old Kato complement intertwining');
+  nearM(mMul(T,cp(Q[i],z)),mMul(cp(Q[j],z),T),'common relative phase coherent transport condition');
+  let p=vec[i][0]>.99?[0,1,0]:[1,0,0],d=dot(p,vec[i]);p=p.map((x,k)=>x-d*vec[i][k]);p=p.map(x=>x/Math.hypot(...p));
+  let x=p.map((v,k)=>C((v+vec[i][k])/Math.sqrt(2))),y=matv(T,x),
+  lhs=[...matv(T,matv(P[i],x)),...matv(T,matv(cp(Q[i],z),x))];
+  for(let delta of [0,.2,Math.PI/2,Math.PI]){
+   let rhs=[...matv(P[j],y),...matv(cp(Q[j],mul(z,phase(delta))),y)];
+   let c=inner(lhs,rhs);near(vnorm(lhs),1,'coherent writer mixed probe norm');near(vnorm(rhs),1,'transported coherent writer mixed probe norm');
+   near(c[0]**2+c[1]**2,(1+Math.cos(delta))/2,'relative phase mismatch projective fidelity');
+  }
+ }
+ const H=mMul(mMul(rot(vec[2],vec[0]),rot(vec[1],vec[2])),rot(vec[0],vec[1]));
+ nearM(mMul(H,P[0]),mMul(P[0],H),'loop noncentral but commutes with retained support');
+ nearM(mMul(H,cp(Q[0],z)),mMul(cp(Q[0],z),H),'loop does not rotate relative pointer phase');
+ function stoppedPhase(a,z,idle){let survivor=C(1),loss=[];for(let i=0;i<a.length;i++){loss=loss.map(x=>mul(x,idle?a[i]:C(1)));loss.push(mul(mul(survivor,a[i]),z));survivor=mul(survivor,a[i]);}return {survivor,loss};}
+ for(let j=0;j<24;j++){
+  let a=[phase(j*Math.PI/12),phase((2*j+1)*Math.PI/12),phase((3*j+2)*Math.PI/12)],b=stoppedPhase(a,z,true);
+  for(let d of b.loss){let r=mul(b.survivor,z);near(d[0],r[0],'matching idle phase cancels stopped-label history real');near(d[1],r[1],'matching idle phase cancels stopped-label history imaginary');}
+ }
+ let b=stoppedPhase([C(0,1),C(0,1),C(0,1)],C(1),false),rel=b.loss.map(x=>mul(x,C(b.survivor[0],-b.survivor[1])));
+ near(rel[0][0],-1,'identity idle counterexample first loss');near(rel[1][1],-1,'identity idle counterexample second loss');
+ near((26-18*rel[0][0]-8*rel[1][0])/576,11/144,'same binary transition but mismatched idle phase spoils original dark read');
+ counts.relativeTransportPhaseControls=24;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
