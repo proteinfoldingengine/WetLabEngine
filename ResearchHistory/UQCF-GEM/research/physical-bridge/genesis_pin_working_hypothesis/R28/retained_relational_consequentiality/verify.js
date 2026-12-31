@@ -1677,4 +1677,52 @@ for(let strength of [.1,.5,1]){
  counts.reciprocalPhaseCharacterControls=checksChar;
 }
 
+
+// Complete old survivor plus loss stack: reciprocal survival/loss phase obstruction.
+{
+ const M=[[1/2,-1/3],[0,2/3]],T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],I2=[[1,0],[0,1]],
+ tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),sm=(A,s)=>A.map(r=>r.map(x=>x*s)),
+ trace=A=>A.reduce((s,r,i)=>s+r[i],0),det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],s))),
+ inv=A=>sm([[A[1][1],-A[0][1]],[-A[1][0],A[0][0]]],1/det(A)),
+ root=A=>{let d=Math.sqrt(Math.max(0,det(A)));return sm(ad(A,sm(I2,d)),1/Math.sqrt(trace(A)+2*d));},
+ E=mm(tr(M),M),H=mm(tr(T),T),loss=T.map(r=>r.map(x=>r.map(y=>x*y))),
+ La=loss.map((x,i)=>sm(x,[1/2,1/3,1][i])).reduce(ad),Lp=loss.map((x,i)=>sm(x,[1/2,2/3,0][i])).reduce(ad),
+ c=(13+Math.sqrt(61))/36,Z=ad(sm(I2,c),sm(La,-1)),Mi=inv(M),W=mm(mm(tr(Mi),Z),Mi);
+ nearM(ad(E,H),I2,'actual full survivor plus all losses isometric');
+ nearM(La,[[1/2,1/6],[1/6,2/9]],'loss contribution at minimum old carrier anchor charge');
+ nearM(Lp,[[1/4,0],[0,2/9]],'top loss-only original active carrier effect not scalar');
+ near(det(Z),0,'forced rank-one survivor correction determinant');
+ near(trace(W),(29*Math.sqrt(61)-127)/144,'forced would-be middle carrier projector trace exact');
+ test(Math.abs(trace(W)-1)>.3,'required middle carrier effect is not rank-one unit projector');
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let th=k*Math.PI/24,ph=l*Math.PI/12,v=[C(Math.cos(th)),sc(C(Math.cos(ph),Math.sin(ph)),Math.sin(th))];
+   // Rank-one middle sector on the exact old survivor plane; trace condition certifies it cannot satisfy scalar middle charge.
+   let p=v.map(x=>v.map(y=>mul(x,C(y[0],-y[1])))),Mc=M.map(r=>r.map(x=>C(x))),B=mMul(mMul(dag(Mc),p),Mc),
+   F=mAdd(B,La.map(r=>r.map(x=>C(x)))),off=F[0][1],gap=Math.sqrt((F[0][0][0]-F[1][1][0])**2+4*(off[0]**2+off[1]**2));
+   test(gap>=4*(1-trace(W))/29-1e-12,'analytic positive lower bound on middle charge spectral gap');
+ }
+ // No reciprocal carrier phase, exact grouped recovery benchmarks on complete original stack.
+ const blocks=[M,...T.map(r=>[r])],lam=(29-Math.sqrt(265))/72,lamMax=(29+Math.sqrt(265))/72;
+ near(trace(E),29/36,'survivor exact trace');near(det(E),1/9,'survivor exact determinant');
+ near(det(H),11/36,'all-loss exact determinant');
+ near((trace(E)+2*Math.sqrt(det(E))+trace(H)+2*Math.sqrt(det(H)))/4,(8+Math.sqrt(11))/12,'two-class full-stack sharp deterministic fidelity');
+ near(lam+(1-lamMax),1-Math.sqrt(265)/36,'two-class full-stack sharp exact heralding');
+ near((trace(E)+2*Math.sqrt(det(E))+trace(H))/4,2/3,'four-class full-stack fixed decoder fidelity');
+ const groups=[[[0],[1,2,3]],[[0],[1],[2],[3]]];
+ for(let g of groups){
+   let f=0,h=0;
+   for(let ids of g){let A=ids.flatMap(i=>blocks[i]),X=mm(tr(A),A);
+    if(A.length===1){f+=trace(X)/4;continue}
+    let Q=mm(inv(root(X)),tr(A)),R=mm(Q,A),la=(trace(X)-Math.sqrt(trace(X)**2-4*det(X)))/2,K=sm(mm(inv(X),tr(A)),Math.sqrt(la));
+    nearM(R,root(X),'full writer grouped polar correction');nearM(mm(K,A),sm(I2,Math.sqrt(la)),'full writer exact heralded correction');f+=trace(R)**2/4;h+=la;
+   }
+   near(f,g.length===2?(8+Math.sqrt(11))/12:2/3,'full stack recovery benchmark fidelity');
+   near(h,g.length===2?1-Math.sqrt(265)/36:lam,'full stack exact heralded benchmark');
+ }
+ counts.fullSurvivorPhaseControls=576;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
