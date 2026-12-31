@@ -2798,4 +2798,60 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.oldTwoStackCapacityRanks={single:rank1,withoutExchange:rank0,withExchange:rankR,evenSmallestChoiEigenvalue:eigs[0]};
 }
 
+
+
+// Even-sector phase-only compression vs full channel capacity; optimal classical comparison bound.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,ph=t=>C(Math.cos(t),Math.sin(t)),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),I5=id(5),I25=id(25),
+ z=basis(3,0),x=basis(3,1),u=basis(3,2),Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ apply=(M,v)=>M.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ dot=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),
+ tensor=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),
+ a=basis(5,1).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),
+ b=basis(5,2).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),e=basis(25,0),v=tensor(a,b),
+ // E' -> second original stack, amplitudes over two existing token roles, 25 outcome pair labels, 3 carrier directions.
+ amp=(phi)=>Array.from({length:2},(_,t)=>Array.from({length:25},(_,l)=>{
+   let i=Math.floor(l/5),j=l%5,delta0=+(i===0),f=(+(i===1)-+(i===3))/2,h=(+(i===1)+ +(i===4))/2,q=ph(phi);
+   let r=t===0?z.map((v,k)=>add(sc(v,delta0),mul(q,sc(u[k],f)))):x.map(v=>mul(q,sc(v,h)));
+   return apply(legs[j],r).map(v=>sc(v,Math.SQRT1_2));
+ })),
+ rho=phi=>{let A=amp(phi);return I25.map((r,i)=>r.map((_,j)=>A.reduce((s,t)=>add(s,dot(t[j],t[i])),C())))},
+ E=out(e,e),V=out(v,v),cross=out(v,e),P=mAdd(E,V),X=(q)=>mAdd(out(basis(5,0),q),out(q,basis(5,0))),
+ X1=X(a),X2=X(b),kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ base=mSc(mAdd(rho(0),rho(Math.PI)),.5),
+ compress=R=>{let a=dot(e,apply(R,e)),b=dot(v,apply(R,v)),off=dot(e,apply(R,v)),rem=tr(mMul(mSub(I25,P),R));return [[add(a,rem),off],[conj(off),b]];};
+ nearC(dot(e,v),C(),'old two phase-bearing outcome rays orthogonal');
+ for(let k=0;k<48;k++){
+  let theta=k*Math.PI/24,z=ph(theta),R=rho(theta),expected=mAdd(base,mSc(mAdd(cross.map(r=>r.map(x=>mul(x,z))),dag(cross.map(r=>r.map(x=>mul(x,z))))),1/6));
+  nearM(R,expected,'exact original old two-record phase support rank-two cross term');
+  let q=compress(R),q0=compress(base);nearC(tr(q),C(1),'two-state phase-only record compression trace preserving');
+  nearC(q[0][1],sc(conj(z),1/6),'compressed two-state record retains entire prior phase term');
+  nearC(q[0][0],q0[0][0],'compressed phase family diagonal unchanged');nearC(q[1][1],q0[1][1],'compressed phase family diagonal constant');
+  for(let r of [-1,1])for(let t of [-1,1]){
+   let p=tr(mMul(kron(mSc(mAdd(I5,mSc(X1,r)),.5),mSc(mAdd(I5,mSc(X2,t)),.5)),R))[0];
+   near(p,(1+r*t*Math.cos(theta)/3)/4,'separate coherent local quadratures give exact paired phase evidence');
+  }
+  // Phase contrast of compressed qubit exactly equals the full rank-two original record contrast.
+  let other=rho(theta+.41),dq=mSub(q,compress(other));
+  near(Math.sqrt(a2(dq[0][1])),Math.abs(Math.sin(.41/2))/3,'phase-only compression retains full pairwise trace distance');
+ }
+ // A fixed phase read (even arbitrarily many classical outcomes) has directional TV contraction.
+ // Finite equally spaced phase POVM approximates sharp 2/pi worst-direction factor.
+ for(let n of [4,8,16,64,256]){
+  let min=1,max=0,avg=0,N=1024;
+  for(let k=0;k<N;k++){let t=(k+.31)*2*Math.PI/N,q=Array.from({length:n},(_,j)=>Math.abs(Math.cos(t-2*Math.PI*j/n))/n).reduce((a,b)=>a+b,0);min=Math.min(min,q);max=Math.max(max,q);avg+=q/N;}
+  test(min<=2/Math.PI+1e-4&&max>=2/Math.PI-1e-4,'finite fixed classical phase read cannot beat uniform directional average');
+  test(Math.abs(avg-2/Math.PI)<1e-5,'uniform directional mean of fixed covariant phase POVM');
+  if(n===256)test(2/Math.PI-min<.0002,'many fixed phase outcomes approach but do not reach perfect quantum distance');
+ }
+ counts.phaseOnlyCompressionControls=48;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
