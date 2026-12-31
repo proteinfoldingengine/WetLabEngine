@@ -591,3 +591,41 @@ Indeed r<.04 and j_I>3.4 imply √(r/j_I)<1/8, so the displayed ratio <30/32. Th
 **Disposition:** DERIVED: a full-rank positive instrument ambiguity preserving exact binary probabilities, unread dynamics, sector covariance and outcome exchange, yet eliminating the original source-sensitive sign continuation. This is a stronger conditional obstruction than the probability-matched sharp alternative in §23. RULED OUT: inferring the needed relational state update merely from total channel, outcome effects, natural sector covariance, exchange symmetry and full rank. CONDITIONAL: η=.5 current native model; perturbation is a competing mathematical completion, not an implementation of the actual ray-region grouping. NOT_DERIVED: an independently justified native requirement selecting the original CP instrument rather than another such completion, actual occurrence, record delivery, first actor. Next: inspect inherited constraints stronger than these symmetries (e.g. actual amplitude ownership or physical branch composition), while avoiding introduction of a new optimization criterion that simply selects a desired result.
 
 **Numerical controls:** 3,621 assertions including perturbed positive blocks, exact sign cancellation and source tests; max residual 7.78×10⁻¹⁶. Analytic positivity above; not an independent verdict or original Python replay.
+
+
+## 25. Post-freeze continuation — the complete fine outcome law and inherited unread dynamics uniquely fix the weak instrument
+
+**Added December 31, 2026, 03:24 UTC.** Sections 23–24 showed that coarse outcome probabilities and even covariant full-rank completions leave downstream consequence ambiguous. Test whether the complete previously archived *fine-ray effects and unread map* eliminate that ambiguity without imposing a new phase preference, atomicity, or an optimization rule.
+
+For 0<η<1 the original fine effect is E_Q=(1−η)I+dηQ with positive square root K_Q. Suppose an alternative CP-instrument density on the **same ray outcome space and Haar base measure** has Kraus operators L_{Q,j}, with Σ_j L_{Q,j}†L_{Q,j}=E_Q for almost every Q, and its total unread channel is exactly the inherited Λ(ρ)=λρ+(1−λ)Trρ I/d. No restriction to one Kraus operator or sector covariance is imposed. Then the alternative instrument is forced to be the positive-square-root one almost everywhere.
+
+### Proof
+
+For any fixed fine outcome, diagonalize E in proof basis with positive square roots s_i=√e_i, sum S=Σ_i s_i. Write L_j=A_j√E with Σ A_j†A_j=I. For each eigendirection form the vector v_i=(<i|A_j|i>)_j of Kraus-index amplitudes; ||v_i||≤1 because Σ_j||A_j|i>||²=1. Then
+```text
+Σ_j |Tr L_j|² = ||Σ_i s_i v_i||² ≤ (Σ_i s_i)².
+```
+Equality requires every ||v_i||=1 and all v_i equal to the same unit vector γ, since s_i>0; the norm saturation also removes all off-diagonal A_j matrix elements. Hence A_j=γ_j I, L_j=γ_j√E, and the CP map is exactly ρ↦√E ρ√E. For a sharp rank-one endpoint, the same argument on the occupied support gives equality only for proportional square-root Kraus operators, since all operators vanish on the zero-effect kernel.
+
+For any trace-preserving sum/integral of fine branches, its entanglement fidelity on a maximally mixed input equals
+```text
+F_e = (1/d²) ∫ Σ_j |Tr L_{Q,j}|² dμ(Q)
+    ≤ (a+(d−1)b)²/d²,
+a=√(1+(d−1)η), b=√(1−η).
+```
+The inherited positive-root branch attains that bound identically for every ray, and its unread channel has exactly this entanglement fidelity, because λ=1−(a−b)²/(d+1). Therefore an instrument with **both inherited fine effects and that exact unread channel** must attain equality almost everywhere. It is the same fine CP instrument, not merely a probability-equivalent map. The earlier alternative coarse completions cannot be extended to a refinement with all the original fine effects and the unchanged unread channel unless they agree with the actual original coarse CP map. At d=4,η=.5 the witness fidelity is .85676274578121.
+
+Importantly, entanglement fidelity here is a mathematical equality witness to already fixed channel data. **No physical principle of maximizing fidelity has been added.** Global reversibility alone does not specify the positive-root unread channel. If just fine effects are known, phase-twisted amplitudes a e^{iθ}Q+b(I−Q) keep the effects but Haar-average to λ_θ=1−|a e^{iθ}−b|²/(d+1), with different unread states for nonzero θ at nonsharp strength. Exact equivalence with original λ removes the relative phase (up to irrelevant global phase). The proof above also excludes nonatomic alternatives.
+
+### Stability under small unread fidelity discrepancy
+
+For nonsharp E, one may bound the instrument discrepancy without a physical optimization assumption. Let Δ_Q=S²−||Σ_i s_i v_i||² and choose unit γ parallel to the weighted average ̄v=(Σ_i s_i v_i)/S when nonzero. Let V=Σ_j L_j⊗|j> and W=√E⊗|γ> be branch dilations. Then ||V−W||²_HS≤2 s_max Δ_Q/S, by expanding the squared norm and using s_i²≤s_max s_i and 1−||̄v||≤1−||̄v||². Both operator norms ≤s_max, so the branch-map diamond norm difference is ≤2 s_max sqrt(2 s_max Δ_Q/S). With the same fine effects and entanglement-fidelity deficit ε from the inherited unread root channel, integrate and apply Cauchy–Schwarz:
+```text
+∫ ||instrument_Q − root_Q||_diamond dμ(Q)
+  ≤ 2 d s_max √(2 s_max ε/S).
+```
+For d4,η=.5 the prefactor is 11.69000918. This is a diagnostic stability estimate, not stated optimal and not a physical tolerance.
+
+**Disposition:** DERIVED: exact fine-instrument uniqueness conditioned on the complete original fine outcome law and original unread dynamics, including absence of arbitrary CP completions; stability estimate. This substantially narrows the ambiguity in §§23–24: matching only coarse effects and total map was insufficient; matching *every fine-ray effect* and total map suffices. CONDITIONAL: existence of the actual fine ray occurrence law and exact unread channel; these are historical model inputs, not independently derived physical principles. RULED OUT: alternate phase/nonatomic/coarse refinements respecting both full supplied interfaces. NOT_DERIVED: why actual information must realize that fine-ray law or its unread channel, source-owned delivery/invocation of a consequent relationship, first actor. Next: identify which aspects of the complete fine law and unread channel follow from an independently justified Genesis informational requirement without presuming their execution. This is not a claim of novelty of the general positive-root measurement inequality.
+
+**Numerical controls:** 3,665 assertions after adding exact fidelity and phase-twisted controls for five strengths, plus the stability coefficient. Maximum scalar residual 7.78×10⁻¹⁶. No new external review or full archived runtime execution.
