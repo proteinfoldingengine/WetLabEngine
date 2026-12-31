@@ -4324,4 +4324,89 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.unreadFirstRange={single2,firstUnread,reverse,gram,exactRankWitness:witness,exactRankMinor:minor,principal:[lplus,lminus,gamma],parityK2,parityRank:rr.rank,augmentedRank:ra.rank,parityRows:ra.picked,parityMinor};
 }
 
+
+// §108: original v16.54 M6 guard route and M9 lifted native caller; first action versus static compatibility.
+{
+ const bit=x=>1<<x,pop=x=>{let n=0;for(;x;x&=x-1)n++;return n;},
+ bits=(m,k)=>Array.from({length:k},(_,i)=>i).filter(i=>m&bit(i)),
+ lex=(a,b)=>{for(let i=0;i<Math.min(a.length,b.length);i++)if(a[i]!==b[i])return a[i]-b[i];return a.length-b.length;},
+ eq=(a,b)=>a.length===b.length&&a.every((x,i)=>x===b[i]),
+ comb=(n,h,start=0,mask=0)=>h===0?[mask]:Array.from({length:n-start-h+1},(_,j)=>comb(n,h-1,start+j+1,mask|bit(start+j))).flat(),
+ cache=new Map(),
+ cover=(rows,k)=>{let key=[k,...[...new Set(rows)].sort((a,b)=>a-b)].join(',');if(cache.has(key))return cache.get(key);
+  let win=null;for(let h=0;h<=k&&!win;h++)win=comb(k,h).find(m=>rows.every(r=>(m&r)!==0));if(win===undefined)throw Error('no cover');cache.set(key,win);return win;
+ },
+ tau=(rows,k)=>pop(cover(rows,k)),
+ makePath=a=>[a.slice()],
+ toggle=(path,i,x,add)=>{let a=path.at(-1);if(Boolean(a[i]&bit(x))===add)return;let b=a.slice();b[i]=add?a[i]|bit(x):a[i]&~bit(x);path.push(b);},
+ replace=(path,i,row,k)=>{for(let x of bits(row&~path.at(-1)[i],k))toggle(path,i,x,true);for(let x of bits(path.at(-1)[i]&~row,k))toggle(path,i,x,false);},
+ join=(path,target,k)=>{for(let i=0;i<target.length;i++)for(let x of bits(target[i]&~path.at(-1)[i],k))toggle(path,i,x,true);for(let i=0;i<target.length;i++)for(let x of bits(path.at(-1)[i]&~target[i],k))toggle(path,i,x,false);},
+ reorder=(path,target,k)=>{for(let i=0;i<target.length;i++)if(path.at(-1)[i]!==target[i]){let j=path.at(-1).findIndex((x,j)=>j>i&&x===target[i]);test(j>=0,'original reorder finds exact target row');let next=path.at(-1).slice();[next[i],next[j]]=[next[j],next[i]];join(path,next,k);}},
+ shadow=(rows,k)=>{let pair=bits(cover(rows,k),k).slice(0,2);return rows.map(r=>r&bit(pair[1])?r|bit(pair[0]):r);},
+ clip=(path,q,k)=>{let layers=[];while(Math.max(...path.map(r=>tau(r,k)))>q){let peak=Math.max(...path.map(r=>tau(r,k)));test(tau(path[0],k)<peak&&tau(path.at(-1),k)<peak,'original clip endpoint precondition');let lowered=path.map(r=>tau(r,k)===peak?shadow(r,k):r),newpath=makePath(lowered[0]);for(let t of lowered.slice(1))join(newpath,t,k);layers.push(peak);path=newpath;}return {path,layers};},
+ base=(h,q,r)=>{let N=comb(h+q-2,h).length,k=2*h+q-2,full=(1<<k)-1,rows=comb(h+q-2,h).concat([full^((1<<(h+q-2))-1)],Array(r-N-1).fill(full));return {N,k,rows};},
+ target=(rows,k,shift,rev)=>rows.map((_,i)=>{let r=rows[(i-shift+rows.length)%rows.length];return rev?bits(r,k).reduce((m,x)=>m|bit(k-1-x),0):r;}),
+ edits=(a,b,k)=>a.flatMap((row,i)=>bits(row^b[i],k).map(x=>[i,x,Boolean(b[i]&bit(x))])),
+ guards=(h,q,r,shift,rev)=>{let {N,k,rows}=base(h,q,r),dest=target(rows,k,shift,rev);
+  if(r<2*N)return {rows,dest,path:[rows],refused:true};
+  let gs=Array.from({length:N},(_,i)=>(i+shift)%r).sort((i,j)=>lex(bits(dest[i],k),bits(dest[j],k))||i-j),rest=Array.from({length:r},(_,i)=>i).filter(i=>!gs.includes(i)),
+   perm=rest.concat(gs).map(i=>dest[i]),path=makePath(rows);
+  for(let j=r-N;j<r;j++)replace(path,j,perm[j],k);let guardEnd=path.length-1;
+  for(let i=0;i<r-N;i++)replace(path,i,perm[i],k);let coexistEnd=path.length-1;reorder(path,dest,k);
+  let preliminary=path.length-1,c=clip(path,q,k);
+  return {rows,dest,path:c.path,preliminary,guardEnd,coexistEnd,layers:c.layers,refused:false};
+ },
+ results=[],countsM6={accepted:0,refused:0,identityAccepted:0,identityRefused:0,primitive:0};
+ for(let h of [2,3])for(let q of [3,4]){
+  let N=comb(h+q-2,h).length,k=2*h+q-2,r=2*N;
+  let full=guards(h,q,r,0,0),ref=guards(h,q,r-1,0,0),native=guards(h,q,r,1,1);
+  near(tau(full.rows,k),q,'original guard initial cover exactly the same compatible objective');
+  test(eq(full.rows,full.dest),'actual prescribed M6 identity transformation has identical endpoints');
+  let A=2*h+(N-1)*(k-h);
+  near(full.preliminary,4*A,'exact unnecessary identity-route guard handover primitive edits');
+  near(full.path.length-1,4*A,'identity route clipping not needed');
+  test(ref.refused&&eq(ref.rows,ref.dest),'actual M6 refuses identical valid endpoint if constructed disjoint guard slots unavailable');
+  let first=edits(native.path[0],native.path[1],k)[0],firstId=edits(full.path[0],full.path[1],k)[0];
+  test(first[2]&&firstId[2],'actual native and identity routes start with additions, not clearance');
+  test(first[1]!==firstId[1],'same compatible initial table but supplied target reversal changes first nominated label');
+  // Lift actual M9 route, same star subtree initialization and native proper descendant clearance.
+  let children=native.rows.map((row,i)=>bits(row,k).slice(0,h)),initial=children.map(a=>a.slice()),clearances=0,nestedEdits=0,firstClear=-1;
+  for(let i=0;i<children.length;i++)test(children[i].length===h&&new Set(children[i]).size===h,'initial original native child exactly h singleton leaves, no incompatibility');
+  let originalNestedOK=1;
+  for(let n=1;n<native.path.length;n++){
+   let before=native.path[n-1],after=native.path[n],edit=edits(before,after,k);near(edit.length,1,'actual original parent route primitive');
+   let [i,x,add]=edit[0];if(!add&&children[i].includes(x)){
+    let y=bits(before[i],k).find(t=>!children[i].includes(t));test(y!==undefined,'actual native pending clearance spare sibling holding');
+    let leaf=children[i].indexOf(x);children[i][leaf]=y;clearances++;nestedEdits+=2;if(firstClear<0)firstClear=n;
+   }nestedEdits++;
+   for(let j=0;j<children.length;j++)test(children[j].every(x=>after[j]&bit(x))&&new Set(children[j]).size===h,'completed native original boundary restores exact child cover and ancestor closure');
+   test(Math.abs(tau(after,k)-q)<=1,'old native route unit cover band');
+  }
+  let legalAdds=0,exactAdds=0,legalDeletes=0,exactDeletes=0;
+  for(let i=0;i<r;i++)for(let x=0;x<k;x++){
+   let a=full.rows.slice(),has=Boolean(a[i]&bit(x));if(has&&initial[i].includes(x))continue;
+   a[i]=has?a[i]&~bit(x):a[i]|bit(x);if(pop(a[i])<h||Math.abs(tau(a,k)-q)>1)continue;
+   if(has){legalDeletes++;if(tau(a,k)===q)exactDeletes++;}else{legalAdds++;if(tau(a,k)===q)exactAdds++;}
+  }
+  near(legalAdds,(N+1)*(k-h),'every initially absent root incidence admitted by unit band');
+  near(exactAdds,0,'all initially absent incidences decrease current exact cover by one');
+  near(exactDeletes,(N-1)*(k-h),'every initially available deletion in extra rows maintains exact cover');
+  near(legalDeletes,exactDeletes,'all initially admissible root deletions exact');
+  near(firstId[1],0,'identity target predetermined first ordered added row label');
+  near(first[1],h,'reversed target predetermined distinct first ordered added row label');
+  near(tau(full.path[1],k),q-1,'even identity endpoint route first addition breaks exact cover temporarily');
+  near(tau(native.path[1],k),q-1,'actual original M9 first addition also temporarily breaks exact cover');
+  test(legalAdds>1,'actual initial local legal additions nonunique even holding all subtree roles fixed');
+  for(let slots of [r-1,r])for(let shift=0;shift<slots;shift++)for(let rev of [0,1]){
+   let g=guards(h,q,slots,shift,rev);
+   if(g.refused){countsM6.refused++;if(eq(g.rows,g.dest))countsM6.identityRefused++;continue;}
+   countsM6.accepted++;if(eq(g.rows,g.dest))countsM6.identityAccepted++;
+   test(eq(g.path[0],g.rows)&&eq(g.path.at(-1),g.dest),'original conditional route exact endpoints');
+   for(let j=0;j<g.path.length;j++){let row=g.path[j];test(row.every(m=>pop(m)>=h)&&Math.abs(tau(row,k)-q)<=1,'original parent route floor and unit cover');if(j){near(edits(g.path[j-1],row,k).length,1,'parent route one edit');countsM6.primitive++;}}
+  }
+  results.push({h,q,N,r,k,identityMoves:full.path.length-1,nativeMoves:native.path.length-1,firstIdentity:firstId,firstNative:first,firstClear,clearances,nestedEdits,legalAdds,exactAdds,legalDeletes,exactDeletes});
+ }
+ counts.nativeFirstActionAudit={cases:countsM6,results};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
