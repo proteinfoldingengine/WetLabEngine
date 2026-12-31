@@ -1072,4 +1072,41 @@ for(let strength of [.1,.5,1]){
  counts.typeCompatibleQutritEventRelayControls=3;
 }
 
+
+ // Complete real-effect accessibility of original qutrit projectors (two-event span).
+ {
+ const J=[[1,0,0],[0,1,0],[0,0,1]],
+ R=[[[0,0,0],[0,1,0],[0,0,1]],[[1,-1,0],[-1,1,0],[0,0,2]],[[2,-1,-1],[-1,2,-1],[-1,-1,2]]],
+ mm=(A,B)=>A.map(row=>B[0].map((_,j)=>row.reduce((s,x,k)=>s+x*B[k][j],0))),
+ sc=(A,t)=>A.map(r=>r.map(x=>x*t)),T=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ v=A=>[A[0][0],A[1][1],A[2][2],A[0][1],A[0][2],A[1][2]],
+ det=A=>A.length===1?A[0][0]:A[0].reduce((s,x,j)=>s+(-1)**j*x*det(A.slice(1).map(r=>r.filter((_,k)=>k!==j))),0),
+ tr=A=>A.reduce((s,r,i)=>s+r[i],0),diff=(A,B)=>A.map((r,i)=>r.map((x,j)=>x-B[i][j]));
+ const X=mm(mm(R[0],R[1]),R[0]),Y=mm(mm(R[0],R[2]),R[0]);
+ near(det([v(J),...R.map(v),v(X),v(Y)]),-1,'exact integer two-event basis determinant');
+ // Single-event menu is rank four, adding closure gives rank five.
+ const bases=[v(J),...R.map(v)],P=R.map((A,i)=>sc(A,1/(i+1))),B=mm(mm(mm(P[0],P[2]),P[1]),P[0]),E=mm(T(B),B);
+ function minors(M){let n=M.length,N=M[0].length,out=[];
+ function rec(idx,cols){if(cols.length===n){out.push(det(M.map(r=>cols.map(c=>r[c]))));return;}for(let j=idx;j<N;j++)rec(j+1,[...cols,j]);}
+ rec(0,[]);return out;}
+ test(minors(bases).some(x=>x!==0),'single-event effect span rank four');
+ test(minors([...bases,v(sc(E,36))]).some(x=>x!==0),'closure adds fifth independent real effect');
+ const D=[[0,-6,17],[-6,12,-11],[17,-11,-12]];
+ near(tr(mm(sc(X,.5),D))/72,-1/12,'P0 then P1 absolute matched-state gap');
+ near(tr(mm(sc(Y,1/3),D))/72,11/108,'P0 then P2 absolute matched-state gap');
+ // Any word of real Kraus/projector operators has real symmetric effect.
+ const F=[[0,0,0],[0,0,1],[0,-1,0]],ops=[...P,...P.map(A=>diff(J,A)),B];
+ let words=0;function visit(W,depth){const E=mm(T(W),W);
+ near(tr(mm(E,F)),0,'imaginary Hermitian difference invisible to each real word');
+ if(depth===4)return;for(const A of ops){words++;visit(mm(A,W),depth+1);}}
+ visit(J,0);
+ // Canonical real lift direct inverse, no hidden real direction.
+ for(const [a,b,d] of [[.19,-.07,.31],[.1,.2,.6],[.3,0,.5],[.18,.11,.25]]){
+ const L=[[1-a-d,0,0],[0,a,b],[0,b,d]],s=P.map(A=>tr(mm(A,L)));
+ near(s[0],a+d,'canonical trace');near(2*s[1]-1,d,'canonical d recovered');
+ near(1-1.5*s[2],b,'canonical real coherence recovered');
+ near(s[0]-(2*s[1]-1),a,'canonical a recovered');}
+ counts.nativeQutritEffectClosureWordControls=words;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
