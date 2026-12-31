@@ -120,6 +120,12 @@ The [new exact stock-exchange analysis](https://github.com/proteinfoldingengine/
 
 This is another precise connection between the old exchange, receiver, Julia and phase-provenance studies, with the supplied phase access and remaining native premises kept visible.
 
+### L. The original Fourier phase port lifts the closed-guard parity obstruction (§73)
+
+[The new three-use construction](https://github.com/proteinfoldingengine/WetLabEngine/blob/ec489285a3a67795705ee5afdc99491a320f8988/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) combines the original December 3 Julia, binary Fourier, and pi/2 coherent phase port. The old two-state label returns exactly empty, while the original carrier receives its signed phase, without postselection or numerical phase calibration. Three Julia calls are minimal for this fixed-pointer-control problem. Only the two relative echo phases must match; the first guard may have an independent phase. An unknown Fourier implementation determines the output's relative Julia/Fourier phase, rather than an absolute phase.
+
+This is a further constructive connection between old mechanisms; the physical shared label frame, operation selection, coherent availability and actual matched echo invocation are still conditional. It does not prove native physical initiation.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -131,7 +137,7 @@ This is another precise connection between the old exchange, receiver, Julia and
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test whether existing coherent label recombination can remove the even-phase constraint of closed guard words, while respecting original intact-record preservation and avoiding an assumed reference. Partial phase routing via the old K2 already has a precise scope, not a completed receiver handoff.
+The next investigation should test whether the original process-phase and record geometry establish the shared physical Fourier label frame and actually require the matched echo operations. The old coherent composition now removes the even-phase barrier mathematically, but a chosen word and frame must not be counted as native.
 
 ## 4. Evidence and scientific interpretation
 
