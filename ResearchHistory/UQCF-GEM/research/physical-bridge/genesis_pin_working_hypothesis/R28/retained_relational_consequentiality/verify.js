@@ -149,4 +149,18 @@ for(let i=0;i<weights.length;i++)for(let j=i+1;j<weights.length;j++){
  near(Math.abs(pi(weights[i])-pi(weights[j])),Math.abs(weights[i]-weights[j]),'equal-amplitude complementary filter preserves source distance');
 }
 
+
+// Conditional unread complementary channel is constant, yet Pauli-flag joint
+// completion preserves the entire input distinction on each nonzero arm.
+for(let n of [1,2,5]){
+ let total=0,retainedDistance=0;
+ for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+  const weight=(1-lambda**n)/16+(i===0&&j===0?lambda**n:0);
+  const q=.5*(1-centralSigns[j]*u[3].reduce((sum,x,k)=>sum+x*x*pauliRots[i][k],0));
+  total+=weight*q;retainedDistance+=weight*q*a;
+ }
+ near(total,(1-lambda**n)/2,'conditioned complement total probability');
+ near(retainedDistance/total,a,'conditional flag+complement joint trace-distance preservation');
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
