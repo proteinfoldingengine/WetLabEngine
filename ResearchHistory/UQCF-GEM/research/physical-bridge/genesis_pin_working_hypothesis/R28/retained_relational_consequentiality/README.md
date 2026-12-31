@@ -1608,3 +1608,44 @@ The carrier marginal is positive definite in both cases (survival fills the acti
 **Supplied-premise ledger:** DERIVED: using the old stopped writer and the matched reverse, loss-only pair support exactly coincides; the full coherent joint support contains a conclusive orientation distinction with exact 67/162 one-sided probability via its support complement; survivor/loss dephasing eliminates that distinction; archived Fourier formula retains partial statistics. CONDITIONAL: original coherent four-label stopped writer, shared alignment by physical event identity, the occurrence/order of those events, maintained cross-sector coherence and access to the complete pair. RULED OUT: reduced carrier, pointer-only marginal, raw loss pair, or sector-block-diagonal read as a perfect forward/reverse orientation selector on these inputs. NOT_DERIVED: a pre-existing physical joint support-test caller; whether the full coherent distinction can influence the next actual occurrence rather than be measured after the fact. In particular **conditioning on successful B before examining the full record erases the complementary sectors**; the full stopped writer and a previously isolated successful branch must not be treated as simultaneously available evidence. The next investigation should target an existing joint operation on the complete stopped writer before sector selection, and ask whether it can turn the cross-sector relation into an effect on the same live source without an externally supplied support test or control.
 
 **Verification:** exact loss-support identity, two stopped-isometry identities, cross-overlap and principal-angle bounds, exact support-complement contrast and integer pointer Gram determinants plus stock Fourier formula checks. 140,498 cumulative assertions PASS, maximum residual 1.77×10⁻¹⁴. This is a reconstructed author calculation on the archived matrices and source formulas, not historical Python runtime replay or independent review; physical initiation is still NOT_DERIVED.
+
+
+## 48. Existing Fourier and stopped receiver operations expose the cross-sector distinction without an invented support detector (2026-12-31 07:30 UTC)
+
+This is a constructive follow-up to Sec.47. The original full coherent stopped writer is still a premise; no additional joint detector or support projection is introduced. Use two archived local operations that are already type-compatible with its pointer and carrier:
+
+1. The original [record_dilation.fourier_matrix and pointer_probabilities helpers](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/record_dilation.py) accept arbitrary pointer dimension. Use the four existing coherent stopped labels, in the same record-identity order (survival,Q1,Q2,Q0) as the original V+ of PR348 and the matched V− in Sec.47. No new record labels are appended. The four-coordinate use is a type-compatible new composition, not an archived full-writer caller.
+2. The existing stopped receiver in [PR365 native_closure_entry/receiver.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py) explicitly defines its second leg K1=(I−P1)P0=Q1 P0. Use it unchanged on the old carrier. The selected pointer Fourier effect and the carrier stopped leg concern different factors and commute; no conditional new operation or feed-forward is needed to form the joint probability. Both physical accesses still must occur.
+
+### Exact zero-bypass and native-receiver consequence
+For the Fourier outcome k=2 (alternating signs (1,−1,1,−1)/2), the conditional amplitude on the carrier is
+
+  A± = (B±−N1±+N2±−N0±)/2.
+
+Using the original stopped amplitudes and the reversed event-label-matched control from Sec.47 gives
+
+  A+ = (1/12)[[0,4],[0,0],[0,6]],
+  A− = (1/12)[[4,4],[4,4],[0,6]].
+
+Apply the old K1. Exactly,
+
+  K1 A+ = 0,
+  K1 A− = (1/6)[[1,1],[1,1],[0,0]].
+
+The forward branch is dark for **every** input, not only the specified mixed prior. The pulled-back reverse effect is (1/18)[[1,1],[1,1]], a rank-one positive logical effect. For the same active mixed input I2/2 after the original P0 preparation, the nonzero joint probability of Fourier k=2 and K1 is exactly **1/18 (5.56%)**; conditional on the reverse Fourier outcome k=2 of weight 25/72 it is 4/25 (16%). If the input is instead the logical + eigenray of that effect, the absolute joint probability reaches 1/9; its orthogonal logical ray is an adverse control and stays dark. Unlike Sec.47's 67/162 support-complement benchmark, this smaller conclusive test employs only the original generic Fourier read and original stopped receiver leg, not a new hypothetical joint support projector.
+
+### Full-outcome and coherence-removal controls
+The computed joint probabilities of K1 for the four Fourier outcomes, in order, are
+
+  forward: (1/16,17/288,0,17/288),
+  reverse: (1/16,5/288,1/18,5/288).
+
+All four can be read with the **same** existing stopped receiver; selecting a special subsequent operation based on the Fourier outcome is not necessary. Retaining the joint outcome identifies reverse without error on the specified k=2 click. If the Fourier outcome is not delivered, the native K1 marginal is only 13/72 versus 11/72, retaining ensemble contrast but losing the conclusive implication.
+
+More importantly, dephase *only* the survivor versus loss sectors of exactly the same original full stopped writer, retaining all coherence within the three loss labels. The k=2/K1 joint probability becomes **13/288 for both histories**, exact. In the forward case the survivor and loss contributions cancel in the coherent test, while in the reverse case they do not. The dephased control has matching nonzero responses, so the certificate really exploits their cross-sector coherence and is not available in the earlier loss-only record. The previous conclusion that raw loss support is insufficient thus gains an original-operation consequence.
+
+A second mathematical diagnostic using P1 followed by Q0 (two already existing primitive projectors, but not a leg of the cited fixed receiver) reverses the one-sided result: at Fourier k=2, forward joint probability 1/72, reverse zero for the same mixed prior. This is not substituted for the unchanged K1 route. Both show the discrimination can come from the old geometry instead of a designed new basis. The result is a phase/history certificate, not an assertion that the carrier physically creates its own receiver or deterministically retrieves every orientation.
+
+**Premise ledger:** DERIVED: an explicit conclusive forward/reverse distinction using an unchanged stopped receiver effect and existing Fourier matrix on the intact earlier writer; forward dark independent of input, reverse 1/18 for original mixed preparation, exact coherence-removal control erases the difference, no joint support test, no externally chosen phase-gate parameter and no input-dependent downstream operation. CONDITIONAL: native complete stopped-writer coherence and alignment by physical event identity, original full four-label Fourier access, paired carrier access, outcome association and actual operation occurrence. The old Fourier helper is dimension-generic but the archived loss-custody consumer used a different three-coordinate loss-only input; no original caller of this four-label sequence was found. RULED OUT: necessity of a newly constructed support-test effect to expose *some* exact orientation contrast; claiming loss-only, sector-dephased or outcome-ignored evaluation gives the same conclusive certificate. NOT_DERIVED: that the original native system invokes the full-writer Fourier read and K1 on the same occurrence, or that this retained relationship itself selects subsequent action or excludes stasis. Next: examine the original coherent port / pointer record law for an already implemented four-label consumer or a native way the Fourier outcome and stopped leg are jointly retained without a supplied reader. Preserve the verified positive control; do not turn it into a claimed physical first event.
+
+**Verification:** exact integer stopped amplitudes, all Fourier and K1 joint weights, complete-outcome comparison, sector-dephasing control, rank-one effect and independent zero operator check. 140,520 cumulative assertions PASS, maximum residual 1.77×10⁻¹⁴. Primary historical helper/source inspected. New arithmetic re-executed; original Python environment and independent review not claimed.
