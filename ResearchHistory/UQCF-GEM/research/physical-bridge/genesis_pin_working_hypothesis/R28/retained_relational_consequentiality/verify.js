@@ -3921,4 +3921,78 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.firstWriterIncompatibility={...focus};
 }
 
+
+// §103: actual inherited unselected menu has derived coordinate-phase covariance.
+// Prior record populations predict, prior source coherence stays inaccessible under this menu.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ mulR=(A,B)=>A.map(r=>Array.from({length:B[0].length},(_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ adj=A=>Array.from({length:A[0].length},(_,i)=>A.map(r=>conj(r[i]))),
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ I3=id(3),I27=id(27),I81=id(81),z=[C(1),C(),C()],x=[C(),C(1),C()],u=[C(),C(),C(1)],
+ vecI=Array.from({length:9},(_,i)=>C(i%4===0?1/Math.sqrt(3):0)),A=kron(out(vecI,vecI),I3),
+ n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),
+ pr=v=>out(v,v),Q0=pr(z),Q1=pr(n1),Q2=pr(n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ K=[Q0,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),mMul(mMul(mMul(P0,P2),P1),P0)],
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ Az=transport(n1,z),Ax=transport(n2,z),blocks=[Az,Ax,I3],U=Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>Math.floor(i/3)===Math.floor(j/3)?blocks[Math.floor(i/3)][i%3][j%3]:C())),
+ matV=(A,v)=>A.map(r=>r.reduce((s,a,i)=>add(s,mul(a,v[i])),C())),
+ inner=(v,w)=>v.reduce((s,a,i)=>add(s,mul(conj(a),w[i])),C()),
+ writer=eta=>{let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3;return {kap,h,k,V:Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));}))};},
+ R=I27.map((_,i)=>I27[i===21?5:i===5?21:i]), // a=|u,x,z> =21, b=|z,x,u>=5
+ codeCharge=(i,l)=>+(Math.floor(i/9)===l)-+(Math.floor(i/3)%3===l)+ +(i%3===l),
+ charges=l=>Array.from({length:27},(_,i)=>codeCharge(i,l)),
+ q81=l=>Array.from({length:81},(_,i)=>codeCharge(Math.floor(i/3),l)),
+ checkCharge=(M,ch,delta,msg)=>M.forEach((r,i)=>r.forEach((v,j)=>{if(ch[i]-ch[j]!==delta)near(mul(v,conj(v))[0],0,msg)})),
+ results={};
+ for(let eta of [.25,.5,.75,1]){
+  let {kap:k1,h,k,V}=writer(eta),p=1-8*k1/3,q=1-p,S=mulR(V,adj(V)),
+   alt=mSc(mSub(mulR(A,V),mSc(V,p)),1/Math.sqrt(p*q)),Q=mulR(alt,adj(alt)),D=mSub(mSub(I27,S),Q),
+   D_x=Array.from({length:9},(_,i)=>C((i%4===0?k:0)+(i===4?h:0))),a_t=Array.from({length:9},(_,i)=>C(+(i===7))),
+   dx=D_x.map(a=>sc(a,1/Math.sqrt(1-2*k1))),
+   ops=[S,mSub(I27,S),A,mSub(I27,A),Q,mSub(I27,Q),D,R].map(M=>kron(M,I3));
+  ops.push(kron(id(9),U),...K.map(L=>kron(I27,L)));
+  let L=Array.from({length:9},(_,t)=>V.slice(3*t,3*t+3));
+  for(let l=0;l<3;l++){
+   let ch=charges(l);
+   V.forEach((row,i)=>row.forEach((amp,d)=>{if(ch[i]!==+(d===l))near(mul(amp,conj(amp))[0],0,'raw writer intertwines all three coordinate phases')}));
+   for(let M of ops)checkCharge(M,q81(l),0,'all original range/face/exchange/receiver and controlled transport conserve coordinate charge');
+   L.forEach((M,t)=>checkCharge(M,[+(l===0),+(l===1),+(l===2)],+(t%3===l)-+(Math.floor(t/3)===l),'each original weak writer coordinate Kraus shifts by its own definite charge'));
+  }
+  let all=ops.concat(L.map(M=>kron(id(9),kron(M,I3))));
+  for(let pIndex of [0,2]){
+   let receiverX=matV(blocks[pIndex],z),receiverU=matV(blocks[pIndex],matV(Ax,z)),
+    v0=dx.flatMap(v=>I3[pIndex].flatMap(w=>receiverX.map(a=>mul(mul(v,w),a)))),
+    v1=a_t.flatMap(v=>I3[pIndex].flatMap(w=>receiverU.map(a=>mul(mul(v,w),a))));
+   near(inner(v0,v0)[0],1,'actual conditional earlier x column normalized');near(inner(v1,v1)[0],1,'actual conditional earlier u column normalized');
+   let ch=q81(2),q0=pIndex===2?1:0,q1=q0+1;
+   for(let i=0;i<81;i++){if(ch[i]!==q0)near(mul(v0[i],conj(v0[i]))[0],0,'earlier x conditional sector');if(ch[i]!==q1)near(mul(v1[i],conj(v1[i]))[0],0,'earlier u conditional distinct sector');}
+   let seed=1729;
+   for(let trial=0;trial<24;trial++){
+    let f=v0,g=v1;
+    for(let j=0;j<1+trial%6;j++){seed=(Math.imul(seed,1664525)+1013904223)>>>0;let M=all[seed%all.length];f=matV(M,f);g=matV(M,g);}
+    near(Math.hypot(...inner(f,g)),0,'old adaptive branch word cannot expose raw earlier phase');
+    near(Math.hypot(...inner(f,matV(kron(I27,pr(u)),g))),0,'old receiver active contrast blind to source phase for sampled word');
+   }
+   let wX=(1-2*k1)*9/14,wU=k1*5/14,total=wX+wU,coh=Math.sqrt((1-2*k1)*k1)*Math.sqrt(12)/14/total,
+    priorX=wX/total,priorU=wU/total,J=mAdd(mAdd(mSc(out(v0,v0),priorX),mSc(out(v1,v1),priorU)),mSc(mAdd(out(v0,v1),out(v1,v0)),-coh)),
+    Jclass=mAdd(mSc(out(v0,v0),priorX),mSc(out(v1,v1),priorU)),dif=mSub(J,Jclass),F=Array.from({length:81},(_,i)=>[v0[i],v1[i]]);
+   nearM(mulR(mulR(adj(F),dif),F),[[C(),C(-coh)],[C(-coh),C()]],'actual conditional source phase difference exactly two-dimensional');
+   let targetMarginal=J=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:27},(_,k)=>J[3*k+i][3*k+j]).reduce(add,C())));
+   nearM(targetMarginal(J),targetMarginal(Jclass),'binary dephasing preserves old target density exactly');
+   let localFirst=Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>Array.from({length:9},(_,k)=>dif[9*i+k][9*j+k]).reduce(add,C())));
+   let d0=dx.reduce((s,v,i)=>s+mul(conj(v),matV(localFirst,a_t)[i])[0],0);
+   near(Math.abs(d0),coh/Math.sqrt(3),'actual old first-token coherence remains at reduced level');
+   if(eta===.5){near(coh,2*Math.sqrt(66)/203,'exact complete conditional coherence trace distance');near(Math.abs(d0),2*Math.sqrt(22)/203,'exact first-token-only coherence trace distance');
+    results[pIndex===2?'laterU':'laterZ']={priorU,globalCoherenceDistance:coh,localFirstCoherenceDistance:Math.abs(d0),traceDistanceWithoutEarlierToken:Math.sqrt(2/3)};}
+  }
+ }
+ // A supplied selected noncoordinate weak ray on the *pointer* is outside the invariant menu.
+ let mixed=[C(),C(Math.SQRT1_2),C(Math.SQRT1_2)],Kmix=mSc(mAdd(I3,pr(mixed)),Math.SQRT1_2);
+ test(Math.abs(Kmix[1][2][0])>.1,'adverse selected weak ray breaks pointer coordinate-charge restriction');
+ counts.conditionalPredictivePhaseBoundary=results;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
