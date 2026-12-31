@@ -3306,4 +3306,76 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.oldActualClassicalCompletion={minEnvironment:11,topTenProbability:cum10,topElevenProbability:probs.slice(0,11).reduce((s,v)=>s+v.p,0),residualDegree:Math.max(...rowColors.map(x=>x.size)),terminalEntropy:probs.reduce((s,v)=>s-v.p*Math.log2(v.p),0)};
 }
 
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+ // Actual v15.15 memory copy blocks equal an encoding of the original four-qubit coherent relation;
+ // alignment, not a selected outcome, determines readiness on the coherent prefix family.
+ const Bplus=mMul(exp1("IIIY",.6),U[3]),Bminus=mMul(exp1("IIIY",-.6),U[3]),
+ Bctrl=mAdd(mMul(P(0,0),Bplus),mMul(P(0,1),Bminus)),Wops=[U[0],U[1],U[2],Bctrl],
+ perms=a=>a.length===0?[[]]:a.flatMap((x,i)=>perms(a.filter((_,j)=>j!==i)).map(q=>[x,...q])),
+ legal=perms([0,1,2,3]).filter(s=>READS.every((r,e)=>r.every(k=>s.indexOf(k)<s.indexOf(e)))),
+ bit=(x,q)=>(x>>(3-q))&1,zero=()=>I16.map(r=>r.map(()=>C())),
+ initialBlocks=()=>Array.from({length:16},(_,j)=>j===0?I16:zero()),
+ advance=(V,e,systemControl)=>{let B=Array.from({length:16},()=>zero());
+  for(let m=0;m<16;m++){
+   let H=e!==3?U[e]:systemControl?Bctrl:bit(m,0)?Bminus:Bplus,block=mMul(H,V[m]);
+   for(let s=0;s<16;s++){let t=m^(bit(s,e)<<(3-e));B[t][s]=B[t][s].map((v,j)=>add(v,block[s][j]));}
+  }return B;},
+ expected=(W,mask)=>Array.from({length:16},(_,m)=>W.map((r,i)=>(i&mask)===m?r:r.map(()=>C()))),
+ blockNear=(A,B,msg)=>A.forEach((M,i)=>nearM(M,B[i],msg)),
+ cumulative=ops=>ops.reduce((A,B)=>mMul(B,A),I16);
+ let prefixes=0,comparisons=0,minGap=1,maxCommittedPurity=0,distinct=new Set();
+ for(let s of legal){let B=initialBlocks(),D=initialBlocks(),W=I16,mask=0;
+  for(let n=0;n<=4;n++){
+   let oldExpected=expected(W,mask);blockNear(B,oldExpected,'actual original memory-copy isometry equals redundant coherent original source encoding');blockNear(D,B,'system-controlled alternative equals original memory-controlled on actual populated code');
+   let rho=mMul(mMul(W,initial),dag(W)),p=rho.map((r,i)=>r[i][0]),A=[],weights=B.map(M=>M.map(row=>{if(row.every(x=>x[0]===0&&x[1]===0))return 0;return row.reduce((sum,x,k)=>sum+row.reduce((s,y,l)=>s+mul(mul(x,initial[k][l]),conj(y))[0],0),0);}));
+   for(let q=0;q<4;q++){
+    let m=(mask>>(3-q))&1,p1=p.reduce((sum,v,i)=>sum+bit(i,q)*v,0),alignment=m?1:1-2*p1;
+    let actualAlignment=0;for(let mem=0;mem<16;mem++)for(let sys=0;sys<16;sys++){let weight=weights[mem][sys];actualAlignment+=((bit(mem,q)^bit(sys,q))?-1:1)*weight;}
+    near(actualAlignment,alignment,'actual coherent source pair-alignment expectation from same original quantum record code');
+    if(m){near(alignment,1,'committed pair aligned perfectly without selecting either bit');test(p1>=.05-1e-12&&p1<=.95+1e-12,'both committed values remain mathematically possible in coherent whole');maxCommittedPurity=Math.max(maxCommittedPurity,Math.max(p1,1-p1));}
+    else {test(alignment<=.9+1e-12,'faithful original uncommitted pair has exact strict alignment gap');minGap=Math.min(minGap,1-alignment);}
+    A.push(Math.abs(actualAlignment-1)<1e-10?1:0);
+   }
+   test(A.every((v,q)=>v===bit(mask,q)),'same original coherent state identifies all committed pair presences without selected outcomes');
+   let ready=[0,1,2,3].filter(e=>!A[e]&&READS[e].every(i=>A[i]));
+   test(ready.join(',')===enabled(A.map(v=>v?0:-1)).join(','),'coherent pair alignment reconstructs original declared ready set');
+   // Every individual committed pair can be exchanged without changing the complete original isometry.
+   for(let q=0;q<4;q++)if(bit(mask,q)){
+    for(let mem=0;mem<16;mem++)for(let sys=0;sys<16;sys++){
+     let toggle=(bit(mem,q)^bit(sys,q))<<(3-q),a=B[mem][sys],b=B[mem^toggle][sys^toggle];
+     for(let j=0;j<16;j++){near(a[j][0],b[j][0],'committed pair swap leaves full coherent source encoding invariant');near(a[j][1],b[j][1],'committed swap imag invariant');}
+    }comparisons++;
+   }
+   distinct.add(mask);prefixes++;
+   if(n===4)break;
+   let e=s[n];B=advance(B,e,false);D=advance(D,e,true);W=mMul(Wops[e],W);mask|=1<<(3-e);
+  }
+ }
+ // Off-code test: when actual mA1 and A1 differ, the original two controller branches are physically distinct.
+ let diff=mSub(Bplus,Bminus);
+ nearM(mMul(dag(diff),diff),mSc(I16,4*Math.sin(.6)**2),'old off-code differing source/record values expose distinct controllers');
+ near(prefixes,25,'all original coherent prefixes across five legal orders');near(distinct.size,8,'all 8 distinct original record-presence ideals'); 
+ counts.oldCoherentReadiness={prefixes,ideals:distinct.size,swapComparisons:comparisons,minUncommittedAlignmentGap:minGap,maxCommittedBitProbability:maxCommittedPurity};
+}
+
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
