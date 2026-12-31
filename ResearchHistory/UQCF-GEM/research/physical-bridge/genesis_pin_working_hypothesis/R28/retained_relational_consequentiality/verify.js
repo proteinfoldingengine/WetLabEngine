@@ -1244,4 +1244,37 @@ for(let strength of [.1,.5,1]){
  counts.stoppedOrientationCustodyControls=2;
  }
 
+
+ // Use exact existing Fourier helper and old receiver's original K1=Q1 P0.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ phase=[[1,0],[0,-1],[-1,0],[0,1]],
+ norm=A=>A.flat(2).reduce((s,x)=>s+x*x,0),
+ amp=(V,k,ids=[0,1,2,3])=>V[0].map((r,i)=>r.map((_,j)=>[0,1].map(c=>ids.reduce((s,m)=>s+V[m][i][j]*phase[(k*m)%4][c],0)))),
+ P0=[[0,0,0],[0,1,0],[0,0,1]],Q1=[[.5,.5,0],[.5,.5,0],[0,0,0]],P1=[[.5,-.5,0],[-.5,.5,0],[0,0,1]],Q0=[[1,0,0],[0,0,0],[0,0,0]],
+ mult=(A,B)=>A.map(r=>B[0].map((_,j)=>[0,1].map(c=>r.reduce((s,x,k)=>s+x*B[k][j][c],0)))),
+ read=Z=>mult(Q1,mult(P0,Z)),back=Z=>mult(Q0,mult(P1,Z)),
+ prob=Z=>norm(Z)/288;
+ let values=[];
+ for(const V of [vp,vm]){
+  const joint=[0,1,2,3].map(k=>prob(read(amp(V,k)))),expected=V===vp?[1/16,17/288,0,17/288]:[1/16,5/288,1/18,5/288];
+  joint.forEach((v,i)=>near(v,expected[i],'original Fourier+K1 joint distribution'));
+  near(joint.reduce((s,x)=>s+x,0),V===vp?13/72:11/72,'forgetting Fourier label retains only statistical contrast');
+  const deph=prob(read(amp(V,2,[0])))+prob(read(amp(V,2,[1,2,3])));
+  near(deph,13/288,'survivor loss dephasing removes exact gap');
+  near(prob(back(amp(V,2))),V===vp?1/72:0,'two existing reverse diagnostic projectors');
+  near(prob(amp(V,2)),V===vp?13/72:25/72,'alternating Fourier weight');
+  values.push(joint[2]);
+ }
+ near(values[1]/(25/72),4/25,'reverse conditional K1 probability');
+ const z=read(amp(vm,2));
+ for(const [i,j] of [[0,0],[0,1],[1,0],[1,1]]){
+  const entry=z.reduce((s,r)=>s+r[i][0]*r[j][0]+r[i][1]*r[j][1],0)/144;
+  near(entry,1/18,'rank-one logical conclusive effect');
+ }
+ near(norm(read(amp(vp,2))),0,'zero forward operator on all inputs');
+ counts.nativeFourierStoppedOrientationControls=8;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
