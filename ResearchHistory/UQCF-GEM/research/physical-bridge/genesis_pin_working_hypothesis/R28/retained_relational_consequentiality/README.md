@@ -2114,3 +2114,70 @@ The positive result of Sec.54, a globally information-preserving four-coordinate
 **Premise ledger:** DERIVED: exact fidelity and heralded recovery benchmarks for complete original survivor plus loss stack under the two stated phase families without correlated carrier action; exact scalar charge necessity and exhaustive original-size reciprocal representation obstruction even with full survivor and all three tied losses. CONDITIONAL: coherent full original stopped isometry, joint access, unknown relative survivor/loss phase and arbitrary matching continuous local carrier representation; operational filters only for benchmarking. RULED OUT: the original rank-two survivor alone plus ANY such reciprocal local carrier phase action as sufficient for fixed deterministic complete input recovery; comparing the heralded survivor correction to a physical source-bound reference across all outcomes. NOT_DERIVED: native construction of an intrinsically correlated joint phase action or actual phase compatibility, operation invocation or physical event. Next: inspect the original *joint* controlled exchange/transport relationships for a source-determined phase-cancellation condition that does not reduce to independent reciprocal carrier phases. In particular seek an unchanged joint operator that maps the complete source code into a phase-independent logical code while preserving correlations, rather than postselecting a survivor or introducing an external assembler.
 
 **Verification:** original exact E,H and anchor/active loss effects, exact inverse-congruence projection trace and uniform spectral-gap bound, 576 complex candidate middle rays, full-stack grouped polar and inverse recovery checks. Cumulative 181,615 assertions PASS; maximum residual 1.77×10⁻¹⁴. Source inspected; no independent review or historical runtime replay.
+
+
+## 61. Reusing the actual coherent stopped operation yields a relative-reference advantage, but no phase-independent renewal at any repeated depth (2026-12-31 12:56 UTC)
+
+The next first-principles test grants repeated use of the actual old coherent stack, not additional prepared probes. This traces the exact source matrices in [PR348's stopped writer](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md) and the complete old stopped receiver in [native_closure_entry/receiver.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py). It extends Secs.53–54 and 60. Repetition order and retention of the complete coherent records are supplied here. The slot count is an event count, not an elapsed physical time.
+
+### Collective phase reuse makes a measurable difference at two occurrences
+
+The initial state lies in the old J active input plane. On every subsequent occurrence use the complete old forward stopped qutrit isometry with five branch matrices, the survivor S=BJ†, three failures N_i J†, and early entry abort Q0. All first and later abort branches are included. S has active block M; the old four-loss matrices (three failures plus entry abort) define the exact trace-decreasing loss map L, while S defines the trace-decreasing survival map. Their sum is trace preserving. Under the shared binary relative phase of Sec.54, each survival carries phase 1 and each failure or entry abort phase z, the same unknown z at every occurrence. After n occurrences the common phase acts on coherent sectors as z^(n-j) where j is the number of survivors, with no dependency on which slot they occurred in. We grant full coherent access to the complete history and original carrier, a generous upper bound before imposing any memory capacity restriction or native caller.
+
+For two occurrences, the effects on the original input grouped by the detailed binary histories are exactly:
+
+    LL = [[11/16,1/6],[1/6,127/324]],
+    LS = [[1/16,0],[0,17/324]],
+    SL = [[3/16,−5/72],[−5/72,67/324]],
+    SS = [[1/16,−7/72],[−7/72,113/324]].
+
+These include the early entry-abort branch, which can follow the first failed event. They sum to identity. If the relative phase z is shared, LS and SL occupy the same unknown-phase sector, so their amplitudes can be retained together and decoded as that full sector. If the phases instead vary independently between occurrences, the four binary histories carry four independent characters and LS and SL cannot be combined coherently in a phase-independent fixed decoder. Use the exact grouped polar and inverse-filter formulas of Sec.58 (each charge amplitude can be rectangular):
+
+    F*=(1/4) sum_j (Tr E_j + 2 sqrt(det E_j)),
+    p*=(1/2) sum_j (Tr E_j − sqrt((E_j,11−E_j,22)^2+4|E_j,12|²)).
+
+They give sharp worst-case deterministic entanglement fidelity and exact guaranteed heralded recovery with phase-independent decoding. For shared z the results are F*=0.9238398064541952 and p*=0.5346357508841435. For independent occurrence phases the results are F*=0.922134339082604 and p*=0.5291078720595341. The shared phase thus yields a small but genuine **collective recovery advantage**, using the same existing system at two events rather than an independently supplied copy of the input. The improvement is relative to independent occurrence phases, not relative to the original single occurrence's 0.943052 fidelity and 0.547811 exact-heralded probability. Decoder availability is still not native.
+
+### Exact repeated-depth obstruction from an entirely retained class of rejected histories
+
+Let X_n,j be the effect on the old full qutrit for histories with exactly j survivors in n complete consecutive forward occurrences. Start X_0,0=I3. The exact adjoint recurrence is
+
+    X_n,j=L†(X_(n−1),j)+S† X_(n−1),j−1 S,
+
+where L†(X)=sum_l K_l† X K_l over the four original loss/abort matrices and nonexistent j terms are zero. The source input effects E_n,j=J† X_n,j J sum to I2, and the n+1 shared-phase count sectors are orthogonal. This is computationally different from sampling or discarding histories: it sums every rejected trajectory exactly at the matrix level while the sector amplitude itself remains coherent for the mathematical recovery bound.
+
+For j=0 there has never been a survivor. This sector contains all possible repeated losses and entry aborts. Write E_n,0=[[a_n,b_n],[b_n,d_n]]. The no-survival adjoint map preserves its anchor component 1 and active/anchor block separation. The original rank-one loss rays give, exactly,
+
+    a_n=(2+a_(n−1))/4,
+    b_n=1/6,
+    d_n=(2+a_(n−1)+2 b_(n−1)+d_(n−1))/9,
+
+with a_0=d_0=1,b_0=0. Solving yields for every n>=1
+
+    a_n=2/3+(1/3)4^(−n),
+    b_n=1/6,
+    d_n=3/8+(4/15)4^(−n)+(1/40)9^(−n).
+
+The no-survivor effect therefore converges to the nonscalar full-rank matrix [[2/3,1/6],[1/6,3/8]]. Its eigenvalue gap is uniformly greater than or equal to sqrt(113)/24. Indeed a_n−d_n >=7/24, and 2 b_n=1/3. Consequently a fixed decoder cannot make this sector exactly preserve an arbitrary input unconditionally at ANY finite repeated depth, since each independently unknown charge sector would then have to have scalar logical effect. Nor can arbitrarily many repetitions approach unit exact-heralded recovery: E_n,0 and its summed complement have the same eigenvalue gap, so the sum of all sector gaps is at least twice the no-survivor gap by the triangle inequality on the traceless Hermitian parts. The exact bound valid for all n>=1 is
+
+    p* <= 1−sqrt(113)/24 = 0.557077... .
+
+This is an obstruction even granting complete coherent history capacity and general phase-independent decoder access. A fixed phase-independent compression of those histories cannot improve the bound. It does not assume more than the common unknown phase class on complete repeated forward operations and no auxiliary correlated phase reference. In particular reconstructing a new pointer from a classical count alone would not achieve the coherent sector bound.
+
+### Deeper finite controls
+
+| Complete consecutive occurrences | Optimal deterministic fidelity | Optimal exact-heralded recovery |
+|---:|---:|---:|
+| 1 | 0.943052 | 0.547811 |
+| 2 | 0.923840 | 0.534636 |
+| 4 | 0.918352 | 0.523381 |
+| 8 | 0.920625 | 0.522093 |
+| 16 | 0.921116 | 0.522109 |
+| 32 | 0.921121 | 0.522110 |
+| 64 | 0.921121 | 0.522110 |
+
+These finite-depth controls do not prove exact convergence of the entire score or monotonicity; the no-survivor sector limit and uniform bound are analytic. The coherent collective advantage at two occurrences does not become an unlimited phase-reference resource through this inherited repetition. Nor has any physical law been found that requires these occurrences to take place.
+
+**Premise ledger:** DERIVED: exact two-occurrence class weights including abort, strict shared-phase collective recovery advantage, complete recurrence and closed-form no-survivor effect at arbitrary depth, uniform exact-heralding ceiling strictly below one; impossibility of exact fixed deterministic logical recovery at any repeated depth in this shared unknown-phase family. CONDITIONAL: original coherent complete writer applied repeatedly in forward orientation to same carrier, shared phase and full accessible coherent history, arbitrary independent decoder ancillary states, no additional correlated reference. RULED OUT: phase-reference renewal by this repeated complete stopped operation alone, even granting history capacity and coherent decoding; inferring such renewal from the earlier parity contrast or two-occurrence collective advantage. NOT_DERIVED: native ordered invocation, a different collective interaction that actually renews phase-reference capacity or intrinsically supplies a shared physical phase relation. Next: compare the actual reverse-oriented recurrence and mixed orientation sequences, including no-survivor sectors, to see whether the inherited geometry's orientation relation itself supplies a cancellation absent from repeated forward use. Preserve all rejected outcomes and never count a supplied sequence as a native operation selector.
+
+**Verification:** 64 complete repeated-depth charge-effect recurrences, all outcomes including entry abort, exact no-survivor formulas, two-slot split/merged charge matrices and optimal recovery expressions. Cumulative 182,607 assertions PASS; maximum residual 1.77×10⁻¹⁴. Source inspected; no independent review or archival runtime replay.
