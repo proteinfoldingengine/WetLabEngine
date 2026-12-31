@@ -2188,4 +2188,39 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.stockExchangePhaseRoutingControls=24;
 }
 
+
+// Original Fourier/phase ports and same Julia synthesize exact signed carrier phase with temporary label reset.
+{
+ const I3=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),Q=[[C(1),C(),C()],[C(),C(),C()],[C(),C(),C()]],P=mSub(I3,Q),O=Q.map(r=>r.map(()=>C())),
+ conj=z=>C(z[0],-z[1]),ph=t=>C(Math.cos(t),Math.sin(t)),cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),
+ blk=(A,B,C,D)=>[...A.map((r,i)=>[...r,...B[i]]),...C.map((r,i)=>[...r,...D[i]])],
+ U=z=>blk(P,cp(Q,conj(z)),cp(Q,z),mSc(P,-1)),
+ H=mSc(blk(I3,I3,I3,mSc(I3,-1)),Math.SQRT1_2),S=blk(I3,O,O,cp(I3,C(0,1))),Sd=dag(S),
+ chain=(z1,z2,z3)=>[H,S,U(z3),Sd,U(z2),H,S,U(z1)].reduce(mMul),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],s);near(v[1],B[i][j][1],s);})),
+ I6=blk(I3,O,O,I3),blocks=V=>[V.slice(0,3).map(r=>r.slice(0,3)),V.slice(3).map(r=>r.slice(0,3))];
+ nearM(mMul(H,H),I6,'old binary Fourier is involution');
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let z1=ph(k*Math.PI/12),z2=ph(l*Math.PI/12),z3=ph((k+2*l)*Math.PI/12),V=chain(z1,z2,z3),B=blocks(V),
+   lambda=mul(z2,conj(z3)),active=mAdd(P,cp(Q,sc(z1,lambda[0]))),loss=cp(Q,mul(z1,C(0,lambda[1])));
+   nearM(mMul(dag(V),V),I6,'closed original Julia Fourier sequence unitary');
+   nearM(B[0],active,'exact signed phase and intermediate drift on returned label');
+   nearM(B[1],loss,'exact intermediate drift leakage into old temporary label');
+   let clean=blocks(chain(z1,z2,z2));
+   nearM(clean[0],mAdd(P,cp(Q,z1)),'exact first guard signed phase with later gates matched independently');
+   nearM(clean[1],O,'same old two-state label fully restored for every input');
+   // The parity blind counterexample with different second/third physical phases but no label leakage.
+   let bad=blocks(chain(z1,z2,sc(z2,-1)));
+   nearM(bad[0],mSub(P,cp(Q,z1)),'pi drift gives wrong relative sign while label is empty');
+   nearM(bad[1],O,'pi drift escapes record-empty check');
+ }
+ for(let k=0;k<24;k++)for(let m=0;m<24;m++){
+   let z=ph(k*Math.PI/12),w=ph(m*Math.PI/12),W=blk(I3,O,O,cp(I3,w)),Hw=mMul(mMul(W,H),dag(W)),
+   V=[Hw,S,U(z),Sd,U(z),Hw,S,U(z)].reduce(mMul),B=blocks(V);
+   nearM(B[0],mAdd(P,cp(Q,mul(z,conj(w)))),'same physical Fourier frame extracts relative Julia/Fourier phase');
+   nearM(B[1],O,'matched unknown Fourier frame still returns temporary label');
+ }
+ counts.signedGuardFourierControls=1152;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
