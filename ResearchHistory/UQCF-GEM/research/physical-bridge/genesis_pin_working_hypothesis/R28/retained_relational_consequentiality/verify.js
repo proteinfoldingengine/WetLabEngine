@@ -4487,4 +4487,113 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.endpointFreeFirstChoice=report;
 }
 
+
+ // §110: R29 ring itself supplies phase-sensitive relational preparations/reads, conditional on inherited sharp face calls.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I4=id(4),Z=mSc(I4,0),pr=i=>out(I4[i],I4[i]),
+ E=(i,j)=>out(I4[i],I4[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ Cmap=(sign)=>[[C(1),C(.5),C(1),C(.5)],[C(.5),C(1),C(.5),C(.25,sign*.75)],[C(1),C(.5),C(1),C(.5)],[C(.5),C(.25,-sign*.75),C(.5),C(1)]],
+ chan=(rho,sign)=>rho.map((r,i)=>r.map((x,j)=>mul(x,Cmap(sign)[i][j]))),
+ face=(X,P)=>mAdd(mMul(mMul(P,X),P),mMul(mMul(mSub(I4,P),X),mSub(I4,P))),
+ expectation=(X,P)=>tr(mMul(X,P))[0],
+ results={};
+ for(let closing of [C(-1),C(0,1)]){
+  let H=Array.from({length:4},(_,j)=>{let z=j===3?closing:C(1),M=times(E(j,(j+1)%4),z);return mAdd(M,dag(M));}),
+   ops=H.flatMap((H,j)=>[1,-1].map(sign=>({j,sign,P:mSc(mAdd(mAdd(pr(j),pr((j+1)%4)),mSc(H,sign)),.5),rho:mSc(mAdd(I4,mSc(H,sign)),.25)}))),
+   label=closing[1]?'imag':'real',max=0,pick=null;
+  for(let o of ops){nearM(mMul(o.P,o.P),o.P,'existing ring face from unique spectral ray');nearM(chan(o.rho,1),chan(o.rho,-1),'two minimum-rank completions identical on original ring preparation');}
+  for(let prep of ops)for(let pre of ops){
+   let X=face(prep.rho,pre.P),a=chan(X,1),b=chan(X,-1);
+   for(let read of ops){
+    near(expectation(a,read.P),expectation(b,read.P),'one preparation-face then original ring read cannot access opposite-edge phase');
+    for(let post of ops){
+     let aa=expectation(face(a,post.P),read.P),bb=expectation(face(b,post.P),read.P),gap=aa-bb;
+     if(Math.abs(gap)>max+1e-14){max=Math.abs(gap);pick={preparation:[prep.j,prep.sign],preFace:[pre.j,pre.sign],postFace:[post.j,post.sign],read:[read.j,read.sign],plus:aa,minus:bb,gap};}
+     if(label==='real')near(gap,0,'real ring and all specified real face words have conjugation blindness');
+    }
+   }
+  }
+  results[label]={max,pick};if(label==='imag')test(max>0,'imaginary closing ring allows existing source-relative read after supplied faces');
+ }
+ // General strength and closing phase: the same witnessed four-edge route, no new preparation/read basis.
+ let witnesses=[];
+ for(let t of [.125,.25,.5,.75,.875])for(let j=0;j<16;j++){
+  let theta=j*Math.PI/8,z=C(Math.cos(theta),Math.sin(theta)),H=Array.from({length:4},(_,j)=>{let M=times(E(j,(j+1)%4),j===3?z:C(1));return mAdd(M,dag(M));}),
+   P=H.map((H,j)=>mSc(mAdd(mAdd(pr(j),pr((j+1)%4)),H),.5)),rho=mSc(mAdd(I4,H[0]),.25),
+   C_t=sign=>[[C(1),C(t),C(1),C(t)],[C(t),C(1),C(t),C(t*t,sign*(1-t*t))],[C(1),C(t),C(1),C(t)],[C(t),C(t*t,-sign*(1-t*t)),C(t),C(1)]],
+   pre=face(rho,P[3]),mapped=sign=>pre.map((r,i)=>r.map((v,j)=>mul(v,C_t(sign)[i][j]))),
+   a=expectation(face(mapped(1),P[2]),P[1]),b=expectation(face(mapped(-1),P[2]),P[1]);
+  near(a-b,(1-t*t)*Math.sin(theta)/8,'exact internal loop-phase weighted separation of the two equal-rank channels');
+  near((a+b)/2,1/4+t*t*Math.cos(theta)/16,'exact witness central probability');
+  near(pre[1][3][0],-Math.cos(theta)/8,'source-derived opposite-edge entry real part');near(pre[1][3][1],Math.sin(theta)/8,'source-derived opposite-edge entry imaginary part');
+  witnesses.push([t,j,a,b]);
+ }
+ results.generalCases=witnesses.length;
+ counts.ringIntrinsicPhaseControl=results;
+}
+
+
+ // §111: actual unordered ring symmetries select unique rank-two covariant map, not execution.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I4=id(4),E=(i,j)=>out(I4[i],I4[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),act=(U,X)=>mMul(mMul(U,X),dag(U)),
+ char=(i,j)=>i===j?0:(1<<i)|(1<<j),
+ classes=Array.from({length:16},(_,i)=>[]);for(let i=0;i<4;i++)for(let j=0;j<4;j++)classes[char(i,j)].push([i,j]);
+ const shiftChar=c=>((c<<1)&15)|(c>>3);
+ let active=classes.map((v,i)=>i).filter(i=>classes[i].length),seen=new Set(),orbits=[];
+ for(let c of active)if(!seen.has(c)){let orbit=[],j=c;while(!seen.has(j)){seen.add(j);orbit.push(j);j=shiftChar(j);}orbits.push(orbit);}
+ near(orbits.length,3,'actual sign-character sectors fall into diagonal, adjacent and opposite orbits');
+ near(orbits.filter(x=>x.length===1).length,1,'unique diagonal trivial orbit');
+ near(orbits.filter(x=>x.length===4).length,1,'adjacent charge orbit requires rank at least four');
+ near(orbits.filter(x=>x.length===2).length,1,'opposite charge orbit has two sectors');
+ let possible=[];
+ for(let diagonal=0;diagonal<=2;diagonal++)for(let adj=0;adj<=2;adj++)for(let opp=0;opp<=2;opp++)if(diagonal+4*adj+2*opp===2)possible.push([diagonal,adj,opp]);
+ near(possible.length,2,'covariant Choi rank two only diagonal or opposite sectors');
+ for(let i=0;i<4;i++){
+  for(let c of orbits.find(v=>v.length===2))for(let [a,b] of classes[c])for(let [d,e] of classes[c]){
+   let K=E(a,b),L=E(d,e),r=mMul(mMul(K,E(i,(i+1)%4)),dag(L));nearM(r,mSc(I4,0),'opposite-sector covariant Kraus operators cannot retain an adjacent coherence');
+  }
+ }
+ let result={possible,orbits,tests:0};
+ for(let phase of [C(-1),C(0,1)]){
+  let H=Array.from({length:4},(_,j)=>{let z=j===3?phase:C(1),M=times(E(j,(j+1)%4),z);return mAdd(M,dag(M));}),
+   W=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>i===(j+1)%4?(j===3?conj(phase):C(1)):C())),
+   ops=H.flatMap((H,j)=>[1,-1].map(sign=>({j,sign,rho:mSc(mAdd(I4,mSc(H,sign)),.25)})));
+  nearM(mMul(dag(W),W),I4,'ring-derived cycle is unitary');
+  for(let j=0;j<4;j++)nearM(act(W,H[j]),H[(j+1)%4],'same ring relational alphabet invariant under phase-corrected cycle');
+  for(let mask=0;mask<16;mask++){
+   let D=I4.map((r,i)=>r.map(v=>sc(v,mask&1<<i?-1:1)));
+   for(let j=0;j<4;j++){let sign=+(!!(mask&1<<j)===!!(mask&1<<((j+1)%4)))*2-1;nearM(act(D,H[j]),mSc(H[j],sign),'independent diagonal signs permute given plus/minus ring preparations and outputs');}
+  }
+  for(let t of [.125,.25,.5,.75,.875]){
+   let Cbase=(a,b)=>[[C(1),C(t),a,C(t)],[C(t),C(1),C(t),b],[conj(a),C(t),C(1),C(t)],[C(t),conj(b),C(t),C(1)]],
+    good=Cbase(C(1),C(1)),p=Cbase(C(1),C(t*t,1-t*t)),n=Cbase(C(1),C(t*t,-(1-t*t))),
+    turn=M=>M.map((r,i)=>r.map((v,j)=>M[(i+3)%4][(j+3)%4])),
+    twice=turn(turn(p)),thrice=turn(twice),average=[p,turn(p),twice,thrice].reduce(mAdd).map(r=>r.map(v=>sc(v,.25))),
+    chan=(X,M)=>X.map((r,i)=>r.map((v,j)=>mul(v,M[i][j])));
+   nearM(turn(good),good,'unique rank-two symmetric channel respects actual cycle');
+   test(Math.abs(turn(p)[0][2][0]-p[0][2][0])>.1,'two explicit rank-two candidates violate deterministic cycle covariance');
+   nearM(turn(twice),thrice,'actual candidate orbit under cyclic symmetry');
+   nearM(twice,n,'two rotations interchange the two conjugate minimum-rank completions');
+   nearM(average,Cbase(C((1+t*t)/2),C((1+t*t)/2)),'uniform orbit mixture is symmetric but has larger averaged channel rank');
+   nearM(turn(average),average,'covariant stochastic orbit mixture');
+   let a=(1+t*t)/2;test(1-2*t+a>0&&1-a>0,'uniform covariance mixture full rank four for interior attenuation');
+   for(let o of ops)for(let M of [good,p,n,turn(p),thrice,average])nearM(chan(o.rho,M),mSc(mAdd(I4,mSc(H[o.j],o.sign*t)),.25),'all symmetric and nonsymmetric completions agree actual earlier data');
+   // More generally covariance forces opposite multiplier a=b real; rank two iff a=1.
+   for(let j=0;j<=8;j++){
+    let a=2*t-1+j*(2-2*t)/8,eigs=[1+2*t+a,1-2*t+a,1-a,1-a],rank=eigs.filter(v=>v>1e-10).length;
+    test(eigs.every(v=>v>-1e-12),'cycle invariant correlation family PSD');near(rank,j===8?2:j===0?3:4,'exact unique minimum rank within all diagonal sign/cycle-covariant channels');
+   }
+   result.tests++;
+  }
+ }
+ counts.ringSymmetryConditionalSelection=result;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
