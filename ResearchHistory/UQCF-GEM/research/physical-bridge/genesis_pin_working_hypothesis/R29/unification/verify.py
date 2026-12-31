@@ -76,3 +76,28 @@ for t in (R(0),R(1,4),R(1,2),R(3,4),R(1)):
         assert sum(p*s[0]*s[1]*s[2]*s[3] for s,p in law)==goal
         assert all(s[0]*s[1]*s[2]*s[3]>=sum(s)-3 for s,p in law)
 print("sharp sign bounds attained for five marginal means")
+
+# Additional controls following independent review
+from sympy import sqrt
+D=diag(1,-1,1,-1)
+for t in (R(0),R(1,4),R(1,2),R(3,4),R(1)):
+    ops=[sqrt((1+t)/2)*E,sqrt((1-t)/2)*D]
+    assert sum((k.H*k for k in ops),zeros(4))==E
+    for j,l in product(range(4),repeat=2):
+        M=unit(j,l)
+        assert sum((k*M*k.H for k in ops),zeros(4))==apply(channel(t,1),M)
+    for z in [-1,I]:
+        for j in range(4):
+            H=4*ring(z,1)[2*j]-E
+            assert (H*ring(z,t)[2*j]).trace()==t/2
+    invalid=channel(t,2*t-1-R(1,10))
+    y=Matrix([1,-1,1,-1])/2
+    assert (y.H*invalid*y)[0]==-R(1,10)
+    assert not invalid.is_positive_semidefinite
+for j,p in [(0,1),(1,R(1,2))]:
+    x=E[:,j]+E[:,j+2]
+    P=x*x.H/2
+    assert (P*apply(C,P)).trace()==p
+for n in (3,4,5,6):
+    assert all((-1)**j*(-1)**((j+1)%n)==-1 for j in range(n))==(n%2==0)
+print("Kraus, H means, non-CP rejection, opposite probes and sign parity passed")
