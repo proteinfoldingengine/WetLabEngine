@@ -1,0 +1,8 @@
+# Adversarial controls
+- Orthogonal endpoints and diagonal Q give zero bridge; positive bridge requires Q not commute with either endpoint. Rank/weight alone not enough.
+- With orthogonal endpoints the two complementary bridges are exactly equal and K=−W; omitting K incorrectly gives 1/4 at the witness instead of direct zero. Do not interpret the incoherent sum as an actual executed protocol.
+- Complex Y witness in second block and rational Bloch samples include non-real phases. Reverse endpoint order preserves bridge norm; swapping Q and Qc exchanges paths and conjugates K. Simultaneous conjugation transports all records and rho; do not rotate one record and claim full mixed data unchanged.
+- Endpoint coincidence s=1 is a degenerate interval, not an ellipse with division by zero. Orthogonal case s=0 gives disk radius 1/2; attaining halfway rays exhibit the exact maximum.
+- Preserve labels and complete global state: permanent witness holds all operators pointwise, identity holds all 16 matrix units and arbitrary reference extensions. Do not mistake the comparison of different Q choices for a history. Silent vector phases do not change projectors. Fixed joint data exclude a commuting representation but not fixed noncommuting records.
+- No additional physical assumptions, no physical availability/measurement claimed. Static selected algebra and three formal records remain supplied. No proof that an actual event-account exists or is required.
+- 104 exact block cases are not a continuum enumeration; the sphere projection argument is the proof. Separate scalar formula vs matrix multiplication author control is not independent external review.
