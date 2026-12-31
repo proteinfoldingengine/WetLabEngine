@@ -2260,4 +2260,60 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.sameOccurrenceFourierReferenceControls=192;
 }
 
+
+// Two same-source balanced guarded references with old sharp outcomes retained/unread.
+{
+ const C0=C(),C1=C(1),ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),abs2=z=>z[0]**2+z[1]**2,
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tensor=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],s);near(v[1],B[i][j][1],s);})),
+ inner=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),norm2=v=>v.reduce((s,x)=>s+abs2(x),0),
+ ket=(z,s)=>[C(Math.SQRT1_2),sc(z,s*Math.SQRT1_2)],I2=[[C1,C0],[C0,C1]],I4=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),
+ anti=out([C0,C(Math.SQRT1_2),C(-Math.SQRT1_2),C0],[C0,C(Math.SQRT1_2),C(-Math.SQRT1_2),C0]),
+ sym=out([C0,C(Math.SQRT1_2),C(Math.SQRT1_2),C0],[C0,C(Math.SQRT1_2),C(Math.SQRT1_2),C0]),
+ even=mSub(mSub(I4,anti),sym),
+ redA=R=>Array.from({length:2},(_,i)=>Array.from({length:2},(_,j)=>add(R[2*i][2*j],R[2*i+1][2*j+1]))),
+ redB=R=>Array.from({length:2},(_,i)=>Array.from({length:2},(_,j)=>add(R[i][j],R[2+i][2+j]))),
+ pin=R=>[anti,sym,even].map(q=>mMul(mMul(q,R),q)).reduce(mAdd);
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let z1=ph(k*Math.PI/12),z2=ph(l*Math.PI/12),cd=mul(conj(z1),z2)[0],sd=mul(conj(z1),z2)[1];
+   // Direct same-carrier guard isometry and original Q1/P1 branches on the actual two-axis source.
+   const G=z=>[[C1,C0],[C0,C0],[C0,C0],[C0,z]],rm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>add(s,mul(x,B[k][j])),C()))),
+   apply=(s,z,t)=>{let g=tensor([C1,C0],[C1,C0]);g=G(z).map(r=>inner(r.map(v=>conj(v)),ket(C1,s)));let target=ket(C1,t),P=out(target,target),Y=[g.slice(0,2),g.slice(2)].flatMap(v=>P.map(r=>r.reduce((acc,x,i)=>add(acc,mul(x,v[i])),C())));return Y;};
+   for(let s of [-1,1])for(let t of [-1,1]){
+     let actual=apply(s,z1,t),expect=tensor(ket(z1,s*t),ket(C1,t)).map(v=>sc(v,Math.SQRT1_2));
+     nearM([actual],[expect],'direct original qutrit-span guard and sharp outcome gives exact paired phase ray');
+   }
+   let ghz=[C(Math.SQRT1_2),C0,C0,C0,C0,C0,C0,sc(mul(z1,z2),Math.SQRT1_2)],tw=ph(.37),alt=[...ghz];alt[7]=sc(mul(mul(z1,tw),mul(z2,conj(tw))),Math.SQRT1_2);
+   nearM([ghz],[alt],'without intervening old sharp event successive guards only retain product phase');
+   let tot=0;
+   for(let s2 of [-1,1]){
+     let states=[];
+     for(let s1 of [-1,1]){
+       // Actual two repeated old guarded sharp carrier outcomes: each amplitude factor 1/sqrt2.
+       let p1=ket(z1,s1),p2=ket(z2,s1*s2),c=ket(C1,s2),branch=sc(C1,1/2),
+       amp=tensor(tensor(p1,p2),c).map(v=>mul(v,branch));
+       near(norm2(amp),1/4,'all four successive original source outcomes accounted');
+       let r=out(tensor(p1,p2),tensor(p1,p2));states.push(r);tot+=norm2(amp);
+       near(trace(mMul(anti,r))[0],(1-s2*cd)/4,'same-source signed antisymmetric comparison');
+       let R=pin(r),diff=mSub(redA(R),redA(r));
+       let d=Math.hypot(diff[0][0][0],diff[0][1][0],diff[0][1][1]);
+       near(d,.5,'pure prior reference fully dephased by complete three-port pinching');
+       let oldPin=mAdd(mMul(mMul(anti,r),anti),mMul(mMul(mSub(I4,anti),r),mSub(I4,anti))),od=mSub(redA(oldPin),redA(r));near(od[0][0][0]**2+od[0][1][0]**2+od[0][1][1]**2,(1-s2*cd)/8,'old two-outcome swap pinching pure reference disturbance');
+     }
+     let rho=mSc(mAdd(states[0],states[1]),1/2),R=pin(rho);
+     nearM(redA(rho),mSc(I2,1/2),'earlier individual reference marginal phase blind');nearM(redB(rho),mSc(I2,1/2),'later individual reference marginal phase blind');
+     near(trace(mMul(anti,rho))[0],(1-s2*cd)/4,'unread earlier sign still retains relative phase');
+     near(trace(mMul(sym,rho))[0],(1+s2*cd)/4,'two original coherent odd ports complementary');
+     near(trace(mMul(even,rho))[0],.5,'always-inconclusive even history charge');
+     nearM(redA(R),redA(rho),'nonselective parity comparison preserves earlier unread marginal');nearM(redB(R),redB(rho),'nonselective parity comparison preserves later unread marginal');
+     let dif=mSub(R,rho);near(Math.sqrt(dif.flat().reduce((s,v)=>s+abs2(v),0)),Math.abs(sd)/(2*Math.sqrt(2)),'full sign-unread joint correlation disturbance exact Frobenius');
+     if(Math.abs(sd)<1e-12)nearM(R,rho,'exact aligned/opposed unread joint relational state nondisturbed');
+     near(trace(mMul(anti,mSc(I4,1/4)))[0],.25,'independently matched marginals erase relational phase');
+   }
+   near(tot,1,'complete successive original carrier outcomes sum one');
+ }
+ counts.sameSourceRelativeReferenceControls=576;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
