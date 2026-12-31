@@ -3112,4 +3112,56 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.originalDirectedContinuationControls=48*24;
 }
 
+
+
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+ let edges=0,terminal=0,lower=1,branchLower=1;
+ while(queue.length){let f=queue.shift(),k=key(f.r);if(seen.has(k)){nearM(f.tau,seen.get(k).tau,'confluent actual source prefix density equal');continue;}seen.set(k,f);
+  let d=16/2**f.r.filter(x=>x>=0).length,face=f.r.reduce((A,b,e)=>b<0?A:mMul(A,P(e,b)),I16),mass=tr(f.tau)[0],rho=mSc(f.tau,1/mass);
+  nearM(f.tau,mAdd(mSc(face,.1/16),mSc(out(f.psi,f.psi),.9)),'source full-rank floor persists exactly on current record face');
+  let inferred=f.r.map((b,e)=>{
+   let p=expect(P(e,1),rho);if(b<0){let bound=d/(288+2*d);test(p>=bound-1e-12&&p<=1-bound+1e-12,'uncommitted record has strictly nontrivial both values with exact margin');lower=Math.min(lower,p,1-p);return -1;}
+   near(p,b,'committed original value read directly from state support');return p>.5?1:0;});
+  test(key(inferred)===k,'actual state intrinsically determines every original committed record presence and value');
+  test(enabled(inferred).join(',')===enabled(f.r).join(','),'original ready events determined without separate metadata in faithful fixture');
+  if(!enabled(f.r).length){terminal++;continue;}
+  for(let e of enabled(f.r)){
+   let V=e===3?mMul(exp1("IIIY",f.r[0]===0?.6:-.6),U[e]):U[e];
+   nearM(mMul(V,face),mMul(face,V),'every inherited enabled unitary preserves previously committed face');
+   for(let b=0;b<2;b++){
+    let K=mMul(P(e,b),V),next=mMul(mMul(K,f.tau),dag(K)),w=tr(next)[0]/mass,
+     newr=f.r.map((v,i)=>i===e?b:v),Q=mMul(face,P(e,b));
+    nearM(mMul(mMul(K,face),dag(K)),Q,'actual selected leg coisometry onto exact half-size record face');
+    test(w>=d/(288+2*d)-1e-12,'both inherited possible outcomes have fixed positive branch bound');branchLower=Math.min(branchLower,w);
+    queue.push({r:newr,tau:next,psi:vec(K,f.psi)});edges++;
+   }
+  }
+ }
+ near(seen.size,45,'old original 45 valid contexts reproduced');near(edges,72,'all 72 original readiness edges reproduced');near(terminal,16,'original 16 terminal full records reproduced');
+ // Actual old initial state is a valid uncommitted state, despite positive enabled list: no event must be committed by consistency.
+ test(enabled([-1,-1,-1,-1]).join(',')==='0,2','old valid root has both existing A1/B1 permissions and no compulsory chosen event');
+ // Adverse unfaithful source: zero vector basis ray has every original coordinate sharp, yet can bear no declared record.
+ let pure=out(I16[0],I16[0]);for(let e=0;e<4;e++)near(expect(P(e,1),pure),0,'unfaithful hypothetical initial ray produces false record-presence inference');
+ counts.originalReadySupportControls={contexts:seen.size,edges,terminal,minimumUncommittedCoordinateMargin:lower,minimumBranchProbability:branchLower};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
