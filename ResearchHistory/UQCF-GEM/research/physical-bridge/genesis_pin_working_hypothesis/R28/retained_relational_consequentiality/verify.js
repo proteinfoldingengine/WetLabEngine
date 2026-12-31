@@ -207,4 +207,21 @@ for(let strength of [.1,.5,5/6,.95]){
  if(strength===5/6)near(diff,0,'exact blind strength');else test(Math.abs(diff)>TOL,'nonzero coarse sign read away from blind strength');
 }
 
+
+// Outcome-bin identity retained imperfectly in same local carrier.
+function coarseBlockState(delta,strength,plusBin){
+ const bb=Math.sqrt(1-strength),cc=Math.sqrt(1+3*strength)-bb,w=(1+delta)/2;
+ const iy=plusBin?11/32:5/32,iy2=plusBin?39/160:9/160,im=1/10;
+ function block(w,W,I,I2){const base=bb*bb/2+bb*cc*I+cc*cc*I2/6,z=cc*cc*(I2*w/6+im*W/4);return[base*w+z,z]}
+ return [...block(w,1-w,iy,iy2),...block(1-w,w,.5-iy,.3-iy2)];
+}
+for(let strength of [.1,.5,5/6,1])for(let delta of deltas[3]){
+ const plus=coarseBlockState(delta,strength,true),minus=coarseBlockState(delta,strength,false);
+ near(plus.reduce((a,x)=>a+x,0),.5+3*strength*delta/16,'coarse plus mass via block map');
+ near(minus.reduce((a,x)=>a+x,0),.5-3*strength*delta/16,'coarse minus mass via block map');
+ for(let i=0;i<4;i++)test(plus[i]>0&&minus[i]>0,'coarse outputs full rank');
+ let dif=plus.map((x,i)=>x-minus[i]);test(dif[0]>0&&dif[1]>0&&dif[2]<0&&dif[3]<0,'Helstrom signs exactly native central sectors');
+ near(.5*(1+dif.reduce((a,x)=>a+Math.abs(x),0)),.5+3*strength/16,'same-carrier optimal bin inference');
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
