@@ -1888,4 +1888,41 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.firstFailureTerminationControls=total+64;
 }
 
+
+// Actual archived coherent absorber and all its block-diagonal-law completions with old pointer capacity.
+{
+ const M=[[1/2,-1/3],[0,2/3]],T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],
+ I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),
+ zr=()=>Array.from({length:3},()=>Array.from({length:3},()=>C())),
+ K=(a)=>[[a,C(),C()],[C(),C(M[0][0]),C(M[0][1])],[C(),C(M[1][0]),C(M[1][1])]],
+ out=(v,w)=>v.map(x=>w.map(y=>mul(x,C(y[0],-y[1])))),
+ P1=mSub(I,out([C(Math.SQRT1_2),C(Math.SQRT1_2),C()],[C(Math.SQRT1_2),C(Math.SQRT1_2),C()])),
+ rhoN= mSub(I,P1),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],B[i][j][0],s);near(x[1],B[i][j][1],s);})),
+ phase=x=>C(Math.cos(x),Math.sin(x)),
+ make=(alpha)=>{
+   let mag=Math.sqrt(Math.max(0,1-alpha[0]**2-alpha[1]**2));
+   // Environment coordinate r=(conj(alpha),sqrt(1-|alpha|²)chi), survival reference coordinate s=(1,0,0,0).
+   return [K(C(alpha[0],-alpha[1])),...T.map((r,i)=>[[C(mag*chi[i]),C(r[0]),C(r[1])],[C(),C(),C()],[C(),C(),C()]])];
+ },
+ Phi=(ks,X)=>ks.map(k=>mMul(mMul(k,X),dag(k))).reduce(mAdd),
+ canonical=make(C(1)),
+ unit=(i,j)=>{let X=zr();X[i][j]=C(1);return X;};
+ for(let k=0;k<24;k++)for(let l=0;l<=12;l++){
+   let alpha=sc(phase(k*Math.PI/12),l/12),ks=make(alpha);
+   nearM(ks.map(k=>mMul(dag(k),k)).reduce(mAdd),I,'all absorber completions TP on same four original pointer labels');
+   for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+    let X=unit(i,j),old=Phi(canonical,X),newX=Phi(ks,X);
+    if((i===0)===(j===0))nearM(newX,old,'all canonical block matrix units indistinguishable');
+    else nearM(newX,old.map(r=>r.map(x=>mul(x,i===0?C(alpha[0],-alpha[1]):alpha))),'exact absorber alpha cross action');
+    if(i&&j)ks.forEach((K,l)=>nearM(mMul(mMul(K,X),dag(K)),mMul(mMul(canonical[l],X),dag(canonical[l])),'same individual original active branch CP map'));
+   }
+   near(tr(mMul(P1,Phi(ks,rhoN)))[0],.5-alpha[0]/4,'existing N1 ray and P1 read distinguish absorber completion');
+   let X=unit(1,0),Y=X,p=C(1);for(let n=1;n<=4;n++){X=Phi(ks,X);Y=Phi(canonical,Y);p=mul(p,alpha);nearM(X,Y.map(r=>r.map(x=>mul(x,p))),'exact repeated absorber cross coefficient power');}
+ }
+ // Exact old loss null direction remains internal to the existing pointer.
+ for(let j=0;j<2;j++)near(T.reduce((s,r,i)=>s+r[j]*chi[i],0),0,'original excluded loss ray orthogonal to both defect columns');
+ counts.absorberAnchorCompatibilityControls=312;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
