@@ -306,4 +306,17 @@ for(let strength of [.001,.1,.5,5/6,1]){
 }
 near(2*4*Math.sqrt(2.5)*Math.sqrt(2*Math.sqrt(2.5)/(Math.sqrt(2.5)+3*Math.sqrt(.5))),11.690009178779524,'robust fine-refinement bound coefficient');
 
+
+// Two scalar identification and sharp covariance-compatible unread interval.
+for(let strength of [.1,.5,1]){
+ const aa=Math.sqrt(1+3*strength),bb=Math.sqrt(1-strength),ll=1-(aa-bb)**2/5,dlt=deltas[3][2],p=.5+3*strength*dlt/16,unread=ll*dlt;
+ near((16/(3*dlt))*(p-.5),strength,'recover fine strength from native coarse mass');
+ near(unread/dlt,ll,'recover signed unread scalar from central contrast');
+ near((1+15*(-1/15))/16,0,'lower endpoint entanglement fidelity');
+ for(const t of [0,.3,1]){
+  const lmix=t*ll+(1-t)*(-1/15);
+  near((1+15*lmix)/16,t*(aa+3*bb)**2/16,'sharp feasible interval convex combination');
+ }
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
