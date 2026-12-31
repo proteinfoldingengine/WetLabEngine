@@ -1142,4 +1142,47 @@ for(let strength of [.1,.5,1]){
  for(const e of effects){near(read(a.X,e)+read(weak(plus,conj(ray)).X,e),read(b.X,e)+read(weak(minus,conj(ray)).X,e),'conjugate bin exact cancellation');}
  counts.weakQutritConjugateHistoryControls=n;
  }
+
+ // Exact archived projector loop itself produces oriented spectral-ray candidates;
+ // same-carrier closure state from maximally mixed pin supplies the test input.
+ {
+ const J=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),
+ vec=[[1,0,0],[1,1,0],[1,1,1]].map(v=>v.map(x=>x/Math.hypot(...v))),
+ outer=(v,w)=>v.map(x=>w.map(y=>C(x*y))),P=vec.map(v=>mSub(J,outer(v,v))),
+ rotation=(v,w)=>{const A=mSub(outer(w,v),outer(v,w));return mAdd(mAdd(J,A),mSc(mMul(A,A),1/(1+dot(v,w))));},
+ H=mMul(mMul(rotation(vec[2],vec[0]),rotation(vec[1],vec[2])),rotation(vec[0],vec[1])),
+ O=mSc(mSub(H,dag(H)).map(r=>r.map(x=>mul(x,C(0,-1)))),1/(2*Math.sin(Math.PI/12))),
+ F=J.map((r,i)=>r.map((_,j)=>C(0,i===1&&j===2?1:i===2&&j===1?-1:0))),
+ near3=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>x.forEach((e,k)=>near(e,B[i][j][k],s)))),
+ tr=A=>A.reduce((s,r,i)=>s+r[i][0],0),
+ prob=(R,E)=>tr(mMul(R,E)),
+ conj=A=>A.map(r=>r.map(([x,y])=>C(x,-y)));
+ near3(O,F,'archived loop orientation is exactly imaginary direction');
+ near3(mMul(O,O),P[0],'orientation square equals active support');
+ const Qp=mSc(mAdd(mMul(O,O),O),.5),Qm=mSc(mSub(mMul(O,O),O),.5);
+ near3(mMul(Qp,Qp),Qp,'positive holonomy spectral ray');
+ near3(mMul(Qm,Qm),Qm,'negative holonomy spectral ray');
+ near3(conj(Qp),Qm,'reversed holonomy ray');
+ near3(mAdd(Qp,Qm),P[0],'no outside ray supplied');
+ const B=mMul(mMul(mMul(P[0],P[2]),P[1]),P[0]),E=mMul(dag(B),B),X=mSc(mMul(B,dag(B)),1/3),z0=tr(X),R=mSc(X,1/z0);
+ near(z0,29/108,'actual branch from mixed pin');
+ near3(R,[[C(),C(),C()],[C(),C(13/29),C(-8/29)],[C(),C(-8/29),C(16/29)]],'actual original closure normalized state');
+ const weak=(r,q)=>{const K=mSc(mAdd(J,q),1/Math.sqrt(2)),X=mMul(mMul(K,r),dag(K)),z=tr(X);return {z,X,r:mSc(X,1/z)}};
+ let a=weak(R,Qp),b=weak(R,Qm);
+ near(a.z,5/4,'same prepared plus weak density');near(b.z,5/4,'same prepared minus weak density');
+ near3(a.r,conj(b.r),'conjugate generated outputs');
+ near(prob(a.r,E),prob(b.r,E),'real closure bypass zero');
+ const aa=weak(a.r,Qp),ba=weak(b.r,Qp),ab=weak(a.r,Qm),bb=weak(b.r,Qm);
+ near(aa.z,17/10,'same positive reference after plus');near(ba.z,4/5,'same positive reference after minus');
+ near(prob(aa.r,E)-prob(ba.r,E),-225/3944,'conditional real closure gap with historical reference');
+ near(prob(aa.X,E)-prob(ba.X,E),29/80,'absolute joint branch density gap with historic reference');
+ near(prob(ab.r,E)-prob(bb.r,E),225/3944,'reverse reference flips conditional contrast');
+ near(prob(ab.X,E)-prob(bb.X,E),-29/80,'reverse reference flips joint density contrast');
+ const pin=(r)=>mAdd(mAdd(mMul(mMul(Qp,r),Qp),mMul(mMul(Qm,r),Qm)),mMul(mMul(mSub(J,P[0]),r),mSub(J,P[0])));
+ near3(pin(R),mSc(P[0],.5),'original nonselective spectral descent loses real anisotropy');
+ const pi=weak(pin(R),Qp),mi=weak(pin(R),Qm);
+ near(prob(weak(pi.r,Qp).r,E)-prob(weak(mi.r,Qp).r,E),0,'nonselective descent removes conditional downstream contrast');
+ counts.holonomyGeneratedRayControls=1;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
