@@ -3899,3 +3899,57 @@ This is a useful sharpened operational criterion for R29. The static coherent de
 **Premise ledger:** DERIVED: actual source-specific reversible old copy intervention leaves B marginal invariant at prefix but changes subsequent fixed old B2 read by 0.50045568; general exact mismatch-probability bound; transported old intervention requires cross-relational B action; same final A-local read cannot reproduce this change. CONDITIONAL: extra invocation of C_A after A1 commitment, old B2 cross-control invocation and actual input, and physical retention of intervention locality as a requirement. RULED OUT: valid aligned original records distinguish source and memory control at this read; the supplied diagnostic signal could result from an A-only operation on the already-completed state; static read-statistics equality alone guarantees operational equality when intervention-locality requirements are added. NOT_DERIVED: native authorization or occurrence of a legal operation that creates mismatch, or physical necessity of the subsequent call. Next: investigate whether any actual inherited original legal change to a source or its record can break the alignment predicate by retaining earlier information without overwriting an occurrence; do not make the diagnostic re-copy itself a new native rule.
 
 **Verification:** actual pinned four-qubit source and original B2 conditional generator, exact full B system+memory marginals before/after old copy and at completed state, effect-difference and transported-unitary matrix identities; original unselected historical input, with probabilities reproduced. Cumulative 5,594,123 assertions PASS, maximum residual 1.77×10⁻¹⁴. Internal mathematical suggestion verified and extended with exact mismatch-bound and transported-operator certificate. No external review or original-runtime replay.
+
+
+## 96. The original exchange carries a self-normalizing reference to its prior carrier, but the intact writer never enters that exchange (2026-12-31 20:00 UTC)
+
+Sec.95 found that the v15.15 aligned record/controller test requires an unauthorized second occurrence. Rather than granting that re-copy, return to an actual old carrier-changing operation that does not overwrite a committed v15.15 bit: [PR358 paired.py, token, pair, exchanged and transfer](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py). This earlier source has an existing nine-dimensional vectorized token, a three-dimensional carrier and the rank-one exchange R. It explicitly compares focused selected and intact-writer inputs. No additional copy, new state space, synthesized comparator, external phase calibration or physical time is needed for the following conditional relational identity.
+
+### The exchange creates its own normalization in an already-existing token
+
+Write the old coordinates as z,x,u. For q in span(z,x), the original token t=vec(6|q><q|−I)/(3 sqrt(3)) has zero amplitude on a_t=|u,x> and amplitude beta on b_t=|z,x>, with w=|beta|²=(4/3)|q_z q_x|². The original selected pair is |t><t| tensor sigma, where sigma is the actual weak branch carrier after normalization. In the original 27-dimensional space, R exchanges only a=a_t tensor z and b=b_t tensor u. A natural preexisting token-coordinate block is therefore span(a_t,b_t), using exactly the two coordinates of the old exchange; the corresponding coordinate projections already appear in the source's generator tests.
+
+The restriction of R to the selected pair is particularly simple. On carrier z and x it leaves t unchanged; on carrier u it gives
+
+    t tensor u -> (t−beta b_t) tensor u + beta a_t tensor z.
+
+Consequently the reduced output TOKEN's two-coordinate block, in order (a_t,b_t), is exactly
+
+    B = w [[sigma_uu, sigma_uz],
+           [sigma_zu, sigma_xx+sigma_zz]].
+
+This holds for every carrier density sigma, not merely the particular original numerical example. Its trace is w, the original b_t population, even though the original token is no longer untouched. For w>0, the block divided by its own trace carries the earlier carrier u population and the earlier u,z coherence, WITHOUT knowing the supplied q or its token weight. The normalized diagonal probability is a self-normalizing reference to the earlier carrier. It is not a full quantum copy: for example orthogonal carrier states (z+x)/sqrt(2) and (z−x)/sqrt(2) have identical output token states, even under this exchange. The coordinate support and mathematical conditional block are derived from the old construction; access to this token block as a physical read is not yet derived.
+
+### A new local record accounts for precisely the consequential carrier change
+
+Let m=Pr(a_t) in the final token and sigma' be the final carrier marginal. Then
+
+    m = w sigma_uu,
+    sigma'_zz−sigma_zz = m,
+    sigma_uu−sigma'_uu = m,
+    sigma'_xx = sigma_xx.
+
+Marker a_t was completely absent initially; it now occurs exclusively together with carrier z. In particular it is certain to enter the original stopped receiver's Q0 outcome if that receiver is invoked (Q0=|z><z|). The original [old K2 effect](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py) is |u><u|/3; its lost probability is exactly m/3, and that loss can be reconstructed using the retained token marker. This is stronger than simply observing that a carrier changes under R. In this source family the same operation transfers population and automatically writes the exact quantitative reference needed to account for the transfer, with no additional record-writing call after R.
+
+In the actual historical focus q=(z+x)/sqrt(2), weak branch density 55/56 and prior u population 2/11, w=1/3, the token marker probability is 2/33 and the remaining b_t probability is 3/11. Their ratio m/(m+3/11) recovers the prior 2/11. The carrier u falls to 4/33 and z rises by 2/33; its K2 probability falls from 2/33 to 4/99. This uses the actual original mixed carrier, not a newly prepared typed parity state.
+
+The identity has a stronger control across the historical phase family R_lambda=I+(lambda−1)|g><g| for |lambda|=1. Put alpha=(1−lambda)/2, p=|alpha|². Then the same retained block is
+
+    B_lambda = w [[p sigma_uu, alpha sigma_uz],
+                  [conj(alpha) sigma_zu, 1−p sigma_uu]].
+
+The two original token coordinates still have total mass w, m=w p sigma_uu, and the same token and carrier marginals reconstruct prior u population exactly:
+
+    sigma_uu = sigma'_uu + m.
+
+They also reconstruct p=m/[w(sigma'_uu+m)] when the denominator is positive. Thus even WITHOUT supplying the unknown exchange strength, the existing record and consequence contain sufficient information to infer both the earlier population and the magnitude of the transfer. There is no claim that the phase sign is reconstructed by these population statistics. The identity case p=0 gives zero record marker and unchanged carrier; it obeys the same preservation equation.
+
+### The earliest unsupported arrow is now sharply located at the existing selected-pair interface
+
+The historical writer V acting on an unread original input is not the selected pair. Indeed the source's explicit intact_writer comparison gives g†V=0. In the physical vectorized operator basis this follows from completeness of the Hermitian orthonormal F basis: for the given eta the writer matrix is V_(i,j,c),d = sqrt(kappa) delta_id delta_jc + (sqrt(3−8 kappa)−sqrt(kappa))/3 delta_ij delta_cd. Both a and b rows vanish whenever the three coordinates have the distinct labels of the original exchange, and R_lambda V=V for every lambda. The entire original unread writer has no exchange amplitude. The earlier branch_selection that produces the original token t and conditional carrier sigma is crucial. Identity remains admissible even after forming that selected pair. The new exact relational marker therefore cannot resolve physical initiation: it establishes the reference and measure of change once the old selected pair and R are supplied, not why the original writer must select that pair or invoke the exchange.
+
+The two distinct historical constructions clarify a common pattern. In v15.15 the existing valid aligned record cannot distinguish its two controller descriptions, and its re-copy distinguishing intervention is unauthorized. In PR358 the already-existing selected-pair exchange makes its own quantitative reference without a second copy, but cannot act on the intact original writer. Rather than grant a new trigger, the next constructive target is the first arrow from the intact writer to the selected-pair support: can any existing inherited operation, without a supplied selected ray or read, move amplitude into the old exchange coordinates while retaining the same global information? In that search a coherent operation must be distinguished from a selective conditioned calculation.
+
+**Premise ledger:** DERIVED: exact old two-coordinate normalized token block and coherence; marker exclusive to carrier z, exact old Q0 gain and K2 loss; old record and carrier reconstruct prior populations and exchange magnitude even with unknown strength; original intact-writer block is exactly silent. CONDITIONAL: historical q in span(x,z), supplied original selected pair and original exchange/receiver invocation, physical access to the token/receiver coordinates. RULED OUT: the old token reconstructs every arbitrary carrier coherence; the actual intact unread writer gives a nonzero response to this exchange; marker evidence requires a separate post-exchange write in this model. NOT_DERIVED: native selected-pair formation, compulsory occurrence or receiver-owned read access. No new primitive law or general physical initiation is established.
+
+**Verification:** 360 original weak-source/phase-plane controls, exact focused branch and token normalization, 32 phase-family exchanges, three intact-writer strengths, adverse orthogonal-carrier controls. New section 14,639 numerical assertions PASS; cumulative expected 5,608,762 assertions (full immutable replay below). No external review or archived Python runtime replay.
