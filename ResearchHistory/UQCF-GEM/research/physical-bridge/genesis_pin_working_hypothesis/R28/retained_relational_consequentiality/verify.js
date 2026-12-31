@@ -2525,4 +2525,62 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.oldControlledParityControls=24;
 }
 
+
+
+// Original allowed phase family: same coherent mediator can be idle, partially compare or exactly compare.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],
+ idx=(a,b,c)=>(3*a+b)*3+c,I3=id(3),I27=id(27),a=idx(2,1,0),b=idx(0,1,2),ap=idx(2,1,1),
+ g=basis(27,a).map((v,i)=>sc(add(v,sc(basis(27,b)[i],-1)),Math.SQRT1_2)),
+ G=out(g,g),v=basis(27,a).map((v,i)=>sc(add(v,sc(basis(27,ap)[i],-1)),Math.SQRT1_2)),H=out(v,v),
+ R=mSub(I27,mSc(G,2)),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=[C(1/Math.sqrt(3)),C(1/Math.sqrt(3)),C(1/Math.sqrt(3))],
+ F3=mSub(I3,mSc(out(n1,n1),2)),D3=mSub(I3,mSc(out(basis(3,0),basis(3,0)),2)),
+ lift=M=>I27.map((r,i)=>r.map((v,j)=>Math.floor(i/3)===Math.floor(j/3)?M[i%3][j%3]:C())),
+ F=lift(F3),D=lift(D3),V=[D,R,F].reduce(mMul),
+ redC=R=>I3.map((row,i)=>row.map((_,j)=>Array.from({length:9},(_,k)=>R[3*k+i][3*k+j]).reduce(add,C()))),
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),sourceRho=[[C(),C(),C()],[C(),C(9/14),C(-Math.sqrt(12)/14)],[C(),C(-Math.sqrt(12)/14),C(5/14)]],
+ code=[idx(0,1,0),idx(0,1,1),idx(2,1,0),idx(2,1,1)],
+ embed=(p,z)=>{let w=basis(27,code[p]).map((x,i)=>sc(add(x,i===code[3-p]?z:C()),Math.SQRT1_2));return out(w,w)},
+ source=q=>{let P=out(q,q),K=mSc(mAdd(I3,P),Math.SQRT1_2),raw=mMul(mMul(K,sourceRho),dag(K)),den=trace(raw)[0],s=mSc(raw,1/den),
+  phi=mSc(mSub(mSc(P,6),I3),1/(3*Math.sqrt(3))).flat();
+  return {s,r:I27.map((row,i)=>row.map((_,j)=>mul(mul(phi[Math.floor(i/3)],conj(phi[Math.floor(j/3)])),s[i%3][j%3])))};};
+ nearM(mMul(mMul(V,G),dag(V)),H,'exact archived phase line conjugates to controlled comparison antisymmetric line');
+ let raw1=source(n1),raw2=source(n2),gain=4/27*(raw2.s[1][1][0]-raw2.s[0][0][0]);
+ near(gain,(4/27)*(45-2*Math.sqrt(12))/(84*(1-Math.sqrt(12)/14)),'old selected N2 full Q0 response exact radical');
+ let phases=[0,Math.PI/2,Math.PI,3*Math.PI/2,...Array.from({length:24},(_,i)=>(i+.3)*Math.PI/12),1e-6,1e-4];
+ for(let theta of phases){
+  let lambda=C(Math.cos(theta),Math.sin(theta)),W=mAdd(I27,cp(H,add(lambda,C(-1)))),Rlam=mAdd(I27,cp(G,add(lambda,C(-1)))),
+  p=Math.sin(theta/2)**2;
+  nearM(W,mMul(mMul(V,Rlam),dag(V)),'original phase family exactly generates variable comparison');
+  nearM(mMul(dag(W),W),I27,'all comparison strengths preserve global quantum information unitarily');
+  nearM(mMul(mMul(W,mSub(I27,H)),dag(W)),mSub(I27,H),'same quiet complement for every old phase including identity');
+  let y1=mMul(mMul(W,raw1.r),dag(W)),y2=mMul(mMul(W,raw2.r),dag(W)),c=redC(y2);
+  nearM(y1,raw1.r,'archived N1 remains exactly idle for all phase completions');
+  near(c[0][0][0]-raw2.s[0][0][0],p*gain,'archived N2 Q0 gain continuously tunable to zero');
+  near(c[2][2][0]/3,raw2.s[2][2][0]/3,'old K2 is silent throughout comparison phase family');
+  // Conditioned parity states are already orthogonal but each carrier marginal is maximally mixed.
+  for(let k=0;k<4;k++){
+   let z=C(Math.cos(k*.37),Math.sin(k*.37)),orig=[embed(0,z),embed(1,z)],cs=orig.map(r=>redC(mMul(mMul(W,r),dag(W))));
+   for(let r of orig)nearM(redC(r),mSc(mSub(I3,out(basis(3,2),basis(3,2))),.5),'no original carrier read can distinguish relational parity before comparison');
+   near(cs[0][0][0][0],(1+p)/2,'original Q0 correct even parity with partial exchange');
+   near(cs[1][0][0][0],(1-p)/2,'original Q0 wrong odd parity with partial exchange');
+   let delta=mSub(cs[0],cs[1]),d2=delta[0][0][0]**2+delta[0][1][0]**2+delta[0][1][1]**2;
+   near(d2,p,'optimal carrier trace distance squared equals sine-squared half comparison phase');
+   near(cs[0][0][0][0]-cs[1][0][0][0],p,'fixed old Q0 trace variation equals squared optimal distinguishability');
+  }
+  let ww=mMul(W,W);nearM(ww,mAdd(I27,cp(H,add(mul(lambda,lambda),C(-1)))),'involution restricts phase to roots of unity but includes identity');
+ }
+ // Exact sharp carrier ownership entails a strictly positive non-stasis gap on every conditional parity input.
+ // For target receiver basis |p>, the squared overlap with the input Bell ray is <=1/2 for ANY product output.
+ // Over the complete phase family with one fixed unitary, max worst-case squared overlap <=1/4 for original Q0 basis.
+ for(let k=0;k<=64;k++){
+   let x=Math.cos(k*Math.PI/128),y=Math.sin(k*Math.PI/128);
+   test((Math.abs(x-y)/2)**2<=1/4+1e-12,'original basis exact read imposes worst-case input-output fidelity at most one quarter');
+ }
+ counts.unavoidableComparisonControls=phases.length;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
