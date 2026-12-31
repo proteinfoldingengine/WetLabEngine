@@ -3745,3 +3745,66 @@ R29 therefore needs an additional derivation: a prospective requirement already 
 **Premise ledger:** DERIVED: coherent extension of actual declared old B2 controller on original qubits; order-independent W; exact global static Omega and reversible original input recovery; every original prefix effect and probability belongs to one commuting algebra, and every original conditional prefix quantum state follows by reversible suffix recovery. CONDITIONAL: original supplied READS/projectors and faithful preparation, mathematical coherent extension and available suffix inverse, if physical implementation is intended. RULED OUT: the original full relational completion and readiness constraints alone force a physical event or actual selected outcome; every complete prefix representation requires an added history register in this fixture. NOT_DERIVED: that native physics chooses one realized prefix or executes any of these maps, nor that global preservation itself excludes the stationary complete representation. Next: search for an original read/retention requirement that cannot be met by a stationary coherent completion even when every compatible branch is already represented; if an actual local reduction or loss is necessary, show why from a native relationship rather than assume reading, inaccessible information or selection.
 
 **Verification:** construction from original pinned Python source formulas, exact full unitary identities, all five legal schedules and 16 assignments, 400 prefix-state/probability/suffix-inverse comparisons, all 45 context marginal/projector identities. Cumulative 4,768,430 assertions PASS, maximum residual 1.77×10⁻¹⁴. Internal suggestion independently checked and extended by the complete terminal-to-prefix marginal/effect tests. No external independent review, physical experiment or original-runtime replay.
+
+
+## 93. Requiring actually classical terminal records has an exact eleven-dimensional capacity cost even for the single original faithful state (2026-12-31 19:00 UTC)
+
+Sec.92 demonstrated that one stationary coherent four-qubit whole contains the entire old v15.14 conditional history and preserves the original quantum input. What would make that coherent stationary model insufficient? The original adaptive source distinguishes potential history alternatives from its committed classical record tuple. Test a strictly stronger, explicitly conditional requirement: the complete original terminal record be physically represented as an unread fully diagonal density on the original four record qubits, while preserving global quantum information reversibly. Do not assume that the native information law demands this reduction. Sources: [original adaptive.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v15.14-record-dependencies/adaptive.py), [original vendored v15.13 preparation and event generators](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v15.14-record-dependencies/vendor/v1513.py), and the actual coherent completion W of Sec.92.
+
+### The original coherent completion cannot become its own classical record without exporting information
+
+The fixed original faithful state Omega=W rho0 W† has eigenvalues
+
+    lambda = 0.9+0.1/16 = 29/32 = 0.90625,
+    mu = 0.1/16 = 1/160, repeated fifteen times.
+
+Let p_k=<k|Omega|k> for the original sixteen complete terminal-coordinate assignments. The original terminal read distribution is exactly (p_k), and every assignment has strictly positive probability. Requiring the original terminal record to become genuinely diagonal means the local output must be D=diag(p_k). Omega and D have different spectra: the largest p_k is approximately 0.27256547, far smaller than lambda. Thus no reversible unitary on the original four-qubit carrier alone creates that exact classical record state while preserving the whole original quantum information. Merely possessing, or being able to read, the coherent original terminal probabilities does not have that cost.
+
+This raises a more parsimonious question than the already known full-channel Choi-rank cost. If the original entire input is preserved by an isometry, but reproduction of the diagonal record is demanded ONLY for the one actual historical faithful state (not every arbitrary input), what is the smallest pure initially independent complementary memory dimension that can realize it?
+
+The answer for this source is exactly ELEVEN.
+
+### Exact lower bound from the original source spectrum, not an assumed full measurement channel
+
+Let V be any isometry from the original 16D input to the original 16D record carrier tensor a d-dimensional initially pure complementary memory. The globally preserved output has the same eigenvalues lambda,mu as above, with largest eigenvector |v0>. Its local record component of weight lambda is lambda times a reduced pure-state density of rank at most d. Let P be its support projector (rank at most d). Positivity of all other components gives
+
+    Tr(P D) >= lambda.
+
+By the variational eigenvalue bound for a rank-d projection and diagonal D, the left side can be no larger than the sum of the d largest original terminal probabilities. This is a necessary condition for ANY isometric implementation of this FIXED historical source state, irrespective of its coupling, Kraus representation or chosen construction. It does not assume the exact original measurement channel on arbitrary inputs.
+
+The original source amplitudes give
+
+    sum ten largest p = 0.9059451453369469 < 0.90625,
+    sum eleven largest p = 0.9376088000713012 > 0.90625.
+
+Hence d<=10 is impossible even when one is permitted arbitrary isometries and only this specified source state's record marginal must be reproduced. The small but strict gap of approximately 0.000304855 is genuine. To avoid a numerical-rank or rounding argument, the verifier also computes the actual old Pauli exponentials by exact rational cos/sinc series through term n=8 (all original parameters are rational, all relevant generator extents have norm below one). The first omitted matrix term gives an operator error below 2/18! per factor; seven factors imply probability errors less than 10^−12 per terminal coordinate. The exact rational truncated sum of the ten largest probabilities lies between 0.905944 and 0.905946, still strictly below 29/32 after the error enclosure. The largest eleven sum exceeds 0.937608 before the same error bound. This certifies the strict dimension threshold without using a floating-point cutoff.
+
+### Eleven dimensions are sufficient for the fixed-state requirement, by an explicit mathematical isometry
+
+Order the original terminal coordinates by descending p. Allocate the weight lambda of the largest eigenvector across the first eleven coordinates: fill the first ten with their exact p values, and assign the remaining lambda−sum_{1..10}p to the eleventh. Normalize these weights to a_k (sum a_k=1). Define the output largest-eigenvector image
+
+    |v0> = sum_{k=1..11} sqrt(a_k)|k> tensor |k_env>,
+
+using eleven distinct environment labels. Its local reduced matrix is diagonal by orthogonality of the environment directions. The remaining positive diagonal residual has support on the last six coordinates (including the remainder at rank eleven); divide it by mu to obtain six positive weights whose sum is fifteen. In the original source these six weights are all greater than one and less than six.
+
+Allocate these weights by partitioning an interval of total length fifteen into adjacent bins of those six lengths, and intersecting the bins with the fifteen unit intervals. Regard each nonzero overlap as a coefficient connecting one residual carrier coordinate to one of the fifteen subleading eigenvectors. Each carrier coordinate meets at most seven unit intervals, and each unit interval meets at most two carrier bins. Assign colors (environment labels) to these edges, distinct on every incident carrier or eigenvector. A straightforward greedy assignment needs at most eight colors because each edge has at most six other edges at its carrier and one at its eigenvector; ten available colors excluding the eleventh label are more than sufficient.
+
+For each subleading eigenvector, take the sum of the corresponding product basis vectors with square-root overlap amplitudes and their assigned environment labels. Each has unit norm; the fifteen are mutually orthogonal because their common carrier coordinates always have distinct labels, and each reduces to a diagonal local state because its own labels are distinct. On the only overlap with the largest eigenvector (rank eleven carrier coordinate), they avoid its eleventh environment label. Hence all sixteen output vectors are orthonormal. Their exact weighted local marginals sum to the original D.
+
+Mapping the original sixteen eigenbasis directions to these sixteen orthonormal joint vectors defines a valid globally reversible isometry with complementary dimension eleven. This attains the lower bound. The construction is a mathematical fixed-state benchmark involving arbitrary eigenbasis access and a freely designed isometry. It is NOT an existing native source operation and does not reproduce the full original terminal measurement channel on all inputs.
+
+### Distinguish the three preservation/record obligations
+
+| Requirement | Minimum initially pure complementary dimension here |
+| --- | ---: |
+| Original complete coherent stationary representation, preserve original whole | 1 (no additional degree of freedom) |
+| Same actual faithful input, require its entire original terminal record diagonal, preserve global input by an isometry | 11 |
+| Reproduce exact terminal dephasing channel for every input on the original 16D carrier | 16 |
+
+The last number is the standard pure-dilation Choi rank of complete dephasing after W: the sixteen nonzero rank-one operators P_k W are independent. The first is Sec.92's stationary globally unitary model. The new middle number comes from the actual old source spectrum and its own precise record distribution. It uses no requirement to reproduce arbitrary-input measurement outputs. These are genuinely different physical resource demands, not alternative measurements of one number.
+
+The implication for R29's candidate principle is subtle. If information law itself required an actual reduced classical record instead of the coherent static representation, global preservation would impose a nontrivial supplementary capacity requirement, even for the original fixed state. But the original adaptive code supplies committed selected outcomes and permits coherent representation, rather than deriving its own mandatory dephasing. The capacity shortage would make the demanded classical-record realization impossible within the unchanged carrier; it would not on its own force either a new capacity, a transformation, or an event. This is precisely a distinction between a stationary coherent total information state and a stronger requirement of actual record accessibility. The next question remains whether an original native compatibility requirement compels that stronger form, rather than introducing classicality or a selection postulate into the Genesis Pin.
+
+**Premise ledger:** DERIVED: exact old source diagonal terminal distribution and preserved spectrum; sharp eleven-dimensional minimum for globally isometric reproduction of the fixed actual classical-record marginal; explicit isometry attaining it; contrast to full-channel rank sixteen and stationary dimension one. CONDITIONAL: initially pure independent complementary memory, demand that all original terminal probabilities become a diagonal carrier record rather than a coherent global state, and access to the supplied mathematical benchmark isometry. RULED OUT: original complete stationary coherent carrier can also exactly realize that diagonal record state reversibly without complementary capacity; ten or fewer dimensions meet the stipulated fixed-state requirement. NOT_DERIVED: actual physical classicalization, native allocation/access of this capacity, or an informational obligation that forces a choice/interaction to occur. Next: identify whether the old retained-record invariants actually require classical record accessibility under all already existing relationships, or instead conditional record support in a stationary coherent whole suffices; do not assume a record becomes actual merely because its diagonal representation has a cost.
+
+**Verification:** directly reconstructed original amplitudes, exact rational polynomial probability bounds, sharp fixed-state dimension threshold and explicit orthonormal eigenvector embedding with complete carrier density verification. Cumulative 4,768,984 assertions PASS, maximum residual 1.77×10⁻¹⁴. New source-specific mathematical benchmark, no external independent review or historical runtime replay.
