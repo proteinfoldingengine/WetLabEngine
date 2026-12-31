@@ -1966,4 +1966,37 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.entryGuardUncomputeControls=24;
 }
 
+
+// Original atomic repeatability on the complete guarded survivor+idle branch.
+{
+ const normals=[[1,0,0],[1/Math.sqrt(2),1/Math.sqrt(2),0],[1/Math.sqrt(3),1/Math.sqrt(3),1/Math.sqrt(3)]],
+ I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),P=normals.map(v=>mSub(I,v.map(x=>v.map(y=>C(x*y))))),
+ ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),cp=(A,z)=>A.map(r=>r.map(x=>mul(x,z))),abs2=z=>z[0]**2+z[1]**2,
+ choi=K=>{let v=K.flat();return v.map(x=>v.map(y=>mul(x,conj(y))))},
+ norm2=A=>A.flat().reduce((s,z)=>s+abs2(z),0),
+ K=(p,a,c)=>[...cp(p,a).map(r=>[...r,C()]),[C(),C(),C(),c]],
+ u=[C(1/Math.sqrt(2)),C(-1/Math.sqrt(2)),C()],e=[C(0),C(1),C(0)],
+ proj=(v)=>v.map(x=>v.map(y=>mul(x,conj(y)))),
+ matv=(A,x)=>A.map(r=>r.reduce((s,a,k)=>add(s,mul(a,x[k])),C())),
+ normv=v=>Math.sqrt(v.reduce((s,z)=>s+abs2(z),0)),
+ read=(r)=>r.map(x=>sc(x,1/normv(r))),
+ inn=(a,b)=>a.reduce((s,x,i)=>add(s,mul(conj(x),b[i])),C());
+ for(let k=0;k<24;k++)for(let j=0;j<3;j++){
+  let a=ph((k+1)*Math.PI/11),c=ph(k*Math.PI/12),p=P[j],A=K(p,a,c);
+  near(norm2(mSub(choi(mMul(A,A)),choi(A))),4*abs2(sub(a,c)),'rank-two full extended atomic idempotence error');
+  near(norm2(mSub(choi(mMul(cp(p,a),cp(p,a))),choi(cp(p,a)))),0,'old independently active phase remains atomic');
+  let v=read(matv(p,e));let x=[...v.map(z=>sc(z,Math.SQRT1_2)),C(Math.SQRT1_2)],y=matv(A,x),z=matv(A,y);
+  near(1-abs2(inn(y,z)),abs2(sub(a,c))/4,'mixed active/idle single-probe repeatability certificate');
+ }
+ // Even a generalized unread extension with |alpha|<=1 has idempotence exactly alpha=0 or 1.
+ for(let k=0;k<24;k++)for(let l=0;l<=12;l++){
+   let alpha=sc(ph(k*Math.PI/12),l/12),p=P[1],q=matv(p,e),v=read(q),rho=proj([...v.map(z=>sc(z,Math.SQRT1_2)),C(Math.SQRT1_2)]);
+   let Phi=X=>{let A=X.slice(0,3).map(r=>r.slice(0,3)),t=X.slice(0,3).map(r=>r[3]),b=cp([matv(p,t)],alpha)[0],O=mMul(mMul(p,A),p);return [...O.map((r,i)=>[...r,b[i]]),[...b.map(conj),X[3][3]]]};
+   let once=Phi(rho),twice=Phi(once);
+   near(norm2(mSub(twice,once)),abs2(sub(mul(alpha,alpha),alpha))/2,'unread atomic extension idempotence deficit');
+ }
+ let path=e;for(let j of [1,2,0]){path=matv(P[j],path);test(normv(path)>0,'old n1 coherent active route remains nonzero through every sharp old projector');}
+ counts.fullAtomicRepeatabilityControls=384;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
