@@ -522,4 +522,54 @@ for(let strength of [.1,.5,1]){
  counts.intermediateRelationalReadControls=n;
 }
 
+
+
+// Deferred central witness in canonical pure weak-channel environment.
+// No intermediate system measurement; second channel is unread, not a fixed fine word.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb;
+ const l=1-cc**2/5,p0=(1+15*l)/16,p=(1-l)/16,S=2*Math.sqrt(p0*p),d=4;
+ near(p0+15*p,1,'canonical Pauli channel probabilities normalized');
+ near(p0-p,l,'canonical Pauli channel depol scalar');
+ near(S,.18090169943749476,'identity-central environmental coherence coefficient');
+ const pauli=[[[C(1),C()],[C(),C(1)]],sig([1,0,0]),sig([0,1,0]),sig([0,0,1])];
+ const kron=(A,B)=>A.flatMap(row=>B.map(br=>row.flatMap(x=>br.map(y=>mul(x,y)))));
+ const U=pauli.flatMap((A,i)=>pauli.map((B,j)=>({M:kron(A,B),i,j,w:i===0&&j===0?p0:p})));
+ const D=U.find(x=>x.i===0&&x.j===3).M;
+ const tr=A=>A.reduce((s,row,i)=>add(s,row[i]),C());
+ // use original ordering (spin then central), P eigenbasis e+=(0),e-=(3) for z etc.
+ const Pplus=[1,0,1,0],sign=[1,-1,1,-1];
+ let cases=0;
+ for(const delta of deltas[3]){
+  const wp=(1+delta)/2,wm=(1-delta)/2,m=Math.min(wp,wm)/2,z1=bb**2+4*eta*m;
+  const tp=m/wp,tm=m/wm;
+  for(const theta of [0,.23,.6,Math.PI/4,1.1,Math.PI/2]){
+   const x=Math.cos(theta),y=Math.sin(theta);
+   const ray=[x*Math.sqrt(tp),y*Math.sqrt(1-tm),x*Math.sqrt(1-tp),y*Math.sqrt(tm)];
+   const K=ray.map((v,i)=>ray.map((w,j)=>C(cc*v*w+(i===j?bb:0))));
+   const R=ray.map((_,i)=>ray.map((_,j)=>C(i===j?(i===0?wp:i===3?wm:0):0)));
+   const X1=mMul(mMul(K,R),dag(K)),sigma=mSc(X1,1/z1);
+   const d1=tr(mMul(D,sigma))[0];
+   near(d1,(bb**2*delta+4*eta*m*Math.cos(2*theta))/z1,'intermediate D expectation');
+   // Off-diagonal minimal environment entry between I and D.
+   const envID=sc(tr(mMul(sigma,dag(D))),Math.sqrt(p0*p));
+   near(2*envID[0],S*d1,'deferred environmental D witness');
+   const unread=U.reduce((acc,u)=>mAdd(acc,mSc(mMul(mMul(u.M,sigma),dag(u.M)),u.w)),sigma.map(row=>row.map(()=>C())));
+   const expected=sigma.map((row,i)=>row.map((v,j)=>add(sc(v,l),C(i===j?(1-l)/d:0))));
+   unread.forEach((row,i)=>row.forEach((v,j)=>{near(v[0],expected[i][j][0],'Pauli completion matches unread channel');near(v[1],expected[i][j][1],'Pauli completion imaginary match')}));
+   cases++;
+  }
+  // Coarse difference from the first use (section 20) in the original central sectors.
+  const R=[wp,0,0,wm],sgn=[1,-1,1,-1],A=3*bb*cc/16+cc**2/32,B=cc**2/32;
+  const diff=R.map((v,i)=>sgn[i]*(A*v+B*(sgn[i]>0?wp:wm)));
+  const trDiff=diff.reduce((a,v)=>a+v,0),dDiff=diff.reduce((a,v,i)=>a+v*sgn[i],0);
+  near(trDiff,3*eta*delta/8,'first coarse marginal imbalance');
+  near(dDiff,3*eta/8,'joint coarse and intermediate D correlation');
+  near(S*dDiff,.033919068644530266,'deferred two-environment correlation');
+  near(S*dDiff-trDiff*S*l*delta,S*3*eta/8*(1-l*delta**2),'connected two-environment correlation');
+  test(S*dDiff-trDiff*S*l*delta>0,'positive connected correlation');
+ }
+ counts.deferredEnvironmentReadControls=cases;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
