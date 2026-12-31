@@ -1,0 +1,3439 @@
+'use strict';
+// Numerical checks of the explicit finite-dimensional examples. Proofs are in README.md.
+// Node.js: node verify.js
+const TOL=1e-12;
+let checks=0,largest=0;
+function near(a,b,msg){const e=Math.abs(a-b);largest=Math.max(largest,e);checks++;if(!(e<TOL))throw Error(msg+': '+a+' != '+b+' ('+e+')')}
+function test(c,msg){checks++;if(!c)throw Error(msg)}
+const C=(r=0,i=0)=>[r,i], add=(a,b)=>[a[0]+b[0],a[1]+b[1]], mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]], sc=(a,s)=>a.map(x=>x*s);
+const I=[[C(1),C()],[C(),C(1)]], Z=[[C(),C()],[C(),C(1)]].map(r=>r.map(x=>sc(x,0)));
+const mAdd=(a,b)=>a.map((r,j)=>r.map((x,k)=>add(x,b[j][k]))), mSc=(a,s)=>a.map(r=>r.map(x=>sc(x,s))), mSub=(a,b)=>mAdd(a,mSc(b,-1)), mMul=(a,b)=>a.map((r,j)=>r.map((_,k)=>r.reduce((x,v,l)=>add(x,mul(v,b[l][k])),C()))), dag=a=>a.map((r,j)=>r.map((_,k)=>[a[k][j][0],-a[k][j][1]]));
+function matrixNear(a,b,msg){for(let j=0;j<2;j++)for(let k=0;k<2;k++)for(let z=0;z<2;z++)near(a[j][k][z],b[j][k][z],msg)}
+const sig=([x,y,z])=>[[C(z),C(x,-y)],[C(x,y),C(-z)]], dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),sub=(a,b)=>a.map((x,i)=>x-b[i]),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const u=[[1,0,0],[0,1,0],[0,0,1],[-2/7,-3/7,-6/7]],w=[2,3,6,7].map(x=>x/18),p=.75,q=.70,alpha=(p+q)/2,beta=(p-q)/2;
+const eta=.5,d=4;
+u.forEach(v=>near(dot(v,v),1,'unit direction'));for(let j=0;j<3;j++)near(u.reduce((a,v,k)=>a+w[k]*v[j],0),0,'weighted centroid');
+let counts={orderedSectorPairs:0,orderedSectorLoops:0};
+for(let s of [1,-1]){
+ const t=s===1?p:-q,rho=u.map(v=>mSc(mAdd(I,mSc(sig(v),t)),.25)),P=u.map(v=>mSc(mAdd(I,mSc(sig(v),s)),.5));
+ test((1-Math.abs(t))/4>0,'positive sector eigenvalues');
+ const V=(a,b)=>mSc(mMul(P[a],P[b]),1/Math.sqrt((1+dot(u[a],u[b]))/2));
+ const F=(a,b)=>mSc(mAdd(I,mMul(sig(u[a]),sig(u[b]))),1/Math.sqrt(2*(1+dot(u[a],u[b]))));
+ matrixNear(rho.reduce((a,r,k)=>mAdd(a,mSc(r,w[k])),Z),mSc(I,.25),'density centroid');
+ const triple=mMul(mMul(mSc(sig(u[0]),t),mSc(sig(u[1]),t)),mSc(sig(u[2]),t));
+ matrixNear(triple,I.map(r=>r.map(x=>mul(x,C(0,t**3)))),'signed cubic chirality');
+ for(let a=0;a<4;a++){matrixNear(mMul(mMul(I,rho[a]),I),rho[a],'stationary identity');for(let b=0;b<4;b++)if(a!==b){
+  counts.orderedSectorPairs++;let v=V(a,b),f=F(a,b),c=(1+dot(u[a],u[b]))/2;test(c>=1/14-TOL,'direct-rotation domain');
+  matrixNear(mMul(mMul(P[a],P[b]),P[a]),mSc(P[a],c),'partial comparison');
+  matrixNear(dag(v),V(b,a),'reciprocity');matrixNear(mMul(dag(v),v),P[b],'initial support');matrixNear(mMul(v,dag(v)),P[a],'final support');
+  matrixNear(mMul(mMul(f,rho[b]),dag(f)),rho[a],'full transport');matrixNear(mMul(f,dag(f)),I,'full unitarity');
+ }}
+ for(let a=0;a<3;a++)for(let b=0;b<3;b++)for(let c=0;c<3;c++)if(new Set([a,b,c]).size===3){
+  counts.orderedSectorLoops++;const parity=((b-a+3)%3===1)?1:-1,loop=mMul(mMul(V(a,b),V(b,c)),V(c,a)),f=mMul(mMul(F(a,b),F(b,c)),F(c,a)),iMult=(M,k)=>M.map(r=>r.map(x=>mul(x,C(0,k))));
+  matrixNear(mMul(loop,loop),iMult(P[a],parity*s),'partial loop square');matrixNear(mMul(f,f),iMult(sig(u[a]),parity),'full loop square');
+ }
+}
+let pairBounds=[],tripleOffsets=[];
+for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){
+ let m=0;for(let k=0;k<4;k++)if(k!==i&&k!==j)m=Math.max(m,alpha/2*Math.abs(dot(u[k],u[i])-dot(u[k],u[j])));
+ pairBounds.push(m);
+ for(let k=j+1;k<4;k++){const n=cross(sub(u[j],u[i]),sub(u[k],u[i])),c=Math.abs(dot(n,u[i])/Math.hypot(...n));test(c>0,'triple nonzero affine offset');tripleOffsets.push(c)}
+}
+near(Math.min(...pairBounds),.05178571428571428,'uniform spectator bound');
+const deltas=u.map(v=>u.map(w=>{let x=dot(v,w);return beta*x/(1+alpha*x)}));
+test(new Set(deltas[3].map(x=>x.toFixed(12))).size===4,'four h-prune source imbalances');
+let a=(Math.max(...deltas[3])-Math.min(...deltas[3]))/2;
+near(a,.035548263604047024,'max h-prune distance');near((p*p-q*q)*a,.0025772491112934118,'magnitude effect contrast');
+const b=Math.sqrt(1-eta),c=Math.sqrt(1+(d-1)*eta)-b,lambda=1-c*c/(d+1),r=(1-lambda)/d;
+near(lambda,.8472135954999579,'unread contraction');
+near(eta*a/2,.008887065901011756,'resolved ray TV');
+near(a*((d-1)*r+Math.sqrt(r*r+2*lambda*r)),.013218451244415433,'full complement trace contrast');
+near((1-lambda)*a,.005431291382282054,'joint contrast floor');
+let pauliRots=[[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]],centralSigns=[1,-1,-1,1],cov=0,ws=0;
+for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+ let x=(1-lambda)/16+(i===0&&j===0?lambda:0),m=Math.max(Math.abs(centralSigns[j]-lambda),Math.hypot(...u[3].map((v,k)=>(pauliRots[i][k]-lambda)*v)));ws+=x;cov+=x*m;
+}
+near(ws,1,'flag probabilities');near(cov*a,.012709756080517935,'mixed flag covariance contrast');
+const A=1-eta**2/(d+1),B=d*eta**2/(d+1),cum=[];
+for(let n of [1,2,3,5,10]){
+ let an=((A+B)**n+(A-B)**n)/2,bn=((A+B)**n-(A-B)**n)/2;
+ let means=deltas[3].map(x=>an+bn*(1+x*x)/2);
+ test(new Set(means.map(x=>x.toFixed(12))).size===4,'cumulative distinct means');
+ cum.push({n,spread:Math.max(...means)-Math.min(...means)});
+}
+near(cum[0].spread,.0003122824940726687,'first weak mean spread');near(cum[4].spread,.0031144278369961143,'tenth weak mean spread');
+near((1-eta)**2,.25,'quiet two-event cumulative density');near((1-eta)*(1+(d-1)*eta),1.25,'matched support two-event cumulative density');
+const delta=deltas[3][2],wp=(1+delta)/2,wm=(1-delta)/2,t=(1-dot(u[3],u[2]))/2;
+const zp=1-eta+d*eta*t*wp,zm=1-eta+d*eta*t*wm;
+near(t,13/14,'quiet ray reopened overlap');near(zp,1.376010781671159,'conditional reuse + likelihood');near(zm,1.4811320754716981,'conditional reuse − likelihood');
+const quietGap=Math.abs((1-eta+d*eta*t)*wp/zp-(1-eta)*wp/zm);
+near(quietGap,.6487956730319345,'conditional reuse central contrast');
+function reader(p){let y0=p,y1=1/2,y2=2/3;return y0/4+11*y1/18+y2/2-23/36}
+near(reader(.1),.025,'old qutrit branch mass 1/10');near(reader(.5),.125,'old qutrit branch mass 1/2');
+
+// Post-freeze: finite mass retention and archived two-outcome face path.
+const h=u[3],cHz=(1+dot(h,u[2]))/2;
+const mz=(1+alpha*dot(h,u[2]))/2,mh=(1+alpha)/2;
+near(Math.abs((.5+(mz-.5)*dot(h,u[2]))-(.5+(mh-.5)*dot(h,u[2]))),.5770408163265306,'both-branch finite mass contrast');
+near(cHz,1/14,'selected-only continuation probability');
+for(let read=0;read<3;read++){
+ const others=[0,1,2].filter(k=>k!==read);
+ const want=read===1?.08877551020408161:.04438775510204081;
+ for(const strength of [0,.1,.5,1]){
+  const readings=others.map(k=>.5+(alpha/2)*((1-strength)*dot(u[read],u[k])+strength*dot(u[read],h)*dot(h,u[k])));
+  near(Math.abs(readings[0]-readings[1]),strength*want,'matched receiver contrast under old face path');
+ }
+}
+for(let s of [1,-1])for(let strength of [0,.1,.5,1]){
+ const P=mSc(mAdd(I,mSc(sig(h),s)),.5),Q=mSub(I,P),K=mAdd(P,mSc(Q,1-strength)),J=mSc(Q,Math.sqrt(2*strength-strength*strength));
+ matrixNear(mAdd(mMul(dag(K),K),mMul(dag(J),J)),I,'face-path trace preservation');
+ for(let v of u){
+  const t=s===1?p:-q,rho=mSc(mAdd(I,mSc(sig(v),t)),.25);
+  const output=mAdd(mMul(mMul(K,rho),dag(K)),mMul(mMul(J,rho),dag(J)));
+  const expected=mAdd(mSc(rho,1-strength),mSc(mAdd(mMul(mMul(P,rho),P),mMul(mMul(Q,rho),Q)),strength));
+  matrixNear(output,expected,'face-path exact unread partial dephasing');
+ }
+}
+
+
+// Post-freeze: zero-strength boundary and pure-dilation sector marker.
+for(let strength of [0,.1,.5,.999,1]){
+ let f=2*strength-strength*strength, a=1-strength, m=(1+alpha*dot(u[3],u[0]))/2;
+ near(a*a+f,1,'two-branch normalization');
+ const rankK=strength===1?2:4,rankJ=strength===0?0:2;
+ test((rankK===2)===(strength===1),'strict survival support loss only at sharp endpoint');
+ test((rankJ===0)===(strength===0),'failure branch absent only at zero');
+ const lossProbability=(rankK===2 ? m+a*a*(1-m):0)+(rankJ===2?f*(1-m):0);
+ near(lossProbability,strength===1?1:f*(1-m),'rank loss probability');
+ near((1-a*a)-strength,strength*(1-strength),'unread idempotence defect');
+ near(Math.sqrt(Math.max(0,1-a*a)),Math.sqrt(f),'pure dilation sector marker distance');
+}
+
+
+// Strict selected support identifies the oriented relationship in the native hub read.
+const oriented=u.flatMap(v=>[v,v.map(x=>-x)]);
+const hubReadValues=oriented.map(v=>(1+dot(u[3],v))/2).sort((a,b)=>a-b);
+test(new Set(hubReadValues.map(x=>x.toFixed(12))).size===8,'eight distinct hub read values');
+near(Math.min(...hubReadValues.slice(1).map((x,i)=>x-hubReadValues[i])),1/14,'minimum intrinsic oriented support read gap');
+let minSupportDist=1;
+for(let i=0;i<oriented.length;i++)for(let j=i+1;j<oriented.length;j++)minSupportDist=Math.min(minSupportDist,Math.sqrt(Math.max(0,(1-dot(oriented[i],oriented[j]))/2)));
+near(minSupportDist,Math.sqrt(1/14),'minimum support trace-distance lower bound');
+for(let s of [1,-1])for(let v of oriented)for(let w of u){
+ const P=mSc(mAdd(I,mSc(sig(v),s)),.5),Q=mSc(mAdd(I,mSc(sig(w),s)),.5),a=(1+dot(v,w))/2;
+ matrixNear(mMul(mMul(P,Q),P),mSc(P,a),'native read constant on selected oriented support');
+}
+
+
+// Unique unavailable oriented native relation and unread mass opening.
+for(let i=0;i<oriented.length;i++){
+ let zero=0,full=0;
+ for(let j=0;j<oriented.length;j++){
+  const c=(1+dot(oriented[i],oriented[j]))/2;
+  if(c<TOL)zero++;else full++;
+ }
+ near(zero,1,'unique initially unavailable complementary relationship');near(full,7,'other native supports full-rank admissible');
+}
+near((1-lambda)/2,.07639320225002105,'one unread weak occurrence complement mass');
+near((1-lambda**2)/2,.14111456180001686,'two unread weak occurrences complement mass');
+
+
+// Intrinsic complement: one rank-one conditional filter is blind after renormalization;
+// symmetric two-ray word transfers the two source weights with equal amplitudes.
+const transfer=b*c/2,transferDensity=transfer*transfer,wordDensity=b*b*((b+c/2)**2+(c/2)**2);
+near(transferDensity,.0954915028125263,'symmetric word complementary density');
+near(wordDensity,.75,'symmetric full word cumulative density');
+near(transferDensity/wordDensity,.127322003750035,'conditional selected complement mass');
+const weights=deltas[3].map(x=>(1+x)/2);
+for(let i=0;i<weights.length;i++)for(let j=i+1;j<weights.length;j++){
+ const pi=w=>w*transferDensity/(w*transferDensity+(1-w)*transferDensity);
+ near(Math.abs(pi(weights[i])-pi(weights[j])),Math.abs(weights[i]-weights[j]),'equal-amplitude complementary filter preserves source distance');
+}
+
+
+// Conditional unread complementary channel is constant, yet Pauli-flag joint
+// completion preserves the entire input distinction on each nonzero arm.
+for(let n of [1,2,5]){
+ let total=0,retainedDistance=0;
+ for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+  const weight=(1-lambda**n)/16+(i===0&&j===0?lambda**n:0);
+  const q=.5*(1-centralSigns[j]*u[3].reduce((sum,x,k)=>sum+x*x*pauliRots[i][k],0));
+  total+=weight*q;retainedDistance+=weight*q*a;
+ }
+ near(total,(1-lambda**n)/2,'conditioned complement total probability');
+ near(retainedDistance/total,a,'conditional flag+complement joint trace-distance preservation');
+}
+
+
+// Central targets are rank-one restricted initially; generic selected weak support
+// opens both using cross-sector amplitudes, independently of ray-label retention.
+const crossDet=b*c/4,gramDet=.75,detNorm=crossDet**2/gramDet;
+near(crossDet,.15450849718747373,'selected equal-coordinate central rank determinant');
+near((1-Math.sqrt(1-4*detNorm))/2,.03291382051864217,'central restriction smallest squared singular value');
+near((1+Math.sqrt(1-4*detNorm))/2,.9670861794813579,'central restriction largest squared singular value');
+
+
+// Central binary read after selected weak event: uniform analytic positive bound.
+const along=Math.sqrt(1+3*eta), uniformFactor=(b*b/(along*along))*(2*b/(2*b+c));
+near(uniformFactor,.12360679774997897,'central conditional contrast lower factor');
+near(uniformFactor*a,.004394007029668379,'central contrast lower bound');
+near(lambda*a,.03011697222176497,'unread central contrast');
+let seed2=123456789;function rand2(){seed2=(1664525*seed2+1013904223)>>>0;return (seed2+.5)/4294967296}
+let minSeen=Infinity;
+const wlo=(1+Math.min(...deltas[3]))/2,whi=(1+Math.max(...deltas[3]))/2;
+for(let i=0;i<1024;i++){
+ const x=Array.from({length:4},()=>-Math.log(rand2())),s=x.reduce((v,z)=>v+z,0);x.forEach((v,k)=>x[k]=v/s);
+ const A=x[0],B=x[1],g=x[0]+x[2],dplus=b*b+4*eta*A,dminus=b*b+4*eta*B,
+  rplus=1-c*c*A*(1-g)/dplus,rminus=c*c*B*g/dminus;
+ const prob=w=>(w*dplus*rplus+(1-w)*dminus*rminus)/(w*dplus+(1-w)*dminus);
+ const gap=prob(whi)-prob(wlo);minSeen=Math.min(minSeen,gap);
+ test(gap>=uniformFactor*a-TOL,'sampled outcome respects analytical bound');
+}
+
+
+// Coarse central-sector dominance event of original Haar weak instrument.
+const M0=.5,Iy=11/32,Iy2=39/160,Imy=5/32,Imy2=9/160;
+const binK=3*eta/16,binG=3*b*c/32+c*c/64;
+near(Iy+Imy,M0,'coarse Haar first moments');
+near(Iy2+Imy2,.3,'coarse Haar second moments');
+near(b*b/2+b*c/4+c*c/40,lambda/2,'coarse sign numerator constant');
+near(lambda*binK-binG,c*c*(5-6*eta)/160,'coarse sign blind-point factor');
+const binMass=x=>.5+binK*x,binRead=(x,uv)=>.5*(1+uv*(lambda/2+binG*x)/binMass(x));
+near(Math.abs(binMass(deltas[3][2])-binMass(deltas[3][3])),.006665299425758817,'finite coarse event mass distinction');
+near(Math.abs(binRead(deltas[3][2],-6/7)-binRead(deltas[3][3],-6/7)),.0005865724619349977,'coarse conditioned original sign response');
+for(let strength of [.1,.5,5/6,.95]){
+ const bb=Math.sqrt(1-strength),cc=Math.sqrt(1+3*strength)-bb,ll=1-cc*cc/5,kk=3*strength/16,gg=3*bb*cc/32+cc*cc/64;
+ near(ll*kk-gg,cc*cc*(5-6*strength)/160,'coarse sign response formula');
+ const diff=(ll/2+gg*deltas[3][2])/(.5+kk*deltas[3][2])-(ll/2+gg*deltas[3][3])/(.5+kk*deltas[3][3]);
+ if(strength===5/6)near(diff,0,'exact blind strength');else test(Math.abs(diff)>TOL,'nonzero coarse sign read away from blind strength');
+}
+
+
+// Outcome-bin identity retained imperfectly in same local carrier.
+function coarseBlockState(delta,strength,plusBin){
+ const bb=Math.sqrt(1-strength),cc=Math.sqrt(1+3*strength)-bb,w=(1+delta)/2;
+ const iy=plusBin?11/32:5/32,iy2=plusBin?39/160:9/160,im=1/10;
+ function block(w,W,I,I2){const base=bb*bb/2+bb*cc*I+cc*cc*I2/6,z=cc*cc*(I2*w/6+im*W/4);return[base*w+z,z]}
+ return [...block(w,1-w,iy,iy2),...block(1-w,w,.5-iy,.3-iy2)];
+}
+for(let strength of [.1,.5,5/6,1])for(let delta of deltas[3]){
+ const plus=coarseBlockState(delta,strength,true),minus=coarseBlockState(delta,strength,false);
+ near(plus.reduce((a,x)=>a+x,0),.5+3*strength*delta/16,'coarse plus mass via block map');
+ near(minus.reduce((a,x)=>a+x,0),.5-3*strength*delta/16,'coarse minus mass via block map');
+ for(let i=0;i<4;i++)test(plus[i]>0&&minus[i]>0,'coarse outputs full rank');
+ let dif=plus.map((x,i)=>x-minus[i]);test(dif[0]>0&&dif[1]>0&&dif[2]<0&&dif[3]<0,'Helstrom signs exactly native central sectors');
+ near(.5*(1+dif.reduce((a,x)=>a+Math.abs(x),0)),.5+3*strength/16,'same-carrier optimal bin inference');
+}
+
+
+// Positive-measure central bins span the complete Kraus space.
+// Analytic proof in §21; seeded rank witnesses are numerical controls.
+{
+ let seed=45678901;const rng=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return (seed+.5)/4294967296};
+ function ray(){let weights=Array.from({length:4},()=>-Math.log(rng())),sum=weights.reduce((x,y)=>x+y,0);return weights.map(w=>{let t=2*Math.PI*rng(),m=Math.sqrt(w/sum);return C(m*Math.cos(t),m*Math.sin(t))})}
+ function conj(z){return C(z[0],-z[1])}
+ function div(a,b){let n=b[0]**2+b[1]**2;return sc(mul(a,conj(b)),1/n)}
+ function rankCols(cols){let M=cols[0].map((_,r)=>cols.map(x=>x[r].slice())),n=M.length,m=M[0].length,k=0;
+  for(let j=0;j<m&&k<n;j++){let piv=k;for(let i=k+1;i<n;i++)if(Math.hypot(...M[i][j])>Math.hypot(...M[piv][j]))piv=i;if(Math.hypot(...M[piv][j])<1e-9)continue;
+   [M[k],M[piv]]=[M[piv],M[k]];let p=M[k][j];for(let x=j;x<m;x++)M[k][x]=div(M[k][x],p);
+   for(let i=k+1;i<n;i++){let t=M[i][j].slice();for(let x=j;x<m;x++)M[i][x]=add(M[i][x],sc(mul(t,M[k][x]),-1))}k++;
+  }return k;
+ }
+ let bins=[[],[]];while(bins.some(x=>x.length<32)){const q=ray(),y=q[0][0]**2+q[0][1]**2+q[1][0]**2+q[1][1]**2;const bin=y>.5?0:1;if(bins[bin].length<32)bins[bin].push(q)}
+ for(let rays of bins){
+  const cols4=rays.map(q=>Array.from({length:16},(_,k)=>{let row=k%4,col=Math.floor(k/4);return add(C(row===col?b:0),sc(mul(q[row],conj(q[col])),c))}));
+  // Logical selected support one vector in each sector: columns 0 and 2.
+  const cols2=cols4.map(x=>[...x.slice(0,4),...x.slice(8,12)]);
+  near(rankCols(cols2),8,'coarse bin full selected-support Choi rank');
+  near(rankCols(cols4),16,'coarse bin full carrier Choi rank');
+ }
+}
+
+
+// Minimum-environment coarse effect spectrum (analytic invariant subspaces).
+for(let strength of [.001,.1,.5,5/6,1]){
+ const bb=Math.sqrt(1-strength),cc=Math.sqrt(1+3*strength)-bb,rr=cc*cc/20,ll=1-cc*cc/5;
+ const m=(3*bb+cc)*Math.sqrt(20)/(16*Math.sqrt(2*ll+rr));
+ test(m<=5/(4*Math.sqrt(3))+TOL,'uniform selected-support complement effect spectral bound');
+ test(.5-Math.max(m,5/8)/2>0,'both effects strictly positive');
+ if(strength===.5){near(m,.6360493325347889,'selected effect split at half strength');near((1-m)/2,.18197533373260555,'selected effect low eigenvalue');near((1+m)/2,.8180246662673945,'selected effect high eigenvalue')}
+}
+near(3*Math.sqrt(5)/8,.8385254915624212,'full-carrier scalar effect split');
+
+
+// Probability-identical sharp environment outcome at eta=.5,
+// but a different CP map and no downstream sign response.
+{
+ const rr=(1-lambda)/4,A=lambda+rr/2,B=rr/2,k=3*eta/16,x=(.5-B)/(A-B);
+ const crossMax=2*Math.sqrt(A*B*x*(1-x)),cosPhi=k/crossMax;
+ test(x>0&&x<1&&cosPhi<1,'rank-one environment read feasible');
+ const up=A*x+B*(1-x)+crossMax*cosPhi,dn=A*x+B*(1-x)-crossMax*cosPhi;
+ near(up,.5+k,'same finite plus outcome probability coefficient');near(dn,.5-k,'same finite minus coefficient');
+ for(let delta of deltas[3])near(((1+delta)*up+(1-delta)*dn)/2,.5+k*delta,'probability equality on every retained source');
+ near(crossMax,.12744571774269603,'phase correction capacity');
+}
+
+
+// Sector-covariant, probability-identical full-rank CP completion with erased sign response.
+{
+ const rr=c*c/20,ll=1-4*rr,kk=3*eta/16,gg=3*b*c/32+c*c/64;
+ const eps=(gg-ll*kk)/2;
+ near(eps,-rr/8,'half-strength exact covariant perturbation');
+ const eigPlus=13*rr/16+eps,eigMinus=3*rr/16-eps;
+ test(eigPlus>0&&eigMinus>0,'perturbed traceless blocks positive');
+ const jI=4*ll+rr,jD=rr,t=3*c*(4*b+c)/32;
+ const off=t/2-3*eps,lim=Math.sqrt(jI*jD)/2;
+ test(Math.abs(off)<lim,'perturbed scalar block strictly positive');
+ near(off/lim,.9177050983124843,'perturbed scalar positivity ratio');
+ near(gg-2*eps,ll*kk,'exact sign-read cancellation coefficient');
+ for(let delta of deltas[3]){
+  const signRead=(ll/2+(gg-2*eps)*delta)/(.5+kk*delta);
+  near(signRead,ll,'perturbed conditional sign response source independent');
+ }
+}
+
+
+// Fine ray effect plus exact unread channel pins the positive-root CP refinement.
+for(let strength of [.001,.1,.5,5/6,1]){
+ const aa=Math.sqrt(1+3*strength),bb=Math.sqrt(1-strength),cc=aa-bb,lambdaRoot=1-cc*cc/5,rootF=(aa+3*bb)**2/16;
+ near(rootF,(1+15*lambdaRoot)/16,'root fidelity equals inherited unread-channel fidelity');
+ for(let theta of [0,.3,Math.PI]){
+  const traceSq=aa*aa+9*bb*bb+6*aa*bb*Math.cos(theta);
+  const lam=1-(aa*aa+bb*bb-2*aa*bb*Math.cos(theta))/5;
+  near(traceSq/16,(1+15*lam)/16,'phase-twisted branch unread fidelity relation');
+  test(traceSq/16<=rootF+TOL,'positive-root fidelity upper bound');
+  if(strength<1&&theta>0)test(traceSq/16<rootF,'nontrivial relative phase strictly changes unread dynamics');
+ }
+}
+near(2*4*Math.sqrt(2.5)*Math.sqrt(2*Math.sqrt(2.5)/(Math.sqrt(2.5)+3*Math.sqrt(.5))),11.690009178779524,'robust fine-refinement bound coefficient');
+
+
+// Two scalar identification and sharp covariance-compatible unread interval.
+for(let strength of [.1,.5,1]){
+ const aa=Math.sqrt(1+3*strength),bb=Math.sqrt(1-strength),ll=1-(aa-bb)**2/5,dlt=deltas[3][2],p=.5+3*strength*dlt/16,unread=ll*dlt;
+ near((16/(3*dlt))*(p-.5),strength,'recover fine strength from native coarse mass');
+ near(unread/dlt,ll,'recover signed unread scalar from central contrast');
+ near((1+15*(-1/15))/16,0,'lower endpoint entanglement fidelity');
+ for(const t of [0,.3,1]){
+  const lmix=t*ll+(1-t)*(-1/15);
+  near((1+15*lmix)/16,t*(aa+3*bb)**2/16,'sharp feasible interval convex combination');
+ }
+}
+
+
+// Full-covariant atomic phase family, unread erasure and phase-robust coarse signal.
+{
+ const lo=(5-Math.sqrt(5))/8,hi=(5+Math.sqrt(5))/8;
+ for(const strength of [lo,.5,2/3,hi]){
+  const aa=Math.sqrt(1+3*strength),bb=Math.sqrt(1-strength),min=1-(aa+bb)**2/5;
+  test(min<=TOL,'atomic unread zero feasible on derived interval');
+  if(strength===lo||strength===hi)near(min,0,'exact zero-erasure interval endpoint');
+ }
+ const aa=Math.sqrt(2.5),bb=Math.sqrt(.5),theta=Math.acos((aa*aa+bb*bb-5)/(2*aa*bb));
+ near(1-(aa*aa+bb*bb-2*aa*bb*Math.cos(theta))/5,0,'atomic zero unread at half strength');
+ let baseGap=null;
+ for(const phase of [0,.5,theta,Math.PI]){
+  const Re=aa*Math.cos(phase)-bb,C2=aa*aa+bb*bb-2*aa*bb*Math.cos(phase),l=1-C2/5,k=3*eta/16,g=3*bb*Re/32+C2/64;
+  near(l*k-g,C2*(5-6*eta)/160,'phase-robust conditional sign coefficient');
+  const f=x=>.5*(1+(-6/7)*(l/2+g*x)/(.5+k*x));
+  const gap=Math.abs(f(deltas[3][2])-f(deltas[3][3]));
+  if(phase===0)baseGap=gap;
+  test(gap>=baseGap-TOL,'root phase minimizes conditional sign contrast in atomic family');
+  if(phase===theta)test(gap>0,'coarse conditional consequence survives complete unread erasure');
+ }
+}
+
+
+
+// Exact opposite-bin, distinct-source collisions of the entire normalized fine output.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb,k=bb/aa;
+ const ds=[...deltas[3]].sort((x,y)=>x-y),od=x=>(1+x)/(1-x);
+ const result=[];
+ for(let i=0;i<ds.length;i++)for(let j=i+1;j<ds.length;j++){
+  const low=ds[i],high=ds[j],s=Math.sqrt(od(high)/od(low));
+  const R1=(k-s*k*k)/(s-k),R2=k*k/R1,t1=R1/(1+R1),t2=R2/(1+R2);
+  const mid=(t1+t2)/2,yq=(.5-mid)/(1-mid);
+  test(0<t1&&t1<t2&&t2<1&&yq>0&&yq<1,'opposite-bin collision parameters');
+  const graph=t=>cc*Math.sqrt(t*(1-t))/(bb+cc*t);
+  near(graph(t1),graph(t2),'identical full support graph');
+  const amp=t=>bb*bb+4*eta*t;
+  near(od(high)*amp(t1),od(low)*amp(t2),'identical normalized output eigenvalue ratio');
+  function branch(t,delta){
+   const r=[Math.sqrt(t),0,Math.sqrt((1-t)*yq),Math.sqrt((1-t)*(1-yq))];
+   near(r.reduce((s,x)=>s+x*x,0),1,'unit fine ray');
+   const K=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>(i===j?bb:0)+cc*r[i]*r[j]));
+   const m=K.map((row,i)=>row.map((_,j)=>(1+delta)/2*K[i][0]*K[j][0]+(1-delta)/2*K[i][1]*K[j][1]));
+   const z=m.reduce((s,row,i)=>s+row[i],0);
+   return {state:m.map(row=>row.map(x=>x/z)),z,y:r[0]**2+r[2]**2};
+  }
+  const l=branch(t1,high),h=branch(t2,low);
+  test(l.y<.5&&h.y>.5,'opposite intrinsic central bins');
+  for(let x=0;x<4;x++)for(let y=0;y<4;y++)near(l.state[x][y],h.state[x][y],'all normalized density matrix entries coincide');
+  near(h.z/l.z,(1-low)/(1-high),'likelihood ratio distinguishes the two pathways if delivered');
+  test(h.z>l.z,'likelihood record differs');
+  result.push({low,high,t1,t2,y1:l.y,y2:h.y,z1:l.z,z2:h.z});
+ }
+ counts.oppositeBinFullStateCollisions=result.length;
+ near(result[2].y1,.47113249008605873,'extreme pair lower bin');
+ near(result[2].y2,.5288675099139413,'extreme pair upper bin');
+}
+
+
+
+// State plus already computed fine likelihood determines the generic ray;
+// the exact silent complement remains ambiguous.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb;
+ const multiply=(A,B)=>A.map(row=>B[0].map((_,j)=>row.reduce((s,x,k)=>s+x*B[k][j],0)));
+ const transpose=A=>A[0].map((_,j)=>A.map(row=>row[j]));
+ const matNear=(A,B,msg)=>A.forEach((row,i)=>row.forEach((v,j)=>near(v,B[i][j],msg)));
+ const det=P=>P[0][0]*P[1][1]-P[0][1]*P[1][0];
+ const inv=P=>[[P[1][1],-P[0][1]],[-P[1][0],P[0][0]]].map(row=>row.map(x=>x/det(P)));
+ const slice=(A,i,j)=>A.slice(i,i+2).map(row=>row.slice(j,j+2));
+ const tr=A=>A.reduce((s,row,i)=>s+row[i],0);
+ const fam=deltas[3];
+ let generic=0,boundary=0;
+ function event(r,delta){
+  const w=(1+delta)/2,Q=r.map(x=>r.map(y=>x*y));
+  const K=Q.map((row,i)=>row.map((v,j)=>cc*v+(i===j?bb:0)));
+  const X=K.map((row,i)=>row.map((_,j)=>w*K[i][0]*K[j][0]+(1-w)*K[i][1]*K[j][1]));
+  const z=tr(X);return {Q,X,z,state:X.map(row=>row.map(x=>x/z))};
+ }
+ for(const dlt of fam)for(const t of [.02,.15,.37,.65,.94])for(const th of [.1,.65,1.2])for(const ph of [.3,1.15]){
+  const r=[Math.sqrt(t)*Math.cos(th),Math.sqrt(t)*Math.sin(th),Math.sqrt(1-t)*Math.cos(ph),-Math.sqrt(1-t)*Math.sin(ph)];
+  const {Q,state,z}=event(r,dlt),X=state.map(row=>row.map(x=>x*z));
+  const tt=1-(4*eta/cc**2)*tr(slice(X,2,2))/(z-bb*bb);
+  near(tt,t,'recover P overlap from complete state plus likelihood');
+  const XP=slice(X,0,0),M=multiply(slice(X,2,0),inv(XP)),MT=transpose(M),g=Math.sqrt(tr(multiply(MT,M)));
+  const A=multiply(MT,M).map(row=>row.map(v=>tt*v/g**2)),D=multiply(M,MT).map(row=>row.map(v=>(1-tt)*v/g**2)),B=M.map(row=>row.map(v=>Math.sqrt(tt*(1-tt))*v/g));
+  const Qr=A.map((row,i)=>row.concat(transpose(B)[i])).concat(B.map((row,i)=>row.concat(D[i])));
+  matNear(Qr,Q,'complete ray projector reconstruction');
+  near(Qr[0][0]+Qr[2][2],Q[0][0]+Q[2][2],'central event reconstructed');
+  const vP=multiply(MT,M).map(row=>row.map(x=>x/g**2));
+  const Kinv=vP.map((row,i)=>row.map((x,j)=>(i===j?1/bb:0)+(1/(bb+cc*tt)-1/bb)*x));
+  matNear(multiply(multiply(Kinv,XP),Kinv),[[(1+dlt)/2,0],[0,(1-dlt)/2]],'source recovered');
+  generic++;
+ }
+ for(const dlt of fam)for(const th of [0,.3,.8,1.5]){
+  const {X,z}=event([Math.cos(th),Math.sin(th),0,0],dlt),XP=slice(X,0,0);
+  const dsq=1-4*det(XP)/(aa*aa*bb*bb);
+  near(dsq,dlt*dlt,'in-plane source identified by determinant');
+  test(fam.filter(x=>Math.abs(x*x-dsq)<1e-12).length===1,'unique inherited source by squared delta');
+  test(z>bb*bb,'in-plane occurrence above quiet density');
+  boundary++;
+ }
+ for(const dlt of fam){
+  const plus=event([0,0,1,0],dlt),minus=event([0,0,0,1],dlt);
+  matNear(plus.state,minus.state,'exact silent opposite bin state collision');
+  near(plus.z,minus.z,'exact silent opposite bin likelihood collision');
+  near(plus.z,bb*bb,'silent density');
+  for(const t of [.01,.0001,.000001]){
+   const p=event([Math.sqrt(t),0,Math.sqrt(1-t),0],dlt),m=event([Math.sqrt(t),0,0,Math.sqrt(1-t)],dlt);
+   near(p.z,m.z,'near-silent likelihood remains identical');
+   const L=bb**2+4*eta*t,rhoOverlap=(bb+cc*t)**2/L,w=(1+dlt)/2;
+   const dist=w*L/p.z*Math.sqrt(1-rhoOverlap**2);
+   test(dist<=Math.sqrt(2)*cc/bb*Math.sqrt(t)+TOL,'near-silent trace distance vanishes');
+   test(t<.5,'opposite bins stay opposite');
+  }
+ }
+ counts.genericStateLikelihoodRecoveries=generic;counts.inPlaneSourceRecoveries=boundary;
+}
+
+
+
+// Two fine weak occurrences: a continuum of distinct final fine rays can
+// have exactly the same normalized output and even identical per-step likelihoods.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb;
+ const tr=A=>A.reduce((s,row,i)=>s+row[i],0);
+ const mm=(A,B)=>A.map(row=>B[0].map((_,j)=>row.reduce((s,x,k)=>s+x*B[k][j],0)));
+ const matNear=(A,B,msg)=>A.forEach((row,i)=>row.forEach((x,j)=>near(x,B[i][j],msg)));
+ const K=r=>r.map((x,i)=>r.map((y,j)=>cc*x*y+(i===j?bb:0)));
+ const rhoFor=x=>Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>i===j?(i===0?(1+x)/2:i===1?(1-x)/2:0):0));
+ const scale=(A,x)=>A.map(row=>row.map(v=>v*x));
+ let matches=0;
+ for(const dlt of deltas[3]){
+  const wp=(1+dlt)/2,wm=(1-dlt)/2,m=Math.min(wp,wm)/2;
+  const tp=m/wp,tm=m/wm;
+  const ep=[Math.sqrt(tp),0,Math.sqrt(1-tp),0],em=[0,Math.sqrt(tm),0,Math.sqrt(1-tm)];
+  const Pi=ep.map((x,i)=>ep.map((y,j)=>x*y+em[i]*em[j]));
+  const prod=Pi.map((row,i)=>row.map((x,j)=>bb*cc*x+(i===j?bb*bb:0)));
+  const R=rhoFor(dlt),X=mm(mm(prod,R),prod),Z=tr(X),z1=bb*bb+4*eta*m,z2=Z/z1;
+  near(Z,bb**4+2*bb*bb*4*eta*m,'common two-step total density');
+  test(z1>bb*bb&&z2>bb*bb,'each occurrence strictly above quiet density');
+  for(const th of [0,.12,.48,.77,Math.PI/4,.95,1.21,Math.PI/2]){
+   const r=ep.map((x,i)=>Math.cos(th)*x+Math.sin(th)*em[i]),s=ep.map((x,i)=>-Math.sin(th)*x+Math.cos(th)*em[i]);
+   near(r.reduce((a,x,i)=>a+x*s[i],0),0,'orthogonal fine rays');
+   const Kr=K(r),Ks=K(s);
+   matNear(mm(Ks,Kr),prod,'basis-independent total amplitude');
+   const X1=mm(mm(Kr,R),Kr),actual1=tr(X1),sigma1=scale(X1,1/actual1);
+   const X2=mm(mm(Ks,sigma1),Ks),actual2=tr(X2);
+   near(actual1,z1,'identical first density');near(actual2,z2,'identical second density');
+   matNear(scale(X2,1/actual2),scale(X,1/Z),'identical complete final normalized state');
+   near(s[0]**2+s[2]**2,Math.sin(th)**2,'last fine ray central weight spans both bins');
+   matches++;
+  }
+ }
+ counts.twoStepFullLikelihoodTranscriptCollisionHistories=matches;
+}
+
+
+
+// Intermediate existing signs resolve the class that final state+likelihood cannot;
+// exact scores do not imply a single-copy, nondisturbing native read.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb;
+ const mat=(n,f)=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>f(i,j)));
+ const traceR=(A,sign)=>A.reduce((s,row,i)=>s+sign[i]*row[i][0],0);
+ const quat=r=>r.map(x=>r.map(y=>mul(x,[y[0],-y[1]])));
+ const K=Q=>mat(4,(i,j)=>add(sc(Q[i][j],cc),C(i===j?bb:0)));
+ let n=0,minH=1,maxH=0,minD=1,maxD=0;
+ for(const delta of deltas[3]){
+  const wp=(1+delta)/2,wm=(1-delta)/2,m=Math.min(wp,wm)/2,tp=m/wp,tm=m/wm;
+  const z1=bb*bb+4*eta*m,Z=bb**4+2*bb*bb*4*eta*m;
+  const R=mat(4,(i,j)=>C(i===j?(i===0?wp:i===1?wm:0):0));
+  const D=[1,-1,1,-1],P=[1,1,0,0];
+  const gapH=cc*cc*m*Math.abs(tp-tm)/z1,gapD=4*eta*m/z1;
+  minH=Math.min(minH,gapH);maxH=Math.max(maxH,gapH);minD=Math.min(minD,gapD);maxD=Math.max(maxD,gapD);
+  for(const th of [0,.3,.76,Math.PI/4,1.1,Math.PI/2])for(const ph of [0,.6,2.2]){
+   const x=Math.cos(th),y=Math.sin(th),e=C(Math.cos(ph),Math.sin(ph));
+   const r=[C(x*Math.sqrt(tp)),sc(e,y*Math.sqrt(tm)),C(x*Math.sqrt(1-tp)),sc(e,y*Math.sqrt(1-tm))];
+   const s=[C(-y*Math.sqrt(tp)),sc(e,x*Math.sqrt(tm)),C(-y*Math.sqrt(1-tp)),sc(e,x*Math.sqrt(1-tm))];
+   const A=K(quat(r)),B=K(quat(s)),X1=mMul(mMul(A,R),dag(A)),X2=mMul(mMul(B,X1),dag(B));
+   const d1=traceR(X1,D),d2=traceR(X2,D),p1=traceR(X1,P)/z1,t=tp*x*x+tm*y*y;
+   near(d1,bb**2*delta+4*eta*m*Math.cos(2*th),'intermediate central expectation');
+   near(d2,bb**4*delta,'final central baseline');
+   near((d1-d2/(bb*bb))/(4*eta*m),Math.cos(2*th),'source-label-free recovered orientation');
+   near(p1,(bb**2+2*bb*cc*m+cc**2*m*t)/z1,'native h sign probability');
+   near((z1*p1-bb**2-2*bb*cc*m)/(cc**2*m),t,'recover first support overlap from native sign probability');
+   near((t-tm)/(tp-tm),x*x,'native sign identifies last class');
+   const hDist=X1.slice(2,4).reduce((sum,row)=>sum+row.slice(0,2).reduce((s,v)=>s+v[0]**2+v[1]**2,0),0);
+   test(hDist>0,'sharp intermediate h dephasing necessarily disturbs');
+   const sectorOff=X1[0][1],sectorAbs=Math.hypot(...sectorOff);
+   near(sectorAbs,Math.abs(x*y)*Math.sqrt(tp*tm)*(bb*cc+cc**2*m),'central dephasing cross-sector disturbance');
+   if(th>0&&th<Math.PI/2)test(sectorAbs>0,'generic central read not nondisturbing');
+   n++;
+  }
+ }
+ near(minH,.00169748954579474,'minimum inherited h probability endpoint gap');
+ near(maxH,.00993323538271777,'maximum inherited h probability endpoint gap');
+ near(minD,.4854368932038834,'minimum central endpoint gap');
+ near(maxD,.4977375565610859,'maximum central endpoint gap');
+ counts.intermediateRelationalReadControls=n;
+}
+
+
+
+// Deferred central witness in canonical pure weak-channel environment.
+// No intermediate system measurement; second channel is unread, not a fixed fine word.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb;
+ const l=1-cc**2/5,p0=(1+15*l)/16,p=(1-l)/16,S=2*Math.sqrt(p0*p),d=4;
+ near(p0+15*p,1,'canonical Pauli channel probabilities normalized');
+ near(p0-p,l,'canonical Pauli channel depol scalar');
+ near(S,.18090169943749476,'identity-central environmental coherence coefficient');
+ const pauli=[[[C(1),C()],[C(),C(1)]],sig([1,0,0]),sig([0,1,0]),sig([0,0,1])];
+ const kron=(A,B)=>A.flatMap(row=>B.map(br=>row.flatMap(x=>br.map(y=>mul(x,y)))));
+ const U=pauli.flatMap((A,i)=>pauli.map((B,j)=>({M:kron(A,B),i,j,w:i===0&&j===0?p0:p})));
+ const D=U.find(x=>x.i===0&&x.j===3).M;
+ const tr=A=>A.reduce((s,row,i)=>add(s,row[i]),C());
+ // use original ordering (spin then central), P eigenbasis e+=(0),e-=(3) for z etc.
+ const Pplus=[1,0,1,0],sign=[1,-1,1,-1];
+ let cases=0;
+ for(const delta of deltas[3]){
+  const wp=(1+delta)/2,wm=(1-delta)/2,m=Math.min(wp,wm)/2,z1=bb**2+4*eta*m;
+  const tp=m/wp,tm=m/wm;
+  for(const theta of [0,.23,.6,Math.PI/4,1.1,Math.PI/2]){
+   const x=Math.cos(theta),y=Math.sin(theta);
+   const ray=[x*Math.sqrt(tp),y*Math.sqrt(1-tm),x*Math.sqrt(1-tp),y*Math.sqrt(tm)];
+   const K=ray.map((v,i)=>ray.map((w,j)=>C(cc*v*w+(i===j?bb:0))));
+   const R=ray.map((_,i)=>ray.map((_,j)=>C(i===j?(i===0?wp:i===3?wm:0):0)));
+   const X1=mMul(mMul(K,R),dag(K)),sigma=mSc(X1,1/z1);
+   const d1=tr(mMul(D,sigma))[0];
+   near(d1,(bb**2*delta+4*eta*m*Math.cos(2*theta))/z1,'intermediate D expectation');
+   // Off-diagonal minimal environment entry between I and D.
+   const envID=sc(tr(mMul(sigma,dag(D))),Math.sqrt(p0*p));
+   near(2*envID[0],S*d1,'deferred environmental D witness');
+   const unread=U.reduce((acc,u)=>mAdd(acc,mSc(mMul(mMul(u.M,sigma),dag(u.M)),u.w)),sigma.map(row=>row.map(()=>C())));
+   const expected=sigma.map((row,i)=>row.map((v,j)=>add(sc(v,l),C(i===j?(1-l)/d:0))));
+   unread.forEach((row,i)=>row.forEach((v,j)=>{near(v[0],expected[i][j][0],'Pauli completion matches unread channel');near(v[1],expected[i][j][1],'Pauli completion imaginary match')}));
+   cases++;
+  }
+  // Coarse difference from the first use (section 20) in the original central sectors.
+  const R=[wp,0,0,wm],sgn=[1,-1,1,-1],A=3*bb*cc/16+cc**2/32,B=cc**2/32;
+  const diff=R.map((v,i)=>sgn[i]*(A*v+B*(sgn[i]>0?wp:wm)));
+  const trDiff=diff.reduce((a,v)=>a+v,0),dDiff=diff.reduce((a,v,i)=>a+v*sgn[i],0);
+  near(trDiff,3*eta*delta/8,'first coarse marginal imbalance');
+  near(dDiff,3*eta/8,'joint coarse and intermediate D correlation');
+  near(S*dDiff,.033919068644530266,'deferred two-environment correlation');
+  near(S*dDiff-trDiff*S*l*delta,S*3*eta/8*(1-l*delta**2),'connected two-environment correlation');
+  test(S*dDiff-trDiff*S*l*delta>0,'positive connected correlation');
+ }
+ counts.deferredEnvironmentReadControls=cases;
+}
+
+
+
+// Exact symmetric-odd postprocessing span and sharp operator norm approximation.
+// Haar s=2y-1 has density 3(1-s^2)/4 on [-1,1].
+{
+ const sq5=Math.sqrt(5),T=5/3;
+ const absMoment=k=>1.5*(1/(k+1)-1/(k+3));
+ near(absMoment(1),3/8,'maximum odd fine score moment');
+ near(absMoment(2),1/5,'linear score moment');
+ near(absMoment(4),3/35,'cubic score moment');
+ const Mmax=absMoment(1);
+ near(sq5*Mmax,3*Math.sqrt(5)/8,'coarse scalar-block coefficient');
+ near(T*Mmax,5/8,'coarse traceless-block coefficient');
+ for(const k of [0,.1,.5,1]){
+  const M=k/(sq5+T),E=k*T/(sq5+T);
+  test(M<=Mmax,'optimal postprocessed approximation realizable');
+  near(Math.abs(k-sq5*M),T*Math.abs(M),'equalized scalar and sector errors');
+  near(Math.max(Math.abs(k-sq5*M),T*Math.abs(M)),E,'sharp minimax error');
+  for(let j=-100;j<=100;j++){
+   const m=Mmax*j/100;
+   test(Math.max(Math.abs(k-sq5*m),T*Math.abs(m))>=E-TOL,'grid control of analytical minimax bound');
+  }
+ }
+ for(const eta1 of [.1,.5,1])for(const eta2 of [.1,.5,1]){
+  const c1=Math.sqrt(1+3*eta1)-Math.sqrt(1-eta1),l1=1-c1*c1/5,k1=3*eta1/8,k2=3*eta2/8;
+  for(const delta of deltas[3]){
+   const q11=(1+k1*delta+k2*l1*delta+k1*k2)/4,q10=(1+k1*delta-k2*l1*delta-k1*k2)/4,q01=(1-k1*delta+k2*l1*delta-k1*k2)/4,q00=(1-k1*delta-k2*l1*delta+k1*k2)/4;
+   test(Math.min(q11,q10,q01,q00)>0,'coarse joint probabilities positive');
+   near(q11+q10+q01+q00,1,'joint coarse probabilities normalized');
+   near(q11+q00-q10-q01,k1*k2,'native two-fine-record correlation');
+   near(q11+q00,.5*(1+k1*k2),'native coarse sign agreement');
+   near(q11+q10-q01-q00,k1*delta,'first marginal');
+   near(q11+q01-q10-q00,k2*l1*delta,'second marginal');
+   test(k1*k2*(1-l1*delta**2)>0,'positive native connected correlation');
+  }
+ }
+ near((3*.5/8)**2,.03515625,'half-strength original fine record correlation');
+ near(.5*(1+(3*.5/8)**2),.517578125,'half-strength sign agreement');
+ counts.fineScoreMinimaxGridControls=4*201;
+}
+
+
+
+// The entire original central-sign process closes on a two-state classical filter;
+// independent diagonal matrix coarse integration versus the reduced law.
+{
+ let histories=0,momentChecks=0;
+ const D=[1,1,-1,-1],Iyy=39/160,Izz=9/160,Iyz=1/10,Iy=11/32,Iz=5/32;
+ const sum=A=>A.reduce((a,b)=>a+b,0),sgn=A=>A.reduce((a,x,i)=>a+x*D[i],0);
+ for(const eta0 of [.01,.1,.5,.83,1]){
+  const b0=Math.sqrt(1-eta0),c0=Math.sqrt(1+3*eta0)-b0,la=1-c0*c0/5,k=3*eta0/8;
+  function coarse(R,h){
+   const tplus=R[0]+R[1],tminus=R[2]+R[3];
+   return R.map((x,i)=>{
+    const pos=i<2,yHigh=(pos&&h===1)||(!pos&&h===-1),iy=yHigh?Iy:Iz,iyy=yHigh?Iyy:Izz,t=pos?tplus:tminus,o=pos?tminus:tplus;
+    return (b0*b0/2+b0*c0*iy+c0*c0*iyy/6)*x+c0*c0*(iyy*t/6+Iyz*o/4);
+   });
+  }
+  function step(v,h){return [(v[0]+h*k*v[1])/2,(h*k*v[0]+la*v[1])/2]}
+  const N=7;
+  for(const delta of [0,...deltas[3]]){
+   const probs=[];
+   for(let mask=0;mask<(1<<N);mask++){
+    let R=[(1+delta)/2,0,(1-delta)/2,0],v=[1,delta],p=[(1+delta)/2,(1-delta)/2],signs=[];
+    for(let j=0;j<N;j++){
+     const h=mask&(1<<j)?1:-1;signs.push(h);
+     R=coarse(R,h);v=step(v,h);
+     p=[((1+la+2*h*k)*p[0]+(1-la)*p[1])/4,((1-la)*p[0]+(1+la-2*h*k)*p[1])/4];
+     near(sum(R),v[0],'integrated full diagonal trace matches reduced process');
+     near(sgn(R),v[1],'integrated central difference matches reduced process');
+     near(p[0]+p[1],v[0],'classical probability matches');
+     near(p[0]-p[1],v[1],'classical imbalance matches');
+     test(Math.min(...p)>=-TOL,'nonnegative hidden-state distribution');
+    }
+    probs.push({prob:v[0],signs});histories++;
+   }
+   near(sum(probs.map(r=>r.prob)),1,'entire sign-word law normalized');
+   for(let mask=1;mask<(1<<N);mask++){
+    let indices=[];for(let j=0;j<N;j++)if(mask&(1<<j))indices.push(j);
+    const n=indices.length,odd=n%2,exp=(odd?indices[0]:0)+indices.slice(odd).reduce((s,x,i,A)=>i%2?s+x-A[i-1]-1:s,0);
+    const explicit=probs.reduce((s,r)=>s+r.prob*indices.reduce((p,j)=>p*r.signs[j],1),0);
+    near(explicit,k**n*la**exp*(odd?delta:1),'exact arbitrary-order sign moment');
+    momentChecks++;
+   }
+  }
+  const q=k*k;
+  const pos=(q+q*la)/(1+q),neg=(q-q*la)/(1-q);
+  near(pos-neg,2*q*(la-q)/(1-q*q),'conditional next-event dependence on older sign');
+  test(la>q,'nonzero observed higher history dependence');
+ }
+ const la=1-(Math.sqrt(2.5)-Math.sqrt(.5))**2/5,k=3*.5/8;
+ near(k*k,.03515625,'nearest-neighbor stationary correlation');
+ near(-1/Math.log(la),6.031274428495133,'event-index e-folding');
+ counts.fullFineSignHistories=histories;counts.allOrderSignMomentControls=momentChecks;
+}
+
+
+
+// Full fine ray law: exact Haar tensor score insertion, universal unread-gap
+// scale and a collective fourth-order relation invisible to all pair scores.
+{
+ const d=4,pauli=[[[C(1),C()],[C(),C(1)]],sig([1,0,0]),sig([0,1,0]),sig([0,0,1])],
+ kron=(A,B)=>A.flatMap(row=>B.map(br=>row.flatMap(x=>br.map(y=>mul(x,y))))),
+ J=kron(pauli[0],pauli[0]),A=kron(pauli[1],pauli[3]),B=kron(pauli[1],pauli[0]),F=kron(pauli[2],pauli[3]),G=kron(pauli[2],pauli[0]),
+ perm=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+ const trace=X=>X.reduce((s,row,i)=>add(s,row[i]),C()),zero=()=>J.map(row=>row.map(()=>C()));
+ const timesC=(X,z)=>X.map(row=>row.map(x=>mul(x,z)));
+ const matrixClose=(X,Y,msg)=>X.forEach((row,i)=>row.forEach((x,j)=>{near(x[0],Y[i][j][0],msg);near(x[1],Y[i][j][1],msg)}));
+ const haar3=(i1,i2,i3,j1,j2,j3)=>perm.reduce((n,p)=>n+([i1,i2,i3].every((x,i)=>x===[j1,j2,j3][p[i]])?1:0),0)/(d*(d+1)*(d+2));
+ function independentQ3(X,R){
+  const Y=zero();
+  for(let i=0;i<d;i++)for(let j=0;j<d;j++)for(let a=0;a<d;a++)for(let b=0;b<d;b++)for(let k=0;k<d;k++)for(let l=0;l<d;l++){
+   const w=haar3(b,i,l,a,k,j);
+   if(w)Y[i][j]=add(Y[i][j],sc(mul(X[a][b],R[k][l]),w));
+  }
+  return Y;
+ }
+ let tested=0;
+ for(const eta0 of [.02,.1,.5,.8,1]){
+  const bb=Math.sqrt(1-eta0),cc=Math.sqrt(1+3*eta0)-bb,
+  la=1-cc**2/5,L=bb*cc/20+cc**2/120,M=cc**2/120,g=eta0/5;
+  near(2*L+4*M,g,'trace-score coefficient');
+  const apply=(X,R)=>mAdd(mSc(mAdd(mMul(X,R),mMul(R,X)),L),mSc(mAdd(timesC(X,trace(R)),timesC(J,trace(mMul(X,R)))),M));
+  for(const X of [A,B,F,G])for(const R of [mSc(J,.25),A,B,F,G,mSc(mAdd(J,mSc(G,.3)),.25)]){
+   const direct=mAdd(mSc(mAdd(mMul(X,R),mMul(R,X)),bb*cc/20),mSc(independentQ3(X,R),cc**2));
+   matrixClose(apply(X,R),direct,'independent Haar tensor integral agrees');tested++;
+  }
+  for(const X of [A,B,F,G])for(const Y of [A,B,F,G]){
+   const t=trace(mMul(X,Y))[0];near(t,X===Y?4:0,'orthogonal native score modes');
+   for(const gap of [0,1,3,8]){
+    const R=apply(X,mSc(J,.25)),U=mSc(R,la**gap);
+    near(trace(apply(Y,U))[0],la**gap*g*g*t/4,'one-scale full-score two-point moment');
+   }
+  }
+  for(const gaps of [[0,0,0],[1,0,2],[3,2,1]]){
+   const evolve=(R,n)=>mAdd(mSc(R,la**n),timesC(J,sc(trace(R),(1-la**n)/4)));
+   const path=xs=>trace(xs.reduce((R,X,i)=>apply(X,i?evolve(R,gaps[i-1]):R),mSc(J,.25)))[0];
+   near(path([A,B,F,G]),4*g*g*L*L*la**gaps.reduce((a,b)=>a+b,0),'nonzero collective four-score moment');
+   near(path([A,F,B,G]),0,'reordering removes collective four-score moment');
+  }
+ }
+ near(4*.1*.1*(Math.sqrt(.5)*(Math.sqrt(2.5)-Math.sqrt(.5))/20+(Math.sqrt(2.5)-Math.sqrt(.5))**2/120)**2,1/18000,'half-strength collective fourth moment');
+ counts.independentHaarTensorMapControls=tested;
+}
+
+
+
+// Reconnect old four-ray geometry with the inherited fine likelihood itself.
+// Exact unordered triple density and recovered unequal six-overlap witnesses.
+{
+ const d=4,J=Array.from({length:d},(_,i)=>Array.from({length:d},(_,j)=>C(i===j?1:0)));
+ const tr=X=>X.reduce((s,row,i)=>add(s,row[i]),C());
+ const conj=z=>[z[0],-z[1]],abs2=z=>z[0]**2+z[1]**2,div=(z,t)=>sc(z,1/t);
+ const pairs=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]],rs=[.502,.505,.508,.511,.514,.517],ph=[C(1),C(1),C(1),C(0,-1),C(0,1),C(0,-1)];
+ function gram(winding){
+  const R=J.map(row=>row.map(z=>[...z]));
+  pairs.forEach(([i,j],k)=>{R[i][j]=sc(winding?ph[k]:C(1),rs[k]);R[j][i]=conj(R[i][j]);});
+  return R;
+ }
+ const H=gram(true).map((row,i)=>row.map((z,j)=>i===j?C():ph[pairs.findIndex(([a,b])=>a===Math.min(i,j)&&b===Math.max(i,j))] ? div(z,rs[pairs.findIndex(([a,b])=>a===Math.min(i,j)&&b===Math.max(i,j))]):C()));
+ const H2=mMul(H,H);
+ H2.forEach((row,i)=>row.forEach((z,j)=>{near(z[0],i===j?3:0,'conference square real');near(z[1],0,'conference square imaginary')}));
+ const R0=gram(false),R1=gram(true);
+ // Cholesky G=LL†; vectors are columns of L†. Positive diagonal verifies witnesses.
+ function chol(G){
+  const L=G.map(row=>row.map(()=>C()));
+  for(let i=0;i<d;i++)for(let j=0;j<=i;j++){
+   let z=G[i][j];for(let k=0;k<j;k++)z=add(z,sc(mul(L[i][k],conj(L[j][k])),-1));
+   if(i===j){test(z[0]>0,'strictly positive Gram pivot');near(z[1],0,'real Gram pivot');L[i][j]=C(Math.sqrt(z[0]));}
+   else L[i][j]=div(z,L[j][j][0]);
+  }
+  return dag(L);
+ }
+ const V0=chol(R0),V1=chol(R1),projectors=V=>Array.from({length:d},(_,i)=>V.map(row=>V.map(col=>mul(row[i],conj(col[i])))));
+ const Q0=projectors(V0),Q1=projectors(V1);
+ for(const [i,j] of pairs)near(tr(mMul(Q0[i],Q0[j]))[0],tr(mMul(Q1[i],Q1[j]))[0],'matched six pairwise strengths');
+ const cycle=(R,i,j,k)=>mul(mul(R[i][j],R[j][k]),R[k][i]),angle=z=>Math.atan2(z[1],z[0]);
+ for(const [R,w] of [[R0,0],[R1,1]]){
+  const theta=angle(cycle(R,1,2,3))-angle(cycle(R,0,2,3))+angle(cycle(R,0,1,3))-angle(cycle(R,0,1,2));
+  near(theta/(2*Math.PI),w,'reconstructed historical winding class');
+ }
+ const triples=[[0,1,2],[0,1,3],[0,2,3],[1,2,3]],perms=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+ let n=0;
+ for(const strength of [.02,.1,.5,.9,1]){
+  const bb=Math.sqrt(1-strength),cc=Math.sqrt(1+3*strength)-bb,B=bb*bb,e=d*strength,K=Q=>mAdd(mSc(J,bb),mSc(Q,cc));
+  function z(Q,[i,j,k]){
+   const U=mMul(mMul(K(Q[k]),K(Q[j])),K(Q[i]));
+   return tr(mMul(U,dag(U)))[0]/d;
+  }
+  for(const triple of triples){
+   let total0=0,total1=0;
+   for(const p of perms){
+    const [i,j,k]=p.map(a=>triple[a]),pij=abs2(R0[i][j]),pjk=abs2(R0[j][k]),pik=abs2(R0[i][k]);
+    const formula=R=>(d*B**2+2*B**2*e+B*e**2*(pij+pjk+pik)+e**2*cc**2*pij*pjk+2*bb*cc*e**2*cycle(R,i,j,k)[0])/d;
+    const z0=z(Q0,[i,j,k]),z1=z(Q1,[i,j,k]);
+    near(z0,formula(R0),'native triple density closed formula W0');
+    near(z1,formula(R1),'native triple density closed formula W1');
+    near(z0-z1,2*bb*cc*e**2*cycle(R0,i,j,k)[0]/d,'matched-pair winding witness density difference');
+    if(strength<1)test(z0>z1,'nonsharp direct likelihood distinguishes reconstructed winding witnesses');
+    else near(z0,z1,'sharp fine sequence loses triple phase signature');
+    total0+=z0;total1+=z1;n++;
+   }
+   near((total0-total1)/6,2*bb*cc*e**2*cycle(R0,...triple)[0]/d,'unordered triple density contrast');
+  }
+ }
+ counts.recognizedGeometryFineDensityControls=n;
+}
+
+
+
+// Unordered full four-ray law distinguishes phase geometry even when every
+// pair and every ordered triple fine density match. Gram determinant identity.
+{
+ const d=4, J=Array.from({length:d},(_,i)=>Array.from({length:d},(_,j)=>C(i===j?1:0)));
+ const tr=X=>X.reduce((s,row,i)=>add(s,row[i]),C()),conj=z=>[z[0],-z[1]],abs2=z=>z[0]**2+z[1]**2;
+ const pairs=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]],r0=[.502,.505,.508,.511,.514,.517],
+ ph0=[C(1),C(1),C(1),C(0,1),C(0,1),C(0,1)],ph1=[C(1),C(1),C(1),C(0,-1),C(0,1),C(0,-1)];
+ const perms=A=>A.length?A.flatMap(x=>perms(A.filter(y=>x!==y)).map(p=>[x,...p])):[[]];
+ const p4=perms([0,1,2,3]),cycles=[[0,1,2,3],[0,1,3,2],[0,2,1,3]],triples=[[0,1,2],[0,1,3],[0,2,3],[1,2,3]];
+ const loop=(R,inds)=>inds.reduce((z,x,i)=>mul(z,R[x][inds[(i+1)%inds.length]]),C(1));
+ const sum4=R=>cycles.reduce((s,c)=>s+loop(R,c)[0],0);
+ function gram(scale,phase){
+  const R=J.map(row=>row.map(z=>[...z]));
+  pairs.forEach(([i,j],k)=>{R[i][j]=sc(phase[k],r0[k]*scale);R[j][i]=conj(R[i][j]);});
+  return R;
+ }
+ function chol(G){
+  const L=G.map(row=>row.map(()=>C()));
+  for(let i=0;i<d;i++)for(let j=0;j<=i;j++){
+   let z=G[i][j];for(let k=0;k<j;k++)z=add(z,sc(mul(L[i][k],conj(L[j][k])),-1));
+   if(i===j){test(z[0]>0,'four-ray full-rank Gram pivot');near(z[1],0,'real pivot');L[i][j]=C(Math.sqrt(z[0]));}
+   else L[i][j]=sc(z,1/L[j][j][0]);
+  }
+  return {V:dag(L),det:L.reduce((s,row,i)=>s*abs2(row[i]),1)};
+ }
+ const projectors=V=>Array.from({length:d},(_,i)=>V.map(row=>V.map(col=>mul(row[i],conj(col[i])))));
+ let n=0;
+ for(const scale of [.4,.6,.7]){
+  const R0=gram(scale,ph0),R1=gram(scale,ph1),a=chol(R0),b=chol(R1),Q0=projectors(a.V),Q1=projectors(b.V),delta4=sum4(R0)-sum4(R1);
+  test(delta4>0,'four-cycle contrast');near(a.det-b.det,-2*delta4,'Gram volume difference determined by four cycles');
+  for(const [i,j] of pairs)near(abs2(R0[i][j]),abs2(R1[i][j]),'all pair overlaps matched');
+  for(const t of triples)near(loop(R0,t)[0],loop(R1,t)[0],'all real triangular invariants matched');
+  for(const [R,w] of [[R0,0],[R1,1]]){
+   const arg=t=>Math.atan2(loop(R,t)[1],loop(R,t)[0]);
+   const W=(arg([1,2,3])-arg([0,2,3])+arg([0,1,3])-arg([0,1,2]))/(2*Math.PI);
+   near(W,w,'matched real triangle winding distinction');
+  }
+  for(const eta0 of [.01,.1,.5,.8,1]){
+   const bb=Math.sqrt(1-eta0),cc=Math.sqrt(1+3*eta0)-bb,e=d*eta0,K=Q=>mAdd(mSc(J,bb),mSc(Q,cc));
+   function z(Q,w){
+    const U=w.reduce((A,i)=>mMul(K(Q[i]),A),J);
+    return tr(mMul(U,dag(U)))[0]/d;
+   }
+   for(const t of triples)for(const p of perms(t))near(z(Q0,p),z(Q1,p),'every ordered triple density matches');
+   let z0=0,z1=0;
+   for(const [i,j,k,l] of p4){
+    const a0=z(Q0,[i,j,k,l]),a1=z(Q1,[i,j,k,l]);
+    const diff=(loop(R0,[i,l,k,j])[0]+loop(R0,[i,j,l,k])[0])-(loop(R1,[i,l,k,j])[0]+loop(R1,[i,j,l,k])[0]);
+    near(a0-a1,2*bb**2*cc**2*e**2*diff/d,'ordered four-density cycle contrast');
+    z0+=a0;z1+=a1;n++;
+   }
+   const expected=4*bb**2*cc**2*e**2*delta4/(3*d);
+   near((z0-z1)/24,expected,'unordered all-four density contrast');
+   near((z0-z1)/24,-2*bb**2*cc**2*e**2*(a.det-b.det)/(3*d),'unordered likelihood versus Gram determinant');
+   if(scale===.6&&eta0===.5)near(expected,.017787806021594327,'historical ratio scaled four-density gap');
+   if(eta0<1)test(expected>0,'nonsharp phase-sensitive fourth density');
+  }
+ }
+ counts.allFourUnorderedGeometryDensityControls=n;
+}
+
+
+
+// Fixed-strength root law: no uniform lower event-overlap floor, despite
+// nontrivial one-step retention of the current quantum state.
+{
+ const epsilons=[.001,.05,.25,.5,.95],strengths=[0,.01,.1,.5,.9,1];
+ const F=x=>1-(1-x)**3,mu=x=>1.5*x*x-2*x**3+.75*x**4;
+ let tests=0;
+ for(const eta0 of strengths)for(const eps of epsilons){
+  const f=F(eps),m=mu(eps),floor=(1-eta0)*f+4*eta0*m;
+  test(floor>0,'strictly positive low-overlap conditional floor even sharp');
+  for(const x of [0,.1,.5,.9,1]){
+   const p=(1-eta0)*f+4*eta0*(x*m+(1-x)*(f-m)/3);
+   test(p>=floor-TOL&&p<=1+TOL,'conditional weak-overlap probability bound');
+   if(x===1)near(p,floor,'sharp attained floor');
+   tests++;
+  }
+ }
+ near(.5*F(.25)+2*mu(.25),.419921875,'inherited half strength low overlap below .5 amplitude');
+ near(4*mu(.25),.26171875,'sharp lowest-overlap probability');
+ for(const eta0 of [.01,.1,.5,.9]){
+  const b=Math.sqrt(1-eta0),a=Math.sqrt(1+3*eta0),c=a-b,min=4*a*b/(a+b)**2,t=b/(a+b);
+  const overlap=x=>(b+c*x)**2/(b*b+4*eta0*x);
+  near(overlap(t),min,'one-step pure-state retention optimum');
+  for(let i=0;i<=100;i++)test(overlap(i/100)>=min-TOL,'one-step fidelity lower bound');
+  for(const delta of deltas[3]){
+   const w=(1+delta)/2,initial=[[w,0,0],[0,1-w,0],[0,0,0]],r=[Math.SQRT1_2,0,Math.SQRT1_2];
+   const K=r.map((v,i)=>r.map((u,j)=>c*v*u+(i===j?b:0)));
+   const m=(X,Y)=>X.map(row=>Y[0].map((_,j)=>row.reduce((s,x,k)=>s+x*Y[k][j],0)));
+   let X=m(m(K,initial),K);
+   for(let n=0;n<7;n++){
+    const P=(X[0][0]+X[1][1])/(X[0][0]+X[1][1]+X[2][2]),A=w*(b+c/2)**2+(1-w)*b*b,C0=w*(c/2)**2;
+    const predicted=A/(A+C0*(a/b)**(2*n));
+    near(P,predicted,'old support population under repeated root rays');
+    if(eta0===.5&&delta===deltas[3][2]&&n===5)near(P,.00312183960786881,'archived extreme source old support after six events');
+    const diag=[b,b,a];X=X.map((row,i)=>row.map((v,j)=>v*diag[i]*diag[j]));
+   }
+  }
+ }
+ near(4*Math.sqrt(2.5)*Math.sqrt(.5)/(Math.sqrt(2.5)+Math.sqrt(.5))**2,.8541019662496844,'half-strength local fidelity guarantee');
+ // Direct independent determinant expansion, not a rescaling of the claimed answer.
+ const pairs=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]],rv=[.3012,.303,.3048,.3066,.3084,.3102];
+ const phases0=[C(1),C(1),C(1),C(0,1),C(0,1),C(0,1)],phases1=[C(1),C(1),C(1),C(0,-1),C(0,1),C(0,-1)];
+ const perm=p=>p.length?p.flatMap(x=>perm(p.filter(y=>y!==x)).map(a=>[x,...a])):[[]];
+ const ps=perm([0,1,2,3]);
+ function detScaled(s,ph){
+  const A=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(i===j?1:0)));
+  pairs.forEach(([i,j],k)=>{A[i][j]=sc(ph[k],s*rv[k]);A[j][i]=[A[i][j][0],-A[i][j][1]]});
+  return ps.reduce((sum,p)=>{let inv=0;for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)if(p[i]>p[j])inv++;return sum+(inv%2?-1:1)*p.reduce((z,j,i)=>mul(z,A[i][j]),C(1))[0]},0);
+ }
+ const deltaDet=detScaled(1,phases0)-detScaled(1,phases1);
+ near(deltaDet,-.06985362112473598,'original matched volume contrast');
+ for(const s of [.001,.1,.25,.5,1])near(detScaled(s,phases0)-detScaled(s,phases1),deltaDet*s**4,'independent scaled volume determinant difference');
+ counts.weakOverlapConditionalBoundControls=tests;
+}
+
+
+
+// Two nonparallel preserved pair distinctions block complementary source leakage.
+// Explicit dephasing family tests sharp one-pair counterexample and stability bound.
+{
+ const ns=[];
+ for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){
+  const v=sub(u[i],u[j]),len=Math.hypot(...v);
+  ns.push({i,j,v,len,n:v.map(x=>x/len)});
+ }
+ const n1=ns.find(x=>x.i===0&&x.j===1),n2=ns.find(x=>x.i===2&&x.j===3);
+ const cos=Math.abs(dot(n1.n,n2.n));
+ near(cos,1/Math.sqrt(364),'two disjoint native pair directions almost orthogonal');
+ for(const n of ns){
+  const min= q*n.len/4,inputNorm=alpha*n.len;
+  near(inputNorm/min,4*alpha/q,'native difference full-rank minimum and norm ratio');
+ }
+ const axes=[...ns.map(x=>x.n),[1,0,0],[0,1,0],[0,0,1],[1,1,1].map(x=>x/Math.sqrt(3))];
+ let count=0;
+ for(const axis of axes)for(const r of [0,.001,.01,.1,.25,.5]){
+  const relativeLoss=s=>{
+   const proj=dot(axis,s.n),parallel=axis.map(x=>x*proj),perp=sub(s.n,parallel),out=parallel.map((x,i)=>x+(1-2*r)*perp[i]);
+   return Math.max(0,1-Math.hypot(...out));
+  };
+  const e1=Math.sqrt(8*alpha/q*relativeLoss(n1)),e2=Math.sqrt(8*alpha/q*relativeLoss(n2));
+  const bound=Math.min(1,Math.sqrt((e1*e1+e2*e2)/(1-cos)));
+  for(const s of ns){
+   const ratio=2*Math.sqrt(r*(1-r))*Math.abs(dot(axis,s.n));
+   test(ratio<=bound+TOL,'complement relative distance satisfies two-pair loss bound');
+   count++;
+  }
+  if(axis===axes[0]){
+   near(relativeLoss(n1),0,'one-pair dephasing preserves selected trace distance');
+   if(r===.5)near(2*Math.sqrt(r*(1-r))*Math.abs(dot(axis,n1.n)),1,'one-pair conservative counterexample leaks full distinction');
+  }
+ }
+ // Central-sector dephasing: all native block states unchanged; env depends only on equal central weights.
+ for(const v of u)for(const w of u){
+   near(tracesector(v,1),tracesector(w,1),'identical positive-sector mass');
+   near(tracesector(v,-1),tracesector(w,-1),'identical negative-sector mass');
+ }
+ function tracesector(v,s){const R=mSc(mAdd(I,mSc(sig(v),s===1?p:-q)),.25);return R[0][0][0]+R[1][1][0];}
+ near(Math.sqrt(16*alpha/(q*(1-cos))*.01),.41818717739501815,'one-percent illustrative upper bound');
+
+ // Two conserved pair distances need not protect remaining pair geometry.
+ const normal=cross(n1.n,n2.n),unit=normal.map(x=>x/Math.hypot(...normal));
+ for(const s of ns){
+  const nz=dot(s.n,unit),ratio=Math.sqrt(1-nz*nz+(beta/alpha)**2*nz*nz);
+  if(s===n1||s===n2)near(ratio,1,'two selected required pair distances stay exact');
+  else test(ratio<1,'other pair geometry can contract without complementary marginal leakage');
+ }
+ near(dot(unit,n1.n),0,'normal orthogonal to first pair');
+ near(dot(unit,n2.n),0,'normal orthogonal to second pair');
+
+ counts.twoPairComplementBoundControls=count;
+}
+
+
+
+// Exact two-direction normal form examples: center multiplicity controls
+// the independent normal distinction, including a purely joint center record.
+{
+ const n1=sub(u[0],u[1]),n2=sub(u[2],u[3]),cross0=cross(n1,n2),n=cross0.map(x=>x/Math.hypot(...cross0));
+ const plane=v=>v.map((x,i)=>x-dot(v,n)*n[i]);
+ const f0=(t,k)=>k===0?1:0, f1=(t,k)=>k===0?1-t:t;
+ let count=0;
+ for(const t of [0,.01,.1,.25,.5,.75,.99,1]){
+  const ratio=(p-q+2*q*t)/(p+q);
+  near((Math.abs(p-q*(1-t))+q*t)/(p+q),ratio,'normal retention from two weighted sector states');
+  if(t===0)near(ratio,beta/alpha,'minimum single logical register normal contrast');
+  if(t===1)near(ratio,1,'orthogonal output central records preserve full normal');
+  for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){
+   const v=sub(u[i],u[j]),vPlane=plane(v),dn=dot(v,n),nr=Math.hypot(...vPlane),input=alpha*Math.hypot(...v)/2;
+   const ds=[0,1].reduce((s,k)=>s+Math.sqrt((p*f0(t,k)+q*f1(t,k))**2*nr**2+(p*f0(t,k)-q*f1(t,k))**2*dn**2),0)/4;
+   test(ds<=input+TOL,'output trace distance contractive');
+   if((i===0&&j===1)||(i===2&&j===3))near(ds,input,'both conserved pair distances exact for every record placement');
+   else if(t<1)test(ds<input,'third independent direction not conserved unless center supports orthogonal');
+   if(t===1)near(ds,input,'all original geometry retained with orthogonal central output records');
+   count++;
+  }
+ }
+ // Bell center encoding: both reductions I/2, joint relative sign is perfect.
+ const bp=[Math.SQRT1_2,0,0,Math.SQRT1_2],bm=[Math.SQRT1_2,0,0,-Math.SQRT1_2],
+ proj=v=>v.map(x=>v.map(y=>x*y)),Pp=proj(bp),Pm=proj(bm);
+ const ptr=(A,which)=>Array.from({length:2},(_,i)=>Array.from({length:2},(_,j)=>[0,1].reduce((sum,k)=>sum+(which===0?A[2*i+k][2*j+k]:A[2*k+i][2*k+j]),0)));
+ for(const A of [Pp,Pm])for(const w of [0,1])ptr(A,w).forEach((row,i)=>row.forEach((x,j)=>near(x,i===j?.5:0,'Bell central marginals identical')));
+ const J=Pp.map((row,i)=>row.map((x,j)=>x-Pm[i][j]));
+ const crossExp=(A,B)=>A.reduce((s,row,i)=>s+row.reduce((a,x,j)=>a+x*B[j][i],0),0);
+ near(crossExp(J,Pp),1,'joint central role + perfectly identified');
+ near(crossExp(J,Pm),-1,'joint central role - perfectly identified');
+ for(const v of u){
+  const a=dot(v,n),joint=(p*crossExp(J,Pp)-q*crossExp(J,Pm))*a/2,marg=(p-q)*a/2;
+  near(joint,alpha*a,'joint normal signed expectation restores full contribution');
+  near(marg,beta*a,'logical marginal retains only small normal contribution');
+ }
+ counts.twoDirectionNormalFormPlacementControls=count;
+}
+
+
+
+// Audit: even original centroid preservation on same four-dimensional output
+// does not force local spectral radius gap. One extra local invariant would.
+{
+ const n1=sub(u[0],u[1]),n2=sub(u[2],u[3]),normal=cross(n1,n2),n=normal.map(x=>x/Math.hypot(...normal)),
+ purity0=(1+alpha**2+beta**2)/4,gap0=p*p-q*q;
+ let checks0=0;
+ for(const s of [0,.01,.25,.5,.75,.99,1])for(const v of u){
+  const vn=dot(v,n),vp=v.map((x,i)=>x-vn*n[i]),R=[];
+  for(const z of [1,-1]){
+   const tauP=(1+z*s)/2,tauM=(1-z*s)/2;
+   const sPlane=p*tauP+q*tauM,sNorm=p*tauP-q*tauM;
+   const spin=vp.map((x,i)=>sPlane*x+sNorm*vn*n[i]),A=mSc(mAdd(I,sig(spin)),.25);
+   const cent=mSub(mSc(A,4),I),square=mMul(cent,cent);
+   const rr=(alpha+z*beta*s)**2*(1-vn*vn)+(beta+z*alpha*s)**2*vn*vn;
+   matrixNear(square,mSc(I,rr),'centered local squared radius');
+   const A2=mMul(A,A);
+   R.push({rr,purity:A2[0][0][0]+A2[1][1][0]});
+  }
+  near(R[0].rr-R[1].rr,gap0*s,'local radius gap directly tracks central record distinguishability');
+  near(purity0-R[0].purity-R[1].purity,(1-s*s)*(beta*beta*(1-vn*vn)+alpha*alpha*vn*vn)/4,'single-source local purity deficit');
+  if(s<1)test(purity0>R[0].purity+R[1].purity,'single source local purity not conserved unless central supports separate');
+  else near(purity0,R[0].purity+R[1].purity,'orthogonal center records restore original spectral invariants');
+  checks0++;
+ }
+ near(gap0,.0725,'original R28 squared-radius split');
+ // Bell multiplicity realizes s=0 and fixed centroid; both source outputs are
+ // reproduced by the preceding block computation with tau+ = tau- = I/2.
+ const bplus=[Math.SQRT1_2,0,0,Math.SQRT1_2],bminus=[Math.SQRT1_2,0,0,-Math.SQRT1_2];
+ const W=[bplus,bminus];near(dot(W[0],W[1]),0,'Bell isometric center placement');
+ for(const v of W){
+  near(v[0]**2+v[1]**2,.5,'Bell multiplicity first population');
+  near(v[2]**2+v[3]**2,.5,'Bell multiplicity second population');
+ }
+ counts.localSpectralConservationAuditControls=checks0;
+}
+
+
+
+// Direct type-compatible path through archived v15.11 select_record/pinch
+// and December qutrit consumer's original closure amplitude, with bypass.
+{
+ const J=[[1,0,0],[0,1,0],[0,0,1]],D=[[0,-6,17],[-6,12,-11],[17,-11,-12]],eps=1/144;
+ const add=(A,B)=>A.map((row,i)=>row.map((x,j)=>x+B[i][j])),sc=(A,t)=>A.map(row=>row.map(x=>x*t)),
+ mm=(A,B)=>A.map(row=>B[0].map((_,j)=>row.reduce((s,x,k)=>s+x*B[k][j],0))),
+ tr=A=>A.reduce((s,row,i)=>s+row[i],0),T=A=>A[0].map((_,j)=>A.map(row=>row[j])),
+ proj=v=>J.map((row,i)=>row.map((x,j)=>x-v[i]*v[j]/v.reduce((s,a)=>s+a*a,0))),
+ nearM=(A,B,msg)=>A.forEach((row,i)=>row.forEach((v,j)=>near(v,B[i][j],msg)));
+ const Ps=[[1,0,0],[1,1,0],[1,1,1]].map(proj),B=mm(mm(mm(Ps[0],Ps[2]),Ps[1]),Ps[0]),E=mm(T(B),B);
+ nearM(B,[[0,0,0],[0,.5,-1/3],[0,0,2/3]],'native closure matrix');
+ for(const P of Ps){nearM(mm(P,P),P,'archival event projector');near(tr(mm(P,D)),0,'same initial native event probability');}
+ near(tr(D),0,'traceless matched difference');
+ near(tr(mm(E,D)),0,'exact original closure bypass contrast zero');
+ const rho=[add(sc(J,1/3),sc(D,eps)),add(sc(J,1/3),sc(D,-eps))];
+ for(const R of rho){
+  near(tr(R),1,'normalized original qutrit control');
+  test(R.every((r,i)=>r[i]>r.reduce((s,x,j)=>s+(j===i?0:Math.abs(x)),0)),'positive definite by diagonal dominance');
+  for(const P of Ps)near(tr(mm(P,R)),2/3,'same initial three event probabilities');
+  near(tr(mm(E,R)),29/108,'same original closure absolute weight');
+ }
+ for(let i=0;i<3;i++){
+  const P=Ps[i],Q=add(J,sc(P,-1)),sel=rho.map(R=>mm(mm(P,R),P)),oth=rho.map(R=>mm(mm(Q,R),Q));
+  for(const X of sel)near(tr(X),2/3,'same positive branch weights');
+  nearM(oth[0],oth[1],'other rank-one branch identical');
+  const p1=sel.map(X=>tr(mm(E,X))),p2=sel.map(X=>tr(mm(E,sc(X,3/2)))),p3=sel.map((X,j)=>tr(mm(E,add(X,oth[j]))));
+  const coeff=[0,-1/2,11/6][i];
+  near(p1[0]-p1[1],2*eps*coeff,'unsubnormalized onward closure contrast');
+  near(p2[0]-p2[1],3*eps*coeff,'conditional selected onward closure contrast');
+  near(p3[0]-p3[1],2*eps*coeff,'unread all-outcome onward closure contrast');
+  if(i===2){near(p2[0]-p2[1],11/288,'chosen native P2 conditional gap');near(p3[0]-p3[1],11/432,'chosen native P2 all-outcome gap');}
+ }
+ counts.typeCompatibleQutritEventRelayControls=3;
+}
+
+
+ // Complete real-effect accessibility of original qutrit projectors (two-event span).
+ {
+ const J=[[1,0,0],[0,1,0],[0,0,1]],
+ R=[[[0,0,0],[0,1,0],[0,0,1]],[[1,-1,0],[-1,1,0],[0,0,2]],[[2,-1,-1],[-1,2,-1],[-1,-1,2]]],
+ mm=(A,B)=>A.map(row=>B[0].map((_,j)=>row.reduce((s,x,k)=>s+x*B[k][j],0))),
+ sc=(A,t)=>A.map(r=>r.map(x=>x*t)),T=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ v=A=>[A[0][0],A[1][1],A[2][2],A[0][1],A[0][2],A[1][2]],
+ det=A=>A.length===1?A[0][0]:A[0].reduce((s,x,j)=>s+(-1)**j*x*det(A.slice(1).map(r=>r.filter((_,k)=>k!==j))),0),
+ tr=A=>A.reduce((s,r,i)=>s+r[i],0),diff=(A,B)=>A.map((r,i)=>r.map((x,j)=>x-B[i][j]));
+ const X=mm(mm(R[0],R[1]),R[0]),Y=mm(mm(R[0],R[2]),R[0]);
+ near(det([v(J),...R.map(v),v(X),v(Y)]),-1,'exact integer two-event basis determinant');
+ // Single-event menu is rank four, adding closure gives rank five.
+ const bases=[v(J),...R.map(v)],P=R.map((A,i)=>sc(A,1/(i+1))),B=mm(mm(mm(P[0],P[2]),P[1]),P[0]),E=mm(T(B),B);
+ function minors(M){let n=M.length,N=M[0].length,out=[];
+ function rec(idx,cols){if(cols.length===n){out.push(det(M.map(r=>cols.map(c=>r[c]))));return;}for(let j=idx;j<N;j++)rec(j+1,[...cols,j]);}
+ rec(0,[]);return out;}
+ test(minors(bases).some(x=>x!==0),'single-event effect span rank four');
+ test(minors([...bases,v(sc(E,36))]).some(x=>x!==0),'closure adds fifth independent real effect');
+ const D=[[0,-6,17],[-6,12,-11],[17,-11,-12]];
+ near(tr(mm(sc(X,.5),D))/72,-1/12,'P0 then P1 absolute matched-state gap');
+ near(tr(mm(sc(Y,1/3),D))/72,11/108,'P0 then P2 absolute matched-state gap');
+ // Any word of real Kraus/projector operators has real symmetric effect.
+ const F=[[0,0,0],[0,0,1],[0,-1,0]],ops=[...P,...P.map(A=>diff(J,A)),B];
+ let words=0;function visit(W,depth){const E=mm(T(W),W);
+ near(tr(mm(E,F)),0,'imaginary Hermitian difference invisible to each real word');
+ if(depth===4)return;for(const A of ops){words++;visit(mm(A,W),depth+1);}}
+ visit(J,0);
+ // Canonical real lift direct inverse, no hidden real direction.
+ for(const [a,b,d] of [[.19,-.07,.31],[.1,.2,.6],[.3,0,.5],[.18,.11,.25]]){
+ const L=[[1-a-d,0,0],[0,a,b],[0,b,d]],s=P.map(A=>tr(mm(A,L)));
+ near(s[0],a+d,'canonical trace');near(2*s[1]-1,d,'canonical d recovered');
+ near(1-1.5*s[2],b,'canonical real coherence recovered');
+ near(s[0]-(2*s[1]-1),a,'canonical a recovered');}
+ counts.nativeQutritEffectClosureWordControls=words;
+ }
+
+
+ // Existing complex weak ray plus unchanged real qutrit consumer.
+ {
+ const J=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),conj=A=>A.map(r=>r.map(([x,y])=>C(x,-y))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),traceReal=A=>tr(A)[0],
+ Q=v=>{let n=v.reduce((s,[x,y])=>s+x*x+y*y,0);return v.map(x=>v.map(([y,z])=>sc(mul(x,C(y,-z)),1/n)))},
+ F=J.map((r,i)=>r.map((_,j)=>C(0,i===1&&j===2?1:i===2&&j===1?-1:0))),
+ plus=mAdd(mSc(J,1/3),mSc(F,1/12)),minus=conj(plus),
+ P=[[1,0,0],[1,1,0],[1,1,1]].map(v=>mSub(J,Q(v.map(x=>C(x))))),
+ B=mMul(mMul(mMul(P[0],P[2]),P[1]),P[0]),E=mMul(dag(B),B),
+ ray=Q([C(),C(1),C(0,-1)]),bb=Math.sqrt(.5),aa=Math.sqrt(2),
+ weak=(rho,q)=>{let K=mAdd(mSc(J,bb),mSc(q,aa-bb)),X=mMul(mMul(K,rho),dag(K)),z=traceReal(X);return {z,X,r:mSc(X,1/z)}},
+ read=(rho,e)=>traceReal(mMul(e,rho));
+ const a=weak(plus,ray),b=weak(minus,ray);
+ near(a.z,9/8,'complex ray density plus');near(b.z,7/8,'complex ray density minus');
+ near(a.X[0][0][0],1/6,'fixed anchor weight plus');near(b.X[0][0][0],1/6,'fixed anchor weight minus');
+ near(read(a.r,P[0]),23/27,'real consumer plus');near(read(b.r,P[0]),17/21,'real consumer minus');
+ near(read(a.r,P[0])-read(b.r,P[0]),8/189,'normalized original real effect gap');
+ near(read(a.r,E)-read(b.r,E),29/1701,'normalized original closure gap');
+ near(read(a.X,E)-read(b.X,E),29/288,'joint original closure density contrast');
+ let effects=[J,...P,E,mMul(mMul(P[0],P[1]),P[0]),mMul(mMul(P[0],P[2]),P[0])];
+ let rays=[ray,conj(ray),Q([C(1),C(1,2),C(-2,1)]),Q([C(1,-1),C(2),C(1,1)]),Q([C(1),C(),C()])];
+ let n=0;
+ function visit(r,s,z,w,depth){
+  near(z,w,'paired cumulative likelihood identical');
+  for(let i=0;i<3;i++)for(let j=0;j<3;j++){near(r[i][j][0],s[i][j][0],'paired real components');near(r[i][j][1],-s[i][j][1],'paired imaginary components');}
+  for(const e of effects)near(z*read(r,e),w*read(s,e),'paired joint scalar and real read density');
+  if(depth===3)return;for(const q of rays){const A=weak(r,q),B=weak(s,conj(q));near(A.z,B.z,'paired individual branch likelihoods');n++;visit(A.r,B.r,z*A.z,w*B.z,depth+1);}
+ }
+ visit(plus,minus,1,1,0);
+ for(const e of effects){near(read(a.X,e)+read(weak(plus,conj(ray)).X,e),read(b.X,e)+read(weak(minus,conj(ray)).X,e),'conjugate bin exact cancellation');}
+ counts.weakQutritConjugateHistoryControls=n;
+ }
+
+ // Exact archived projector loop itself produces oriented spectral-ray candidates;
+ // same-carrier closure state from maximally mixed pin supplies the test input.
+ {
+ const J=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),
+ vec=[[1,0,0],[1,1,0],[1,1,1]].map(v=>v.map(x=>x/Math.hypot(...v))),
+ outer=(v,w)=>v.map(x=>w.map(y=>C(x*y))),P=vec.map(v=>mSub(J,outer(v,v))),
+ rotation=(v,w)=>{const A=mSub(outer(w,v),outer(v,w));return mAdd(mAdd(J,A),mSc(mMul(A,A),1/(1+dot(v,w))));},
+ H=mMul(mMul(rotation(vec[2],vec[0]),rotation(vec[1],vec[2])),rotation(vec[0],vec[1])),
+ O=mSc(mSub(H,dag(H)).map(r=>r.map(x=>mul(x,C(0,-1)))),1/(2*Math.sin(Math.PI/12))),
+ F=J.map((r,i)=>r.map((_,j)=>C(0,i===1&&j===2?1:i===2&&j===1?-1:0))),
+ near3=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>x.forEach((e,k)=>near(e,B[i][j][k],s)))),
+ tr=A=>A.reduce((s,r,i)=>s+r[i][0],0),
+ prob=(R,E)=>tr(mMul(R,E)),
+ conj=A=>A.map(r=>r.map(([x,y])=>C(x,-y)));
+ near3(O,F,'archived loop orientation is exactly imaginary direction');
+ near3(mMul(O,O),P[0],'orientation square equals active support');
+ const Qp=mSc(mAdd(mMul(O,O),O),.5),Qm=mSc(mSub(mMul(O,O),O),.5);
+ near3(mMul(Qp,Qp),Qp,'positive holonomy spectral ray');
+ near3(mMul(Qm,Qm),Qm,'negative holonomy spectral ray');
+ near3(conj(Qp),Qm,'reversed holonomy ray');
+ near3(mAdd(Qp,Qm),P[0],'no outside ray supplied');
+ const B=mMul(mMul(mMul(P[0],P[2]),P[1]),P[0]),E=mMul(dag(B),B),X=mSc(mMul(B,dag(B)),1/3),z0=tr(X),R=mSc(X,1/z0);
+ near(z0,29/108,'actual branch from mixed pin');
+ near3(R,[[C(),C(),C()],[C(),C(13/29),C(-8/29)],[C(),C(-8/29),C(16/29)]],'actual original closure normalized state');
+ const weak=(r,q)=>{const K=mSc(mAdd(J,q),1/Math.sqrt(2)),X=mMul(mMul(K,r),dag(K)),z=tr(X);return {z,X,r:mSc(X,1/z)}};
+ let a=weak(R,Qp),b=weak(R,Qm);
+ near(a.z,5/4,'same prepared plus weak density');near(b.z,5/4,'same prepared minus weak density');
+ near3(a.r,conj(b.r),'conjugate generated outputs');
+ near(prob(a.r,E),prob(b.r,E),'real closure bypass zero');
+ const aa=weak(a.r,Qp),ba=weak(b.r,Qp),ab=weak(a.r,Qm),bb=weak(b.r,Qm);
+ near(aa.z,17/10,'same positive reference after plus');near(ba.z,4/5,'same positive reference after minus');
+ near(prob(aa.r,E)-prob(ba.r,E),-225/3944,'conditional real closure gap with historical reference');
+ near(prob(aa.X,E)-prob(ba.X,E),29/80,'absolute joint branch density gap with historic reference');
+ near(prob(ab.r,E)-prob(bb.r,E),225/3944,'reverse reference flips conditional contrast');
+ near(prob(ab.X,E)-prob(bb.X,E),-29/80,'reverse reference flips joint density contrast');
+ const pin=(r)=>mAdd(mAdd(mMul(mMul(Qp,r),Qp),mMul(mMul(Qm,r),Qm)),mMul(mMul(mSub(J,P[0]),r),mSub(J,P[0])));
+ near3(pin(R),mSc(P[0],.5),'original nonselective spectral descent loses real anisotropy');
+ const pi=weak(pin(R),Qp),mi=weak(pin(R),Qm);
+ near(prob(weak(pi.r,Qp).r,E)-prob(weak(mi.r,Qp).r,E),0,'nonselective descent removes conditional downstream contrast');
+ counts.holonomyGeneratedRayControls=1;
+ }
+
+
+ // Native closure orientations have overlapping (indeed identical) supports.
+ {
+ const M=[[.5,-1/3],[0,2/3]],T=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ sc=(A,t)=>A.map(r=>r.map(x=>x*t)),tr=A=>A.reduce((s,r,i)=>s+r[i],0),
+ diff=(A,B)=>A.map((r,i)=>r.map((x,j)=>x-B[i][j])),det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],
+ G=mm(M,T(M)),K=mm(T(M),M),X=sc(G,1/3),Y=sc(K,1/3);
+ near(tr(X),29/108,'forward closure weight');near(tr(Y),29/108,'reverse closure weight');
+ near(det(X),1/81,'forward full-rank active output');near(det(Y),1/81,'reverse full-rank active output');
+ const D=diff(X,Y);
+ near(D[0][0],1/27,'canonical orientation difference diagonal');near(D[0][1],-1/54,'canonical orientation difference real cross');
+ const dist=Math.sqrt(D[0][0]**2+D[0][1]**2);near(dist,Math.sqrt(5)/54,'canonical single-copy trace distance');
+ const R=sc(X,1/tr(X)),S=sc(Y,1/tr(Y)),Delta=diff(R,S);
+ near(Math.sqrt(Delta[0][0]**2+Delta[0][1]**2),2*Math.sqrt(5)/29,'selected branch trace distance');
+ const E1=[[.5,0],[0,1]],E2=[[2/3,-1/3],[-1/3,2/3]];
+ near(tr(mm(E1,D)),-1/54,'original P1 canonical contrast');near(tr(mm(E2,D)),1/81,'original P2 canonical contrast');
+ near(tr(mm(E1,Delta)),-2/29,'original P1 selected contrast');near(tr(mm(E2,Delta)),4/87,'original P2 selected contrast');
+ const gamma=4/9;
+ for(let k=0;k<5;k++){const n=11+24*k,m=n+2,a=gamma**n,b=gamma**m;
+ test(a>b&&b>0&&a<1,'both reverse residues have same nonzero supports');
+ test(Math.sin(-n*Math.PI/12)<0&&Math.sin(-m*Math.PI/12)>0,'opposite cumulative holonomy orientation');
+ near((a-b)/a,65/81,'relative reverse branch distance coefficient');
+ near((a-b)/(gamma**n),1-gamma**2,'anchor read saturates reverse-history trace distance');
+ }
+ near((4/9)**11*65/81,0.00010725576344807477,'opposite residue first pair exact probability gap');
+ counts.orientationDecoderSupportPairs=6;
+ }
+
+
+ // Original stopped writer, reverse order matched by actual failure label.
+ {
+ const I=[[1,0,0],[0,1,0],[0,0,1]],J=[[0,0],[1,0],[0,1]],P=[[1,0,0],[1,1,0],[1,1,1]].map(v=>I.map((r,i)=>r.map((x,j)=>x-v[i]*v[j]/v.reduce((s,q)=>s+q*q,0)))),
+ sub=(A,B)=>A.map((r,i)=>r.map((x,j)=>x-B[i][j])),Q=P.map(A=>sub(I,A)),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),T=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),norm2=A=>A.flat().reduce((s,x)=>s+x*x,0),dprod=(a,b)=>a.flat().reduce((s,x,j)=>s+x*b.flat()[j],0),
+ det=A=>A.length===1?A[0][0]:A[0].reduce((s,x,j)=>s+(-1)**j*x*det(A.slice(1).map(r=>r.filter((_,k)=>k!==j))),0);
+ const Bp=mm(mm(mm(P[0],P[2]),P[1]),J),Bm=mm(mm(mm(P[0],P[1]),P[2]),J),
+ Fp=[mm(Q[1],J),mm(mm(Q[2],P[1]),J),mm(mm(mm(Q[0],P[2]),P[1]),J)].flat(),
+ Fm=[mm(mm(Q[1],P[2]),J),mm(Q[2],J),mm(mm(mm(Q[0],P[1]),P[2]),J)].flat(),
+ L=[[1/3,-2/3],[1,1]],Vp=[...Bp,...Fp],Vm=[...Bm,...Fm];
+ near(det(L),1,'invertible path change on full raw loss support');
+ nearM(Fm,mm(Fp,L),'reversed loss same support identity');
+ nearM(mm(T(Vp),Vp),[[1,0],[0,1]],'forward stopped writer isometry');nearM(mm(T(Vm),Vm),[[1,0],[0,1]],'reverse stopped writer isometry');
+ const G=mm(T(Vp),Vm);nearM(G,[[2/3,-1/3],[1/9,7/9]],'full coherent cross overlap');
+ nearM(mm(T(G),G),[[37/81,-11/81],[-11/81,58/81]],'coherent principal angle Gram');
+ near(1-norm2(G)/2,67/162,'exact positive reverse herald outside original forward joint support');
+ test((95+5*Math.sqrt(37))/162<1,'two complete stopped supports have no intersection');
+ for(const W of [Vp,Vm]){
+ const blocks=Array.from({length:4},(_,i)=>W.slice(3*i,3*i+3)),gp=blocks.map(A=>blocks.map(B=>36*dprod(A,B))),integer=gp.map(r=>r.map(Math.round));
+ nearM(gp,integer,'integer pointer Gram entries');
+ near(det(integer),W===Vp?28512:24624,'pointer marginal full rank integer determinant');
+ const probs=[0,1,2,3].map(k=>integer.reduce((s,r,i)=>s+r.reduce((t,x,j)=>t+x*Math.cos((j-i)*k*Math.PI/2),0),0)/288);
+ const expected=W===Vp?[1/4,41/144,13/72,41/144]:[1/4,29/144,25/72,29/144];
+ probs.forEach((v,i)=>near(v,expected[i],'original generic Fourier helper four-label probabilities'));
+ }
+ counts.stoppedOrientationCustodyControls=2;
+ }
+
+
+ // Use exact existing Fourier helper and old receiver's original K1=Q1 P0.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ phase=[[1,0],[0,-1],[-1,0],[0,1]],
+ norm=A=>A.flat(2).reduce((s,x)=>s+x*x,0),
+ amp=(V,k,ids=[0,1,2,3])=>V[0].map((r,i)=>r.map((_,j)=>[0,1].map(c=>ids.reduce((s,m)=>s+V[m][i][j]*phase[(k*m)%4][c],0)))),
+ P0=[[0,0,0],[0,1,0],[0,0,1]],Q1=[[.5,.5,0],[.5,.5,0],[0,0,0]],P1=[[.5,-.5,0],[-.5,.5,0],[0,0,1]],Q0=[[1,0,0],[0,0,0],[0,0,0]],
+ mult=(A,B)=>A.map(r=>B[0].map((_,j)=>[0,1].map(c=>r.reduce((s,x,k)=>s+x*B[k][j][c],0)))),
+ read=Z=>mult(Q1,mult(P0,Z)),back=Z=>mult(Q0,mult(P1,Z)),
+ prob=Z=>norm(Z)/288;
+ let values=[];
+ for(const V of [vp,vm]){
+  const joint=[0,1,2,3].map(k=>prob(read(amp(V,k)))),expected=V===vp?[1/16,17/288,0,17/288]:[1/16,5/288,1/18,5/288];
+  joint.forEach((v,i)=>near(v,expected[i],'original Fourier+K1 joint distribution'));
+  near(joint.reduce((s,x)=>s+x,0),V===vp?13/72:11/72,'forgetting Fourier label retains only statistical contrast');
+  const deph=prob(read(amp(V,2,[0])))+prob(read(amp(V,2,[1,2,3])));
+  near(deph,13/288,'survivor loss dephasing removes exact gap');
+  near(prob(back(amp(V,2))),V===vp?1/72:0,'two existing reverse diagnostic projectors');
+  near(prob(amp(V,2)),V===vp?13/72:25/72,'alternating Fourier weight');
+  values.push(joint[2]);
+ }
+ near(values[1]/(25/72),4/25,'reverse conditional K1 probability');
+ const z=read(amp(vm,2));
+ for(const [i,j] of [[0,0],[0,1],[1,0],[1,1]]){
+  const entry=z.reduce((s,r)=>s+r[i][0]*r[j][0]+r[i][1]*r[j][1],0)/144;
+  near(entry,1/18,'rank-one logical conclusive effect');
+ }
+ near(norm(read(amp(vp,2))),0,'zero forward operator on all inputs');
+ counts.nativeFourierStoppedOrientationControls=8;
+ }
+
+
+ // Original writer phase_gauge applied to the §48 exact conclusive read.
+ {
+ const plus=[[3,-2],[3,0],[0,2]],minus=[[3,0],[1,-2],[2,2]],phase=x=>C(Math.cos(x),Math.sin(x)),
+ prob=(rows,a,b,k=2)=>{const ds=[C(1),phase(a),phase(b)];let r=[0,1].map(j=>rows.reduce((s,row,i)=>add(s,sc(mul(ds[i],phase(-k*i*Math.PI/2)),row[j])),C()));return r.reduce((s,x)=>s+x[0]**2+x[1]**2,0)/576;};
+ for(let j=0;j<24;j++)for(let k=0;k<24;k++){
+  let a=j*Math.PI/12,b=k*Math.PI/12,A=Math.cos(a),B=Math.cos(b),C0=Math.cos(b-a),f=prob(plus,a,b),r=prob(minus,a,b);
+  near(f,(26-18*A-8*B)/576,'exact forward phase-dependent probability');
+  near(r,(22-6*A+12*B+4*C0)/576,'exact reverse phase-dependent probability');
+  near(r-f,(-1+3*A+5*B+C0)/144,'exact common-phase contrast');
+  near([0,1,2,3].reduce((s,l)=>s+prob(plus,a,b,l),0),13/72,'unread Fourier invariant forward');
+  near([0,1,2,3].reduce((s,l)=>s+prob(minus,a,b,l),0),11/72,'unread Fourier invariant reverse');
+ }
+ near(prob(plus,Math.PI/2,Math.PI/2),13/288,'coherent common loss phase counterexample forward');
+ near(prob(minus,Math.PI/2,Math.PI/2),13/288,'coherent common loss phase counterexample reverse');
+ for(let j=0;j<2;j++){
+  near(plus[0][j]-plus[1][j]+plus[2][j],0,'forward K1 pointer null relation');
+  near(minus[0][j]-minus[1][j]-minus[2][j],0,'reverse K1 pointer null relation');
+ }
+ const L=[[1/3,0],[1,1]], // exact relation under pointer sign flip computed below directly
+ A=plus.map(r=>r.slice()),B=minus.map((r,i)=>r.map(x=>i===2?-x:x));
+ // The two rank-two ranges coincide after flipping third pointer coordinate.
+ // Solve from rows 1 and 2: A1 * X = B1, A2 * X = B2.
+ const X=[[1/3,-2/3],[-1,-1]];
+ near(X[0][0]*X[1][1]-X[0][1]*X[1][0],-1,'invertible K1 postselected range relation');
+ for(let i=0;i<3;i++)for(let j=0;j<2;j++)near(A[i].reduce((s,x,k)=>s+x*X[k][j],0),B[i][j],'gauge-flipped pointer support equality');
+ counts.writerGaugePhaseGridControls=576;
+ }
+
+
+ // Two successive stopped records on the same carrier, common fixed forward continuation.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ P0=[[0,0,0],[0,1,0],[0,0,1]],P1=[[1,-1,0],[-1,1,0],[0,0,2]],Q2=[[1,1,1],[1,1,1],[1,1,1]],K2=mm(mm(Q2,P1),P0),
+ norm=A=>A.flat().reduce((s,x)=>s+x*x,0),prod=(A,B)=>A.flat().reduce((s,x,i)=>s+x*B.flat()[i],0),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),
+ A=(V)=>mm(K2,mm(vp[2],V[0].slice(1))),B=(V)=>mm(K2,mm(vp[0],V[2].slice(1))),
+ af=A(vp),bf=B(vp),ar=A(vm),br=B(vm),den=4*216**2;
+ nearM(af,[[0,16],[0,16],[0,16]],'old K2 first label path forward');
+ nearM(bf,af,'mirrored forward record path exactly equal');
+ nearM(ar,[[-8,16],[-8,16],[-8,16]],'old K2 first label path reverse');
+ nearM(br,[[16,16],[16,16],[16,16]],'old K2 mirrored reverse path');
+ near((norm(ar)+norm(br)-2*prod(ar,br))/den,1/108,'reverse conclusive gauge-insensitive case');
+ near((norm(ar)+norm(br)+2*prod(ar,br))/den,17/972,'reverse phase mismatch upper bound');
+ near((norm(af)+norm(bf))/den,2/243,'remove exchange coherence forward');
+ near((norm(ar)+norm(br))/den,13/972,'remove exchange coherence reverse');
+ for(let j=0;j<72;j++){
+  const d=j*Math.PI/36,c=Math.cos(d);
+  const f=(norm(af)+norm(bf)-2*c*prod(af,bf))/den,r=(norm(ar)+norm(br)-2*c*prod(ar,br))/den;
+  near(f,2*(1-c)/243,'forward phase drift exact rule');
+  near(r,(13-4*c)/972,'reverse arbitrary phase drift exact rule');
+  test(r>=1/108-1e-13,'reverse joint witness uniformly positive');
+ }
+ // Shared arbitrary individual phases cancel because two histories have the same label multiset.
+ for(let j=0;j<24;j++)for(let k=0;k<24;k++){
+  let d0=C(Math.cos(j*Math.PI/12),Math.sin(j*Math.PI/12)),d2=C(Math.cos(k*Math.PI/12),Math.sin(k*Math.PI/12)),p=mul(d0,d2),q=mul(d2,d0);
+  near(p[0],q[0],'same absolute phase products real');near(p[1],q[1],'same absolute phase products imaginary');
+  near((p[0]**2+p[1]**2)/108,1/108,'reverse contrast unchanged by common gauge');
+ }
+ counts.sameCarrierExchangePhaseControls=576;
+ }
+
+
+ // Terminal old K2 intrinsically narrows the two full stopped records to two binary records.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),P0=[[0,0,0],[0,1,0],[0,0,1]],P1=[[1,-1,0],[-1,1,0],[0,0,2]],Q2=[[1,1,1],[1,1,1],[1,1,1]],K2=mm(mm(Q2,P1),P0),
+ gcd=(a,b)=>b===0n?(a<0n?-a:a):gcd(b,a%b),
+ rank=A=>{let X=A.map(r=>r.map(BigInt)),z=0;for(let c=0;c<X[0].length&&z<X.length;c++){let k=X.findIndex((r,i)=>i>=z&&r[c]!==0n);if(k<0)continue;[X[z],X[k]]=[X[k],X[z]];for(let i=z+1;i<X.length;i++)if(X[i][c]!==0n){let a=X[z][c],b=X[i][c];X[i]=X[i].map((v,j)=>v*a-X[z][j]*b);let g=X[i].reduce((s,x)=>gcd(s,x),0n);if(g!==0n)X[i]=X[i].map(x=>x/g);}z++;}return z;},
+ U=V=>V.flatMap(A=>vp.map(B=>mm(B,A.slice(1)))),F=U(vp),R=U(vm),flat=A=>A.map(M=>M.flat()),joint=(F,R)=>F.map((x,i)=>[...x.flat(),...R[i].flat()]),
+ X=joint(F,R),f=F.map(A=>mm(K2,A)),r=R.map(A=>mm(K2,A)),Y=joint(f,r);
+ near(rank(flat(F)),5,'exact forward full pointer rank');near(rank(flat(R)),6,'exact reversed full pointer rank');near(rank(X),9,'exact common intact pointer rank');
+ near(rank(flat(f)),1,'forward selected record rank');near(rank(flat(r)),2,'reverse selected record rank');near(rank(Y),2,'common selected record rank');
+ const orbit=A=>{let s=0;for(let i=0;i<4;i++)for(let j=i;j<4;j++)s+=rank(i===j?[A[4*i+j]]:[A[4*i+j],A[4*j+i]]);return s;};
+ near(orbit(X),11,'unselected common phase gauge pointer orbit dimension');near(orbit(Y),4,'selected common phase gauge pointer orbit dimension');
+ const v=[2,1],u=[-1,1];
+ let n=0;for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+  const idx=4*i+j,ii=i===0?0:i===2?1:-1,jj=j===0?0:j===2?1:-1;
+  const a=ii<0||jj<0?0:8*v[ii]*v[jj],b=ii<0||jj<0?0:8*u[ii]*v[jj];
+  for(let k=0;k<3;k++){near(f[idx][k][0],0,'forward first-input zero');near(f[idx][k][1],a,'factorized two binary record forward');near(r[idx][k][0],b,'factorized reverse first input');near(r[idx][k][1],a,'factorized reverse second input');}
+  if(ii>=0&&jj>=0)n++;
+ }
+ near(n,4,'only four histories survive terminal K2');
+ const norm2=A=>A.flat(2).reduce((s,x)=>s+x*x,0);
+ near(norm2(f)/2/216**2,25/486,'unresolved terminal K2 forward weight');
+ near(norm2(r)/2/216**2,35/486,'unresolved terminal K2 reverse weight');
+ near((2/7)*(1-1/10)/2,9/70,'conditional reverse antisymmetric port');
+ near(35/486*9/70,1/108,'unconditional same prior certificate');
+ counts.intrinsicBinaryRecordSupportControls=16;
+ }
+
+
+ // Online alternatives: permanent dark paths, complete abort accounting, existing early K2 herald.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ norm=A=>A.flat(2).reduce((s,x)=>s+x*x,0),
+ P0=[[0,0,0],[0,1,0],[0,0,1]],Q0=[[1,0,0],[0,0,0],[0,0,0]],
+ P1=[[1,-1,0],[-1,1,0],[0,0,2]],Q2=[[1,1,1],[1,1,1],[1,1,1]],K=mm(mm(Q2,P1),P0),
+ M=(A,s)=>A.map(r=>r.map(x=>x*s)),nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),
+ B3=vp.map(A=>A.map(r=>[0,...r]));
+ for(const A of [Q0,...B3]){near(A[2][0],0,'dark anchor stays dark');near(A[2][1],0,'dark active axis stays dark under forward full stopped instrument');}
+ for(const V of [vp,vm]){
+  for(const i of [1,3])near(norm(mm(K,V[i])),0,'first dark loss cannot fire early or later K2');
+  let L=0, E=0, S=0;for(const i of [0,2]){L+=norm(V[i]);E+=norm(V[i].slice(1));for(const j of [0,2])S+=norm(mm(vp[j],V[i].slice(1)));}
+  const values=[(72-L)/72,(L-E)/72,(36*E-S)/2592,S/2592],
+  expect=V===vp?[31/72,1/18,491/2592,841/2592]:[19/72,1/9,595/2592,1025/2592];
+  values.forEach((x,i)=>near(x,expect[i],'online coarse abort and retained weights'));
+  near(values.reduce((s,x)=>s+x,0),1,'complete rejection and live accounting');
+  let Eprob=0,Tbefore=0,Tafter=0;
+  for(const A of V){
+   Eprob+=norm(mm(K,A));
+   for(const B of vp){
+    let orig=mm(K,mm(B,A.slice(1))),early=mm(K,mm(B,mm(K,A).slice(1)));
+    nearM(early,M(orig,2),'scaled integer early K2 factor');
+    Tbefore+=norm(orig);Tafter+=norm(early);
+   }
+  }
+  near(Eprob/(2*36**2),V===vp?5/54:7/54,'original early K2 occurrence probability');
+  near(Tbefore/(2*216**2),V===vp?25/486:35/486,'original terminal weight');
+  near(Tafter/(2*1296**2),V===vp?25/4374:35/4374,'early-herald new terminal weight');
+ }
+ near((1/108)/9,1/972,'early K2 route exact conclusive joint probability');
+ counts.onlineDarkRecordControls=2;
+ }
+
+
+ // Capacity of complete coherent record including second-entry abort, not selected history only.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),T=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ W=[...vp.map(A=>A.map(r=>[0,...r])),[[6,0,0],[0,0,0],[0,0,0]]],chain=V=>V.flatMap(A=>W.map(B=>mm(B,A))),F=chain(vp),R=chain(vm),
+ gcd=(a,b)=>b===0n?(a<0n?-a:a):gcd(b,a%b),
+ rank=A=>{if(!A.length)return 0;let X=A.map(r=>r.map(BigInt)),z=0;for(let c=0;c<X[0].length&&z<X.length;c++){let k=X.findIndex((r,i)=>i>=z&&r[c]!==0n);if(k<0)continue;[X[z],X[k]]=[X[k],X[z]];for(let i=z+1;i<X.length;i++)if(X[i][c]!==0n){let a=X[z][c],b=X[i][c];X[i]=X[i].map((v,j)=>v*a-X[z][j]*b);let g=X[i].reduce((s,x)=>gcd(s,x),0n);if(g!==0n)X[i]=X[i].map(x=>x/g);}z++;}return z;},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),
+ rows=(ids,sector=[0,1,2])=>ids.flatMap(t=>sector.map(i=>[...F[t][i],...R[t][i]]));
+ const Wflat=W.flat();
+ nearM(mm(T(Wflat),Wflat),[[36,0,0],[0,36,0],[0,0,36]],'complete second writer isometry including entry abort');
+ for(let V of [F,R])nearM(mm(T(V.flat()),V.flat()),[[1296,0],[0,1296]],'complete two-writer isometry');
+ const all=Array.from({length:20},(_,i)=>i);
+ near(rank(rows(all)),4,'fixed phase common joint span');
+ near(rank(rows(all,[0,1])),4,'fixed phase common dark projected span');
+ near(rank(rows(all,[2])),2,'fixed phase common bright projected span');
+ const expect=[[13,12,4,10],[13,12,4,10],[14,13,4,10],[13,12,4,11],[15,14,4,13],[12,11,4,10]];
+ for(let tie=0;tie<6;tie++){
+  let groups=new Map();
+  for(let i=0;i<4;i++)for(let j=0;j<5;j++){if(tie===5&&j===4)continue;let m=j===4?tie:j,k=i<m?i+','+m:m+','+i,a=groups.get(k)||[];a.push(5*i+j);groups.set(k,a);}
+  let common=0,dark=0,bright=0,pointer=0;
+  for(let ids of groups.values()){
+   let a=rank(rows(ids)),d=rank(rows(ids,[0,1])),b=rank(rows(ids,[2]));
+   common+=a;dark+=d;bright+=b;pointer+=Math.max(Math.ceil(d/2),b);
+  }
+  [common,dark,bright,pointer].forEach((x,i)=>near(x,expect[tie][i],'exact phase-sector ranks and pointer capacity'));
+  if(tie<5)test(common>12,'complete branch orbit cannot fit original total Hilbert dimension 12');
+ }
+ counts.completeRejectionCapacityControls=6;
+ }
+
+
+ // Shared-family Julia embedding and exact phase-class capacity, no calibrated absolute phase.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ realI=[[1,0,0],[0,1,0],[0,0,1]],realP=[[1,0,0],[1,1,0],[1,1,1]].map(v=>realI.map((r,i)=>r.map((x,j)=>x-v[i]*v[j]/v.reduce((s,x)=>s+x*x,0)))),
+ Q=realP.map(A=>A.map((r,i)=>r.map((x,j)=>realI[i][j]-x))),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ cm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>add(s,sc(B[k][j],x)),C()))),
+ cadd=(A,B)=>A.map((r,i)=>r.map((x,j)=>add(x,B[i][j]))),cp=(A,z)=>A.map(r=>r.map(x=>mul(x,z))),
+ make=(A)=>A.map(r=>r.map(x=>C(x))),zero=(n)=>Array.from({length:3},()=>Array.from({length:n},()=>C())),
+ J=[[0,0],[1,0],[0,1]],blocks=(n,A)=>[make(A),...Array.from({length:n-1},()=>zero(A[0].length))],
+ step=(B,p,j,z)=>{let r=B.slice(),q=Q[p],P=realP[p];r[0]=cadd(cm(P,B[0]),cp(cm(q,B[j]),C(z[0],-z[1])));r[j]=cadd(cp(cm(q,B[0]),z),cp(cm(P,B[j]),C(-1)));return r;},
+ near3=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>x.forEach((v,k)=>near(v,B[i][j][k],msg)))),
+ W=[...vp.map(A=>A.map(r=>[0,...r])),[[6,0,0],[0,0,0],[0,0,0]]];
+ for(let k=0;k<24;k++){
+  const z=C(Math.cos(k*Math.PI/12),Math.sin(k*Math.PI/12));
+  for(const V of [vp,vm]){
+   let B=blocks(4,J);
+   for(let p of (V===vp?[1,2,0]:[2,1,0]))B=step(B,p,p===0?3:p,z);
+   for(let j=0;j<4;j++)near3(B[j],cp(make(V[j]),j===0?C(1/6):sc(z,1/6)),'original embedded Julia stopped record common failure phase');
+  }
+  let B=blocks(5,realI);for(let [p,j] of [[0,4],[1,1],[2,2],[0,3]])B=step(B,p,j,z);
+  for(let j=0;j<5;j++)near3(B[j],cp(make(W[j]),j===0?C(1/6):sc(z,1/6)),'complete second entry-abort Julia phase relation');
+ }
+ const chain=V=>V.flatMap(A=>W.map(B=>mm(B,A))),F=chain(vp),R=chain(vm),rows=(ids,sector=[0,1,2])=>ids.flatMap(t=>sector.map(i=>[...F[t][i],...R[t][i]])),
+ gcd=(a,b)=>b===0n?(a<0n?-a:a):gcd(b,a%b),
+ rank=A=>{if(!A.length)return 0;let X=A.map(r=>r.map(BigInt)),z=0;for(let c=0;c<X[0].length&&z<X.length;c++){let k=X.findIndex((r,i)=>i>=z&&r[c]!==0n);if(k<0)continue;[X[z],X[k]]=[X[k],X[z]];for(let i=z+1;i<X.length;i++)if(X[i][c]!==0n){let a=X[z][c],b=X[i][c];X[i]=X[i].map((v,j)=>v*a-X[z][j]*b);let g=X[i].reduce((s,x)=>gcd(s,x),0n);if(g!==0n)X[i]=X[i].map(x=>x/g);}z++;}return z;};
+ for(let c=0;c<3;c++){
+  let ids=[];for(let i=0;i<4;i++)for(let j=0;j<5;j++)if(Number(i!==0)+Number(j!==0)===c)ids.push(i*5+j);
+  let full=rank(rows(ids)),dark=rank(rows(ids,[0,1])),bright=rank(rows(ids,[2])),N=Math.max(Math.ceil(dark/2),bright);
+  [full,dark,bright,N].forEach((x,i)=>near(x,[[2,1,1,1],[4,4,2,2],[2,2,1,1]][c][i],'common loss phase charge ranks'));
+ }
+ let all=[];
+ function part(m){if(m.length<5){for(let k=0;k<=Math.max(...m)+1;k++)part([...m,k]);return;}
+  let groups=new Map();for(let i=0;i<4;i++)for(let j=0;j<5;j++){let a=m[i],b=m[j],k=a<b?a+','+b:b+','+a,ids=groups.get(k)||[];ids.push(5*i+j);groups.set(k,ids);}
+  let d=0,b=0,N=0;
+  for(let ids of groups.values()){let x=rank(rows(ids,[0,1])),y=rank(rows(ids,[2]));d+=x;b+=y;N+=Math.max(Math.ceil(x/2),y);}
+  all.push({g:Math.max(...m)+1,minimum:Math.max(Math.ceil(d/2),b),factor:N});
+ }
+ part([0]);near(all.length,52,'all equality partitions of five label phases');
+ for(let j=1;j<=5;j++){let a=all.filter(x=>x.g===j);near(Math.min(...a.map(x=>x.minimum)),[2,3,5,6,7][j-1],'min capacity by equality partition classes');near(Math.min(...a.map(x=>x.factor)),[2,3,5,8,13][j-1],'min pointer character capacity by partitions');}
+ counts.commonJuliaPhaseControls=24;
+ }
+
+
+ // Minimal coherent transport compatibility and idle-phase condition.
+ {
+ const I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),
+ vec=[[1,0,0],[1,1,0],[1,1,1]].map(v=>v.map(x=>x/Math.hypot(...v))),outer=(v,w)=>v.map(x=>w.map(y=>C(x*y))),
+ P=vec.map(v=>mSub(I,outer(v,v))),Q=P.map(A=>mSub(I,A)),
+ rot=(v,w)=>{const A=mSub(outer(w,v),outer(v,w));return mAdd(mAdd(I,A),mSc(mMul(A,A),1/(1+dot(v,w))));},
+ phase=x=>C(Math.cos(x),Math.sin(x)),cp=(A,z)=>A.map(r=>r.map(x=>mul(x,z))),nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>x.forEach((v,k)=>near(v,B[i][j][k],s)))),
+ inner=(v,w)=>v.reduce((s,x,i)=>add(s,mul(C(x[0],-x[1]),w[i])),C()),vnorm=v=>v.reduce((s,x)=>s+x[0]**2+x[1]**2,0),
+ matv=(A,x)=>A.map(r=>r.reduce((s,a,k)=>add(s,mul(a,x[k])),C())),
+ z=phase(.79);
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++)if(i!==j){
+  const T=rot(vec[i],vec[j]);
+  nearM(mMul(T,P[i]),mMul(P[j],T),'old Kato survivor intertwining');
+  nearM(mMul(T,Q[i]),mMul(Q[j],T),'old Kato complement intertwining');
+  nearM(mMul(T,cp(Q[i],z)),mMul(cp(Q[j],z),T),'common relative phase coherent transport condition');
+  let p=vec[i][0]>.99?[0,1,0]:[1,0,0],d=dot(p,vec[i]);p=p.map((x,k)=>x-d*vec[i][k]);p=p.map(x=>x/Math.hypot(...p));
+  let x=p.map((v,k)=>C((v+vec[i][k])/Math.sqrt(2))),y=matv(T,x),
+  lhs=[...matv(T,matv(P[i],x)),...matv(T,matv(cp(Q[i],z),x))];
+  for(let delta of [0,.2,Math.PI/2,Math.PI]){
+   let rhs=[...matv(P[j],y),...matv(cp(Q[j],mul(z,phase(delta))),y)];
+   let c=inner(lhs,rhs);near(vnorm(lhs),1,'coherent writer mixed probe norm');near(vnorm(rhs),1,'transported coherent writer mixed probe norm');
+   near(c[0]**2+c[1]**2,(1+Math.cos(delta))/2,'relative phase mismatch projective fidelity');
+  }
+ }
+ const H=mMul(mMul(rot(vec[2],vec[0]),rot(vec[1],vec[2])),rot(vec[0],vec[1]));
+ nearM(mMul(H,P[0]),mMul(P[0],H),'loop noncentral but commutes with retained support');
+ nearM(mMul(H,cp(Q[0],z)),mMul(cp(Q[0],z),H),'loop does not rotate relative pointer phase');
+ function stoppedPhase(a,z,idle){let survivor=C(1),loss=[];for(let i=0;i<a.length;i++){loss=loss.map(x=>mul(x,idle?a[i]:C(1)));loss.push(mul(mul(survivor,a[i]),z));survivor=mul(survivor,a[i]);}return {survivor,loss};}
+ for(let j=0;j<24;j++){
+  let a=[phase(j*Math.PI/12),phase((2*j+1)*Math.PI/12),phase((3*j+2)*Math.PI/12)],b=stoppedPhase(a,z,true);
+  for(let d of b.loss){let r=mul(b.survivor,z);near(d[0],r[0],'matching idle phase cancels stopped-label history real');near(d[1],r[1],'matching idle phase cancels stopped-label history imaginary');}
+ }
+ let b=stoppedPhase([C(0,1),C(0,1),C(0,1)],C(1),false),rel=b.loss.map(x=>mul(x,C(b.survivor[0],-b.survivor[1])));
+ near(rel[0][0],-1,'identity idle counterexample first loss');near(rel[1][1],-1,'identity idle counterexample second loss');
+ near((26-18*rel[0][0]-8*rel[1][0])/576,11/144,'same binary transition but mismatched idle phase spoils original dark read');
+ counts.relativeTransportPhaseControls=24;
+ }
+
+
+// PR348 existing loss support constrains exactly the relative stopped-label phases.
+{
+ const T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],
+ tr=(A)=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ H=mm(tr(T),T),inv=[[H[1][1],-H[0][1]],[-H[1][0],H[0][0]]].map(r=>r.map(x=>x/(H[0][0]*H[1][1]-H[0][1]*H[1][0]))),
+ R=mm(mm(T,inv),tr(T)),ph=x=>C(Math.cos(x),Math.sin(x)),
+ norm=v=>v[0]**2+v[1]**2,conj=v=>C(v[0],-v[1]);
+ for(let a=0;a<3;a++)for(let b=0;b<3;b++)near(R[a][b],+(a===b)-chi[a]*chi[b],'PR348 original derived defect support');
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+  let d=[ph(k*Math.PI/12),ph(l*Math.PI/12),ph(.31)];
+  // choose common reference d[2] and test exact branch leakage to the old null.
+  let amp=[0,1].map(j=>d.reduce((s,z,i)=>add(s,sc(z,chi[i]*T[i][j])),C()));
+  const p=amp.reduce((s,z)=>s+norm(z),0)/2;
+  near(p,3/44*norm(sub(d[0],d[2]))+1/33*norm(sub(d[1],d[2])),'original unnormalized null leakage exact');
+  let overlap=d.reduce((s,z,i)=>add(s,sc(z,chi[i]**2)),C()),leak=0;
+  for(let i=0;i<3;i++)for(let j=0;j<3;j++)leak+=chi[i]*chi[j]*R[i][j]*mul(d[i],conj(d[j]))[0]/2;
+  near(leak,(1-norm(overlap))/2,'normalized defect null leakage exact');
+  // Same-support distance is projective distance between excluded rays.
+  let defect=0;for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+   let x=sub(sc(mul(d[i],conj(d[j])),R[i][j]),C(R[i][j]));defect+=norm(x);
+  }
+  near(defect,2*(1-norm(overlap)),'exact Frobenius drift of derived support');
+ }
+ for(let k=0;k<24;k++){
+  let z=ph(k*Math.PI/12);for(let j=0;j<2;j++){let amp=T.reduce((s,r,i)=>add(s,sc(z,chi[i]*r[j])),C());near(norm(amp),0,'unknown common failure phase preserves derived support');}
+ }
+ const L=[[1/3,-2/3],[1,1]],Tm=[[1/(3*Math.sqrt(2)),-2/(3*Math.sqrt(2))],[1/Math.sqrt(3),1/Math.sqrt(3)],[-1/2,0]],TL=mm(T,L);
+ for(let i=0;i<3;i++)for(let j=0;j<2;j++)near(Tm[i][j],TL[i][j],'reverse transported defect has same support');
+ for(let k=0;k<24;k++){
+  let d=[ph(.31),ph(.79),ph(1.07)],d2=d.map(z=>mul(z,ph(k*Math.PI/12)));
+  for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+   let a=mul(d[i],conj(d[j])),b=mul(d2[i],conj(d2[j]));near(a[0],b[0],'same unknown support under common shift real');near(a[1],b[1],'same unknown support under common shift imaginary');
+  }
+ }
+ const p=(3/44)*4+(1/33)*2;near(p,1/3,'identity-idle example null leakage');
+ counts.derivedLossSupportPhaseControls=576;
+}
+
+
+// PR348 defect plane re-used as old predictive consumer input: exact read and decoder boundary.
+{
+ const I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],
+ outer=(v,w)=>v.map(x=>w.map(y=>mul(x,C(y[0],-y[1])))),tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ normals=[[1,0,0],[1,1,0],[1,1,1]].map(v=>v.map(x=>C(x/Math.hypot(...v)))),
+ P=normals.map(v=>mSub(I,outer(v,v))),B=mMul(mMul(mMul(P[0],P[2]),P[1]),P[0]),E=mMul(dag(B),B),
+ A=mSub(mAdd(mAdd(mSc(P[0],1/4),mSc(P[1],11/18)),mSc(P[2],1/2)),mSc(I,23/36)),
+ N=mSub(A,E),ex=[[0,-17/36,-1/6],[-17/36,0,0],[-1/6,0,0]],
+ phase=x=>C(Math.cos(x),Math.sin(x)),abs2=z=>z[0]**2+z[1]**2,
+ n2=normals[2],cl=(17*Math.sqrt(6/11)-6*Math.sqrt(2/11))/36;
+ N.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],ex[i][j],'exact old predictive formula error matrix');near(x[1],0,'real error matrix');}));
+ for(let i=0;i<24;i++)for(let j=0;j<24;j++){
+  const v=[C(chi[0]),sc(phase(i*Math.PI/12),chi[1]),sc(phase(j*Math.PI/12),chi[2])],
+  S=mSub(I,outer(v,v)),rho=mSc(S,1/2),Q=mMul(mMul(S,N),S),trace=tr(Q)[0],s2=tr(mMul(Q,Q))[0],
+  det=(trace*trace-s2)/2, expected=-abs2(sub(sc(v[2],17/36),sc(v[1],1/6))),
+  norm=(Math.abs(trace)+Math.sqrt(trace*trace-4*det))/2,
+  y=tr(mMul(P[2],rho))[0],z=v.reduce((s,x,k)=>add(s,mul(C(n2[k][0],-n2[k][1]),x)),C()),h=abs2(z);
+  near(det,expected,'compressed logical decoder error determinant');test(norm>=cl-1e-12,'uniform unavoidable worst-case decoder error');
+  near(y,(1+h)/2,'old native P2 single read explicit phase dependence');
+  test(h<=(chi[0]+chi[1]+chi[2])**2/3+1e-12,'canonical aligned phase maximizes this fixed read for normalized mixed defect');
+  near(tr(mMul(P[2],mSc(mSub(I,outer(v,v)),1/2)))[0],y,'direct original P2 evaluation');
+  if(i===j&&i===0)near(y,(1+(chi[0]+chi[1]+chi[2])**2/3)/2,'original canonical fixed read');
+  if(i===j&&i===6){near(trace,0,'sharp floor trace vanishes');near(norm,cl,'sharp all-gauge minimax decoder error attained');}
+ }
+ const Q= P.map(p=>mSub(I,p)),legs=[Q[0],mMul(Q[1],P[0]),mMul(mMul(Q[2],P[1]),P[0]),mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0]),B],rho0=mSc(mSub(I,outer(chi.map(x=>C(x)),chi.map(x=>C(x)))),1/2);
+ for(let k=0;k<24;k++){
+  let v=chi.map((x,i)=>sc(i===0?phase(k*Math.PI/12):C(1),x)),rho=mSc(mSub(I,outer(v,v)),1/2);
+  legs.forEach(K=>{let X=mMul(mMul(K,rho),dag(K)),Y=mMul(mMul(K,rho0),dag(K)); X.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],Y[i][j][0],'old complete receiver anchor phase blind real');near(x[1],Y[i][j][1],'old complete receiver anchor phase blind imaginary');}));});
+ }
+ counts.defectConsumerPhaseControls=576;
+}
+
+
+// Original canonical transport and sharp phase-uncertain logical recovery limits.
+{
+ const chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],I=[[1,0,0],[0,1,0],[0,0,1]],e=[1,0,0],
+ T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],
+ tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),scm=(A,s)=>A.map(r=>r.map(x=>x*s)),
+ out=(a,b)=>a.map(x=>b.map(y=>x*y)),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),
+ eye2=[[1,0],[0,1]],trace=A=>A.reduce((s,r,i)=>s+r[i],0),
+ inv2=A=>scm([[A[1][1],-A[0][1]],[-A[1][0],A[0][0]]],1/(A[0][0]*A[1][1]-A[0][1]*A[1][0])),
+ sqrt2=A=>{const d=Math.sqrt(Math.max(0,A[0][0]*A[1][1]-A[0][1]*A[1][0]));return scm(ad(A,scm(eye2,d)),1/Math.sqrt(trace(A)+2*d));},
+ H=mm(tr(T),T),R=mm(T,inv2(sqrt2(H))),c=chi[0],
+ G=ad(out(e,chi),scm(out(chi,e),-1)),U=ad(ad(I,G),scm(mm(G,G),1/(1+c))),UR=mm(U,R);
+ nearM(mm(tr(R),R),eye2,'old defect normalized isometry');
+ nearM(mm(tr(U),U),I,'original canonical transport unitary');
+ nearM(mm(U,chi.map(x=>[x])),[[1],[0],[0]],'old normal moved to old anchor');
+ nearM([UR[0]],[[0,0]],'full defect retained in canonical active plane');
+ nearM(mm(tr(UR.slice(1)),UR.slice(1)),eye2,'exact no-loss relocation to active plane');
+ // Group-relative phase channels, optimal polar decoding of each group.
+ const partitions=[[[0,1,2]],[[0],[1,2]],[[1],[0,2]],[[2],[0,1]],[[0],[1],[2]]];
+ for(let p=0;p<partitions.length;p++){
+  let gs=partitions[p],rec=[],herald=[],expected=p===0?1:p===4?.5:(1+chi[p-1])/2,expectedH=p===0?1:p===4?0:chi[p-1]**2;
+  for(let g of gs){
+   let A=R.map((r,i)=>g.includes(i)?r:[0,0]),W=mm(tr(A),A),root=g.length===1?scm(W,1/Math.sqrt(trace(W))):sqrt2(W),
+   inv=g.length===1?scm(W,1/Math.pow(trace(W),1.5)):inv2(root),K=mm(inv,tr(A));
+   nearM(mm(K,A),root,'polar recovery reaches positive sector contraction');
+   rec.push(K);if(g.length>=2){let prob=p===0?1:chi[p-1]**2,X=scm(mm(inv2(W),tr(A)),Math.sqrt(prob));nearM(mm(X,A),scm(eye2,Math.sqrt(prob)),'optimal exact universal heralded filter');herald.push(X);}
+  }
+  if(p===0)rec.push([chi,[0,0,0]]);
+  let total=rec.map(K=>mm(tr(K),K)).reduce(ad);
+  nearM(total,I,'class-polar recovery complete CPTP');
+  for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let phases=[k*Math.PI/12,l*Math.PI/12,(k+2*l)*Math.PI/12],d=Array.from({length:3},(_,i)=>{let a=phases[gs.findIndex(g=>g.includes(i))];return C(Math.cos(a),Math.sin(a));});
+   let f=0;
+   for(let K of rec){
+    let z=C();for(let i=0;i<2;i++)for(let j=0;j<3;j++)z=add(z,sc(d[j],K[i][j]*R[j][i]));
+    f+=(z[0]**2+z[1]**2)/4;
+   }
+   near(f,expected,'sharp phase-uniform entanglement fidelity by partition');
+   let h=0;for(let K of herald){let Z=Array.from({length:2},(_,i)=>Array.from({length:2},(_,l)=>R.reduce((s,r,j)=>add(s,sc(d[j],K[i][j]*r[l])),C())));
+     near(Z[0][1][0],0,'heralded off-diagonal real zero');near(Z[0][1][1],0,'heralded off-diagonal imaginary zero');near(Z[1][0][0],0,'heralded off-diagonal real zero');near(Z[1][0][1],0,'heralded off-diagonal imaginary zero');
+     near(Z[0][0][0],Z[1][1][0],'heralded universal scalar real');near(Z[0][0][1],Z[1][1][1],'heralded universal scalar imaginary');h+=Z[0][0][0]**2+Z[0][0][1]**2;}
+   near(h,expectedH,'sharp universal exact heralded probability by partition');
+  }
+ }
+ counts.defectPhaseRecoveryControls=2880;
+}
+
+
+// PR348 raw-carrier reciprocal phase reference: exact character-sector obstruction.
+{
+ const chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],rays=[[1,1,0],[1,1,1],[1,0,0]].map(v=>v.map(x=>x/Math.hypot(...v))),
+ T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],
+ det=(A)=>A[0][0]*(A[1][1]*A[2][2]-A[1][2]*A[2][1])-A[0][1]*(A[1][0]*A[2][2]-A[1][2]*A[2][0])+A[0][2]*(A[1][0]*A[2][1]-A[1][1]*A[2][0]),
+ E=T.map(r=>[r[0]**2,r[0]*r[1],r[1]**2]);
+ near(det(E),-1/36,'exact independence of logical rank-one defect effects before invertible congruence');
+ for(let i=0;i<3;i++)for(let j=i+1;j<3;j++){
+   let h=dot(rays[i],rays[j]);near(h,[[1,Math.sqrt(2/3),1/Math.sqrt(2)],[0,1,1/Math.sqrt(3)]][i][j],'old source loss-ray overlap');
+   test(h>1/2,'all carrier ray overlaps exceed maximum two-character shared weight');
+ }
+ const combos=(A,k)=>{let o=[];function rec(s,i){if(s.length===k){o.push(s);return}for(;i<A.length;i++)rec([...s,A[i]],i+1)}rec([],0);return o};
+ const charGrids=[Array.from({length:11},(_,i)=>[i-5,0]),Array.from({length:25},(_,i)=>[Math.floor(i/5)-2,i%5-2])];
+ const charges=[[[0,0],[1,0]],[[0,0],[1,0],[0,1]]],key=v=>v.join(','),plus=(a,b)=>a.map((x,i)=>x+b[i]),minus=(a,b)=>a.map((x,i)=>x-b[i]);
+ let checksChar=0;
+ for(let p=0;p<2;p++)for(let k=1;k<=3;k++)for(let chars of combos(charGrids[p],k)){
+   let sets=charges[p].map(e=>new Set(chars.map(f=>key(plus(f,e))))),
+   common=chars.map(f=>plus(f,charges[p][0])).filter(h=>sets.every(s=>s.has(key(h))));
+   test(common.length<=(p===0?2:1),'original three-dimensional reciprocal character support bound');
+   if(p===0&&common.length===2){
+    const a=new Set(common.map(h=>key(minus(h,charges[p][0])))),b=new Set(common.map(h=>key(minus(h,charges[p][1]))));
+    near([...a].filter(x=>b.has(x)).length,1,'two shared charges force exactly one common carrier sector');near(new Set([...a,...b]).size,3,'three one-dimensional carrier sectors necessary');
+    for(let w=0;w<=20;w++){let t=w/20;test(Math.sqrt(t*(1-t))<=.5+1e-12,'maximum overlap with equal logical charge distributions');}
+   }
+   checksChar++;
+ }
+ counts.reciprocalPhaseCharacterControls=checksChar;
+}
+
+
+// Complete old survivor plus loss stack: reciprocal survival/loss phase obstruction.
+{
+ const M=[[1/2,-1/3],[0,2/3]],T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],I2=[[1,0],[0,1]],
+ tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),sm=(A,s)=>A.map(r=>r.map(x=>x*s)),
+ trace=A=>A.reduce((s,r,i)=>s+r[i],0),det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],s))),
+ inv=A=>sm([[A[1][1],-A[0][1]],[-A[1][0],A[0][0]]],1/det(A)),
+ root=A=>{let d=Math.sqrt(Math.max(0,det(A)));return sm(ad(A,sm(I2,d)),1/Math.sqrt(trace(A)+2*d));},
+ E=mm(tr(M),M),H=mm(tr(T),T),loss=T.map(r=>r.map(x=>r.map(y=>x*y))),
+ La=loss.map((x,i)=>sm(x,[1/2,1/3,1][i])).reduce(ad),Lp=loss.map((x,i)=>sm(x,[1/2,2/3,0][i])).reduce(ad),
+ c=(13+Math.sqrt(61))/36,Z=ad(sm(I2,c),sm(La,-1)),Mi=inv(M),W=mm(mm(tr(Mi),Z),Mi);
+ nearM(ad(E,H),I2,'actual full survivor plus all losses isometric');
+ nearM(La,[[1/2,1/6],[1/6,2/9]],'loss contribution at minimum old carrier anchor charge');
+ nearM(Lp,[[1/4,0],[0,2/9]],'top loss-only original active carrier effect not scalar');
+ near(det(Z),0,'forced rank-one survivor correction determinant');
+ near(trace(W),(29*Math.sqrt(61)-127)/144,'forced would-be middle carrier projector trace exact');
+ test(Math.abs(trace(W)-1)>.3,'required middle carrier effect is not rank-one unit projector');
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let th=k*Math.PI/24,ph=l*Math.PI/12,v=[C(Math.cos(th)),sc(C(Math.cos(ph),Math.sin(ph)),Math.sin(th))];
+   // Rank-one middle sector on the exact old survivor plane; trace condition certifies it cannot satisfy scalar middle charge.
+   let p=v.map(x=>v.map(y=>mul(x,C(y[0],-y[1])))),Mc=M.map(r=>r.map(x=>C(x))),B=mMul(mMul(dag(Mc),p),Mc),
+   F=mAdd(B,La.map(r=>r.map(x=>C(x)))),off=F[0][1],gap=Math.sqrt((F[0][0][0]-F[1][1][0])**2+4*(off[0]**2+off[1]**2));
+   test(gap>=4*(1-trace(W))/29-1e-12,'analytic positive lower bound on middle charge spectral gap');
+ }
+ // No reciprocal carrier phase, exact grouped recovery benchmarks on complete original stack.
+ const blocks=[M,...T.map(r=>[r])],lam=(29-Math.sqrt(265))/72,lamMax=(29+Math.sqrt(265))/72;
+ near(trace(E),29/36,'survivor exact trace');near(det(E),1/9,'survivor exact determinant');
+ near(det(H),11/36,'all-loss exact determinant');
+ near((trace(E)+2*Math.sqrt(det(E))+trace(H)+2*Math.sqrt(det(H)))/4,(8+Math.sqrt(11))/12,'two-class full-stack sharp deterministic fidelity');
+ near(lam+(1-lamMax),1-Math.sqrt(265)/36,'two-class full-stack sharp exact heralding');
+ near((trace(E)+2*Math.sqrt(det(E))+trace(H))/4,2/3,'four-class full-stack fixed decoder fidelity');
+ const groups=[[[0],[1,2,3]],[[0],[1],[2],[3]]];
+ for(let g of groups){
+   let f=0,h=0;
+   for(let ids of g){let A=ids.flatMap(i=>blocks[i]),X=mm(tr(A),A);
+    if(A.length===1){f+=trace(X)/4;continue}
+    let Q=mm(inv(root(X)),tr(A)),R=mm(Q,A),la=(trace(X)-Math.sqrt(trace(X)**2-4*det(X)))/2,K=sm(mm(inv(X),tr(A)),Math.sqrt(la));
+    nearM(R,root(X),'full writer grouped polar correction');nearM(mm(K,A),sm(I2,Math.sqrt(la)),'full writer exact heralded correction');f+=trace(R)**2/4;h+=la;
+   }
+   near(f,g.length===2?(8+Math.sqrt(11))/12:2/3,'full stack recovery benchmark fidelity');
+   near(h,g.length===2?1-Math.sqrt(265)/36:lam,'full stack exact heralded benchmark');
+ }
+ counts.fullSurvivorPhaseControls=576;
+}
+
+
+// Same-phase repeated complete original stopped records, including second-entry abort.
+{
+
+const M=[[.5,-1/3],[0,2/3]],S=[[0,0,0],[0,.5,-1/3],[0,0,2/3]],N=[[[0,.5,0],[0,.5,0],[0,0,0]],[[0,0,1/3],[0,0,1/3],[0,0,1/3]],[[0,-.5,-1/3],[0,0,0],[0,0,0]],[[1,0,0],[0,0,0],[0,0,0]]],I=[[1,0,0],[0,1,0],[0,0,1]],Z=I.map(r=>r.map(()=>0)),tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),dual=(K,X)=>mm(mm(tr(K),X),K),L=X=>N.map(K=>dual(K,X)).reduce(ad),active=X=>X.slice(1).map(r=>r.slice(1)),trace=A=>A[0][0]+A[1][1],det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],gap=A=>Math.hypot(A[0][0]-A[1][1],2*A[0][1]),score=A=>[A.reduce((s,x)=>s+(trace(x)+2*Math.sqrt(Math.max(0,det(x))))/4,0),A.reduce((s,x)=>s+(trace(x)-gap(x))/2,0)];
+let X=[I],values=[];
+ const nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg)));
+ nearM(ad(L(I),dual(S,I)),I,'all stopped outcomes complete including second-entry abort');
+for(let n=1;n<=64;n++){
+ let Y=Array.from({length:n+1},(_,j)=>ad(j<X.length?L(X[j]):Z,j?dual(S,X[j-1]):Z));X=Y;
+ nearM(X.reduce(ad),I,'all repeated branch charge effects conserve complete input');
+ const Q=active(X[0]);nearM(Q,[[2/3+Math.pow(4,-n)/3,1/6],[1/6,3/8+4/15*Math.pow(4,-n)+Math.pow(9,-n)/40]],'exact no-survivor fixed-point and transient coefficients');
+ const Sx=score(X.map(active));test(Sx[1]<=1-Math.sqrt(113)/24+1e-12,'depth-independent exact heralding obstruction');
+ test(Sx[0]<1,'phase-unknown deterministic logical recovery not restored');
+ if([1,2,3,4,8,16,32,64].includes(n))values.push({n,score:score(X.map(active)),zero:active(X[0]),all:active(X[n])});
+}
+
+ let sep=[L(L(I)),L(dual(S,I)),dual(S,L(I)),dual(S,dual(S,I))].map(active);
+ nearM(sep[0],[[11/16,1/6],[1/6,127/324]],'two loss charge exact');
+ nearM(sep[1],[[1/16,0],[0,17/324]],'loss first survivor second charge exact');
+ nearM(sep[2],[[3/16,-5/72],[-5/72,67/324]],'survivor first loss second charge exact');
+ nearM(sep[3],[[1/16,-7/72],[-7/72,113/324]],'two survivor charge exact');
+ let ind=score(sep),shared=score([sep[0],ad(sep[1],sep[2]),sep[3]]);
+ near(ind[0],.922134339082604,'independent occurrence phase fidelity');
+ near(ind[1],.5291078720595341,'independent occurrence phase exact heralding');
+ near(shared[0],.9238398064541952,'same phase occurrence fidelity');
+ near(shared[1],.5346357508841435,'same phase occurrence exact heralding');
+ test(shared[1]>ind[1]&&shared[0]>ind[0],'true shared phase collective recovery advantage');
+ let v=values.at(-1);
+ near(v.score[0],.9211208956726794,'64-occurrence numeric fidelity');
+ near(v.score[1],.5221095973114732,'64-occurrence numeric heralding');
+ counts.repeatedSamePhaseRecordControls=64;
+}
+
+
+// Mixed orientation charge recurrence and word-independent lower bound for no-survivor gap.
+{
+
+const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ I=[[1,0,0],[0,1,0],[0,0,1]],Z=I.map(r=>r.map(()=>0)),tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),dual=(K,X)=>mm(mm(tr(K),X),K),
+ active=X=>X.slice(1).map(r=>r.slice(1)),trace=A=>A[0][0]+A[1][1],det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],gap=A=>Math.hypot(A[0][0]-A[1][1],2*A[0][1]),score=A=>[A.reduce((s,x)=>s+(trace(x)+2*Math.sqrt(Math.max(0,det(x))))/4,0),A.reduce((s,x)=>s+(trace(x)-gap(x))/2,0)],
+ Ws=[vp,vm].map(V=>[...V.map(A=>A.map(r=>[0,...r.map(x=>x/6)])),[[1,0,0],[0,0,0],[0,0,0]]]),
+ L=(w,X)=>Ws[w].slice(1).map(K=>dual(K,X)).reduce(ad),S=(w,X)=>dual(Ws[w][0],X),
+ step=(w,X)=>Array.from({length:X.length+1},(_,j)=>ad(j<X.length?L(w,X[j]):Z,j?S(w,X[j-1]):Z));
+const F=([a,b,d])=>[(2+a)/4,1/6,(2+a+2*b+d)/9],R=([a,b,d])=>[1/4+(1+a)/36+(1+a+2*b+d)/9,(1+a+4*b+2*d)/18,(2+2*a+2*b+d)/9],
+ lo=[48/89,43/267,191/534],hi=[3/4,2/9,5/9],gamma=Math.sqrt(33809)/534,
+ from=A=>[A[1][1],A[1][2],A[2][2]],nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],s))),
+ matrix=([a,b,d])=>[[1,0,0],[0,a,b],[0,b,d]];
+ for(let w=0;w<2;w++){
+  let fun=w?R:F;nearM(ad(L(w,I),S(w,I)),I,'both complete orientations preserve total trace');
+  for(let x of [lo,hi,[1,0,1],[.65,.19,.43]])nearM(L(w,matrix(x)),matrix(fun(x)),'exact orientation loss-effect recurrence');
+  fun(lo).forEach((v,i)=>test(v>=lo[i]-1e-12,'common lower invariant box'));
+  fun(hi).forEach((v,i)=>test(v<=hi[i]+1e-12,'common upper invariant box'));
+ }
+ near(R(lo)[0],lo[0],'sharp lower box R a');near(R(lo)[1],lo[1],'sharp lower box R b');near(F(lo)[2],lo[2],'sharp lower box F d');
+ near(Math.hypot((2-lo[0])/12,2*lo[1]),gamma,'analytic orientation-independent gamma arithmetic');
+ test(-(2-lo[0])/72+2*(1+lo[0]+4*lo[1]+2*lo[2])/81>0,'reverse spectral-gap lower envelope increasing');
+ test(Math.hypot((6+5*lo[0])/36,1/3)>gamma,'forward spectral-gap lower bound stronger');
+ let frontier=[{word:"",X:[I]}],results=[];
+for(let n=1;n<=10;n++){frontier=frontier.flatMap(({word,X})=>[0,1].map(w=>({word:(w?"R":"F")+word,X:step(w,X)})));
+let scored=frontier.map(({word,X})=>{
+  nearM(X.reduce(ad),I,'all mixed-orientation coherent charge effects complete');
+  let Q=active(X[0]),v=from(X[0]);v.forEach((x,i)=>test(x>=lo[i]-1e-12&&x<=hi[i]+1e-12,'mixed loss sector stays in invariant box'));
+  test(gap(Q)>=gamma-1e-12,'all sampled mixed words satisfy analytic gap');
+  let [f,p]=score(X.map(active));test(p<=1-gamma+1e-12,'every mixed word exact herald ceiling');
+  return {word,F:f,P:p,gap:gap(Q)};
+ });
+results.push({n,bestP:scored.reduce((a,b)=>a.P>b.P?a:b),bestF:scored.reduce((a,b)=>a.F>b.F?a:b),worst:scored.reduce((a,b)=>a.P<b.P?a:b),two:n===2?scored:undefined});}
+
+ const w2=results[1].two;
+ const target={FF:[.9238398064541952,.5346357508841435],RF:[.9306509910748609,.6078947722096856],FR:[.9262323743969468,.5751668891963809],RR:[.926232374396947,.5458674310379943]};
+ for(let q of w2){near(q.F,target[q.word][0],'two-step orientation exact fidelity control');near(q.P,target[q.word][1],'two-step orientation exact herald control');}
+ const exactRF=[[[751/1296,119/648],[119/648,77/162]],[[13/54,-1/216],[-1/216,5/18]],[[233/1296,-29/162],[-29/162,20/81]]];
+ step(1,step(0,[I])).map(active).forEach((x,i)=>nearM(x,exactRF[i],'reverse then forward exact charge matrix'));
+ near(results[9].bestP.P,.6319994910030817,'finite depth10 largest sampled heralding');
+ test(results[9].bestP.P>results[0].bestP.P,'orientation mixing materially improves recovery');
+ counts.mixedOrientationWordControls=2046;
+}
+
+
+// Coherently outcome-controlled orientation: adaptive exact bound and finite policy enumeration.
+{
+
+const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ I=[[1,0,0],[0,1,0],[0,0,1]],Z=I.map(r=>r.map(()=>0)),tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),dual=(K,X)=>mm(mm(tr(K),X),K),
+ active=X=>X.slice(1).map(r=>r.slice(1)),trace=A=>A[0][0]+A[1][1],det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],gap=A=>Math.hypot(A[0][0]-A[1][1],2*A[0][1]),score=A=>[A.reduce((s,x)=>s+(trace(x)+2*Math.sqrt(Math.max(0,det(x))))/4,0),A.reduce((s,x)=>s+(trace(x)-gap(x))/2,0)],
+ Ws=[vp,vm].map(V=>[...V.map(A=>A.map(r=>[0,...r.map(x=>x/6)])),[[1,0,0],[0,0,0],[0,0,0]]]),
+ L=(w,X)=>Ws[w].slice(1).map(K=>dual(K,X)).reduce(ad),S=(w,X)=>dual(Ws[w][0],X),
+ charge=(w,policy)=>{let E=[Z,Z,Z];for(let i=0;i<5;i++){let K=Ws[w][i],q=policy[i]||0;for(let j=0;j<2;j++){let n=(i===0?1:0)+j;E[n]=ad(E[n],dual(K,j?S(q,I):L(q,I)));}}return E};
+let values=[];
+for(let w=0;w<2;w++)for(let m=0;m<16;m++){let policy=Array.from({length:4},(_,i)=>(m>>i)&1),E=charge(w,policy);let [F,p]=score(E.map(active));values.push({w,policy, E,F,p});}
+let best=values.reduce((a,b)=>a.p>b.p?a:b),bestF=values.reduce((a,b)=>a.F>b.F?a:b);
+
+ const lo=[31/58,151/1044,737/2088],hi=[3/4,2/9,5/9],
+ f=(x,y)=>[(2+x[0])/4,1/6,(2+y[0]+2*y[1]+y[2])/9],
+ r=(x,y)=>[1/4+(1+x[0])/36+(1+y[0]+2*y[1]+y[2])/9,-(1+x[0])/18+(1+y[0]+2*y[1]+y[2])/9,(1+x[0])/9+(1+y[0]+2*y[1]+y[2])/9],
+ gamma=Math.hypot(5/48,151/522),
+ box=E=>{const v=[E[0][0],E[0][1],E[1][1]];v.forEach((x,i)=>test(x>=lo[i]-1e-12&&x<=hi[i]+1e-12,'adaptive no-survivor invariant box'));test(gap(E)>=gamma-1e-12,'adaptive uniform no-survivor gap');};
+ for(let i=0;i<3;i++){
+  test(f(lo,lo)[i]>=lo[i]-1e-12&&f(hi,hi)[i]<=hi[i]+1e-12,'forward adaptive box endpoints');
+  test((i===1?r(hi,lo)[i]:r(lo,lo)[i])>=lo[i]-1e-12&&(i===1?r(lo,hi)[i]:r(hi,hi)[i])<=hi[i]+1e-12,'reverse adaptive box endpoints');
+ }
+ near(r(lo,lo)[0],lo[0],'adaptive lower box a exact');near(r(hi,lo)[1],lo[1],'adaptive lower box b exact');near(f(lo,lo)[2],lo[2],'adaptive lower box d exact');
+ test(Math.hypot((6+5*lo[0])/36,1/3)>gamma,'forward gap stronger than adaptive uniform lower bound');
+ const nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],s)));
+ for(let q of values){nearM(q.E.reduce(ad),I,'all adaptive depth-two outcomes conserve full input');box(active(q.E[0]));test(q.p<=1-gamma+1e-12,'adaptive ceiling on depth-two policy');}
+
+let tree2=values.filter(q=>q.policy[3]===0),best3={p:-1},bestF3={F:-1},count=0;
+for(let w=0;w<2;w++)for(let a=0;a<tree2.length;a++)for(let b=0;b<tree2.length;b++)for(let c=0;c<tree2.length;c++){
+ let inds=[a,b,c,0,0],E=[Z,Z,Z,Z];
+ for(let i=0;i<5;i++){let K=Ws[w][i],branch=tree2[inds[i]].E;for(let j=0;j<3;j++){let n=(i===0?1:0)+j;E[n]=ad(E[n],dual(K,branch[j]));}}
+ nearM(E.reduce(ad),I,'all adaptive depth-three outcomes conserve full input');box(active(E[0]));let [F,p]=score(E.map(active));test(p<=1-gamma+1e-12,'adaptive ceiling on depth-three policy');let q={w,inds:inds.slice(0,3),trees:inds.slice(0,3).map(i=>({w:tree2[i].w,policy:tree2[i].policy})),F,p,E:E.map(active)};
+ if(p>best3.p)best3=q;if(F>bestF3.F)bestF3=q;count++;
+}
+near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near(bestF3.F,.9370944823338525,'best depth-three adaptive fidelity');near(count,8192,'depth-three adaptive policy trees');
+ const ref=[[26215/46656,3995/23328,2639/5832],[9911/46656,-23/5832,367/1458],[5645/46656,-1115/23328,853/5832],[4885/46656,-697/5832,109/729]];
+ best3.E.forEach((A,i)=>{near(A[0][0],ref[i][0],'optimal adaptive charge effect a');near(A[0][1],ref[i][1],'optimal adaptive charge effect b');near(A[1][1],ref[i][2],'optimal adaptive charge effect d');});
+ near(best.p,.6078947722096856,'depth-two adaptive exact optimum unchanged');near(bestF.F,.9313124743641479,'depth-two adaptive fidelity slight improvement');
+
+ counts.adaptiveOrientationPolicyControls=8224;
+}
+
+
+// Genuine first-failure termination: asymptotic recovery and hidden stop-depth phase.
+{
+ const M=[[1/2,-1/3],[0,2/3]],I=[[1,0],[0,1]],Z=[[0,0],[0,0]],tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),subm=(A,B)=>A.map((r,i)=>r.map((x,j)=>x-B[i][j])),
+ trace=A=>A[0][0]+A[1][1],det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],gap=A=>Math.hypot(A[0][0]-A[1][1],2*A[0][1]),
+ score=A=>[A.reduce((s,x)=>s+(trace(x)+2*Math.sqrt(Math.max(0,det(x))))/4,0),A.reduce((s,x)=>s+(trace(x)-gap(x))/2,0)],
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],s))),
+ Ms=[M,tr(M)],lamMax=(29+Math.sqrt(265))/72,
+ get=(P,w)=>{let E=mm(tr(P),P),Q=mm(Ms[w],P),G=mm(tr(Q),Q);return {next:Q,loss:subm(E,G),surv:G};};
+ let front=[{P:I,losses:[],word:""}],total=0;
+ for(let n=1;n<=10;n++){
+  front=front.flatMap(({P,losses,word})=>[0,1].map(w=>{let q=get(P,w);return {P:q.next,losses:[...losses,q.loss],word:word+(w?"R":"F")};}));
+  for(let {P,losses} of front){
+   let E=mm(tr(P),P),H=losses.reduce(ad,Z),detRes=score([E,H]),depthRes=score([...losses,E]);
+   nearM(ad(E,H),I,'genuine stopping telescope preserves complete original logical input');
+   near(detRes[1],1-gap(E),'same stop phase exact recovery formula');
+   test(detRes[1]>=1-lamMax**n-1e-12,'uniform arbitrary orientation eventual recovery lower bound');
+   test(gap(E)>0,'all-survivor nonscalar at finite word');
+   near(depthRes[0],.5+Math.sqrt(11)/8+(.5-Math.sqrt(11)/8)*Math.pow(3,-n),'unknown projective depth phase exact orientation-invariant fidelity');
+   test(depthRes[1]<=1-Math.sqrt(265)/36+1e-12,'unknown depth phase herald cap');
+   losses.forEach((A,k)=>near(det(A),(11/36)*Math.pow(9,-k),'exact depth sector determinant'));
+   total++;
+  }
+ }
+ let P=I,A=[],rows=[];
+ for(let n=1;n<=64;n++){
+  let q=get(P,0);P=q.next;A.push(q.loss);let H=A.reduce(ad,Z),x=score([q.surv,H]),y=score([...A,q.surv]);
+  nearM(ad(H,q.surv),I,'forward first-loss telescope');
+  near(x[1],1-gap(q.surv),'first-loss shared stop phase finite recovery');
+  near(y[0],.5+Math.sqrt(11)/8+(.5-Math.sqrt(11)/8)*Math.pow(3,-n),'unknown depth phase finite fidelity');
+  if([1,2,4,8,16,32,64].includes(n))rows.push({n,x,y,surv:trace(q.surv)/2});
+ }
+ test(rows.at(-1).x[1]>1-1e-10,'unified stop phase exact recovery approaches one');
+ near(rows.at(-1).y[0],.5+Math.sqrt(11)/8,'depth-uncertain exact asymptotic fidelity');
+ counts.firstFailureTerminationControls=total+64;
+}
+
+
+// Actual archived coherent absorber and all its block-diagonal-law completions with old pointer capacity.
+{
+ const M=[[1/2,-1/3],[0,2/3]],T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],
+ I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),
+ zr=()=>Array.from({length:3},()=>Array.from({length:3},()=>C())),
+ K=(a)=>[[a,C(),C()],[C(),C(M[0][0]),C(M[0][1])],[C(),C(M[1][0]),C(M[1][1])]],
+ out=(v,w)=>v.map(x=>w.map(y=>mul(x,C(y[0],-y[1])))),
+ P1=mSub(I,out([C(Math.SQRT1_2),C(Math.SQRT1_2),C()],[C(Math.SQRT1_2),C(Math.SQRT1_2),C()])),
+ rhoN= mSub(I,P1),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],B[i][j][0],s);near(x[1],B[i][j][1],s);})),
+ phase=x=>C(Math.cos(x),Math.sin(x)),
+ make=(alpha)=>{
+   let mag=Math.sqrt(Math.max(0,1-alpha[0]**2-alpha[1]**2));
+   // Environment coordinate r=(conj(alpha),sqrt(1-|alpha|²)chi), survival reference coordinate s=(1,0,0,0).
+   return [K(C(alpha[0],-alpha[1])),...T.map((r,i)=>[[C(mag*chi[i]),C(r[0]),C(r[1])],[C(),C(),C()],[C(),C(),C()]])];
+ },
+ Phi=(ks,X)=>ks.map(k=>mMul(mMul(k,X),dag(k))).reduce(mAdd),
+ canonical=make(C(1)),
+ unit=(i,j)=>{let X=zr();X[i][j]=C(1);return X;};
+ for(let k=0;k<24;k++)for(let l=0;l<=12;l++){
+   let alpha=sc(phase(k*Math.PI/12),l/12),ks=make(alpha);
+   nearM(ks.map(k=>mMul(dag(k),k)).reduce(mAdd),I,'all absorber completions TP on same four original pointer labels');
+   for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+    let X=unit(i,j),old=Phi(canonical,X),newX=Phi(ks,X);
+    if((i===0)===(j===0))nearM(newX,old,'all canonical block matrix units indistinguishable');
+    else nearM(newX,old.map(r=>r.map(x=>mul(x,i===0?C(alpha[0],-alpha[1]):alpha))),'exact absorber alpha cross action');
+    if(i&&j)ks.forEach((K,l)=>nearM(mMul(mMul(K,X),dag(K)),mMul(mMul(canonical[l],X),dag(canonical[l])),'same individual original active branch CP map'));
+   }
+   near(tr(mMul(P1,Phi(ks,rhoN)))[0],.5-alpha[0]/4,'existing N1 ray and P1 read distinguish absorber completion');
+   let X=unit(1,0),Y=X,p=C(1);for(let n=1;n<=4;n++){X=Phi(ks,X);Y=Phi(canonical,Y);p=mul(p,alpha);nearM(X,Y.map(r=>r.map(x=>mul(x,p))),'exact repeated absorber cross coefficient power');}
+ }
+ // Exact old loss null direction remains internal to the existing pointer.
+ for(let j=0;j<2;j++)near(T.reduce((s,r,i)=>s+r[j]*chi[i],0),0,'original excluded loss ray orthogonal to both defect columns');
+ counts.absorberAnchorCompatibilityControls=312;
+}
+
+
+// Original entry guard uncomputation gives full coherent absorber with no fresh record.
+{
+ const I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),Q0=[[C(1),C(),C()],[C(),C(),C()],[C(),C(),C()]],P0=mSub(I,Q0),
+ M=[[C(),C(),C()],[C(),C(1/2),C(-1/3)],[C(),C(),C(2/3)]],
+ n1=[1/Math.sqrt(2),1/Math.sqrt(2),0],n2=[1/Math.sqrt(3),1/Math.sqrt(3),1/Math.sqrt(3)],n0=[1,0,0],
+ outer=(v,w)=>v.map(x=>w.map(y=>C(x*y))),P1=mSub(I,outer(n1,n1)),P2=mSub(I,outer(n2,n2)),Q1=mSub(I,P1),Q2=mSub(I,P2),
+ raw=[M,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),Q0],
+ rot=(v,w)=>{let A=mSub(outer(w,v),outer(v,w));return mAdd(mAdd(I,A),mSc(mMul(A,A),1/(1+dot(v,w))));},
+ settled=[M,mMul(rot(n1,n0),raw[1]),mMul(rot(n2,n0),raw[2]),raw[3],Q0],
+ zero=()=>I.map(r=>r.map(()=>C())),phase=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],B[i][j][0],s);near(x[1],B[i][j][1],s);})),
+ chan=(ks,X)=>ks.map(k=>mMul(mMul(k,X),dag(k))).reduce(mAdd),
+ unit=(i,j)=>{let A=zero();A[i][j]=C(1);return A;},
+ ideal=[mAdd(M,Q0),...settled.slice(1,4)],
+ guard=(blocks,p,j,z)=>{let q=mSub(I,p),a=blocks[0],b=blocks[j],O=blocks.slice();O[0]=mAdd(mMul(p,a),cp(mMul(q,b),conj(z)));O[j]=mSub(cp(mMul(q,a),z),mMul(p,b));return O;};
+ nearM(raw.map(k=>mMul(dag(k),k)).reduce(mAdd),I,'original five-label complete entry instrument TP');
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+   if((i===0)!==(j===0))nearM(chan(settled,unit(i,j)),zero(),'separate original entry abort kills anchor-live cross matrix units');
+   else nearM(chan(settled,unit(i,j)),chan(ideal,unit(i,j)),'separate abort agrees on original block law');
+ }
+ for(let k=0;k<24;k++){
+   let z=phase(k*Math.PI/12),loss=[phase((k+1)*Math.PI/13),phase((k+2)*Math.PI/17),phase((k+3)*Math.PI/19)],a=phase((2*k+1)*Math.PI/23);
+   // Coherent actual old entry guard, original P1,P2,P0 steps, controlled return of raw losses.
+   let B=guard([I,zero(),zero(),zero(),zero()],P0,4,z);
+   for(let [p,j] of [[P1,1],[P2,2],[P0,3]])B=guard(B,p,j,loss[j-1]);
+   B[1]=mMul(rot(n1,n0),B[1]);B[2]=mMul(rot(n2,n0),B[2]);
+   B=B.map(A=>cp(A,a)); // one common physical whole-stage scalar
+   let G=guard(B,P0,4,z); // same Julia guard acts as inverse projectively
+   nearM(G[0],cp(ideal[0],a),'same original Julia entry inverse merges idle/survivor amplitudes');
+   nearM(G[4],zero(),'complete entry abort coordinate returns exactly empty');
+   for(let j=1;j<4;j++)nearM(G[j],cp(ideal[j],mul(a,loss[j-1])),'all original loss amplitudes preserved including independent phase');
+   for(let i=0;i<3;i++)for(let j=0;j<3;j++)nearM(chan(G,unit(i,j)),chan(ideal,unit(i,j)),'full old absorber action every qutrit matrix unit');
+   // An independent mismatch of idle phase in the middle is not canceled by undoing entry guard.
+   let delta=phase(.31+k*Math.PI/12),X=B.slice();X[4]=cp(X[4],delta);let bad=guard(X,P0,4,z);
+   nearM(bad[0],cp(mAdd(M,cp(Q0,delta)),a),'guard inverse preserves adverse intermediate relative idle phase');
+   for(let i=1;i<3;i++)nearM(chan(bad,unit(i,0)),cp(chan(ideal,unit(i,0)),conj(delta)),'exact adverse cross coefficient');
+ }
+ counts.entryGuardUncomputeControls=24;
+}
+
+
+// Original atomic repeatability on the complete guarded survivor+idle branch.
+{
+ const normals=[[1,0,0],[1/Math.sqrt(2),1/Math.sqrt(2),0],[1/Math.sqrt(3),1/Math.sqrt(3),1/Math.sqrt(3)]],
+ I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),P=normals.map(v=>mSub(I,v.map(x=>v.map(y=>C(x*y))))),
+ ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),cp=(A,z)=>A.map(r=>r.map(x=>mul(x,z))),abs2=z=>z[0]**2+z[1]**2,
+ choi=K=>{let v=K.flat();return v.map(x=>v.map(y=>mul(x,conj(y))))},
+ norm2=A=>A.flat().reduce((s,z)=>s+abs2(z),0),
+ K=(p,a,c)=>[...cp(p,a).map(r=>[...r,C()]),[C(),C(),C(),c]],
+ u=[C(1/Math.sqrt(2)),C(-1/Math.sqrt(2)),C()],e=[C(0),C(1),C(0)],
+ proj=(v)=>v.map(x=>v.map(y=>mul(x,conj(y)))),
+ matv=(A,x)=>A.map(r=>r.reduce((s,a,k)=>add(s,mul(a,x[k])),C())),
+ normv=v=>Math.sqrt(v.reduce((s,z)=>s+abs2(z),0)),
+ read=(r)=>r.map(x=>sc(x,1/normv(r))),
+ inn=(a,b)=>a.reduce((s,x,i)=>add(s,mul(conj(x),b[i])),C());
+ for(let k=0;k<24;k++)for(let j=0;j<3;j++){
+  let a=ph((k+1)*Math.PI/11),c=ph(k*Math.PI/12),p=P[j],A=K(p,a,c);
+  near(norm2(mSub(choi(mMul(A,A)),choi(A))),4*abs2(sub(a,c)),'rank-two full extended atomic idempotence error');
+  near(norm2(mSub(choi(mMul(cp(p,a),cp(p,a))),choi(cp(p,a)))),0,'old independently active phase remains atomic');
+  let v=read(matv(p,e));let x=[...v.map(z=>sc(z,Math.SQRT1_2)),C(Math.SQRT1_2)],y=matv(A,x),z=matv(A,y);
+  near(1-abs2(inn(y,z)),abs2(sub(a,c))/4,'mixed active/idle single-probe repeatability certificate');
+ }
+ // Even a generalized unread extension with |alpha|<=1 has idempotence exactly alpha=0 or 1.
+ for(let k=0;k<24;k++)for(let l=0;l<=12;l++){
+   let alpha=sc(ph(k*Math.PI/12),l/12),p=P[1],q=matv(p,e),v=read(q),rho=proj([...v.map(z=>sc(z,Math.SQRT1_2)),C(Math.SQRT1_2)]);
+   let Phi=X=>{let A=X.slice(0,3).map(r=>r.slice(0,3)),t=X.slice(0,3).map(r=>r[3]),b=cp([matv(p,t)],alpha)[0],O=mMul(mMul(p,A),p);return [...O.map((r,i)=>[...r,b[i]]),[...b.map(conj),X[3][3]]]};
+   let once=Phi(rho),twice=Phi(once);
+   near(norm2(mSub(twice,once)),abs2(sub(mul(alpha,alpha),alpha))/2,'unread atomic extension idempotence deficit');
+ }
+ let path=e;for(let j of [1,2,0]){path=matv(P[j],path);test(normv(path)>0,'old n1 coherent active route remains nonzero through every sharp old projector');}
+ counts.fullAtomicRepeatabilityControls=384;
+}
+
+
+// Old retained-face theorem applied to the actual guarded algebra, with/without original return.
+{
+ const I=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),
+ rays=[[1,0,0,0],[1,1,0,0],[1,1,1,0]].map(v=>v.map(x=>C(x/Math.hypot(...v)))),
+ e=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),
+ conj=x=>C(x[0],-x[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ Q=rays.map(v=>out(v,v)),P=Q.map(x=>mSub(I,x)),cp=(A,z)=>A.map(r=>r.map(x=>mul(x,z))),ph=t=>C(Math.cos(t),Math.sin(t)),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),matv=(A,v)=>A.map(r=>r.reduce((s,x,i)=>add(s,mul(x,v[i])),C())),
+ abs2=z=>z[0]**2+z[1]**2,norm=v=>Math.sqrt(v.reduce((s,x)=>s+abs2(x),0)),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],B[i][j][0],s);near(x[1],B[i][j][1],s);})),
+ inner=(a,b)=>a.reduce((s,x,i)=>add(s,mul(conj(x),b[i])),C()),Qa=out(e[3],e[3]),
+ liveProj=mSub(I,Qa);
+ // All original pair products generate live outer products; n_i span via unit determinant on unnormalized rows.
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){let ov=inner(rays[i],rays[j])[0];test(ov>0,'old three nonorthogonal loss normals positive overlap');nearM(mMul(Q[i],Q[j]),mSc(out(rays[i],rays[j]),ov),'original projector pair products span all live rank-one dyads');}
+ const v0=e[0],v1=e[1],v2=e[2],E=[v0,v1,v2,e[3]];
+ for(let k=0;k<24;k++){
+  let z=ph(k*Math.PI/12),U=mAdd(mSub(mSub(I,Q[0]),Qa),mAdd(cp(out(e[3],e[0]),z),cp(out(e[0],e[3]),conj(z))));
+  nearM(mMul(U,U),I,'original guard involution on old live+idle sector');
+  nearM(mMul(U,Qa),cp(out(e[0],e[3]),conj(z)),'same guard supplies cross dyad from existing abort projector');
+  for(let i=0;i<3;i++){
+   nearM(mMul(out(e[i],e[0]),mMul(U,Qa)),cp(out(e[i],e[3]),conj(z)),'guard and live dyad generate each live-idle matrix unit');
+   nearM(mMul(P[i],Qa),Qa,'original live projector alone preserves idle central block');
+  }
+  let O=mMul(mMul(U,P[1]),U),live=e[1],coeff=[1/3,1/3,2/5];
+  for(let stage=0;stage<3;stage++){
+    let j=[1,2,0][stage];live=matv(P[j],live);
+    // After initial n1 guard, success amplitude is live/sqrt2, idle z/sqrt2.
+    let v=live.slice();v[3]=z;let s=norm(v);v=v.map(x=>sc(x,1/s));let rho=out(v,v);
+    nearM(mMul(mMul(P[j],rho),P[j]),rho,'actual coherent source lies in guarded retained face');
+    for(let m=0;m<24;m++){
+     let alpha= (m===0? C():ph(m*Math.PI/12)),R=rho.map((r,i)=>r.map((x,l)=>((i===3)!==(l===3))?mul(x,i===3?conj(alpha):alpha):x));
+     near(trace(mMul(O,R))[0]-trace(mMul(O,rho))[0],coeff[stage]*(1-alpha[0]),'old guard-return P1 detects exact retained-face cross disturbance');
+     nearM(mMul(mMul(P[j],R),P[j]),R,'adverse output has same retained face');
+     // Without same original guard, each accessible live-only projector sees identical state.
+     for(let t=0;t<3;t++)near(trace(mMul(P[t],R))[0],trace(mMul(P[t],rho))[0],'separated old live readouts blind to cross coherence');
+    }
+  }
+ }
+ counts.guardedRetainedFaceControls=1728;
+}
+
+
+// An existing coherent guarded copy of original N1 encodes the guard-return phase without a supplied inverse.
+{
+ const I=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),E=Array.from({length:4},(_,i)=>I.map((r,j)=>C(+(i===j)))),
+ s=E[0],x=E[1],u=E[2],a=E[3],conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(p=>w.map(q=>mul(p,conj(q)))),
+ S=out(s,s),A=out(a,a),X=out(x,x),Q=out(s.map((v,i)=>sc(add(v,x[i]),Math.SQRT1_2)),s.map((v,i)=>sc(add(v,x[i]),Math.SQRT1_2))),
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),ph=t=>C(Math.cos(t),Math.sin(t)),abs2=v=>v[0]**2+v[1]**2,
+ matv=(M,v)=>M.map(r=>r.reduce((p,w,i)=>add(p,mul(w,v[i])),C())),norm2=M=>M.flat().reduce((s,w)=>s+abs2(w),0),
+ nearM=(L,R,msg)=>L.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],R[i][j][0],msg);near(v[1],R[i][j][1],msg);})),
+ nearV=(L,R,msg)=>L.forEach((v,i)=>{near(v[0],R[i][0],msg);near(v[1],R[i][1],msg);}),
+ support=mAdd(S,A),T=(p,q)=>mAdd(mAdd(mSub(I,support),mSc(support,Math.SQRT1_2)),mSc(mSub(mMul(q,p),mMul(p,q)),Math.SQRT2)),
+ base=mSc(mAdd(X,A),1/2);
+ for(let k=0;k<24;k++){
+   let z=ph(k*Math.PI/12),ep=cp(out(x,a),conj(z));
+   for(let t=0;t<24;t++)for(let m=0;m<=4;m++){
+     let alpha=sc(ph(t*Math.PI/12),m/4),R=mAdd(base,mSc(mAdd(cp(ep,alpha),dag(cp(ep,alpha))),1/2)),
+     W=mSc(mMul(mMul(mMul(mMul(S,Q),X),R),A),4),want=cp(out(s,a),mul(alpha,conj(z)));
+     nearM(W,want,'original source projectors extract guarded coherence with no inverse');
+     near(norm2(W),abs2(alpha),'reconstructed cross amplitude squared norm exact');
+     if(m===0)continue;
+     let V=mSc(W,4/m),mid=mSc(mAdd(support,mAdd(V,dag(V))),1/2),
+     U=mMul(T(mid,S),T(A,mid));
+     nearM(mMul(mid,mid),mid,'source-derived midpoint is exact projector');
+     nearM(mMul(dag(U),U),I,'original canonical ray transports compose to unitary');
+     nearV(matv(U,x),x,'old guarded return preserves first active direction');nearV(matv(U,u),u,'old guarded return preserves second active direction');
+     nearV(matv(U,a.map(v=>mul(z,v))),s.map(v=>mul(ph(t*Math.PI/12),v)),'source-derived return matches physical phase of accessible cross amplitude');
+     if(t===0&&m===4)nearV(matv(U,a.map(v=>mul(z,v))),s,'pure inherited coherent guard return exact for any unknown initial phase');
+     nearM(mMul(U,mMul(A,dag(U))),S,'returns guarded anchor support to original carrier support');
+   }
+ }
+ counts.guardReturnSourceReferenceControls=2880;
+}
+
+
+// Ordinary guarded source versus exact original qutrit writer token as quantum program.
+{
+ const C0=C(),C1=C(1),I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),A=[[C1,C0,C0],[C0,C0,C0],[C0,C0,C0]],P=mSub(I,A),Z=I.map(r=>r.map(()=>C())),
+ conj=z=>C(z[0],-z[1]),cp=(M,z)=>M.map(r=>r.map(x=>mul(x,z))),ph=t=>C(Math.cos(t),Math.sin(t)),
+ nearM=(L,R,s)=>L.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],R[i][j][0],s);near(v[1],R[i][j][1],s);})),
+ rd=M=>M[0].map((_,j)=>M.map(r=>conj(r[j]))),
+ rect=(blocks)=>blocks[0].map((_,i)=>blocks.flatMap(B=>B[i])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>add(s,mul(x,B[k][j])),C()))),
+ apply=(blocks,zs)=>blocks.map((B,i)=>cp(B,zs[i])).reduce(mAdd),
+ out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ inner=(a,b)=>a.reduce((s,x,i)=>add(s,mul(conj(x),b[i])),C()),norm2=v=>v.reduce((s,z)=>s+z[0]**2+z[1]**2,0);
+ const ordinary=[A,P],token1=[A,P,Z],token2=[Z,A,P],K=rect(ordinary),T1=rect(token1),T2=rect(token2);
+ nearM(mm(K,rd(K)),I,'ordinary coherent-return program success contraction');
+ const PI=mm(rd(T1),T1),PJ=mm(rd(T2),T2);
+ for(let i=0;i<9;i++)for(let j=0;j<9;j++){const exp=(i===j&&((i<3&&i===0)||(i>=3&&i<6)||(i>=6&&i!==6)))?1:0;near(add(PI[i][j],PJ[i][j])[0],exp,'old token two success effects form positive contraction');}
+ const e0=[C1,C0,C0],e1=[C0,C1,C0],Q0=mSc(mAdd(out(e0,e0),out(e1,e1)),1/2),Qm=mSc(out(e0,e1),1/2),Qp=mSc(out(e1,e0),1/2),
+ Gblocks=[mSc(Qm,Math.SQRT2),mSc(Q0,Math.SQRT2),mSc(Qp,Math.SQRT2)],GP=rect(Gblocks);
+ nearM(mm(GP,rd(GP)),mSc(Q0,2),'sharp projector token program contraction');
+ const tokenM=mSc(Qm,2/Math.sqrt(3)),tokenP=mSc(Qp,2/Math.sqrt(3)),tokenC=mSc(mSub(mSc(Q0,6),I),1/(3*Math.sqrt(3)));
+ near(norm2(tokenM.flat()),1/3,'actual token negative Fourier norm');near(norm2(tokenP.flat()),1/3,'actual token positive Fourier norm');near(norm2(tokenC.flat()),1/3,'actual token zero mode norm');
+ for(let t=0;t<48;t++){
+   let z=ph(t*Math.PI/24),Q=mAdd(Q0,mAdd(cp(Qm,conj(z)),cp(Qp,z))),L=mAdd(cp(A,conj(z)),P),modes=[sc(conj(z),1/Math.sqrt(3)),C(1/Math.sqrt(3)),sc(z,1/Math.sqrt(3))];
+   nearM(mAdd(tokenC,mAdd(cp(tokenM,conj(z)),cp(tokenP,z))),mSc(mSub(mSc(Q,6),I),1/(3*Math.sqrt(3))),'actual original qutrit selected token Fourier coefficients');
+   nearM(apply(ordinary,[C(Math.SQRT1_2),sc(z,Math.SQRT1_2)]),cp(L,sc(z,Math.SQRT1_2)),'single ordinary program achieves exact return half probability');
+   nearM(apply(token1,modes),mSc(L,1/Math.sqrt(3)),'actual token first return success');
+   nearM(apply(token2,modes),cp(L,sc(z,1/Math.sqrt(3))),'actual token second return success');
+   nearM(apply(Gblocks,modes),mSc(Q,Math.sqrt(2/3)),'old token achieves exact guarded projector at two thirds coefficient');
+   for(let i=0;i<3;i++)for(let j=0;j<3;j++){let R=out(I[i],I[j]),V=apply(token1,modes),W=apply(token2,modes);
+     nearM(mAdd(mMul(mMul(V,R),rd(V)),mMul(mMul(W,R),rd(W))),mSc(mMul(mMul(L,R),rd(L)),2/3),'two token successes recover exact return CP map on all units');}
+ }
+ counts.ordinaryVsTokenGuardProgramControls=48;
+}
+
+
+// Original token ket/dual guard synchronization and exact phase-character return resource.
+{
+ const I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),Z=I.map(r=>r.map(()=>C())),A=[[C(1),C(),C()],[C(),C(),C()],[C(),C(),C()]],P=mSub(I,A),D=mSub(A,P),
+ conj=z=>C(z[0],-z[1]),cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),ph=t=>C(Math.cos(t),Math.sin(t)),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>add(s,mul(x,B[k][j])),C()))),
+ rd=M=>M[0].map((_,j)=>M.map(r=>conj(r[j]))),
+ nearM=(L,R,s)=>L.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],R[i][j][0],s);near(v[1],R[i][j][1],s);})),
+ rect=B=>B[0].map((_,i)=>B.flatMap(M=>M[i])),
+ blk=(A,B,C,D)=>[...A.map((r,i)=>[...r,...B[i]]),...C.map((r,i)=>[...r,...D[i]])],
+ J=z=>blk(P,cp(A,conj(z)),cp(A,z),mSc(P,-1)),swap=blk(Z,I,I,Z),sign=blk(D,Z,Z,D),
+ token=[[2,3,0],[3,2,0],[0,0,-1]].map(r=>r.map(v=>v/(3*Math.sqrt(3)))),
+ key=v=>v.join(','),addw=(a,b)=>a.map((x,i)=>x+b[i]),
+ groups=(ket,bra)=>{let g=new Map();for(let i=0;i<3;i++)for(let j=0;j<3;j++)if(token[i][j]){let c=addw(i===0?ket:[0,0],j===0?bra:[0,0]);let k=key(c);g.set(k,(g.get(k)||0)+token[i][j]**2);}return g;},
+ make=(ket,bra)=>{let g=groups(ket,bra),chars=[...g.keys()].map(x=>x.split(',').map(Number)),p=chars.map(c=>g.get(key(c))),pairs=[];
+ for(let i=0;i<chars.length;i++){let j=chars.findIndex(c=>key(c)===key(addw(chars[i],[1,0])));if(j>=0)pairs.push([i,j,Math.min(p[i],p[j])]);}
+ return {chars,p,pairs};};
+ const modes=[make([0,0],[0,0]),make([1,0],[0,0]),make([0,0],[-1,0]),make([1,0],[-1,0]),make([1,0],[1,0]),make([1,0],[0,1])],
+ expected=[0,13/27,13/27,2/3,1/3,1/3];
+ for(let p=0;p<modes.length;p++){
+   let {chars,p:weights,pairs}=modes[p],prob=pairs.reduce((s,x)=>s+x[2],0);near(weights.reduce((s,x)=>s+x,0),1,'actual original token phase weight normalization');near(prob,expected[p],'sharp guarded token phase-mode return capacity');
+   let blocks=pairs.map(([i,j,c])=>chars.map((_,k)=>k===i?mSc(A,Math.sqrt(c/weights[i])):k===j?mSc(P,Math.sqrt(c/weights[j])):Z)),
+   eff=blocks.map(B=>{let K=rect(B);return mm(rd(K),K);}).reduce(mAdd,Array.from({length:3*chars.length},()=>Array.from({length:3*chars.length},()=>C())));
+   for(let i=0;i<eff.length;i++)for(let j=0;j<eff.length;j++){if(i===j)test(eff[i][j][0]<=1+1e-12,'optimal phase-character success contractions');else near(eff[i][j][0],0,'orthogonal target sectors give diagonal success effect');}
+   for(let k=0;k<24;k++){
+    let theta=k*Math.PI/12,eta=(k*2+1)*Math.PI/13,z=ph(theta),L=mAdd(cp(A,conj(z)),P),amp=chars.map((c,i)=>sc(ph(c[0]*theta+c[1]*eta),Math.sqrt(weights[i])));
+    for(let b=0;b<blocks.length;b++){
+      let [i,j,c]=pairs[b],out=blocks[b].map((M,l)=>cp(M,amp[l])).reduce(mAdd);
+      nearM(out,cp(L,sc(ph(chars[j][0]*theta+chars[j][1]*eta),Math.sqrt(c))),'phase-character matched Kraus exact guarded return');
+    }
+   }
+ }
+ for(let k=0;k<48;k++){let z=ph(k*Math.PI/24);nearM(mm(mm(sign,swap),mm(J(z),swap)),J(conj(z)),'same original Julia with swapped labels and fixed P0 sign realizes conjugate gate');}
+ counts.tokenDualPhaseBindingControls=144;
+}
+
+
+// Exact original exchange phase-routing interface, actual paired carrier and old K2 herald.
+{
+ const C0=C(),I3=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),ph=t=>C(Math.cos(t),Math.sin(t)),
+ norm2=v=>v.reduce((s,x)=>s+x[0]**2+x[1]**2,0),outer=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],s);near(v[1],B[i][j][1],s);})),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ q=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],Q=outer(q,q),
+ rho=[[C(),C(),C()],[C(),C(9/14),C(-Math.sqrt(12)/14)],[C(),C(-Math.sqrt(12)/14),C(5/14)]],
+ K=mSc(mAdd(I3,Q),Math.SQRT1_2),raw=mMul(mMul(K,rho),dag(K)),den=trace(raw)[0],sigma=mSc(raw,1/den),
+ tok=[[2,3,0],[3,2,0],[0,0,-1]].flat().map(x=>C(x/(3*Math.sqrt(3)))),
+ J=mSc(I3,0),idx=(a,b,c)=>(a*3+b)*3+c,i1=idx(2,1,0),i2=idx(0,1,2),
+ swap=i=>i===i1?i2:i===i2?i1:i,cv=i=>i%3,mid=i=>Math.floor(i/3)%3,
+ mat=Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>mul(mul(tok[Math.floor(i/3)],conj(tok[Math.floor(j/3)])),sigma[cv(i)][cv(j)]))),
+ K2effect=[[C(),C(),C()],[C(),C(),C()],[C(),C(),C(1/3)]],
+ redTok=(R)=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>[0,1,2].reduce((s,c)=>add(s,R[3*i+c][3*j+c]),C()))),
+ redC=(R)=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:9},(_,k)=>R[3*k+i][3*k+j]).reduce(add,C())));
+ near(den,55/56,'original matched paired focus density');near(sigma[2][2][0],2/11,'actual old paired carrier u population');
+ for(let i=0;i<27;i++)if(mid(i)!==1)near(swap(i),i,'stock exchange identity outside old dual marker x');
+ for(let k=0;k<24;k++){
+   let z=ph(k*Math.PI/12),D=i=>cv(i)===0?z:C(1),d=Array.from({length:27},(_,i)=>mul(D(swap(i)),conj(D(i)))),
+   tt=tok.map((v,i)=>i===1?mul(v,z):v),phi=outer(tok,tok),tag=outer(tt,tt),
+   output=mat.map((r,i)=>r.map((v,j)=>mul(v,mul(d[i],conj(d[j]))))),
+   hit=Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>sc(output[3*i+2][3*j+2],1/3))),p=trace(hit)[0];
+   near(p,2/33,'actual old terminal K2 hit independent of unknown phase');
+   nearM(mSc(hit,1/p),tag,'old K2 heralds exact single tok entry phase with same occurrence');
+   nearM(redTok(output),mAdd(mSc(phi,9/11),mSc(tag,2/11)),'unread mixed phase token exact');
+   near(norm2(tt),1,'heralded token normalized');
+   // Actual token B=x weight 13/27; remaining unchanged block overlap with reciprocal ideal.
+   let ideal=tok.map((v,i)=>mul(v,mul(Math.floor(i/3)===0?z:C(1),i%3===0?conj(z):C(1)))),
+   cross=tok.reduce((s,v,i)=>i%3===1?s:add(s,mul(conj(v),ideal[i])),C());
+   near(cross[0],(5+9*z[0])/27,'stock exchange inaccessible dual-block overlap real');
+   near(cross[1],-9*z[1]/27,'stock exchange inaccessible dual-block overlap imag');
+   near(tok.filter((_,i)=>i%3===1).reduce((s,v)=>s+v[0]**2+v[1]**2,0),13/27,'original exchange controlled dual marker weight');
+ }
+ near((17/27)**2,289/729,'exact adverse sign reciprocal-token fidelity upper bound');
+ // Closed paired Julia return word parity: if both live and idle labels return, gate count even.
+ let words=[{l:0,a:0,n:0,e:0}],closed=0;
+ for(let k=1;k<=8;k++){words=words.flatMap(w=>[{...w,l:1-w.l,a:1-w.a},{...w,a:1-w.a,n:w.n+1,e:w.e+(w.a===0?1:-1)},{...w,a:1-w.a,n:w.n+1,e:w.e+(w.a===0?-1:1)}]);for(let w of words)if(w.l===0&&w.a===0){test(w.n%2===0&&w.e%2===0,'actual closed guard/label swap word carries even phase exponent');closed++;}}
+ counts.closedGuardParityControls=closed;
+ counts.stockExchangePhaseRoutingControls=24;
+}
+
+
+// Original Fourier/phase ports and same Julia synthesize exact signed carrier phase with temporary label reset.
+{
+ const I3=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),Q=[[C(1),C(),C()],[C(),C(),C()],[C(),C(),C()]],P=mSub(I3,Q),O=Q.map(r=>r.map(()=>C())),
+ conj=z=>C(z[0],-z[1]),ph=t=>C(Math.cos(t),Math.sin(t)),cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),
+ blk=(A,B,C,D)=>[...A.map((r,i)=>[...r,...B[i]]),...C.map((r,i)=>[...r,...D[i]])],
+ U=z=>blk(P,cp(Q,conj(z)),cp(Q,z),mSc(P,-1)),
+ H=mSc(blk(I3,I3,I3,mSc(I3,-1)),Math.SQRT1_2),S=blk(I3,O,O,cp(I3,C(0,1))),Sd=dag(S),
+ chain=(z1,z2,z3)=>[H,S,U(z3),Sd,U(z2),H,S,U(z1)].reduce(mMul),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],s);near(v[1],B[i][j][1],s);})),
+ I6=blk(I3,O,O,I3),blocks=V=>[V.slice(0,3).map(r=>r.slice(0,3)),V.slice(3).map(r=>r.slice(0,3))];
+ nearM(mMul(H,H),I6,'old binary Fourier is involution');
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let z1=ph(k*Math.PI/12),z2=ph(l*Math.PI/12),z3=ph((k+2*l)*Math.PI/12),V=chain(z1,z2,z3),B=blocks(V),
+   lambda=mul(z2,conj(z3)),active=mAdd(P,cp(Q,sc(z1,lambda[0]))),loss=cp(Q,mul(z1,C(0,lambda[1])));
+   nearM(mMul(dag(V),V),I6,'closed original Julia Fourier sequence unitary');
+   nearM(B[0],active,'exact signed phase and intermediate drift on returned label');
+   nearM(B[1],loss,'exact intermediate drift leakage into old temporary label');
+   let clean=blocks(chain(z1,z2,z2));
+   nearM(clean[0],mAdd(P,cp(Q,z1)),'exact first guard signed phase with later gates matched independently');
+   nearM(clean[1],O,'same old two-state label fully restored for every input');
+   // The parity blind counterexample with different second/third physical phases but no label leakage.
+   let bad=blocks(chain(z1,z2,sc(z2,-1)));
+   nearM(bad[0],mSub(P,cp(Q,z1)),'pi drift gives wrong relative sign while label is empty');
+   nearM(bad[1],O,'pi drift escapes record-empty check');
+ }
+ for(let k=0;k<24;k++)for(let m=0;m<24;m++){
+   let z=ph(k*Math.PI/12),w=ph(m*Math.PI/12),W=blk(I3,O,O,cp(I3,w)),Hw=mMul(mMul(W,H),dag(W)),
+   V=[Hw,S,U(z),Sd,U(z),Hw,S,U(z)].reduce(mMul),B=blocks(V);
+   nearM(B[0],mAdd(P,cp(Q,mul(z,conj(w)))),'same physical Fourier frame extracts relative Julia/Fourier phase');
+   nearM(B[1],O,'matched unknown Fourier frame still returns temporary label');
+ }
+ counts.signedGuardFourierControls=1152;
+}
+
+
+// Same-occurrence original raw ray: carrier sharp branch steers physical Fourier-basis record.
+{
+ const C0=C(),C1=C(1),I2=[[C1,C0],[C0,C1]],ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ abs2=z=>z[0]**2+z[1]**2,inner=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),
+ norm2=v=>v.reduce((s,x)=>s+abs2(x),0),nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],s);near(v[1],B[i][j][1],s);})),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C());
+ // Coherent state with record rows (live,idle), old carrier columns (live,anchor).
+ for(let k=0;k<24;k++)for(let p of [.1,.2,.3,.4,.5,2/3,.8,.9]){
+   let q=1-p,z=ph(k*Math.PI/12),D=[[C(Math.sqrt(p)),C0],[C0,sc(z,Math.sqrt(q))]],
+   Di=[[C(1/Math.sqrt(p)),C0],[C0,sc(conj(z),1/Math.sqrt(q))]],
+   n=[C(Math.sqrt(p)),C(Math.sqrt(q))],m=[C(Math.sqrt(q)),C(-Math.sqrt(p))],Q=out(n,n),P=out(m,m),
+   B=mMul(mMul(D,Q),Di),F=mMul(mMul(D,P),Di),plus=[C(p),sc(z,q)],minus=[C(Math.sqrt(p*q)),sc(z,-Math.sqrt(p*q))];
+   // Local carrier branch on this pair equals exact pointer action B or F on same physical state.
+   nearM(mMul(B,D),mMul(D,Q),'actual sharp carrier branch mirrors relational pointer operation');
+   nearM(mMul(F,D),mMul(D,P),'actual complementary carrier branch mirrors pointer operation');
+   nearM(mMul(B,B),B,'mirrored branch an idempotent on occupied pointer support');
+   near(norm2(plus),p*p+q*q,'conditional old Qn probability');near(norm2(minus),2*p*q,'conditional old Pn probability');
+   let s1=plus.map(v=>sc(v,1/Math.sqrt(norm2(plus)))),s2=minus.map(v=>sc(v,1/Math.sqrt(norm2(minus))));
+   near(abs2(inner(s1,s2)),(2*p-1)**2/(2*(p*p+q*q)),'old source phase record conditional overlap');
+   let normB=B.flat().reduce((s,z)=>s+abs2(z),0);near(normB,2*(p*p+q*q),'mirrored rank-one projector squared operator norm');
+   const d1=out(s1,s1),d2=out(s2,s2);
+   if(p===.5){
+     nearM(B,d1,'balanced original N1 exact sharp pointer Fourier projector');
+     nearM(F,d2,'balanced original N1 exact complementary pointer Fourier projector');
+     nearM(mAdd(d1,d2),I2,'balanced same-source pointer reference orthogonal complete basis');
+     near(Math.sqrt(1-abs2(inner(s1,s2))),1,'balanced coherent same occurrence record states perfectly distinguishable');
+     near(d1[0][0][0]-d2[0][0][0],0,'balanced dephased record states identical diagonals');
+   }
+   if(p===2/3){near(normB,10/9,'raw N2 tilted mirror is noncontractive');near(abs2(inner(s1,s2)),1/10,'raw N2 conditional phase rays not orthogonal');near(Math.abs(d1[0][0][0]-d2[0][0][0]),.3,'raw N2 dephased output contrast');}
+   // Same original guard phase covariantly rotates every conditional pointer record; no separate phase frame.
+   let W=[[C1,C0],[C0,z]],Qpure=out([C(p),C(q)],[C(p),C(q)]);nearM(out(plus,plus),mMul(mMul(W,Qpure),dag(W)),'source-generated reference tracks same guard phase');
+ }
+ counts.sameOccurrenceFourierReferenceControls=192;
+}
+
+
+// Two same-source balanced guarded references with old sharp outcomes retained/unread.
+{
+ const C0=C(),C1=C(1),ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),abs2=z=>z[0]**2+z[1]**2,
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tensor=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],s);near(v[1],B[i][j][1],s);})),
+ inner=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),norm2=v=>v.reduce((s,x)=>s+abs2(x),0),
+ ket=(z,s)=>[C(Math.SQRT1_2),sc(z,s*Math.SQRT1_2)],I2=[[C1,C0],[C0,C1]],I4=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),
+ anti=out([C0,C(Math.SQRT1_2),C(-Math.SQRT1_2),C0],[C0,C(Math.SQRT1_2),C(-Math.SQRT1_2),C0]),
+ sym=out([C0,C(Math.SQRT1_2),C(Math.SQRT1_2),C0],[C0,C(Math.SQRT1_2),C(Math.SQRT1_2),C0]),
+ even=mSub(mSub(I4,anti),sym),
+ redA=R=>Array.from({length:2},(_,i)=>Array.from({length:2},(_,j)=>add(R[2*i][2*j],R[2*i+1][2*j+1]))),
+ redB=R=>Array.from({length:2},(_,i)=>Array.from({length:2},(_,j)=>add(R[i][j],R[2+i][2+j]))),
+ pin=R=>[anti,sym,even].map(q=>mMul(mMul(q,R),q)).reduce(mAdd);
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let z1=ph(k*Math.PI/12),z2=ph(l*Math.PI/12),cd=mul(conj(z1),z2)[0],sd=mul(conj(z1),z2)[1];
+   // Direct same-carrier guard isometry and original Q1/P1 branches on the actual two-axis source.
+   const G=z=>[[C1,C0],[C0,C0],[C0,C0],[C0,z]],rm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>add(s,mul(x,B[k][j])),C()))),
+   apply=(s,z,t)=>{let g=tensor([C1,C0],[C1,C0]);g=G(z).map(r=>inner(r.map(v=>conj(v)),ket(C1,s)));let target=ket(C1,t),P=out(target,target),Y=[g.slice(0,2),g.slice(2)].flatMap(v=>P.map(r=>r.reduce((acc,x,i)=>add(acc,mul(x,v[i])),C())));return Y;};
+   for(let s of [-1,1])for(let t of [-1,1]){
+     let actual=apply(s,z1,t),expect=tensor(ket(z1,s*t),ket(C1,t)).map(v=>sc(v,Math.SQRT1_2));
+     nearM([actual],[expect],'direct original qutrit-span guard and sharp outcome gives exact paired phase ray');
+   }
+   let ghz=[C(Math.SQRT1_2),C0,C0,C0,C0,C0,C0,sc(mul(z1,z2),Math.SQRT1_2)],tw=ph(.37),alt=[...ghz];alt[7]=sc(mul(mul(z1,tw),mul(z2,conj(tw))),Math.SQRT1_2);
+   nearM([ghz],[alt],'without intervening old sharp event successive guards only retain product phase');
+   let tot=0;
+   for(let s2 of [-1,1]){
+     let states=[];
+     for(let s1 of [-1,1]){
+       // Actual two repeated old guarded sharp carrier outcomes: each amplitude factor 1/sqrt2.
+       let p1=ket(z1,s1),p2=ket(z2,s1*s2),c=ket(C1,s2),branch=sc(C1,1/2),
+       amp=tensor(tensor(p1,p2),c).map(v=>mul(v,branch));
+       near(norm2(amp),1/4,'all four successive original source outcomes accounted');
+       let r=out(tensor(p1,p2),tensor(p1,p2));states.push(r);tot+=norm2(amp);
+       near(trace(mMul(anti,r))[0],(1-s2*cd)/4,'same-source signed antisymmetric comparison');
+       let R=pin(r),diff=mSub(redA(R),redA(r));
+       let d=Math.hypot(diff[0][0][0],diff[0][1][0],diff[0][1][1]);
+       near(d,.5,'pure prior reference fully dephased by complete three-port pinching');
+       let oldPin=mAdd(mMul(mMul(anti,r),anti),mMul(mMul(mSub(I4,anti),r),mSub(I4,anti))),od=mSub(redA(oldPin),redA(r));near(od[0][0][0]**2+od[0][1][0]**2+od[0][1][1]**2,(1-s2*cd)/8,'old two-outcome swap pinching pure reference disturbance');
+     }
+     let rho=mSc(mAdd(states[0],states[1]),1/2),R=pin(rho);
+     nearM(redA(rho),mSc(I2,1/2),'earlier individual reference marginal phase blind');nearM(redB(rho),mSc(I2,1/2),'later individual reference marginal phase blind');
+     near(trace(mMul(anti,rho))[0],(1-s2*cd)/4,'unread earlier sign still retains relative phase');
+     near(trace(mMul(sym,rho))[0],(1+s2*cd)/4,'two original coherent odd ports complementary');
+     near(trace(mMul(even,rho))[0],.5,'always-inconclusive even history charge');
+     nearM(redA(R),redA(rho),'nonselective parity comparison preserves earlier unread marginal');nearM(redB(R),redB(rho),'nonselective parity comparison preserves later unread marginal');
+     let dif=mSub(R,rho);near(Math.sqrt(dif.flat().reduce((s,v)=>s+abs2(v),0)),Math.abs(sd)/(2*Math.sqrt(2)),'full sign-unread joint correlation disturbance exact Frobenius');
+     if(Math.abs(sd)<1e-12)nearM(R,rho,'exact aligned/opposed unread joint relational state nondisturbed');
+     near(trace(mMul(anti,mSc(I4,1/4)))[0],.25,'independently matched marginals erase relational phase');
+   }
+   near(tot,1,'complete successive original carrier outcomes sum one');
+ }
+ counts.sameSourceRelativeReferenceControls=576;
+}
+
+
+// Successive original same-carrier outcomes: intrinsic higher-order relational phase memory.
+{
+ const ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),abs2=z=>z[0]**2+z[1]**2,
+ pop=x=>{let n=0;while(x){n+=x&1;x>>=1}return n},bit=(b,j)=>(b>>j)&1,
+ mulall=v=>v.reduce(mul,C(1)),nearC=(x,y,s)=>{near(x[0],y[0],s);near(x[1],y[1],s);};
+ let words=0;
+ for(let n=1;n<=6;n++){
+   let N=1<<n,z=Array.from({length:n},(_,j)=>ph((j+1)*(j+2)*.31));
+   let amp=Array.from({length:N},(_,b)=>mulall(z.filter((_,j)=>bit(b,j))));
+   for(let last of [-1,1]){
+    // The signs t_j=s_(j-1)s_j arise from actual original outcomes, s0=+1, s_n fixed.
+    let signs=[];
+    for(let m=0;m<(1<<(n-1));m++){
+      let prev=1,b=0;for(let j=0;j<n;j++){let s=j===n-1?last:(bit(m,j)?-1:1);if(prev*s<0)b|=1<<j;prev=s;}
+      signs.push(b);near((-1)**pop(b),last,'actual source history sign parity');
+    }
+    const rho=Array.from({length:N},(_,b)=>Array.from({length:N},(_,c)=>{
+      let sign=signs.reduce((x,m)=>x+(-1)**pop(m&(b^c)),0)/signs.length;
+      let v=sc(mul(amp[b],conj(amp[c])),sign/N);
+      let want=b===c?C(1/N):((b^c)===N-1?sc(mul(amp[b],conj(amp[c])),last/N):C());
+      nearC(v,want,'all unread intermediate outcomes produce exact n-body relational density');return v;
+    }));
+    // Every proper partial trace follows from tracing just one individual record.
+    for(let j=0;j<n;j++){
+     let ids=Array.from({length:N},(_,i)=>i).filter(b=>!bit(b,j));
+     for(let b of ids)for(let c of ids)nearC(add(rho[b][c],rho[b|(1<<j)][c|(1<<j)]),C(b===c?2/N:0),'every omitted record destroys all earlier phase correlation');
+    }
+    let pairs=0,diag=0;
+    for(let b=0;b<N;b++)for(let c=0;c<N;c++)if(pop(b)===pop(c)){
+      if(b===c)diag+=rho[b][c][0];else if(b<c&&abs2(rho[b][c])>1e-15){pairs++;near(abs2(rho[b][c]),1/N**2,'balanced complementary phase block pure conditional amplitude');}
+    }
+    near(diag,1,'common phase invariant trace');
+    let num=n%2?0:Array.from({length:N},(_,i)=>i).filter(i=>pop(i)===n/2).length;
+    near(pairs,num/2,'common phase twirl retains only balanced complement pairs');
+    words+=signs.length;
+   }
+ }
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let z=[ph(k*Math.PI/12),ph(l*Math.PI/12),ph((k+2)*Math.PI/13),ph((l+4)*Math.PI/17)],delta=mul(mul(z[0],z[3]),conj(mul(z[1],z[2]))),
+   common=ph(.71),z2=z.map(v=>mul(v,common)),same=mul(mul(z2[0],z2[3]),conj(mul(z2[1],z2[2])));
+   nearC(delta,same,'four-source difference of two differences independent common phase');
+   for(let s of [-1,1]){
+    let plus=(1+s*delta[0])/16,minus=(1-s*delta[0])/16;near(plus+minus,1/8,'four-record relative comparison conclusive charge-pair weight');
+    let d=mul(C(s),delta),B=[[C(1/16),sc(conj(d),1/16)],[sc(d,1/16),C(1/16)]],sym=[[C(.5),C(.5)],[C(.5),C(.5)]],anti=[[C(.5),C(-.5)],[C(-.5),C(.5)]],R=mAdd(mMul(mMul(sym,B),sym),mMul(mMul(anti,B),anti)),diff=mSub(R,B);
+    near(diff[0][0][0],0,'four-reference comparison preserves old populations');near(Math.hypot(diff[1][0][0],diff[1][0][1]),Math.abs(delta[1])/16,'four-record exact joint disturbance equals only relative-phase imaginary component');
+    let phase=ph(.31),u=ph(.41),v=[C(1),phase,u,mul(phase,u)];let equal=mul(mul(v[0],v[3]),conj(mul(v[1],v[2])));nearC(equal,C(1),'two equal relative differences produce exact same-comparison port');
+   }
+   let flip=z.map((v,i)=>i===0||i===2?sc(v,-1):v);
+   for(let b=0;b<16;b++)if(pop(b)===2){let val=mulall(z.map((v,j)=>bit(b,j)?conj(v):v)),vv=mulall(flip.map((v,j)=>bit(b,j)?conj(v):v));nearC(val,vv,'even sign flips invisible to full balanced relative character family');}
+ }
+ counts.higherOrderRelationalPhaseControls=words+576;
+}
+
+
+// Hierarchical coarse parity recoding via actual projector Julia formula, exact recursive relative comparison.
+{
+ const ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),abs2=z=>z[0]**2+z[1]**2,
+ pop=x=>{let n=0;while(x){n+=x&1;x>>=1}return n},bit=(b,j)=>(b>>j)&1,mulall=v=>v.reduce(mul,C(1)),
+ nearC=(v,w,msg)=>{near(v[0],w[0],msg);near(v[1],w[1],msg);},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ comp=(b,n)=>b^((1<<n)-1),
+ coeff=(b,z)=>mulall(z.map((v,j)=>bit(b,j)?conj(v):v)),
+ density=(z,s)=>{let n=z.length,N=1<<n;return Array.from({length:N},(_,i)=>Array.from({length:N},(_,j)=>i===j?C(1/N):j===comp(i,n)?sc(coeff(j,z),s/N):C()));},
+ map=(b,g,m)=>{let r=0,p=0,phase=C(1);for(let i=0;i<m;i++){let a=bit(b,2*i),c=bit(b,2*i+1),q=a^c;r|=a<<i;p|=q<<i;phase=mul(phase,a?(c?conj(g[i]):g[i]):C((-1)**c));}return {out:(p<<m)|r,phase}},
+ trans=(M,g,m)=>{let N=M.length,R=Array.from({length:N},()=>Array.from({length:N},()=>C()));for(let i=0;i<N;i++)for(let j=0;j<N;j++){let a=map(i,g,m),b=map(j,g,m);R[a.out][b.out]=mul(M[i][j],mul(a.phase,conj(b.phase)));}return R;},
+ phase=(a,b,p,g)=>mul(mul(a,p?conj(b):b),p?sc(g,-1):conj(g)),
+ port=(M,i,j,sg)=>.5*(M[i][i][0]+M[j][j][0]+2*sg*M[i][j][0]);
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+  let z=[ph(k*Math.PI/12),ph(l*Math.PI/12),ph((k+1)*Math.PI/13),ph((l+3)*Math.PI/17)],g=[ph(k*Math.PI/19),ph(l*Math.PI/23)],M=density(z,1),N=trans(M,g,2);
+  // All original four records retained under fixed local pair Julia recodings.
+  for(let r=0;r<4;r++)for(let p=0;p<4;p++){
+   let W=[phase(z[0],z[1],bit(p,0),g[0]),phase(z[2],z[3],bit(p,1),g[1])],B=density(W,1);
+   for(let c=0;c<4;c++)nearC(N[4*p+r][4*p+c],sc(B[r][c],1/4),'conditional same original two-record density after parity recoding');
+   for(let q=0;q<4;q++)if(q!==p)for(let c=0;c<4;c++)nearC(N[4*p+r][4*q+c],C(),'coarse pair parity is already exact block diagonal');
+  }
+  let same=trans(M,[g[0],g[0]],2),delta=mul(mul(z[0],z[3]),conj(mul(z[1],z[2]))),
+  pPlus=port(same,13,14,1),pMinus=port(same,13,14,-1);
+  near(pPlus,(1+delta[0])/16,'recursive old two-record port reproduces original 4-record comparison');near(pMinus,(1-delta[0])/16,'recursive old two-record opposite port');
+  let shift=mul(g[0],conj(g[1]));near(port(N,13,14,1),(1+mul(delta,shift)[0])/16,'independent pair Julia phase causes exact relative calibration drift');
+ }
+ // Coarse pair parity is nondisturbing; fine local charge kills relational complementary pairs.
+ let lossAll=0,lossBal=0;
+ for(let b=0;b<16;b++){let c=comp(b,4);if(b>=c)continue;
+   let pa=bit(b,0)^bit(b,1),pb=bit(b,2)^bit(b,3),qa=bit(c,0)^bit(c,1),qb=bit(c,2)^bit(c,3);
+   near(pa,qa,'complements share first pair parity');near(pb,qb,'complements share second pair parity');
+   let fine=pa===1&&pb===1;if(!fine){lossAll++;if(pop(b)===2)lossBal++;}
+ }
+ near(lossAll/16,3/8,'fine charge pinching loses exact global relational trace distance');
+ near(lossBal/16,1/16,'fine pair charge pinching loses one balanced relational block');
+ // Check recursive exact gauge cancellation through 8 records: pair blocks are logical source family.
+ for(let k=0;k<24;k++){
+  let z=Array.from({length:8},(_,j)=>ph((j+1)*(k+2)*.173)),g1=ph(.37+k/20),g2=ph(.79+k/30),
+   w=Array.from({length:4},(_,i)=>phase(z[2*i],z[2*i+1],1,g1)),v=Array.from({length:2},(_,i)=>phase(w[2*i],w[2*i+1],1,g2));
+  let expected=mul(mul(mul(z[0],z[3]),mul(z[5],z[6])),conj(mul(mul(z[1],z[2]),mul(z[4],z[7]))));
+  nearC(mul(v[0],conj(v[1])),expected,'recursive equal-parity original gate frame cancels at each comparison level');
+ }
+ counts.recursiveRelationalPairControls=600;
+}
+
+
+// Nondisturbing complement-algebra records and a shared-phase same-source Bell resource.
+{
+ const ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),abs2=z=>z[0]**2+z[1]**2,
+ nearC=(v,w,msg)=>{near(v[0],w[0],msg);near(v[1],w[1],msg);},
+ out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg)));
+ for(let n of [2,3,4]){
+   let N=1<<n,all=N-1,limit=1<<N,good=0;
+   for(let m=0;m<limit;m++){
+    let split=0;for(let b=0;b<N;b++)if(((m>>b)&1)!==((m>>(b^all))&1))split++;
+    if(!split)good++;
+   }
+   near(good,2**(N/2),'exact nondisturbing diagonal sharp record count over complement pairs');
+ }
+ // Product branch support check: all 4 local computational support masks; exact parity implies one basis input at most.
+ for(let a=0;a<4;a++)for(let b=0;b<4;b++){
+   let supp=[];for(let i=0;i<2;i++)for(let j=0;j<2;j++)if((a&(1<<i))&&(b&(1<<j)))supp.push([i,j]);
+   for(let p=0;p<2;p++)if(supp.every(([i,j])=>(i^j)===p))test(supp.length<=1,'product Kraus exact parity cannot retain complement pair coherence');
+ }
+ // One phase-bearing Bell pair: local controlled flips and local label outcomes implement parity but rotate unknown coherence.
+ for(let k=0;k<24;k++){
+   let z=ph(k*Math.PI/12),q=[ph(.41),ph(.73)],I4=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),
+   X1=[[C(),conj(q[0])],[q[0],C()]],X2=[[C(),conj(q[1])],[q[1],C()]],
+   rho=I4.map((r,i)=>r.map((v,j)=>sc(add(v,mul(X1[i>>1][j>>1],X2[i&1][j&1])),1/4))),
+   acc=I4.map(r=>r.map(()=>C())),sum=0;
+   for(let m=0;m<2;m++)for(let n=0;n<2;n++){
+    let p=m^n,d=Array.from({length:4},(_,b)=>(((b>>1)^(b&1))===p?sc((m^(b>>1))?z:C(1),Math.SQRT1_2):C()));
+    let R=rho.map((r,i)=>r.map((v,j)=>mul(v,mul(d[i],conj(d[j])))));
+    sum+=R.reduce((s,r,i)=>s+r[i][0],0);acc=mAdd(acc,R);
+   }
+   near(sum,1,'local controlled data-to-Bell resource parity read complete');
+   for(let i=0;i<4;i++)for(let j=0;j<4;j++)nearC(acc[i][j],i===j?rho[i][j]:sc(rho[i][j],z[0]),'unknown Bell phase attenuates actual original relational coherence');
+   // Same original carrier produced two Bell resources from two paired guards without intermediate read in each pair.
+   for(let s2 of [-1,1])for(let s4 of [-1,1]){
+    let beta1=sc(mul(z,z),s2),beta2=sc(mul(z,z),s2*s4),
+     bell=b=>[C(Math.SQRT1_2),C(),C(),sc(b,Math.SQRT1_2)],
+     psi=bell(beta1).flatMap(v=>bell(beta2).map(w=>mul(v,w))),
+     // physical order (A1,B1,A2,B2), local odd pairs at A and B select strings 0011 and 1100
+     a=[psi[3],psi[12]],p=a.reduce((s,x)=>s+abs2(x),0),rel=mul(a[1],conj(a[0]));
+    near(p,.5,'two same-source coherent Bell resources local odd projection weight');nearC(sc(rel,4),C(s4),'unknown shared guard product and unread first sign cancel in logical Bell resource');
+    nearC(sc(out(a,a)[1][0],2),C(s4/2),'normalized same-source logical Bell offdiagonal exact');
+   }
+ }
+ counts.parityResourceControls=24;
+}
+
+
+
+// Actual old PR358 exchange and original two projector signs synthesize controlled parity without an added qutrit.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],
+ idx=(a,b,c)=>(3*a+b)*3+c,I3=id(3),I27=id(27),a=idx(2,1,0),b=idx(0,1,2),ap=idx(2,1,1),
+ g=basis(27,a).map((v,i)=>sc(add(v,sc(basis(27,b)[i],-1)),Math.SQRT1_2)),
+ R=mSub(I27,mSc(out(g,g),2)),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=[C(1/Math.sqrt(3)),C(1/Math.sqrt(3)),C(1/Math.sqrt(3))],
+ F3=mSub(I3,mSc(out(n1,n1),2)),D3=mSub(I3,mSc(out(basis(3,0),basis(3,0)),2)),
+ lift=M=>I27.map((r,i)=>r.map((v,j)=>Math.floor(i/3)===Math.floor(j/3)?M[i%3][j%3]:C())),
+ F=lift(F3),D=lift(D3),
+ E=[R,D,R,D].reduce(mMul),T=[R,F,R,F,R].reduce(mMul),L=[E,F,E,F].reduce(mMul),U=mMul(L,T),
+ perm=i=>i===a?ap:i===ap?a:i,
+ want=I27.map((r,i)=>r.map((_,j)=>C(+(i===perm(j)))));
+ nearM(U,want,'actual exchange and old P0/P1 signs give exact full 27D controlled carrier swap');
+ for(let i=0;i<27;i++)for(let j=0;j<27;j++){
+  near(E[i][j][0],i===j?(i===a||i===b?-1:1):0,'exchange sign echo selects its two old exchanged vectors');
+  near(T[i][j][0],i===perm(j)?(j===a||j===ap?-1:1):0,'old reflected exchange conjugate gives controlled signed swap');
+  near(L[i][j][0],i===j?(i===a||i===ap?-1:1):0,'paired echoes cancel shared line and correct conditional swap sign');
+ }
+ nearM(mMul(dag(U),U),I27,'controlled swap unitarity and no extra dimension');
+ // Both data bits are retained: sharp old Q0 on carrier after the controlled swap, then uncompute.
+ const Q=lift(out(basis(3,0),basis(3,0))),M=mMul(mMul(U,Q),U),
+ code=[idx(0,1,0),idx(0,1,1),idx(2,1,0),idx(2,1,1)];
+ for(let i=0;i<4;i++)for(let j=0;j<4;j++)near(M[code[i]][code[j]][0],i===j&&((i>>1)===(i&1))?1:0,'old carrier Q0 read and uncompute equals exact parity on typed old binary block');
+ for(let k=0;k<24;k++){
+  let z1=C(Math.cos(k*.19),Math.sin(k*.19)),z2=C(Math.cos(k*.37),Math.sin(k*.37)),
+  X=z=>[[C(),conj(z)],[z,C()]],x=X(z1),y=X(z2),r=I27.map(row=>row.map(()=>C()));
+  for(let i=0;i<4;i++)for(let j=0;j<4;j++)r[code[i]][code[j]]=sc(add(C(+(i===j)),mul(x[i>>1][j>>1],y[i&1][j&1])),.25);
+  const N=mSub(I27,M),rout=mAdd(mMul(mMul(M,r),M),mMul(mMul(N,r),N));
+  nearM(rout,r,'actual old full gate parity read preserves the full sign-unread relational family on typed code');
+ }
+ // Genuine archived weak-ray preparation: focus N1 has no A=u,B=x support; N2 does.
+ const rho=[[C(),C(),C()],[C(),C(9/14),C(-Math.sqrt(12)/14)],[C(),C(-Math.sqrt(12)/14),C(5/14)]],
+ X=I3.map((row,i)=>row.map((_,j)=>C(+(i===(j===0?1:j===1?0:j))))),
+ p0=mSub(I3,out(basis(3,0),basis(3,0))),p1=mSub(I3,out(n1,n1)),p2=mSub(I3,out(n2,n2)),
+ legs=[mSub(I3,p0),mMul(mSub(I3,p1),p0),[mSub(I3,p2),p1,p0].reduce(mMul),[mSub(I3,p0),p2,p1,p0].reduce(mMul),[p0,p2,p1,p0].reduce(mMul)],
+ redC=R=>I3.map((row,i)=>row.map((_,j)=>Array.from({length:9},(_,k)=>R[3*k+i][3*k+j]).reduce(add,C()))),
+ redT=R=>id(9).map((row,i)=>row.map((_,j)=>[0,1,2].map(c=>R[3*i+c][3*j+c]).reduce(add,C()))),
+ weights=s=>legs.map(k=>trace(mMul(mMul(k,s),dag(k)))[0]);
+ for(let [q,w] of [[n1,0],[n2,4/27]]){
+  let Qq=out(q,q),K=mSc(mAdd(I3,Qq),Math.SQRT1_2),raw=mMul(mMul(K,rho),dag(K)),den=trace(raw)[0],s=mSc(raw,1/den),
+  phi=mSc(mSub(mSc(Qq,6),I3),1/(3*Math.sqrt(3))).flat(),
+  r=I27.map((row,i)=>row.map((_,j)=>mul(mul(phi[Math.floor(i/3)],conj(phi[Math.floor(j/3)])),s[i%3][j%3]))),
+  newr=mMul(mMul(U,r),dag(U)),newc=redC(newr),expected=mAdd(mSc(s,1-w),mSc(mMul(mMul(X,s),X),w)),
+  actual=weights(newc),old=weights(s);
+  near(phi[7][0]**2,w,'actual old token control-role weight');
+  nearM(newc,expected,'actual paired source carrier consequence is exact control-weighted old swap');
+  near(actual[0]-old[0],w*(s[1][1][0]-s[0][0][0]),'old Q0 receiver detects control-mediated carrier change');
+  near(actual[2]-old[2],0,'old K2 receiver blind to new carrier-axis recoding');
+  near(actual.reduce((s,x)=>s+x,0),1,'all original stopped receiver possibilities complete');
+  if(w===0)nearM(newr,r,'old N1 actual focus entirely idle under controlled swap');
+  else {test(Math.abs(actual[0]-old[0])>1e-3,'actual N2 paired source gives nonzero old Q0 change');nearM(redT(r),out(phi,phi),'initial old token pure');}
+  counts.oldControlledParityRawSource=counts.oldControlledParityRawSource||[];
+  counts.oldControlledParityRawSource.push({w,den,carrierBefore:s.map((r,i)=>r[i][0]),carrierAfter:newc.map((r,i)=>r[i][0]),oldWeights:old,newWeights:actual});
+ }
+ counts.oldControlledParityControls=24;
+}
+
+
+
+// Original allowed phase family: same coherent mediator can be idle, partially compare or exactly compare.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],
+ idx=(a,b,c)=>(3*a+b)*3+c,I3=id(3),I27=id(27),a=idx(2,1,0),b=idx(0,1,2),ap=idx(2,1,1),
+ g=basis(27,a).map((v,i)=>sc(add(v,sc(basis(27,b)[i],-1)),Math.SQRT1_2)),
+ G=out(g,g),v=basis(27,a).map((v,i)=>sc(add(v,sc(basis(27,ap)[i],-1)),Math.SQRT1_2)),H=out(v,v),
+ R=mSub(I27,mSc(G,2)),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=[C(1/Math.sqrt(3)),C(1/Math.sqrt(3)),C(1/Math.sqrt(3))],
+ F3=mSub(I3,mSc(out(n1,n1),2)),D3=mSub(I3,mSc(out(basis(3,0),basis(3,0)),2)),
+ lift=M=>I27.map((r,i)=>r.map((v,j)=>Math.floor(i/3)===Math.floor(j/3)?M[i%3][j%3]:C())),
+ F=lift(F3),D=lift(D3),V=[D,R,F].reduce(mMul),
+ redC=R=>I3.map((row,i)=>row.map((_,j)=>Array.from({length:9},(_,k)=>R[3*k+i][3*k+j]).reduce(add,C()))),
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),sourceRho=[[C(),C(),C()],[C(),C(9/14),C(-Math.sqrt(12)/14)],[C(),C(-Math.sqrt(12)/14),C(5/14)]],
+ code=[idx(0,1,0),idx(0,1,1),idx(2,1,0),idx(2,1,1)],
+ embed=(p,z)=>{let w=basis(27,code[p]).map((x,i)=>sc(add(x,i===code[3-p]?z:C()),Math.SQRT1_2));return out(w,w)},
+ source=q=>{let P=out(q,q),K=mSc(mAdd(I3,P),Math.SQRT1_2),raw=mMul(mMul(K,sourceRho),dag(K)),den=trace(raw)[0],s=mSc(raw,1/den),
+  phi=mSc(mSub(mSc(P,6),I3),1/(3*Math.sqrt(3))).flat();
+  return {s,r:I27.map((row,i)=>row.map((_,j)=>mul(mul(phi[Math.floor(i/3)],conj(phi[Math.floor(j/3)])),s[i%3][j%3])))};};
+ nearM(mMul(mMul(V,G),dag(V)),H,'exact archived phase line conjugates to controlled comparison antisymmetric line');
+ let raw1=source(n1),raw2=source(n2),gain=4/27*(raw2.s[1][1][0]-raw2.s[0][0][0]);
+ near(gain,(4/27)*(45-2*Math.sqrt(12))/(84*(1-Math.sqrt(12)/14)),'old selected N2 full Q0 response exact radical');
+ let phases=[0,Math.PI/2,Math.PI,3*Math.PI/2,...Array.from({length:24},(_,i)=>(i+.3)*Math.PI/12),1e-6,1e-4];
+ for(let theta of phases){
+  let lambda=C(Math.cos(theta),Math.sin(theta)),W=mAdd(I27,cp(H,add(lambda,C(-1)))),Rlam=mAdd(I27,cp(G,add(lambda,C(-1)))),
+  p=Math.sin(theta/2)**2;
+  nearM(W,mMul(mMul(V,Rlam),dag(V)),'original phase family exactly generates variable comparison');
+  nearM(mMul(dag(W),W),I27,'all comparison strengths preserve global quantum information unitarily');
+  nearM(mMul(mMul(W,mSub(I27,H)),dag(W)),mSub(I27,H),'same quiet complement for every old phase including identity');
+  let y1=mMul(mMul(W,raw1.r),dag(W)),y2=mMul(mMul(W,raw2.r),dag(W)),c=redC(y2);
+  nearM(y1,raw1.r,'archived N1 remains exactly idle for all phase completions');
+  near(c[0][0][0]-raw2.s[0][0][0],p*gain,'archived N2 Q0 gain continuously tunable to zero');
+  near(c[2][2][0]/3,raw2.s[2][2][0]/3,'old K2 is silent throughout comparison phase family');
+  // Conditioned parity states are already orthogonal but each carrier marginal is maximally mixed.
+  for(let k=0;k<4;k++){
+   let z=C(Math.cos(k*.37),Math.sin(k*.37)),orig=[embed(0,z),embed(1,z)],cs=orig.map(r=>redC(mMul(mMul(W,r),dag(W))));
+   for(let r of orig)nearM(redC(r),mSc(mSub(I3,out(basis(3,2),basis(3,2))),.5),'no original carrier read can distinguish relational parity before comparison');
+   near(cs[0][0][0][0],(1+p)/2,'original Q0 correct even parity with partial exchange');
+   near(cs[1][0][0][0],(1-p)/2,'original Q0 wrong odd parity with partial exchange');
+   let delta=mSub(cs[0],cs[1]),d2=delta[0][0][0]**2+delta[0][1][0]**2+delta[0][1][1]**2;
+   near(d2,p,'optimal carrier trace distance squared equals sine-squared half comparison phase');
+   near(cs[0][0][0][0]-cs[1][0][0][0],p,'fixed old Q0 trace variation equals squared optimal distinguishability');
+  }
+  let ww=mMul(W,W);nearM(ww,mAdd(I27,cp(H,add(mul(lambda,lambda),C(-1)))),'involution restricts phase to roots of unity but includes identity');
+ }
+ // Exact sharp carrier ownership entails a strictly positive non-stasis gap on every conditional parity input.
+ // For target receiver basis |p>, the squared overlap with the input Bell ray is <=1/2 for ANY product output.
+ // Over the complete phase family with one fixed unitary, max worst-case squared overlap <=1/4 for original Q0 basis.
+ for(let k=0;k<=64;k++){
+   let x=Math.cos(k*Math.PI/128),y=Math.sin(k*Math.PI/128);
+   test((Math.abs(x-y)/2)**2<=1/4+1e-12,'original basis exact read imposes worst-case input-output fidelity at most one quarter');
+ }
+ counts.unavoidableComparisonControls=phases.length;
+}
+
+
+
+// Exact original continuation of hidden parity and archived exchange: conditional old token ownership without new parity gate.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],
+ idx=(a,b,c)=>(3*a+b)*3+c,I3=id(3),I27=id(27),a=idx(2,1,0),b=idx(0,1,2),
+ g=basis(27,a).map((v,i)=>sc(add(v,sc(basis(27,b)[i],-1)),Math.SQRT1_2)),R=mSub(I27,mSc(out(g,g),2)),
+ Q0=out(basis(3,0),basis(3,0)),Q1=out([C(Math.SQRT1_2),C(Math.SQRT1_2),C()],[C(Math.SQRT1_2),C(Math.SQRT1_2),C()]),
+ n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ lift=M=>I27.map((r,i)=>r.map((_,j)=>Math.floor(i/3)===Math.floor(j/3)?M[i%3][j%3]:C())),
+ redC=R=>I3.map((row,i)=>row.map((_,j)=>Array.from({length:9},(_,k)=>R[3*k+i][3*k+j]).reduce(add,C()))),
+ redT=R=>id(9).map((row,i)=>row.map((_,j)=>[0,1,2].map(c=>R[3*i+c][3*j+c]).reduce(add,C()))),
+ act=(K,r)=>mMul(mMul(K,r),dag(K)),code=[idx(0,1,0),idx(0,1,1),idx(2,1,0),idx(2,1,1)],
+ embed=(p,z)=>{let w=basis(27,code[p]).map((x,i)=>sc(add(x,i===code[3-p]?z:C()),Math.SQRT1_2));return out(w,w)},
+ weights=s=>legs.map(k=>tr(act(k,s))[0]),diag=s=>s.map((r,i)=>r[i][0]),expect=[.5,.25,0,.125,.125];
+ nearM(legs.map(k=>mMul(dag(k),k)).reduce(mAdd),I3,'actual old stopped receiver complete');
+ // Each leg is rank at most one on the original z,x carrier support, with no interference between input axes.
+ for(let j=0;j<legs.length;j++){
+   let k=legs[j],s0=k.map(r=>r[0]),s1=k.map(r=>r[1]);
+   near(tr(out(s0,s0))[0],j===0?1:0,'old abort only nonzero on original z input');
+   near(tr(out(s1,s1))[0],2*expect[j]-(j===0?1:0),'old continued branches only on original x input');
+ }
+ for(let k=0;k<24;k++){
+  let phase=C(Math.cos(k*.37),Math.sin(k*.37));
+  for(let parity=0;parity<2;parity++){
+   let r=embed(parity,phase),initial=redC(r),before=weights(initial),afterR=weights(redC(act(R,r)));
+   for(let j=0;j<5;j++)near(before[j],expect[j],'all original old local continuation probabilities parity blind');
+   let branch=legs.map(K=>act(lift(K),r));
+   for(let j=0;j<5;j++){
+    near(tr(branch[j])[0],expect[j],'all five stopped branches counted without selected outcome');
+    let tok=redT(branch[j]),t=(j===0?parity:1-parity)?7:1;
+    nearM(tok,mSc(out(basis(9,t),basis(9,t)),expect[j]),'each nonzero old branch forces parity into actual original token coordinate');
+   }
+   let unread=branch.reduce(mAdd),tok0=redT(r);
+   nearM(redT(unread),tok0,'unread old carrier outcomes erase local parity ownership from token');
+   let surv=branch.slice(1).reduce(mAdd),t=parity?1:7;
+   nearM(redT(surv),mSc(out(basis(9,t),basis(9,t)),.5),'every nonabort old continuation carries parity in token without choosing a later outcome');
+   let forward=redC(act(R,unread)),forwardSurv=redC(act(R,mSc(surv,2))),
+   expectDiag=parity?[.25,.25,.5]:[.5,.25,.25],
+   expectSurv=parity?[.5,.5,0]:[0,.5,.5];
+   for(let j=0;j<3;j++){near(diag(forward)[j],expectDiag[j],'old exchange after all stopped branches transfers parity contrast to carrier');near(diag(forwardSurv)[j],expectSurv[j],'same old exchange after nonabort continuation yields conditional carrier contrast');}
+   near(weights(forward)[2],parity?1/6:1/12,'fixed original K2 reads parity distinction after all old outputs; no outcome selected');
+   near(weights(forwardSurv)[2],parity?0:1/6,'fixed old K2 after nonabort continuation detects only one parity');
+   near(afterR[0],parity?0:.5,'original exchange before stopped receiver: old Q0 unambiguously certifies even parity');
+   near(afterR[2],parity?1/6:0,'original exchange before stopped receiver: old K2 unambiguously certifies odd parity');
+   // Old carrier P0 only: continued branch x does not itself activate old R.
+   let continued=act(lift(P0),r);nearM(act(R,continued),continued,'initial sharp entry continuation leaves stock exchange idle');
+  }
+ }
+ counts.oldNativeContinuationParityControls=48;
+}
+
+
+
+// Coherent original five-leg receiver, original exchange, original Fourier record and fixed second receiver.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,norm=v=>v.reduce((s,z)=>s+a2(z),0),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),
+ Q0=out(basis(3,0),basis(3,0)),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ N=9*5*3,idx=(t,l,c)=>(t*5+l)*3+c,coord=i=>[Math.floor(i/15),Math.floor(i/3)%5,i%3],
+ tk=[1,7],tmp=(t,c)=>Array.from({length:N},(_,i)=>{let [ti,l,ci]=coord(i);return ti===t?legs[l][ci][c]:C()}),
+ oldR=v=>v.map((z,i)=>{let [t,l,c]=coord(i);return t===7&&c===0?v[idx(1,l,2)]:t===1&&c===2?v[idx(7,l,0)]:z}),
+ vec=(p,l)=>oldR(tmp(tk[l],p^l)),
+ tensorCross=(v,w,drop)=>{let dims=[9,5,3],keep=[0,1,2].filter(i=>i!==drop),dim=dims[keep[0]]*dims[keep[1]],result=Array.from({length:dim},()=>Array.from({length:dim},()=>C()));
+  for(let i=0;i<N;i++)for(let j=0;j<N;j++){let x=coord(i),y=coord(j);if(x[drop]!==y[drop])continue;
+   let k=x[keep[0]]*dims[keep[1]]+x[keep[1]],l=y[keep[0]]*dims[keep[1]]+y[keep[1]];
+   result[k][l]=add(result[k][l],mul(v[i],conj(w[j])));
+  }return result;},
+ port=(v,m)=>Array.from({length:9},(_,t)=>Array.from({length:3},(_,c)=>Array.from({length:5},(_,l)=>{
+   let theta=-2*Math.PI*m*l/5;return mul(v[idx(t,l,c)],C(Math.cos(theta)/Math.sqrt(5),Math.sin(theta)/Math.sqrt(5)))
+  }).reduce(add,C()))),
+ rowAct=(K,v)=>K.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ prob=(K,rows)=>rows.reduce((s,row)=>s+norm(rowAct(K,row)),0),
+ frob2=M=>M.flat().reduce((s,z)=>s+a2(z),0);
+ nearM(legs.map(k=>mMul(dag(k),k)).reduce(mAdd),I3,'five-leg original receiver stack is isometry');
+ for(let p=0;p<2;p++){
+  let a=vec(p,0),b=vec(p,1);
+  near(norm(a),1,'original coherent initial component retained');near(norm(b),1,'original coherent second component retained');
+  nearC(a.reduce((s,z,i)=>add(s,mul(conj(z),b[i])),C()),C(),'coherent receiver and old exchange preserve orthogonal inputs');
+  let cross=[0,1,2].map(d=>tensorCross(a,b,d));
+  near(frob2(cross[0]),p?1:.5,'prior phase cross term survives exactly in old coherent record and carrier');
+  near(frob2(cross[1]),0,'old token and carrier without coherent entry label entirely phase blind');
+  near(frob2(cross[2]),0,'old token and entry label without carrier entirely phase blind');
+  for(let k=0;k<24;k++){
+   let phi=k*Math.PI/12,z=C(Math.cos(phi),Math.sin(phi)),psi=a.map((v,i)=>sc(add(v,mul(z,b[i])),Math.SQRT1_2)),
+   total=0;
+   for(let m=0;m<5;m++){
+    let rows=port(psi,m),mass=rows.reduce((s,r)=>s+norm(r),0),v=legs.map(K=>prob(K,rows)),baseA=port(a,m),baseB=port(b,m),
+       avg=legs.map(K=>(prob(K,baseA)+prob(K,baseB))/2);
+    near(v.reduce((s,x)=>s+x,0),mass,'all original fixed second receiver outcomes accounted per Fourier port');
+    total+=mass;
+    if(p===0)for(let j=0;j<5;j++)near(v[j],avg[j],'even phase retained globally but every old second stopped outcome phase blind after Fourier');
+    if(p===1&&m===0){
+      near(mass,1/5,'odd old Fourier constant port weight phase independent');
+      near(v[4],29/360-Math.cos(phi)/30,'old closure reads odd relational phase through actual coherent record');
+      near(v[3],13/360+Math.cos(phi)/30,'old K3 complement reads opposite phase contrast');
+      near(v[2],1/30,'old K2 remains phase blind in odd Fourier zero port');
+    }
+   }
+   near(total,1,'all coherent record Fourier outcomes retained and normalized');
+  }
+ }
+ counts.originalCoherentContinuationControls=48;
+}
+
+
+
+// A second original coherent continuation creates a phase-bearing relation between its two actual outcome registers.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,norm=v=>v.reduce((s,z)=>s+a2(z),0),
+ ph=t=>C(Math.cos(t),Math.sin(t)),minus=(a,b)=>add(a,sc(b,-1)),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ basis=(n,i)=>id(n)[i],I3=id(3),z=basis(3,0),x=basis(3,1),u=basis(3,2),
+ Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),fa=(m,l)=>ph(-2*Math.PI*m*l/5),
+ apply=(M,v)=>M.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ va=(a,q,b)=>a.map((v,i)=>add(v,mul(q,b[i]))),
+ W=Array.from({length:5},(_,n)=>legs.map((K,l)=>cp(K,sc(fa(n,l),1/Math.sqrt(5)))).reduce(mAdd)),
+ A=m=>minus(fa(m,1),fa(m,3)),B=n=>minus(fa(n,2),fa(n,3)),H=m=>add(fa(m,1),fa(m,4)),
+ coeff=(m,n)=>sc(mul(A(m),B(n)),1/30),
+ aux=(m,n)=>sc(mul(H(m),A(n)),1/20);
+ for(let n=0;n<5;n++)for(let c=0;c<3;c++)nearC(W[n][c][0],C(c===0?1/Math.sqrt(5):0),'second coherent stopped stack keeps original z exclusively in old Q0 label before Fourier');
+ near(legs.reduce((s,k)=>s+a2(k[0][2]),0),2/9,'original coherent second receiver retains exact u-to-z record amplitude norm');
+ near(.5*2/9,1/9,'two historical outcome registers retain one-ninth squared phase cross amplitude after carrier trace');
+ let c=coeff(1,1),d=coeff(4,4);nearC(d,conj(c),'paired old Fourier ports give conjugate phase contrasts');test(Math.abs(c[0]*c[1])>1e-6,'two original double Fourier ports determine sine and cosine independently');
+ counts.oldEvenDoublePortCoefficients=[c,d];
+ for(let k=0;k<24;k++){
+  let q=ph(k*Math.PI/12),tot=0,sumM=Array(5).fill(0),sumN=Array(5).fill(0),baseM=Array(5).fill(0),baseN=Array(5).fill(0);
+  for(let m=0;m<5;m++)for(let n=0;n<5;n++){
+   // Original E after first stack + historical joint exchange, Fourier first label, second unchanged coherent stack and Fourier second label.
+   let z0=apply(W[n],z).map(v=>sc(v,1/Math.sqrt(10))),
+       zu=apply(W[n],u).map(v=>mul(v,sc(A(m),1/Math.sqrt(40)))),
+       ux=apply(W[n],x).map(v=>mul(v,sc(H(m),1/Math.sqrt(40)))),
+       first=va(z0,q,zu),second=ux.map(v=>mul(q,v)),mass=norm(first)+norm(second),base=norm(z0)+norm(zu)+norm(ux);
+   let corr=coeff(m,n),other=aux(m,n),
+       expected=.5*(a2(add(C(.2),mul(q,corr)))+a2(other));
+   near(a2(first[0])+a2(second[0]),expected,'original double Fourier labels plus third Q0 exact phase formula');
+   near(mass-base,2*mul(q,corr)[0]/10,'joint old outcome records alone retain exact phase effect without any final carrier read');
+   let pp=legs.map(K=>norm(apply(K,first))+norm(apply(K,second)));
+   near(pp.reduce((s,v)=>s+v,0),mass,'full third old receiver normalized for each joint record port');
+   for(let j=1;j<5;j++)near(pp[j],norm(apply(legs[j],z0))+norm(apply(legs[j],zu))+norm(apply(legs[j],ux)),'all productive third stopped outcomes phase blind because entry first removes z');
+   tot+=mass;sumM[m]+=mass;sumN[n]+=mass;baseM[m]+=base;baseN[n]+=base;
+  }
+  near(tot,1,'all two-label Fourier pairs normalized without selecting any result');
+  for(let m=0;m<5;m++){near(sumM[m],baseM[m],'marginal of first old outcome read remains phase blind');near(sumN[m],baseN[m],'marginal of second old outcome read remains phase blind');}
+ }
+ counts.evenDoubleContinuationControls=24;
+}
+
+
+
+// Exact integer Choi-rank capacity of the actual two stopped stacks, with and without old joint exchange.
+{
+ const K=[[[6,0,0],[0,0,0],[0,0,0]],[[0,3,0],[0,3,0],[0,0,0]],[[0,0,2],[0,0,2],[0,0,2]],[[0,-3,-2],[0,0,0],[0,0,0]],[[0,0,0],[0,3,-2],[0,0,4]]],
+ idx=(a,b,c)=>(3*a+b)*3+c,a=idx(2,1,0),b=idx(0,1,2),
+ basis=i=>Array.from({length:27},(_,j)=>+(i===j)),
+ L=(k,v)=>Array.from({length:27},(_,i)=>[0,1,2].reduce((s,j)=>s+K[k][i%3][j]*v[3*Math.floor(i/3)+j],0)),
+ R=v=>v.map((x,i)=>i===a?v[b]:i===b?v[a]:x);
+ // Exact fraction-free elimination with full row pivot and integer divisibility check.
+ function rank(rows){
+  let M=rows.map(r=>r.map(BigInt)),n=M.length,m=M[0].length,ri=0,div=1n,piv=[];
+  for(let c=0;c<m&&ri<n;c++){let p=M.findIndex((r,i)=>i>=ri&&r[c]!==0n);if(p<0)continue;[M[ri],M[p]]=[M[p],M[ri]];let x=M[ri][c];
+   for(let i=ri+1;i<n;i++){for(let j=c+1;j<m;j++){let num=x*M[i][j]-M[i][c]*M[ri][j];if(num%div!==0n)throw Error('integer exact elimination failed');M[i][j]=num/div}M[i][c]=0n;}div=x;ri++;piv.push(c);}
+  return {rank:ri,piv};
+ }
+ function det(rows){
+  let M=rows.map(r=>r.map(BigInt)),n=M.length,div=1n,sign=1n;
+  for(let c=0;c<n-1;c++){let p=M.findIndex((r,i)=>i>=c&&r[c]!==0n);if(p<0)return 0n;if(c!==p){[M[c],M[p]]=[M[p],M[c]];sign=-sign;}let x=M[c][c];
+   for(let i=c+1;i<n;i++){for(let j=c+1;j<n;j++){let num=x*M[i][j]-M[i][c]*M[c][j];if(num%div!==0n)throw Error('integer determinant failed');M[i][j]=num/div;}M[i][c]=0n}div=x;}
+  return sign*M[n-1][n-1];
+ }
+ const ranges={full:Array.from({length:27},(_,i)=>i),marker:Array.from({length:9},(_,i)=>idx(Math.floor(i/3),1,i%3)),tokenAxes:[0,2].flatMap(t=>[0,1,2].map(c=>idx(t,1,c))),typed:[idx(0,1,0),idx(0,1,1),idx(2,1,0),idx(2,1,1)],even:[idx(0,1,0),idx(2,1,1)],odd:[idx(0,1,1),idx(2,1,0)]},
+ single=Array.from({length:5},(_,i)=>Array.from({length:27},(_,k)=>L(i,basis(k)))),
+ make=exchange=>Array.from({length:25},(_,ij)=>{let i=Math.floor(ij/5),j=ij%5;return Array.from({length:27},(_,k)=>L(j,exchange?R(L(i,basis(k))):L(i,basis(k))))}),
+ row=(cols,inputs)=>inputs.flatMap(k=>Array.from({length:27},(_,out)=>cols.map(B=>B[k][out]))),
+ same=make(false),withR=make(true),names=Object.keys(ranges),rank1=[5,5,5,3,3,3],rank0=[6,6,6,3,3,3],rankR=[19,19,19,10,6,5];
+ for(let k=0;k<names.length;k++){
+  let inputs=ranges[names[k]];
+  near(rank(row(single,inputs)).rank,rank1[k],'exact original one-stack integer Choi rank');
+  near(rank(row(same,inputs)).rank,rank0[k],'exact two original stacks without joint exchange integer Choi rank');
+  near(rank(row(withR,inputs)).rank,rankR[k],'exact joint-exchanged two original stack integer Choi rank');
+ }
+ let active=row(withR,ranges.even).filter(r=>r.some(x=>x)),G=active.map(r=>active.map(t=>r.reduce((s,v,k)=>s+v*t[k],0))),
+ want=[[1296,0,0,0,0,0],[0,144,72,72,54,0],[0,72,144,-72,0,-54],[0,72,-72,360,0,108],[0,54,0,0,324,162],[0,0,-54,108,162,324]];
+ near(active.length,6,'even source Choi support exactly six nonzero rows');
+ for(let i=0;i<6;i++)for(let j=0;j<6;j++)near(G[i][j],want[i][j],'exact even-source normalized Choi numerator');
+ near(G.reduce((s,r,i)=>s+r[i],0),2592,'even source normalized Choi trace one');
+ let below=G.map((r,i)=>r.map((v,j)=>5000*v-(i===j?63*2592:0))),above=G.map((r,i)=>r.map((v,j)=>10000*v-(i===j?127*2592:0)));
+ for(let k=1;k<=6;k++)test(det(below.slice(0,k).map(r=>r.slice(0,k)))>0n,'exact Sylvester lower eigenvalue certificate 0.0126');
+ test(det(above)<0n,'exact upper eigenvalue certificate 0.0127');
+ // Numeric spectral indication, exact bracket above is the rigorous certificate.
+ let A=G.map(r=>r.map(v=>v/2592));for(let it=0;it<100;it++){let p=0,q=1,max=0;
+  for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)if(Math.abs(A[i][j])>max){max=Math.abs(A[i][j]);p=i;q=j;}if(max<1e-15)break;
+  let t=.5*Math.atan2(2*A[p][q],A[q][q]-A[p][p]),c=Math.cos(t),s=Math.sin(t),x=A[p][p],y=A[q][q],z=A[p][q];
+  for(let i=0;i<6;i++)if(i!==p&&i!==q){let ap=A[i][p],aq=A[i][q];A[i][p]=A[p][i]=c*ap-s*aq;A[i][q]=A[q][i]=s*ap+c*aq;}
+  A[p][p]=c*c*x-2*c*s*z+s*s*y;A[q][q]=s*s*x+2*c*s*z+c*c*y;A[p][q]=A[q][p]=0;
+ }
+ let eigs=A.map((r,i)=>r[i]).sort((a,b)=>a-b);near(eigs.reduce((s,z)=>s+z,0),1,'even source Choi eigenvalue normalization');test(eigs[0]>.0126&&eigs[0]<.0127,'numeric smallest Choi eig agrees with exact bracket');
+ counts.oldTwoStackCapacityRanks={single:rank1,withoutExchange:rank0,withExchange:rankR,evenSmallestChoiEigenvalue:eigs[0]};
+}
+
+
+
+// Even-sector phase-only compression vs full channel capacity; optimal classical comparison bound.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,ph=t=>C(Math.cos(t),Math.sin(t)),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),I5=id(5),I25=id(25),
+ z=basis(3,0),x=basis(3,1),u=basis(3,2),Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ apply=(M,v)=>M.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ dot=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),
+ tensor=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),
+ a=basis(5,1).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),
+ b=basis(5,2).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),e=basis(25,0),v=tensor(a,b),
+ // E' -> second original stack, amplitudes over two existing token roles, 25 outcome pair labels, 3 carrier directions.
+ amp=(phi)=>Array.from({length:2},(_,t)=>Array.from({length:25},(_,l)=>{
+   let i=Math.floor(l/5),j=l%5,delta0=+(i===0),f=(+(i===1)-+(i===3))/2,h=(+(i===1)+ +(i===4))/2,q=ph(phi);
+   let r=t===0?z.map((v,k)=>add(sc(v,delta0),mul(q,sc(u[k],f)))):x.map(v=>mul(q,sc(v,h)));
+   return apply(legs[j],r).map(v=>sc(v,Math.SQRT1_2));
+ })),
+ rho=phi=>{let A=amp(phi);return I25.map((r,i)=>r.map((_,j)=>A.reduce((s,t)=>add(s,dot(t[j],t[i])),C())))},
+ E=out(e,e),V=out(v,v),cross=out(v,e),P=mAdd(E,V),X=(q)=>mAdd(out(basis(5,0),q),out(q,basis(5,0))),
+ X1=X(a),X2=X(b),kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ base=mSc(mAdd(rho(0),rho(Math.PI)),.5),
+ compress=R=>{let a=dot(e,apply(R,e)),b=dot(v,apply(R,v)),off=dot(e,apply(R,v)),rem=tr(mMul(mSub(I25,P),R));return [[add(a,rem),off],[conj(off),b]];};
+ nearC(dot(e,v),C(),'old two phase-bearing outcome rays orthogonal');
+ for(let k=0;k<48;k++){
+  let theta=k*Math.PI/24,z=ph(theta),R=rho(theta),expected=mAdd(base,mSc(mAdd(cross.map(r=>r.map(x=>mul(x,z))),dag(cross.map(r=>r.map(x=>mul(x,z))))),1/6));
+  nearM(R,expected,'exact original old two-record phase support rank-two cross term');
+  let q=compress(R),q0=compress(base);nearC(tr(q),C(1),'two-state phase-only record compression trace preserving');
+  nearC(q[0][1],sc(conj(z),1/6),'compressed two-state record retains entire prior phase term');
+  nearC(q[0][0],q0[0][0],'compressed phase family diagonal unchanged');nearC(q[1][1],q0[1][1],'compressed phase family diagonal constant');
+  for(let r of [-1,1])for(let t of [-1,1]){
+   let p=tr(mMul(kron(mSc(mAdd(I5,mSc(X1,r)),.5),mSc(mAdd(I5,mSc(X2,t)),.5)),R))[0];
+   near(p,(1+r*t*Math.cos(theta)/3)/4,'separate coherent local quadratures give exact paired phase evidence');
+  }
+  // Phase contrast of compressed qubit exactly equals the full rank-two original record contrast.
+  let other=rho(theta+.41),dq=mSub(q,compress(other));
+  near(Math.sqrt(a2(dq[0][1])),Math.abs(Math.sin(.41/2))/3,'phase-only compression retains full pairwise trace distance');
+ }
+ // A fixed phase read (even arbitrarily many classical outcomes) has directional TV contraction.
+ // Finite equally spaced phase POVM approximates sharp 2/pi worst-direction factor.
+ for(let n of [4,8,16,64,256]){
+  let min=1,max=0,avg=0,N=1024;
+  for(let k=0;k<N;k++){let t=(k+.31)*2*Math.PI/N,q=Array.from({length:n},(_,j)=>Math.abs(Math.cos(t-2*Math.PI*j/n))/n).reduce((a,b)=>a+b,0);min=Math.min(min,q);max=Math.max(max,q);avg+=q/N;}
+  test(min<=2/Math.PI+1e-4&&max>=2/Math.PI-1e-4,'finite fixed classical phase read cannot beat uniform directional average');
+  test(Math.abs(avg-2/Math.PI)<1e-5,'uniform directional mean of fixed covariant phase POVM');
+  if(n===256)test(2/Math.PI-min<.0002,'many fixed phase outcomes approach but do not reach perfect quantum distance');
+ }
+ counts.phaseOnlyCompressionControls=48;
+}
+
+// Even-sector phase-only compression vs full channel capacity; optimal classical comparison bound.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,ph=t=>C(Math.cos(t),Math.sin(t)),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),I5=id(5),I25=id(25),
+ z=basis(3,0),x=basis(3,1),u=basis(3,2),Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ apply=(M,v)=>M.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ dot=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),
+ tensor=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),
+ a=basis(5,1).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),
+ b=basis(5,2).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),e=basis(25,0),v=tensor(a,b),
+ // E' -> second original stack, amplitudes over two existing token roles, 25 outcome pair labels, 3 carrier directions.
+ amp=(phi)=>Array.from({length:2},(_,t)=>Array.from({length:25},(_,l)=>{
+   let i=Math.floor(l/5),j=l%5,delta0=+(i===0),f=(+(i===1)-+(i===3))/2,h=(+(i===1)+ +(i===4))/2,q=ph(phi);
+   let r=t===0?z.map((v,k)=>add(sc(v,delta0),mul(q,sc(u[k],f)))):x.map(v=>mul(q,sc(v,h)));
+   return apply(legs[j],r).map(v=>sc(v,Math.SQRT1_2));
+ })),
+ rho=phi=>{let A=amp(phi);return I25.map((r,i)=>r.map((_,j)=>A.reduce((s,t)=>add(s,dot(t[j],t[i])),C())))},
+ E=out(e,e),V=out(v,v),cross=out(v,e),P=mAdd(E,V),X=(q)=>mAdd(out(basis(5,0),q),out(q,basis(5,0))),
+ X1=X(a),X2=X(b),kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ base=mSc(mAdd(rho(0),rho(Math.PI)),.5),
+ compress=R=>{let a=dot(e,apply(R,e)),b=dot(v,apply(R,v)),off=dot(e,apply(R,v)),rem=tr(mMul(mSub(I25,P),R));return [[add(a,rem),off],[conj(off),b]];};
+ 
+ // Reconstructing the complete original phase-state family is stronger than preserving its distances.
+ // The fixed mean density couples its phase-bearing ray to all five continuation directions.
+ const M=base.map(r=>r.map(z=>{near(z[1],0,'old phase mean real');let a=Math.round(288*z[0]);near(z[0],a/288,'exact old mean density integer scale 288');return BigInt(a)})),
+ ve=v.map(z=>{near(z[1],0,'phase mode real');let a=Math.round(2*z[0]);near(z[0],a/2,'old phase support integer vector');return BigInt(a)}),
+ ee=e.map(z=>BigInt(z[0])),vecs=[ee,ve];
+ for(let i=0;i<4;i++){let w=vecs[vecs.length-1];vecs.push(M.map(r=>r.reduce((s,x,j)=>s+x*w[j],0n)))}
+ function det(rows){
+  let A=rows.map(r=>[...r]),n=A.length,div=1n,sg=1n;
+  for(let c=0;c<n-1;c++){let p=A.findIndex((r,i)=>i>=c&&r[c]!==0n);if(p<0)return 0n;if(p!==c){[A[p],A[c]]=[A[c],A[p]];sg=-sg;}let x=A[c][c];for(let i=c+1;i<n;i++){for(let j=c+1;j<n;j++){let num=A[i][j]*x-A[i][c]*A[c][j];if(num%div!==0n)throw Error('exact cyclic certificate');A[i][j]=num/div;}A[i][c]=0n;}div=x;}return sg*A[n-1][n-1];
+ }
+ const rows=[0,6,7,8,9,18].map(i=>vecs.map(w=>w[i]));
+ test(det(rows)===123532397568n,'exact old phase-family six-dimensional cyclic support determinant');
+ nearC(dot(e,apply(base,e)),C(.5),'old entry ray is a mean eigenvector');
+ nearC(dot(v,apply(base,v)),C(35/384),'old phase-bearing continuation direction mean weight');
+ let cyclic=apply(base,v).map((z,i)=>add(z,sc(v[i],-35/384)));
+ test(cyclic.reduce((s,z)=>s+a2(z),0)>.0016,'old phase ray couples beyond the phase-only qubit through fixed mean relationships');
+ // At most six support vectors: one branch e and five independent outputs from the other old component.
+ let oldA=amp(0),oldB=amp(Math.PI),support=[];
+ for(let t=0;t<2;t++)for(let j=0;j<3;j++){
+  let a=oldA[t].map((r,i)=>sc(add(r[j],oldB[t][i][j]),.5)),
+      b=oldA[t].map((r,i)=>sc(add(r[j],sc(oldB[t][i][j],-1)),.5));
+  if(a.reduce((s,z)=>s+a2(z),0)>1e-15)support.push(a);
+  if(b.reduce((s,z)=>s+a2(z),0)>1e-15)support.push(b);
+ }
+ near(support.length,6,'source mean at most six support directions from exact old branch amplitudes');
+ counts.recoverablePhaseFamilyRank=6;
+}
+
+
+
+
+// Exact operational read completeness on the six-dimensional original even phase-family support.
+{
+ // Columns are the six integer branch-amplitude support directions (scaled from the preceding coherent stack by 12 sqrt(2)).
+ const columns=[
+  [[0,12]],[[7,2],[8,-2],[17,-2],[18,2]],[[7,2],[9,-2],[17,-2],[19,2]],
+  [[7,2],[9,4],[17,-2],[19,-4]],[[6,3],[8,-3],[21,3],[23,-3]],[[6,3],[9,3],[21,3],[24,3]]
+ ].map(v=>Array.from({length:25},(_,i)=>v.find(([j])=>j===i)?.[1]||0));
+ // Verify integer columns independently from actual original integer legs (6 K) and post-exchange even source.
+ const K=[[[6,0,0],[0,0,0],[0,0,0]],[[0,3,0],[0,3,0],[0,0,0]],[[0,0,2],[0,0,2],[0,0,2]],[[0,-3,-2],[0,0,0],[0,0,0]],[[0,0,0],[0,3,-2],[0,0,4]]];
+ let actual=[Array.from({length:25},(_,i)=>i===0?12:0)];
+ for(let [token,cs] of [[0,[0,1,2]],[1,[0,1]]])for(let c of cs){
+   actual.push(Array.from({length:25},(_,l)=>{let i=Math.floor(l/5),j=l%5;return token===0?((i===1?1:i===3?-1:0)*K[j][c][2]):((i===1||i===4?1:0)*K[j][c][1])}));
+ }
+ for(let i=0;i<6;i++)for(let j=0;j<25;j++)near(actual[i][j],columns[i][j],'read completeness support exactly from inherited source Kraus amplitudes');
+ // Polynomial in primitive fifth root, with exponent modulo five. Fourier normalization omitted as nonzero common effect factor.
+ const addP=(a,b)=>a.map((x,i)=>x+b[i]),neg=a=>a.map(x=>-x),conj=a=>[a[0],a[4],a[3],a[2],a[1]],
+ mulP=(a,b)=>Array.from({length:5},(_,k)=>a.reduce((s,x,i)=>s+x*b[(k-i+5)%5],0)),
+ poly=()=>[0,0,0,0,0],roots=[];
+ const desc=[];for(let k=0;k<6;k++){desc.push([k,k,0]);for(let l=k+1;l<6;l++)desc.push([k,l,0],[k,l,1]);}
+ const nulls=[{10:1},{12:-3,20:2,21:1},{13:-1,15:-2,22:1}];
+ for(let a=0;a<2;a++)for(let b=0;b<2;b++)for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+  let q=columns.map(s=>{let r=poly();for(let l=0;l<25;l++){let m=Math.floor(l/5),n=l%5;if((!a&&m!==i)||(!b&&n!==j))continue;let k=((a?-m*i:0)+(b?-n*j:0))%5;r[(k+5)%5]+=s[l];}return r;});
+  let terms=desc.map(([k,l,im])=>{let z=mulP(q[k],conj(q[l]));return im?addP(z,neg(conj(z))):addP(z,conj(z));});
+  for(let ns of nulls){let r=poly();for(let [i,v] of Object.entries(ns))r=addP(r,terms[i].map(x=>x*v));test(r.every(x=>x===r[0]),'exact fifth-root polynomial upper-rank null witness');}
+  roots.push(terms);
+ }
+ const P=101,mod=x=>((x%P)+P)%P,pow=(x,n)=>{let y=1;for(let i=0;i<n;i++)y=mod(y*x);return y},zeta=pow(2,20),ii=pow(2,25),inv=x=>pow(mod(x),99),ev=poly=>mod(poly.reduce((s,x,i)=>s+x*pow(zeta,i),0));
+ test(zeta!==1&&pow(zeta,5)===1&&mod(ii*ii)===100,'finite-field primitive fifth and fourth roots exact');
+ const rows=roots.map(terms=>terms.map((v,i)=>mod(ev(v)*inv(2)*(desc[i][2]?inv(ii):1))));
+ function rank(A){let M=A.map(r=>r.slice()),n=M.length,p=0;for(let c=0;c<36&&p<n;c++){let k=M.findIndex((r,i)=>i>=p&&r[c]);if(k<0)continue;[M[k],M[p]]=[M[p],M[k]];let v=inv(M[p][c]);M[p]=M[p].map(x=>mod(x*v));for(let i=p+1;i<n;i++){let t=M[i][c];M[i]=M[i].map((x,j)=>mod(x-t*M[p][j]));}p++;}return p;}
+ near(rank(rows),33,'exact modular lower certificate original four joint record bases rank 33');
+ const extra=[[0,6,1],[7,8,0],[7,8,1]];
+ for(let [a,b,q] of extra){let z=columns.map(s=>[s[a]+(q?0:s[b]),q?-s[b]:0]);
+  rows.push(desc.map(([k,l,im])=>mod(im?z[k][1]*z[l][0]-z[k][0]*z[l][1]:z[k][0]*z[l][0]+z[k][1]*z[l][1])));
+ }
+ near(rank(rows),36,'three existing type coherent ports complete all Hermitian reads on original six-support state');
+ counts.sourceReadCompleteness={oldProductBases:33,withThreeOldCoherentPorts:36};
+}
+
+// Exact operational read completeness on the six-dimensional original even phase-family support.
+{
+ // Columns are the six integer branch-amplitude support directions (scaled from the preceding coherent stack by 12 sqrt(2)).
+ const columns=[
+  [[0,12]],[[7,2],[8,-2],[17,-2],[18,2]],[[7,2],[9,-2],[17,-2],[19,2]],
+  [[7,2],[9,4],[17,-2],[19,-4]],[[6,3],[8,-3],[21,3],[23,-3]],[[6,3],[9,3],[21,3],[24,3]]
+ ].map(v=>Array.from({length:25},(_,i)=>v.find(([j])=>j===i)?.[1]||0));
+ // Verify integer columns independently from actual original integer legs (6 K) and post-exchange even source.
+ const K=[[[6,0,0],[0,0,0],[0,0,0]],[[0,3,0],[0,3,0],[0,0,0]],[[0,0,2],[0,0,2],[0,0,2]],[[0,-3,-2],[0,0,0],[0,0,0]],[[0,0,0],[0,3,-2],[0,0,4]]];
+ let actual=[Array.from({length:25},(_,i)=>i===0?12:0)];
+ for(let [token,cs] of [[0,[0,1,2]],[1,[0,1]]])for(let c of cs){
+   actual.push(Array.from({length:25},(_,l)=>{let i=Math.floor(l/5),j=l%5;return token===0?((i===1?1:i===3?-1:0)*K[j][c][2]):((i===1||i===4?1:0)*K[j][c][1])}));
+ }
+ for(let i=0;i<6;i++)for(let j=0;j<25;j++)near(actual[i][j],columns[i][j],'read completeness support exactly from inherited source Kraus amplitudes');
+ // Polynomial in primitive fifth root, with exponent modulo five. Fourier normalization omitted as nonzero common effect factor.
+ const addP=(a,b)=>a.map((x,i)=>x+b[i]),neg=a=>a.map(x=>-x),conj=a=>[a[0],a[4],a[3],a[2],a[1]],
+ mulP=(a,b)=>Array.from({length:5},(_,k)=>a.reduce((s,x,i)=>s+x*b[(k-i+5)%5],0)),
+ poly=()=>[0,0,0,0,0],roots=[];
+ const desc=[];for(let k=0;k<6;k++){desc.push([k,k,0]);for(let l=k+1;l<6;l++)desc.push([k,l,0],[k,l,1]);}
+ const nulls=[{10:1},{12:-3,20:2,21:1},{13:-1,15:-2,22:1}];
+ for(let a=0;a<2;a++)for(let b=0;b<2;b++)for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+  let q=columns.map(s=>{let r=poly();for(let l=0;l<25;l++){let m=Math.floor(l/5),n=l%5;if((!a&&m!==i)||(!b&&n!==j))continue;let k=((a?-m*i:0)+(b?-n*j:0))%5;r[(k+5)%5]+=s[l];}return r;});
+  let terms=desc.map(([k,l,im])=>{let z=mulP(q[k],conj(q[l]));return im?addP(z,neg(conj(z))):addP(z,conj(z));});
+  for(let ns of nulls){let r=poly();for(let [i,v] of Object.entries(ns))r=addP(r,terms[i].map(x=>x*v));test(r.every(x=>x===r[0]),'exact fifth-root polynomial upper-rank null witness');}
+  roots.push(terms);
+ }
+ const P=101,mod=x=>((x%P)+P)%P,pow=(x,n)=>{let y=1;for(let i=0;i<n;i++)y=mod(y*x);return y},zeta=pow(2,20),ii=pow(2,25),inv=x=>pow(mod(x),99),ev=poly=>mod(poly.reduce((s,x,i)=>s+x*pow(zeta,i),0));
+ test(zeta!==1&&pow(zeta,5)===1&&mod(ii*ii)===100,'finite-field primitive fifth and fourth roots exact');
+ const rows=roots.map(terms=>terms.map((v,i)=>mod(ev(v)*inv(2)*(desc[i][2]?inv(ii):1))));
+ function rank(A){let M=A.map(r=>r.slice()),n=M.length,p=0;for(let c=0;c<36&&p<n;c++){let k=M.findIndex((r,i)=>i>=p&&r[c]);if(k<0)continue;[M[k],M[p]]=[M[p],M[k]];let v=inv(M[p][c]);M[p]=M[p].map(x=>mod(x*v));for(let i=p+1;i<n;i++){let t=M[i][c];M[i]=M[i].map((x,j)=>mod(x-t*M[p][j]));}p++;}return p;}
+ near(rank(rows),33,'exact modular lower certificate original four joint record bases rank 33');
+
+ // Exact family-specific uniqueness among positive retained states on the six-dimensional support.
+ const dims=6,Id=Array.from({length:dims},(_,i)=>Array.from({length:dims},(_,j)=>C(+(i===j)))),
+ vout=(a,b)=>a.map(x=>b.map(y=>mul(x,C(y[0],-y[1])))),
+ vapply=(M,w)=>M.map(r=>r.reduce((s,x,i)=>add(s,mul(x,w[i])),C())),
+ nmat=ns=>{let M=Id.map(r=>r.map(()=>C()));for(let [j,c] of Object.entries(ns)){let [k,l,im]=desc[j];if(k===l)M[k][l]=C(c);else {M[k][l]=im?C(0,c/2):C(c/2);M[l][k]=C(M[k][l][0],-M[k][l][1]);}}return M;},
+ N=nulls.map(nmat);
+ for(let k=0;k<48;k++){
+  let phase=C(Math.cos(k*Math.PI/24),Math.sin(k*Math.PI/24)),p=Id[0].map((z,i)=>i===1?phase:z),n=Id[0].map((z,i)=>i===1?sc(phase,-1):z),
+  A=mAdd(vout(p,p),Id.map((r,i)=>r.map((v,j)=>i>=2&&i===j?v:C()))),an=vapply(A,n);
+  for(let z of an){near(z[0],0,'original family rank-one entry/continuation block has exact phase-dependent null');near(z[1],0,'same original phase-specific null imag');}
+  // Each original support column is an actual old outcome amplitude, so S A S† /288 is the directly computed original source family.
+  let D=columns[0].map((_,i)=>columns[0].map((_,j)=>columns.reduce((s,x,k)=>add(s,columns.reduce((q,y,l)=>add(q,sc(A[k][l],x[i]*y[j]/288)),C())),C())));
+  let amplitudes=Array.from({length:2},(_,t)=>Array.from({length:25},(_,l)=>{let i=Math.floor(l/5),j=l%5;return Array.from({length:3},(_,c)=>t===0?sc(add(C(i===0?K[j][c][0]/6:0),sc(phase,((i===1?1:i===3?-1:0)*K[j][c][2])/12)),Math.SQRT1_2):sc(phase,Math.SQRT1_2*((i===1||i===4)?K[j][c][1]/12:0)))}));let r2=columns[0].map((_,i)=>columns[0].map((_,j)=>amplitudes.reduce((s,t)=>t[i].reduce((z,v,k)=>add(z,mul(v,C(t[j][k][0],-t[j][k][1]))),s),C())));
+  for(let i=0;i<25;i++)for(let j=0;j<25;j++){near(D[i][j][0],r2[i][j][0],'direct old state family support factorization real');near(D[i][j][1],r2[i][j][1],'direct old support factorization imaginary');}
+  let w=N.map(M=>vapply(M,n));
+  for(let M of N)for(let i=0;i<2;i++)for(let j=0;j<2;j++)near(M[i][j][0]**2+M[i][j][1]**2,0,'all old product-read blind directions leave phase-specific top-left block fixed');
+  near(w[0][5][0],0,'fifth label row isolates first blind direction real');near(w[0][5][1],-.5,'fifth label row isolates first blind direction imag');
+  for(let a=1;a<=2;a++)near(w[a][5][0]**2+w[a][5][1]**2,0,'other blind directions vanish in fifth row');
+  let b=mul(w[1][2],C(phase[0],-phase[1])),c=mul(w[2][2],C(phase[0],-phase[1]));
+  near(b[0],1.5,'row two after removing common phase isolates remaining real witness');near(b[1],0,'row two real witness imag zero');
+  near(c[0],0,'row two imaginary witness real zero');near(c[1],-.5,'row two isolates remaining imaginary witness');
+ }
+ // Coordinate and Fourier zero probabilities alone guarantee only a 10-dimensional compatible support.
+ let zeroCounts=[0,0,0,0],zeroCC=[],zeroFC=[];
+ for(let a=0;a<2;a++)for(let b=0;b<2;b++)for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+  let q=columns.map(s=>{let r=poly();for(let l=0;l<25;l++){let m=Math.floor(l/5),n=l%5;if((!a&&m!==i)||(!b&&n!==j))continue;let k=((a?-m*i:0)+(b?-n*j:0))%5;r[(k+5)%5]+=s[l];}return r;});
+  if(q.every(r=>r.every(x=>x===r[0]))){zeroCounts[2*a+b]++;if(!a&&!b)zeroCC.push(5*i+j);if(a&&!b)zeroFC.push([i,j]);}
+ }
+ for(let i=0;i<4;i++)near(zeroCounts[i],[14,5,1,0][i],'actual old mean zero probability support counts');
+ near(zeroFC[0][0],0,'extra zero Fourier first label constant port');near(zeroFC[0][1],2,'extra zero second coordinate 2');
+ test(!zeroCC.includes(7)&&!zeroCC.includes(17),'extra zero imposes independent constraint on two occupied coordinates');
+ // Fixed support source has equal coefficients at old coordinates 6 and 21, whereas |6> meets every old zero constraint.
+ test(columns.every(s=>s[6]===s[21]),'old six dimensional support has exact extra equality not forced by zero-only record tests');
+ test(!zeroCC.includes(6)&&6%5!==2,'old coordinate direction 6 lies in zero-test compatible support but not source support');
+ counts.familySpecificReadUniquenessControls=48;
+}
+
+// Even-sector phase-only compression vs full channel capacity; optimal classical comparison bound.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,ph=t=>C(Math.cos(t),Math.sin(t)),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),I5=id(5),I25=id(25),
+ z=basis(3,0),x=basis(3,1),u=basis(3,2),Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ apply=(M,v)=>M.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ dot=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),
+ tensor=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),
+ a=basis(5,1).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),
+ b=basis(5,2).map((v,i)=>sc(add(v,sc(basis(5,3)[i],-1)),Math.SQRT1_2)),e=basis(25,0),v=tensor(a,b),
+ // E' -> second original stack, amplitudes over two existing token roles, 25 outcome pair labels, 3 carrier directions.
+ amp=(phi)=>Array.from({length:2},(_,t)=>Array.from({length:25},(_,l)=>{
+   let i=Math.floor(l/5),j=l%5,delta0=+(i===0),f=(+(i===1)-+(i===3))/2,h=(+(i===1)+ +(i===4))/2,q=ph(phi);
+   let r=t===0?z.map((v,k)=>add(sc(v,delta0),mul(q,sc(u[k],f)))):x.map(v=>mul(q,sc(v,h)));
+   return apply(legs[j],r).map(v=>sc(v,Math.SQRT1_2));
+ })),
+ rho=phi=>{let A=amp(phi);return I25.map((r,i)=>r.map((_,j)=>A.reduce((s,t)=>add(s,dot(t[j],t[i])),C())))},
+ E=out(e,e),V=out(v,v),cross=out(v,e),P=mAdd(E,V),X=(q)=>mAdd(out(basis(5,0),q),out(q,basis(5,0))),
+ X1=X(a),X2=X(b),kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ base=mSc(mAdd(rho(0),rho(Math.PI)),.5),
+ compress=R=>{let a=dot(e,apply(R,e)),b=dot(v,apply(R,v)),off=dot(e,apply(R,v)),rem=tr(mMul(mSub(I25,P),R));return [[add(a,rem),off],[conj(off),b]];};
+ 
+
+ // The same exact family admits every phase displacement, including identity, with identical capacity/support.
+ const zDiag=t=>I25.map((r,i)=>r.map((v,j)=>i===j?(i===0?ph(t):C(1)):C())),
+ op=(U,R)=>mMul(mMul(U,R),dag(U));
+ for(let i=0;i<24;i++){
+  let theta=i*Math.PI/12,U=zDiag(theta);
+  nearM(mMul(dag(U),U),I25,'original phase family countermodel is globally reversible');
+  nearM(op(U,base),base,'original fixed mean invariant under every allowed phase orbit displacement');
+  for(let k=0;k<24;k++){
+   let p=k*Math.PI/12,cur=rho(p),nex=op(U,cur);
+   nearM(nex,rho(p-theta),'same original support state family closes under phase displacement including idle');
+   nearM(op(dag(U),nex),cur,'all original phase family states exactly reversibly recovered');
+   let diff=mSub(nex,cur),sq=diff.flat().reduce((s,z)=>s+a2(z),0);
+   near(sq,2*(Math.sin(theta/2)/3)**2,'phase orbit source-destination trace distance squared from rank-two difference');
+  }
+ }
+ counts.r29StaticPreservationOrbitControls=576;
+}
+
+
+
+// Original stopped relation gives a strict, non-reflexive native-type dependency on active support, but not invocation.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),z=basis(3,0),x=basis(3,1),u=basis(3,2),
+ Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ adj=(K,E)=>mMul(mMul(dag(K),E),K),act=(K,r)=>mMul(mMul(K,r),dag(K)),
+ phi=r=>legs.map(K=>act(K,r)).reduce(mAdd),expect=(P,r)=>tr(mMul(P,r))[0],
+ nearM=(a,b,msg)=>a.forEach((row,i)=>row.forEach((v,j)=>{near(v[0],b[i][j][0],msg);near(v[1],b[i][j][1],msg)}));
+ const L=mSub(legs.map(K=>adj(K,Q0)).reduce(mAdd),Q0),
+ exact=[[C(),C(),C()],[C(),C(.5),C(1/6)],[C(),C(1/6),C(2/9)]],
+ lo=(13-Math.sqrt(61))/36,hi=(13+Math.sqrt(61))/36,
+ minSurv=1-hi,maxSurv=1-lo;
+ nearM(L,exact,'original complete receiver anchor gain operator exactly positive definite on active plane');
+ nearM(legs.map(K=>adj(K,I3)).reduce(mAdd),I3,'original complete stopped channel trace preserving');
+ nearM(phi(Q0),Q0,'original anchor unique candidate idle carrier');
+ const eig=l=>{let v=[C(),C(1),C(6*(l-.5))],n=Math.sqrt(v.reduce((s,z)=>s+z[0]**2,0));return v.map(z=>sc(z,1/n))};
+ for(let l of [lo,hi]){let r=out(eig(l),eig(l));near(expect(Q0,phi(r)),l,'sharp original active leakage bound attained by its eigenray');}
+ for(let k=0;k<48;k++){
+  let q=Array.from({length:3},(_,i)=>C(Math.cos((i+1)*(k+1)*.37),Math.sin((i+2)*(k+3)*.23))),norm=Math.sqrt(q.reduce((s,z)=>s+z[0]**2+z[1]**2,0)),r=out(q.map(z=>sc(z,1/norm)),q.map(z=>sc(z,1/norm))),p=expect(P0,r);
+  for(let n=0;n<24;n++){
+   let current=expect(P0,r),next=phi(r),v=expect(P0,next);
+   near(v,current-expect(L,r),'actual local continuation active measure exact difference');
+   test(v<=maxSurv*current+1e-12&&v>=minSurv*current-1e-12,'strict two-sided native active-dependence contraction');
+   if(current>1e-9)test(v<current,'non-anchor state cannot be an idle self-consistent old successor');
+   r=next;
+   test(expect(P0,r)<=p*maxSurv**(n+1)+1e-12&&expect(P0,r)>=p*minSurv**(n+1)-1e-12,'finite chain positive active weight upper/lower bounds');
+  }
+ }
+ // A static relational encoding of a supplied continuation, using the same original typed entangled source.
+ // Token A=z/u contains the source-axis marker, C=z/x; coherent old receiver gives exact global isometry.
+ const A0=legs.flatMap(K=>K.map(r=>r[0])),A1=legs.flatMap(K=>K.map(r=>r[1])),
+ n=v=>v.reduce((s,z)=>s+z[0]**2+z[1]**2,0),
+ overlap=A0.reduce((s,v,i)=>add(s,mul(conj(v),A1[i])),C());
+ near(n(A0),1,'old coherent anchor output norm');near(n(A1),1,'old coherent active output norm');near(overlap[0],0,'old coherent source directions remain distinguishable');near(overlap[1],0,'old coherent source directions remain distinguishable imaginary');
+ let active=0;for(let j=0;j<15;j++)if(j%3!==0)active+=.5*(A0[j][0]**2+A0[j][1]**2+A1[j][0]**2+A1[j][1]**2);
+ near(active,.25,'static typed equal-weight source relation has output active population one quarter');
+ counts.originalDirectedContinuationControls=48*24;
+}
+
+
+
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+ let edges=0,terminal=0,lower=1,branchLower=1;
+ while(queue.length){let f=queue.shift(),k=key(f.r);if(seen.has(k)){nearM(f.tau,seen.get(k).tau,'confluent actual source prefix density equal');continue;}seen.set(k,f);
+  let d=16/2**f.r.filter(x=>x>=0).length,face=f.r.reduce((A,b,e)=>b<0?A:mMul(A,P(e,b)),I16),mass=tr(f.tau)[0],rho=mSc(f.tau,1/mass);
+  nearM(f.tau,mAdd(mSc(face,.1/16),mSc(out(f.psi,f.psi),.9)),'source full-rank floor persists exactly on current record face');
+  let inferred=f.r.map((b,e)=>{
+   let p=expect(P(e,1),rho);if(b<0){let bound=d/(288+2*d);test(p>=bound-1e-12&&p<=1-bound+1e-12,'uncommitted record has strictly nontrivial both values with exact margin');lower=Math.min(lower,p,1-p);return -1;}
+   near(p,b,'committed original value read directly from state support');return p>.5?1:0;});
+  test(key(inferred)===k,'actual state intrinsically determines every original committed record presence and value');
+  test(enabled(inferred).join(',')===enabled(f.r).join(','),'original ready events determined without separate metadata in faithful fixture');
+  if(!enabled(f.r).length){terminal++;continue;}
+  for(let e of enabled(f.r)){
+   let V=e===3?mMul(exp1("IIIY",f.r[0]===0?.6:-.6),U[e]):U[e];
+   nearM(mMul(V,face),mMul(face,V),'every inherited enabled unitary preserves previously committed face');
+   for(let b=0;b<2;b++){
+    let K=mMul(P(e,b),V),next=mMul(mMul(K,f.tau),dag(K)),w=tr(next)[0]/mass,
+     newr=f.r.map((v,i)=>i===e?b:v),Q=mMul(face,P(e,b));
+    nearM(mMul(mMul(K,face),dag(K)),Q,'actual selected leg coisometry onto exact half-size record face');
+    test(w>=d/(288+2*d)-1e-12,'both inherited possible outcomes have fixed positive branch bound');branchLower=Math.min(branchLower,w);
+    queue.push({r:newr,tau:next,psi:vec(K,f.psi)});edges++;
+   }
+  }
+ }
+ near(seen.size,45,'old original 45 valid contexts reproduced');near(edges,72,'all 72 original readiness edges reproduced');near(terminal,16,'original 16 terminal full records reproduced');
+ // Actual old initial state is a valid uncommitted state, despite positive enabled list: no event must be committed by consistency.
+ test(enabled([-1,-1,-1,-1]).join(',')==='0,2','old valid root has both existing A1/B1 permissions and no compulsory chosen event');
+ // Adverse unfaithful source: zero vector basis ray has every original coordinate sharp, yet can bear no declared record.
+ let pure=out(I16[0],I16[0]);for(let e=0;e<4;e++)near(expect(P(e,1),pure),0,'unfaithful hypothetical initial ray produces false record-presence inference');
+ counts.originalReadySupportControls={contexts:seen.size,edges,terminal,minimumUncommittedCoordinateMargin:lower,minimumBranchProbability:branchLower};
+}
+
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+
+ // The same four original event qubits suffice for a static coherent completion of every legal prefix.
+ const Bctrl=mAdd(mMul(P(0,0),mMul(exp1("IIIY",.6),U[3])),mMul(P(0,1),mMul(exp1("IIIY",-.6),U[3]))),
+ Wops=[U[0],U[1],U[2],Bctrl],prod=ops=>ops.reduce((M,V)=>mMul(V,M),I16),
+ perms=a=>a.length===0?[[]]:a.flatMap((x,i)=>perms(a.filter((_,j)=>j!==i)).map(q=>[x,...q])),
+ legal=perms([0,1,2,3]).filter(s=>READS.every((r,e)=>r.every(k=>s.indexOf(k)<s.indexOf(e)))),
+ W=prod(legal[0].map(e=>Wops[e])),staticR=mMul(mMul(W,initial),dag(W));
+ nearM(mMul(dag(Bctrl),Bctrl),I16,'coherent old B2 conditional resolver on the original qubits unitary');
+ nearM(mMul(dag(W),W),I16,'static full old relational completion globally reversible');
+ nearM(mMul(mMul(dag(W),staticR),W),initial,'full stationary coherent completion exactly recovers original global input');
+ for(let [a,b] of [[0,2],[1,2],[1,3]])nearM(mMul(Wops[a],Wops[b]),mMul(Wops[b],Wops[a]),'actual incomparable coherent old operations commute');
+ near(legal.length,5,'all five old legal orders retained');
+ let terminalMass=0,terminalMin=1,contexts=new Map(),readEffects=[],prefixChecks=0;
+ for(let s of legal){
+  nearM(prod(s.map(e=>Wops[e])),W,'all original legal topological orders give same static coherent completion');
+  for(let word=0;word<16;word++){
+   let bits=Array.from({length:4},(_,i)=>(word>>(3-i))&1),Pcur=I16,tau=initial,r=[-1,-1,-1,-1],Mh=I16;
+   for(let n=0;n<=4;n++){
+    let Wh=prod(s.slice(0,n).map(e=>Wops[e])),Vh=prod(s.slice(n).map(e=>Wops[e]));
+    nearM(Mh,mMul(Pcur,Wh),'actual selected old prefix equals static projection of coherent prefix unitary');
+    nearM(mMul(Vh,Pcur),mMul(Pcur,Vh),'all compatible remaining coherent old events commute with retained prefix face');
+    let block=mMul(mMul(Pcur,staticR),Pcur),want=mMul(mMul(Vh,tau),dag(Vh));
+    nearM(block,want,'single stationary four-qubit whole represents every actual old conditional prefix');
+    near(tr(block)[0],tr(tau)[0],'prefix probability exactly reproduced by single static old distribution');
+    nearM(mMul(mMul(dag(Vh),block),Vh),tau,'same old prefix quantum state recovered by suffix inverse without extra record space');
+    let E=mMul(mMul(dag(W),Pcur),W),k=key(r);
+    nearM(E,mMul(dag(Mh),Mh),'all actual old prefix effects belong to one commuting static algebra');
+    if(!contexts.has(k)){contexts.set(k,{face:Pcur,prob:tr(tau)[0],effect:E,depth:n});readEffects.push(E);}
+    else {near(tr(tau)[0],contexts.get(k).prob,'same static prefix has identical original branch mass across legal orders');}
+    if(n===4&&s===legal[0]){let p=tr(tau)[0];terminalMass+=p;terminalMin=Math.min(terminalMin,p);}
+    prefixChecks++;
+    if(n===4)break;let e=s[n],bit=bits[e],V=e===3?mMul(exp1("IIIY",bits[0]===0?.6:-.6),U[e]):U[e],K=mMul(P(e,bit),V);
+    tau=mMul(mMul(K,tau),dag(K));Mh=mMul(K,Mh);Pcur=mMul(Pcur,P(e,bit));r[e]=bit;
+   }
+  }
+ }
+ near(terminalMass,1,'one stationary coherent whole carries complete normalized original terminal assignment probabilities');
+ test(terminalMin>=.1/16-1e-12,'every actual terminal assignment remains possible in single stationary faithful whole');
+ near(contexts.size,45,'all original reachable prefix contexts appear in same static complete algebra');
+ // Test all marginal relationships against the terminal assignment distribution, not just a single schedule.
+ let terminal=[...contexts.entries()].filter(([k,v])=>v.depth===4);
+ for(let [k,f] of contexts){
+   let r=k.split(',').map(Number),matching=terminal.filter(([t])=>t.split(',').map(Number).every((b,i)=>r[i]<0||r[i]===b)),
+   sum=matching.reduce((s,[k,v])=>s+v.prob,0),proj=matching.map(([k,v])=>v.effect).reduce(mAdd);
+   near(sum,f.prob,'stationary terminal probabilities give every original prefix by ordinary marginalization');
+   nearM(proj,f.effect,'all prefix effects exactly sums of terminal projections in same old algebra');
+ }
+ counts.originalStaticCompletionControls={schedules:legal.length,prefixChecks,contexts:contexts.size,minimumTerminalMass:terminalMin};
+}
+
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+
+ // The same four original event qubits suffice for a static coherent completion of every legal prefix.
+ const Bctrl=mAdd(mMul(P(0,0),mMul(exp1("IIIY",.6),U[3])),mMul(P(0,1),mMul(exp1("IIIY",-.6),U[3]))),
+ Wops=[U[0],U[1],U[2],Bctrl],prod=ops=>ops.reduce((M,V)=>mMul(V,M),I16),
+ perms=a=>a.length===0?[[]]:a.flatMap((x,i)=>perms(a.filter((_,j)=>j!==i)).map(q=>[x,...q])),
+ legal=perms([0,1,2,3]).filter(s=>READS.every((r,e)=>r.every(k=>s.indexOf(k)<s.indexOf(e)))),
+ W=prod(legal[0].map(e=>Wops[e])),staticR=mMul(mMul(W,initial),dag(W));
+
+ // Exact fixed-state lower bound: no pure initial environment of dimension <=10 can realize the original diagonal record marginal.
+ const probs=staticR.map((r,i)=>({idx:i,p:r[i][0]})).sort((a,b)=>b.p-a.p),cum10=probs.slice(0,10).reduce((s,x)=>s+x.p,0),lambda=.90625,mu=.00625;
+ // Rational polynomial certificate for all source probabilities, avoiding dependence on a numerical eigensolver.
+ const abs=n=>n<0n?-n:n,gcd=(a,b)=>{a=abs(a);b=abs(b);while(b){let t=a%b;a=b;b=t}return a||1n},
+ R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return [a/g,b/g]},
+ rp=(a,b)=>R(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),rm=(a,b)=>R(a[0]*b[0],a[1]*b[1]),
+ rs=(a,n)=>R(a[0]*BigInt(n),a[1]),rd=(a,n)=>R(a[0],a[1]*BigInt(n)),rn=a=>Number(a[0]*1000000000000000000n/a[1])/1e18,
+ rc=(a,b=R(0))=>[a,b],ca=(a,b)=>[rp(a[0],b[0]),rp(a[1],b[1])],cs=(a,s)=>a.map(v=>rm(v,s)),ci=a=>[a[1],rs(a[0],-1)],
+ monomial=(w,v)=>v.map((_,i)=>{let j=i;for(let k=0;k<4;k++)if(w[k]==='X'||w[k]==='Y')j^=1<<(3-k);let f=0;for(let k=0;k<4;k++){let bit=(j>>(3-k))&1;if(w[k]==='Y')f+=bit?3:1;if(w[k]==='Z'&&bit)f+=2;}let x=v[j];for(let k=0;k<f%4;k++)x=[rs(x[1],-1),x[0]];return x;}),
+ series=(q,odd)=>{let sum=R(1),term=R(1);for(let k=1;k<=8;k++){term=rd(rs(rm(term,q),-1),(2*k+odd)*(2*k+odd-1));sum=rp(sum,term);}return sum;},
+ e2=(v,a,w,b,z,t)=>{let q=rm(rp(rm(a,a),rm(b,b)),rm(t,t)),co=series(q,0),si=rm(t,series(q,1)),g=monomial(w,v).map((x,i)=>ca(cs(x,a),cs(monomial(z,v)[i],b)));return v.map((x,i)=>ca(cs(x,co),cs(ci(g[i]),si)));},
+ e1=(v,w,t)=>e2(v,R(1),w,R(0),"IIII",t);
+ let seed=Array.from({length:16},()=>rc(R(1,4)));
+ seed=e2(seed,R(39,100),"ZIZI",R(17,100),"YIII",R(9,10));seed=e1(seed,"IZIZ",R(243,1000));
+ const specs=[[47,"YIII",19,"ZXII",65],[41,"IYII",17,"ZXII",55],[37,"IIYI",23,"IIZX",-45],[43,"IIIY",13,"IIZX",70]];
+ for(let q of specs)seed=e2(seed,R(q[0],100),q[1],R(q[2],100),q[3],R(q[4],100));
+ let plus=e1(seed,"IIIY",R(3,5)),minus=e1(seed,"IIIY",R(-3,5));seed=seed.map((v,i)=>i<8?plus[i]:minus[i]);
+ let exactApprox=seed.map(v=>rp(R(1,160),rm(R(9,10),rp(rm(v[0],v[0]),rm(v[1],v[1])))));
+ for(let i=0;i<16;i++)near(rn(exactApprox[i]),staticR[i][i][0],'exact rational truncated source amplitudes agree with original numeric record probabilities');
+ let compare=(a,b)=>a[0]*b[1]-b[0]*a[1],
+ exactSorted=exactApprox.slice().sort((a,b)=>compare(a,b)>0n?-1:compare(a,b)<0n?1:0),q10=exactSorted.slice(0,10).reduce(rp,R(0)),q11=rp(q10,exactSorted[10]);
+ test(compare(q10,R(905946,1000000))<0n&&compare(q10,R(905944,1000000))>0n,'rational certificate brackets ten largest output probabilities within one micro-unit');
+ test(compare(q11,R(937608,1000000))>0n,'rational certificate brackets eleven largest probabilities above leading source eigenvalue');
+ // Every generator extent norm is below 1, cos/sinc truncation after n=8 has operator error < 2/18!.
+ // Seven exact products thus yield probability error < 1e-12 per entry, far below the rational cutoff margins.
+ test(cum10<lambda-0.0003,'ten-dimensional environment ruled out even on the actual fixed source');
+ let a=Array(16).fill(0),rem=lambda;
+ for(let j=0;j<11;j++){let i=probs[j].idx,t=Math.min(rem,probs[j].p);a[i]=t/lambda;rem-=t;}
+ near(rem,0,'eleven-dimensional leading-pure-state output distribution fits exact old marginal');
+ let residual=probs.map(x=>({i:x.idx,r:(x.p-lambda*a[x.idx])/mu})).filter(x=>x.r>1e-9);
+ near(residual.reduce((s,x)=>s+x.r,0),15,'small eigenvalue residual total fifteen orthonormal states');
+ near(residual.length,6,'residual classical terminal probability carried by six outcome coordinates');
+ // Partition 15 unit intervals into six adjacent residual bins; edges represent coefficients of orthonormal subleading eigenvectors.
+ let edge=[],start=0;for(let {i,r} of residual){let stop=start+r;for(let j=0;j<15;j++){let w=Math.max(0,Math.min(stop,j+1)-Math.max(start,j));if(w>1e-10)edge.push({i,j,w})}start=stop;}
+ let rowColors=Array.from({length:16},()=>new Set()),colColors=Array.from({length:15},()=>new Set());
+ for(let e of edge){let color=Array.from({length:10},(_,i)=>i).find(c=>!rowColors[e.i].has(c)&&!colColors[e.j].has(c));test(color!==undefined,'ten spare environment labels suffice to color residual allocation');e.c=color;rowColors[e.i].add(color);colColors[e.j].add(color);}
+ let V=Array.from({length:16},()=>Array(16*11).fill(0));for(let j=0;j<11;j++){let i=probs[j].idx;V[0][i*11+j]=Math.sqrt(a[i]);}
+ // All residual rows occur at rank >=11; shared rank-11 row uses leading environment index 10, excluded from other labels.
+ for(let e of edge)V[e.j+1][e.i*11+e.c]=Math.sqrt(e.w);
+ for(let i=0;i<16;i++)for(let j=0;j<16;j++)near(V[i].reduce((s,x,k)=>s+x*V[j][k],0),+(i===j),'eleven-dimensional environment exact fixed-source isometry construction orthonormal eigenvectors');
+ for(let i=0;i<16;i++)for(let j=0;j<16;j++){let p=V.reduce((s,v,k)=>s+(k===0?lambda:mu)*Array.from({length:11},(_,c)=>v[11*i+c]*v[11*j+c]).reduce((s,z)=>s+z,0),0);near(p,i===j?staticR[i][i][0]:0,'fixed-source eleven-dimensional environment realizes original fully diagonal record marginal');}
+ counts.oldActualClassicalCompletion={minEnvironment:11,topTenProbability:cum10,topElevenProbability:probs.slice(0,11).reduce((s,v)=>s+v.p,0),residualDegree:Math.max(...rowColors.map(x=>x.size)),terminalEntropy:probs.reduce((s,v)=>s-v.p*Math.log2(v.p),0)};
+}
+
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+ // Actual v15.15 memory copy blocks equal an encoding of the original four-qubit coherent relation;
+ // alignment, not a selected outcome, determines readiness on the coherent prefix family.
+ const Bplus=mMul(exp1("IIIY",.6),U[3]),Bminus=mMul(exp1("IIIY",-.6),U[3]),
+ Bctrl=mAdd(mMul(P(0,0),Bplus),mMul(P(0,1),Bminus)),Wops=[U[0],U[1],U[2],Bctrl],
+ perms=a=>a.length===0?[[]]:a.flatMap((x,i)=>perms(a.filter((_,j)=>j!==i)).map(q=>[x,...q])),
+ legal=perms([0,1,2,3]).filter(s=>READS.every((r,e)=>r.every(k=>s.indexOf(k)<s.indexOf(e)))),
+ bit=(x,q)=>(x>>(3-q))&1,zero=()=>I16.map(r=>r.map(()=>C())),
+ initialBlocks=()=>Array.from({length:16},(_,j)=>j===0?I16:zero()),
+ advance=(V,e,systemControl)=>{let B=Array.from({length:16},()=>zero());
+  for(let m=0;m<16;m++){
+   let H=e!==3?U[e]:systemControl?Bctrl:bit(m,0)?Bminus:Bplus,block=mMul(H,V[m]);
+   for(let s=0;s<16;s++){let t=m^(bit(s,e)<<(3-e));B[t][s]=B[t][s].map((v,j)=>add(v,block[s][j]));}
+  }return B;},
+ expected=(W,mask)=>Array.from({length:16},(_,m)=>W.map((r,i)=>(i&mask)===m?r:r.map(()=>C()))),
+ blockNear=(A,B,msg)=>A.forEach((M,i)=>nearM(M,B[i],msg)),
+ cumulative=ops=>ops.reduce((A,B)=>mMul(B,A),I16);
+ let prefixes=0,comparisons=0,minGap=1,maxCommittedPurity=0,distinct=new Set();
+ for(let s of legal){let B=initialBlocks(),D=initialBlocks(),W=I16,mask=0;
+  for(let n=0;n<=4;n++){
+   let oldExpected=expected(W,mask);blockNear(B,oldExpected,'actual original memory-copy isometry equals redundant coherent original source encoding');blockNear(D,B,'system-controlled alternative equals original memory-controlled on actual populated code');
+   let rho=mMul(mMul(W,initial),dag(W)),p=rho.map((r,i)=>r[i][0]),A=[],weights=B.map(M=>M.map(row=>{if(row.every(x=>x[0]===0&&x[1]===0))return 0;return row.reduce((sum,x,k)=>sum+row.reduce((s,y,l)=>s+mul(mul(x,initial[k][l]),conj(y))[0],0),0);}));
+   for(let q=0;q<4;q++){
+    let m=(mask>>(3-q))&1,p1=p.reduce((sum,v,i)=>sum+bit(i,q)*v,0),alignment=m?1:1-2*p1;
+    let actualAlignment=0;for(let mem=0;mem<16;mem++)for(let sys=0;sys<16;sys++){let weight=weights[mem][sys];actualAlignment+=((bit(mem,q)^bit(sys,q))?-1:1)*weight;}
+    near(actualAlignment,alignment,'actual coherent source pair-alignment expectation from same original quantum record code');
+    if(m){near(alignment,1,'committed pair aligned perfectly without selecting either bit');test(p1>=.05-1e-12&&p1<=.95+1e-12,'both committed values remain mathematically possible in coherent whole');maxCommittedPurity=Math.max(maxCommittedPurity,Math.max(p1,1-p1));}
+    else {test(alignment<=.9+1e-12,'faithful original uncommitted pair has exact strict alignment gap');minGap=Math.min(minGap,1-alignment);}
+    A.push(Math.abs(actualAlignment-1)<1e-10?1:0);
+   }
+   test(A.every((v,q)=>v===bit(mask,q)),'same original coherent state identifies all committed pair presences without selected outcomes');
+   let ready=[0,1,2,3].filter(e=>!A[e]&&READS[e].every(i=>A[i]));
+   test(ready.join(',')===enabled(A.map(v=>v?0:-1)).join(','),'coherent pair alignment reconstructs original declared ready set');
+   // Every individual committed pair can be exchanged without changing the complete original isometry.
+   for(let q=0;q<4;q++)if(bit(mask,q)){
+    for(let mem=0;mem<16;mem++)for(let sys=0;sys<16;sys++){
+     let toggle=(bit(mem,q)^bit(sys,q))<<(3-q),a=B[mem][sys],b=B[mem^toggle][sys^toggle];
+     for(let j=0;j<16;j++){near(a[j][0],b[j][0],'committed pair swap leaves full coherent source encoding invariant');near(a[j][1],b[j][1],'committed swap imag invariant');}
+    }comparisons++;
+   }
+   distinct.add(mask);prefixes++;
+   if(n===4)break;
+   let e=s[n];B=advance(B,e,false);D=advance(D,e,true);W=mMul(Wops[e],W);mask|=1<<(3-e);
+  }
+ }
+ // Off-code test: when actual mA1 and A1 differ, the original two controller branches are physically distinct.
+ let diff=mSub(Bplus,Bminus);
+ nearM(mMul(dag(diff),diff),mSc(I16,4*Math.sin(.6)**2),'old off-code differing source/record values expose distinct controllers');
+ near(prefixes,25,'all original coherent prefixes across five legal orders');near(distinct.size,8,'all 8 distinct original record-presence ideals'); 
+ counts.oldCoherentReadiness={prefixes,ideals:distinct.size,swapComparisons:comparisons,minUncommittedAlignmentGap:minGap,maxCommittedBitProbability:maxCommittedPurity};
+}
+
+
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+
+ // Coherent old A1-copy inverse discriminates source versus record control only off the valid aligned code.
+ const Bplus=mMul(exp1("IIIY",.6),U[3]),Bminus=mMul(exp1("IIIY",-.6),U[3]),
+ Bctrl=mAdd(mMul(P(0,0),Bplus),mMul(P(0,1),Bminus)),act=(V,r)=>mMul(mMul(V,r),dag(V)),
+ Wh=[U[0],U[1],U[2]].reduce((A,B)=>mMul(B,A),I16),rh=act(Wh,initial),
+ B2read=P(3,1),E0=mMul(mMul(dag(Bplus),B2read),Bplus),E1=mMul(mMul(dag(Bminus),B2read),Bminus),
+ D=mSub(E0,E1),ordinary=expect(B2read,act(Bctrl,rh)),erased=expect(B2read,act(Bplus,rh)),pA=expect(P(0,1),rh);
+ test(Math.abs(ordinary-.386570)<1e-6,'actual original coherent normal memory B2 probability');
+ test(Math.abs(erased-.887026)<1e-6,'actual original A1 memory cleared before old B2 probability');
+ near(erased-ordinary,expect(mMul(P(0,1),D),rh),'conditional difference determined only by the mismatched A1 source sector');
+ nearM(mMul(D,D),mSc(I16,Math.sin(1.2)**2),'old fixed B2-control response contrast has exact sharp operator norm');
+ test(Math.abs(erased-ordinary)<=pA*Math.abs(Math.sin(1.2))+1e-12,'off-code response contrast bounded by actual source misalignment weight');
+ // Copy embedding for same original prefix: mask 1110, original copy inverse changes only A1 memory; system unchanged.
+ const bit=(v,q)=>(v>>(3-q))&1,
+ bMarginal=(rho,mask)=>{
+  let B=id(16).map(r=>r.map(()=>C()));
+  for(let s=0;s<16;s++)for(let t=0;t<16;t++)if((s>>2)===(t>>2)&&((s&mask)>>2)===((t&mask)>>2)){
+   let i=((s&mask)&3)*4+(s&3),j=((t&mask)&3)*4+(t&3);B[i][j]=add(B[i][j],rho[s][t]);
+  }return B;};
+ nearM(bMarginal(rh,14),bMarginal(rh,6),'reapplying actual old A1 copy leaves all B system and memory marginals unchanged');
+ let final=act(Bctrl,rh);
+ nearM(bMarginal(final,15),bMarginal(final,7),'same A-only copy after completed stationary state leaves B read unchanged');
+ near(expect(B2read,act(Bctrl,rh)),ordinary,'source-controlled alternative unaffected by memory copy inverse');
+ // Transport of original A copy across actual memory control on mismatch part:
+ // W1 W0† has precisely relative B2 rotation exp(+i1.2Y), old B2 copy is the same fixed final map.
+ let R10=mMul(Bminus,dag(Bplus)),R01=mMul(Bplus,dag(Bminus));
+ nearM(R10,exp1("IIIY",-1.2),'old controlled B2 suffix relative transport +i1.2Y');
+ nearM(R01,dag(R10),'reverse transported local toggle has adjoint B rotation');
+ let Rdiff=mSub(R10,I16);nearM(mMul(dag(Rdiff),Rdiff),mSc(I16,4*Math.sin(.6)**2),'exact nontrivial transported B action magnitude');
+ // For all four source/memory value combinations, the sharp read effect difference is supported exclusively on mismatch.
+ for(let a=0;a<2;a++)for(let m=0;m<2;m++){
+   let dm=mSub(m===0?E0:E1,a===0?E0:E1);
+   nearM(dm,a===m?zero16():mSc(D,m===0?1:-1),'difference effect vanishes on aligned source code, opposite signs on mismatch');
+ }
+ function zero16(){return I16.map(r=>r.map(()=>C()))}
+ counts.oldControllerIntervention={normal:ordinary,erased,change:erased-ordinary,mismatchWeight:pA,bound:pA*Math.abs(Math.sin(1.2))};
+}
+
+console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
