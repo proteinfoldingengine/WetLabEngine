@@ -171,4 +171,22 @@ near(crossDet,.15450849718747373,'selected equal-coordinate central rank determi
 near((1-Math.sqrt(1-4*detNorm))/2,.03291382051864217,'central restriction smallest squared singular value');
 near((1+Math.sqrt(1-4*detNorm))/2,.9670861794813579,'central restriction largest squared singular value');
 
+
+// Central binary read after selected weak event: uniform analytic positive bound.
+const along=Math.sqrt(1+3*eta), uniformFactor=(b*b/(along*along))*(2*b/(2*b+c));
+near(uniformFactor,.12360679774997897,'central conditional contrast lower factor');
+near(uniformFactor*a,.004394007029668379,'central contrast lower bound');
+near(lambda*a,.03011697222176497,'unread central contrast');
+let seed2=123456789;function rand2(){seed2=(1664525*seed2+1013904223)>>>0;return (seed2+.5)/4294967296}
+let minSeen=Infinity;
+const wlo=(1+Math.min(...deltas[3]))/2,whi=(1+Math.max(...deltas[3]))/2;
+for(let i=0;i<1024;i++){
+ const x=Array.from({length:4},()=>-Math.log(rand2())),s=x.reduce((v,z)=>v+z,0);x.forEach((v,k)=>x[k]=v/s);
+ const A=x[0],B=x[1],g=x[0]+x[2],dplus=b*b+4*eta*A,dminus=b*b+4*eta*B,
+  rplus=1-c*c*A*(1-g)/dplus,rminus=c*c*B*g/dminus;
+ const prob=w=>(w*dplus*rplus+(1-w)*dminus*rminus)/(w*dplus+(1-w)*dminus);
+ const gap=prob(whi)-prob(wlo);minSeen=Math.min(minSeen,gap);
+ test(gap>=uniformFactor*a-TOL,'sampled outcome respects analytical bound');
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
