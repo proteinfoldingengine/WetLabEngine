@@ -3234,4 +3234,76 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.originalStaticCompletionControls={schedules:legal.length,prefixChecks,contexts:contexts.size,minimumTerminalMass:terminalMin};
 }
 
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+
+ // The same four original event qubits suffice for a static coherent completion of every legal prefix.
+ const Bctrl=mAdd(mMul(P(0,0),mMul(exp1("IIIY",.6),U[3])),mMul(P(0,1),mMul(exp1("IIIY",-.6),U[3]))),
+ Wops=[U[0],U[1],U[2],Bctrl],prod=ops=>ops.reduce((M,V)=>mMul(V,M),I16),
+ perms=a=>a.length===0?[[]]:a.flatMap((x,i)=>perms(a.filter((_,j)=>j!==i)).map(q=>[x,...q])),
+ legal=perms([0,1,2,3]).filter(s=>READS.every((r,e)=>r.every(k=>s.indexOf(k)<s.indexOf(e)))),
+ W=prod(legal[0].map(e=>Wops[e])),staticR=mMul(mMul(W,initial),dag(W));
+
+ // Exact fixed-state lower bound: no pure initial environment of dimension <=10 can realize the original diagonal record marginal.
+ const probs=staticR.map((r,i)=>({idx:i,p:r[i][0]})).sort((a,b)=>b.p-a.p),cum10=probs.slice(0,10).reduce((s,x)=>s+x.p,0),lambda=.90625,mu=.00625;
+ // Rational polynomial certificate for all source probabilities, avoiding dependence on a numerical eigensolver.
+ const abs=n=>n<0n?-n:n,gcd=(a,b)=>{a=abs(a);b=abs(b);while(b){let t=a%b;a=b;b=t}return a||1n},
+ R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return [a/g,b/g]},
+ rp=(a,b)=>R(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),rm=(a,b)=>R(a[0]*b[0],a[1]*b[1]),
+ rs=(a,n)=>R(a[0]*BigInt(n),a[1]),rd=(a,n)=>R(a[0],a[1]*BigInt(n)),rn=a=>Number(a[0]*1000000000000000000n/a[1])/1e18,
+ rc=(a,b=R(0))=>[a,b],ca=(a,b)=>[rp(a[0],b[0]),rp(a[1],b[1])],cs=(a,s)=>a.map(v=>rm(v,s)),ci=a=>[a[1],rs(a[0],-1)],
+ monomial=(w,v)=>v.map((_,i)=>{let j=i;for(let k=0;k<4;k++)if(w[k]==='X'||w[k]==='Y')j^=1<<(3-k);let f=0;for(let k=0;k<4;k++){let bit=(j>>(3-k))&1;if(w[k]==='Y')f+=bit?3:1;if(w[k]==='Z'&&bit)f+=2;}let x=v[j];for(let k=0;k<f%4;k++)x=[rs(x[1],-1),x[0]];return x;}),
+ series=(q,odd)=>{let sum=R(1),term=R(1);for(let k=1;k<=8;k++){term=rd(rs(rm(term,q),-1),(2*k+odd)*(2*k+odd-1));sum=rp(sum,term);}return sum;},
+ e2=(v,a,w,b,z,t)=>{let q=rm(rp(rm(a,a),rm(b,b)),rm(t,t)),co=series(q,0),si=rm(t,series(q,1)),g=monomial(w,v).map((x,i)=>ca(cs(x,a),cs(monomial(z,v)[i],b)));return v.map((x,i)=>ca(cs(x,co),cs(ci(g[i]),si)));},
+ e1=(v,w,t)=>e2(v,R(1),w,R(0),"IIII",t);
+ let seed=Array.from({length:16},()=>rc(R(1,4)));
+ seed=e2(seed,R(39,100),"ZIZI",R(17,100),"YIII",R(9,10));seed=e1(seed,"IZIZ",R(243,1000));
+ const specs=[[47,"YIII",19,"ZXII",65],[41,"IYII",17,"ZXII",55],[37,"IIYI",23,"IIZX",-45],[43,"IIIY",13,"IIZX",70]];
+ for(let q of specs)seed=e2(seed,R(q[0],100),q[1],R(q[2],100),q[3],R(q[4],100));
+ let plus=e1(seed,"IIIY",R(3,5)),minus=e1(seed,"IIIY",R(-3,5));seed=seed.map((v,i)=>i<8?plus[i]:minus[i]);
+ let exactApprox=seed.map(v=>rp(R(1,160),rm(R(9,10),rp(rm(v[0],v[0]),rm(v[1],v[1])))));
+ for(let i=0;i<16;i++)near(rn(exactApprox[i]),staticR[i][i][0],'exact rational truncated source amplitudes agree with original numeric record probabilities');
+ let compare=(a,b)=>a[0]*b[1]-b[0]*a[1],
+ exactSorted=exactApprox.slice().sort((a,b)=>compare(a,b)>0n?-1:compare(a,b)<0n?1:0),q10=exactSorted.slice(0,10).reduce(rp,R(0)),q11=rp(q10,exactSorted[10]);
+ test(compare(q10,R(905946,1000000))<0n&&compare(q10,R(905944,1000000))>0n,'rational certificate brackets ten largest output probabilities within one micro-unit');
+ test(compare(q11,R(937608,1000000))>0n,'rational certificate brackets eleven largest probabilities above leading source eigenvalue');
+ // Every generator extent norm is below 1, cos/sinc truncation after n=8 has operator error < 2/18!.
+ // Seven exact products thus yield probability error < 1e-12 per entry, far below the rational cutoff margins.
+ test(cum10<lambda-0.0003,'ten-dimensional environment ruled out even on the actual fixed source');
+ let a=Array(16).fill(0),rem=lambda;
+ for(let j=0;j<11;j++){let i=probs[j].idx,t=Math.min(rem,probs[j].p);a[i]=t/lambda;rem-=t;}
+ near(rem,0,'eleven-dimensional leading-pure-state output distribution fits exact old marginal');
+ let residual=probs.map(x=>({i:x.idx,r:(x.p-lambda*a[x.idx])/mu})).filter(x=>x.r>1e-9);
+ near(residual.reduce((s,x)=>s+x.r,0),15,'small eigenvalue residual total fifteen orthonormal states');
+ near(residual.length,6,'residual classical terminal probability carried by six outcome coordinates');
+ // Partition 15 unit intervals into six adjacent residual bins; edges represent coefficients of orthonormal subleading eigenvectors.
+ let edge=[],start=0;for(let {i,r} of residual){let stop=start+r;for(let j=0;j<15;j++){let w=Math.max(0,Math.min(stop,j+1)-Math.max(start,j));if(w>1e-10)edge.push({i,j,w})}start=stop;}
+ let rowColors=Array.from({length:16},()=>new Set()),colColors=Array.from({length:15},()=>new Set());
+ for(let e of edge){let color=Array.from({length:10},(_,i)=>i).find(c=>!rowColors[e.i].has(c)&&!colColors[e.j].has(c));test(color!==undefined,'ten spare environment labels suffice to color residual allocation');e.c=color;rowColors[e.i].add(color);colColors[e.j].add(color);}
+ let V=Array.from({length:16},()=>Array(16*11).fill(0));for(let j=0;j<11;j++){let i=probs[j].idx;V[0][i*11+j]=Math.sqrt(a[i]);}
+ // All residual rows occur at rank >=11; shared rank-11 row uses leading environment index 10, excluded from other labels.
+ for(let e of edge)V[e.j+1][e.i*11+e.c]=Math.sqrt(e.w);
+ for(let i=0;i<16;i++)for(let j=0;j<16;j++)near(V[i].reduce((s,x,k)=>s+x*V[j][k],0),+(i===j),'eleven-dimensional environment exact fixed-source isometry construction orthonormal eigenvectors');
+ for(let i=0;i<16;i++)for(let j=0;j<16;j++){let p=V.reduce((s,v,k)=>s+(k===0?lambda:mu)*Array.from({length:11},(_,c)=>v[11*i+c]*v[11*j+c]).reduce((s,z)=>s+z,0),0);near(p,i===j?staticR[i][i][0]:0,'fixed-source eleven-dimensional environment realizes original fully diagonal record marginal');}
+ counts.oldActualClassicalCompletion={minEnvironment:11,topTenProbability:cum10,topElevenProbability:probs.slice(0,11).reduce((s,v)=>s+v.p,0),residualDegree:Math.max(...rowColors.map(x=>x.size)),terminalEntropy:probs.reduce((s,v)=>s-v.p*Math.log2(v.p),0)};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
