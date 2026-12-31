@@ -2947,3 +2947,69 @@ This is not just a property of the particular read. If z1,z2 may vary independen
 **Premise ledger:** DERIVED: same original carrier produces two matched references with the exact complete sign bookkeeping; individually phase-blind earlier/later marginals conceal relative phase accessible through joint records and existing last sign; conclusive relative alignment/opposition witness and exact nondisturbance of accessible sign-unread joint density at the two alternatives; failure of same comparison to preserve arbitrary pure earlier reference or unmatched marginals. CONDITIONAL: old coherent guard and two original sharp actual carrier events, existing retained record access, and physical two-record coherent port comparison with the old last carrier sign. RULED OUT: treating local marginal preservation as global relational preservation; inferring pure-reference reuse from nondisturbing comparison of sign-unread mixed relationships; replacing matched records with independently prepared marginals. NOT_DERIVED: the physical rule that creates the subsequent occurrence, preserves the same coherent record relation and makes the specified two-record port accessible/invoked in the actual source. Next: examine whether the full matched sign-unread relation is actually inherited when the original earlier record remains an exact record in its available algebra, and whether any already available old joint operation performs the two-port read without reassigning the physical token/receiver roles. Source-owned relational memory is the target, not another assumed detector.
 
 **Verification:** 576 phase pairs, all four exact same-source outcome amplitudes and full probability accounting, direct old balanced-carrier guard/projector composition, no-intermediate-event product-phase control, exact relative port probabilities, unmatched-marginal adverse control, pure and sign-unread joint disturbance, aligned/opposed nondisturbance. Cumulative 1,229,660 assertions PASS; maximum residual 1.77×10⁻¹⁴. Primary sources inspected; no historical runtime replay or independent review.
+
+
+## 76. When all intermediate signs are unread, the same original source retains a higher-order relation that can compare two relative differences (2026-12-31 15:21 UTC)
+
+This extends the exact same-source construction of Sec.75 to multiple occurrences. The source matrices and sign rule are unchanged: one balanced original raw ray, original coherent entry guard, original Q1/P1 sharp carrier event, and that event's output carrier becomes the next input. The original [branch ancestry note](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/BRANCH_ORDER_BOUNDARY.md) distinguishes ordered dependence by provenance from an external clock. The original [history-algebra note](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/HISTORY_ALGEBRA.md) warns of the capacity cost of retaining all exact classical histories, while the original [process-phase note](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/PROCESS_PHASE.md) distinguishes coherent history amplitude comparisons from ordinary branch outcomes. The following new theorem concerns relational retention with intermediate outcome signs unread, not a classical list of histories. Continuing original occurrences, availability of the prior records and actual joint access are still granted, not physically derived.
+
+### Exact all-depth relational record with every proper subset blind
+
+Let the guard phase of occurrence j be z_j, |z_j|=1. As in Sec.75, s0=+1 is the original balanced source sign, and each original sharp event produces s_j=±1, probability 1/2 on either branch. The corresponding record eigenray is r_(t_j,z_j), where t_j=s_(j−1)s_j. Every complete history has weight 2^(-n), and
+
+    product_(j=1)^n t_j = s_n.
+
+Condition on the last original carrier sign s_n without reading the intermediate signs. There is a bijection between the 2^(n−1) possible intermediate sign words and the 2^(n−1) reference-sign patterns with this fixed parity. The resulting retained-record density is therefore exactly
+
+    rho^(n)_s = (I_2^(tensor n) + s X_(z1)⊗...⊗X_(zn))/2^n,
+    X_z=[[0,conj(z)],[z,0]], s=s_n.
+
+This is a complete sum over actual mathematical branch outcomes of the same original carrier, not a prepared list of arbitrary phase specimens. Each local X_z has trace zero. Tracing out ANY one of the n records annihilates the only phase-bearing term, leaving the maximally mixed density on all remaining records. Every proper subset is blind to all phases. Thus for n>=3 no pair of the records, even if measured jointly, carries the phase signal. It lives in the complete collective relation. If the final actual sign s is also ignored, even that relation vanishes, yielding the fully mixed state. This is a sharp mathematical description of collective retained dependence, not an assumption of a hierarchy or a pink-noise target.
+
+### Common-phase invariance exposes a parity structure in higher-order memory
+
+When no independent phase standard is available, restrict to observables invariant under a common phase change of all the original label frames. Equivalently, to calculate expectations of such observables, mathematically average the state over D_w^(tensor n), D_w=diag(1,w), |w|=1. This is an operational symmetry used to compute invariant probabilities, NOT an introduced physical noise process or a clock.
+
+In the record-bit basis |b>, the product X maps each bit string into its bitwise complement |bbar> with phase
+
+    exp(i phi_b) = product_(b_j=0) z_j × product_(b_j=1) conj(z_j).
+
+The common-frame charge of a bit string is its Hamming weight. Its complement has charge n−|b|. Consequently the entire collective signal of this model survives common-frame averaging only for balanced complementary bit strings of weight n/2.
+
+* For odd n, there is no such bit string, so the accessible common-phase-invariant density is exactly I/2^n. The unaveraged global relation still contains its phase, but it cannot be accessed by a read that respects the absence of a common phase standard.
+* For even n, the balanced subspace decomposes into disjoint complementary pairs, with normalized pure relational ray (|b>+s exp(i phi_b)|bbar>)/sqrt(2) in each pair. Each pair has exact probability 2^(1−n). The total weight of the surviving invariant relation is binomial(n,n/2)/2^n, e.g. 1/2 at n=2, 3/8 at n=4, 5/16 at n=6. The nonbalanced histories are still included, with their original diagonal weights.
+
+The old individual central record labels would remove these complementary-pair coherences. A common charge can instead be a central record without erasing relative coherence within its block. The largest common-phase-invariant algebra is the old branch-complete direct sum of charge blocks, with block dimensions binomial(n,k). For n=2 the relevant balanced block is a full M2. Its real and imaginary relative-coherence quadratures do not commute, so preserving both as exact independent central records would destroy the very relative information they encode, in accord with the historical record/geometry tradeoff. There is a difference between an exact relational charge record and assigning all individual outcomes separate permanent classical labels.
+
+### Four actual-source occurrences can compare two relative differences
+
+At n=4 select the mathematical balanced complementary pair
+
+    b=0110, bbar=1001.
+
+It is one balanced sector, not a selected input trajectory. Its phase is
+
+    phi_b = theta1−theta2−theta3+theta4
+          = (theta4−theta3)−(theta2−theta1),
+
+where z_j=exp(i theta_j). This is precisely the difference between the later relative phase and the earlier relative phase from the same old carrier history. It uses no absolute phase and no elapsed-time coordinate. All two- and three-record marginals are maximally mixed and cannot make this comparison. The fourth-order relationship alone supplies it.
+
+The old equal-weight coherent-port construction on the two complementary histories gives the two exact probabilities
+
+    p_±=(1±s cos(phi_b))/16.
+
+Their sum is 1/8. All other original histories remain accounted for as inconclusive for this particular comparison. For the two exact alternatives of equal relative differences (phi_b=0) and opposite relative differences (phi_b=pi), the two conclusive ports exchange with no cross-error, after using the actual last carrier sign. Thus the complete four-record model can certify either exact alternative on 1/8 of trials without an external reference or an independently prepared source. A second choice of relative port phase pi/2 gives access to sin(phi_b) mathematically; this is the same old process-phase recombination formula, not a calibrated physical invocation found in the archive.
+
+The nonselective measurement of the two ports, with all other histories left intact, changes the original sign-unread joint density by trace distance |sin(phi_b)|/16. Consequently at the two exact comparison alternatives it leaves the entire accessible sign-unread relation unchanged, not just the single-record marginals. For every phi_b, all proper marginal densities are unchanged: the only changed terms connect two bit strings differing in every record. This is a higher-order version of the exact nondisturbing relational comparison in Sec.75. It does not preserve an arbitrary pure conditional history or every hidden purification, and a selected outcome can alter the conditional state.
+
+For even n the balanced phase family also contains a precisely characterized discrete ambiguity. Suppose all its phases agree for two sets of input phases. Swapping one record into and another out of a balanced subset shows that twice every pairwise phase difference agrees. Therefore the two sets differ only by a common phase and individual sign flips, with the number of sign flips even. Conversely any such common rotation and even collection of sign flips leaves every balanced phase character unchanged. The final actual sign s must remain available for this statement. Thus the collective record genuinely contains higher-order relative information while it does not uniquely reveal all separate phase histories. It is not complete classical memory.
+
+### Scientific meaning and boundary
+
+This is the proposed "information recognizing change" test in a narrowly defined form: four earlier same-source relationships can carry a comparison between two relative differences even though every smaller grouping reveals no phase information. No independent reference, hidden numerical time or independently prepared extra source is required by this conditional mathematics. It is not evidence that physical time, entropy or gravity emerges from this model. The occurrence count and the availability of the original phase-preserving records are explicit premises. The original branch order identifies ancestry after events occur; it does not cause those events.
+
+The two-port comparison is the original mathematical coherent-history construction applied to source-derived complementary histories. A native unchanged caller that actually brings the four matched records into its physical input is not established. The PR358 stock exchange has a distinct fixed token/carrier type and middle marker; one cannot use that physical claim for the four-record port without deriving the actual mapping. No new detector should be counted as a source consequence merely because a phase character can be mathematically read.
+
+**Premise ledger:** DERIVED: exact n-body source memory with all proper marginals phase-blind; odd/even common-frame invariant structure; exact four-record comparison of two relative differences with conclusive weight 1/8 and full accessible relational nondisturbance at equality/opposition; discrete phase-history ambiguity. CONDITIONAL: old successive balanced-source guard and Q1/P1 events on the same carrier, retention of the matched references and final actual sign, common-frame invariant access and actual coherent comparison on the balanced complementary history pair. RULED OUT: independent smaller records capturing this phase information; assuming all successive phase histories are uniquely reconstructible; using an odd number of these sign-unread records alone to identify relative phase without a common reference. NOT_DERIVED: why the original source intrinsically supplies or invokes the records and joint comparison; an actual unchanged physical operation which observes the difference of relative differences without a new joint coupling. Next: test whether this four-record comparison can emerge by successively composing the original two-record relational operations rather than introducing a separately supplied four-way port. In particular derive whether a complete retained two-reference invariant can itself be the input reference of the next relationship while preserving its physically accessible content.
+
+**Verification:** full original sign histories and exact collective density through depth six, every omission of one record at each tested depth, balanced charge-sector counts, 576 four-record phase-pair and common-gauge controls, balanced-phase ambiguity and exact relational comparison disturbance. Cumulative 1,296,450 assertions PASS; maximum residual 1.77×10⁻¹⁴. Source inspected, no historical runtime replay or independent review.
