@@ -717,4 +717,67 @@ for(let strength of [.1,.5,1]){
  counts.independentHaarTensorMapControls=tested;
 }
 
+
+
+// Reconnect old four-ray geometry with the inherited fine likelihood itself.
+// Exact unordered triple density and recovered unequal six-overlap witnesses.
+{
+ const d=4,J=Array.from({length:d},(_,i)=>Array.from({length:d},(_,j)=>C(i===j?1:0)));
+ const tr=X=>X.reduce((s,row,i)=>add(s,row[i]),C());
+ const conj=z=>[z[0],-z[1]],abs2=z=>z[0]**2+z[1]**2,div=(z,t)=>sc(z,1/t);
+ const pairs=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]],rs=[.502,.505,.508,.511,.514,.517],ph=[C(1),C(1),C(1),C(0,-1),C(0,1),C(0,-1)];
+ function gram(winding){
+  const R=J.map(row=>row.map(z=>[...z]));
+  pairs.forEach(([i,j],k)=>{R[i][j]=sc(winding?ph[k]:C(1),rs[k]);R[j][i]=conj(R[i][j]);});
+  return R;
+ }
+ const H=gram(true).map((row,i)=>row.map((z,j)=>i===j?C():ph[pairs.findIndex(([a,b])=>a===Math.min(i,j)&&b===Math.max(i,j))] ? div(z,rs[pairs.findIndex(([a,b])=>a===Math.min(i,j)&&b===Math.max(i,j))]):C()));
+ const H2=mMul(H,H);
+ H2.forEach((row,i)=>row.forEach((z,j)=>{near(z[0],i===j?3:0,'conference square real');near(z[1],0,'conference square imaginary')}));
+ const R0=gram(false),R1=gram(true);
+ // Cholesky G=LL†; vectors are columns of L†. Positive diagonal verifies witnesses.
+ function chol(G){
+  const L=G.map(row=>row.map(()=>C()));
+  for(let i=0;i<d;i++)for(let j=0;j<=i;j++){
+   let z=G[i][j];for(let k=0;k<j;k++)z=add(z,sc(mul(L[i][k],conj(L[j][k])),-1));
+   if(i===j){test(z[0]>0,'strictly positive Gram pivot');near(z[1],0,'real Gram pivot');L[i][j]=C(Math.sqrt(z[0]));}
+   else L[i][j]=div(z,L[j][j][0]);
+  }
+  return dag(L);
+ }
+ const V0=chol(R0),V1=chol(R1),projectors=V=>Array.from({length:d},(_,i)=>V.map(row=>V.map(col=>mul(row[i],conj(col[i])))));
+ const Q0=projectors(V0),Q1=projectors(V1);
+ for(const [i,j] of pairs)near(tr(mMul(Q0[i],Q0[j]))[0],tr(mMul(Q1[i],Q1[j]))[0],'matched six pairwise strengths');
+ const cycle=(R,i,j,k)=>mul(mul(R[i][j],R[j][k]),R[k][i]),angle=z=>Math.atan2(z[1],z[0]);
+ for(const [R,w] of [[R0,0],[R1,1]]){
+  const theta=angle(cycle(R,1,2,3))-angle(cycle(R,0,2,3))+angle(cycle(R,0,1,3))-angle(cycle(R,0,1,2));
+  near(theta/(2*Math.PI),w,'reconstructed historical winding class');
+ }
+ const triples=[[0,1,2],[0,1,3],[0,2,3],[1,2,3]],perms=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+ let n=0;
+ for(const strength of [.02,.1,.5,.9,1]){
+  const bb=Math.sqrt(1-strength),cc=Math.sqrt(1+3*strength)-bb,B=bb*bb,e=d*strength,K=Q=>mAdd(mSc(J,bb),mSc(Q,cc));
+  function z(Q,[i,j,k]){
+   const U=mMul(mMul(K(Q[k]),K(Q[j])),K(Q[i]));
+   return tr(mMul(U,dag(U)))[0]/d;
+  }
+  for(const triple of triples){
+   let total0=0,total1=0;
+   for(const p of perms){
+    const [i,j,k]=p.map(a=>triple[a]),pij=abs2(R0[i][j]),pjk=abs2(R0[j][k]),pik=abs2(R0[i][k]);
+    const formula=R=>(d*B**2+2*B**2*e+B*e**2*(pij+pjk+pik)+e**2*cc**2*pij*pjk+2*bb*cc*e**2*cycle(R,i,j,k)[0])/d;
+    const z0=z(Q0,[i,j,k]),z1=z(Q1,[i,j,k]);
+    near(z0,formula(R0),'native triple density closed formula W0');
+    near(z1,formula(R1),'native triple density closed formula W1');
+    near(z0-z1,2*bb*cc*e**2*cycle(R0,i,j,k)[0]/d,'matched-pair winding witness density difference');
+    if(strength<1)test(z0>z1,'nonsharp direct likelihood distinguishes reconstructed winding witnesses');
+    else near(z0,z1,'sharp fine sequence loses triple phase signature');
+    total0+=z0;total1+=z1;n++;
+   }
+   near((total0-total1)/6,2*bb*cc*e**2*cycle(R0,...triple)[0]/d,'unordered triple density contrast');
+  }
+ }
+ counts.recognizedGeometryFineDensityControls=n;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
