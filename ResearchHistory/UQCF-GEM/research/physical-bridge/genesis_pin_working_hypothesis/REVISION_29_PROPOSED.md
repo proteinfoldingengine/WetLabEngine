@@ -126,3 +126,50 @@ Numbers are local to R29. R28 keeps its existing numbering. The [prior-art audit
 13. N. Ezzell, Z. Holmes and P. J. Coles (2022). [The quantum low-rank approximation problem](https://arxiv.org/abs/2203.00811). Preprint, arXiv:2203.00811.
 14. D. N. Page and W. K. Wootters (1983). [Evolution without evolution: Dynamics described by stationary observables](https://doi.org/10.1103/PhysRevD.27.2885). *Physical Review D* **27**, 2885–2892.
 15. A. Connes and C. Rovelli (1994). [Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories](https://doi.org/10.1088/0264-9381/11/12/007). *Classical and Quantum Gravity* **11**(12), 2899–2917. [Preprint](https://arxiv.org/abs/gr-qc/9406019).
+
+### 12. What retention requires and what it leaves open
+
+The [frozen derivations for §§85–95](https://github.com/proteinfoldingengine/WetLabEngine/blob/968390cdf84bb77c648f30e9a20805e6d930ac93/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) form the technical appendix to this revision. Section numbers in the following headings refer to that appendix. The first tests use the two-record phase family. The later tests use an archived four-qubit model with specified operations and dependencies. Numerical dimensions from different tasks cannot be added or treated as successive stages of one process.
+
+#### §§85–86 · Distinguishability and recovery
+
+A two-dimensional quantum output preserves every pairwise phase trace distance, |sin(δ/2)|/3, by retaining the two directions carrying the varying cross term and mapping the remaining weight to a fixed state. One dimension would erase every difference. For any one fixed classical measurement there is a phase comparison retaining at most 2/π of the original distance. A measurement tailored to a chosen pair evades that restriction.
+
+Reconstructing the complete mixed states is harder. A channel that encodes and then exactly recovers every state in the family must preserve the varying cross terms and the mean. Repeated action of the mean on the relevant directions spans the six-dimensional support in this example. The recovery argument in §86 forces the composite channel to fix that support. Six dimensions suffice by retaining it. Thus the family itself requires six for reversible recovery even though two carry its distance geometry.
+
+#### §§87–88 · What do four read settings determine?
+
+On the six-dimensional support, the original four coordinate and Fourier product settings span 33 of the 36 real Hermitian directions. Three further coherent tests complete the linear span. For the actual phase family, positivity eliminates the remaining ambiguity on that support. Each member is already unique among supported density operators matching its four sets of probabilities. This is an inference from distributions, with no claim that a single sample reconstructs a state or that all supported states are uniquely determined.
+
+#### §§89–90 · Direction conditional on a step
+
+Preservation permits identity. Even the phase-family symmetry permits arbitrarily small effects. Under the specified stopped map, the active population p instead satisfies
+
+    (23 − √61)p/36 ≤ p′ ≤ (23 + √61)p/36.
+
+Both factors lie strictly between zero and one. A positive population therefore decreases at each application and cannot return in a finite cycle. A rule for the direction of an applied step does not require the first step.
+
+#### §§91–92 · Readiness without an event
+
+For the archived full-rank preparation and its declared dependency rules, a selected history’s support identifies committed values and which operations are enabled. Both possible outcomes of an enabled binary step have probability at least 1/146 in this model. The bound uses the stipulated noise floor and does not represent a probability that a step will occur.
+
+A single stationary coherent representation can encode all allowed partial histories. Commuting effects recover their probabilities, and undoing a remaining sequence recovers the corresponding conditional quantum description. These are mathematical access constructions. The existence of the state does not show that any sequence ran, or that a single outcome was selected.
+
+#### §93 · Three distinct record requirements
+
+| Task in the four-qubit example | Minimum initially pure complementary dimension |
+| --- | ---: |
+| Keep the coherent representation on the original carrier | 1 |
+| Realize the complete diagonal terminal marginal for the specified mixed input by an isometry | 11 |
+| Realize the terminal dephasing channel for every input | 16 |
+
+The largest input eigenvalue is 29/32 = 0.90625. With complementary dimension d its eigenvector contributes to a carrier subspace of dimension at most d, which must hold at least that probability. The ten largest target probabilities total approximately 0.905945. The eleven largest total 0.937609. The first sum excludes ten. The explicit orthogonal embedding in §93 proves sufficiency at eleven. For arbitrary inputs the dephasing channel has sixteen independent Kraus terms. A diagonal marginal is a distribution over records. None of these numbers proves that one outcome occurs.
+
+#### §§94–95 · Which record controls the next read?
+
+On all 25 legal coherent prefixes tested, the populated encoding aligns each committed source bit with its memory copy. The two ways of controlling the subsequent B2 operation then agree wherever that operation is enabled. The aligned state alone cannot identify the controller.
+
+A diagnostic repeats the reversible A1 copy after commitment. It changes the alignment while leaving the B marginal at that point unchanged. With the subsequent B2 operation stipulated, the tested outcome probability is 0.3865702 under the original aligned control and 0.8870259 under the altered memory control, a difference of approximately **50.05 percentage points**. Source control retains the original probability. This is a model calculation. The repeat is outside the inherited rules. An A-local operation after completion cannot reproduce this B change.
+
+**Consequence for the thesis.** The existing constraints determine recoverability, conditional order and readiness in these examples. All remain compatible with a stationary description. A stronger result would require a permitted relationship that distinguishes the two controllers or excludes idle coexistence without inserting an extra operation. Those are distinct tests. Success on controller identification would still leave physical initiation open.
+
