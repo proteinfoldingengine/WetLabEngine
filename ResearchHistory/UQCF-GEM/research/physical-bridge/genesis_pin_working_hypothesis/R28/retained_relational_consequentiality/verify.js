@@ -2316,4 +2316,58 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.sameSourceRelativeReferenceControls=576;
 }
 
+
+// Successive original same-carrier outcomes: intrinsic higher-order relational phase memory.
+{
+ const ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),abs2=z=>z[0]**2+z[1]**2,
+ pop=x=>{let n=0;while(x){n+=x&1;x>>=1}return n},bit=(b,j)=>(b>>j)&1,
+ mulall=v=>v.reduce(mul,C(1)),nearC=(x,y,s)=>{near(x[0],y[0],s);near(x[1],y[1],s);};
+ let words=0;
+ for(let n=1;n<=6;n++){
+   let N=1<<n,z=Array.from({length:n},(_,j)=>ph((j+1)*(j+2)*.31));
+   let amp=Array.from({length:N},(_,b)=>mulall(z.filter((_,j)=>bit(b,j))));
+   for(let last of [-1,1]){
+    // The signs t_j=s_(j-1)s_j arise from actual original outcomes, s0=+1, s_n fixed.
+    let signs=[];
+    for(let m=0;m<(1<<(n-1));m++){
+      let prev=1,b=0;for(let j=0;j<n;j++){let s=j===n-1?last:(bit(m,j)?-1:1);if(prev*s<0)b|=1<<j;prev=s;}
+      signs.push(b);near((-1)**pop(b),last,'actual source history sign parity');
+    }
+    const rho=Array.from({length:N},(_,b)=>Array.from({length:N},(_,c)=>{
+      let sign=signs.reduce((x,m)=>x+(-1)**pop(m&(b^c)),0)/signs.length;
+      let v=sc(mul(amp[b],conj(amp[c])),sign/N);
+      let want=b===c?C(1/N):((b^c)===N-1?sc(mul(amp[b],conj(amp[c])),last/N):C());
+      nearC(v,want,'all unread intermediate outcomes produce exact n-body relational density');return v;
+    }));
+    // Every proper partial trace follows from tracing just one individual record.
+    for(let j=0;j<n;j++){
+     let ids=Array.from({length:N},(_,i)=>i).filter(b=>!bit(b,j));
+     for(let b of ids)for(let c of ids)nearC(add(rho[b][c],rho[b|(1<<j)][c|(1<<j)]),C(b===c?2/N:0),'every omitted record destroys all earlier phase correlation');
+    }
+    let pairs=0,diag=0;
+    for(let b=0;b<N;b++)for(let c=0;c<N;c++)if(pop(b)===pop(c)){
+      if(b===c)diag+=rho[b][c][0];else if(b<c&&abs2(rho[b][c])>1e-15){pairs++;near(abs2(rho[b][c]),1/N**2,'balanced complementary phase block pure conditional amplitude');}
+    }
+    near(diag,1,'common phase invariant trace');
+    let num=n%2?0:Array.from({length:N},(_,i)=>i).filter(i=>pop(i)===n/2).length;
+    near(pairs,num/2,'common phase twirl retains only balanced complement pairs');
+    words+=signs.length;
+   }
+ }
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+   let z=[ph(k*Math.PI/12),ph(l*Math.PI/12),ph((k+2)*Math.PI/13),ph((l+4)*Math.PI/17)],delta=mul(mul(z[0],z[3]),conj(mul(z[1],z[2]))),
+   common=ph(.71),z2=z.map(v=>mul(v,common)),same=mul(mul(z2[0],z2[3]),conj(mul(z2[1],z2[2])));
+   nearC(delta,same,'four-source difference of two differences independent common phase');
+   for(let s of [-1,1]){
+    let plus=(1+s*delta[0])/16,minus=(1-s*delta[0])/16;near(plus+minus,1/8,'four-record relative comparison conclusive charge-pair weight');
+    let d=mul(C(s),delta),B=[[C(1/16),sc(conj(d),1/16)],[sc(d,1/16),C(1/16)]],sym=[[C(.5),C(.5)],[C(.5),C(.5)]],anti=[[C(.5),C(-.5)],[C(-.5),C(.5)]],R=mAdd(mMul(mMul(sym,B),sym),mMul(mMul(anti,B),anti)),diff=mSub(R,B);
+    near(diff[0][0][0],0,'four-reference comparison preserves old populations');near(Math.hypot(diff[1][0][0],diff[1][0][1]),Math.abs(delta[1])/16,'four-record exact joint disturbance equals only relative-phase imaginary component');
+    let phase=ph(.31),u=ph(.41),v=[C(1),phase,u,mul(phase,u)];let equal=mul(mul(v[0],v[3]),conj(mul(v[1],v[2])));nearC(equal,C(1),'two equal relative differences produce exact same-comparison port');
+   }
+   let flip=z.map((v,i)=>i===0||i===2?sc(v,-1):v);
+   for(let b=0;b<16;b++)if(pop(b)===2){let val=mulall(z.map((v,j)=>bit(b,j)?conj(v):v)),vv=mulall(flip.map((v,j)=>bit(b,j)?conj(v):v));nearC(val,vv,'even sign flips invisible to full balanced relative character family');}
+ }
+ counts.higherOrderRelationalPhaseControls=words+576;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
