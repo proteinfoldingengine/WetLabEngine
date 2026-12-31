@@ -562,3 +562,32 @@ This is a new explicit same-dynamics/equal-statistics counterexample in the curr
 **Disposition:** DERIVED: exact probability-equivalent sharp binary read in the smaller complement at η=.5, with different selected update and a vanished original sign response. RULED OUT: identifying complete scalar/binary occurrence probabilities with a unique physical consequence or using the equality of their probabilities to bypass the full CP instrument capacity constraint. CONDITIONAL: same old unread weak dynamics and an analyst-defined alternative environment projection; original coarse result remains conditional. NOT_DERIVED: which event instrument is physically realized, source-owned conditional record, initiating law. Next: audit whether the original native law fixes more than the probabilities of an occurrence, for example a relationally fixed amplitude or common-completion constraint, without adding a selection rule.
 
 **Numerical controls:** 3,612 assertions including the exact probability-equivalence constructive parameters and all four source checks. Maximum residual 7.78×10⁻¹⁶. No new external review or historical runtime replay.
+
+
+## 24. Post-freeze continuation — even natural sector covariance does not fix the consequential completion
+
+**Added December 31, 2026, 03:22 UTC.** In §23 an alternative sharp environment read matched the probability law but not the full-rank instrument. Here keep the actual coarse instrument's natural central-sector unitary covariance, outcome-exchange symmetry, full Choi ranks, entire unread channel, and binary probabilities; determine whether these stronger conditions fix a source-sensitive native sign response.
+
+Work on the complete four-dimensional carrier. Let J_± be the two positive Choi matrices of the original central-dominance coarse weak maps, and let Π_{tr,+},Π_{tr,-} be the Hilbert–Schmidt projectors onto the traceless matrix subspaces of each central 2×2 block. Let normalized scalar amplitude vectors |c_±>>=|C_±>>/√2. Define the invariant Hermitian Choi perturbation
+```text
+H = Π_{tr,+}−Π_{tr,-}−3(|c_+>><<c_+|−|c_->><<c_-|).
+J'_+=J_++ε H,    J'_-=J_-−ε H .
+```
+Partial trace over output of Π_{tr,±} is 3C_±ᵀ/2, while that of |c_±>><<c_±| is C_±ᵀ/2. Thus H has zero input-effect partial trace. The two perturbed maps preserve both binary effects on **all** inputs and their sum exactly. H is invariant under independent central U(2) block conjugations and is odd under swapping central sectors; the swapped outcome relation of the original coarse instrument is preserved. These are properties of the mathematical central division, not a claim the asymmetric original full quartet is invariant under a sector swap.
+
+For a block-diagonal state ρ=ρ_+⊕ρ_-, H represents the linear difference map
+```text
+ρ_+ ↦ Tr(ρ_+) I_+−2ρ_+,
+ρ_- ↦ −[Tr(ρ_-) I_-−2ρ_-].
+```
+This follows by summing the three normalized Pauli amplitudes in each block and subtracting three scalar amplitudes. On selected native σ_δ on E_v, the change of unnormalized S_u expectation is −2εδ (u·v). In §19 the original numerator was (u·v)(λ/2+gδ), and p_+=1/2+kδ. Choose ε=(g−λk)/2 so the modified numerator becomes (u·v)λ(1/2+kδ). Its normalized sign response is precisely λ(u·v), **independent of source δ for every original sign read**. The choice of ε is a counterexample construction, not a proposed physical optimization or selection rule.
+
+**Exact complete positivity at η=1/2.** Here r=c²/20=(3−√5)/20, k=3η/16, λk−g=c²/80, so ε=−r/8. On the two traceless sector blocks the positive Choi eigenvalues of J'_+ become 11r/16, 5r/16, and the cross-sector blocks remain r/2. In scalar I/2,D/2 coordinates, J'_+ has unchanged positive diagonal entries j_I/2,j_D/2, j_I=4λ+r, j_D=r. Its off-diagonal changes from t/2 to t/2−3ε, t=3c(4b+c)/32. Relative to the positivity limit √(j_I r)/2, its absolute ratio becomes
+```text
+3√5/8 + (3/4)√(r/j_I) < 1 .
+```
+Indeed r<.04 and j_I>3.4 imply √(r/j_I)<1/8, so the displayed ratio <30/32. The exact numerical ratio is .9177050983. J'_- has the complementary sign of the scalar off-diagonal and interchanges the traceless sector eigenvalues; it is strictly positive as well. Both whole-carrier event maps therefore retain full Choi rank 16 (and their restrictions to selected support have full rank 8). No changed overall dynamics, coarse outcome probability, natural covariance, or rank can distinguish the two instrument choices at this test point. The original selected coarse sign response is source-sensitive; the perturbed one is completely source-blind.
+
+**Disposition:** DERIVED: a full-rank positive instrument ambiguity preserving exact binary probabilities, unread dynamics, sector covariance and outcome exchange, yet eliminating the original source-sensitive sign continuation. This is a stronger conditional obstruction than the probability-matched sharp alternative in §23. RULED OUT: inferring the needed relational state update merely from total channel, outcome effects, natural sector covariance, exchange symmetry and full rank. CONDITIONAL: η=.5 current native model; perturbation is a competing mathematical completion, not an implementation of the actual ray-region grouping. NOT_DERIVED: an independently justified native requirement selecting the original CP instrument rather than another such completion, actual occurrence, record delivery, first actor. Next: inspect inherited constraints stronger than these symmetries (e.g. actual amplitude ownership or physical branch composition), while avoiding introduction of a new optimization criterion that simply selects a desired result.
+
+**Numerical controls:** 3,621 assertions including perturbed positive blocks, exact sign cancellation and source tests; max residual 7.78×10⁻¹⁶. Analytic positivity above; not an independent verdict or original Python replay.
