@@ -3596,4 +3596,60 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.intactWriterOldReceiverExchange={...checksFocus,samples};
 }
 
+
+// §98: actual PR365 unread continuation is controlled by the weak-written carrier, not acting on it.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ mulR=(A,B)=>A.map(r=>Array.from({length:B[0].length},(_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ adj=A=>Array.from({length:A[0].length},(_,i)=>A.map(r=>conj(r[i]))),act=(A,r)=>mulR(mulR(A,r),adj(A)),
+ I3=id(3),z=[C(1),C(),C()],x=[C(),C(1),C()],u=[C(),C(),C(1)],
+ n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),d=[C(),C(Math.SQRT1_2),C(Math.SQRT1_2)],
+ pr=v=>out(v,v),Q0=pr(z),Q1=pr(n1),Q2=pr(n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ K2=mMul(mMul(Q2,P1),P0),
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ routes={archived:[transport(n1,z),transport(n2,z),I3],partial:[I3,transport(d,x),transport(d,x)],optimal:[transport(d,u),transport(d,x),transport(d,x)],idle:[transport(d,x),transport(d,x),transport(d,x)]},
+ raw=[[C(9/14),C(-Math.sqrt(12)/14)],[C(-Math.sqrt(12)/14),C(5/14)]],
+ input=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?n2[i%3]:C(),Math.floor(i/3)===2?z[i%3]:C()]),
+ tA=7,tB=1,idx=(t,p,s)=>9*t+3*p+s,
+ perm=Array.from({length:81},(_,i)=>{let t=Math.floor(i/9),p=Math.floor(i/3)%3,s=i%3;return t===tA&&p===0?idx(tB,2,s):t===tB&&p===2?idx(tA,0,s):i;}),
+ wrong=Array.from({length:81},(_,i)=>{let t=Math.floor(i/9),p=Math.floor(i/3)%3,s=i%3;return t===tA&&s===0?idx(tB,p,2):t===tB&&s===2?idx(tA,p,0):i;}),
+ marginalTarget=J=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:27},(_,k)=>J[3*k+i][3*k+j]).reduce(add,C()))),
+ marginalPointer=J=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:27},(_,k)=>J[idx(Math.floor(k/3),i,k%3)][idx(Math.floor(k/3),j,k%3)]).reduce(add,C()))),
+ mark=J=>Array.from({length:9},(_,k)=>J[9*tB+k][9*tB+k][0]).reduce((s,x)=>s+x,0),
+ results={};
+ nearM(mMul(dag(K2),K2),mSc(pr(u),1/3),'old actual K2 effect');
+ nearM(mulR(adj(input),input),I,'raw original source isometry');
+ for(let eta of [.25,.5,.75]){
+  let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3;
+  for(let [name,blocks] of Object.entries(routes)){
+   blocks.forEach(M=>nearM(mMul(dag(M),M),I3,'actual canonical old targeted route unitary'));
+   let W=Array.from({length:81},(_,row)=>Array.from({length:9},(_,col)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3,i=Math.floor(t/3),j=t%3,pd=Math.floor(col/3),sd=col%3;return sc(blocks[p][s][sd],h*(i===pd&&j===p?1:0)+k*(i===j&&p===pd?1:0));}));
+   nearM(mulR(adj(W),W),id(9),'actual complete unread original continuation if weak token kept is an isometry');
+   nearM(perm.map(i=>W[i]),W,'native same-written-carrier R remains identically silent on every input after actual routed continuation');
+   for(let s=0;s<3;s++)for(let c=0;c<9;c++){
+    near(W[idx(tA,0,s)][c][0],0,'old a coordinate absent after actual controlled continuation');
+    near(W[idx(tB,2,s)][c][0],0,'old b coordinate absent after actual controlled continuation');
+   }
+   let F=mulR(W,input),J=act(F,raw),old=marginalTarget(J),after=act(wrong.map(i=>F[i]),raw),marg=marginalTarget(after),
+    m=kap*raw[1][1][0]*blocks[1][0][0][0]**2;
+   near(tr(J)[0],1,'actual old raw source normalization');
+   near(mark(J),0,'actual raw source supplied no original pointer-z input; b token absent before redirect');
+   near(mark(after),m,'new token marker from hypothetical exchange to distinct old target');
+   near(marg[2][2][0]-old[2][2][0],m,'wrong-target hypothetical R produces apparent carrier consequence');
+   near(old[0][0][0]-marg[0][0][0],m,'wrong target old anchor population loss');
+   nearM(marginalPointer(J),marginalPointer(after),'target redirect never changes native corresponding pointer marginal');
+   if(eta===.5){
+    let hit=old[2][2][0]/3,expect={archived:23/3024,partial:1/336,optimal:1/168,idle:0}[name];
+    near(hit,expect,'published actual original unselected route K2 probability');
+    near(m,name==='archived'?5/1008:5/336,'exact wrong-target diagnostic mass');
+    results[name]={nativeHit:hit,originalSameCarrierR:0,redirectedHit:marg[2][2][0]/3,redirectedIncrement:m/3};
+   }
+  }
+ }
+ counts.actualUnreadContinuationCustody=results;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
