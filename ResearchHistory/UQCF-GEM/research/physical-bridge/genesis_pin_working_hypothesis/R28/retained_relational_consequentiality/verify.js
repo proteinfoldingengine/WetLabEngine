@@ -163,4 +163,12 @@ for(let n of [1,2,5]){
  near(retainedDistance/total,a,'conditional flag+complement joint trace-distance preservation');
 }
 
+
+// Central targets are rank-one restricted initially; generic selected weak support
+// opens both using cross-sector amplitudes, independently of ray-label retention.
+const crossDet=b*c/4,gramDet=.75,detNorm=crossDet**2/gramDet;
+near(crossDet,.15450849718747373,'selected equal-coordinate central rank determinant');
+near((1-Math.sqrt(1-4*detNorm))/2,.03291382051864217,'central restriction smallest squared singular value');
+near((1+Math.sqrt(1-4*detNorm))/2,.9670861794813579,'central restriction largest squared singular value');
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
