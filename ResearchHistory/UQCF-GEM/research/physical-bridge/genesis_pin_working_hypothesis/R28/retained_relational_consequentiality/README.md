@@ -789,3 +789,44 @@ The inequality follows from 1−overlap=c²t(1−t)/L(t), W≤1, and L(t)≥b².
 **Disposition:** DERIVED: generic algebraic recovery of full fine ray and source from normalized state and original scalar likelihood, exact inherited in-plane recovery, exact silent ambiguity and near-silent lack of uniform distinguishability. CONDITIONAL: actual fine root branch, fixed pre-existing support, exact state and likelihood as mathematical data. RULED OUT: universal exact event identification even with the existing likelihood, and a uniformly robust coarse signature. NOT_DERIVED: ability of an existing receiver to access exact state-plus-likelihood, native custody of the scalar, physical invocation or origin. The next target is an operationally native version of recovery: does the inherited read/update rule consume the required scalar together with the available state, or merely calculate it while leaving the necessary joint access unprovided?
 
 **Numerical controls:** 6,641 assertions PASS, including 120 generic full-ray/source reconstructions, 16 in-plane source identifications, four exact silent pairs and near-silent controls. Maximum residual 1.77×10⁻¹⁴. Independent review and historical runtime replay pending.
+
+
+## 30. Unreviewed continuation — the inherited likelihood transcript itself can be ambiguous after two nonquiet events
+
+**Added December 31, 2026, 03:38 UTC.** Section 29 reconstructed one fine event from complete output state and its likelihood provided the immediate pre-event support is known. That support is not a naturally available record of every previous event. Check the archival continuation before treating the inverse as a native mechanism.
+
+The pinned original [weak_ray.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/1cb526840ef90b0f00dccafd82a09c64ae39c89d/ResearchHistory/UQCF-GEM/research/physical-bridge/rank_access_frontier/weak_ray.py) computes the positive-root amplitude, returns (density, normalized state), then in sequential_update passes only normalized state to the next branch while multiplying the densities into a cumulative score. It does not feed the scalar into the next quantum operation or select outcomes from it; the outcomes iterable is supplied. The distinct archived [predictive_consumer.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/predictive_consumer.py) consumes finite subnormalized two-dimensional active states, not Haar likelihood densities. No demonstrated native handoff follows simply by multiplying the weak state by the score.
+
+### Exact transcript collision with no source ambiguity
+
+In fact, even granting every individual density from a two-event history rather than just the archived cumulative product does not universally supply the missing intermediate support. Fix **one known** inherited source σ_δ with weights w_±=(1±δ)/2. Choose a common scalar m with 0<m<min(w_+,w_-), and t_±=m/w_±. Define orthonormal rays within the two intrinsic central sectors:
+```text
+r_+ = √t_+ e_+ + √(1−t_+) f_+,
+r_- = √t_- e_- + √(1−t_-) f_-,
+Π = |r_+><r_+|+|r_-><r_-|.
+```
+By construction Πσ_δΠ=m Π. Let (r,s) be *any* ordered orthonormal basis of this same two-dimensional Π. With Q_r,Q_s their rank-one projectors, K_r=bI+cQ_r and K_s=bI+cQ_s commute since Q_r Q_s=0. Their product is the same for every choice of ordered basis:
+```text
+B=K_s K_r=b² I+bc Π.
+```
+Therefore the complete unnormalized final state X=Bσ_δB and normalized final state X/Z are independent of that choice. The two individual likelihood densities are also independent:
+```text
+z_1=b²+dηm,
+Z=Tr X=b⁴+2b²dηm,
+z_2=Z/z_1=b²(b²+2dηm)/(b²+dηm),  d=4.
+```
+Both z_1 and z_2 are strictly greater than the exact quiet density b². Neither occurrence is an exact silent complement event: the first ray has nonzero overlap with, but is not contained in, the original P. The second ray similarly has nonzero overlap with the intermediate support because z_2>b². It cannot lie in K_r P because K_r^−1 s=s/b and s is not in P. Thus both events are in the generic overlap regime relative to their respective pre-event supports.
+
+Take the continuous family r=cosθ r_++sinθ r_-, s=−sinθ r_++cosθ r_-. The final ray's intrinsic central weight Tr(C_+Q_s)=sin²θ ranges from zero to one. Exact opposite final coarse identities, and indeed continuously many different final fine rays, share the entire final quantum state, both individual likelihoods, and the known initial source. This is not the single-event obstruction of §28, which changed the source, or the exact quiet exception of §29. It removes both of those conditions. The source-dependent choice of Π is an explicit counterexample witness, not a claim that native dynamics dynamically selects Π.
+
+At η=.5, choose m=min(w_+,w_-)/2 for each inherited source. For δ=−0.056603773584906, t_+=1/2, t_-=25/56, z_1≈.9716981132, z_2≈.7427184466, Z≈.7216981132 for all θ. The last ray can have central weight 0 or 1 with these identical numerical records. No actual fine ray sequence or finite occurrence probability is asserted: exact matched words are mathematical controls within the supported ray menu, Haar-null individually.
+
+### No delayed resolution through the inherited continuation
+
+For any common supplied suffix of fine outcomes, equal normalized states yield equal next conditional densities and next normalized states by branch_update. Induction propagates equality through every finite suffix, with equal cumulative densities and even identical entire scalar transcripts maintained in this construction. If future choices instead depend only on these equal available records, their conditional future laws remain equal; supplying a distinction from the actual earlier outcomes would be an extra access premise. Thus the previous single-event inverse cannot be freely chained backward using the current state and likelihood history: its missing immediate support cannot be reconstructed universally.
+
+The scalar is still potentially consequential if a genuinely native mechanism retains and uses it alongside the appropriate prior support. The result is a precise obstruction to claiming that the archival score is already a sufficient physical memory, not a proof of loss of globally preserved quantum information. Distinct intermediate states or coherent event records can differ, and this is not a generic measure-theoretic impossibility of inference.
+
+**Disposition:** DERIVED: a continuum of two-nonquiet-event words on each of the four known inherited sources with identical complete final density operator, identical first and second conditional likelihood densities, identical cumulative density, and different terminal central class. Inherited continuation preserves the ambiguity. CONDITIONAL: actual root weak branch occurrences and only the current state and likelihood transcript as accessible records. RULED OUT: universal final-event identification from even a complete scalar likelihood history and known initial state; universal recursive use of the §29 inverse without retaining intermediate support. NOT_DERIVED: native retention of intermediate support, event-specific coherent record, physical feedback or initiation. Next: determine the minimum relationship, not a prescribed memory register, that separates the indistinguishable words; examine whether the archival event geometry can supply it natively.
+
+**Numerical controls:** 7,801 assertions PASS, including 32 explicit two-event histories (eight basis angles for each of the four inherited sources). Maximum residual 1.77×10⁻¹⁴. Analytic proof covers every orthonormal basis of Π; no original runtime replay or independent review claimed.
