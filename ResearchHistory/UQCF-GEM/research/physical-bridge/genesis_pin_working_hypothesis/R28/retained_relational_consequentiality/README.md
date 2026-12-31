@@ -537,3 +537,28 @@ The minimal coherent complement need not store an exact classical bit to give th
 **Disposition:** DERIVED: exact minimal-environment coarse effect spectrum for rank-two and full-carrier interfaces, and uniform quantitative non-sharpness. CONDITIONAL: pure coherent realization of the specified unread channel, actual event grouping, and availability of the complement. RULED OUT: replacing the minimal environment effect by an exact sharp bit without additional capacity; claiming its partial predictiveness solely from a selected arbitrary numerical decoder. NOT_DERIVED: which complementary effect is actually accessible/consumed, a compulsory measurement or new physical occurrence. Next: test whether the outcome effect's intrinsic nonprojective structure itself participates in a previously inherited operation, rather than imposing a perfectly distinguishing record or new optimized reader.
 
 **Numerical controls:** 3,604 assertions including exact-value checks and uniform-bound controls across five strengths; max residual 7.78×10⁻¹⁶. Spectrum proof uses analytic Haar moments, not sample eigenvalue fitting.
+
+
+## 23. Post-freeze continuation — identical finite outcome probabilities do not determine consequential state update
+
+**Added December 31, 2026, 03:20 UTC.** Section 22 ruled out an exact projective representation of the *complete coarse CP map* in the minimum environment. Could a sharp outcome in that same smaller environment nevertheless reproduce the coarse **scalar probability law on every logical input**, while failing to reproduce the downstream native read? This is different from operator-norm approximation on the full environment space.
+
+At the diagnostic η=1/2, retain the old unread depolarizing channel on logical rank-two P with embedding E:C²→C⁴, λ=.8472135955, r=(1−λ)/4. A canonical minimum Kraus basis contains
+```text
+L₀=√(λ+r/2) E,   L_z=√(r/2) E Z_logical,
+```
+and six off-diagonal matrix units of squared amplitude r. Let A=λ+r/2, B=r/2. These diagonal Kraus amplitudes span a two-dimensional subspace of the eight-dimensional minimal complementary environment.
+
+The actual coarse region probability effect on logical input from §19 is E_bin=I₂/2+k Z_logical, k=3η/16=.09375. Consider instead a rank-one environment projector with vector cosθ|0>+e^{iφ} sinθ|z>. Its selected Kraus amplitude L=√(A x)E+e^{-iφ}√(B(1−x))E Z_logical, x=cos²θ. Then
+```text
+L†L = [Ax+B(1−x)]I + 2√[AB x(1−x)]cosφ Z_logical.
+```
+Choose x=(1/2−B)/(A−B)=.567627457812 and cosφ=k/[2√(AB x(1−x))]=.735607297448 (feasible; denominator .127445717743). Thus L†L=E_bin exactly. The complementary environment projection automatically gives the other effect I−E_bin. Consequently the **complete binary probability law is identical for every logical input**, although this is an analyst-selected sharp environment read within the same minimal dilation, not a derivation of the physical coarse event.
+
+The selected CP map is not identical. L maps the logical state back into P, has one Kraus amplitude, and preserves that occupied support (full rank on P for a full-rank logical input). By contrast the actual coarse weak map R_+ has rank eight as a CP map and produces rank-four local states (§§20–21). On the original retained family the sharp alternative has every native sign-read expectation Tr(S_uσ)=u·v independent of source δ after normalization because its output remains in E_v=P. For the same source pair, the actual coarse outcome gives a nonzero conditional sign contrast for η=.5 (§19). Thus matching the probability law, even with an exact sharp measurement in the minimum complementary carrier, does not identify the associated event update or guarantee that the same downstream information becomes consequential. The former §22 operator-norm bound is not contradicted: this is equality of probabilities on input-reachable complement states, not equality of environment effects or CP maps.
+
+This is a new explicit same-dynamics/equal-statistics counterexample in the current native family. It parallels historical channel-completion and provenance results: probability information does not determine the complete occurrence-to-record map. The illustrative angles are fitted to demonstrate ambiguity and are not native selection laws. No actual new measurement operation is proposed or claimed executed.
+
+**Disposition:** DERIVED: exact probability-equivalent sharp binary read in the smaller complement at η=.5, with different selected update and a vanished original sign response. RULED OUT: identifying complete scalar/binary occurrence probabilities with a unique physical consequence or using the equality of their probabilities to bypass the full CP instrument capacity constraint. CONDITIONAL: same old unread weak dynamics and an analyst-defined alternative environment projection; original coarse result remains conditional. NOT_DERIVED: which event instrument is physically realized, source-owned conditional record, initiating law. Next: audit whether the original native law fixes more than the probabilities of an occurrence, for example a relationally fixed amplitude or common-completion constraint, without adding a selection rule.
+
+**Numerical controls:** 3,612 assertions including the exact probability-equivalence constructive parameters and all four source checks. Maximum residual 7.78×10⁻¹⁶. No new external review or historical runtime replay.
