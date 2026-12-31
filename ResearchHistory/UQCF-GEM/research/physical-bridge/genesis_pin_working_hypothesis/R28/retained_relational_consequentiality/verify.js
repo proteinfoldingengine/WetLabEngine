@@ -1407,4 +1407,37 @@ for(let strength of [.1,.5,1]){
  counts.onlineDarkRecordControls=2;
  }
 
+
+ // Capacity of complete coherent record including second-entry abort, not selected history only.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),T=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ W=[...vp.map(A=>A.map(r=>[0,...r])),[[6,0,0],[0,0,0],[0,0,0]]],chain=V=>V.flatMap(A=>W.map(B=>mm(B,A))),F=chain(vp),R=chain(vm),
+ gcd=(a,b)=>b===0n?(a<0n?-a:a):gcd(b,a%b),
+ rank=A=>{if(!A.length)return 0;let X=A.map(r=>r.map(BigInt)),z=0;for(let c=0;c<X[0].length&&z<X.length;c++){let k=X.findIndex((r,i)=>i>=z&&r[c]!==0n);if(k<0)continue;[X[z],X[k]]=[X[k],X[z]];for(let i=z+1;i<X.length;i++)if(X[i][c]!==0n){let a=X[z][c],b=X[i][c];X[i]=X[i].map((v,j)=>v*a-X[z][j]*b);let g=X[i].reduce((s,x)=>gcd(s,x),0n);if(g!==0n)X[i]=X[i].map(x=>x/g);}z++;}return z;},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),
+ rows=(ids,sector=[0,1,2])=>ids.flatMap(t=>sector.map(i=>[...F[t][i],...R[t][i]]));
+ const Wflat=W.flat();
+ nearM(mm(T(Wflat),Wflat),[[36,0,0],[0,36,0],[0,0,36]],'complete second writer isometry including entry abort');
+ for(let V of [F,R])nearM(mm(T(V.flat()),V.flat()),[[1296,0],[0,1296]],'complete two-writer isometry');
+ const all=Array.from({length:20},(_,i)=>i);
+ near(rank(rows(all)),4,'fixed phase common joint span');
+ near(rank(rows(all,[0,1])),4,'fixed phase common dark projected span');
+ near(rank(rows(all,[2])),2,'fixed phase common bright projected span');
+ const expect=[[13,12,4,10],[13,12,4,10],[14,13,4,10],[13,12,4,11],[15,14,4,13],[12,11,4,10]];
+ for(let tie=0;tie<6;tie++){
+  let groups=new Map();
+  for(let i=0;i<4;i++)for(let j=0;j<5;j++){if(tie===5&&j===4)continue;let m=j===4?tie:j,k=i<m?i+','+m:m+','+i,a=groups.get(k)||[];a.push(5*i+j);groups.set(k,a);}
+  let common=0,dark=0,bright=0,pointer=0;
+  for(let ids of groups.values()){
+   let a=rank(rows(ids)),d=rank(rows(ids,[0,1])),b=rank(rows(ids,[2]));
+   common+=a;dark+=d;bright+=b;pointer+=Math.max(Math.ceil(d/2),b);
+  }
+  [common,dark,bright,pointer].forEach((x,i)=>near(x,expect[tie][i],'exact phase-sector ranks and pointer capacity'));
+  if(tie<5)test(common>12,'complete branch orbit cannot fit original total Hilbert dimension 12');
+ }
+ counts.completeRejectionCapacityControls=6;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
