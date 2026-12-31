@@ -3479,3 +3479,49 @@ This is a significant qualification to the emerging principle. The fixed relatio
 **Premise ledger:** DERIVED: cyclic-hull necessary condition for CPTP reversible retention of a full phase-state family; exact source mean cyclic determinant and full six-dimensional support; six-dimensional minimal exact recovery for the original present phase family, contrasting two-dimensional phase-distance preservation. CONDITIONAL: that native retained information must support exact recovery of the whole original family rather than just preserve accessible phase comparisons, as well as actual original coherent record access. RULED OUT: perfect preservation of all phase trace distances implies recoverability of the entire old state family; a two-dimensional phase-only compression exactly recovers that family; the extra fixed source relationships are necessarily irrelevant to exact reversible retention. NOT_DERIVED: that the original information law demands exact family recoverability and provides the six-dimensional support as a physically accessible record; native invocation remains open. Next: use the old retained-state nondisturbance and continuation requirement to test whether exact family recoverability is intrinsically required or whether phase-distance-only retention suffices for all physically accessible old successors.
 
 **Verification:** exact integer-scaled original mean density, phase ray weight, full six-dimensional cyclic-support determinant, and upper support count from actual original amplitudes. Cumulative 2,054,237 assertions PASS, maximum residual 1.77×10⁻¹⁴. Exact algebraic proof and integer certificate, not a full historical runtime replay or independent peer review.
+
+
+## 87. Existing history reads almost determine the complete retained relationship; three original coherent ports close the gap (2026-12-31 17:30 UTC)
+
+Sec.86 proved six-dimensional exact reversible retention of the original even phase-state family. The physical question is whether the existing old continuation actually needs that entire state, rather than just its two-dimensional phase-distance geometry. One way to test this without postulating an arbitrary new observer is to ask which distinctions the original history-read operations can themselves recognize. Use specifically [record_dilation.record_projectors and fourier_matrix](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0ce50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/record_dilation.py) and the earlier [process_phase.coherent_port](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0ce50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/process_phase.py). The former supplies the old coordinate and Fourier reads; the latter combines two given history amplitudes with a relative phase. The current question is operational completeness on the exact six-dimensional support of the original PR365/PR358 even outcome-pair source, not the entire abstract 25-dimensional history space. The historical coherent-port formula is available; native physical access to arbitrary pairs of those words is not established.
+
+### Exact old read dimension
+
+Use the two five-label original outcome registers with combined row vector indexed by 5i+j. The following six integer support columns are derived from the actual original stopped receiver amplitudes and exchange; omitted coordinates are zero:
+
+    s0: (0,12)
+    s1: (7,2),(8,−2),(17,−2),(18,2)
+    s2: (7,2),(9,−2),(17,−2),(19,2)
+    s3: (7,2),(9,4),(17,−2),(19,−4)
+    s4: (6,3),(8,−3),(21,3),(23,−3)
+    s5: (6,3),(9,3),(21,3),(24,3).
+
+Here each ordered pair is (combined original outcome index, coefficient). These columns are linearly independent and span exactly the original phase-family support from Sec.86; their scale is a common harmless normalization of the source amplitudes. A Hermitian operator on that support has 36 real degrees of freedom. Restrict any original read effect to it via the matrix S† E S, with S the full-rank six-column matrix.
+
+Measure each of the two old outcome registers in either its existing coordinate basis C or its existing Fourier basis F, considering all four joint settings CC, CF, FC, FF and all 25 outcomes per setting. This is not a newly chosen arbitrary rank-one basis. Their restricted Hermitian effects span EXACTLY 33 real dimensions out of 36. Thus even these 100 original-type read probabilities need not determine the complete state. The collected read effects exhibit three remaining blind directions.
+
+The dimension is an exact algebraic certificate, not a floating-point numerical rank. For the four settings the entries can be represented as polynomials in the primitive fifth root w. After omitting irrelevant nonzero normalization factors, form the real effect row in the coordinates (M_kk, Re M_kl, Im M_kl) for k<l in each row k. With zero-based indices in that 36-coordinate list, three independent algebraic linear null witnesses are
+
+    {10:1}
+    {12:−3,20:2,21:1}
+    {13:−1,15:−2,22:1}.
+
+These refer to the unscaled effect coordinates, not directly to density-matrix entries without the Hermitian trace-pairing weights. The polynomials for all 100 read effects annihilate these witnesses exactly modulo the fifth-root relation 1+w+w²+w³+w⁴=0. For the lower bound, the corresponding algebraic rows have rank at least 33 by a finite-field certificate: reduce in the field of order 101, sending w to 2²⁰ and i to 2²⁵. The roots have the required orders and all denominators used are invertible in that field. A nonzero rank-33 minor under this homomorphism implies a nonzero algebraic minor. The three exact upper witnesses give equality.
+
+### Three existing-type coherent history comparisons close the exact-state gap
+
+The old coherent_port formula applies to two history amplitudes with a relative phase. Let |i> denote the combined original history label already used above. Add just these three specific normalized coherent history ports:
+
+    (|0> + i|6>)/sqrt(2),
+    (|7> + |8>)/sqrt(2),
+    (|7> + i|8>)/sqrt(2).
+
+In two-record labels these compare (0,0) with (1,1) at phase pi/2, and (1,2) with (1,3) at phases 0 and pi/2. These are actual occupied history coordinates selected from the old source support, not fresh states. Exact finite-field rank after adding the three ports is 36, so the original-type reads are then informationally complete on the precise source support. Each added history comparison increases dimension, and at least three additional scalar effects are needed to fill the original deficit.
+
+This closes a meaningful conditional step toward the retention criterion. Suppose the old continuation demands preservation of every probability in these original-type read interfaces, on the same six-dimensional source support. Then exact operational equivalence under them is EXACT state equivalence, not merely phase-distance equivalence. If a memory encoding followed by recovery must retain those probabilities for every member of the present phase family, the recovered state is exactly the original family, and the six-dimensional reversible-memory lower bound of Sec.86 follows. No arbitrary complete future channel or new kind of detector had to be stipulated; a finite set of old coherent-port comparisons suffices mathematically.
+
+However, the requirement to preserve ALL these probabilities and the physical ability to coherently compare the specified pairs remain premises. The original source tested the form of coherent_port, not that it must be called on these three choices or that the old physical history records are delivered together. The four coordinate/Fourier settings by themselves are incomplete, so treating their availability alone as proof of exact family recovery would be an overstatement. Also the dimension result is for recovered states constrained to the original six-dimensional support; allowing a different output support while only matching selected read probabilities is a different model.
+
+**Premise ledger:** DERIVED: original computational/Fourier read effects have rank 33 on the exact original phase-family support; three actual history-pair ports of the inherited coherent form raise rank to full 36; same-support recovery preserving every listed probability would imply exact source-family reconstruction and hence six-dimensional capacity. CONDITIONAL: physical access to both coherent outcome labels and specified original ports, preservation of their entire statistics and original support. RULED OUT: the four original product settings automatically determine the entire retained state; a new kind of arbitrary measurement is mathematically needed to complete the missing three comparisons. NOT_DERIVED: that the existing informational law compels these particular read accesses or the complete retention criterion rather than phase-only access, and that the native event occurs. Next: determine whether the three missing coherent comparisons are required by actual existing recurrence/continuation rather than merely available as optional coherent ports; use invariance or dependency in original path amplitudes, not a postulated measurement-completeness axiom.
+
+**Verification:** exact original integer support columns from the earlier amplitudes, 300 exact fifth-root null certificates, finite-field rank certificates for 33 and 36, complete original product read settings. Cumulative 2,054,690 assertions PASS, maximum residual 1.77×10⁻¹⁴. No independent review or full historical runtime replay.
