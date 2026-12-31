@@ -1214,4 +1214,34 @@ for(let strength of [.1,.5,1]){
  counts.orientationDecoderSupportPairs=6;
  }
 
+
+ // Original stopped writer, reverse order matched by actual failure label.
+ {
+ const I=[[1,0,0],[0,1,0],[0,0,1]],J=[[0,0],[1,0],[0,1]],P=[[1,0,0],[1,1,0],[1,1,1]].map(v=>I.map((r,i)=>r.map((x,j)=>x-v[i]*v[j]/v.reduce((s,q)=>s+q*q,0)))),
+ sub=(A,B)=>A.map((r,i)=>r.map((x,j)=>x-B[i][j])),Q=P.map(A=>sub(I,A)),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),T=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),norm2=A=>A.flat().reduce((s,x)=>s+x*x,0),dprod=(a,b)=>a.flat().reduce((s,x,j)=>s+x*b.flat()[j],0),
+ det=A=>A.length===1?A[0][0]:A[0].reduce((s,x,j)=>s+(-1)**j*x*det(A.slice(1).map(r=>r.filter((_,k)=>k!==j))),0);
+ const Bp=mm(mm(mm(P[0],P[2]),P[1]),J),Bm=mm(mm(mm(P[0],P[1]),P[2]),J),
+ Fp=[mm(Q[1],J),mm(mm(Q[2],P[1]),J),mm(mm(mm(Q[0],P[2]),P[1]),J)].flat(),
+ Fm=[mm(mm(Q[1],P[2]),J),mm(Q[2],J),mm(mm(mm(Q[0],P[1]),P[2]),J)].flat(),
+ L=[[1/3,-2/3],[1,1]],Vp=[...Bp,...Fp],Vm=[...Bm,...Fm];
+ near(det(L),1,'invertible path change on full raw loss support');
+ nearM(Fm,mm(Fp,L),'reversed loss same support identity');
+ nearM(mm(T(Vp),Vp),[[1,0],[0,1]],'forward stopped writer isometry');nearM(mm(T(Vm),Vm),[[1,0],[0,1]],'reverse stopped writer isometry');
+ const G=mm(T(Vp),Vm);nearM(G,[[2/3,-1/3],[1/9,7/9]],'full coherent cross overlap');
+ nearM(mm(T(G),G),[[37/81,-11/81],[-11/81,58/81]],'coherent principal angle Gram');
+ near(1-norm2(G)/2,67/162,'exact positive reverse herald outside original forward joint support');
+ test((95+5*Math.sqrt(37))/162<1,'two complete stopped supports have no intersection');
+ for(const W of [Vp,Vm]){
+ const blocks=Array.from({length:4},(_,i)=>W.slice(3*i,3*i+3)),gp=blocks.map(A=>blocks.map(B=>36*dprod(A,B))),integer=gp.map(r=>r.map(Math.round));
+ nearM(gp,integer,'integer pointer Gram entries');
+ near(det(integer),W===Vp?28512:24624,'pointer marginal full rank integer determinant');
+ const probs=[0,1,2,3].map(k=>integer.reduce((s,r,i)=>s+r.reduce((t,x,j)=>t+x*Math.cos((j-i)*k*Math.PI/2),0),0)/288);
+ const expected=W===Vp?[1/4,41/144,13/72,41/144]:[1/4,29/144,25/72,29/144];
+ probs.forEach((v,i)=>near(v,expected[i],'original generic Fourier helper four-label probabilities'));
+ }
+ counts.stoppedOrientationCustodyControls=2;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
