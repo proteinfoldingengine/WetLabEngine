@@ -1312,3 +1312,59 @@ For comparison, if three linearly independent native pair directions are preserv
 **Disposition:** DERIVED: exact complementary source-blindness from two nonparallel locally conserved quartet pair distances; sharp one-pair counterexample; explicit stability bound for approximate conservation; global reversible example preserving the two imposed pair distances while weakening others and retaining the remaining distinction only jointly. CONDITIONAL: actual conservation of specified local pairwise trace distances and a joint quantum isometric completion, not merely preservation of global information. RULED OUT: using two exactly conserved nonparallel pair distances both to guarantee their persistence and to infer a distinct complementary source readout; claiming they protect every original pair geometry. NOT_DERIVED: why any chosen local pair distances must be preserved, native accessibility of joint distinction, or physical initiation. Next: investigate whether the original collective compatibility and global information constraints force a third independent conserved relational direction or enforce a joint consequence without independently assigning local conservation or a receiver.
 
 **Numerical controls:** 132,395 assertions PASS, including 360 complementary-distance tradeoff controls in partial sign-dephasing channels, one-pair exact leakage, unchanged central weights and the two-pair geometry-contraction example. Maximum residual 1.77×10⁻¹⁴. The general isometric proof is exact; no historical runtime replay or independent review claimed.
+
+
+## 40. Unreviewed continuation — exact normal form: the third relation is controlled by placement of the inherited central identity
+
+**Added December 31, 2026, 04:47 UTC.** Section 39 proved that two exactly conserved nonparallel source pair distances exclude any source-label distinction in the complementary marginal, yet they do not preserve every output pair distance. Classify the missing relation for *every* isometric realization satisfying those two constraints. This is more precise than supplying an extra third conservation axiom.
+
+### Intertwining forces a logical algebra, not a particular physical partition or interaction
+
+Choose orthonormal directions a,b in the plane of the two conserved sign directions, and n=a×b. Input operators S_a,S_b anticommute, square to identity, and generate a matrix algebra M_2. By §39 their output representatives intertwine with V. The output support of Φ(I/4) is invariant under these representatives (it is the span of partial environmental slices of V). On this active support the relations transfer exactly: the representatives square to identity and anticommute, since any polynomial relation annihilating all partial slices is zero there. Thus on the active output space they are equivalent to two Pauli matrices on a logical two-dimensional factor with some multiplicity space K. This is a representation theorem; K is not a prescribed physical subsystem.
+
+On the input, conjugate only the minus central sector by a π rotation about n, merely a change of coordinates. The two plane signs now act as common Pauli matrices on the logical spin, independently of central identity. The normal sign becomes σ_n⊗Z_center. Since the isometry intertwines the full logical matrix algebra, it has the exact normal form (up to those coordinate identifications)
+```text
+V = I_logical ⊗ W,
+W:C²_center → K⊗E an isometry.
+```
+For example, use the matrix units of the two Pauli generators: intertwining the two diagonal units forces V to split into their ranges; intertwining the off-diagonal units forces the two multiplicity amplitudes to coincide. No choice of W follows from the original two equalities. Let the two orthonormal images of the central labels be |w_+>, |w_->. Define their output multiplicity marginals τ_±=Tr_E |w_±><w_±| and their complementary marginals ν_±=Tr_K |w_±><w_±|. They are all trace-one states and no additional initial blank state is introduced in this description.
+
+Writing u=u_parallel+u_n n, the exact source output is
+```text
+Φ(ρ_u)=1/4 [
+ I⊗(τ_++τ_-)
+ + σ_u_parallel⊗(p τ_++q τ_-)
+ + u_n σ_n⊗(p τ_+−q τ_-)
+].
+```
+The complementary source state is (ν_++ν_-)/2 for every u, confirming the no-leak theorem. The common plane contribution always has the full trace weight p+q. The independent normal contribution instead has weighted record operator pτ_+−qτ_-. Its relative trace-norm retention is exactly
+```text
+R_normal=||pτ_+−qτ_-||_1/(p+q),
+1/29=β/α ≤ R_normal ≤ 1.
+```
+This refers to the normal component of the source differences as an algebraic informational direction, not a claim that a separate normal-source preparation has occurred. The lower bound follows from the trace and is attained by identical τ's (possibly other ordered positive pairs); the upper bound is attained precisely when τ_+,τ_- have orthogonal supports. To see the latter equivalence, equality of the trace norm with the sum of positive traces forces the sign effect to act as +I on support τ_+ and −I on support τ_−. Exact distinguishability of the pre-existing central identity, rather than a new prescribed third ray, is the missing ingredient for local conservation of the whole independent normal component.
+
+### A third independent conserved pair is equivalent to a perfect central record in the output
+
+If a third source pair with nonzero normal component also has its original trace distance, its sign intertwines with an output operator by §39. Subtract its common-plane sign components and divide by its nonzero normal coefficient. On the active output support this gives a Hermitian involution B_n intertwining σ_n⊗Z_center, because the corresponding input relation transfers on all slices of V. It anticommutes with the two common Pauli operators, and hence has form σ_n⊗J_K, J_K²=I. Multiplying the intertwining identity by the common logical σ_n yields
+```text
+(J_K⊗I_E) W|+> = +W|+>,
+(J_K⊗I_E) W|−> = −W|−>.
+```
+Consequently τ_+,τ_- occupy orthogonal support sectors. Conversely if those supports are orthogonal, a controlled coordinate reversal on the output restores the original central/spin representation and provides an exact decoding of every source state. The third independent conserved pair is therefore equivalent to having the original central identity locally distinguishable at the output, in this declared two-conservation setting. It is not forced by the two conserved plane relationships alone.
+
+The full range of normal retentions really is possible, even with global isometric preservation and complementary source-label blindness. For example W|+>=|0>_K|0>_E, W|−>=√(1−t)|0>_K|1>_E+√t|1>_K|0>_E, 0≤t≤1. The orthonormality and hence global information preservation are exact. Then τ_+=|0><0|, τ_−=diag(1−t,t), so
+```text
+R_normal = (p−q+2qt)/(p+q).
+```
+This varies continuously from 1/29 to one. Both original conserved plane-pair distances hold throughout. There is no hidden minimal third strength supplied by those two exact equalities, beyond the source's fixed imbalance floor in this chosen normal component.
+
+### The independent distinction can be compulsory jointly and absent in BOTH central marginals
+
+An especially informative admissible completion is W|+>=|Φ_+>, W|−>=|Φ_->, where |Φ_±>=(|00>±|11>)/√2 on K⊗E. The two central images are orthogonal, both τ_+=τ_−=I/2 and ν_+=ν_−=I/2. No separate central marginal can discriminate the two central identities, but the joint operator J=|Φ_+><Φ_+|−|Φ_-><Φ_-| distinguishes them exactly. In this completion J=(X⊗X−Y⊗Y)/2; the local central marginals are identical and the distinction is entirely in the joint correlation.
+
+The complete global normal score σ_n⊗J has expectation α u_n, while the output logical σ_n without the joint central sign yields only β u_n. The missing contribution does not vanish under global preservation; it is encoded in a relational identity inaccessible to either central marginal. This is a constructed completion establishing precise feasibility and an exact joint consequence, not proof that the native law selects Bell-like records or makes their joint observable operationally accessible. Even the identity isometry satisfies the two conservation constraints, so physical initiation is not forced.
+
+**Disposition:** DERIVED: exact all-isometry normal form from two native pair conservation equalities; exact normal retention interval and equivalence of a third independent conserved pair to an orthogonal output central-identity record; continuous realizability across the interval; joint-only central record witness with neither central marginal distinguished. CONDITIONAL: the two original pair distances are actually conserved locally, globally isometric realization, and the third exact conservation statement only where imposed as a test. RULED OUT: deriving full local geometric conservation from two exact pair constraints plus global preservation alone, or equating absence of complementary source contrast with absence of preserved collective information. NOT_DERIVED: native requirement selecting local third conservation, a native joint reader or interaction, or first physical actor. Next: test whether an *already inherited* relation involving the central identity can compel its local availability or force joint distinguishability to be consequential without imposing a third conserved pair. Any such candidate must be distinguished from merely choosing W.
+
+**Numerical controls:** 132,529 assertions PASS, including 48 two-direction normal-form placement controls for eight values of t and all six quartet pairs, exact paired Bell marginal identities and normal score comparisons. Maximum residual 1.77×10⁻¹⁴. Analytic intertwining argument exact; original runtime replay and independent peer review pending.
