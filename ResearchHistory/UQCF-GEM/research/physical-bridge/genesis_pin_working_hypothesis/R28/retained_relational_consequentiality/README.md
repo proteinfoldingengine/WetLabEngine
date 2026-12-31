@@ -206,3 +206,31 @@ Counterexample: fix a unitary U that interchanges the two rank-two ranges; the t
 **Post-freeze disposition:** DERIVED: same-carrier finite-mass readout under two complementary retained blocks; exact identity with historical two-outcome face path; matched receiver contrast at every supplied nonzero strength; local mass retention on one faithful input suffices to constrain failure support. CONDITIONAL: actual application of the earlier two-outcome rule; actual read and the specific related native P. RULED OUT: deriving that completion from selected branch probabilities and global preservation alone. NOT_DERIVED: why an actual occurrence in this model obeys that completion, why it takes place, or why another native relationship must use it. Continue to look for the empirical/physical obligation behind both-branch local mass retention rather than supply a new operation.
 
 **Post-freeze verification:** the repository companion now includes both-branch finite-mass checks, four strengths, all three matched leaf reads, and sector-wise trace-preservation/channel checks of the two-outcome path. Total 1,836 numerical assertions; maximum residual 7.78×10⁻¹⁶. This is an independent mathematical evaluation of source formulas, not a new execution of the old Python module or a peer-review verdict.
+
+
+## 12. Post-freeze continuation — zero strength remains a mathematical solution
+
+**Added December 31, 2026, 02:48 UTC.** Following §11, test whether global conservation, local branch mass, exact repeatability, target availability or actualization properness intrinsically excludes s=0.
+
+For the archived minimal_face_path, write a=1−s and f=1−a²=2s−s². Its Kraus operators are K=P+aQ,J=√f Q. Every strength 0≤s≤1 admits the full isometry
+```text
+V_s = K⊗|0> + J⊗|1>,
+V_s† V_s = I .
+```
+This is a mathematical pure auxiliary witness, not an assumed physical receiver. Every strength preserves complete joint distinguishability, total local branch masses, covariance, and admissibility. At s=0, K=I,J=0, so the identity is valid. The λ=1−s off-diagonal attenuation yields Λ_s²=Λ_{2s−s²}. Exact unread-map idempotence holds iff s∈{0,1} on the full native matrix domain with nonzero P–Q coherence. This leaves zero strength admissible even with repeatability. The two endpoint maps are identity and complete pinching. No positive lower bound follows from these constraints because s→0 is continuous.
+
+**What actual proper pruning would establish.** A full-rank native input has ranks
+```text
+s=0: rank KρK†=4, J branch has zero mass.
+0<s<1: rank KρK†=4, rank JρJ†=2.
+s=1: both nonzero branch outputs rank 2.
+```
+If a strict loss of occupied support is empirically established in either actual branch, then s>0 is necessary. If it occurs in K, s=1; if the actual branch is J, any nonzero s is possible. If every nonzero branch is required to be a proper rank-reducing occurrence, only s=1 works. This is a conditional identification of strength from actual occurrence; it does not explain why any actual pruning takes place. For native input mass m in P, probability of strict rank reduction is f(1−m) at 0<s<1, 0 at s=0 and 1 at s=1. Its endpoint discontinuity is in exact mathematical rank, not a demonstrated physical discontinuity. Selected-branch rank, normalized state repeatability, map idempotence and actual event are separate properties.
+
+**Continuous marker consequence.** In the pure isometry witness the P and Q eigen-sectors carry auxiliary rays |0> and a|0>+√f|1>, respectively. Their trace distance is √f. Comparing source alternatives with local masses m₁,m₂, the auxiliary marginal distance is |m₁−m₂|√f, no cross-sector input coherence required (the partial trace removes it). This marker, and the matched native read contrast of §11 proportional to s, can arbitrarily approach zero while global information remains preserved. Exact orthogonal *sector* markers in this pure witness occur only at s=1; this is not the same as availability of an actual classical Kraus outcome record in an arbitrary physical completion.
+
+**Target distinction versus target selection.** The unordered native quartet intrinsically identifies h as the only centered direction with nonzero pair-overlaps with each of the others. Its positive projector and complement provide a well-defined two-branch dephasing interface, independent of which branch is called positive because the unread channel is unchanged upon P↔Q. This removes an external label from the mathematical diagnostic. It does not establish that the physical law chooses this unique feature as its interaction site, or chooses a nonzero strength.
+
+**Disposition:** DERIVED: exact zero/positive/sharp strength classification and continuous sector-marker witness for the inherited two-branch law. RULED OUT: excluding s=0 by global reversibility, branch-mass preservation, covariance or exact unread repeatability alone. CONDITIONAL: actual strict support loss, which would certify s>0 (and potentially s=1) if observed in this specific inherited occurrence. NOT_DERIVED: reason for that occurrence or intrinsic choice of h. The previous October research boundary accepting an empirical measurement/pruning does not derive the Genesis first actor. Next: compare the old actualization and rank-access process law with this exact distinction between empirically supplied proper event and globally admissible identity; do not silently replace the former with a mathematical idempotence assertion.
+
+**Numerical controls:** 1,866 scalar assertions after adding rank/branch-mass, unread idempotence and sector-marker endpoint checks. Maximum residual remains 7.78×10⁻¹⁶. No external review or historical Python execution of this added section.
