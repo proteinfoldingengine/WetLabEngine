@@ -3995,4 +3995,80 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.conditionalPredictivePhaseBoundary=results;
 }
 
+
+ // §104: old relative exchange port on both actual unselected PR367 records; no external phase.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ mulR=(A,B)=>A.map(r=>Array.from({length:B[0].length},(_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ adj=A=>Array.from({length:A[0].length},(_,i)=>A.map(r=>conj(r[i]))),
+ I3=id(3),z=[C(1),C(),C()],x=[C(),C(1),C()],u=[C(),C(),C(1)],n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ blocks=[transport(n1,z),transport(n2,z),I3],
+ cov=[[C(9/14),C(-Math.sqrt(12)/14)],[C(-Math.sqrt(12)/14),C(5/14)]],diagcov=[[C(9/14),C()],[C(),C(5/14)]],
+ raw=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?n2[i%3]:C(),Math.floor(i/3)===2?z[i%3]:C()]),
+ idx=(a,b,p,s)=>81*a+9*b+3*p+s,
+ writer=eta=>{let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3;return {kap,h,k,V:Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));}))};},
+ execute=F=>F.map((_,row)=>{let s=row%3,p=Math.floor(row/3)%3,b=row-s;return [0,1].map(c=>blocks[p][s].reduce((v,a,j)=>add(v,mul(a,F[b+j][c])),C()));}),
+ weight=(v,rho)=>v.reduce((s,a,i)=>s+v.reduce((t,b,j)=>t+mul(mul(a,rho[i][j]),conj(b))[0],0),0),
+ results={};
+ for(let eta of [.25,.5,.75,1]){
+  let {kap,h,k,V}=writer(eta),
+   F1=execute(Array.from({length:81},(_,row)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[t*3+p][j],raw[j*3+s][c])),C()));})),
+   F2=execute(Array.from({length:729},(_,row)=>{let a=Math.floor(row/81),b=Math.floor(row/9)%9,p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[b*3+p][j],F1[9*a+3*j+s][c])),C()));})),
+   total=0,deph=0,totalDiag=0,before=0,pairs=[];
+  nearM(mulR(adj(F2),F2),I,'actual unselected two-round source isometry');
+  for(let a=0;a<9;a++)for(let b=a+1;b<9;b++)for(let p=0;p<3;p++){
+   let f=F2[idx(a,b,p,2)],g=F2[idx(b,a,p,2)],v=f.map((x,j)=>sc(add(x,sc(g[j],-1)),Math.SQRT1_2/Math.sqrt(3))),
+    coherent=weight(v,cov),incoherent=(weight(f,cov)+weight(g,cov))/6;
+   total+=coherent;deph+=incoherent;totalDiag+=weight(v,diagcov);
+   pairs.push({a,b,p,coherent,incoherent});
+   // Shared arbitrary per-token phase cancels from the swap-port probability.
+   let phi=.43*(a+1)-.71*(b+1),common=C(Math.cos(phi),Math.sin(phi));near(weight(v.map(x=>mul(common,x)),cov),coherent,'common token-label phase cancels in swapped alternatives');
+  }
+  for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let p=0;p<3;p++)before+=weight(F2[idx(a,b,p,2)],cov)/3;
+  near(total,totalDiag,'invariant swap port cannot see raw cross-charge source coherence');
+  let d0=pairs.find(v=>v.a===0&&v.b===7&&v.p===1),m=(5/14)*h*h*k*k,
+   expected=m/2*(1/3-2/(3*Math.sqrt(3)))**2,
+   dephExpected=m/2*(1/9+4/27);
+  near(d0.coherent,expected,'actual u-return same-multiset history has exact antisymmetric old K2 rate');
+  near(d0.incoherent,dephExpected,'same source and same labels dephased control');
+  test(Math.abs(d0.coherent-d0.incoherent)>1e-10,'same-source histories have observable phase interference without absolute reference');
+  if(eta===.5)Object.assign(results,{beforeK2:before,totalAnti:total,totalDeph:deph,totalContrast:total-deph,actualPair:d0});
+ }
+ // Exact field Q(sqrt(2),sqrt(3)) replay of the entire stock two-record port, no numerical rank or cancellation assumption.
+ {
+  const gcd=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b){let t=a%b;a=b;b=t}return a||1n},
+   rat=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return [a/g,b/g]},
+   ra=(a,b)=>rat(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),rm=(a,b)=>rat(a[0]*b[0],a[1]*b[1]),
+   zero=()=>Array.from({length:4},()=>rat(0)),basis=(i,n,d=1)=>zero().map((x,j)=>i===j?rat(n,d):x),
+   fa=(a,b)=>a.map((v,i)=>ra(v,b[i])),fs=(a,n,d=1)=>a.map(v=>rm(v,rat(n,d))),
+   fm=(a,b)=>{let o=zero();for(let i=0;i<4;i++)for(let j=0;j<4;j++){let f=((i&j)&1?2:1)*((i&j)&2?3:1);o[i^j]=ra(o[i^j],rm(rm(a[i],b[j]),rat(f)));}return o;},
+   num=a=>a.reduce((s,[n,d],i)=>s+Number(n)/Number(d)*[1,Math.SQRT2,Math.sqrt(3),Math.sqrt(6)][i],0),
+   fmt=a=>a.map(([n,d])=>n.toString()+'/'+d.toString()),
+   one=basis(0,1),zz=zero(),s3=basis(2,1,3),s2=basis(1,1,2),
+   exBlocks=[[[s2,s2,zz],[fs(s2,-1),s2,zz],[zz,zz,one]],
+    [[s3,s3,s3],[fs(s3,-1),fs(fa(one,s3),1,2),fs(fa(s3,fs(one,-1)),1,2)],[fs(s3,-1),fs(fa(s3,fs(one,-1)),1,2),fs(fa(one,s3),1,2)]],
+    Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>i===j?one:zz))],
+   V=Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return basis(3,3*(i===d&&j===c?1:0)+7*(i===j&&c===d?1:0),36)})),
+   raw=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?s3:zz,Math.floor(i/3)===2&&i%3===0?one:zz]),
+   execute=F=>F.map((_,row)=>{let s=row%3,p=Math.floor(row/3)%3,b=row-s;return [0,1].map(c=>exBlocks[p][s].reduce((v,a,j)=>fa(v,fm(a,F[b+j][c])),zero()));}),
+   F1=execute(Array.from({length:81},(_,row)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>fa(v,fm(V[t*3+p][j],raw[j*3+s][c])),zero()));})),
+   F2=execute(Array.from({length:729},(_,row)=>{let a=Math.floor(row/81),b=Math.floor(row/9)%9,p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>fa(v,fm(V[b*3+p][j],F1[9*a+3*j+s][c])),zero()));})),
+   cov=[[basis(0,9,14),basis(2,-1,7)],[basis(2,-1,7),basis(0,5,14)]],
+   weight=v=>v.reduce((s,a,i)=>v.reduce((t,b,j)=>fa(t,fm(fm(a,cov[i][j]),b)),s),zero());
+  let coherent=zero(),dephased=zero(),base=zero();
+  for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let p=0;p<3;p++){
+   let f=F2[idx(a,b,p,2)];base=fa(base,fs(weight(f),1,3));
+   if(a<b){let g=F2[idx(b,a,p,2)],v=f.map((x,j)=>fa(x,fs(g[j],-1)));coherent=fa(coherent,fs(weight(v),1,6));dephased=fa(dephased,fs(fa(weight(f),weight(g)),1,6));}
+  }
+  near(num(base),results.beforeK2,'exact radical replay original K2');
+  near(num(coherent),results.totalAnti,'exact radical replay total coherent port');
+  near(num(dephased),results.totalDeph,'exact radical replay total dephased port');
+  results.exact={basis:['1','sqrt2','sqrt3','sqrt6'],original:fmt(base),coherent:fmt(coherent),dephased:fmt(dephased),difference:fmt(fa(coherent,fs(dephased,-1)))};
+ }
+ counts.twoRecordSameSourcePort=results;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
