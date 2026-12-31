@@ -503,3 +503,37 @@ Direct sum of minimum Kraus realizations for each submap attains the larger boun
 **Disposition:** DERIVED: both coarse maps full Kraus/Choi rank despite partitioning the same continuum of rays, and exact binary orthogonal record doubles minimal coherent complement dimension in this interface. RULED OUT: treating a nonprojective environment effect of a minimal unread dilation as an already existing sharp branch marker. CONDITIONAL: specified weak instrument and coarse event grouping; exact orthogonal pure-dilation record is a hypothetical extra requirement. NOT_DERIVED: availability of the higher capacity, whether exact recording is physically necessary, actual native read/retention, first actor. Next: investigate whether a weaker relationally sufficient record can live in the minimal complement and be used by an inherited operation without imposing exact registration or a new independent reader.
 
 **Numerical controls:** 3,590 assertions; four added numerical rank checks using 32 seeded rays per region for selected-support and full-carrier operator matrices. The rank theorem is analytic and does not rest on sampled ranks or a tolerance. Maximum scalar residual 7.78×10⁻¹⁶. No independent review or historical Python replay.
+
+
+## 22. Post-freeze continuation — exact spectrum of the minimal-complement relational effect
+
+**Added December 31, 2026, 03:18 UTC.** Section 21 showed the minimum coherent complement contains a nonprojective coarse-event effect rather than an exact binary record. Quantify its intrinsic spectrum and the resulting limits on a smaller, imperfect record.
+
+Let J=J_++J_- be the unread weak Choi operator and H=J^{-1/2}(J_+−J_-)J^{-1/2}. In a minimal pure Stinespring complement the two event effects have the spectrum of F_±=(I±H)/2, allowing for a conventional transpose. Put r=c²/20=(1−λ)/4, d=4, b=√(1−η), c=√(1+3η)−b.
+
+### Selected rank-two input support (actual domain of this line)
+
+Take proof-coordinate basis e_+,f_+ and e_-,f_- for the two central sectors; selected logical input basis e_+,e_-. Gaussian Haar phase invariance diagonalizes the Choi moments on the six off-diagonal amplitude coordinates of K_r E except the two diagonal coordinates which form one coupled block. The signed bin operator difference has:
+
+- Two same-sector off-diagonal coordinates, one per sector: eigenvalues ±c²/32 (since the signed Haar y² moment is ±3/16 and within-sector second moment is 1/6); total J eigenvalue r.
+- Four cross-sector coordinates: signed difference zero because y(1−y) is invariant under y↔1−y; total J eigenvalue r.
+- Two diagonal amplitude coordinates: total block with diagonal λ+r, off-diagonal λ. Signed difference is diag(g,-g), g=(3bc+c²)/16 (use signed coordinate first moment ±3/32 and square moment ±1/16). In the sum/difference basis J eigenvalues 2λ+r,r and signed off-diagonal coupling g.
+
+It follows directly that H has the exact eight eigenvalues
+```text
+{+5/8, −5/8, 0,0,0,0, +m(η), −m(η)}
+m(η) = (3b+c)√20 / [16√(2λ+r)] .
+```
+For η=.5, m=.636049332535; F_+ spectrum {13/16,3/16,1/2 (four), .818024666267,.181975333733}. Each effect has the same spectrum by symmetry of relabeling the outcomes. For all η>0, both are positive with no eigenvalue 1. Uniformly m≤5/(4√3)≈.7216878365: if b>0, k=c/b≥0 gives m²=(5/64)(k+3)²/(2+k+3k²/20), monotonically increasing in k because 2D−(k+3)D'=1+k/10>0; at b=0 take the limit. Thus for every normalized state of this minimal coherent complement, *even one not known to be input-reachable*, either event effect expectation lies between .13915608176 and .86084391824. The impossibility of a deterministic sharp record here has a uniform nonzero margin, not merely full rank.
+
+### Complete four-dimensional input control
+
+For the full carrier, J on Hilbert–Schmidt amplitude space is λ|I>><<I|+rI. The sector-diagonal traceless subspaces each have dimension three and H eigenvalues ±5/8. The eight cross-sector coordinates have H=0. On normalized scalar coordinates I/2,D/2, total J weights are ((4b+c)/2)² and c²/20; signed difference coupling is 3c(4b+c)/32, since E|2y−1|=3/8. Hence H scalar-pair eigenvalues ±3√5/8, independent of η>0. This standard representation-dependent spectrum differs from the rank-two input support computation; do not silently use the full-carrier environment dimension for the selected domain.
+
+### Implication for parsimony
+
+The minimal coherent complement need not store an exact classical bit to give the correct two-outcome law: a nonprojective effect F_+ and complementary F_- already represent exactly the CP instrument decomposition. Their spectral decomposition is a mathematical description, not a newly invoked measurement. Cross-sector amplitude constituents are exactly balanced (effect 1/2); the direction-linked information lives in the unequal same-sector and scalar-pair weights. A uniform sharp approximation is impossible at error below 1/2 in operator norm on the full minimal effect space because F_+ has eigenvalue 1/2: for any projection R and such eigenvector x, ||(R−F_+)x||=1/2. This is not a bound restricted to the actually input-reachable environment states.
+
+**Disposition:** DERIVED: exact minimal-environment coarse effect spectrum for rank-two and full-carrier interfaces, and uniform quantitative non-sharpness. CONDITIONAL: pure coherent realization of the specified unread channel, actual event grouping, and availability of the complement. RULED OUT: replacing the minimal environment effect by an exact sharp bit without additional capacity; claiming its partial predictiveness solely from a selected arbitrary numerical decoder. NOT_DERIVED: which complementary effect is actually accessible/consumed, a compulsory measurement or new physical occurrence. Next: test whether the outcome effect's intrinsic nonprojective structure itself participates in a previously inherited operation, rather than imposing a perfectly distinguishing record or new optimized reader.
+
+**Numerical controls:** 3,604 assertions including exact-value checks and uniform-bound controls across five strengths; max residual 7.78×10⁻¹⁶. Spectrum proof uses analytic Haar moments, not sample eigenvalue fitting.
