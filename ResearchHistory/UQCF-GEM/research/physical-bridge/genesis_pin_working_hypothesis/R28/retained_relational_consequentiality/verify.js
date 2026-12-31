@@ -2416,4 +2416,51 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.recursiveRelationalPairControls=600;
 }
 
+
+// Nondisturbing complement-algebra records and a shared-phase same-source Bell resource.
+{
+ const ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),abs2=z=>z[0]**2+z[1]**2,
+ nearC=(v,w,msg)=>{near(v[0],w[0],msg);near(v[1],w[1],msg);},
+ out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg)));
+ for(let n of [2,3,4]){
+   let N=1<<n,all=N-1,limit=1<<N,good=0;
+   for(let m=0;m<limit;m++){
+    let split=0;for(let b=0;b<N;b++)if(((m>>b)&1)!==((m>>(b^all))&1))split++;
+    if(!split)good++;
+   }
+   near(good,2**(N/2),'exact nondisturbing diagonal sharp record count over complement pairs');
+ }
+ // Product branch support check: all 4 local computational support masks; exact parity implies one basis input at most.
+ for(let a=0;a<4;a++)for(let b=0;b<4;b++){
+   let supp=[];for(let i=0;i<2;i++)for(let j=0;j<2;j++)if((a&(1<<i))&&(b&(1<<j)))supp.push([i,j]);
+   for(let p=0;p<2;p++)if(supp.every(([i,j])=>(i^j)===p))test(supp.length<=1,'product Kraus exact parity cannot retain complement pair coherence');
+ }
+ // One phase-bearing Bell pair: local controlled flips and local label outcomes implement parity but rotate unknown coherence.
+ for(let k=0;k<24;k++){
+   let z=ph(k*Math.PI/12),q=[ph(.41),ph(.73)],I4=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),
+   X1=[[C(),conj(q[0])],[q[0],C()]],X2=[[C(),conj(q[1])],[q[1],C()]],
+   rho=I4.map((r,i)=>r.map((v,j)=>sc(add(v,mul(X1[i>>1][j>>1],X2[i&1][j&1])),1/4))),
+   acc=I4.map(r=>r.map(()=>C())),sum=0;
+   for(let m=0;m<2;m++)for(let n=0;n<2;n++){
+    let p=m^n,d=Array.from({length:4},(_,b)=>(((b>>1)^(b&1))===p?sc((m^(b>>1))?z:C(1),Math.SQRT1_2):C()));
+    let R=rho.map((r,i)=>r.map((v,j)=>mul(v,mul(d[i],conj(d[j])))));
+    sum+=R.reduce((s,r,i)=>s+r[i][0],0);acc=mAdd(acc,R);
+   }
+   near(sum,1,'local controlled data-to-Bell resource parity read complete');
+   for(let i=0;i<4;i++)for(let j=0;j<4;j++)nearC(acc[i][j],i===j?rho[i][j]:sc(rho[i][j],z[0]),'unknown Bell phase attenuates actual original relational coherence');
+   // Same original carrier produced two Bell resources from two paired guards without intermediate read in each pair.
+   for(let s2 of [-1,1])for(let s4 of [-1,1]){
+    let beta1=sc(mul(z,z),s2),beta2=sc(mul(z,z),s2*s4),
+     bell=b=>[C(Math.SQRT1_2),C(),C(),sc(b,Math.SQRT1_2)],
+     psi=bell(beta1).flatMap(v=>bell(beta2).map(w=>mul(v,w))),
+     // physical order (A1,B1,A2,B2), local odd pairs at A and B select strings 0011 and 1100
+     a=[psi[3],psi[12]],p=a.reduce((s,x)=>s+abs2(x),0),rel=mul(a[1],conj(a[0]));
+    near(p,.5,'two same-source coherent Bell resources local odd projection weight');nearC(sc(rel,4),C(s4),'unknown shared guard product and unread first sign cancel in logical Bell resource');
+    nearC(sc(out(a,a)[1][0],2),C(s4/2),'normalized same-source logical Bell offdiagonal exact');
+   }
+ }
+ counts.parityResourceControls=24;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
