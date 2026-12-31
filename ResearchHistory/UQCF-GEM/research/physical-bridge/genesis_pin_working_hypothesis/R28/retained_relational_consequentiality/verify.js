@@ -123,4 +123,17 @@ for(let s of [1,-1])for(let v of oriented)for(let w of u){
  matrixNear(mMul(mMul(P,Q),P),mSc(P,a),'native read constant on selected oriented support');
 }
 
+
+// Unique unavailable oriented native relation and unread mass opening.
+for(let i=0;i<oriented.length;i++){
+ let zero=0,full=0;
+ for(let j=0;j<oriented.length;j++){
+  const c=(1+dot(oriented[i],oriented[j]))/2;
+  if(c<TOL)zero++;else full++;
+ }
+ near(zero,1,'unique initially unavailable complementary relationship');near(full,7,'other native supports full-rank admissible');
+}
+near((1-lambda)/2,.07639320225002105,'one unread weak occurrence complement mass');
+near((1-lambda**2)/2,.14111456180001686,'two unread weak occurrences complement mass');
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
