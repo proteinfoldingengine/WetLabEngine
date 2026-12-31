@@ -2952,4 +2952,73 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.sourceReadCompleteness={oldProductBases:33,withThreeOldCoherentPorts:36};
 }
 
+// Exact operational read completeness on the six-dimensional original even phase-family support.
+{
+ // Columns are the six integer branch-amplitude support directions (scaled from the preceding coherent stack by 12 sqrt(2)).
+ const columns=[
+  [[0,12]],[[7,2],[8,-2],[17,-2],[18,2]],[[7,2],[9,-2],[17,-2],[19,2]],
+  [[7,2],[9,4],[17,-2],[19,-4]],[[6,3],[8,-3],[21,3],[23,-3]],[[6,3],[9,3],[21,3],[24,3]]
+ ].map(v=>Array.from({length:25},(_,i)=>v.find(([j])=>j===i)?.[1]||0));
+ // Verify integer columns independently from actual original integer legs (6 K) and post-exchange even source.
+ const K=[[[6,0,0],[0,0,0],[0,0,0]],[[0,3,0],[0,3,0],[0,0,0]],[[0,0,2],[0,0,2],[0,0,2]],[[0,-3,-2],[0,0,0],[0,0,0]],[[0,0,0],[0,3,-2],[0,0,4]]];
+ let actual=[Array.from({length:25},(_,i)=>i===0?12:0)];
+ for(let [token,cs] of [[0,[0,1,2]],[1,[0,1]]])for(let c of cs){
+   actual.push(Array.from({length:25},(_,l)=>{let i=Math.floor(l/5),j=l%5;return token===0?((i===1?1:i===3?-1:0)*K[j][c][2]):((i===1||i===4?1:0)*K[j][c][1])}));
+ }
+ for(let i=0;i<6;i++)for(let j=0;j<25;j++)near(actual[i][j],columns[i][j],'read completeness support exactly from inherited source Kraus amplitudes');
+ // Polynomial in primitive fifth root, with exponent modulo five. Fourier normalization omitted as nonzero common effect factor.
+ const addP=(a,b)=>a.map((x,i)=>x+b[i]),neg=a=>a.map(x=>-x),conj=a=>[a[0],a[4],a[3],a[2],a[1]],
+ mulP=(a,b)=>Array.from({length:5},(_,k)=>a.reduce((s,x,i)=>s+x*b[(k-i+5)%5],0)),
+ poly=()=>[0,0,0,0,0],roots=[];
+ const desc=[];for(let k=0;k<6;k++){desc.push([k,k,0]);for(let l=k+1;l<6;l++)desc.push([k,l,0],[k,l,1]);}
+ const nulls=[{10:1},{12:-3,20:2,21:1},{13:-1,15:-2,22:1}];
+ for(let a=0;a<2;a++)for(let b=0;b<2;b++)for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+  let q=columns.map(s=>{let r=poly();for(let l=0;l<25;l++){let m=Math.floor(l/5),n=l%5;if((!a&&m!==i)||(!b&&n!==j))continue;let k=((a?-m*i:0)+(b?-n*j:0))%5;r[(k+5)%5]+=s[l];}return r;});
+  let terms=desc.map(([k,l,im])=>{let z=mulP(q[k],conj(q[l]));return im?addP(z,neg(conj(z))):addP(z,conj(z));});
+  for(let ns of nulls){let r=poly();for(let [i,v] of Object.entries(ns))r=addP(r,terms[i].map(x=>x*v));test(r.every(x=>x===r[0]),'exact fifth-root polynomial upper-rank null witness');}
+  roots.push(terms);
+ }
+ const P=101,mod=x=>((x%P)+P)%P,pow=(x,n)=>{let y=1;for(let i=0;i<n;i++)y=mod(y*x);return y},zeta=pow(2,20),ii=pow(2,25),inv=x=>pow(mod(x),99),ev=poly=>mod(poly.reduce((s,x,i)=>s+x*pow(zeta,i),0));
+ test(zeta!==1&&pow(zeta,5)===1&&mod(ii*ii)===100,'finite-field primitive fifth and fourth roots exact');
+ const rows=roots.map(terms=>terms.map((v,i)=>mod(ev(v)*inv(2)*(desc[i][2]?inv(ii):1))));
+ function rank(A){let M=A.map(r=>r.slice()),n=M.length,p=0;for(let c=0;c<36&&p<n;c++){let k=M.findIndex((r,i)=>i>=p&&r[c]);if(k<0)continue;[M[k],M[p]]=[M[p],M[k]];let v=inv(M[p][c]);M[p]=M[p].map(x=>mod(x*v));for(let i=p+1;i<n;i++){let t=M[i][c];M[i]=M[i].map((x,j)=>mod(x-t*M[p][j]));}p++;}return p;}
+ near(rank(rows),33,'exact modular lower certificate original four joint record bases rank 33');
+
+ // Exact family-specific uniqueness among positive retained states on the six-dimensional support.
+ const dims=6,Id=Array.from({length:dims},(_,i)=>Array.from({length:dims},(_,j)=>C(+(i===j)))),
+ vout=(a,b)=>a.map(x=>b.map(y=>mul(x,C(y[0],-y[1])))),
+ vapply=(M,w)=>M.map(r=>r.reduce((s,x,i)=>add(s,mul(x,w[i])),C())),
+ nmat=ns=>{let M=Id.map(r=>r.map(()=>C()));for(let [j,c] of Object.entries(ns)){let [k,l,im]=desc[j];if(k===l)M[k][l]=C(c);else {M[k][l]=im?C(0,c/2):C(c/2);M[l][k]=C(M[k][l][0],-M[k][l][1]);}}return M;},
+ N=nulls.map(nmat);
+ for(let k=0;k<48;k++){
+  let phase=C(Math.cos(k*Math.PI/24),Math.sin(k*Math.PI/24)),p=Id[0].map((z,i)=>i===1?phase:z),n=Id[0].map((z,i)=>i===1?sc(phase,-1):z),
+  A=mAdd(vout(p,p),Id.map((r,i)=>r.map((v,j)=>i>=2&&i===j?v:C()))),an=vapply(A,n);
+  for(let z of an){near(z[0],0,'original family rank-one entry/continuation block has exact phase-dependent null');near(z[1],0,'same original phase-specific null imag');}
+  // Each original support column is an actual old outcome amplitude, so S A S† /288 is the directly computed original source family.
+  let D=columns[0].map((_,i)=>columns[0].map((_,j)=>columns.reduce((s,x,k)=>add(s,columns.reduce((q,y,l)=>add(q,sc(A[k][l],x[i]*y[j]/288)),C())),C())));
+  let amplitudes=Array.from({length:2},(_,t)=>Array.from({length:25},(_,l)=>{let i=Math.floor(l/5),j=l%5;return Array.from({length:3},(_,c)=>t===0?sc(add(C(i===0?K[j][c][0]/6:0),sc(phase,((i===1?1:i===3?-1:0)*K[j][c][2])/12)),Math.SQRT1_2):sc(phase,Math.SQRT1_2*((i===1||i===4)?K[j][c][1]/12:0)))}));let r2=columns[0].map((_,i)=>columns[0].map((_,j)=>amplitudes.reduce((s,t)=>t[i].reduce((z,v,k)=>add(z,mul(v,C(t[j][k][0],-t[j][k][1]))),s),C())));
+  for(let i=0;i<25;i++)for(let j=0;j<25;j++){near(D[i][j][0],r2[i][j][0],'direct old state family support factorization real');near(D[i][j][1],r2[i][j][1],'direct old support factorization imaginary');}
+  let w=N.map(M=>vapply(M,n));
+  for(let M of N)for(let i=0;i<2;i++)for(let j=0;j<2;j++)near(M[i][j][0]**2+M[i][j][1]**2,0,'all old product-read blind directions leave phase-specific top-left block fixed');
+  near(w[0][5][0],0,'fifth label row isolates first blind direction real');near(w[0][5][1],-.5,'fifth label row isolates first blind direction imag');
+  for(let a=1;a<=2;a++)near(w[a][5][0]**2+w[a][5][1]**2,0,'other blind directions vanish in fifth row');
+  let b=mul(w[1][2],C(phase[0],-phase[1])),c=mul(w[2][2],C(phase[0],-phase[1]));
+  near(b[0],1.5,'row two after removing common phase isolates remaining real witness');near(b[1],0,'row two real witness imag zero');
+  near(c[0],0,'row two imaginary witness real zero');near(c[1],-.5,'row two isolates remaining imaginary witness');
+ }
+ // Coordinate and Fourier zero probabilities alone guarantee only a 10-dimensional compatible support.
+ let zeroCounts=[0,0,0,0],zeroCC=[],zeroFC=[];
+ for(let a=0;a<2;a++)for(let b=0;b<2;b++)for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+  let q=columns.map(s=>{let r=poly();for(let l=0;l<25;l++){let m=Math.floor(l/5),n=l%5;if((!a&&m!==i)||(!b&&n!==j))continue;let k=((a?-m*i:0)+(b?-n*j:0))%5;r[(k+5)%5]+=s[l];}return r;});
+  if(q.every(r=>r.every(x=>x===r[0]))){zeroCounts[2*a+b]++;if(!a&&!b)zeroCC.push(5*i+j);if(a&&!b)zeroFC.push([i,j]);}
+ }
+ for(let i=0;i<4;i++)near(zeroCounts[i],[14,5,1,0][i],'actual old mean zero probability support counts');
+ near(zeroFC[0][0],0,'extra zero Fourier first label constant port');near(zeroFC[0][1],2,'extra zero second coordinate 2');
+ test(!zeroCC.includes(7)&&!zeroCC.includes(17),'extra zero imposes independent constraint on two occupied coordinates');
+ // Fixed support source has equal coefficients at old coordinates 6 and 21, whereas |6> meets every old zero constraint.
+ test(columns.every(s=>s[6]===s[21]),'old six dimensional support has exact extra equality not forced by zero-only record tests');
+ test(!zeroCC.includes(6)&&6%5!==2,'old coordinate direction 6 lies in zero-test compatible support but not source support');
+ counts.familySpecificReadUniquenessControls=48;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
