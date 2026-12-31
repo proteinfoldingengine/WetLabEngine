@@ -4,6 +4,10 @@
 
 **Answer.** The present relationships sometimes identify a unique map **given a task**. They do not force a particular physical continuation among distinct alternatives satisfying those same relationships. Even imposing the smallest possible pure record can leave different measurable probabilities. The latest stationary example identifies just one way to exchange two records, while an unchanged realization still exists.
 
+**What the extra test would tell us.** Imagine two devices that give the same output for each of eight preparations and agree on two more checks. Each uses as little pure memory as the task permits. One more test, sensitive to phase, gives a yes probability of 12.5% on one device and 87.5% on the other. Repeating this test can tell the devices apart. The earlier data alone cannot say which device is present or whether it runs.
+
+[Grok’s signed independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8267402888) reproduced and conditionally supported the [frozen calculations and proofs](https://github.com/proteinfoldingengine/WetLabEngine/blob/6e2655764f6b4e4618786f7e11717971b43c2af6/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/selection/README.md) and checked the six references in §6. The review distinguished the continuous family in §4 from the two-solution edges. GPT added the explicit parameterization and expanded the code checks after review. This is an AI review, not academic peer review.
+
 ## 1. What would count as selection?
 
 Fix the entire supplied data D and its constraints, including any actual input-output requirements. Two realizations count as different physical predictions only if some permitted test distinguishes them. An observable value is forced by D precisely when it is constant across the compatible realizations. A quantity computable solely from D takes the same value for every such realization. It can give a canonical description or name one candidate, but requiring nature to implement that choice adds a condition unless all other candidates already violate D.
@@ -55,7 +59,14 @@ At equality pq=t² the subtractions must vanish, giving the unique real solution
 
 Both signs attain residual rank one, minimal because t>0. If p=1 exchange the pairs. Thus the least rank is three for p,q<1 and two when at least one return equals one, including the corner. For example t=p=q=1/2 forces a=b=0 and rank three. This is conditional identification, with no choice of outcomes derived from the input alone.
 
-**Scope control.** The return bound fails for unrestricted channels. At t=1/2 take four Kraus operators X01, X23, X12 and E00+E33, each divided by √2, with Xjk=E_jk+E_kj. Their squared operators sum to I after scaling. They give the same ring outputs for both closing phases but p=q=1/8. They move basis populations. Thus the population constraint matters, and the unrestricted uniqueness region is not claimed.
+**How many minimum-rank solutions?** For p,q<1 and pq>t² the solutions lie on a closed curve. Write h for the first residual diagonal. Rank one of the residual matrix forces the other diagonal to equal t²/h. Let h range from t²/q to p. The two imaginary parts are
+
+    Im a = ±2√((1−p)(p−h))
+    Im b = ±2√((1−q)(q−t²/h)).
+
+The signs vary independently and the four arcs join at the endpoints where one imaginary part vanishes. Conversely every such point meets the positivity and rank constraints. On either edge with exactly one return equal to one and strict slack, only the other imaginary part can vary. The rank condition fixes its nonzero magnitude and leaves exactly two signs. The 1/8 versus 7/8 example is on such an edge. All these claims concern exact data. Finite precision alone cannot certify exact equality on the uniqueness boundary.
+
+**Scope control.** The return bound fails for unrestricted channels. At t=1/2 take four Kraus operators X01, X23, X12 and E00+E33, each divided by √2, with Xjk=E_jk+E_kj. Their squared operators sum to I after scaling. They give the same ring outputs for both closing phases but p=q=1/8. These four Kraus operators are linearly independent, so this example has rank four. They move basis populations. We do not classify all rank-two channels outside the Schur model. Thus the population constraint matters, and the unrestricted uniqueness region is not claimed.
 
 ## 5. One possible exchange does not require an exchange
 
@@ -65,13 +76,13 @@ The [latest stationary construction](https://github.com/proteinfoldingengine/Wet
 
 Proof. The two assignment costs cross. At a crossing with error R every one of the four squared overlaps is at least 1−R². Their sum is tr[(P+Q)U(P+Q)U†] ≤ tr[(P+Q)²] = 2+2 tr(PQ), by Hilbert–Schmidt Cauchy–Schwarz. Hence R ≥ D/√2. For attainment, rephase representatives and multiply an admissible swap by a scalar phase so that it interchanges the two unit vectors exactly. Their sum and difference then have eigenvalues +1 and −1. Let F project onto the whole −1 eigenspace. It commutes with the stationary density when required. The path exp(iθF) for θ from 0 to π interchanges the rays at the end. Its two costs are D sin(θ/2) and D cos(θ/2). For the qutrit D²=80/81, so the sharp peak is √40/9. Exact set preservation at every point forbids this continuous exchange.
 
-With continuous reduced channels instead, the triangle inequality at a crossing gives a lower bound D/2. A convex interpolation between identity and swap attains it, preserving ρ if the swap does. This mixture can itself arise through a larger reversible controlled operation with an unobserved record. The two costs pertain to different system boundaries. Neither path must occur.
+With continuous reduced channels instead, the triangle inequality at a crossing gives a lower bound D/2. A convex interpolation between identity and swap attains it, preserving ρ if the swap does. This mixture can itself arise through a larger reversible controlled operation with an unobserved record. For weight s, prepare the record in the superposition with amplitudes √(1−s), √s, apply the swap only on record value one and discard the record. The density constraint here concerns the reduced system. The two costs pertain to different system boundaries. Neither path must occur.
 
 ## 6. Prior work, replay and falsifiers
 
 - [Heinosaari, Jivulescu, Reeb and Wolf](https://arxiv.org/abs/1205.0641) frame channel extension for prescribed data. [Mayer and Knill](https://doi.org/10.1103/PhysRevA.98.052326) treat pure input sets for unitary targets. Our three-probe argument uses mixed ring inputs. It is not a global minimum over arbitrary probes.
 - [Koashi and Imoto](https://doi.org/10.1103/PhysRevA.66.022318) study ensemble preservation. [Rahaman](https://arxiv.org/abs/1701.06205) presents the multiplicative-domain machinery. [Laurent and Varvitsiotis](https://arxiv.org/abs/1301.6616) provide matrix completion context and [Girard et al.](https://arxiv.org/abs/2003.14405) discuss Schur-channel rank. We use these established tools and make no claim of priority for the formulas.
-- Run [verify.py](verify.py) with Python 3.12.16 and SymPy 1.14.0. Compare [REPLAY.txt](REPLAY.txt). Exact checks include the rational commutator rank, all 28 two-input choices on a ring, 36 rank-two examples, an 8 by 8 return grid, a channel outside the Schur family and a qutrit path sample. The proofs cover continuous parameters.
+- Run [verify.py](verify.py) with Python 3.12.16 and SymPy 1.14.0. Compare [REPLAY.txt](REPLAY.txt). Exact checks include the rational commutator rank, all 28 two-input choices for each of two closing phases, 36 rank-two examples, an 8 by 8 return grid, 12 distinct points of a minimum-rank curve, a channel outside the Schur family, a qutrit path sample and an explicit six-dimensional controlled realization at nine weights. Grok replayed the original code on Python 3.13.5 with SymPy 1.14.0. The proofs cover continuous parameters.
 - Counterexamples would include a second compatible Schur map on the asserted uniqueness boundary or a continuous unitary swap below the stated peak. An intrinsic selection claim would have to show which existing condition one of the two explicit continuations violates. A rule that simply prefers one is additional physics.
 
 **Status.** These are conditional predictions within standard quantum information theory. Physical initiation remains open.
