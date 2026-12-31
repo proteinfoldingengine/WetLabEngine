@@ -4596,4 +4596,85 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.ringSymmetryConditionalSelection=result;
 }
 
+
+ // §112: aggregate minimum coherent record forces identical compatible branches; marginal-only countercontrol.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I4=id(4),ev=[C(1/Math.sqrt(2)),C(),C(1/Math.sqrt(2)),C()],od=[C(),C(1/Math.sqrt(2)),C(),C(1/Math.sqrt(2))],
+ P=mAdd(out(ev,ev),out(od,od)),Q=mSub(I4,P),tr=M=>M.reduce((a,r,i)=>add(a,r[i]),C()),
+ leak=M=>tr(mMul(Q,M))[0]/4,
+ rotate=M=>M.map((r,i)=>r.map((v,j)=>M[(i+3)%4][(j+3)%4])),
+ Cbase=(t,a,b)=>[[C(1),C(t),a,C(t)],[C(t),C(1),C(t),b],[conj(a),C(t),C(1),C(t)],[C(t),conj(b),C(t),C(1)]],
+ plusReturn=(M,i,j)=>(1+M[i][j][0])/2,
+ ch=(X,M)=>X.map((r,i)=>r.map((v,j)=>mul(v,M[i][j]))),
+ E=(i,j)=>out(I4[i],I4[j]),H=Array.from({length:4},(_,i)=>mAdd(E(i,(i+1)%4),E((i+1)%4,i))),
+ data=H.flatMap(h=>[-1,1].map(s=>({h,s,rho:mSc(mAdd(I4,mSc(h,s)),.25)}))),
+ gram=(v)=>v.map(x=>v.map(y=>x.reduce((s,z,k)=>add(s,mul(z,conj(y[k]))),C()))),
+ report={orbitCases:0,mixtures:0,rankThreePairs:0,branchControls:0};
+ nearM(mMul(P,P),P,'exact parity-block supported Choi projector');
+ near(tr(P)[0],2,'unique covariant rank-two support dimension');
+ for(let t of [.125,.25,.5,.75,.875]){
+  let star=Cbase(t,C(1),C(1));nearM(mMul(mMul(P,star),P),star,'unique covariant rank-two map entirely in parity support');
+  near(leak(star),0,'zero complement record leakage');
+  // Branches inside this same support have equal parity rows; any matching branch thus equals star.
+  for(let k=0;k<17;k++){
+   let x=-1+k/8,im=Math.sqrt(Math.max(0,1-x*x))*.7;
+   let M=gram([[C(1),C()],[C(x,im),C(Math.sqrt(Math.max(0,1-x*x-im*im)))],[C(1),C()],[C(x,im),C(Math.sqrt(Math.max(0,1-x*x-im*im)))]]);
+   nearM(mMul(mMul(P,M),P),M,'arbitrary branch in same parity support');
+   nearM(ch(E(0,1),M),E(0,1).map(r=>r.map(v=>mul(v,C(x,-im)))),'its adjacent multiplier completely identifies branch within this support');
+   if(Math.abs(x-t)>1e-12||Math.abs(im)>1e-12)test(Math.hypot(M[0][1][0]-t,M[0][1][1])>1e-12,'distinct supported branch fails individual original input-output pair');
+   report.branchControls++;
+  }
+  for(let k=0;k<16;k++){
+   let theta=k*Math.PI/8,w=C(Math.cos(theta),Math.sin(theta)),b=add(C(t*t),sc(w,1-t*t)),M=Cbase(t,C(1),b);
+   let g=gram([[C(1),C()],[C(t),C(Math.sqrt(1-t*t))],[C(1),C()],[C(t),sc(conj(w),Math.sqrt(1-t*t))]]);
+   nearM(M,g,'rank-two Schur family explicit Gram realization');
+   let orb=[M];for(let j=1;j<4;j++)orb.push(rotate(orb.at(-1)));
+   let avg=mSc(orb.reduce(mAdd),.25),a=(1+b[0])/2,L=(1-t*t)*(1-w[0])/4;
+   nearM(avg,Cbase(t,C(a),C(a)),'full original symmetry orbit averaged channel');
+   for(let o of data)for(let F of orb)nearM(ch(o.rho,F),mSc(mAdd(I4,mSc(o.h,o.s*t)),.25),'every compatible stochastic branch matches all original ring data');
+   near(leak(avg),L,'orbit normalized Choi mass outside minimal coherent record');
+   near(1-plusReturn(avg,0,2),L,'same leak observable by opposite pair return');
+   near(1-plusReturn(avg,1,3),L,'equal opposite return in symmetric average');
+   for(let f of [0,.001,.1,.5,1]){
+    let A=mAdd(mSc(star,1-f),mSc(avg,f)),r=1-f*(1-a);
+    nearM(A,Cbase(t,C(r),C(r)),'arbitrary weight of entire nontrivial orbit');
+    near(leak(A),f*L,'linear exact leakage versus stochastic weight');
+    near(plusReturn(A,0,2),1-f*L,'observable return exactly quantifies leakage');
+    let eigs=[1+2*t+r,1-2*t+r,1-r,1-r];
+    near(eigs.reduce((a,b)=>a+b,0),4,'symmetric correlation trace');
+    test(eigs[0]>0&&eigs[1]>0,'first two symmetric eigenvalues strictly positive for all rank-two orbit mixtures');
+    near(eigs.filter(e=>e>1e-10).length,(f===0||k===0)?2:4,'no rank three intermediate for symmetrized rank-two Schur alternatives');
+    report.mixtures++;
+   }
+   // Two nonidentical phase alternatives with same fixed opposite pair: rank-three mixture.
+   if(k!==0){
+    let N=mSc(mAdd(star,M),.5);
+    let block=[0,1,3].map(i=>[0,1,3].map(j=>N[i][j])),det=C();for(let [p,s] of [[[0,1,2],1],[[1,2,0],1],[[2,0,1],1],[[0,2,1],-1],[[1,0,2],-1],[[2,1,0],-1]])det=add(det,sc(mul(mul(block[0][p[0]],block[1][p[1]]),block[2][p[2]]),s));
+    near(det[0],(1-t*t)**2*(1-w[0])/2,'strict positive principal minor of two distinct same-side rank-two alternatives');
+    test(det[0]>0,'rank at least three');
+    for(let j=0;j<4;j++){near(N[0][j][0],N[2][j][0],'equal fixed opposite rows rank at most three');near(N[0][j][1],N[2][j][1],'equal fixed opposite rows imaginary');}
+    report.rankThreePairs++;
+   }
+   report.orbitCases++;
+  }
+  // Distinct unitary branches with incompatible individual data can still realize the same full channel.
+  let v=[C(1),C(-1),C(1),C(-1)],D=out(v,v),J=out([C(1),C(1),C(1),C(1)],[C(1),C(1),C(1),C(1)]),
+  mixture=mAdd(mSc(J,(1+t)/2),mSc(D,(1-t)/2));
+  nearM(mixture,star,'same unique full channel has a stochastic two-unitary representation');
+  for(let o of data){nearM(ch(o.rho,mixture),mSc(mAdd(I4,mSc(o.h,o.s*t)),.25),'average of individually incompatible unitary branches meets data');test(Math.abs(J[0][1][0]-t)>0&&Math.abs(D[0][1][0]-t)>0,'neither unitary branch independently meets attenuation data');}
+ }
+ // Rank-three symmetric boundary exists but cannot be a convex average of compatible rank-two Schur alternatives.
+ for(let t of [.125,.25,.5,.75,.875]){
+  let a=2*t-1,eigs=[1+2*t+a,1-2*t+a,1-a,1-a];
+  near(eigs[1],0,'symmetric lower boundary rank-three zero eigenvalue');
+  near(eigs.filter(e=>e>1e-10).length,3,'rank-three symmetric completion is allowed separately');
+  test(a<t*t,'rank-three symmetric boundary impossible in averaged compatible rank-two Schur orbit');
+ }
+ report.stock={alternativeOrbitLeak:3/16,alternativeOrbitOppositeReturn:13/16};
+ counts.aggregateRecordSelection=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
