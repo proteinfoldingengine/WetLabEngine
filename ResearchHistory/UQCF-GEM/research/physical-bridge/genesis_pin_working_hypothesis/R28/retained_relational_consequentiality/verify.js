@@ -1759,4 +1759,50 @@ for(let n=1;n<=64;n++){
  counts.repeatedSamePhaseRecordControls=64;
 }
 
+
+// Mixed orientation charge recurrence and word-independent lower bound for no-survivor gap.
+{
+
+const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ I=[[1,0,0],[0,1,0],[0,0,1]],Z=I.map(r=>r.map(()=>0)),tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),dual=(K,X)=>mm(mm(tr(K),X),K),
+ active=X=>X.slice(1).map(r=>r.slice(1)),trace=A=>A[0][0]+A[1][1],det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],gap=A=>Math.hypot(A[0][0]-A[1][1],2*A[0][1]),score=A=>[A.reduce((s,x)=>s+(trace(x)+2*Math.sqrt(Math.max(0,det(x))))/4,0),A.reduce((s,x)=>s+(trace(x)-gap(x))/2,0)],
+ Ws=[vp,vm].map(V=>[...V.map(A=>A.map(r=>[0,...r.map(x=>x/6)])),[[1,0,0],[0,0,0],[0,0,0]]]),
+ L=(w,X)=>Ws[w].slice(1).map(K=>dual(K,X)).reduce(ad),S=(w,X)=>dual(Ws[w][0],X),
+ step=(w,X)=>Array.from({length:X.length+1},(_,j)=>ad(j<X.length?L(w,X[j]):Z,j?S(w,X[j-1]):Z));
+const F=([a,b,d])=>[(2+a)/4,1/6,(2+a+2*b+d)/9],R=([a,b,d])=>[1/4+(1+a)/36+(1+a+2*b+d)/9,(1+a+4*b+2*d)/18,(2+2*a+2*b+d)/9],
+ lo=[48/89,43/267,191/534],hi=[3/4,2/9,5/9],gamma=Math.sqrt(33809)/534,
+ from=A=>[A[1][1],A[1][2],A[2][2]],nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],s))),
+ matrix=([a,b,d])=>[[1,0,0],[0,a,b],[0,b,d]];
+ for(let w=0;w<2;w++){
+  let fun=w?R:F;nearM(ad(L(w,I),S(w,I)),I,'both complete orientations preserve total trace');
+  for(let x of [lo,hi,[1,0,1],[.65,.19,.43]])nearM(L(w,matrix(x)),matrix(fun(x)),'exact orientation loss-effect recurrence');
+  fun(lo).forEach((v,i)=>test(v>=lo[i]-1e-12,'common lower invariant box'));
+  fun(hi).forEach((v,i)=>test(v<=hi[i]+1e-12,'common upper invariant box'));
+ }
+ near(R(lo)[0],lo[0],'sharp lower box R a');near(R(lo)[1],lo[1],'sharp lower box R b');near(F(lo)[2],lo[2],'sharp lower box F d');
+ near(Math.hypot((2-lo[0])/12,2*lo[1]),gamma,'analytic orientation-independent gamma arithmetic');
+ test(-(2-lo[0])/72+2*(1+lo[0]+4*lo[1]+2*lo[2])/81>0,'reverse spectral-gap lower envelope increasing');
+ test(Math.hypot((6+5*lo[0])/36,1/3)>gamma,'forward spectral-gap lower bound stronger');
+ let frontier=[{word:"",X:[I]}],results=[];
+for(let n=1;n<=10;n++){frontier=frontier.flatMap(({word,X})=>[0,1].map(w=>({word:(w?"R":"F")+word,X:step(w,X)})));
+let scored=frontier.map(({word,X})=>{
+  nearM(X.reduce(ad),I,'all mixed-orientation coherent charge effects complete');
+  let Q=active(X[0]),v=from(X[0]);v.forEach((x,i)=>test(x>=lo[i]-1e-12&&x<=hi[i]+1e-12,'mixed loss sector stays in invariant box'));
+  test(gap(Q)>=gamma-1e-12,'all sampled mixed words satisfy analytic gap');
+  let [f,p]=score(X.map(active));test(p<=1-gamma+1e-12,'every mixed word exact herald ceiling');
+  return {word,F:f,P:p,gap:gap(Q)};
+ });
+results.push({n,bestP:scored.reduce((a,b)=>a.P>b.P?a:b),bestF:scored.reduce((a,b)=>a.F>b.F?a:b),worst:scored.reduce((a,b)=>a.P<b.P?a:b),two:n===2?scored:undefined});}
+
+ const w2=results[1].two;
+ const target={FF:[.9238398064541952,.5346357508841435],RF:[.9306509910748609,.6078947722096856],FR:[.9262323743969468,.5751668891963809],RR:[.926232374396947,.5458674310379943]};
+ for(let q of w2){near(q.F,target[q.word][0],'two-step orientation exact fidelity control');near(q.P,target[q.word][1],'two-step orientation exact herald control');}
+ const exactRF=[[[751/1296,119/648],[119/648,77/162]],[[13/54,-1/216],[-1/216,5/18]],[[233/1296,-29/162],[-29/162,20/81]]];
+ step(1,step(0,[I])).map(active).forEach((x,i)=>nearM(x,exactRF[i],'reverse then forward exact charge matrix'));
+ near(results[9].bestP.P,.6319994910030817,'finite depth10 largest sampled heralding');
+ test(results[9].bestP.P>results[0].bestP.P,'orientation mixing materially improves recovery');
+ counts.mixedOrientationWordControls=2046;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
