@@ -2061,3 +2061,56 @@ This excludes a natural candidate for the missing reference while retaining more
 **Premise ledger:** DERIVED: linear independence of the actual three logical effects; necessary equal-weight condition for exact joint recovery under unknown reciprocal carrier representations; exact original three-dimensional obstruction for all independent phase splits. CONDITIONAL: actual raw coherent loss code and joint access, unknown phase class action on pointer with any matching continuous local unitary phase representation on the existing qutrit carrier. RULED OUT: deterministic recovery of the full raw logical defect under that stronger reference class; ordinary pointer-only independent phase action cannot be repaired merely by retaining the raw carrier. NOT_DERIVED: whether another *already existing joint informational relationship* determines a correlated phase action beyond local carrier representation, whether the actual universe requires any such transformation, or physical initiation. Next: test the complete original stopped stack including its survivor block B, where the rank-two survivor preserves a logical distinction the three rank-one failures individually do not, for a genuine same-occurrence reference. Distinguish preservation in a successful branch from an actual reference available across branches; do not count postselection as physical initiation.
 
 **Verification:** exact source-effect determinant and all three original overlaps; 2,856 bounded character-set configurations with one, two and three distinct old carrier weights for two and three independent phase classes, including the two-charge overlap bound. The unrestricted finite-set argument above is analytic; bounded controls are checks, not an exhaustive enumeration of arbitrary representations. Cumulative 180,990 assertions PASS; maximum residual 1.77×10⁻¹⁴. Original sources inspected; independent review pending, no historical runtime replay.
+
+
+## 60. The rank-two survivor is a real additional resource, but cannot serve as the required local reciprocal phase reference (2026-12-31 12:53 UTC)
+
+Extend Sec.59 to the entire original stopped isometry V=[B;N1;N2;N0] in [PR348 Sec.1](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md). B=JM is the original rank-two survivor on the old active plane, with M=[[1/2,−1/3],[0,2/3]]. Unlike the rank-one failures alone, the original survivor can retain a full arbitrary logical qubit. The question is whether that very relationship solves the phase-reference problem without importing another system. Test the favorable case of all three loss phases already tied, with only the survivor-to-loss relative phase unknown, as permitted by Sec.54's common binary phase primitive.
+
+### Exact resource supplied by the survivor, without a reciprocal carrier response
+
+The survivor effect E=B†B=M†M and whole loss effect H=T†T satisfy E+H=I2, with
+
+    E = [[1/4,−1/6],[−1/6,5/9]],  eigenvalues lambda±=(29±sqrt(265))/72,
+    H = I−E, det(E)=1/9, det(H)=11/36.
+
+The full coherent isometry of course preserves every input globally for a fixed phase. If only the relative success/loss phase is unknown, the phase-average and polar decoder proof of Sec.58 applies to the whole survivor plus loss output. This gives the exact fixed joint decoder limits without a correlated carrier response:
+
+| Relative phase knowledge | Worst-case entanglement fidelity, optimal | Guaranteed exact heralded recovery, optimal |
+|---|---:|---:|
+| Shared phase across all four labels | 1 | 1 |
+| Survivor separate; losses tied | (8+sqrt(11))/12 = 0.943052 | 1−sqrt(265)/36 = 0.547811 |
+| Four independently phased labels | 2/3 | (29−sqrt(265))/72 = 0.176683 |
+
+The latter exact logical success is entirely from the invertible survivor block, with a supplied inverse filter. Including the survivor is thus materially different from the rank-one-only normalized defect of Sec.58, where the independently phased exact-heralding probability was zero. The tied-loss case has two full-rank groups; classwise polar operations attain the fidelity and inverse filters attain the exact probability. These are operational benchmarks, do not identify a native filter or select a physical branch. In particular a heralded recovery of the input does not make the survivor an actual phase reference for the rejected branches.
+
+### Grant arbitrary reciprocal unitary response on the same old carrier
+
+Let the survivor have phase character zero, and all three losses character one of a relative circle. Give the original carrier any continuous unitary representation of that circle on its actual three dimensions. As in Sec.59 let P_f be its orthogonal character projections with integer weights f. The complete joint total-charge amplitude now contains both survivor and all-loss information. Its logical effect is
+
+    F_h = B†P_h B + sum_i <n_i|P_(h−1)|n_i> t_i†t_i,
+
+using the actual unnormalized rows t_i of T; absent projections are zero. Fixed deterministic exact recovery for all unknown phases requires F_h=c_h I2 for every h, by the same identity-channel Kraus argument as Sec.59. This condition allows survivor and losses to offset each other; it does NOT demand that they independently carry the same information.
+
+Define two existing-carrier contributions from the old anchor and its active plane:
+
+    L_anchor = [[1/2,1/6],[1/6,2/9]],
+    L_active = [[1/4,0],[0,2/9]].
+
+They sum to H. These follow from the actual carrier-ray weights (1/2,1/3,1) and (1/2,2/3,0). We now exhaust every possible number of distinct carrier character sectors in three dimensions.
+
+* **One weight:** the bottom survivor-only effect is E, not scalar.
+* **Two weights f_min<f_max:** At the bottom charge there is no loss term. If P_min has rank one, B†P_min B would have rank at most one, so it must vanish. Since B spans the old active plane, P_min is exactly its orthogonal anchor. The top charge f_max+1 is then loss-only L_active, not scalar. If P_min has rank two, P_max is rank one. The top loss-only effect must be scalar. Its off-diagonal comes solely from the old N0 row t0; vanishing implies <n0|P_max|n0>=0. Thus P_max is an active-plane ray and P_min contains the anchor and one active-plane direction. The bottom survivor-only effect then has rank exactly one, not scalar. No choice of character spacing fixes either case.
+* **Three weights f0<f1<f2:** Each P_f is rank one. The minimum survivor-only effect must vanish; hence P_f0 is the anchor. The next survivor at charge f1 has nonzero rank-one effect because it lies in the active plane. Unless f1=f0+1 there is no matching loss term, so exact recovery already fails. In the most favorable adjacent case, that charge has F_f1=M†|w><w|M+L_anchor, where w is an unknown unit ray of the original active plane. For this matrix to be scalar, the positive rank-one addition would have to equal c I−L_anchor. Necessarily c=lambda_max(L_anchor)=(13+sqrt(61))/36. Since M is invertible, the unique candidate |w><w| is M^(-†)(c I−L_anchor)M^(-1). Its trace is EXACTLY
+
+      beta = (29 sqrt(61)−127)/144 = 0.6909530597312011,
+
+  not one. It cannot be a projection onto a normalized ray. The third character and its spacing cannot repair this earlier charge. Moreover interlacing places c between the eigenvalues of the actual F_f1; if delta is their gap, ||F_f1−cI||<=delta. Taking the trace after the same inverse congruence forces delta >= 4(1−beta)/29 = 0.04262716417500674. So the failed scalar condition is separated from zero uniformly over all possible middle rays.
+
+This covers every three-dimensional local reciprocal phase representation, not just a fixed coordinate choice. It even excludes representations with physical carrier response rather than the idle carrier. If the survivor is independently phased from several loss classes, restricting the relative phases to the subgroup where all losses share one phase reproduces the same obstruction. The argument does not cover partitions that tie the survivor to only some loss labels, or arbitrary non-representational joint phase actions.
+
+The positive result of Sec.54, a globally information-preserving four-coordinate phase-covariant code for an unknown common binary phase, is not contradicted: it preserves a PHASE-DEPENDENT encoded state. The theorem here asks a different and stronger question, whether the same raw state and an original-size reciprocal local reference support a fixed phase-INDEPENDENT exact logical decoder. The rank-two survivor adds genuine usable information, but under this reference class it does not close that gap. No actual relative-phase law is derived from this conditional result.
+
+**Premise ledger:** DERIVED: exact fidelity and heralded recovery benchmarks for complete original survivor plus loss stack under the two stated phase families without correlated carrier action; exact scalar charge necessity and exhaustive original-size reciprocal representation obstruction even with full survivor and all three tied losses. CONDITIONAL: coherent full original stopped isometry, joint access, unknown relative survivor/loss phase and arbitrary matching continuous local carrier representation; operational filters only for benchmarking. RULED OUT: the original rank-two survivor alone plus ANY such reciprocal local carrier phase action as sufficient for fixed deterministic complete input recovery; comparing the heralded survivor correction to a physical source-bound reference across all outcomes. NOT_DERIVED: native construction of an intrinsically correlated joint phase action or actual phase compatibility, operation invocation or physical event. Next: inspect the original *joint* controlled exchange/transport relationships for a source-determined phase-cancellation condition that does not reduce to independent reciprocal carrier phases. In particular seek an unchanged joint operator that maps the complete source code into a phase-independent logical code while preserving correlations, rather than postselecting a survivor or introducing an external assembler.
+
+**Verification:** original exact E,H and anchor/active loss effects, exact inverse-congruence projection trace and uniform spectral-gap bound, 576 complex candidate middle rays, full-stack grouped polar and inverse recovery checks. Cumulative 181,615 assertions PASS; maximum residual 1.77×10⁻¹⁴. Source inspected; no independent review or historical runtime replay.
