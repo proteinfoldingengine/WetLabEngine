@@ -3649,3 +3649,54 @@ Thus the emerging link is stronger than an arbitrary numerical contrast: the act
 **Premise ledger:** DERIVED: original P0 population strict two-sided contraction for every state under the actual stopped map, sharp bounds, unique anchor fixed carrier, dependency orientation and impossible finite total closed recurrence with an active node; original typed source coherent static relational adverse control. CONDITIONAL: the existing complete receiver truly governs a prospective successor relation; if it must continue recursively for every active description, finite total closure is impossible. RULED OUT: active idleness is compatible with the SAME full stipulated successor map; an active cycle of the original complete relation; finite repeated map calls can remove all active weight exactly. NOT_DERIVED: that the original source intrinsically requires the next call or total recurrence, selects one escape from the finite-closure obstruction, or makes a static relational description a physical event. Next: examine whether original compatibility or reciprocal information preservation requires a successor for every active distinction, rather than treating total recurrence as an imposed premise; test actual native receipt/continuation rules rather than asserting a physical arrow from this inequality.
 
 **Verification:** original complete five-leg channel, exact gain matrix and sharp eigenray witnesses, 48 varied input states and 24 successive exact relation evaluations per input, old coherent typed static-state control. Cumulative 3,621,932 assertions PASS, maximum residual 1.77×10⁻¹⁴. Exact scoped mathematical tests, no full original runtime replay or independent review.
+
+
+## 91. The original state itself determines readiness in the faithful archived fixture, but readiness is not compulsory execution (2026-12-31 18:30 UTC)
+
+The previous proof derived a non-reflexive original successor relation, but the obligation to execute it was missing. Here examine the most directly relevant historical implementation rather than supply another prospective rule: [original v15.14 adaptive.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v15.14-record-dependencies/adaptive.py), its [vendored v15.13 quantum source](https://github.com/proteinfoldingengine/WetLabEngine/blob/0c77bf0c83b7961a06e8d097e10cfdf59cbc77b8/ResearchHistory/UQCF-GEM/demos/v15.14-record-dependencies/vendor/v1513.py), and the [earlier event-local readiness audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/52af8a9527d35712fe9bf877707d3edf4c99bd62/ResearchHistory/UQCF-GEM/research/physical-bridge/event_local_readiness/README.md). The old adaptive code declares READS: A1 and B1 have no prerequisites; A2 requires A1; B2 requires both A1 and B1. It uses actual committed record presence to compute its enabled set, and actual record values to choose the existing conditional B2 instrument. Does the existing quantum state carry that very presence/absence distinction, or is a separate history presence register necessary for determining readiness?
+
+### Exact support theorem for the original faithful fixture
+
+The historical initial state is
+
+    rho0 = 0.9 |psi0><psi0| + (0.1/16) I_16,
+
+where psi0 is the original unitary applied to its equal-amplitude seed. Thus it is faithful, not a rank-one preparation. For a valid committed record context h, denote by P_h the product of its original sharp outcome projectors. These are the stored original local computational projections, not new introduced subsystem choices. Its rank d_h is 16/2^|h|. Let M_h be the product of the original selected branch amplitudes on any declared legal order leading to h.
+
+Every inherited enabled event unitary commutes with P_h. This follows directly from the actual Pauli generators and READS: A1 cannot be preceded by A2, B1 cannot be preceded by B2, and the other chain is disjoint. A2's generator commutes with the already committed Z_A1; B2's generator and its supplied sign-controlled Y_B2 rotation commute with committed Z_B1 and the A record directions. The subsequent original sharp projector on the uncommitted event qubit cuts P_h exactly in half. For K=P_e,b U_e, this gives
+
+    K P_h K† = P_(h plus e,b).
+
+Induction from M_empty=I therefore gives the exact identity
+
+    M_h M_h† = P_h.
+
+The actual unnormalized original state is consequently
+
+    tau_h=M_h rho0 M_h†
+         = 0.9 |M_h psi0><M_h psi0| + (0.1/16) P_h.
+
+In particular tau_h has precisely the support P_h, with a strictly positive lower spectral floor on every retained direction. It is impossible for an uncommitted event coordinate to be accidentally sharp in this historical fixture: each of its two original coordinate projections meets the retained support in exactly d_h/2 dimensions with positive weight. The precise normalized original state rho_h=tau_h/Tr(tau_h) therefore encodes **record presence as well as value**:
+
+- committed value 0 or 1 iff the corresponding original computational-bit probability is exactly 0 or 1 for value 1;
+- uncommitted iff that probability lies strictly between zero and one.
+
+There is even an analytic margin. For any uncommitted coordinate and either of its binary outcomes, the probability is at least
+
+    (d_h/320)/(0.9+d_h/160) = d_h/(288+2 d_h).
+
+The same lower bound applies to either outcome of any actually enabled original instrument, because its unitary preserves P_h. For the smallest nonterminal d_h=2 this gives a strictly positive universal fixture bound of 1/146. The actual historical fixture's smallest computed uncommitted coordinate probability over all contexts and bits is approximately 0.32114936, and the smallest actual enabled selected-branch probability is approximately 0.11436389.
+
+Thus in this exact original full-rank-restricted branch family, the old quantum state already determines the entire declared record-presence/value context and hence the old enabled-event set and available B2 control value. An independent extra register recording whether the old event has occurred is not mathematically required for that classification. Two exactly identical state matrices in this family cannot give different old readiness metadata. This does not reconstruct the order of mutually commuting recorded events; the old confluence audit explicitly permits different orders reaching one context.
+
+This is a stronger statement than the earlier known source-local record-to-readiness mechanism: it derives the abstract predicate of record presence from the existing quantum support, not a separately named presence bit. But the actual code's enabled(frame) still inspects frame.records, and instrument uses realized_reads. No original physical carrier-side state-support read or unchanged caller that performs this inference was found in this code. The projectors, event typing, original full-rank initial preparation and READS declaration remain supplied historical premises. The claim is mathematically source-specific. A supplied unfaithful state |0000><0000| with an empty record context would already be sharp on all four coordinates and defeat the converse predicate, so it is not a general rule for arbitrary quantum states.
+
+### Does perfect endogenous readiness exclude stasis?
+
+The old valid empty snapshot has full support, no committed records, and two ready events A1 and B1. Every nonterminal context has a nonempty ready set under the declared finite partial order. Yet each old prefix satisfies the exact original retained-record invariant on its own, and both outcomes of each enabled next event have strictly positive weights. Nothing in the actual readiness, support or probability-normalization law makes one of them become an actual committed record. Original advance requires the caller to supply the event and actual binary outcome; run requires a chosen permitted schedule and actual records; the source explicitly identifies this as a supplied demonstration. Requiring a maximal committed context would force all four events to have occurred, but maximizing completion is a new premise, not a consequence of the current state's faithful support.
+
+This is an important refinement of R29's initiation question. In one authentic earlier model the system's information already specifies what relationships are available next, even without a separate presence register. The next consequence, if selected, cannot leave that faithful support unchanged: it cuts the original support dimension exactly in half and creates a new sharp distinction. Yet the valid present state can remain present, and the readiness law itself does not enact the selection. The result removes one apparent informational dependency while leaving the native execution obligation precisely isolated.
+
+**Premise ledger:** DERIVED: exact original selected-history coisometry and faithful support floor; record presence/value and all declared readiness determined by the existing state on this historical source family; strictly positive exact minimum for both enabled outcomes and original non-reflexive support descent. CONDITIONAL: the original faithful preparation, event projectors and READS structure, and any state-support access if interpreting the inference physically. RULED OUT: extra independent record-presence metadata is mathematically necessary to classify the old faithful state's declared readiness; the same converse holds on arbitrary unfaithful states; readiness itself mathematically enacts the next event. NOT_DERIVED: original physical state-support access, provenance of the declared READS/factorization, actual event or outcome selection, or the intrinsic obligation to complete a ready relationship. Next: test whether the original support-descending law can be characterized as a static global informational relation with unavoidable nontrivial completion, without inserting a maximality/progress axiom; distinguish intrinsic support constraints from the supplied rule that an enabled event must actually be undertaken.
+
+**Verification:** independent reconstruction from the two pinned original Python modules (not original interpreter replay), exact Pauli exponential formulas, all 45 distinct source contexts and 72 actual event/outcome edges, exact support identities, state-derived metadata and input-specific adverse control. Counts of contexts/edges reproduce the earlier audit, not new discovery counts. Cumulative 3,714,954 assertions PASS, maximum residual 1.77×10⁻¹⁴. No independent peer review or native launch claim.
