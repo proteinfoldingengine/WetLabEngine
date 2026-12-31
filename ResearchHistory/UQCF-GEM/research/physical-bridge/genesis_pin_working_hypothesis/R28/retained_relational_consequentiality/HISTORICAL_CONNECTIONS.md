@@ -150,6 +150,12 @@ This is a mathematical step toward Aaron's proposed information recognizing its 
 
 The original selective-retention issue also becomes precise: coarse pair parity can be read without disturbing the full sign-unread relationship, but exact fine pair-charge labels destroy another valid balanced phase comparison. All parity blocks must be retained to claim information preservation. The original record-to-record coupling and native recursive invocation remain to be derived.
 
+### Q. The original record law uniquely identifies parity, but classical coordination cannot preserve the relation (§78)
+
+[The new exact record-algebra and resource result](https://github.com/proteinfoldingengine/WetLabEngine/blob/5b0e2e7ff9e9a9d91019df69478e383f6ab84d9e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) connects the December 2 record/geometry tradeoff to the recursive comparison. For the complete unaveraged two-record family, parity is the unique nontrivial sharp nondisturbing record; separate fine reads followed by classical XOR necessarily erase the complementary coherences. The exact sharp nondisturbing parity implementation requires a coherent shared resource or mediator. The old same balanced carrier can conditionally generate phase-bearing Bell records through two guards and an original sharp carrier event. Two such same-source resources with matching phase products admit a conditional encoded Bell resource without numerical calibration.
+
+This isolates a genuine physical resource cost and a source-specific mathematical route to meet it, rather than granting a separately prepared Bell pair. Physical repeated guard access, resource consumption, native pairing/operation selection and initiation remain unproved.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -161,7 +167,7 @@ The original selective-retention issue also becomes precise: coarse pair parity 
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test whether the original accessible record law physically compels the coarse parity split and permits the next record-to-record Julia operation on the retained logical relationship. Recursive mathematical comparison is now established; native operation selection and initiation are not.
+The next investigation should test whether an actual original shared mediator or retained quantum correlation supplies the unique coherent nondisturbing parity interaction. The nontrivial permissible record is now mathematically determined for two labels, but that does not compel an occurrence or select a subsequent partner.
 
 ## 4. Evidence and scientific interpretation
 
