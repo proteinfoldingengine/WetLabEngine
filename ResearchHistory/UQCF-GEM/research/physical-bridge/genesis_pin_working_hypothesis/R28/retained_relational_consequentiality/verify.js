@@ -1035,4 +1035,41 @@ for(let strength of [.1,.5,1]){
  counts.localSpectralConservationAuditControls=checks0;
 }
 
+
+
+// Direct type-compatible path through archived v15.11 select_record/pinch
+// and December qutrit consumer's original closure amplitude, with bypass.
+{
+ const J=[[1,0,0],[0,1,0],[0,0,1]],D=[[0,-6,17],[-6,12,-11],[17,-11,-12]],eps=1/144;
+ const add=(A,B)=>A.map((row,i)=>row.map((x,j)=>x+B[i][j])),sc=(A,t)=>A.map(row=>row.map(x=>x*t)),
+ mm=(A,B)=>A.map(row=>B[0].map((_,j)=>row.reduce((s,x,k)=>s+x*B[k][j],0))),
+ tr=A=>A.reduce((s,row,i)=>s+row[i],0),T=A=>A[0].map((_,j)=>A.map(row=>row[j])),
+ proj=v=>J.map((row,i)=>row.map((x,j)=>x-v[i]*v[j]/v.reduce((s,a)=>s+a*a,0))),
+ nearM=(A,B,msg)=>A.forEach((row,i)=>row.forEach((v,j)=>near(v,B[i][j],msg)));
+ const Ps=[[1,0,0],[1,1,0],[1,1,1]].map(proj),B=mm(mm(mm(Ps[0],Ps[2]),Ps[1]),Ps[0]),E=mm(T(B),B);
+ nearM(B,[[0,0,0],[0,.5,-1/3],[0,0,2/3]],'native closure matrix');
+ for(const P of Ps){nearM(mm(P,P),P,'archival event projector');near(tr(mm(P,D)),0,'same initial native event probability');}
+ near(tr(D),0,'traceless matched difference');
+ near(tr(mm(E,D)),0,'exact original closure bypass contrast zero');
+ const rho=[add(sc(J,1/3),sc(D,eps)),add(sc(J,1/3),sc(D,-eps))];
+ for(const R of rho){
+  near(tr(R),1,'normalized original qutrit control');
+  test(R.every((r,i)=>r[i]>r.reduce((s,x,j)=>s+(j===i?0:Math.abs(x)),0)),'positive definite by diagonal dominance');
+  for(const P of Ps)near(tr(mm(P,R)),2/3,'same initial three event probabilities');
+  near(tr(mm(E,R)),29/108,'same original closure absolute weight');
+ }
+ for(let i=0;i<3;i++){
+  const P=Ps[i],Q=add(J,sc(P,-1)),sel=rho.map(R=>mm(mm(P,R),P)),oth=rho.map(R=>mm(mm(Q,R),Q));
+  for(const X of sel)near(tr(X),2/3,'same positive branch weights');
+  nearM(oth[0],oth[1],'other rank-one branch identical');
+  const p1=sel.map(X=>tr(mm(E,X))),p2=sel.map(X=>tr(mm(E,sc(X,3/2)))),p3=sel.map((X,j)=>tr(mm(E,add(X,oth[j]))));
+  const coeff=[0,-1/2,11/6][i];
+  near(p1[0]-p1[1],2*eps*coeff,'unsubnormalized onward closure contrast');
+  near(p2[0]-p2[1],3*eps*coeff,'conditional selected onward closure contrast');
+  near(p3[0]-p3[1],2*eps*coeff,'unread all-outcome onward closure contrast');
+  if(i===2){near(p2[0]-p2[1],11/288,'chosen native P2 conditional gap');near(p3[0]-p3[1],11/432,'chosen native P2 all-outcome gap');}
+ }
+ counts.typeCompatibleQutritEventRelayControls=3;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
