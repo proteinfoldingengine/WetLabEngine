@@ -2639,4 +2639,63 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.oldNativeContinuationParityControls=48;
 }
 
+
+
+// Coherent original five-leg receiver, original exchange, original Fourier record and fixed second receiver.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ a2=z=>z[0]**2+z[1]**2,norm=v=>v.reduce((s,z)=>s+a2(z),0),
+ nearC=(a,b,msg)=>{near(a[0],b[0],msg);near(a[1],b[1],msg)},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),
+ Q0=out(basis(3,0),basis(3,0)),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ N=9*5*3,idx=(t,l,c)=>(t*5+l)*3+c,coord=i=>[Math.floor(i/15),Math.floor(i/3)%5,i%3],
+ tk=[1,7],tmp=(t,c)=>Array.from({length:N},(_,i)=>{let [ti,l,ci]=coord(i);return ti===t?legs[l][ci][c]:C()}),
+ oldR=v=>v.map((z,i)=>{let [t,l,c]=coord(i);return t===7&&c===0?v[idx(1,l,2)]:t===1&&c===2?v[idx(7,l,0)]:z}),
+ vec=(p,l)=>oldR(tmp(tk[l],p^l)),
+ tensorCross=(v,w,drop)=>{let dims=[9,5,3],keep=[0,1,2].filter(i=>i!==drop),dim=dims[keep[0]]*dims[keep[1]],result=Array.from({length:dim},()=>Array.from({length:dim},()=>C()));
+  for(let i=0;i<N;i++)for(let j=0;j<N;j++){let x=coord(i),y=coord(j);if(x[drop]!==y[drop])continue;
+   let k=x[keep[0]]*dims[keep[1]]+x[keep[1]],l=y[keep[0]]*dims[keep[1]]+y[keep[1]];
+   result[k][l]=add(result[k][l],mul(v[i],conj(w[j])));
+  }return result;},
+ port=(v,m)=>Array.from({length:9},(_,t)=>Array.from({length:3},(_,c)=>Array.from({length:5},(_,l)=>{
+   let theta=-2*Math.PI*m*l/5;return mul(v[idx(t,l,c)],C(Math.cos(theta)/Math.sqrt(5),Math.sin(theta)/Math.sqrt(5)))
+  }).reduce(add,C()))),
+ rowAct=(K,v)=>K.map(row=>row.reduce((s,z,j)=>add(s,mul(z,v[j])),C())),
+ prob=(K,rows)=>rows.reduce((s,row)=>s+norm(rowAct(K,row)),0),
+ frob2=M=>M.flat().reduce((s,z)=>s+a2(z),0);
+ nearM(legs.map(k=>mMul(dag(k),k)).reduce(mAdd),I3,'five-leg original receiver stack is isometry');
+ for(let p=0;p<2;p++){
+  let a=vec(p,0),b=vec(p,1);
+  near(norm(a),1,'original coherent initial component retained');near(norm(b),1,'original coherent second component retained');
+  nearC(a.reduce((s,z,i)=>add(s,mul(conj(z),b[i])),C()),C(),'coherent receiver and old exchange preserve orthogonal inputs');
+  let cross=[0,1,2].map(d=>tensorCross(a,b,d));
+  near(frob2(cross[0]),p?1:.5,'prior phase cross term survives exactly in old coherent record and carrier');
+  near(frob2(cross[1]),0,'old token and carrier without coherent entry label entirely phase blind');
+  near(frob2(cross[2]),0,'old token and entry label without carrier entirely phase blind');
+  for(let k=0;k<24;k++){
+   let phi=k*Math.PI/12,z=C(Math.cos(phi),Math.sin(phi)),psi=a.map((v,i)=>sc(add(v,mul(z,b[i])),Math.SQRT1_2)),
+   total=0;
+   for(let m=0;m<5;m++){
+    let rows=port(psi,m),mass=rows.reduce((s,r)=>s+norm(r),0),v=legs.map(K=>prob(K,rows)),baseA=port(a,m),baseB=port(b,m),
+       avg=legs.map(K=>(prob(K,baseA)+prob(K,baseB))/2);
+    near(v.reduce((s,x)=>s+x,0),mass,'all original fixed second receiver outcomes accounted per Fourier port');
+    total+=mass;
+    if(p===0)for(let j=0;j<5;j++)near(v[j],avg[j],'even phase retained globally but every old second stopped outcome phase blind after Fourier');
+    if(p===1&&m===0){
+      near(mass,1/5,'odd old Fourier constant port weight phase independent');
+      near(v[4],29/360-Math.cos(phi)/30,'old closure reads odd relational phase through actual coherent record');
+      near(v[3],13/360+Math.cos(phi)/30,'old K3 complement reads opposite phase contrast');
+      near(v[2],1/30,'old K2 remains phase blind in odd Fourier zero port');
+    }
+   }
+   near(total,1,'all coherent record Fourier outcomes retained and normalized');
+  }
+ }
+ counts.originalCoherentContinuationControls=48;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
