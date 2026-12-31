@@ -1371,4 +1371,40 @@ for(let strength of [.1,.5,1]){
  counts.intrinsicBinaryRecordSupportControls=16;
  }
 
+
+ // Online alternatives: permanent dark paths, complete abort accounting, existing early K2 herald.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ norm=A=>A.flat(2).reduce((s,x)=>s+x*x,0),
+ P0=[[0,0,0],[0,1,0],[0,0,1]],Q0=[[1,0,0],[0,0,0],[0,0,0]],
+ P1=[[1,-1,0],[-1,1,0],[0,0,2]],Q2=[[1,1,1],[1,1,1],[1,1,1]],K=mm(mm(Q2,P1),P0),
+ M=(A,s)=>A.map(r=>r.map(x=>x*s)),nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),
+ B3=vp.map(A=>A.map(r=>[0,...r]));
+ for(const A of [Q0,...B3]){near(A[2][0],0,'dark anchor stays dark');near(A[2][1],0,'dark active axis stays dark under forward full stopped instrument');}
+ for(const V of [vp,vm]){
+  for(const i of [1,3])near(norm(mm(K,V[i])),0,'first dark loss cannot fire early or later K2');
+  let L=0, E=0, S=0;for(const i of [0,2]){L+=norm(V[i]);E+=norm(V[i].slice(1));for(const j of [0,2])S+=norm(mm(vp[j],V[i].slice(1)));}
+  const values=[(72-L)/72,(L-E)/72,(36*E-S)/2592,S/2592],
+  expect=V===vp?[31/72,1/18,491/2592,841/2592]:[19/72,1/9,595/2592,1025/2592];
+  values.forEach((x,i)=>near(x,expect[i],'online coarse abort and retained weights'));
+  near(values.reduce((s,x)=>s+x,0),1,'complete rejection and live accounting');
+  let Eprob=0,Tbefore=0,Tafter=0;
+  for(const A of V){
+   Eprob+=norm(mm(K,A));
+   for(const B of vp){
+    let orig=mm(K,mm(B,A.slice(1))),early=mm(K,mm(B,mm(K,A).slice(1)));
+    nearM(early,M(orig,2),'scaled integer early K2 factor');
+    Tbefore+=norm(orig);Tafter+=norm(early);
+   }
+  }
+  near(Eprob/(2*36**2),V===vp?5/54:7/54,'original early K2 occurrence probability');
+  near(Tbefore/(2*216**2),V===vp?25/486:35/486,'original terminal weight');
+  near(Tafter/(2*1296**2),V===vp?25/4374:35/4374,'early-herald new terminal weight');
+ }
+ near((1/108)/9,1/972,'early K2 route exact conclusive joint probability');
+ counts.onlineDarkRecordControls=2;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
