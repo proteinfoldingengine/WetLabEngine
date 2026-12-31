@@ -1341,4 +1341,34 @@ for(let strength of [.1,.5,1]){
  counts.sameCarrierExchangePhaseControls=576;
  }
 
+
+ // Terminal old K2 intrinsically narrows the two full stopped records to two binary records.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),P0=[[0,0,0],[0,1,0],[0,0,1]],P1=[[1,-1,0],[-1,1,0],[0,0,2]],Q2=[[1,1,1],[1,1,1],[1,1,1]],K2=mm(mm(Q2,P1),P0),
+ gcd=(a,b)=>b===0n?(a<0n?-a:a):gcd(b,a%b),
+ rank=A=>{let X=A.map(r=>r.map(BigInt)),z=0;for(let c=0;c<X[0].length&&z<X.length;c++){let k=X.findIndex((r,i)=>i>=z&&r[c]!==0n);if(k<0)continue;[X[z],X[k]]=[X[k],X[z]];for(let i=z+1;i<X.length;i++)if(X[i][c]!==0n){let a=X[z][c],b=X[i][c];X[i]=X[i].map((v,j)=>v*a-X[z][j]*b);let g=X[i].reduce((s,x)=>gcd(s,x),0n);if(g!==0n)X[i]=X[i].map(x=>x/g);}z++;}return z;},
+ U=V=>V.flatMap(A=>vp.map(B=>mm(B,A.slice(1)))),F=U(vp),R=U(vm),flat=A=>A.map(M=>M.flat()),joint=(F,R)=>F.map((x,i)=>[...x.flat(),...R[i].flat()]),
+ X=joint(F,R),f=F.map(A=>mm(K2,A)),r=R.map(A=>mm(K2,A)),Y=joint(f,r);
+ near(rank(flat(F)),5,'exact forward full pointer rank');near(rank(flat(R)),6,'exact reversed full pointer rank');near(rank(X),9,'exact common intact pointer rank');
+ near(rank(flat(f)),1,'forward selected record rank');near(rank(flat(r)),2,'reverse selected record rank');near(rank(Y),2,'common selected record rank');
+ const orbit=A=>{let s=0;for(let i=0;i<4;i++)for(let j=i;j<4;j++)s+=rank(i===j?[A[4*i+j]]:[A[4*i+j],A[4*j+i]]);return s;};
+ near(orbit(X),11,'unselected common phase gauge pointer orbit dimension');near(orbit(Y),4,'selected common phase gauge pointer orbit dimension');
+ const v=[2,1],u=[-1,1];
+ let n=0;for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+  const idx=4*i+j,ii=i===0?0:i===2?1:-1,jj=j===0?0:j===2?1:-1;
+  const a=ii<0||jj<0?0:8*v[ii]*v[jj],b=ii<0||jj<0?0:8*u[ii]*v[jj];
+  for(let k=0;k<3;k++){near(f[idx][k][0],0,'forward first-input zero');near(f[idx][k][1],a,'factorized two binary record forward');near(r[idx][k][0],b,'factorized reverse first input');near(r[idx][k][1],a,'factorized reverse second input');}
+  if(ii>=0&&jj>=0)n++;
+ }
+ near(n,4,'only four histories survive terminal K2');
+ const norm2=A=>A.flat(2).reduce((s,x)=>s+x*x,0);
+ near(norm2(f)/2/216**2,25/486,'unresolved terminal K2 forward weight');
+ near(norm2(r)/2/216**2,35/486,'unresolved terminal K2 reverse weight');
+ near((2/7)*(1-1/10)/2,9/70,'conditional reverse antisymmetric port');
+ near(35/486*9/70,1/108,'unconditional same prior certificate');
+ counts.intrinsicBinaryRecordSupportControls=16;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
