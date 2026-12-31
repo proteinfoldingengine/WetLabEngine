@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "isometry": 2,
+    "projector": 2,
+    "rank": 2,
+    "selfAdjoint": 2,
+    "unequalFixedProjections": 1,
+    "complexConjugation": 1,
+    "single": 4,
+    "singleFormula": 4,
+    "pair": 16,
+    "pairFormula": 16,
+    "tripleFormula": 64,
+    "tripleConjugation": 64,
+    "properRotation": 64,
+    "orientationReject": 1,
+    "simultaneousSectorRelabel": 24,
+    "planarIsometry": 1,
+    "planarMirror": 1,
+    "stationaryDensity": 1,
+    "unitary": 1,
+    "matrixUnitRecovery": 64,
+    "identityPointwise": 64
+  },
+  "firstTripleNumerator": [
+    32,
+    64
+  ],
+  "reflectedTripleNumerator": [
+    32,
+    -64
+  ],
+  "denominator": 4096,
+  "interpretation": "formal distinction only; no occurrence"
+}
