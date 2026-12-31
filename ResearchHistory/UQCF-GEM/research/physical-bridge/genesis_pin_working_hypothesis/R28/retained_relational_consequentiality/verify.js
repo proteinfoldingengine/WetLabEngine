@@ -668,4 +668,53 @@ for(let strength of [.1,.5,1]){
  counts.fullFineSignHistories=histories;counts.allOrderSignMomentControls=momentChecks;
 }
 
+
+
+// Full fine ray law: exact Haar tensor score insertion, universal unread-gap
+// scale and a collective fourth-order relation invisible to all pair scores.
+{
+ const d=4,pauli=[[[C(1),C()],[C(),C(1)]],sig([1,0,0]),sig([0,1,0]),sig([0,0,1])],
+ kron=(A,B)=>A.flatMap(row=>B.map(br=>row.flatMap(x=>br.map(y=>mul(x,y))))),
+ J=kron(pauli[0],pauli[0]),A=kron(pauli[1],pauli[3]),B=kron(pauli[1],pauli[0]),F=kron(pauli[2],pauli[3]),G=kron(pauli[2],pauli[0]),
+ perm=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+ const trace=X=>X.reduce((s,row,i)=>add(s,row[i]),C()),zero=()=>J.map(row=>row.map(()=>C()));
+ const timesC=(X,z)=>X.map(row=>row.map(x=>mul(x,z)));
+ const matrixClose=(X,Y,msg)=>X.forEach((row,i)=>row.forEach((x,j)=>{near(x[0],Y[i][j][0],msg);near(x[1],Y[i][j][1],msg)}));
+ const haar3=(i1,i2,i3,j1,j2,j3)=>perm.reduce((n,p)=>n+([i1,i2,i3].every((x,i)=>x===[j1,j2,j3][p[i]])?1:0),0)/(d*(d+1)*(d+2));
+ function independentQ3(X,R){
+  const Y=zero();
+  for(let i=0;i<d;i++)for(let j=0;j<d;j++)for(let a=0;a<d;a++)for(let b=0;b<d;b++)for(let k=0;k<d;k++)for(let l=0;l<d;l++){
+   const w=haar3(b,i,l,a,k,j);
+   if(w)Y[i][j]=add(Y[i][j],sc(mul(X[a][b],R[k][l]),w));
+  }
+  return Y;
+ }
+ let tested=0;
+ for(const eta0 of [.02,.1,.5,.8,1]){
+  const bb=Math.sqrt(1-eta0),cc=Math.sqrt(1+3*eta0)-bb,
+  la=1-cc**2/5,L=bb*cc/20+cc**2/120,M=cc**2/120,g=eta0/5;
+  near(2*L+4*M,g,'trace-score coefficient');
+  const apply=(X,R)=>mAdd(mSc(mAdd(mMul(X,R),mMul(R,X)),L),mSc(mAdd(timesC(X,trace(R)),timesC(J,trace(mMul(X,R)))),M));
+  for(const X of [A,B,F,G])for(const R of [mSc(J,.25),A,B,F,G,mSc(mAdd(J,mSc(G,.3)),.25)]){
+   const direct=mAdd(mSc(mAdd(mMul(X,R),mMul(R,X)),bb*cc/20),mSc(independentQ3(X,R),cc**2));
+   matrixClose(apply(X,R),direct,'independent Haar tensor integral agrees');tested++;
+  }
+  for(const X of [A,B,F,G])for(const Y of [A,B,F,G]){
+   const t=trace(mMul(X,Y))[0];near(t,X===Y?4:0,'orthogonal native score modes');
+   for(const gap of [0,1,3,8]){
+    const R=apply(X,mSc(J,.25)),U=mSc(R,la**gap);
+    near(trace(apply(Y,U))[0],la**gap*g*g*t/4,'one-scale full-score two-point moment');
+   }
+  }
+  for(const gaps of [[0,0,0],[1,0,2],[3,2,1]]){
+   const evolve=(R,n)=>mAdd(mSc(R,la**n),timesC(J,sc(trace(R),(1-la**n)/4)));
+   const path=xs=>trace(xs.reduce((R,X,i)=>apply(X,i?evolve(R,gaps[i-1]):R),mSc(J,.25)))[0];
+   near(path([A,B,F,G]),4*g*g*L*L*la**gaps.reduce((a,b)=>a+b,0),'nonzero collective four-score moment');
+   near(path([A,F,B,G]),0,'reordering removes collective four-score moment');
+  }
+ }
+ near(4*.1*.1*(Math.sqrt(.5)*(Math.sqrt(2.5)-Math.sqrt(.5))/20+(Math.sqrt(2.5)-Math.sqrt(.5))**2/120)**2,1/18000,'half-strength collective fourth moment');
+ counts.independentHaarTensorMapControls=tested;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
