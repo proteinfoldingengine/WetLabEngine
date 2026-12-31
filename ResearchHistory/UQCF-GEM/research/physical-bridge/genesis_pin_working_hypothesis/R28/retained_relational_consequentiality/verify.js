@@ -2911,4 +2911,45 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
 }
 
 
+
+
+// Exact operational read completeness on the six-dimensional original even phase-family support.
+{
+ // Columns are the six integer branch-amplitude support directions (scaled from the preceding coherent stack by 12 sqrt(2)).
+ const columns=[
+  [[0,12]],[[7,2],[8,-2],[17,-2],[18,2]],[[7,2],[9,-2],[17,-2],[19,2]],
+  [[7,2],[9,4],[17,-2],[19,-4]],[[6,3],[8,-3],[21,3],[23,-3]],[[6,3],[9,3],[21,3],[24,3]]
+ ].map(v=>Array.from({length:25},(_,i)=>v.find(([j])=>j===i)?.[1]||0));
+ // Verify integer columns independently from actual original integer legs (6 K) and post-exchange even source.
+ const K=[[[6,0,0],[0,0,0],[0,0,0]],[[0,3,0],[0,3,0],[0,0,0]],[[0,0,2],[0,0,2],[0,0,2]],[[0,-3,-2],[0,0,0],[0,0,0]],[[0,0,0],[0,3,-2],[0,0,4]]];
+ let actual=[Array.from({length:25},(_,i)=>i===0?12:0)];
+ for(let [token,cs] of [[0,[0,1,2]],[1,[0,1]]])for(let c of cs){
+   actual.push(Array.from({length:25},(_,l)=>{let i=Math.floor(l/5),j=l%5;return token===0?((i===1?1:i===3?-1:0)*K[j][c][2]):((i===1||i===4?1:0)*K[j][c][1])}));
+ }
+ for(let i=0;i<6;i++)for(let j=0;j<25;j++)near(actual[i][j],columns[i][j],'read completeness support exactly from inherited source Kraus amplitudes');
+ // Polynomial in primitive fifth root, with exponent modulo five. Fourier normalization omitted as nonzero common effect factor.
+ const addP=(a,b)=>a.map((x,i)=>x+b[i]),neg=a=>a.map(x=>-x),conj=a=>[a[0],a[4],a[3],a[2],a[1]],
+ mulP=(a,b)=>Array.from({length:5},(_,k)=>a.reduce((s,x,i)=>s+x*b[(k-i+5)%5],0)),
+ poly=()=>[0,0,0,0,0],roots=[];
+ const desc=[];for(let k=0;k<6;k++){desc.push([k,k,0]);for(let l=k+1;l<6;l++)desc.push([k,l,0],[k,l,1]);}
+ const nulls=[{10:1},{12:-3,20:2,21:1},{13:-1,15:-2,22:1}];
+ for(let a=0;a<2;a++)for(let b=0;b<2;b++)for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+  let q=columns.map(s=>{let r=poly();for(let l=0;l<25;l++){let m=Math.floor(l/5),n=l%5;if((!a&&m!==i)||(!b&&n!==j))continue;let k=((a?-m*i:0)+(b?-n*j:0))%5;r[(k+5)%5]+=s[l];}return r;});
+  let terms=desc.map(([k,l,im])=>{let z=mulP(q[k],conj(q[l]));return im?addP(z,neg(conj(z))):addP(z,conj(z));});
+  for(let ns of nulls){let r=poly();for(let [i,v] of Object.entries(ns))r=addP(r,terms[i].map(x=>x*v));test(r.every(x=>x===r[0]),'exact fifth-root polynomial upper-rank null witness');}
+  roots.push(terms);
+ }
+ const P=101,mod=x=>((x%P)+P)%P,pow=(x,n)=>{let y=1;for(let i=0;i<n;i++)y=mod(y*x);return y},zeta=pow(2,20),ii=pow(2,25),inv=x=>pow(mod(x),99),ev=poly=>mod(poly.reduce((s,x,i)=>s+x*pow(zeta,i),0));
+ test(zeta!==1&&pow(zeta,5)===1&&mod(ii*ii)===100,'finite-field primitive fifth and fourth roots exact');
+ const rows=roots.map(terms=>terms.map((v,i)=>mod(ev(v)*inv(2)*(desc[i][2]?inv(ii):1))));
+ function rank(A){let M=A.map(r=>r.slice()),n=M.length,p=0;for(let c=0;c<36&&p<n;c++){let k=M.findIndex((r,i)=>i>=p&&r[c]);if(k<0)continue;[M[k],M[p]]=[M[p],M[k]];let v=inv(M[p][c]);M[p]=M[p].map(x=>mod(x*v));for(let i=p+1;i<n;i++){let t=M[i][c];M[i]=M[i].map((x,j)=>mod(x-t*M[p][j]));}p++;}return p;}
+ near(rank(rows),33,'exact modular lower certificate original four joint record bases rank 33');
+ const extra=[[0,6,1],[7,8,0],[7,8,1]];
+ for(let [a,b,q] of extra){let z=columns.map(s=>[s[a]+(q?0:s[b]),q?-s[b]:0]);
+  rows.push(desc.map(([k,l,im])=>mod(im?z[k][1]*z[l][0]-z[k][0]*z[l][1]:z[k][0]*z[l][0]+z[k][1]*z[l][1])));
+ }
+ near(rank(rows),36,'three existing type coherent ports complete all Hermitian reads on original six-support state');
+ counts.sourceReadCompleteness={oldProductBases:33,withThreeOldCoherentPorts:36};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
