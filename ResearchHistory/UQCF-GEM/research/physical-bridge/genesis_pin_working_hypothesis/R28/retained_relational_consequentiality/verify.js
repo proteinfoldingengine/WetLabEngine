@@ -136,4 +136,17 @@ for(let i=0;i<oriented.length;i++){
 near((1-lambda)/2,.07639320225002105,'one unread weak occurrence complement mass');
 near((1-lambda**2)/2,.14111456180001686,'two unread weak occurrences complement mass');
 
+
+// Intrinsic complement: one rank-one conditional filter is blind after renormalization;
+// symmetric two-ray word transfers the two source weights with equal amplitudes.
+const transfer=b*c/2,transferDensity=transfer*transfer,wordDensity=b*b*((b+c/2)**2+(c/2)**2);
+near(transferDensity,.0954915028125263,'symmetric word complementary density');
+near(wordDensity,.75,'symmetric full word cumulative density');
+near(transferDensity/wordDensity,.127322003750035,'conditional selected complement mass');
+const weights=deltas[3].map(x=>(1+x)/2);
+for(let i=0;i<weights.length;i++)for(let j=i+1;j<weights.length;j++){
+ const pi=w=>w*transferDensity/(w*transferDensity+(1-w)*transferDensity);
+ near(Math.abs(pi(weights[i])-pi(weights[j])),Math.abs(weights[i]-weights[j]),'equal-amplitude complementary filter preserves source distance');
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
