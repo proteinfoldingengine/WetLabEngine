@@ -156,6 +156,10 @@ The original selective-retention issue also becomes precise: coarse pair parity 
 
 This isolates a genuine physical resource cost and a source-specific mathematical route to meet it, rather than granting a separately prepared Bell pair. Physical repeated guard access, resource consumption, native pairing/operation selection and initiation remain unproved.
 
+### R. The original shared qutrit gives an exact controlled parity operation (§79)
+
+[The original mediator construction](https://github.com/proteinfoldingengine/WetLabEngine/blob/7d8882731b31579661d4237d4224cb3239086483/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) connects PR358 joint exchange with PR348's actual P0/P1 projector normals. Two exchange-sign echoes and a conjugated old exchange synthesize a positive controlled carrier transposition on the full original 27-dimensional space, using the existing third carrier axis rather than a new resource. On the explicit old binary block, the original Q0 sharp carrier read and coherent uncompute give exactly nondisturbing relational parity. The actual old N1 source is entirely silent; N2 yields an 8.9223 percentage-point change in the original Q0 entry outcome while K2 remains blind. Coherent sign availability, typed binding and post-read return are not yet derived. The old receiver's entry abort is not physical initiation or constructive closure.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -167,10 +171,10 @@ This isolates a genuine physical resource cost and a source-specific mathematica
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test whether an actual original shared mediator or retained quantum correlation supplies the unique coherent nondisturbing parity interaction. The nontrivial permissible record is now mathematically determined for two labels, but that does not compel an occurrence or select a subsequent partner.
+The next investigation should test whether the actual existing coherent guard and nonterminal record interface supply the two exact projector signs and a parity-preserving return. The old shared carrier can now implement the relevant gate conditionally; the native calls, binding and initiation remain open.
 
 ## 4. Evidence and scientific interpretation
 
-The current independent mathematical paper and verification program at the pinned commit above contain the source formulas, adverse controls, exact proofs and reproducible matrix checks; the cumulative verifier returned PASS (540,627 assertions, maximum residual 1.77×10⁻¹⁴) on exact GitHub readback. Numerical verification is not the historical Python runtime replay and is not independent peer review. Each section includes a supplied-premise ledger. The older source claims and newer connections are intentionally distinguished so a reviewer can reproduce the chain without attributing a new result to an older paper or treating a historical conditional construction as an established physical law.
+The current independent mathematical paper and verification program at the pinned commit above contain the source formulas, adverse controls, exact proofs and reproducible matrix checks; the cumulative verifier returned PASS (1,636,225 assertions, maximum residual 1.77×10⁻¹⁴) on exact GitHub readback. Numerical verification is not the historical Python runtime replay and is not independent peer review. Each section includes a supplied-premise ledger. The older source claims and newer connections are intentionally distinguished so a reviewer can reproduce the chain without attributing a new result to an older paper or treating a historical conditional construction as an established physical law.
 
 The potential scientific significance for Genesis Pin is the connection of geometry, coherent retention, phase compatibility, and an existing informational consumer. If that last coherent branch identity can be derived from the native informational law, the existing transformations may explain part of how a retained distinction becomes consequential without importing a new actor or phase calibration. This remains a research hypothesis, not a demonstrated explanation of gravity, time, or the origin of the universe.
