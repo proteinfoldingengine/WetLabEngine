@@ -2463,4 +2463,66 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.parityResourceControls=24;
 }
 
+
+
+// Actual old PR358 exchange and original two projector signs synthesize controlled parity without an added qutrit.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],
+ idx=(a,b,c)=>(3*a+b)*3+c,I3=id(3),I27=id(27),a=idx(2,1,0),b=idx(0,1,2),ap=idx(2,1,1),
+ g=basis(27,a).map((v,i)=>sc(add(v,sc(basis(27,b)[i],-1)),Math.SQRT1_2)),
+ R=mSub(I27,mSc(out(g,g),2)),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=[C(1/Math.sqrt(3)),C(1/Math.sqrt(3)),C(1/Math.sqrt(3))],
+ F3=mSub(I3,mSc(out(n1,n1),2)),D3=mSub(I3,mSc(out(basis(3,0),basis(3,0)),2)),
+ lift=M=>I27.map((r,i)=>r.map((v,j)=>Math.floor(i/3)===Math.floor(j/3)?M[i%3][j%3]:C())),
+ F=lift(F3),D=lift(D3),
+ E=[R,D,R,D].reduce(mMul),T=[R,F,R,F,R].reduce(mMul),L=[E,F,E,F].reduce(mMul),U=mMul(L,T),
+ perm=i=>i===a?ap:i===ap?a:i,
+ want=I27.map((r,i)=>r.map((_,j)=>C(+(i===perm(j)))));
+ nearM(U,want,'actual exchange and old P0/P1 signs give exact full 27D controlled carrier swap');
+ for(let i=0;i<27;i++)for(let j=0;j<27;j++){
+  near(E[i][j][0],i===j?(i===a||i===b?-1:1):0,'exchange sign echo selects its two old exchanged vectors');
+  near(T[i][j][0],i===perm(j)?(j===a||j===ap?-1:1):0,'old reflected exchange conjugate gives controlled signed swap');
+  near(L[i][j][0],i===j?(i===a||i===ap?-1:1):0,'paired echoes cancel shared line and correct conditional swap sign');
+ }
+ nearM(mMul(dag(U),U),I27,'controlled swap unitarity and no extra dimension');
+ // Both data bits are retained: sharp old Q0 on carrier after the controlled swap, then uncompute.
+ const Q=lift(out(basis(3,0),basis(3,0))),M=mMul(mMul(U,Q),U),
+ code=[idx(0,1,0),idx(0,1,1),idx(2,1,0),idx(2,1,1)];
+ for(let i=0;i<4;i++)for(let j=0;j<4;j++)near(M[code[i]][code[j]][0],i===j&&((i>>1)===(i&1))?1:0,'old carrier Q0 read and uncompute equals exact parity on typed old binary block');
+ for(let k=0;k<24;k++){
+  let z1=C(Math.cos(k*.19),Math.sin(k*.19)),z2=C(Math.cos(k*.37),Math.sin(k*.37)),
+  X=z=>[[C(),conj(z)],[z,C()]],x=X(z1),y=X(z2),r=I27.map(row=>row.map(()=>C()));
+  for(let i=0;i<4;i++)for(let j=0;j<4;j++)r[code[i]][code[j]]=sc(add(C(+(i===j)),mul(x[i>>1][j>>1],y[i&1][j&1])),.25);
+  const N=mSub(I27,M),rout=mAdd(mMul(mMul(M,r),M),mMul(mMul(N,r),N));
+  nearM(rout,r,'actual old full gate parity read preserves the full sign-unread relational family on typed code');
+ }
+ // Genuine archived weak-ray preparation: focus N1 has no A=u,B=x support; N2 does.
+ const rho=[[C(),C(),C()],[C(),C(9/14),C(-Math.sqrt(12)/14)],[C(),C(-Math.sqrt(12)/14),C(5/14)]],
+ X=I3.map((row,i)=>row.map((_,j)=>C(+(i===(j===0?1:j===1?0:j))))),
+ p0=mSub(I3,out(basis(3,0),basis(3,0))),p1=mSub(I3,out(n1,n1)),p2=mSub(I3,out(n2,n2)),
+ legs=[mSub(I3,p0),mMul(mSub(I3,p1),p0),[mSub(I3,p2),p1,p0].reduce(mMul),[mSub(I3,p0),p2,p1,p0].reduce(mMul),[p0,p2,p1,p0].reduce(mMul)],
+ redC=R=>I3.map((row,i)=>row.map((_,j)=>Array.from({length:9},(_,k)=>R[3*k+i][3*k+j]).reduce(add,C()))),
+ redT=R=>id(9).map((row,i)=>row.map((_,j)=>[0,1,2].map(c=>R[3*i+c][3*j+c]).reduce(add,C()))),
+ weights=s=>legs.map(k=>trace(mMul(mMul(k,s),dag(k)))[0]);
+ for(let [q,w] of [[n1,0],[n2,4/27]]){
+  let Qq=out(q,q),K=mSc(mAdd(I3,Qq),Math.SQRT1_2),raw=mMul(mMul(K,rho),dag(K)),den=trace(raw)[0],s=mSc(raw,1/den),
+  phi=mSc(mSub(mSc(Qq,6),I3),1/(3*Math.sqrt(3))).flat(),
+  r=I27.map((row,i)=>row.map((_,j)=>mul(mul(phi[Math.floor(i/3)],conj(phi[Math.floor(j/3)])),s[i%3][j%3]))),
+  newr=mMul(mMul(U,r),dag(U)),newc=redC(newr),expected=mAdd(mSc(s,1-w),mSc(mMul(mMul(X,s),X),w)),
+  actual=weights(newc),old=weights(s);
+  near(phi[7][0]**2,w,'actual old token control-role weight');
+  nearM(newc,expected,'actual paired source carrier consequence is exact control-weighted old swap');
+  near(actual[0]-old[0],w*(s[1][1][0]-s[0][0][0]),'old Q0 receiver detects control-mediated carrier change');
+  near(actual[2]-old[2],0,'old K2 receiver blind to new carrier-axis recoding');
+  near(actual.reduce((s,x)=>s+x,0),1,'all original stopped receiver possibilities complete');
+  if(w===0)nearM(newr,r,'old N1 actual focus entirely idle under controlled swap');
+  else {test(Math.abs(actual[0]-old[0])>1e-3,'actual N2 paired source gives nonzero old Q0 change');nearM(redT(r),out(phi,phi),'initial old token pure');}
+  counts.oldControlledParityRawSource=counts.oldControlledParityRawSource||[];
+  counts.oldControlledParityRawSource.push({w,den,carrierBefore:s.map((r,i)=>r[i][0]),carrierAfter:newc.map((r,i)=>r[i][0]),oldWeights:old,newWeights:actual});
+ }
+ counts.oldControlledParityControls=24;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
