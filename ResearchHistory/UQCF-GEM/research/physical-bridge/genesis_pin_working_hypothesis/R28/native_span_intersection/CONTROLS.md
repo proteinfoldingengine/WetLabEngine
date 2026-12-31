@@ -1,0 +1,7 @@
+# Controls and limitations
+- Test each of six pairs using all 24 orientation-preserving signed permutation matrices in the second block; nonzero counts 15,21,15,15,15,15. No claim this exhausts SO(3).
+- Direct 6x6 rank six confirms each selected determinant; all 48 signed role permutations in one face per pair retain rank (288). Paired simultaneous sign reversal is physically silent for unordered dichotomy classes; linear span invariant.
+- Positive control T=S=I: all 24 tested proper rotations retain nonzero intersection; analytic eigenvalue argument for all SO(3). Opposite orientation T=I,S=-I gives full separation; anisotropy T=diag(1,1,2), S=diag(-1,-1,1) also gives full separation. These controls test the necessity of both exceptional-case conditions.
+- Exact selected rho equality, unitary lift and trace cyclicity establish local words of any length. Explicit words of lengths 1..3 independently test matrix representation; full mixed words need not match across completions.
+- Initial verifier ran into unevaluated complex polynomial equality, recorded as failed; after expanding the same equality it passed. Replayed twice with identical bytes. One author runtime; no independent Grok reproduction yet. Scope commit preceded executable census; SVD idea explored before scope. Not a numbered stage.
+- Fixed complete joint family permits a permanent assignment with its exact operator identities and every joint moment; identity channel preserves arbitrary quantum data. No occurrence conclusion.
