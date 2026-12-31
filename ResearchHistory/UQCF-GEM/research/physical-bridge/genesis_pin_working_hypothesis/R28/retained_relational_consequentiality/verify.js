@@ -2223,4 +2223,41 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.signedGuardFourierControls=1152;
 }
 
+
+// Same-occurrence original raw ray: carrier sharp branch steers physical Fourier-basis record.
+{
+ const C0=C(),C1=C(1),I2=[[C1,C0],[C0,C1]],ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),
+ cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ abs2=z=>z[0]**2+z[1]**2,inner=(v,w)=>v.reduce((s,x,i)=>add(s,mul(conj(x),w[i])),C()),
+ norm2=v=>v.reduce((s,x)=>s+abs2(x),0),nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],s);near(v[1],B[i][j][1],s);})),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C());
+ // Coherent state with record rows (live,idle), old carrier columns (live,anchor).
+ for(let k=0;k<24;k++)for(let p of [.1,.2,.3,.4,.5,2/3,.8,.9]){
+   let q=1-p,z=ph(k*Math.PI/12),D=[[C(Math.sqrt(p)),C0],[C0,sc(z,Math.sqrt(q))]],
+   Di=[[C(1/Math.sqrt(p)),C0],[C0,sc(conj(z),1/Math.sqrt(q))]],
+   n=[C(Math.sqrt(p)),C(Math.sqrt(q))],m=[C(Math.sqrt(q)),C(-Math.sqrt(p))],Q=out(n,n),P=out(m,m),
+   B=mMul(mMul(D,Q),Di),F=mMul(mMul(D,P),Di),plus=[C(p),sc(z,q)],minus=[C(Math.sqrt(p*q)),sc(z,-Math.sqrt(p*q))];
+   // Local carrier branch on this pair equals exact pointer action B or F on same physical state.
+   nearM(mMul(B,D),mMul(D,Q),'actual sharp carrier branch mirrors relational pointer operation');
+   nearM(mMul(F,D),mMul(D,P),'actual complementary carrier branch mirrors pointer operation');
+   nearM(mMul(B,B),B,'mirrored branch an idempotent on occupied pointer support');
+   near(norm2(plus),p*p+q*q,'conditional old Qn probability');near(norm2(minus),2*p*q,'conditional old Pn probability');
+   let s1=plus.map(v=>sc(v,1/Math.sqrt(norm2(plus)))),s2=minus.map(v=>sc(v,1/Math.sqrt(norm2(minus))));
+   near(abs2(inner(s1,s2)),(2*p-1)**2/(2*(p*p+q*q)),'old source phase record conditional overlap');
+   let normB=B.flat().reduce((s,z)=>s+abs2(z),0);near(normB,2*(p*p+q*q),'mirrored rank-one projector squared operator norm');
+   const d1=out(s1,s1),d2=out(s2,s2);
+   if(p===.5){
+     nearM(B,d1,'balanced original N1 exact sharp pointer Fourier projector');
+     nearM(F,d2,'balanced original N1 exact complementary pointer Fourier projector');
+     nearM(mAdd(d1,d2),I2,'balanced same-source pointer reference orthogonal complete basis');
+     near(Math.sqrt(1-abs2(inner(s1,s2))),1,'balanced coherent same occurrence record states perfectly distinguishable');
+     near(d1[0][0][0]-d2[0][0][0],0,'balanced dephased record states identical diagonals');
+   }
+   if(p===2/3){near(normB,10/9,'raw N2 tilted mirror is noncontractive');near(abs2(inner(s1,s2)),1/10,'raw N2 conditional phase rays not orthogonal');near(Math.abs(d1[0][0][0]-d2[0][0][0]),.3,'raw N2 dephased output contrast');}
+   // Same original guard phase covariantly rotates every conditional pointer record; no separate phase frame.
+   let W=[[C1,C0],[C0,z]],Qpure=out([C(p),C(q)],[C(p),C(q)]);nearM(out(plus,plus),mMul(mMul(W,Qpure),dag(W)),'source-generated reference tracks same guard phase');
+ }
+ counts.sameOccurrenceFourierReferenceControls=192;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
