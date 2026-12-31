@@ -3324,3 +3324,62 @@ Summing over either port removes the phase term exactly because sum A_m=sum B_n=
 **Premise ledger:** DERIVED: original second coherent receiver creates nonzero old outcome-pair phase coherence for the formerly silent even source; exact 1/3 phase trace-distance retention for the pair after discarding token and carrier; explicit existing Fourier probabilities resolving both quadratures; each old record marginal blind and all productive third stopped outcomes blind to this phase. CONDITIONAL: original typed source binding and actual old coherent stacks, historical R between them, retention/coherent read of their two successive outcome registers, same original Fourier frame. RULED OUT: a new carrier mechanism is mathematically needed to expose the even phase; one coherent outcome record alone already owns the revived distinction; classical separate record marginals automatically recover it. NOT_DERIVED: native execution and physical record-capacity generation/retention. Next: examine whether the original history algebra or retained-continuation relation itself supplies the two coherent outcomes with the needed joint accessibility, and whether one existing outcome instead of two can preserve this distinction through exact continuation without an external record. Avoid assuming a new history register as the solution.
 
 **Verification:** 24 complete phase settings, all 25 paired old Fourier outcomes and all five optional third receiver branches, exact coefficients and marginal-blind controls. Cumulative 1,992,228 assertions PASS, maximum residual 1.77×10⁻¹⁴. Original source inspected; no independent peer review or historical runtime replay.
+
+
+## 84. Consequential retention has an exact coherent-capacity cost in the original source (2026-12-31 16:30 UTC)
+
+Sec.83 showed that a second original coherent stopped continuation transfers a previously silent distinction into the joint relationship of its two outcome records. Is that coherent capacity genuinely required, or could the full original process be realized in one existing five-label record? Test the actual [PR365 five-leg instrument](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py) and [PR358 exchange](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py). The [original record_dilation.kraus_span_rank](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0ce50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/record_dilation.py) supplies the same mathematical rank criterion. Use exactly the original operators rather than counting all 25 possible outcome histories as if they were linearly independent.
+
+### Exact minimum record dimension, determined by the existing joint relationships
+
+In the original z,x,u coordinates the five scaled Kraus amplitudes 6K_l are
+
+    [[6,0,0],[0,0,0],[0,0,0]]
+    [[0,3,0],[0,3,0],[0,0,0]]
+    [[0,0,2],[0,0,2],[0,0,2]]
+    [[0,-3,-2],[0,0,0],[0,0,0]]
+    [[0,0,0],[0,3,-2],[0,0,4]].
+
+Let L_i=I_token tensor K_i, R the original 27-dimensional exchange, and E the chosen input code inclusion. The two original continuations with intervening old exchange have 25 actual Kraus amplitudes L_j R L_i E. Without the exchange the comparison controls are L_j L_i E. For any finite-dimensional completely positive map, its Choi matrix is the sum of the outer products of its vectorized Kraus amplitudes, hence its rank is exactly the span rank of those amplitudes. Every pure coherent dilation preserving that ENTIRE input-output channel requires an outcome Hilbert space of dimension at least this rank, and the rank is attainable by linear Kraus compression. This counts physical record capacity rather than nominal numbers of histories.
+
+No floating-point rank tolerance was used: multiply the amplitudes by 36, form the integer matrix of vectorized amplitudes, and perform exact fraction-free elimination. Here are the exact ranks:
+
+| Original input support | One old stack | Two old stacks, no exchange | Two old stacks, old exchange |
+|---|---:|---:|---:|
+| Full token + carrier (27 dimensions) | 5 | 6 | 19 |
+| Fixed old dual marker B=x (9 dimensions) | 5 | 6 | 19 |
+| B=x, token A in z,u; full carrier (6 dimensions) | 5 | 6 | 19 |
+| Original typed two-binary-role code (4 dimensions) | 3 | 3 | 10 |
+| Even conditional parity span (2 dimensions) | 3 | 3 | 6 |
+| Odd conditional parity span (2 dimensions) | 3 | 3 | 5 |
+
+The two old stacks without the exchange remain compressible to a three-dimensional record on the typed code, even if one keeps all subsequent outcomes coherent. When the existing exchange links the records, the exact cost increases, and it is different for the two informational relationships. In particular the previously silent even-sector phase recovered in Sec.83 requires a record of dimension SIX to reproduce the entire original two-stack/exchange channel on its complete even span. The odd one requires FIVE. Thus one old five-label record cannot exactly carry the former process while retaining the same arbitrary-input output transformation; it can carry the latter. On the joint parity code the necessary dimension is TEN. The full original accessible token/carrier support needs NINETEEN, not 25.
+
+The numerical distinction is not a threshold artifact or simply an extra dimension attached to the word "history." It is derived from the amplitudes of the original process; removing the old exchange gives the exact smaller ranks. As a stronger finite check, the even code's normalized Choi state has exactly six supported rows, and its nonzero block is
+
+    1/2592 *
+    [[1296,0,0,0,0,0],
+     [0,144,72,72,54,0],
+     [0,72,144,-72,0,-54],
+     [0,72,-72,360,0,108],
+     [0,54,0,0,324,162],
+     [0,0,-54,108,162,324]].
+
+Its smallest eigenvalue lies strictly between 0.0126 and 0.0127; exact positive leading principal minors certify the lower bound and a negative shifted determinant certifies the upper bound. Numerical value 0.0126725034260. Every five-dimensional pure-record approximation gives a normalized Choi state of rank at most five. The projection onto its orthogonal support complement witnesses trace distance at least the smallest nonzero eigenvalue of the original rank-six state: greater than 1.26%. This is an exact operational lower bound for reproducing the full even-code quantum channel (with its normalized Choi comparison), not a claim about a particular laboratory error rate.
+
+There are important limits. If only a single preselected phase state, a restricted distribution, or one extracted phase bit is required, fewer record dimensions may be enough. The bound requires preserving the complete original two-dimensional quantum input span and its original joint token/carrier output CP map. The record-space dimension might be supplied by already existing latent degrees of freedom, rather than by physical Hilbert-space growth. Nothing here establishes that native continuation enforces the full channel, actually allocates the record or triggers a second event. A second coherent outcome register is a convenient exact implementation, but the minimal required capacity is determined by the original amplitudes rather than by that implementation's choice of labels.
+
+### Emerging candidate principle, not an adopted physical law
+
+The chain in Secs.75–84 isolates a pattern:
+
+1. Global relational retention can coexist with completely identical local records.
+2. An existing subsequent relationship can convert some of that retained distinction into local or jointly accessible information, without specifying an external comparison basis.
+3. The specific old geometry and actual continuation amplitudes determine WHICH distinction becomes accessible and the minimum coherent capacity required to retain the complete consequential process. That capacity need not follow a nominal count of occurrences.
+4. The same relationships and global information preservation still admit an idle realization (Sec.80). Thus the physical necessity of continuation, and its actual access to the record capacity, remain the decisive missing premises.
+
+The exact theorem is the source-specific relation between the amplitude span, reversible record capacity and accessibility controls. The proposed broader research principle is **consequential relational retention**: a retained distinction's capacity to become consequential is governed by its compatibility with subsequent informational relationships, and the full quantum continuation determines the coherent capacity needed to preserve those consequences. This is a candidate organizing principle supported by this chain of conditional mathematical results, not a demonstrated universal law, native first event or derived physical time. To test it rigorously, use the unchanged old informational rules to ask when state geometry itself requires the full consequential continuation rather than the idle member, and whether the necessary capacity is already present in prior relations instead of assigning it to an external record.
+
+**Premise ledger:** DERIVED: exact original record-space ranks and even/odd asymmetry; full-channel rank-five approximation lower bound on the even input span. CONDITIONAL: intrinsic requirement to preserve the complete original input-output channel coherently, rather than a chosen contrast-only read; native token/carrier typing, repeated access, physical availability of the record space. RULED OUT: the old 25 history labels are all necessarily independent; one five-dimensional record reproduces the complete even-span original exchanged two-stack CP map exactly; the record cost is the same for both parity spans. NOT_DERIVED: the informational law compels the full continuation or creates/identifies the minimum capacity. Next: inspect original relative-commutant or active-quotient structure for the missing even-sector coherent direction, and distinguish native existing space from a supplied enlarged record or altered channel.
+
+**Verification:** six input supports, exact integer ranks with one stack, two idle-link stacks and actual joint exchange; precise 6×6 integer Choi numerator and exact rational eigenvalue brackets. Cumulative 1,992,293 assertions PASS, maximum residual 1.77×10⁻¹⁴. Original sources inspected; mathematical results independently derived here, not yet independently peer reviewed or replayed in the original historical runtime.
