@@ -1524,4 +1524,44 @@ for(let strength of [.1,.5,1]){
  counts.relativeTransportPhaseControls=24;
  }
 
+
+// PR348 existing loss support constrains exactly the relative stopped-label phases.
+{
+ const T=[[1/Math.sqrt(2),0],[0,1/Math.sqrt(3)],[-1/2,-1/3]],chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],
+ tr=(A)=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ H=mm(tr(T),T),inv=[[H[1][1],-H[0][1]],[-H[1][0],H[0][0]]].map(r=>r.map(x=>x/(H[0][0]*H[1][1]-H[0][1]*H[1][0]))),
+ R=mm(mm(T,inv),tr(T)),ph=x=>C(Math.cos(x),Math.sin(x)),
+ norm=v=>v[0]**2+v[1]**2,conj=v=>C(v[0],-v[1]);
+ for(let a=0;a<3;a++)for(let b=0;b<3;b++)near(R[a][b],+(a===b)-chi[a]*chi[b],'PR348 original derived defect support');
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+  let d=[ph(k*Math.PI/12),ph(l*Math.PI/12),ph(.31)];
+  // choose common reference d[2] and test exact branch leakage to the old null.
+  let amp=[0,1].map(j=>d.reduce((s,z,i)=>add(s,sc(z,chi[i]*T[i][j])),C()));
+  const p=amp.reduce((s,z)=>s+norm(z),0)/2;
+  near(p,3/44*norm(sub(d[0],d[2]))+1/33*norm(sub(d[1],d[2])),'original unnormalized null leakage exact');
+  let overlap=d.reduce((s,z,i)=>add(s,sc(z,chi[i]**2)),C()),leak=0;
+  for(let i=0;i<3;i++)for(let j=0;j<3;j++)leak+=chi[i]*chi[j]*R[i][j]*mul(d[i],conj(d[j]))[0]/2;
+  near(leak,(1-norm(overlap))/2,'normalized defect null leakage exact');
+  // Same-support distance is projective distance between excluded rays.
+  let defect=0;for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+   let x=sub(sc(mul(d[i],conj(d[j])),R[i][j]),C(R[i][j]));defect+=norm(x);
+  }
+  near(defect,2*(1-norm(overlap)),'exact Frobenius drift of derived support');
+ }
+ for(let k=0;k<24;k++){
+  let z=ph(k*Math.PI/12);for(let j=0;j<2;j++){let amp=T.reduce((s,r,i)=>add(s,sc(z,chi[i]*r[j])),C());near(norm(amp),0,'unknown common failure phase preserves derived support');}
+ }
+ const L=[[1/3,-2/3],[1,1]],Tm=[[1/(3*Math.sqrt(2)),-2/(3*Math.sqrt(2))],[1/Math.sqrt(3),1/Math.sqrt(3)],[-1/2,0]],TL=mm(T,L);
+ for(let i=0;i<3;i++)for(let j=0;j<2;j++)near(Tm[i][j],TL[i][j],'reverse transported defect has same support');
+ for(let k=0;k<24;k++){
+  let d=[ph(.31),ph(.79),ph(1.07)],d2=d.map(z=>mul(z,ph(k*Math.PI/12)));
+  for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+   let a=mul(d[i],conj(d[j])),b=mul(d2[i],conj(d2[j]));near(a[0],b[0],'same unknown support under common shift real');near(a[1],b[1],'same unknown support under common shift imaginary');
+  }
+ }
+ const p=(3/44)*4+(1/33)*2;near(p,1/3,'identity-idle example null leakage');
+ counts.derivedLossSupportPhaseControls=576;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
