@@ -1,0 +1,77 @@
+{
+  "momentChecks": 77,
+  "enumerated": 495,
+  "kernels": 9,
+  "relabels": 24,
+  "recovery": 16,
+  "examples": [
+    {
+      "k": 2,
+      "dimension": "2",
+      "normalization": "3",
+      "firstSeparatingNumerator": "-1"
+    },
+    {
+      "k": 3,
+      "dimension": "4",
+      "normalization": "8",
+      "firstSeparatingNumerator": "2"
+    },
+    {
+      "k": 4,
+      "dimension": "8",
+      "normalization": "20",
+      "firstSeparatingNumerator": "-6"
+    },
+    {
+      "k": 5,
+      "dimension": "16",
+      "normalization": "48",
+      "firstSeparatingNumerator": "24"
+    },
+    {
+      "k": 6,
+      "dimension": "32",
+      "normalization": "112",
+      "firstSeparatingNumerator": "-120"
+    },
+    {
+      "k": 7,
+      "dimension": "64",
+      "normalization": "256",
+      "firstSeparatingNumerator": "720"
+    },
+    {
+      "k": 8,
+      "dimension": "128",
+      "normalization": "576",
+      "firstSeparatingNumerator": "-5040"
+    },
+    {
+      "k": 9,
+      "dimension": "256",
+      "normalization": "1280",
+      "firstSeparatingNumerator": "40320"
+    },
+    {
+      "k": 10,
+      "dimension": "512",
+      "normalization": "2816",
+      "firstSeparatingNumerator": "-362880"
+    },
+    {
+      "k": 11,
+      "dimension": "1024",
+      "normalization": "6144",
+      "firstSeparatingNumerator": "3628800"
+    },
+    {
+      "k": 12,
+      "dimension": "2048",
+      "normalization": "13312",
+      "firstSeparatingNumerator": "-39916800"
+    }
+  ],
+  "negativeControl": "P,Q equal rank and first weighted moment; second differs by 2/64; nonstationary exchange rejected",
+  "positiveControl": "equal-eigenvalue swap preserves density and all matrix units under inverse"
+}
