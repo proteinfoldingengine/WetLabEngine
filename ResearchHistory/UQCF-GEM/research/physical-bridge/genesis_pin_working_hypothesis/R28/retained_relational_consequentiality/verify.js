@@ -1564,4 +1564,37 @@ for(let strength of [.1,.5,1]){
  counts.derivedLossSupportPhaseControls=576;
 }
 
+
+// PR348 defect plane re-used as old predictive consumer input: exact read and decoder boundary.
+{
+ const I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),chi=[Math.sqrt(3/11),Math.sqrt(2/11),Math.sqrt(6/11)],
+ outer=(v,w)=>v.map(x=>w.map(y=>mul(x,C(y[0],-y[1])))),tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ normals=[[1,0,0],[1,1,0],[1,1,1]].map(v=>v.map(x=>C(x/Math.hypot(...v)))),
+ P=normals.map(v=>mSub(I,outer(v,v))),B=mMul(mMul(mMul(P[0],P[2]),P[1]),P[0]),E=mMul(dag(B),B),
+ A=mSub(mAdd(mAdd(mSc(P[0],1/4),mSc(P[1],11/18)),mSc(P[2],1/2)),mSc(I,23/36)),
+ N=mSub(A,E),ex=[[0,-17/36,-1/6],[-17/36,0,0],[-1/6,0,0]],
+ phase=x=>C(Math.cos(x),Math.sin(x)),abs2=z=>z[0]**2+z[1]**2,
+ n2=normals[2],cl=(17*Math.sqrt(6/11)-6*Math.sqrt(2/11))/36;
+ N.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],ex[i][j],'exact old predictive formula error matrix');near(x[1],0,'real error matrix');}));
+ for(let i=0;i<24;i++)for(let j=0;j<24;j++){
+  const v=[C(chi[0]),sc(phase(i*Math.PI/12),chi[1]),sc(phase(j*Math.PI/12),chi[2])],
+  S=mSub(I,outer(v,v)),rho=mSc(S,1/2),Q=mMul(mMul(S,N),S),trace=tr(Q)[0],s2=tr(mMul(Q,Q))[0],
+  det=(trace*trace-s2)/2, expected=-abs2(sub(sc(v[2],17/36),sc(v[1],1/6))),
+  norm=(Math.abs(trace)+Math.sqrt(trace*trace-4*det))/2,
+  y=tr(mMul(P[2],rho))[0],z=v.reduce((s,x,k)=>add(s,mul(C(n2[k][0],-n2[k][1]),x)),C()),h=abs2(z);
+  near(det,expected,'compressed logical decoder error determinant');test(norm>=cl-1e-12,'uniform unavoidable worst-case decoder error');
+  near(y,(1+h)/2,'old native P2 single read explicit phase dependence');
+  test(h<=(chi[0]+chi[1]+chi[2])**2/3+1e-12,'canonical aligned phase maximizes this fixed read for normalized mixed defect');
+  near(tr(mMul(P[2],mSc(mSub(I,outer(v,v)),1/2)))[0],y,'direct original P2 evaluation');
+  if(i===j&&i===0)near(y,(1+(chi[0]+chi[1]+chi[2])**2/3)/2,'original canonical fixed read');
+  if(i===j&&i===6){near(trace,0,'sharp floor trace vanishes');near(norm,cl,'sharp all-gauge minimax decoder error attained');}
+ }
+ const Q= P.map(p=>mSub(I,p)),legs=[Q[0],mMul(Q[1],P[0]),mMul(mMul(Q[2],P[1]),P[0]),mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0]),B],rho0=mSc(mSub(I,outer(chi.map(x=>C(x)),chi.map(x=>C(x)))),1/2);
+ for(let k=0;k<24;k++){
+  let v=chi.map((x,i)=>sc(i===0?phase(k*Math.PI/12):C(1),x)),rho=mSc(mSub(I,outer(v,v)),1/2);
+  legs.forEach(K=>{let X=mMul(mMul(K,rho),dag(K)),Y=mMul(mMul(K,rho0),dag(K)); X.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],Y[i][j][0],'old complete receiver anchor phase blind real');near(x[1],Y[i][j][1],'old complete receiver anchor phase blind imaginary');}));});
+ }
+ counts.defectConsumerPhaseControls=576;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
