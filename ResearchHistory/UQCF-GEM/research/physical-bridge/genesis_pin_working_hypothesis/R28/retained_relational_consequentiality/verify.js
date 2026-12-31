@@ -3378,4 +3378,62 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
 }
 
 
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+
+ // Coherent old A1-copy inverse discriminates source versus record control only off the valid aligned code.
+ const Bplus=mMul(exp1("IIIY",.6),U[3]),Bminus=mMul(exp1("IIIY",-.6),U[3]),
+ Bctrl=mAdd(mMul(P(0,0),Bplus),mMul(P(0,1),Bminus)),act=(V,r)=>mMul(mMul(V,r),dag(V)),
+ Wh=[U[0],U[1],U[2]].reduce((A,B)=>mMul(B,A),I16),rh=act(Wh,initial),
+ B2read=P(3,1),E0=mMul(mMul(dag(Bplus),B2read),Bplus),E1=mMul(mMul(dag(Bminus),B2read),Bminus),
+ D=mSub(E0,E1),ordinary=expect(B2read,act(Bctrl,rh)),erased=expect(B2read,act(Bplus,rh)),pA=expect(P(0,1),rh);
+ test(Math.abs(ordinary-.386570)<1e-6,'actual original coherent normal memory B2 probability');
+ test(Math.abs(erased-.887026)<1e-6,'actual original A1 memory cleared before old B2 probability');
+ near(erased-ordinary,expect(mMul(P(0,1),D),rh),'conditional difference determined only by the mismatched A1 source sector');
+ nearM(mMul(D,D),mSc(I16,Math.sin(1.2)**2),'old fixed B2-control response contrast has exact sharp operator norm');
+ test(Math.abs(erased-ordinary)<=pA*Math.abs(Math.sin(1.2))+1e-12,'off-code response contrast bounded by actual source misalignment weight');
+ // Copy embedding for same original prefix: mask 1110, original copy inverse changes only A1 memory; system unchanged.
+ const bit=(v,q)=>(v>>(3-q))&1,
+ bMarginal=(rho,mask)=>{
+  let B=id(16).map(r=>r.map(()=>C()));
+  for(let s=0;s<16;s++)for(let t=0;t<16;t++)if((s>>2)===(t>>2)&&((s&mask)>>2)===((t&mask)>>2)){
+   let i=((s&mask)&3)*4+(s&3),j=((t&mask)&3)*4+(t&3);B[i][j]=add(B[i][j],rho[s][t]);
+  }return B;};
+ nearM(bMarginal(rh,14),bMarginal(rh,6),'reapplying actual old A1 copy leaves all B system and memory marginals unchanged');
+ let final=act(Bctrl,rh);
+ nearM(bMarginal(final,15),bMarginal(final,7),'same A-only copy after completed stationary state leaves B read unchanged');
+ near(expect(B2read,act(Bctrl,rh)),ordinary,'source-controlled alternative unaffected by memory copy inverse');
+ // Transport of original A copy across actual memory control on mismatch part:
+ // W1 W0† has precisely relative B2 rotation exp(+i1.2Y), old B2 copy is the same fixed final map.
+ let R10=mMul(Bminus,dag(Bplus)),R01=mMul(Bplus,dag(Bminus));
+ nearM(R10,exp1("IIIY",-1.2),'old controlled B2 suffix relative transport +i1.2Y');
+ nearM(R01,dag(R10),'reverse transported local toggle has adjoint B rotation');
+ let Rdiff=mSub(R10,I16);nearM(mMul(dag(Rdiff),Rdiff),mSc(I16,4*Math.sin(.6)**2),'exact nontrivial transported B action magnitude');
+ // For all four source/memory value combinations, the sharp read effect difference is supported exclusively on mismatch.
+ for(let a=0;a<2;a++)for(let m=0;m<2;m++){
+   let dm=mSub(m===0?E0:E1,a===0?E0:E1);
+   nearM(dm,a===m?zero16():mSc(D,m===0?1:-1),'difference effect vanishes on aligned source code, opposite signs on mismatch');
+ }
+ function zero16(){return I16.map(r=>r.map(()=>C()))}
+ counts.oldControllerIntervention={normal:ordinary,erased,change:erased-ordinary,mismatchWeight:pA,bound:pA*Math.abs(Math.sin(1.2))};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
