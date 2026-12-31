@@ -316,3 +316,30 @@ Exact diagnostic matched two-ray witness: take complementary orthonormal sector 
 **Disposition:** DERIVED: exact distinction between rank-one opening with normalized source erasure, rank-two opening with injective conditional source retention, and unresolved-word erasure. The two-branch projector menu is old, its unique complement intrinsic to current support. CONDITIONAL: actual weak occurrences, matched outcome word, subsequent same-face complementary branch selected. RULED OUT: interpreting newly positive weight alone as full retained distinction, or claiming that unresolved weak dynamics automatically carries the source distinction to the complement. NOT_DERIVED: occurrence-owned weak word, actual repeat invocation, consequential read of complementary record, first actor. Next: test whether other already existing correlational degrees supply the missing same-occurrence word without requiring a separately created explicit ray register.
 
 **Numerical controls:** 2,408 scalar assertions, max residual 7.78×10⁻¹⁶, after adding the symmetric transfer witness and equal-amplitude source-distance checks. Analytic proof handles arbitrary generic two-ray words. Not independently reviewed or an original runtime replay.
+
+
+## 16. Post-freeze continuation — unread complementary branch can retain all information jointly
+
+**Added December 31, 2026, 02:59 UTC.** Investigate the outcome-erasure boundary of §15, not a new operation.
+
+For an arbitrary normalized logical input on rank-two P (not just the four diagonal retained source states), let Q=I−P and consider n≥1 unresolved weak occurrences followed by the selected complementary branch:
+```text
+Q Λ^n(ρ) Q = k_n (Q/2),   k_n=(1−λ^n)/2,   Trρ=1.
+```
+Linearly this is the trace-and-prepare map k_n Tr(ρ) Q/2. Selection probability k_n is independent of the entire input. After dividing by k_n, this is a constant channel on the logical two-dimensional input. No source signal survives in Q's normalized marginal. This holds even at the first event count, although the resolved same-ray transfer in §15 has only rank one.
+
+**Full pure-dilation complement holds the complete logical state.** In a pure Stinespring implementation of the unresolved weak channel, followed by projection Q, the successful branch restricted to P is a scaled isometry: V†(Q⊗I)V=k_n I_P. Divide by √k_n. The resulting channel on Q is constant. Take its minimal Kraus operators A_{ij}=|i_Q><j_P|/√2, i,j∈{1,2}. Its isometry maps
+```text
+|ψ> ↦ (Σ_i |i_Q>|i>_{E1}/√2) ⊗ |ψ>_{E2}.
+```
+Hence the full complementary state is (I_E1/2)⊗ρ, up to the usual isometry equivalence of Stinespring representations. Every input distinction (including arbitrary coherent logical information) is exactly recoverable from the full complement, with original trace distance. This applies standard no-hiding mathematics to the particular intrinsic selected complement. There is no need to require explicit storage of a classical weak ray identity. The physical accessibility and purity of the auxiliary degrees are not derived, and this is conditioned on an actual selected Q branch.
+
+**No blank/pure auxiliary premise follows from global reversibility.** Construct an explicit reversible mixed-flag implementation of the same unread channel Λ^n using the 16 Pauli products W_k with weights t₀=λ^n+(1−λ^n)/16 and t_other=(1−λ^n)/16. After Q selection, W_k maps P to another sign support P_{v_k}, v_k=s_kR_k v. Therefore
+```text
+P W_k† Q W_k P = c_k P,  c_k=(1−v·v_k)/2.
+```
+For each c_k>0 the restriction Q W_k P/√c_k is an isometry, and its conditional flag probability t_k c_k/k_n is independent of logical input. In each such block the normalized Q output retains all trace distance. Thus the **joint** conditional trace distance of Q plus the unchanged flag is exactly the input distance, even though each of their marginals is identical. Since both marginals are equal, the centered joint correlation difference has trace-distance norm exactly equal to the original logical contrast. This result holds for every pair of logical inputs, arbitrary coherence included. The 16-arm numerical check for h at n=1,2,5 yielded total success masses .07639320225,.1411145618,.2817598827 and exact normalized joint contrast preservation. This is an explicit alternative completion, not a claim that the historical weak ray process uses Pauli flags. In the mixed-flag witness the original retained central differences are still blind to the sign-only interface even with separate flag access, as in §6.
+
+**Disposition:** DERIVED: exact conditional erasure channel, full logical complement retention in pure dilation, and an explicit mixed globally reversible completion in which the same conditional distinction is entirely joint. CONDITIONAL: actual unresolved weak calls and actual Q selection, specific global implementations for the full-complement and joint-preservation statements. RULED OUT: treating the completely silent Q marginal as evidence of destroyed total information, or inferring a new independently accessible receiver from local erasure and global preservation alone. NOT_DERIVED: physically owned complement/flag, existing jointly sensitive consumer, invocation, first actor. A promising next question is whether the *original native first proper pruning* inherently supplies a coherent or relational completion with an available complement, rather than requiring a new weak ray record or chosen encoder.
+
+**Numerical controls:** 2,414 assertions after adding conditional Pauli-flag mass and joint-preservation checks; maximum residual 7.78×10⁻¹⁶. Mathematical source-specific proofs, no original runtime replay or independent review.
