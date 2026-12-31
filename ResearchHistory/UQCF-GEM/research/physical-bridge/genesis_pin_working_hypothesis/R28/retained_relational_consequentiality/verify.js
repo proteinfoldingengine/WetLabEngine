@@ -1185,4 +1185,33 @@ for(let strength of [.1,.5,1]){
  counts.holonomyGeneratedRayControls=1;
  }
 
+
+ // Native closure orientations have overlapping (indeed identical) supports.
+ {
+ const M=[[.5,-1/3],[0,2/3]],T=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ sc=(A,t)=>A.map(r=>r.map(x=>x*t)),tr=A=>A.reduce((s,r,i)=>s+r[i],0),
+ diff=(A,B)=>A.map((r,i)=>r.map((x,j)=>x-B[i][j])),det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],
+ G=mm(M,T(M)),K=mm(T(M),M),X=sc(G,1/3),Y=sc(K,1/3);
+ near(tr(X),29/108,'forward closure weight');near(tr(Y),29/108,'reverse closure weight');
+ near(det(X),1/81,'forward full-rank active output');near(det(Y),1/81,'reverse full-rank active output');
+ const D=diff(X,Y);
+ near(D[0][0],1/27,'canonical orientation difference diagonal');near(D[0][1],-1/54,'canonical orientation difference real cross');
+ const dist=Math.sqrt(D[0][0]**2+D[0][1]**2);near(dist,Math.sqrt(5)/54,'canonical single-copy trace distance');
+ const R=sc(X,1/tr(X)),S=sc(Y,1/tr(Y)),Delta=diff(R,S);
+ near(Math.sqrt(Delta[0][0]**2+Delta[0][1]**2),2*Math.sqrt(5)/29,'selected branch trace distance');
+ const E1=[[.5,0],[0,1]],E2=[[2/3,-1/3],[-1/3,2/3]];
+ near(tr(mm(E1,D)),-1/54,'original P1 canonical contrast');near(tr(mm(E2,D)),1/81,'original P2 canonical contrast');
+ near(tr(mm(E1,Delta)),-2/29,'original P1 selected contrast');near(tr(mm(E2,Delta)),4/87,'original P2 selected contrast');
+ const gamma=4/9;
+ for(let k=0;k<5;k++){const n=11+24*k,m=n+2,a=gamma**n,b=gamma**m;
+ test(a>b&&b>0&&a<1,'both reverse residues have same nonzero supports');
+ test(Math.sin(-n*Math.PI/12)<0&&Math.sin(-m*Math.PI/12)>0,'opposite cumulative holonomy orientation');
+ near((a-b)/a,65/81,'relative reverse branch distance coefficient');
+ near((a-b)/(gamma**n),1-gamma**2,'anchor read saturates reverse-history trace distance');
+ }
+ near((4/9)**11*65/81,0.00010725576344807477,'opposite residue first pair exact probability gap');
+ counts.orientationDecoderSupportPairs=6;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
