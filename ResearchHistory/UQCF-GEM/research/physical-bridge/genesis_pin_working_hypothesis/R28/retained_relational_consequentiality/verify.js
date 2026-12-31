@@ -1999,4 +1999,46 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.fullAtomicRepeatabilityControls=384;
 }
 
+
+// Old retained-face theorem applied to the actual guarded algebra, with/without original return.
+{
+ const I=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),
+ rays=[[1,0,0,0],[1,1,0,0],[1,1,1,0]].map(v=>v.map(x=>C(x/Math.hypot(...v)))),
+ e=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>C(+(i===j)))),
+ conj=x=>C(x[0],-x[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ Q=rays.map(v=>out(v,v)),P=Q.map(x=>mSub(I,x)),cp=(A,z)=>A.map(r=>r.map(x=>mul(x,z))),ph=t=>C(Math.cos(t),Math.sin(t)),
+ trace=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),matv=(A,v)=>A.map(r=>r.reduce((s,x,i)=>add(s,mul(x,v[i])),C())),
+ abs2=z=>z[0]**2+z[1]**2,norm=v=>Math.sqrt(v.reduce((s,x)=>s+abs2(x),0)),
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>{near(x[0],B[i][j][0],s);near(x[1],B[i][j][1],s);})),
+ inner=(a,b)=>a.reduce((s,x,i)=>add(s,mul(conj(x),b[i])),C()),Qa=out(e[3],e[3]),
+ liveProj=mSub(I,Qa);
+ // All original pair products generate live outer products; n_i span via unit determinant on unnormalized rows.
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){let ov=inner(rays[i],rays[j])[0];test(ov>0,'old three nonorthogonal loss normals positive overlap');nearM(mMul(Q[i],Q[j]),mSc(out(rays[i],rays[j]),ov),'original projector pair products span all live rank-one dyads');}
+ const v0=e[0],v1=e[1],v2=e[2],E=[v0,v1,v2,e[3]];
+ for(let k=0;k<24;k++){
+  let z=ph(k*Math.PI/12),U=mAdd(mSub(mSub(I,Q[0]),Qa),mAdd(cp(out(e[3],e[0]),z),cp(out(e[0],e[3]),conj(z))));
+  nearM(mMul(U,U),I,'original guard involution on old live+idle sector');
+  nearM(mMul(U,Qa),cp(out(e[0],e[3]),conj(z)),'same guard supplies cross dyad from existing abort projector');
+  for(let i=0;i<3;i++){
+   nearM(mMul(out(e[i],e[0]),mMul(U,Qa)),cp(out(e[i],e[3]),conj(z)),'guard and live dyad generate each live-idle matrix unit');
+   nearM(mMul(P[i],Qa),Qa,'original live projector alone preserves idle central block');
+  }
+  let O=mMul(mMul(U,P[1]),U),live=e[1],coeff=[1/3,1/3,2/5];
+  for(let stage=0;stage<3;stage++){
+    let j=[1,2,0][stage];live=matv(P[j],live);
+    // After initial n1 guard, success amplitude is live/sqrt2, idle z/sqrt2.
+    let v=live.slice();v[3]=z;let s=norm(v);v=v.map(x=>sc(x,1/s));let rho=out(v,v);
+    nearM(mMul(mMul(P[j],rho),P[j]),rho,'actual coherent source lies in guarded retained face');
+    for(let m=0;m<24;m++){
+     let alpha= (m===0? C():ph(m*Math.PI/12)),R=rho.map((r,i)=>r.map((x,l)=>((i===3)!==(l===3))?mul(x,i===3?conj(alpha):alpha):x));
+     near(trace(mMul(O,R))[0]-trace(mMul(O,rho))[0],coeff[stage]*(1-alpha[0]),'old guard-return P1 detects exact retained-face cross disturbance');
+     nearM(mMul(mMul(P[j],R),P[j]),R,'adverse output has same retained face');
+     // Without same original guard, each accessible live-only projector sees identical state.
+     for(let t=0;t<3;t++)near(trace(mMul(P[t],R))[0],trace(mMul(P[t],rho))[0],'separated old live readouts blind to cross coherence');
+    }
+  }
+ }
+ counts.guardedRetainedFaceControls=1728;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
