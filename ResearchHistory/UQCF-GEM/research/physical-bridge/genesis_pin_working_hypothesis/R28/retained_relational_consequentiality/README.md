@@ -2181,3 +2181,67 @@ These finite-depth controls do not prove exact convergence of the entire score o
 **Premise ledger:** DERIVED: exact two-occurrence class weights including abort, strict shared-phase collective recovery advantage, complete recurrence and closed-form no-survivor effect at arbitrary depth, uniform exact-heralding ceiling strictly below one; impossibility of exact fixed deterministic logical recovery at any repeated depth in this shared unknown-phase family. CONDITIONAL: original coherent complete writer applied repeatedly in forward orientation to same carrier, shared phase and full accessible coherent history, arbitrary independent decoder ancillary states, no additional correlated reference. RULED OUT: phase-reference renewal by this repeated complete stopped operation alone, even granting history capacity and coherent decoding; inferring such renewal from the earlier parity contrast or two-occurrence collective advantage. NOT_DERIVED: native ordered invocation, a different collective interaction that actually renews phase-reference capacity or intrinsically supplies a shared physical phase relation. Next: compare the actual reverse-oriented recurrence and mixed orientation sequences, including no-survivor sectors, to see whether the inherited geometry's orientation relation itself supplies a cancellation absent from repeated forward use. Preserve all rejected outcomes and never count a supplied sequence as a native operation selector.
 
 **Verification:** 64 complete repeated-depth charge-effect recurrences, all outcomes including entry abort, exact no-survivor formulas, two-slot split/merged charge matrices and optimal recovery expressions. Cumulative 182,607 assertions PASS; maximum residual 1.77×10⁻¹⁴. Source inspected; no independent review or archival runtime replay.
+
+
+## 62. Reversing the original orientation gives a significant collective advantage, yet the failure sector has an invariant information gap (2026-12-31 13:00 UTC)
+
+Test the question left by Sec.61, using the actual original projectors P0,P1,P2 from [PR348 and its stopped writer](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md) and complete entry-abort convention in [native_closure_entry/receiver.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py). Forward means P1,P2,P0 on entry to the active plane; reverse means P2,P1,P0. As in Sec.47 the reversed order is a matched orientation alternative of the inherited projectors, not an independent assertion that the archive physically selects or launches it.
+
+The survivor's active blocks are M and M†, and the forward and reverse integer stopped amplitudes are exactly those of Sec.47. Complete each by the old Q0 entry abort on the full carrier. Both are trace preserving when their original stopped outcomes are included. Grant a common unknown relative failure phase across events and the full coherent history as in Sec.61, with no independently prepared reference. Each fixed choice of orientation word defines a charge-count recurrence. In a word RF, R acts first and F acts second; the adjoint effect recurrence runs through the written word backwards.
+
+### Positive result: collective phase recovery is orientation-sensitive
+
+For two complete occurrences the exact shared-phase count effects for reverse first, forward second (RF) are
+
+    E0=[[751/1296,119/648],[119/648,77/162]],
+    E1=[[13/54,−1/216],[−1/216,5/18]],
+    E2=[[233/1296,−29/162],[−29/162,20/81]].
+
+They sum to I2. The middle sector is much closer to a scalar effect than in FF (where its off-diagonal is −5/72). Using the exact charge-sector recovery formulas of Sec.61:
+
+| Supplied orientation word | Optimal phase-independent deterministic entanglement fidelity | Optimal guaranteed exact-heralded recovery |
+|---|---:|---:|
+| F or R (one occurrence) | 0.943052 | 0.547811 |
+| FF | 0.923840 | 0.534636 |
+| RF | 0.930651 | 0.607895 |
+| FR | 0.926232 | 0.575167 |
+| RR | 0.926232 | 0.545867 |
+
+RF exceeds the single-occurrence exact recovery probability by 6.01 percentage points, and FF by 7.33 points. Unlike more repetitions of F alone, an inherited geometric orientation change can actually improve the ability to recover the *complete* original logical input with unknown phase. Not every change improves both metrics.
+
+Exhaustively compare the 2,046 finite fixed orientation words of depths 1 through 10, retaining all outcomes. At depth 10 the largest exact-heralded probability is 0.6319994910030817 (RFFRRFRFRF); its entanglement fidelity is 0.952518390682395. The largest deterministic fidelity at that depth is 0.9528165524732868 (RFFRFFFFFF), with exact heralding 0.6317294722693. These are restricted finite enumeration results, not a physical selection law or an optimization assumption in Genesis. No claim of optimality beyond that enumerated depth.
+
+### Exact orientation-independent obstruction
+
+The no-survivor effect on the old full carrier is block diagonal with anchor component 1, and active block written as (a,b,d)=[[a,b],[b,d]]. This representation is preserved by both loss-only adjoints. With the actual old loss rows, their affine recurrences are
+
+    F(a,b,d)=((2+a)/4, 1/6, (2+a+2b+d)/9),
+    R(a,b,d)=(1/4+(1+a)/36+(1+a+2b+d)/9,
+              (1+a+4b+2d)/18, (2+2a+2b+d)/9).
+
+For example the reversed loss rows are (1,−2)/(3 sqrt(2)), (1,1)/sqrt(3), (−1/2,0) in the existing N1,N2,N0 coordinates, which fixes the negative and positive contributions to b. The reversal cannot simply be treated as negating the forward effect.
+
+Both recurrences are componentwise monotone on real triples. They preserve the exact common box 
+
+    lo=(48/89, 43/267, 191/534),
+    hi=(3/4, 2/9, 5/9).
+
+The one-occurrence effects F(1,0,1),R(1,0,1) lie inside. Direct substitution shows F(lo),R(lo)>=lo, F(hi),R(hi)<=hi, with equalities in R(lo)'s first two entries and F(lo)'s last entry. Therefore every finite fixed orientation word, of ANY length at least one, retains a no-survivor effect in this box. This is analytic induction, not extrapolation from the finite word enumeration.
+
+A sharper orientation-independent lower bound on the eigenvalue gap delta of the final no-survivor logical effect follows from the last adjoint. For F the diagonal difference is (10+5a−8b−4d)/36>=(6+5 lo_a)/36, and 2b'=1/3. For R the diagonal difference is (2−a)/12 and the doubled off-diagonal is (1+a+4b+2d)/9. Therefore
+
+    delta_R² >= (2−a)²/144+(1+a+4 lo_b+2 lo_d)²/81.
+
+The right side is strictly increasing for a>=lo_a within the invariant box (its derivative at lo_a is positive and increasing). At lo_a the result is (65/534)²+(172/534)². The F bound is larger, and the first-occurrence gap sqrt(265)/36 is also larger. Thus, for every nonempty predetermined forward/reverse orientation word,
+
+    delta >= sqrt(33809)/534 = 0.3443300341807925.
+
+For all remaining charge sectors together the effect is I−E0, with the same eigenvalue gap. The Sec.61 triangle-inequality proof now gives the unrestricted-depth, word-independent exact-heralded ceiling
+
+    p* <= 1−sqrt(33809)/534 = 0.6556699658192076.
+
+This need not be the sharp ceiling over all words, but it is rigorous and uniformly separated from one. Deterministic phase-independent logical recovery is impossible for every word in this class because the retained no-survivor sector is always nonscalar. Unlike the forward-only bound, this accounts for the real conditional orientation advantage. It does not rule out coherent superposition of orientations with joint dynamics that changes the charge effects, or orientation chosen adaptively from existing outcomes; it concerns fixed orientation sequences with a shared scalar relative phase.
+
+**Premise ledger:** DERIVED: exact orientation-dependent two-occurrence recovery, genuine recovery improvement from mixing inherited orientations, bounded finite enumeration and an unrestricted fixed-word invariant effect-box no-go with explicit quantitative ceiling. CONDITIONAL: actual coherent complete forward/reverse stopped writer, preselected word, common relative phase and full coherent history access. RULED OUT: deterministic phase-independent logical recovery or unrestricted exact-heralded renewal merely by picking a different finite fixed orientation sequence. NOT_DERIVED: a physical rule that picks a beneficial orientation, an already existing joint coupling that can alter the invariant box, or physical initiation. Next: test whether selecting orientation using only already-retained outcome relationships (rather than a predetermined word) can break this invariant. Grant adaptive orientation as a diagnostic upper bound, keeping every outcome coherent and including every failure/abort; do not count an externally supplied policy as a physical Genesis law.
+
+**Verification:** exact forward/reverse source matrices and adjoint formulas, rational common invariant box, analytic spectral-gap lower envelope, 2,046 all-word controls with exact trace balance and full-sector scores, exact RF rational effects. Cumulative 211,381 assertions PASS; maximum residual 1.77×10⁻¹⁴. Original source inspected, not archival replay or independent review.
