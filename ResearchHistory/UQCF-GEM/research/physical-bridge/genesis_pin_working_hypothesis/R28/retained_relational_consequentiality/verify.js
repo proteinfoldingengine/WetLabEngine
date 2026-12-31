@@ -3723,4 +3723,106 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.actualTwiceUnreadFirstToken=results;
 }
 
+
+// §100: delayed original K2 read from the exact §99 recorded difference, original PR367 recurrence only.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ mulR=(A,B)=>A.map(r=>Array.from({length:B[0].length},(_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ adj=A=>Array.from({length:A[0].length},(_,i)=>A.map(r=>conj(r[i]))),act=(A,r)=>mulR(mulR(A,r),adj(A)),
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ I3=id(3),z=[C(1),C(),C()],x=[C(),C(1),C()],u=[C(),C(),C(1)],
+ n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),pr=v=>out(v,v),
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ Az=transport(n1,z),Ax=transport(n2,z),blocks=[Az,Ax,I3],
+ U=id(9).map((_,i)=>Array.from({length:9},(_,j)=>Math.floor(i/3)===Math.floor(j/3)?blocks[Math.floor(i/3)][i%3][j%3]:C())),
+ raw=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?n2[i%3]:C(),Math.floor(i/3)===2?z[i%3]:C()]),
+ cov=[[C(9/14),C(-Math.sqrt(12)/14)],[C(-Math.sqrt(12)/14),C(5/14)]],
+ marginal=J=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:3},(_,k)=>J[k*3+i][k*3+j]).reduce(add,C()))),
+ depol=(J,k)=>mAdd(mSc(J,1-3*k),mSc(kron(I3,marginal(J)),k)),
+ round=(J,k)=>act(U,depol(J,k)),kap=1/24,m=5/8064,
+ matV=(A,v)=>A.map(r=>r.reduce((s,a,i)=>add(s,mul(a,v[i])),C())),r=matV(Ax,z),rz=matV(Az,r),
+ diag=(J,i)=>Array.from({length:3},(_,a)=>Array.from({length:3},(_,b)=>J[3*i+a][3*i+b])),
+ delta=mSc(mSub(kron(pr(u),pr(r)),kron(pr(z),pr(rz))),m),
+ old=round(round(act(raw,cov),kap),kap),plus=mAdd(old,delta),
+ k2=J=>marginal(J)[2][2][0]/3,
+ shock=4/9-(Math.SQRT2*(1/Math.sqrt(3)-1)+1+1/Math.sqrt(3))**2/12;
+ near(marginal(delta)[0][0][0],m/3,'exact prior Q0 signal recovered');
+ near(k2(delta),0,'round-two original active K2 remains blind');
+ near(tr(delta)[0],0,'actual marker contrast has zero total trace');
+ near(matV(Ax,r)[2][0]**2,4/9,'exact original x-route u probability of marker receiving arm');
+ near(matV(Ax,rz)[2][0]**2,(Math.SQRT2*(1/Math.sqrt(3)-1)+1+1/Math.sqrt(3))**2/12,'exact original x-route opposite arm u probability');
+ test(shock>1/9,'explicit strict positivity of original x-route contrast');
+ let prior=old,next=plus;
+ for(let k of [0,1e-6,1/1000,1/24,1/8,1/4]){
+   let wp=depol(plus,k),wo=depol(old,k),rp=act(U,wp),ro=act(U,wo);
+   nearM(marginal(wp),marginal(plus),'any third local writer alone leaves receiver unchanged');
+   near(k2(wp)-k2(wo),0,'third writer alone cannot expose original active read');
+   near(k2(depol(act(U,plus),k))-k2(depol(act(U,old),k)),0,'reverse extra transport then writer remains silent');
+   near(k2(rp)-k2(ro),m*k*shock/3,'exact third-round active response linear in the supplied writer strength');
+   for(let i=0;i<3;i++)nearM(diag(mSub(rp,ro),i),act(blocks[i],mAdd(mSc(diag(delta,i),1-3*k),mSc(marginal(delta),k))),'actual pointer-diagonal recurrence exact');
+   if(k===kap){prior=ro;next=rp;}
+ }
+ near(k2(prior),.0879889985554365,'historical source third-round base old K2 probability');
+ near(k2(next),.0879921372565587,'historical source third-round inserted original exchange K2 probability');
+ near(k2(next)-k2(prior),m*shock/72,'exact delayed original K2 increment');
+ for(let j=0,now=delta;j<16;j++,now=act(U,now))near(k2(now),0,'arbitrary repeated transports without pointer mixing preserve exact original K2 blindness');
+ // Off-diagonal pointer blocks never enter the stock receiver marginal at any later old round.
+ let off=Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>Math.floor(i/3)===Math.floor(j/3)?C():C((i+j)/17,(i-j)/19)));
+ for(let j=0;j<8;j++){nearM(marginal(off),mSc(I3,0),'off-diagonal pointer distinctions remain invisible under these unread rounds');off=round(off,kap);}
+ counts.delayedOriginalActiveRead={prior:k2(prior),after:k2(next),increment:k2(next)-k2(prior),coefficient:m*shock/3,positive:shock};
+}
+
+
+// §101: actual PR367 two-round predictive reference with NO inserted joint exchange.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ mulR=(A,B)=>A.map(r=>Array.from({length:B[0].length},(_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ adj=A=>Array.from({length:A[0].length},(_,i)=>A.map(r=>conj(r[i]))),act=(A,r)=>mulR(mulR(A,r),adj(A)),
+ I3=id(3),z=[C(1),C(),C()],x=[C(),C(1),C()],u=[C(),C(),C(1)],n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ blocks=[transport(n1,z),transport(n2,z),I3],
+ cov=[[C(9/14),C(-Math.sqrt(12)/14)],[C(-Math.sqrt(12)/14),C(5/14)]],
+ raw=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?n2[i%3]:C(),Math.floor(i/3)===2?z[i%3]:C()]),
+ idx=(a,b,p,s)=>81*a+9*b+3*p+s,
+ writer=eta=>{let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3;return {kap,h,k,V:Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));}))};},
+ execute=F=>F.map((_,row)=>{let s=row%3,p=Math.floor(row/3)%3,b=row-s;return [0,1].map(c=>blocks[p][s].reduce((v,a,j)=>add(v,mul(a,F[b+j][c])),C()));}),
+ target=J=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:9},(_,k)=>J[3*k+i][3*k+j]).reduce(add,C()))),
+ matV=(A,v)=>A.map(r=>r.reduce((s,a,i)=>add(s,mul(a,v[i])),C())),
+ norm=v=>v.reduce((s,a)=>s+mul(a,conj(a))[0],0),results={};
+ for(let eta1 of [.25,.5,.75])for(let eta2 of [.25,.5,.75]){
+  let {kap:k1,h,k,V:V1}=writer(eta1),{kap:k2,V:V2}=writer(eta2),
+   F1=execute(Array.from({length:81},(_,row)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V1[t*3+p][j],raw[j*3+s][c])),C()));})),
+   F2=execute(Array.from({length:729},(_,row)=>{let a=Math.floor(row/81),b=Math.floor(row/9)%9,p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V2[b*3+p][j],F1[9*a+3*j+s][c])),C()));})),
+   D=Array.from({length:9},(_,i)=>C((i%4===0?k:0)+(i===4?h:0))),r=matV(blocks[1],z),t=norm(D),m=k1*k2*cov[1][1][0],n=k2*t*cov[0][0][0];
+  near(t,1-2*k1,'original first diagonal token carries x to x with exact mass');
+  nearM(mulR(adj(F2),F2),I,'original no-R two-record map isometric');
+  for(let p of [0,2]){
+   let b=3+p,F=Array.from({length:27},(_,i)=>F2[idx(Math.floor(i/3),b,p,i%3)]),J=act(F,cov),sX=matV(blocks[p],z),sU=matV(blocks[p],r),
+    expected=Array.from({length:27},(_,i)=>[sc(mul(D[Math.floor(i/3)],sX[i%3]),Math.sqrt(k2)),Math.floor(i/3)===7?sc(sU[i%3],Math.sqrt(k1*k2)):C()]);
+   nearM(F,expected,'exact conditional two-token map uses existing prior carrier, same present carrier and second token, no inserted R');
+   near(tr(J)[0],m+n,'original second token offdiagonal block normalization');
+   let sourceU=J.slice(21,24).map(r=>r.slice(21,24)),sourceX=target(J.map((r,i)=>r.map((v,j)=>Math.floor(i/3)!==7&&Math.floor(j/3)!==7?v:C())));
+   nearM(sourceU,mSc(prv(sU),m),'first old a_t marker predicts pure old receiver U');
+   nearM(sourceX,mSc(prv(sX),n),'complementary first diagonal marker predicts pure old receiver X');
+   let targetMix=target(J);
+   nearM(targetMix,mAdd(mSc(prv(sX),n),mSc(prv(sU),m)),'T2 alone carries mixture because first record distinguishes earlier source');
+   near(norm(sX),1,'old receiver first branch normalized');near(norm(sU),1,'old receiver second branch normalized');
+   let ov=sX.reduce((s,v,i)=>add(s,mul(conj(v),sU[i])),C());near(mul(ov,conj(ov))[0],1/3,'old conditional receiver rays have invariant squared overlap 1/3');
+   if(p===2){near(sourceU[2][2][0]/(3*m),1/9,'existing active K2 responds to retained early marker without new inserted R');near(sourceX[2][2][0]/(3*n),0,'same T2 and current pointer, other prior marker K2 silent');}
+   else {near(sourceU[0][0][0]/m,0,'original old Q0 silent given earlier u marker');near(sourceX[0][0][0]/n,.5,'same second marker and current pointer, earlier x gives Q0 half');}
+   if(eta1===.5&&eta2===.5){near(m,5/8064,'actual earlier u token joint weight');near(n,198/8064,'actual earlier x token joint weight');near(m/(m+n),5/203,'actual earlier u conditional branch weight');
+    if(p===2)near(targetMix[2][2][0]/(3*(m+n)),5/1827,'actual T2 alone predicts mixed K2 rate');
+    else near(targetMix[0][0][0]/(m+n),99/203,'actual T2 alone predicts mixed Q0 rate');
+    results[p===2?"laterU":"laterZ"]={weight:m+n,priorU:m/(m+n),readIfSourceU:p===2?sourceU[2][2][0]/(3*m):sourceU[0][0][0]/m,readIfSourceX:p===2?sourceX[2][2][0]/(3*n):sourceX[0][0][0]/n,readWithoutFirst:p===2?targetMix[2][2][0]/(3*(m+n)):targetMix[0][0][0]/(m+n)};
+   }
+  }
+ }
+ function prv(v){return out(v,v)}
+ counts.originalTwoRoundPredictiveRecord=results;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
