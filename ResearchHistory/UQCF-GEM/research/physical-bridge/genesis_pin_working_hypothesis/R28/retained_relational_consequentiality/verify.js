@@ -224,4 +224,28 @@ for(let strength of [.1,.5,5/6,1])for(let delta of deltas[3]){
  near(.5*(1+dif.reduce((a,x)=>a+Math.abs(x),0)),.5+3*strength/16,'same-carrier optimal bin inference');
 }
 
+
+// Positive-measure central bins span the complete Kraus space.
+// Analytic proof in §21; seeded rank witnesses are numerical controls.
+{
+ let seed=45678901;const rng=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return (seed+.5)/4294967296};
+ function ray(){let weights=Array.from({length:4},()=>-Math.log(rng())),sum=weights.reduce((x,y)=>x+y,0);return weights.map(w=>{let t=2*Math.PI*rng(),m=Math.sqrt(w/sum);return C(m*Math.cos(t),m*Math.sin(t))})}
+ function conj(z){return C(z[0],-z[1])}
+ function div(a,b){let n=b[0]**2+b[1]**2;return sc(mul(a,conj(b)),1/n)}
+ function rankCols(cols){let M=cols[0].map((_,r)=>cols.map(x=>x[r].slice())),n=M.length,m=M[0].length,k=0;
+  for(let j=0;j<m&&k<n;j++){let piv=k;for(let i=k+1;i<n;i++)if(Math.hypot(...M[i][j])>Math.hypot(...M[piv][j]))piv=i;if(Math.hypot(...M[piv][j])<1e-9)continue;
+   [M[k],M[piv]]=[M[piv],M[k]];let p=M[k][j];for(let x=j;x<m;x++)M[k][x]=div(M[k][x],p);
+   for(let i=k+1;i<n;i++){let t=M[i][j].slice();for(let x=j;x<m;x++)M[i][x]=add(M[i][x],sc(mul(t,M[k][x]),-1))}k++;
+  }return k;
+ }
+ let bins=[[],[]];while(bins.some(x=>x.length<32)){const q=ray(),y=q[0][0]**2+q[0][1]**2+q[1][0]**2+q[1][1]**2;const bin=y>.5?0:1;if(bins[bin].length<32)bins[bin].push(q)}
+ for(let rays of bins){
+  const cols4=rays.map(q=>Array.from({length:16},(_,k)=>{let row=k%4,col=Math.floor(k/4);return add(C(row===col?b:0),sc(mul(q[row],conj(q[col])),c))}));
+  // Logical selected support one vector in each sector: columns 0 and 2.
+  const cols2=cols4.map(x=>[...x.slice(0,4),...x.slice(8,12)]);
+  near(rankCols(cols2),8,'coarse bin full selected-support Choi rank');
+  near(rankCols(cols4),16,'coarse bin full carrier Choi rank');
+ }
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
