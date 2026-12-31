@@ -1849,4 +1849,43 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.adaptiveOrientationPolicyControls=8224;
 }
 
+
+// Genuine first-failure termination: asymptotic recovery and hidden stop-depth phase.
+{
+ const M=[[1/2,-1/3],[0,2/3]],I=[[1,0],[0,1]],Z=[[0,0],[0,0]],tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),subm=(A,B)=>A.map((r,i)=>r.map((x,j)=>x-B[i][j])),
+ trace=A=>A[0][0]+A[1][1],det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],gap=A=>Math.hypot(A[0][0]-A[1][1],2*A[0][1]),
+ score=A=>[A.reduce((s,x)=>s+(trace(x)+2*Math.sqrt(Math.max(0,det(x))))/4,0),A.reduce((s,x)=>s+(trace(x)-gap(x))/2,0)],
+ nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],s))),
+ Ms=[M,tr(M)],lamMax=(29+Math.sqrt(265))/72,
+ get=(P,w)=>{let E=mm(tr(P),P),Q=mm(Ms[w],P),G=mm(tr(Q),Q);return {next:Q,loss:subm(E,G),surv:G};};
+ let front=[{P:I,losses:[],word:""}],total=0;
+ for(let n=1;n<=10;n++){
+  front=front.flatMap(({P,losses,word})=>[0,1].map(w=>{let q=get(P,w);return {P:q.next,losses:[...losses,q.loss],word:word+(w?"R":"F")};}));
+  for(let {P,losses} of front){
+   let E=mm(tr(P),P),H=losses.reduce(ad,Z),detRes=score([E,H]),depthRes=score([...losses,E]);
+   nearM(ad(E,H),I,'genuine stopping telescope preserves complete original logical input');
+   near(detRes[1],1-gap(E),'same stop phase exact recovery formula');
+   test(detRes[1]>=1-lamMax**n-1e-12,'uniform arbitrary orientation eventual recovery lower bound');
+   test(gap(E)>0,'all-survivor nonscalar at finite word');
+   near(depthRes[0],.5+Math.sqrt(11)/8+(.5-Math.sqrt(11)/8)*Math.pow(3,-n),'unknown projective depth phase exact orientation-invariant fidelity');
+   test(depthRes[1]<=1-Math.sqrt(265)/36+1e-12,'unknown depth phase herald cap');
+   losses.forEach((A,k)=>near(det(A),(11/36)*Math.pow(9,-k),'exact depth sector determinant'));
+   total++;
+  }
+ }
+ let P=I,A=[],rows=[];
+ for(let n=1;n<=64;n++){
+  let q=get(P,0);P=q.next;A.push(q.loss);let H=A.reduce(ad,Z),x=score([q.surv,H]),y=score([...A,q.surv]);
+  nearM(ad(H,q.surv),I,'forward first-loss telescope');
+  near(x[1],1-gap(q.surv),'first-loss shared stop phase finite recovery');
+  near(y[0],.5+Math.sqrt(11)/8+(.5-Math.sqrt(11)/8)*Math.pow(3,-n),'unknown depth phase finite fidelity');
+  if([1,2,4,8,16,32,64].includes(n))rows.push({n,x,y,surv:trace(q.surv)/2});
+ }
+ test(rows.at(-1).x[1]>1-1e-10,'unified stop phase exact recovery approaches one');
+ near(rows.at(-1).y[0],.5+Math.sqrt(11)/8,'depth-uncertain exact asymptotic fidelity');
+ counts.firstFailureTerminationControls=total+64;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
