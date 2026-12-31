@@ -1,0 +1,43 @@
+# R29 supplement B · Can retention predict what happens?
+
+31 December 2026 · Aaron Spradlin directed the research. GPT derived this comparison after the literature review in [Supplement A](../replication/README.md). The [adopted thesis](../../REVISION_29_ADOPTED.md) is unchanged. This retrospective theory study uses exact examples. It is neither preregistered nor experimental.
+
+## Decision rule and outcome
+
+Fix the same preparations, records, allowable maps, composition rules and readouts. A prediction beyond standard finite-dimensional quantum information theory (QIT) would exclude a behavior QIT permits, or specify a different observable distribution. R29 sections 1–2 add no such restriction. For a specified map Φ and linear readout A, two preparations give distinct readout vectors precisely when AΦ applied to their difference is nonzero. For exact isometric implementation of a complete channel with a pure ancillary input, each discarded basis vector supplies one Kraus operator, and a minimal Kraus family constructs the reverse isometry. Thus minimum discarded dimension equals Choi rank. Both statements hold for every QIT realization in this domain. Adding them as constraints leaves its behavior set unchanged. This is a conditional equivalence argument for these clauses only. A future selection law would require a separate test.
+
+The earlier two versus six recovery example, five versus six continuation ranks and eleven-dimensional diagonal record in R29 solve different tasks. There is no single cost to add or compare across them. The [stationary cycle](https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8264991323) and [loss of an anchor](https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8266065895) concern equivalence under a supplied symmetry. Supplement A separates commutation, loop phase and existence of a real basis. Here we connect geometry, physical readout and record cost in one family and test two tempting stronger claims.
+
+## 1. Same accessible ring, different full-channel costs
+
+Use four basis vectors numbered 0 to 3, cyclically. Set H_j = z_j |j⟩⟨j+1| + conjugate transpose with phases (1,1,1,z), z in {−1,i}. Use eight trace-one inputs (I ± H_j)/4. For 0 < t < 1 let Φ act by entrywise multiplication with the real symmetric circulant correlation matrix C with first row (1,t,a,t). Its eigenvalues are 1+2t+a, 1−2t+a, 1−a, 1−a. Consequently 2t−1 ≤ a ≤ 1. The Choi matrix is C embedded on the span of |jj⟩, proving complete positivity and the rank formula. Unit diagonal preserves trace. An isometry maps |j⟩ to |j⟩ times a record vector with Gram matrix C. It extends to a reversible unitary with a prepared pure record.
+
+Every output is (I ± tH_j)/4 regardless of a. Even joint processing of arbitrary independent outputs from this alphabet cannot learn a. The full map requires rank 2 at a=1, rank 3 at a=2t−1, and rank 4 inside. These are costs of implementing the specified full channel. A rank-two completion always suffices for the alphabet. A square unitary alone could not shrink the nonzero H_j difference in Hilbert–Schmidt norm, so two is also minimal for matching just these input-output pairs under the same pure isometric convention. At t=0 the lower endpoint also has rank two. At t=1 only identity remains in this family.
+
+**A falsifiable readout.** Prepare (|0⟩+|2⟩)/√2 and project the output back onto it. Its return probability p=(1+a)/2 lies in [t,1]. At t=1/2, the three choices a=0,1/2,1 predict p=1/2,3/4,1 with ranks 3,4,2 respectively. A rule forcing the least compatible rank within this symmetric family would demand p=1. The other two channels refute any deduction of that rule from retention. Without equal opposite entries, setting C02=C20=1 and C13=C31=0 at t=1/2 gives rank three with p=1. One probe identifies the parameter only under the stated model. Exact rank is unstable near a boundary.
+
+## 2. Same one-use behavior, different collective phase
+
+For the four plus outputs in forward order the cyclic trace T = tr(ρ0ρ1ρ2ρ3) = (4+zt⁴)/256. In expanding the product, a closed walk using distinct edges must traverse all four or none. In shorter words with repetitions backward steps cancel the phase. Reversal conjugates T. Define V=256 Im T for z=i. For four independent uses V=t⁴. The comparison z=−1 supplies a zero imaginary control. This coefficient is a scaled expectation, not an outcome probability. A controlled cyclic permutation on the four outputs with ancilla quadrature readout estimates Im T up to calibrated orientation. The single-use value t can be checked by the H_j expectation on its plus output, which is t/2.
+
+**Memory control.** On use j choose a sign s_j with common mean t. Apply identity for +1 or diag(1,−1,1,−1) for −1. The one-use channel always has a=1. Correlated signs give a joint mixture of product outputs. Average the cycle measurement on that mixture to get V=E[∏s_j], which need not equal the product of the means. The sharp interval for arbitrary joint sign laws is
+
+    max(−1, 4t−3) ≤ V ≤ 1.
+
+Pointwise the product is at least the sum of the four signs minus three. A shared sign attains the upper bound. For the lower bound write m=2(1−t), the mean number of negatives. Choose their positions uniformly given their count. For m between zero and one mix counts 0 and 1 with mean m. For m between one and two mix counts 1 and 3 with mean m. These laws have each required marginal. Convex mixing fills the interval. At t=1/2 identical single-use channels allow V from −1 to +1 while independent use predicts 1/16. The sign model concerns joint use, with no assertion of minimum joint memory. The single-channel rank example above permits a to vary and is a separate comparison.
+
+**Protocol and rejection.** Randomize settings across independently prepared blocks. Use the same phase convention and check a reversed cycle. Compare independent, shared and exactly-one-negative sign schedules at t=1/2. Their ideal forward imaginary expectations are 1/4096, 1/256 and −1/256. For ±1 readouts use simultaneous Hoeffding radii sqrt(2 log(2k/α)/N) for k prespecified means with N independent blocks each and family error α. Propagate the interval for t through the fourth power after restricting to [0,1]. Reject independent behavior if the intervals for V and t⁴ are disjoint after accounting for calibrated errors. The scaling demands high precision. Agreement alone does not prove independence. A violation tests channel assumptions and calibration before it could implicate QIT. No measurements were made.
+
+## 3. Initiation and attribution
+
+All constructions require supplied preparations, basis, allowed couplings and a test. Global preservation alone allows identity on system and record. If a nontrivial input-output condition is imposed, it already excludes identity on those inputs. A static description of the available maps supplies no rule selecting execution. No physical initiation or change to the Born rule follows.
+
+The project-specific synthesis is this paired control design. Its components are established. We used the following sources and searched for combinations of Bargmann cycles, Schur dephasing, Choi rank, visibility, graph completion and correlated uses. No claim of priority follows from this targeted search.
+
+- [Oszmaniec, Brod and Galvão](https://arxiv.org/abs/2109.10006) for relational invariants and cycle tests, building on [Chien and Waldron](https://doi.org/10.1137/15M1042140). See Supplement A for the earlier ring construction and Wang and Guo's restriction on interpreting real traces.
+- [Girard et al., On the mixed-unitary rank of quantum channels](https://cs.uwaterloo.ca/~watrous/Papers/MixedUnitaryRank.pdf), Schur-channel Choi rank discussion near equation 87. Here the resource is pure dilation dimension. [Laurent and Varvitsiotis](https://arxiv.org/abs/1204.0734) study rank-constrained positive semidefinite completion. Our circulant slice is elementary.
+- [Channels with correlated Pauli noise](https://arxiv.org/abs/quant-ph/0307016) motivate the memory control. The four-sign interval above follows directly from elementary parity and coupling bounds. [Earlier R29 audit](../PRIOR_ART_AUDIT.md) covers the dilation assumptions.
+
+## Replay
+
+Use Python 3.12 and SymPy 1.14.0 with [verify.py](verify.py) and compare [REPLAY.txt](REPLAY.txt). Exact checks cover five t values, both orientations, ranks, returns, loss of symmetry and endpoint distributions. Enumeration corroborates the examples. The continuous statements rely on the proofs above. No numbered stage closure is claimed.
