@@ -2839,3 +2839,61 @@ The supplied carrier phase Dζ in Sec.72 can now be constructed at the mathemati
 **Premise ledger:** DERIVED: exact minimal three-use construction of the signed carrier-relative phase using the original binary Fourier, fixed pi/2 port and existing projector Julia; identical label reset on arbitrary logical states and references; only the two echo relative phases must agree; exact mismatch/empty-label counterexample and dependence on the shared physical Fourier frame. CONDITIONAL: physical access to the old coherent label, its Fourier and pi/2 phase operations in the same frame, available repeated original Julia implementations with matched echo phases, and their actual composition. RULED OUT: parity obstruction for monomial label operations as a general obstruction to coherent return; deterministic exact implementation of the signed unknown phase with fewer than three calls in the stated fixed-pointer class; establishing phase correctness from a blank label alone. NOT_DERIVED: a native original law that selects/launches the required coherent recombination and matched echo occurrences, physical shared label frame, or full token-factor binding. Next: determine whether the original process-phase rule already establishes a live same-record coherent Fourier frame and an actual reciprocal invocation on this occupied label, rather than merely supplying its numerical matrix. Compare the actual old record centrality conditions and the source-owned recombination access. A native proof must address the physical frame/operation relation, not replay the above chosen word.
 
 **Verification:** 576 independent initial and echo phases including exact mismatch and pi-sign controls, plus 576 unknown matched Fourier frame cases, full six-dimensional unitary and exact initialized-record branch matrices. Cumulative 1,138,916 assertions PASS; maximum residual 1.77×10⁻¹⁴. Primary archive code inspected; no historical runtime replay or independent review.
+
+
+## 74. The original raw N1 ray and its old sharp event generate a same-occurrence Fourier reference without a calibrated phase (2026-12-31 15:06 UTC)
+
+The original [PR348 raw loss rays](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md) include n1=(e0+e1)/sqrt(2) and n2=(e0+e1+e2)/sqrt(3). Their projectors Q1 and Q2, with complements P1 and P2, are precisely the old sharp event geometry. The [original coherent label Fourier read](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/record_dilation.py) and the original [prior-correlation/relative commutant result](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/RELATIVE_COMMUTANT_RECORD.md) already distinguish an accessible correlated record from a blank record that must be separately written. Can the coherent guard on an original raw ray produce its own Fourier-basis reference from an existing sharp carrier event, rather than providing that reference independently?
+
+### Positive exact same-occurrence result for the original balanced N1 source
+
+On the original raw N1 ray, the old P0 entry Julia of Sec.66 produces exactly
+
+    |Psi_z> = (|0>_R tensor e1 + z |1>_R tensor e0)/sqrt(2),
+
+where R is the original binary guard record and z its unknown physical relative phase. Both participating directions are actual old source directions. The two sharp original carrier events Q1=|n1><n1| and P1=I−Q1 operate on the old carrier; on the occupied carrier span the complementary direction is m1=(e1−e0)/sqrt(2). Directly,
+
+    (I_R tensor Q1)|Psi_z> = |+_z>_R tensor n1 /sqrt(2),
+    (I_R tensor P1)|Psi_z> = |−_z>_R tensor m1 /sqrt(2),
+
+where |±_z>=(|0>±z |1>)/sqrt(2). Each event has exact probability 1/2. The two conditional guard-record states are pure and orthogonal for every unknown z. This is a same-occurrence Fourier basis: it is obtained on the original record via the old carrier projector on its own original raw ray, not by writing an independently calibrated relative phase or requesting an extra source copy.
+
+More strikingly, on this actual joint state the entire conditional amplitude, not only its probability or pointer marginal, satisfies
+
+    (I_R tensor Q1)|Psi_z> = (|+_z><+_z|_R tensor I_C)|Psi_z>,
+    (I_R tensor P1)|Psi_z> = (|−_z><−_z|_R tensor I_C)|Psi_z>.
+
+These are exact operator-mirror identities on the given two-system source. The old carrier branch implements the EFFECT of the corresponding unknown-phase Fourier read on this original record without supplying the pointer's phase-dependent projector as an input. This is a bounded source-specific answer to the state-versus-operation problem of Sec.70: the old correlated relationship can make the action of an unknown pointer projector available on this particular joint state. It is not a reusable programmable projector on an arbitrary independent target, nor a full Fourier unitary on arbitrary record states.
+
+The old actualization outcome is still supplied as an allowed occurrence. In the original complete stopped receiver Q1 P0 only operates on the live-entry branch; here Q1 and P1 must physically access the entire correlated raw carrier before its idle and live parts are treated as separate read systems. The historical code has the two original physical-geometry projectors but no unchanged caller identified that applies the full carrier sharp event to this coherent guard pair. That distinction must be preserved.
+
+### The original source geometry selects when a sharp mirror is possible
+
+The result is not true for an arbitrary raw ray. Parameterize an existing source direction on the two original entry supports as sqrt(p) d+sqrt(1−p) e0, with d an original active unit direction. Write q=1−p and let D=diag(sqrt(p),z sqrt(q)) be its full-rank two-support Schmidt amplitude. The original carrier projector onto that same raw ray, Q_n, has exactly one linear mirror action on the occupied record:
+
+    B=D Q_n^T D^(-1).
+
+Its matrix in record coordinates is
+
+    B=[[p,p conj(z)],[q z,q]].
+
+This is always a rank-one idempotent, but is an orthogonal projector (and hence a trace-nonincreasing rank-one branch) if and ONLY if p=q=1/2. Its squared operator norm is 2(p²+q²). For any unbalanced nondegenerate source, this is strictly greater than one. The nonzero scalar mirror identity on that same joint state cannot simply be promoted to a physical sharp record operation; an oblique, noncontractive operator is not an admissible trace-nonincreasing branch.
+
+The actual conditional pointer rays and outcome weights are
+
+    Q_n outcome: vector (p,z q), probability p²+q²;
+    P_n outcome: sqrt(pq)(1,−z), probability 2pq.
+
+Their normalized overlap squared is (2p−1)²/[2(p²+q²)]. The actual original N2 has p=2/3 (d=(e1+e2)/sqrt(2)), q=1/3. Thus Q2 and P2 give probabilities 5/9 and 4/9; their conditional record rays have overlap squared 1/10. The exact mirror's squared operator norm is 10/9, not a legitimate unnormalized sharp quantum branch. This is a concrete adverse control from the same historical event tuple, not a fabricated unbalanced probe. The original balanced N1 is genuinely special: its quantum relation permits a sharp mirrored Fourier read because its live and idle weights agree.
+
+### What this source-derived reference can and cannot do
+
+Dephasing the original balanced guard pair in the old live/idle label basis leaves each separated outcome probability unchanged. Under that condition Q1 and P1 both produce exactly I2/2 as the conditional record state, so the two coherent reference rays disappear; their trace distance becomes zero instead of one. The original carrier sharp projector is therefore a real relational diagnostic of preservation of the old coherence. The same process must preserve the original same-occurrence correlation for this result to hold; it cannot be replicated by preparing two states with merely matched marginals.
+
+For any old carrier-only processing, a rephasing of the guard record commutes through all such operations. Consequently every conditional reference produced by those operations transforms with the same record phase. In the balanced case the reference Fourier frame is H_z=diag(1,z) H diag(1,conj(z)). It is aligned with the physical guard rather than an independent phase standard. In Sec.73 the relative phase extracted from a same-frame guard and Fourier operation is z/w. If the old reference has w=z for that very occurrence, the ratio is one; no independent absolute phase has been created. If a different actual later guard has z' and access to this existing earlier reference, the relevant phase would instead be the invariant ratio z'/z. The current construction supplies known source binding of the phase rays, not a physical programmable H_z for a later arbitrary record or a second occurrence that is compelled to use it.
+
+This gives both a meaningful positive result and an exact limit: the old quantum geometry, via its balanced original N1 ray and its own sharp carrier event, can form a same-occurrence phase reference and realize the corresponding record-read action on that pair. But retaining that phase state alone does not give a physical gate, and an absolute phase would not follow from a reference generated by the same guard. The more specific remaining step is whether the original relational process provides the coherent Fourier *operation*, or another existing source-bound relation that compares a subsequent phase to the earlier physical one without inserting a prepared duplicate record.
+
+**Premise ledger:** DERIVED: actual original N1 balanced guard correlation realizes an exact same-occurrence mirrored sharp Fourier read using the old carrier projector; sharpness iff balanced Schmidt weights, with explicit original N2 noncontractive and nonorthogonal adverse result; dephasing erases N1 record contrast; source reference is covariantly tied to its guard phase. CONDITIONAL: actual coherent entry guard on the original raw N1, old Q1/P1 event reaches the complete still-correlated carrier, and retained record remains accessible; no claim that the original stopped receiver invokes that branch across its idle sector. RULED OUT: inferring an independent phase reference from the same guarded correlation; equating a mirrored action on a specific entangled source with a reusable Fourier unitary; ordinary unbalanced source mirrors need not be physical sharp events. NOT_DERIVED: native full carrier branch invocation, a source-owned coherent Fourier operation available to later records, or first physical action. Next: examine the original source-derived coherent history rule for whether an earlier balanced N1 record and a subsequent original guard are physically matched within one source family. Test exact phase comparison using the existing old same-occurrence exchange or reference record, not a separately prepared calibration specimen.
+
+**Verification:** 192 independent phase and original Schmidt-weight controls, exact mirror identities, operator norms and reference overlaps, original balanced N1 and unbalanced N2, dephased controls and covariance. Cumulative 1,146,524 assertions PASS; maximum residual 1.77×10⁻¹⁴. Actual primary source inspected; no historical runtime replay or independent review.
