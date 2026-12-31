@@ -2108,4 +2108,40 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.ordinaryVsTokenGuardProgramControls=48;
 }
 
+
+// Original token ket/dual guard synchronization and exact phase-character return resource.
+{
+ const I=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),Z=I.map(r=>r.map(()=>C())),A=[[C(1),C(),C()],[C(),C(),C()],[C(),C(),C()]],P=mSub(I,A),D=mSub(A,P),
+ conj=z=>C(z[0],-z[1]),cp=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),ph=t=>C(Math.cos(t),Math.sin(t)),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>add(s,mul(x,B[k][j])),C()))),
+ rd=M=>M[0].map((_,j)=>M.map(r=>conj(r[j]))),
+ nearM=(L,R,s)=>L.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],R[i][j][0],s);near(v[1],R[i][j][1],s);})),
+ rect=B=>B[0].map((_,i)=>B.flatMap(M=>M[i])),
+ blk=(A,B,C,D)=>[...A.map((r,i)=>[...r,...B[i]]),...C.map((r,i)=>[...r,...D[i]])],
+ J=z=>blk(P,cp(A,conj(z)),cp(A,z),mSc(P,-1)),swap=blk(Z,I,I,Z),sign=blk(D,Z,Z,D),
+ token=[[2,3,0],[3,2,0],[0,0,-1]].map(r=>r.map(v=>v/(3*Math.sqrt(3)))),
+ key=v=>v.join(','),addw=(a,b)=>a.map((x,i)=>x+b[i]),
+ groups=(ket,bra)=>{let g=new Map();for(let i=0;i<3;i++)for(let j=0;j<3;j++)if(token[i][j]){let c=addw(i===0?ket:[0,0],j===0?bra:[0,0]);let k=key(c);g.set(k,(g.get(k)||0)+token[i][j]**2);}return g;},
+ make=(ket,bra)=>{let g=groups(ket,bra),chars=[...g.keys()].map(x=>x.split(',').map(Number)),p=chars.map(c=>g.get(key(c))),pairs=[];
+ for(let i=0;i<chars.length;i++){let j=chars.findIndex(c=>key(c)===key(addw(chars[i],[1,0])));if(j>=0)pairs.push([i,j,Math.min(p[i],p[j])]);}
+ return {chars,p,pairs};};
+ const modes=[make([0,0],[0,0]),make([1,0],[0,0]),make([0,0],[-1,0]),make([1,0],[-1,0]),make([1,0],[1,0]),make([1,0],[0,1])],
+ expected=[0,13/27,13/27,2/3,1/3,1/3];
+ for(let p=0;p<modes.length;p++){
+   let {chars,p:weights,pairs}=modes[p],prob=pairs.reduce((s,x)=>s+x[2],0);near(weights.reduce((s,x)=>s+x,0),1,'actual original token phase weight normalization');near(prob,expected[p],'sharp guarded token phase-mode return capacity');
+   let blocks=pairs.map(([i,j,c])=>chars.map((_,k)=>k===i?mSc(A,Math.sqrt(c/weights[i])):k===j?mSc(P,Math.sqrt(c/weights[j])):Z)),
+   eff=blocks.map(B=>{let K=rect(B);return mm(rd(K),K);}).reduce(mAdd,Array.from({length:3*chars.length},()=>Array.from({length:3*chars.length},()=>C())));
+   for(let i=0;i<eff.length;i++)for(let j=0;j<eff.length;j++){if(i===j)test(eff[i][j][0]<=1+1e-12,'optimal phase-character success contractions');else near(eff[i][j][0],0,'orthogonal target sectors give diagonal success effect');}
+   for(let k=0;k<24;k++){
+    let theta=k*Math.PI/12,eta=(k*2+1)*Math.PI/13,z=ph(theta),L=mAdd(cp(A,conj(z)),P),amp=chars.map((c,i)=>sc(ph(c[0]*theta+c[1]*eta),Math.sqrt(weights[i])));
+    for(let b=0;b<blocks.length;b++){
+      let [i,j,c]=pairs[b],out=blocks[b].map((M,l)=>cp(M,amp[l])).reduce(mAdd);
+      nearM(out,cp(L,sc(ph(chars[j][0]*theta+chars[j][1]*eta),Math.sqrt(c))),'phase-character matched Kraus exact guarded return');
+    }
+   }
+ }
+ for(let k=0;k<48;k++){let z=ph(k*Math.PI/24);nearM(mm(mm(sign,swap),mm(J(z),swap)),J(conj(z)),'same original Julia with swapped labels and fixed P0 sign realizes conjugate gate');}
+ counts.tokenDualPhaseBindingControls=144;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
