@@ -96,6 +96,12 @@ The [new §68 proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/6
 
 The actual physical guard return, and access to the complete old face, remain conditional. This redirects the next test to native guard access rather than another phase-calibration rule.
 
+### H. The old coherent source can determine the geometric guard return (§69)
+
+The [new §69 proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/1ed945069dc818027206a7a395b49778614d2fd3/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) connects the historical original N1 loss ray to the old canonical transport and process-phase work. The pre-guard ray and its coherent guarded form share one original live direction. Products of their projectors with the original anchor/live projectors determine the exact phase-bearing partial isometry W=4 S Q X G A=conj(z)|s><a|. This derives a midpoint ray and two original canonical transports which return the entire occupied guarded code without supplying the inverse gate or numerical phase. The return is unique on that code if it leaves the full live plane intact and restores the original source ray.
+
+The adverse dephased guarded source gives W=0; its missing relation is not a calibration problem. The actual access to the guarded ray G as a usable projector, and the physical enactment of the source-determined transport, remain open. This is now the more precise source-to-operation question.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -107,7 +113,7 @@ The actual physical guard return, and access to the complete old face, remain co
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test whether the actual existing guard relationship makes the same coherent return physically available and requires it to preserve the complete retained relational face. Do not infer invocation from generated algebra closure or assume coherence merely by grouping the supports. This is now the narrower unsupported step in this construction.
+The next investigation should test whether the actual original coherent guarded ray G is made available as a usable projector by the inherited actualization or retained-record law. An already prepared density does not automatically grant a state-dependent operation. Do not infer physical invocation from the source-determined geometric return.
 
 ## 4. Evidence and scientific interpretation
 
