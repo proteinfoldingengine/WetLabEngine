@@ -2306,3 +2306,71 @@ This is a rigorously valid, not necessarily sharp, bound for all complete fixed-
 **Premise ledger:** DERIVED: small but strictly positive adaptive advantage over fixed words using precisely the original loss-label information; exact branch-dependent recurrence; complete-depth no-survivor invariant and quantitative all-policy ceiling. CONDITIONAL: complete coherent stopped records, shared phase, fixed number of occurrence slots, one of two inherited orientations chosen by an externally specified coherent history-dependent function. RULED OUT: removal of the phase-reference obstruction merely by arbitrary complete fixed-depth history-conditioned orientation, even granting all coherent records and arbitrary decoding. NOT_DERIVED: the native relationship selects any particular orientation or continuation; whether actual branch-dependent termination or genuinely joint orientation dynamics can change the phase classes enough to achieve exact renewal, without assuming a clock or outside actor. Next: test the original stopped/absorbing semantics with branch-dependent termination instead of padded future entry-abort slots. Preserve the entire original input and reject record, account for the actual coherent phase charge of every terminated branch, and determine whether there is a native stopping rule rather than assigning one. This addresses both the mathematical loophole and parsimony of the assumed occurrence count.
 
 **Verification:** 32 depth-two and 8,192 depth-three history-policy controls, full qutrit trace-conserving charge effects, optimal three-occurrence rational matrices, exact rational endpoint inequalities and uniform eigenvalue-gap bound. Cumulative 326,544 assertions PASS; max residual 1.77×10⁻¹⁴. Original sources inspected, no archival replay or independent review.
+
+
+## 64. Genuine first-loss termination removes the padded-occurrence ceiling, but exposes an exact stop-depth phase requirement (2026-12-31 13:10 UTC)
+
+Test the semantic distinction identified in Sec.63: a stopped relationship need not undergo a further padded occurrence that contributes another loss phase. [PR348's original first-stop construction](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md) separates the survivor B=JM from the first-loss coherent amplitudes F and, after controlled canonical transport, restores the carrier anchor while retaining the quantum defect. The [original writer-gauge note and closure power](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/WRITER_PHASE_GAUGE_AND_CORRELATION_FUEL.md) distinguish common and relative phases, and the [original Julia recurrence](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/julia_recurrence.py) warns that simple two-sector reuse does not supply a permanent history. These are the relevant inherited constraints.
+
+Here genuinely stop after the first loss, keeping its old coherent record unchanged and applying further old complete occurrences ONLY on the respective still-surviving branch. No later padded abort is charged on a stopped branch. The conditional recurrence and coherent storage are granted as a mathematical construction, not claimed to be an existing native recurrent caller. Occurrence number is an ordinal label for the calculation, not physical time.
+
+### First-stop telescope and an unexpectedly strong constructive result
+
+Let M_k be either original forward active amplitude M or its reverse M†, and W_k be the corresponding original stack of three failure amplitudes on active input. W_k†W_k=I−M_k†M_k. Put P_0=I2 and P_k=M_k P_(k−1). At horizon n the complete global first-stop amplitude is
+
+    V_n(z) = [J P_n; z W_1; z W_2 P_1; ...; z W_n P_(n−1)].
+
+The blocks refer to the surviving branch and the distinct first-loss histories, not freshly prepared copies. The expression grants a single unknown common phase z for every terminated block, and no extra phase whose value depends on the depth of termination. It is the coherent inactivity compatibility of Sec.55 in this genuinely stopped setting. The exact effects are
+
+    E_surv=P_n†P_n, E_k=P_(k−1)†(I−M_k†M_k)P_(k−1),
+    sum_(k=1)^n E_k=I−E_surv.
+
+This sum telescopes without discarding ANY first failure. Thus the entire family is isometric, and only two unknown-phase sectors remain: survivor and all first losses together. The optimal fixed decoder of the full retained output in the sense of Sec.58 has exact heralded probability
+
+    p_n*=lambda_min(E_surv)+lambda_min(I−E_surv)=1−gap(E_surv).
+
+Let lambda+=(29+sqrt(265))/72<1 be the largest squared singular value of either original M_k. Since ||P_n||²<=lambda+^n,
+
+    p_n* >= 1−lambda+^n → 1.
+
+This convergence holds for EVERY fixed orientation sequence, not merely a selected favorable sequence. The deterministic fidelity also tends to one by its exact two-sector formula. Finite-depth exact deterministic decoding still fails: conjugating M and M† by diag(1,−1) makes both have positive diagonal and nonnegative off-diagonal entries, with at least one strictly positive off-diagonal. Any nonempty product has positive diagonal and a nonzero off-diagonal, so its columns have nonzero overlap. P_n†P_n cannot be scalar. However the all-survivor sector becomes arbitrarily small. In the limit the complete first-loss history is itself an isometric logical encoding and z is only a common global phase. This gives phase-independent perfect recovery of that mathematical limit, not a finite completed occurrence or proof of intrinsic physical launch.
+
+For repeated forward orientation:
+
+| Horizon, maximum inherited occurrences | Exact recovery probability with common stop phase | Remaining survivor weight, input I2/2 |
+|---:|---:|---:|
+| 1 | 0.547811 | 0.402778 |
+| 2 | 0.653941 | 0.205633 |
+| 4 | 0.886804 | 0.0579290 |
+| 8 | 0.993538 | 0.00323458 |
+| 16 | 0.9999886 | 0.00000570221 |
+
+This removes the prior complete-depth adaptive ceiling. It does not contradict it: there is now exactly ONE phase-bearing first-loss event on a stopped history, instead of a varying number of artificial padded losses. This is a concrete reason the old stopping semantics matter, not an optimization of a supplied orientation sequence.
+
+### Adverse control: a common phase on each active occurrence need not be a common phase across stopped histories
+
+The favorable result assumed more than the original standalone CP branches. Suppose each active occurrence multiplies both its branches by a common unknown unit scalar a and the loss branch by an additional unknown relative scalar z. If previously stopped histories genuinely receive no further scalar, rather than the matched idle scalar of Sec.55, a loss at occurrence k has factor a^k z, and the remaining survivor a^n. The a^k factors are distinct coherent stopping-depth characters. Even though a is common to every active occurrence and unobservable in each separate CP branch, it is NOT common to the variable-depth coherent histories. It cannot be discarded as a global phase. With independent unknown a and z the charge sectors are now the individual stop effects E_k, plus survivor. A phase-independent fixed decoder can no longer merge all first-loss histories into one sector.
+
+There is an exact, orientation-independent fidelity result in this adverse implementation. Since det(M_k)=1/3 and det(I−M_k†M_k)=11/36,
+
+    sqrt(det(E_k))=(sqrt(11)/6) 3^(−k+1),
+    sqrt(det(E_surv))=3^(−n).
+
+The optimal grouped-sector deterministic entanglement fidelity is consequently
+
+    F_n* = 1/2 + sqrt(11)/8 + (1/2−sqrt(11)/8)3^(−n)
+          → 1/2 + sqrt(11)/8 = 0.9145780987944252.
+
+Independent of orientation, exact guaranteed heralded recovery p_n* is at most 1−sqrt(265)/36=0.5478105 for all n>=1. This follows from the eigenvalue gap of the very first loss effect H, with its complementary sum having the same gap, even though every individual depth loss effect is invertible. For repeated forward the computed infinite-depth approach is approximately 0.5258215 exact recovery, not one. Thus removing artificial later events does not AUTOMATICALLY establish complete phase recovery: it isolates a different exact required relation, namely that the common scalar of an earlier active occurrence cannot distinguish how long the branch participated. The phase relation must be physically enforced or the exact original carrier must supply its counterpart. Neither is implied by the old CP branches.
+
+### Information capacity and first actor
+
+At each finite n the favorable common-stop-phase whole amplitude can mathematically be compressed to four dimensions: the survivor has rank two, and the stacked loss amplitude has rank two by its positive effect I−E_surv. Its polar factor identifies the rank-two occupied loss code, so one fixed phase-independent joint compression for this horizon preserves all logical states and both phase sectors. At the limit only the two-dimensional loss code is occupied. This is rank of occupied logical amplitudes, not the number of distinct fine histories or an already implemented streaming recorder.
+
+By contrast, for the adverse a^k phase family, every distinct stopping-depth character has rank two (each W_k†W_k is strictly positive and P_(k−1) invertible). The independent survivor character has rank two. Fourier decomposition over a,z isolates each of these orthogonal occupied subspaces. Thus a single fixed linear information-preserving encoding valid across the entire unknown-phase family has rank 2n+2 at finite n and unbounded rank as n grows. At n>5 it no longer fits even the original four-label pointer times three-dimensional carrier (dimension 12). This is the same phase-covariant capacity contract used earlier; if an independent physical phase reference is made available the bound need not apply.
+
+Even in the favorable rank-four family, finding a fixed-horizon compression does not implement a rolling permanent stopped memory. An autonomous finite closed unitary that leaves a stopped subspace invariant necessarily leaves its orthogonal live complement invariant too, since it maps that finite subspace onto itself. It cannot leak new live amplitude into the same permanently stopped subspace. The original Julia dilation illustrates the alternative: a reused flag is reversible and may re-open. Therefore a fixed final encoder, external sequence of coherent operations, or success probability approaching one cannot be counted as a native first actor. The exact favorable first-stop law offers a mathematically simpler target, but its needed coherent inactivity condition remains the physical question.
+
+**Premise ledger:** DERIVED: exact first-stop telescope; uniformly asymptotically perfect logical recovery under one common stop phase for any fixed orientation word; finite-depth deterministic obstruction; orientation-independent exact adverse-phase fidelity and strict heralding cap; sharp rank growth of the unknown stop-depth family versus rank four in the aligned case; finite invariant stopped-subspace obstacle to an autonomous closed unitary implementing permanent absorption. CONDITIONAL: actual coherent first-stop stack and continued use only on its live branch, retention of all first-loss amplitudes, one shared physical phase across stopping depths or, in the adverse control, unknown common active scalar a and independent relative loss phase z. Decoder and horizon compression are mathematical possibilities, not invoked operations. RULED OUT: applying the fixed-complete-depth ceiling to genuine first-stop histories; treating each active global scalar as globally irrelevant in a coherent variable-stop history; interpreting fixed-horizon code compression as a native permanent memory. NOT_DERIVED: whether the inherited informational law enforces the favorable common-stop phase or supplies the relational phase reference, whether it can implement permanent stopping without extra capacity, or why any first occurrence takes place. Next: look directly for a source-determined coherent idle/active phase law in the inherited original stopping/actualization rule, not a new clock or another externally assigned phase. Test a concrete candidate against the exact adverse a^k control.
+
+**Verification:** 2,046 orientation words through depth 10 and 64 repeated forward horizons; exact telescoping, every per-stop determinant formula, uniform recovery bound, adverse orientation-independent fidelity, and convergence controls. Cumulative 363,778 assertions PASS; maximum residual 1.77×10⁻¹⁴. Original source inspected; no independent review or historical runtime replay.
