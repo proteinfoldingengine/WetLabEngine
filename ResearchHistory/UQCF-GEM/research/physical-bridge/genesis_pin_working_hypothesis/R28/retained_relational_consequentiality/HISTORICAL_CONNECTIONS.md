@@ -102,6 +102,12 @@ The [new §69 proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/1
 
 The adverse dephased guarded source gives W=0; its missing relation is not a calibration problem. The actual access to the guarded ray G as a usable projector, and the physical enactment of the source-determined transport, remain open. This is now the more precise source-to-operation question.
 
+### I. The original quantum writer token is operationally different from a prepared ray (§70)
+
+[The new exact programming comparison](https://github.com/proteinfoldingengine/WetLabEngine/blob/cc47cff772a2f509ef65e69c61f34755038c30dc/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) connects the original December 13 selected writer to the missing guarded-ray access. One ordinary unknown specimen cannot implement its own exact sharp projector on a general target, even heralded. It can conditionally program the weaker exact old return with 1/2 probability. The original selected qutrit writer token contains a third Fourier mode carrying operator information; if that same guarded ray is actually in its physical writing domain, the token can program exact return with 2/3 probability or sharp projector operation with 2/3 coefficient. These are mathematical decoder benchmarks that consume the program, not native caller evidence.
+
+The original code explicitly supplies its selected qutrit ray. The guarded relation is instead a joint carrier/entry-record ray. No unchanged source binding is yet demonstrated, so the token must not be counted as a physical bridge by renaming its carrier.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -113,7 +119,7 @@ The adverse dephased guarded source gives W=0; its missing relation is not a cal
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test whether the actual original coherent guarded ray G is made available as a usable projector by the inherited actualization or retained-record law. An already prepared density does not automatically grant a state-dependent operation. Do not infer physical invocation from the source-determined geometric return.
+The next investigation should test whether the original same-occurrence writer and earlier record supply a physically typed joint source-binding relation for this program on the guarded support. The exact capability difference is established, but the selected qutrit writer takes its source as an explicit operand. Do not infer that access or invocation follows from the mathematical match alone.
 
 ## 4. Evidence and scientific interpretation
 
