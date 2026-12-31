@@ -109,4 +109,18 @@ for(let strength of [0,.1,.5,.999,1]){
  near(Math.sqrt(Math.max(0,1-a*a)),Math.sqrt(f),'pure dilation sector marker distance');
 }
 
+
+// Strict selected support identifies the oriented relationship in the native hub read.
+const oriented=u.flatMap(v=>[v,v.map(x=>-x)]);
+const hubReadValues=oriented.map(v=>(1+dot(u[3],v))/2).sort((a,b)=>a-b);
+test(new Set(hubReadValues.map(x=>x.toFixed(12))).size===8,'eight distinct hub read values');
+near(Math.min(...hubReadValues.slice(1).map((x,i)=>x-hubReadValues[i])),1/14,'minimum intrinsic oriented support read gap');
+let minSupportDist=1;
+for(let i=0;i<oriented.length;i++)for(let j=i+1;j<oriented.length;j++)minSupportDist=Math.min(minSupportDist,Math.sqrt(Math.max(0,(1-dot(oriented[i],oriented[j]))/2)));
+near(minSupportDist,Math.sqrt(1/14),'minimum support trace-distance lower bound');
+for(let s of [1,-1])for(let v of oriented)for(let w of u){
+ const P=mSc(mAdd(I,mSc(sig(v),s)),.5),Q=mSc(mAdd(I,mSc(sig(w),s)),.5),a=(1+dot(v,w))/2;
+ matrixNear(mMul(mMul(P,Q),P),mSc(P,a),'native read constant on selected oriented support');
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
