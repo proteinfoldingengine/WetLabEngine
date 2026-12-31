@@ -1,0 +1,68 @@
+[
+  {
+    "r": 3,
+    "carrier": 12,
+    "shortWords": 42,
+    "independentWalkChecks": 86,
+    "cycle": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        -1
+      ]
+    ],
+    "permutations": 6,
+    "gauges": 8,
+    "projectionChecks": 16,
+    "matrixUnitRecovery": 1152,
+    "identity": 1152,
+    "negativeControls": 2
+  },
+  {
+    "r": 4,
+    "carrier": 24,
+    "shortWords": 584,
+    "independentWalkChecks": 1170,
+    "cycle": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "permutations": 24,
+    "gauges": 8,
+    "projectionChecks": 20,
+    "matrixUnitRecovery": 4608,
+    "identity": 4608,
+    "negativeControls": 2
+  },
+  {
+    "r": 5,
+    "carrier": 40,
+    "shortWords": 11110,
+    "independentWalkChecks": 22222,
+    "cycle": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        -1
+      ]
+    ],
+    "permutations": 120,
+    "gauges": 8,
+    "projectionChecks": 24,
+    "matrixUnitRecovery": 12800,
+    "identity": 12800,
+    "negativeControls": 2
+  }
+]
