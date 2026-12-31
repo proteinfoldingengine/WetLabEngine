@@ -1306,4 +1306,39 @@ for(let strength of [.1,.5,1]){
  counts.writerGaugePhaseGridControls=576;
  }
 
+
+ // Two successive stopped records on the same carrier, common fixed forward continuation.
+ {
+ const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),
+ P0=[[0,0,0],[0,1,0],[0,0,1]],P1=[[1,-1,0],[-1,1,0],[0,0,2]],Q2=[[1,1,1],[1,1,1],[1,1,1]],K2=mm(mm(Q2,P1),P0),
+ norm=A=>A.flat().reduce((s,x)=>s+x*x,0),prod=(A,B)=>A.flat().reduce((s,x,i)=>s+x*B.flat()[i],0),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),
+ A=(V)=>mm(K2,mm(vp[2],V[0].slice(1))),B=(V)=>mm(K2,mm(vp[0],V[2].slice(1))),
+ af=A(vp),bf=B(vp),ar=A(vm),br=B(vm),den=4*216**2;
+ nearM(af,[[0,16],[0,16],[0,16]],'old K2 first label path forward');
+ nearM(bf,af,'mirrored forward record path exactly equal');
+ nearM(ar,[[-8,16],[-8,16],[-8,16]],'old K2 first label path reverse');
+ nearM(br,[[16,16],[16,16],[16,16]],'old K2 mirrored reverse path');
+ near((norm(ar)+norm(br)-2*prod(ar,br))/den,1/108,'reverse conclusive gauge-insensitive case');
+ near((norm(ar)+norm(br)+2*prod(ar,br))/den,17/972,'reverse phase mismatch upper bound');
+ near((norm(af)+norm(bf))/den,2/243,'remove exchange coherence forward');
+ near((norm(ar)+norm(br))/den,13/972,'remove exchange coherence reverse');
+ for(let j=0;j<72;j++){
+  const d=j*Math.PI/36,c=Math.cos(d);
+  const f=(norm(af)+norm(bf)-2*c*prod(af,bf))/den,r=(norm(ar)+norm(br)-2*c*prod(ar,br))/den;
+  near(f,2*(1-c)/243,'forward phase drift exact rule');
+  near(r,(13-4*c)/972,'reverse arbitrary phase drift exact rule');
+  test(r>=1/108-1e-13,'reverse joint witness uniformly positive');
+ }
+ // Shared arbitrary individual phases cancel because two histories have the same label multiset.
+ for(let j=0;j<24;j++)for(let k=0;k<24;k++){
+  let d0=C(Math.cos(j*Math.PI/12),Math.sin(j*Math.PI/12)),d2=C(Math.cos(k*Math.PI/12),Math.sin(k*Math.PI/12)),p=mul(d0,d2),q=mul(d2,d0);
+  near(p[0],q[0],'same absolute phase products real');near(p[1],q[1],'same absolute phase products imaginary');
+  near((p[0]**2+p[1]**2)/108,1/108,'reverse contrast unchanged by common gauge');
+ }
+ counts.sameCarrierExchangePhaseControls=576;
+ }
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
