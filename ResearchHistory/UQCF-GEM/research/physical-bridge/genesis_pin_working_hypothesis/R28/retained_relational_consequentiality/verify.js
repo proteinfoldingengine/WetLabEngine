@@ -572,4 +572,45 @@ for(let strength of [.1,.5,1]){
  counts.deferredEnvironmentReadControls=cases;
 }
 
+
+
+// Exact symmetric-odd postprocessing span and sharp operator norm approximation.
+// Haar s=2y-1 has density 3(1-s^2)/4 on [-1,1].
+{
+ const sq5=Math.sqrt(5),T=5/3;
+ const absMoment=k=>1.5*(1/(k+1)-1/(k+3));
+ near(absMoment(1),3/8,'maximum odd fine score moment');
+ near(absMoment(2),1/5,'linear score moment');
+ near(absMoment(4),3/35,'cubic score moment');
+ const Mmax=absMoment(1);
+ near(sq5*Mmax,3*Math.sqrt(5)/8,'coarse scalar-block coefficient');
+ near(T*Mmax,5/8,'coarse traceless-block coefficient');
+ for(const k of [0,.1,.5,1]){
+  const M=k/(sq5+T),E=k*T/(sq5+T);
+  test(M<=Mmax,'optimal postprocessed approximation realizable');
+  near(Math.abs(k-sq5*M),T*Math.abs(M),'equalized scalar and sector errors');
+  near(Math.max(Math.abs(k-sq5*M),T*Math.abs(M)),E,'sharp minimax error');
+  for(let j=-100;j<=100;j++){
+   const m=Mmax*j/100;
+   test(Math.max(Math.abs(k-sq5*m),T*Math.abs(m))>=E-TOL,'grid control of analytical minimax bound');
+  }
+ }
+ for(const eta1 of [.1,.5,1])for(const eta2 of [.1,.5,1]){
+  const c1=Math.sqrt(1+3*eta1)-Math.sqrt(1-eta1),l1=1-c1*c1/5,k1=3*eta1/8,k2=3*eta2/8;
+  for(const delta of deltas[3]){
+   const q11=(1+k1*delta+k2*l1*delta+k1*k2)/4,q10=(1+k1*delta-k2*l1*delta-k1*k2)/4,q01=(1-k1*delta+k2*l1*delta-k1*k2)/4,q00=(1-k1*delta-k2*l1*delta+k1*k2)/4;
+   test(Math.min(q11,q10,q01,q00)>0,'coarse joint probabilities positive');
+   near(q11+q10+q01+q00,1,'joint coarse probabilities normalized');
+   near(q11+q00-q10-q01,k1*k2,'native two-fine-record correlation');
+   near(q11+q00,.5*(1+k1*k2),'native coarse sign agreement');
+   near(q11+q10-q01-q00,k1*delta,'first marginal');
+   near(q11+q01-q10-q00,k2*l1*delta,'second marginal');
+   test(k1*k2*(1-l1*delta**2)>0,'positive native connected correlation');
+  }
+ }
+ near((3*.5/8)**2,.03515625,'half-strength original fine record correlation');
+ near(.5*(1+(3*.5/8)**2),.517578125,'half-strength sign agreement');
+ counts.fineScoreMinimaxGridControls=4*201;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
