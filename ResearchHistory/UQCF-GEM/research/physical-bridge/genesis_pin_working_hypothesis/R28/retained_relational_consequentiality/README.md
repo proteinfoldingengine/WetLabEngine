@@ -629,3 +629,34 @@ For d4,η=.5 the prefactor is 11.69000918. This is a diagnostic stability estima
 **Disposition:** DERIVED: exact fine-instrument uniqueness conditioned on the complete original fine outcome law and original unread dynamics, including absence of arbitrary CP completions; stability estimate. This substantially narrows the ambiguity in §§23–24: matching only coarse effects and total map was insufficient; matching *every fine-ray effect* and total map suffices. CONDITIONAL: existence of the actual fine ray occurrence law and exact unread channel; these are historical model inputs, not independently derived physical principles. RULED OUT: alternate phase/nonatomic/coarse refinements respecting both full supplied interfaces. NOT_DERIVED: why actual information must realize that fine-ray law or its unread channel, source-owned delivery/invocation of a consequent relationship, first actor. Next: identify which aspects of the complete fine law and unread channel follow from an independently justified Genesis informational requirement without presuming their execution. This is not a claim of novelty of the general positive-root measurement inequality.
 
 **Numerical controls:** 3,665 assertions after adding exact fidelity and phase-twisted controls for five strengths, plus the stability coefficient. Maximum scalar residual 7.78×10⁻¹⁶. No new external review or full archived runtime execution.
+
+
+## 26. Post-freeze continuation — two scalar diagnostics identify the covariant weak interface, but its strength and unread law remain free
+
+**Added December 31, 2026, 03:28 UTC.** Section 25 fixed refinement once both the exact fine-ray law and inherited unread channel were supplied. Reduce their informational specification and test whether covariance and global preservation select the same channel by themselves.
+
+### Identification without specifying a full array of outcome effects
+
+For this subsection require the original model's full U(d)-covariance on the rank-one ray outcome space with normalized Haar base. This is a historical interface condition, not a newly derived spacetime symmetry. The stabilizer of rank-one Q acts transitively on its complement; any equivariant positive effect E_Q must be uQ+v(I−Q). Transitivity makes u,v constant over rays; integral normalization requires u+(d−1)v=d. Hence
+```text
+E_Q=(1−η)I+dηQ,   −1/(d−1)≤η≤1.
+```
+For the declared nonnegative weak-strength branch use 0≤η≤1. In d4, one native finite coarse-event statistic for any known nonzero retained central imbalance δ fixes the entire fine effect law: η=16(p_+−1/2)/(3δ), where p_+ is the §19 central-dominance mass. This follows from covariance and normalization, not from selecting an optimized outcome. The sign and magnitude of η are not fixed by covariance alone.
+
+Likewise a covariant unread CPTP channel is depolarizing. Proof: its image of a pure projector is uniform within the orthogonal complement by stabilizer covariance, with the same two coefficients for every pure projector; linearity and trace preservation then give Λ_λ(ρ)=λρ+(1−λ)Trρ I/d. One signed native scalar comparison after the unread process, Tr[DΛ_λ(σ_δ)]=λδ, fixes λ for δ≠0, without a complete channel tomography. With exact measured η,λ matching the older positive-root relation λ=1−(√(1+(d−1)η)−√(1−η))²/(d+1), §25 implies uniqueness of the instrument. Thus **two informational scalars plus the inherited full covariance** suffice to identify the complete old weak model. These are diagnostic data that must actually be established; the test does not derive either scalar or make the comparisons occur. Native sector-only covariance is weaker, as §24 demonstrates.
+
+### Exact freedom in the unread channel even with the full fine effects
+
+For fixed fine effects at η>0, §25's fidelity inequality gives the sharp upper endpoint
+```text
+λ ≤ λ_root(η)=1−(a−b)²/(d+1), a=√(1+(d−1)η), b=√(1−η).
+```
+Complete positivity of a covariant unread channel gives λ≥−1/(d²−1) from its isotropic Choi eigenvalue on the maximally entangled direction. Both endpoints and every intermediate λ are feasible with precisely the same fine effects.
+
+Upper endpoint: positive-root instrument, uniquely at equality by §25. Lower endpoint: choose one reference ray Q₀ with its effect diagonal. Let U be any derangement permutation unitary in that eigenbasis, so diag U=0 and Tr(U√E_Q₀)=0. Form the CP branch amplitude U√E_Q₀ and average its conjugates by the stabilizer of Q₀. Its effect is still E_Q₀ because the stabilizer commutes with that effect. All such amplitudes have trace zero and the average seed is stabilizer-covariant. Extend by simultaneous unitary conjugation to every ray; the result is independent of the representative because of the seed invariance. Haar average is a covariant trace-preserving channel with entanglement fidelity zero, therefore λ=−1/(d²−1). The stabilizer average may be nonatomic; no atomicity requirement is handed in. The derangement is a mathematical existence witness, not proposed physical selection. Convex mixing with the positive-root instrument spans the full interval, preserving exactly the original fine effects and covariance. All these channels admit globally information-preserving dilations.
+
+Thus d4,η=.5 allows the entire λ interval [−1/15, .8472135955], not only the archival root value. Even full unitary covariance, exact fine outcome probabilities and achievable global reversibility cannot force that particular unread dynamics. The unique upper endpoint is conditional on measuring or otherwise deriving one explicit relational contraction equality. Maximizing it as a physical law would be a new assumption, not a deduction we have made.
+
+**Disposition:** DERIVED: full covariant fine effects and unread channel can be specified by two native scalar relationships, and the sharp interval of covariance-compatible unread maps for given fine effects. CONDITIONAL: original complete U(d) covariance, fine outcome domain Haar normalization, actual tested scalar data; the lower endpoint admits nonatomic branches. RULED OUT: deriving λ_root solely from complete fine effects, full covariance and global preservation; claiming uniqueness without the unread scalar. NOT_DERIVED: η>0, λ_root equality as a physical requirement, actual occurrence/measurement or initiation. Next: restrict to an independently justified earlier condition such as atomic branch behavior and test which portion of the unread interval still survives; determine whether it excludes zero effect on a later native relationship without an optimization premise.
+
+**Numerical controls:** 3,683 assertions; scalar parameter recovery and sharp interval endpoints/mixture checks at several strengths. Maximum residual 2.28×10⁻¹⁵. Analytic interval proof, no independent review or original runtime replay.
