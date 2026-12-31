@@ -1805,4 +1805,48 @@ results.push({n,bestP:scored.reduce((a,b)=>a.P>b.P?a:b),bestF:scored.reduce((a,b
  counts.mixedOrientationWordControls=2046;
 }
 
+
+// Coherently outcome-controlled orientation: adaptive exact bound and finite policy enumeration.
+{
+
+const vp=[[[0,0],[3,-2],[0,4]],[[3,0],[3,0],[0,0]],[[0,2],[0,2],[0,2]],[[-3,-2],[0,0],[0,0]]],
+ vm=[[[0,0],[3,0],[-2,4]],[[1,-2],[1,-2],[0,0]],[[2,2],[2,2],[2,2]],[[-3,0],[0,0],[0,0]]],
+ I=[[1,0,0],[0,1,0],[0,0,1]],Z=I.map(r=>r.map(()=>0)),tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,x,k)=>s+x*B[k][j],0))),ad=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),dual=(K,X)=>mm(mm(tr(K),X),K),
+ active=X=>X.slice(1).map(r=>r.slice(1)),trace=A=>A[0][0]+A[1][1],det=A=>A[0][0]*A[1][1]-A[0][1]*A[1][0],gap=A=>Math.hypot(A[0][0]-A[1][1],2*A[0][1]),score=A=>[A.reduce((s,x)=>s+(trace(x)+2*Math.sqrt(Math.max(0,det(x))))/4,0),A.reduce((s,x)=>s+(trace(x)-gap(x))/2,0)],
+ Ws=[vp,vm].map(V=>[...V.map(A=>A.map(r=>[0,...r.map(x=>x/6)])),[[1,0,0],[0,0,0],[0,0,0]]]),
+ L=(w,X)=>Ws[w].slice(1).map(K=>dual(K,X)).reduce(ad),S=(w,X)=>dual(Ws[w][0],X),
+ charge=(w,policy)=>{let E=[Z,Z,Z];for(let i=0;i<5;i++){let K=Ws[w][i],q=policy[i]||0;for(let j=0;j<2;j++){let n=(i===0?1:0)+j;E[n]=ad(E[n],dual(K,j?S(q,I):L(q,I)));}}return E};
+let values=[];
+for(let w=0;w<2;w++)for(let m=0;m<16;m++){let policy=Array.from({length:4},(_,i)=>(m>>i)&1),E=charge(w,policy);let [F,p]=score(E.map(active));values.push({w,policy, E,F,p});}
+let best=values.reduce((a,b)=>a.p>b.p?a:b),bestF=values.reduce((a,b)=>a.F>b.F?a:b);
+
+ const lo=[31/58,151/1044,737/2088],hi=[3/4,2/9,5/9],
+ f=(x,y)=>[(2+x[0])/4,1/6,(2+y[0]+2*y[1]+y[2])/9],
+ r=(x,y)=>[1/4+(1+x[0])/36+(1+y[0]+2*y[1]+y[2])/9,-(1+x[0])/18+(1+y[0]+2*y[1]+y[2])/9,(1+x[0])/9+(1+y[0]+2*y[1]+y[2])/9],
+ gamma=Math.hypot(5/48,151/522),
+ box=E=>{const v=[E[0][0],E[0][1],E[1][1]];v.forEach((x,i)=>test(x>=lo[i]-1e-12&&x<=hi[i]+1e-12,'adaptive no-survivor invariant box'));test(gap(E)>=gamma-1e-12,'adaptive uniform no-survivor gap');};
+ for(let i=0;i<3;i++){
+  test(f(lo,lo)[i]>=lo[i]-1e-12&&f(hi,hi)[i]<=hi[i]+1e-12,'forward adaptive box endpoints');
+  test((i===1?r(hi,lo)[i]:r(lo,lo)[i])>=lo[i]-1e-12&&(i===1?r(lo,hi)[i]:r(hi,hi)[i])<=hi[i]+1e-12,'reverse adaptive box endpoints');
+ }
+ near(r(lo,lo)[0],lo[0],'adaptive lower box a exact');near(r(hi,lo)[1],lo[1],'adaptive lower box b exact');near(f(lo,lo)[2],lo[2],'adaptive lower box d exact');
+ test(Math.hypot((6+5*lo[0])/36,1/3)>gamma,'forward gap stronger than adaptive uniform lower bound');
+ const nearM=(A,B,s)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],s)));
+ for(let q of values){nearM(q.E.reduce(ad),I,'all adaptive depth-two outcomes conserve full input');box(active(q.E[0]));test(q.p<=1-gamma+1e-12,'adaptive ceiling on depth-two policy');}
+
+let tree2=values.filter(q=>q.policy[3]===0),best3={p:-1},bestF3={F:-1},count=0;
+for(let w=0;w<2;w++)for(let a=0;a<tree2.length;a++)for(let b=0;b<tree2.length;b++)for(let c=0;c<tree2.length;c++){
+ let inds=[a,b,c,0,0],E=[Z,Z,Z,Z];
+ for(let i=0;i<5;i++){let K=Ws[w][i],branch=tree2[inds[i]].E;for(let j=0;j<3;j++){let n=(i===0?1:0)+j;E[n]=ad(E[n],dual(K,branch[j]));}}
+ nearM(E.reduce(ad),I,'all adaptive depth-three outcomes conserve full input');box(active(E[0]));let [F,p]=score(E.map(active));test(p<=1-gamma+1e-12,'adaptive ceiling on depth-three policy');let q={w,inds:inds.slice(0,3),trees:inds.slice(0,3).map(i=>({w:tree2[i].w,policy:tree2[i].policy})),F,p,E:E.map(active)};
+ if(p>best3.p)best3=q;if(F>bestF3.F)bestF3=q;count++;
+}
+near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near(bestF3.F,.9370944823338525,'best depth-three adaptive fidelity');near(count,8192,'depth-three adaptive policy trees');
+ const ref=[[26215/46656,3995/23328,2639/5832],[9911/46656,-23/5832,367/1458],[5645/46656,-1115/23328,853/5832],[4885/46656,-697/5832,109/729]];
+ best3.E.forEach((A,i)=>{near(A[0][0],ref[i][0],'optimal adaptive charge effect a');near(A[0][1],ref[i][1],'optimal adaptive charge effect b');near(A[1][1],ref[i][2],'optimal adaptive charge effect d');});
+ near(best.p,.6078947722096856,'depth-two adaptive exact optimum unchanged');near(bestF.F,.9313124743641479,'depth-two adaptive fidelity slight improvement');
+
+ counts.adaptiveOrientationPolicyControls=8224;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
