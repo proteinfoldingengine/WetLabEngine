@@ -2245,3 +2245,64 @@ This need not be the sharp ceiling over all words, but it is rigorous and unifor
 **Premise ledger:** DERIVED: exact orientation-dependent two-occurrence recovery, genuine recovery improvement from mixing inherited orientations, bounded finite enumeration and an unrestricted fixed-word invariant effect-box no-go with explicit quantitative ceiling. CONDITIONAL: actual coherent complete forward/reverse stopped writer, preselected word, common relative phase and full coherent history access. RULED OUT: deterministic phase-independent logical recovery or unrestricted exact-heralded renewal merely by picking a different finite fixed orientation sequence. NOT_DERIVED: a physical rule that picks a beneficial orientation, an already existing joint coupling that can alter the invariant box, or physical initiation. Next: test whether selecting orientation using only already-retained outcome relationships (rather than a predetermined word) can break this invariant. Grant adaptive orientation as a diagnostic upper bound, keeping every outcome coherent and including every failure/abort; do not count an externally supplied policy as a physical Genesis law.
 
 **Verification:** exact forward/reverse source matrices and adjoint formulas, rational common invariant box, analytic spectral-gap lower envelope, 2,046 all-word controls with exact trace balance and full-sector scores, exact RF rational effects. Cumulative 211,381 assertions PASS; maximum residual 1.77×10⁻¹⁴. Original source inspected, not archival replay or independent review.
+
+
+## 63. History-conditioned orientation improves recovery further, but cannot remove the invariant gap at any complete fixed depth (2026-12-31 13:05 UTC)
+
+The predetermined orientation word in Sec.62 need not be the best use of existing information. Test the more generous possibility that the next orientation depends on **which of the already retained original outcomes occurred**, without introducing a new classical register or a separately prepared quantum reference. Use original [PR348 stopped amplitudes](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md), forward/reverse event orientations of Sec.47, and [the complete old stopped receiver including entry abort](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py).
+
+An arbitrary fixed function of the prior orthogonal outcome labels can be applied as a coherent control, with the old label left unchanged and no measurement of which label occurred. We grant this composition for the test; the function is a supplied policy, not an intrinsically produced source relationship. Each complete occurrence uses the same unknown binary relative phase z whether forward or reverse. All paths have the same number of occurrence slots and all previous outcomes, including rejects and aborts, are retained coherently. Thus total count still labels orthogonal phase characters; the precise positive effect for each charge follows by summing all original branch amplitude adjoint contributions with their appropriate continuation subtrees.
+
+### Finite genuine advantage from using existing outcome information
+
+For two occurrences there are two initial orientations and sixteen mappings of the four initial populated labels (survivor and N1,N2,N0) to the second orientation. The N0 label is absorbing at the anchor, so its subsequent orientation is irrelevant; Q0 entry abort has zero initial probability on J. The 32 controls include these redundant assignments. The optimal exact-heralded probability remains RF's 0.6078947722096856; adaptive orientation does not improve it at depth two. The best phase-independent entanglement fidelity increases very slightly, from 0.9306509910748609 to 0.9313124743641479, using initial R, then R after survivor and F after N1 or N2.
+
+At three occurrences, each non-anchor first branch can receive any of the sixteen effective depth-two policies, with initial orientation and subsequent controls free. The N0 and abort branches stay at the anchor, so their policy is immaterial. There are 2×16^3=8,192 such policy trees (possibly further outcome-equivalent). Retaining every coherent history, the best exact-heralded recovery is 0.6291567223749601, exceeding the best fixed three-occurrence word (RFF, 0.6238839348172933). One achieving policy is:
+
+* Start R; after S, N1 or N2, apply F.
+* If the first label was S, use R at the third occurrence after second labels S and N2, and F after N1.
+* If the first label was N1, use F in every subsequent branch.
+* If the first label was N2, use R at the third occurrence after second label N1, F otherwise.
+* Once the old anchor is reached, later orientation does not matter.
+
+On the initial active input its exact charge-count effects, in order j=0,1,2,3 survivors, are
+
+    [[26215/46656,3995/23328],[3995/23328,2639/5832]],
+    [[9911/46656,−23/5832],[−23/5832,367/1458]],
+    [[5645/46656,−1115/23328],[−1115/23328,853/5832]],
+    [[4885/46656,−697/5832],[−697/5832,109/729]].
+
+They sum to I2. Its deterministic entanglement fidelity is 0.9333241241946187. A different adaptive policy attains the maximum depth-three fidelity 0.9370944823338525 (with exact heralding 0.603392754423083); the best fixed depth-three fidelity was 0.9341554131116642. Thus actual retained outcome information can improve collective recovery, although the policy still needs an independently supplied rule to decide how to use that information. The finite enumeration is not an assumption that nature optimizes.
+
+### Exact adaptive invariant, independent of the number of occurrences or policy
+
+The fixed-word invariant box of Sec.62 assumed the same future no-survivor effect after each label. Remove that assumption. At each recursion node, the N1 outcome can have ANY future no-survivor effect x=(a1,b1,d1), and N2 can have an independently chosen future effect y=(a2,b2,d2), corresponding to entirely different history-dependent policies. Both have anchor component 1; N0 and Q0 remain absorbed. For the old forward matrices the new no-survivor active effect is
+
+    F(x,y)=((2+a1)/4, 1/6, (2+a2+2b2+d2)/9).
+
+For reverse it is
+
+    R(x,y)=(1/4+(1+a1)/36+(1+a2+2b2+d2)/9,
+             −(1+a1)/18+(1+a2+2b2+d2)/9,
+             (1+a1)/9+(1+a2+2b2+d2)/9).
+
+Note especially the opposite dependence on the N1 continuation in the reverse off-diagonal; simply reusing the monotone fixed-word proof would be incorrect. Its minimum occurs at the UPPER a1 and LOWER remaining variables. Use the exact rational common interval box
+
+    lo=(31/58, 151/1044, 737/2088),
+    hi=(3/4, 2/9, 5/9).
+
+Both one-occurrence effects lie in the box. Forward F is componentwise monotone in both children. For R, the first and third components are monotone, and the second has the one negative coefficient above. Direct endpoint substitution gives the invariance for any independent children x,y in the box: in particular R_a(lo,lo)=lo_a, R_b(hi,lo)=lo_b, F_d(lo,lo)=lo_d; all upper bounds also hold. By induction on remaining occurrence slots this proves that even arbitrary branching orientation policies, with no restriction on their dependence on existing outcome labels, keep the retained no-survivor effect inside the box at every complete fixed depth.
+
+For F the diagonal difference is at least (6+5 lo_a)/36 and twice its off-diagonal is 1/3. For R the diagonal difference is exactly (2−a1)/12>=5/48 and its doubled off-diagonal is at least 151/522. The forward bound is larger and the first-occurrence effect also has larger gap. Thus the uniform eigenvalue-gap bound for all nonempty complete-depth policies is
+
+    gamma = sqrt((5/48)^2+(151/522)^2) = 0.3074556913794162.
+
+The exact no-survivor class is a distinct total phase charge at complete fixed depth; the summed complement has the same traceless-part gap. The previous proof therefore grants all coherent access and any fixed decoder, but still yields
+
+    optimal exact-heralded recovery <= 1−gamma = 0.6925443086205838.
+
+This is a rigorously valid, not necessarily sharp, bound for all complete fixed-depth history policies; deterministic phase-independent exact logical recovery is impossible in that class. The slightly weaker ceiling than Sec.62 is appropriate to the greater granted freedom. It does not rule out joint coherent controls mixing different retained labels, nor policies that actually stop when the relationships no longer require another occurrence. In particular if some branches terminate early and do NOT accumulate later relative phase, the total number of failures need not be equivalent to the number of survivors at a fixed depth. Then a no-survivor history need not form a distinct charge sector, so this proof cannot be carried over silently.
+
+**Premise ledger:** DERIVED: small but strictly positive adaptive advantage over fixed words using precisely the original loss-label information; exact branch-dependent recurrence; complete-depth no-survivor invariant and quantitative all-policy ceiling. CONDITIONAL: complete coherent stopped records, shared phase, fixed number of occurrence slots, one of two inherited orientations chosen by an externally specified coherent history-dependent function. RULED OUT: removal of the phase-reference obstruction merely by arbitrary complete fixed-depth history-conditioned orientation, even granting all coherent records and arbitrary decoding. NOT_DERIVED: the native relationship selects any particular orientation or continuation; whether actual branch-dependent termination or genuinely joint orientation dynamics can change the phase classes enough to achieve exact renewal, without assuming a clock or outside actor. Next: test the original stopped/absorbing semantics with branch-dependent termination instead of padded future entry-abort slots. Preserve the entire original input and reject record, account for the actual coherent phase charge of every terminated branch, and determine whether there is a native stopping rule rather than assigning one. This addresses both the mathematical loophole and parsimony of the assumed occurrence count.
+
+**Verification:** 32 depth-two and 8,192 depth-three history-policy controls, full qutrit trace-conserving charge effects, optimal three-occurrence rational matrices, exact rational endpoint inequalities and uniform eigenvalue-gap bound. Cumulative 326,544 assertions PASS; max residual 1.77×10⁻¹⁴. Original sources inspected, no archival replay or independent review.
