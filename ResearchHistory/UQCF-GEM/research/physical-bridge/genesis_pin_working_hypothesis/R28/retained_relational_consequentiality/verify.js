@@ -3164,4 +3164,74 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.originalReadySupportControls={contexts:seen.size,edges,terminal,minimumUncommittedCoordinateMargin:lower,minimumBranchProbability:branchLower};
 }
 
+// Actual v15.14 readiness: state support itself determines committed-event presence and value in the full-rank original fixture.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),I16=id(16),i2=id(2),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ pauli={I:i2,X:[[C(),C(1)],[C(1),C()]],Y:[[C(),C(0,-1)],[C(0,1),C()]],Z:[[C(1),C()],[C(),C(-1)]]},
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ tensor=w=>[...w].map(c=>pauli[c]).reduce(kron),
+ cp=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ exp2=(a,w,b,v,t)=>{let r=Math.hypot(a,b),H=mAdd(mSc(tensor(w),a),mSc(tensor(v),b));return mAdd(mSc(I16,Math.cos(t*r)),cp(H,C(0,-Math.sin(t*r)/r)))},
+ exp1=(w,t)=>mAdd(mSc(I16,Math.cos(t)),cp(tensor(w),C(0,-Math.sin(t)))),
+ Uinit=mMul(exp1("IZIZ",.9*.27),exp2(.39,"ZIZI",.17,"YIII",.9)),
+ spec=[[.47,"YIII",.19,"ZXII",.65],[.41,"IYII",.17,"ZXII",.55],[.37,"IIYI",.23,"IIZX",-.45],[.43,"IIIY",.13,"IIZX",.70]],
+ U=spec.map(q=>exp2(...q)),READS=[[],[0],[],[0,2]],P=(q,b)=>I16.map((r,i)=>r.map((v,j)=>i===j&&((i>>(3-q))&1)===b?C(1):C())),
+ initV=Array.from({length:16},()=>C(.25)),vec=(A,v)=>A.map(r=>r.reduce((s,x,k)=>add(s,mul(x,v[k])),C())),psi0=vec(Uinit,initV),
+ initial=mAdd(mSc(out(psi0,psi0),.9),mSc(I16,.1/16)),
+ key=r=>r.join(','),seen=new Map(),queue=[{r:[-1,-1,-1,-1],tau:initial,psi:psi0}],
+ enabled=r=>[0,1,2,3].filter(e=>r[e]<0&&READS[e].every(k=>r[k]>=0)),
+ expect=(q,r)=>tr(mMul(q,r))[0];
+
+ // The same four original event qubits suffice for a static coherent completion of every legal prefix.
+ const Bctrl=mAdd(mMul(P(0,0),mMul(exp1("IIIY",.6),U[3])),mMul(P(0,1),mMul(exp1("IIIY",-.6),U[3]))),
+ Wops=[U[0],U[1],U[2],Bctrl],prod=ops=>ops.reduce((M,V)=>mMul(V,M),I16),
+ perms=a=>a.length===0?[[]]:a.flatMap((x,i)=>perms(a.filter((_,j)=>j!==i)).map(q=>[x,...q])),
+ legal=perms([0,1,2,3]).filter(s=>READS.every((r,e)=>r.every(k=>s.indexOf(k)<s.indexOf(e)))),
+ W=prod(legal[0].map(e=>Wops[e])),staticR=mMul(mMul(W,initial),dag(W));
+ nearM(mMul(dag(Bctrl),Bctrl),I16,'coherent old B2 conditional resolver on the original qubits unitary');
+ nearM(mMul(dag(W),W),I16,'static full old relational completion globally reversible');
+ nearM(mMul(mMul(dag(W),staticR),W),initial,'full stationary coherent completion exactly recovers original global input');
+ for(let [a,b] of [[0,2],[1,2],[1,3]])nearM(mMul(Wops[a],Wops[b]),mMul(Wops[b],Wops[a]),'actual incomparable coherent old operations commute');
+ near(legal.length,5,'all five old legal orders retained');
+ let terminalMass=0,terminalMin=1,contexts=new Map(),readEffects=[],prefixChecks=0;
+ for(let s of legal){
+  nearM(prod(s.map(e=>Wops[e])),W,'all original legal topological orders give same static coherent completion');
+  for(let word=0;word<16;word++){
+   let bits=Array.from({length:4},(_,i)=>(word>>(3-i))&1),Pcur=I16,tau=initial,r=[-1,-1,-1,-1],Mh=I16;
+   for(let n=0;n<=4;n++){
+    let Wh=prod(s.slice(0,n).map(e=>Wops[e])),Vh=prod(s.slice(n).map(e=>Wops[e]));
+    nearM(Mh,mMul(Pcur,Wh),'actual selected old prefix equals static projection of coherent prefix unitary');
+    nearM(mMul(Vh,Pcur),mMul(Pcur,Vh),'all compatible remaining coherent old events commute with retained prefix face');
+    let block=mMul(mMul(Pcur,staticR),Pcur),want=mMul(mMul(Vh,tau),dag(Vh));
+    nearM(block,want,'single stationary four-qubit whole represents every actual old conditional prefix');
+    near(tr(block)[0],tr(tau)[0],'prefix probability exactly reproduced by single static old distribution');
+    nearM(mMul(mMul(dag(Vh),block),Vh),tau,'same old prefix quantum state recovered by suffix inverse without extra record space');
+    let E=mMul(mMul(dag(W),Pcur),W),k=key(r);
+    nearM(E,mMul(dag(Mh),Mh),'all actual old prefix effects belong to one commuting static algebra');
+    if(!contexts.has(k)){contexts.set(k,{face:Pcur,prob:tr(tau)[0],effect:E,depth:n});readEffects.push(E);}
+    else {near(tr(tau)[0],contexts.get(k).prob,'same static prefix has identical original branch mass across legal orders');}
+    if(n===4&&s===legal[0]){let p=tr(tau)[0];terminalMass+=p;terminalMin=Math.min(terminalMin,p);}
+    prefixChecks++;
+    if(n===4)break;let e=s[n],bit=bits[e],V=e===3?mMul(exp1("IIIY",bits[0]===0?.6:-.6),U[e]):U[e],K=mMul(P(e,bit),V);
+    tau=mMul(mMul(K,tau),dag(K));Mh=mMul(K,Mh);Pcur=mMul(Pcur,P(e,bit));r[e]=bit;
+   }
+  }
+ }
+ near(terminalMass,1,'one stationary coherent whole carries complete normalized original terminal assignment probabilities');
+ test(terminalMin>=.1/16-1e-12,'every actual terminal assignment remains possible in single stationary faithful whole');
+ near(contexts.size,45,'all original reachable prefix contexts appear in same static complete algebra');
+ // Test all marginal relationships against the terminal assignment distribution, not just a single schedule.
+ let terminal=[...contexts.entries()].filter(([k,v])=>v.depth===4);
+ for(let [k,f] of contexts){
+   let r=k.split(',').map(Number),matching=terminal.filter(([t])=>t.split(',').map(Number).every((b,i)=>r[i]<0||r[i]===b)),
+   sum=matching.reduce((s,[k,v])=>s+v.prob,0),proj=matching.map(([k,v])=>v.effect).reduce(mAdd);
+   near(sum,f.prob,'stationary terminal probabilities give every original prefix by ordinary marginalization');
+   nearM(proj,f.effect,'all prefix effects exactly sums of terminal projections in same old algebra');
+ }
+ counts.originalStaticCompletionControls={schedules:legal.length,prefixChecks,contexts:contexts.size,minimumTerminalMass:terminalMin};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
