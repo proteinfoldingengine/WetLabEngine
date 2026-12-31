@@ -4018,3 +4018,63 @@ The scientific change relative to Sec.96 is narrow but real: **a supplied weak-r
 **Premise ledger:** DERIVED: exact unselected original intact-writer opening m, sign-reversed population transfer and old K2 signal; exclusive old marker on actual source; first complete stopped stage silent and second sufficient; full coherent global isometry; exact unread recovery obstruction and full-map complementary rank five. CONDITIONAL: actual initial old writer, original receiver prefix action/ordering on the carrier with token custody and coherent declared outcome record, R invocation and later read. RULED OUT: selected weak ray is necessary for every consequence of this original exchange; selecting one favorable old receiver outcome is necessary for this signal; discarding all old receiver outcome information guarantees exact universal recovery. NOT_DERIVED: the native physical action enabling the receiver on the intact writer, custody, or compulsory occurrence. Next: determine whether the earlier archived source already enforces this carrier-local prefix as part of an actual native continuation of its intact writer, rather than grafting together two standalone calls. If not, seek an inherited joint informational relation that requires the prefix, without adding a physical trigger or selection.
 
 **Verification:** exact original five-leg and prefix formulas, full-input writer/isometry identities, 48 arbitrary-input and actual-source cases at three strengths, all five stopped outcomes, token and carrier marginals, order controls, exact Kraus-rank minor and original-code error-correction obstruction. New 141,886 assertions PASS; cumulative expected 5,750,648 assertions pending immutable full replay. No historical Python runtime replay or external independent review.
+
+
+## 98. The actual native caller preserves the quiet written carrier; redirecting the exchange to its other receiver gives a false positive (2026-12-31 20:13 UTC)
+
+Sec.97 removed the selected weak-ray premise in a conditional composition, by applying the existing complete receiver to the weak-written carrier itself before R. Is that the continuation actually present in the inherited source? Inspect the actual [PR365 native closure caller](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), its [original loss-pair encoding](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py), [canonical transport](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/successor_coordinate_consumption/event_geometry.py), and the original [PR358 writer and exchange](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py).
+
+There is a relevant real archived continuation with no selected weak ray. It is the original receiver.py function compare, unread calculation: writer=kron(stock.writer(.5),eye), joint=act(writer,state), unread=trace newest nine-dimensional record, output=old(act(mixer,unread)), then the original stopped receiver weights on output. It has an older loss pointer P and an older distinct receiver S. The latest weak writer creates its token T by acting on P, and the original mixer is controlled by P but acts on S. This is not the same as applying the old receiver directly to P. Since the actual code discards T before the mixer, grant retention of T through that interface for a stronger test. This is a hypothetical coherent retention of the same old record, not an inherited custody authorization. Its trace reproduces the original unread result exactly because the mixer acts only on P,S.
+
+### The actual continuation is silent even if we grant coherent token custody
+
+Use the full original writer V from Sec.97. For an arbitrary original P,S input, its amplitude at token (i,j), pointer p and target s, after the actual mixer M=sum_p |p><p| tensor U_p, is
+
+    W_(i,j,p,s),(d,e) = (h delta_id delta_jp + k delta_ij delta_pd) (U_p)_se.
+
+Thus the original T=a_t=|u,x> and b_t=|z,x> off-diagonal token rows can occur ONLY with their own weak-written pointer P=x. In particular a_t tensor P=z and b_t tensor P=u both remain identically absent regardless of the original P,S density, including entanglement, or which target-controlled unitary U_p the source invokes. The original PR358 R exchanges just these two absent coordinates on T,P. It follows exactly that
+
+    (R_TP tensor I_S) W = W.
+
+The same obstruction holds under arbitrary subsequent routes that preserve the pointer coordinate, including the actual stopped instrument acting only on S. Both original exchange coordinates remain absent. Hence even if the old token were retained rather than traced, the actual original unselected PR365 caller DOES NOT supply the same-carrier opening of Sec.97. Its original 'optimal' target receiver can respond, but that response is not activity of the PR358 same-written-carrier exchange. This is a source-specific custody obstruction, not a universal restriction on all possible native operations.
+
+### Original raw source and all four historical routes reproduce their published unread probabilities
+
+The old upstream raw-block isometry has E E†=I−|chi><chi| for chi=sqrt(3,2,6)/sqrt(11). On the actual raw loss pair selected by the old P0 preparation and original maximally mixed logical input, the normalized pointer-target density is encoded by the 2-by-2 covariance
+
+    rho_raw = [[9,−sqrt(12)], [−sqrt(12),5]]/14
+
+on |x>_P |n2>_S and |u>_P |z>_S, with n2=(z+x+u)/sqrt(3). This uses the actual source covariance, not a replacement independent product state. With eta=1/2, the four exact original unread target K2 probabilities are:
+
+| Original route | K2 probability | Gain from applying the original R on T,P |
+|---|---:|---:|
+| archived | 23/3024 | 0 |
+| partial | 1/336 | 0 |
+| optimal | 1/168 | 0 |
+| idle | 0 | 0 |
+
+These agree with the old code's unread_formula and explicit unread_sharp assertions. The original genuine target-controlled interaction is therefore still consequential to S, whereas the original exchange remains silent on its corresponding T,P factors.
+
+### A numerically attractive positive result on the WRONG carrier is not an inherited handoff
+
+Suppose instead one directs R to T,S, the different old receiver. This is not the original pairing rule. For the actual original loss pair the input P=z is absent, so the entire b_t token is absent. The a_t component can have S=z after the original mixer, and the wrongly redirected exchange transfers mass
+
+    m_wrong = kappa (5/14) |<z|U_x|z>|².
+
+The exact old 'archived' target route has overlap magnitude squared 1/3; the other three routes preserve S=z in their P=x-controlled block. Thus m_wrong is 5/1008 for archived, and 5/336 for partial, optimal AND idle. The apparent new S receiver K2 increments are respectively 5/3024 and 5/1008 in the other routes. In particular the old IDLE route, which had exactly zero K2 probability, would give 5/1008≈0.00496032 after the hypothetical redirected R. Meanwhile the original weak-written pointer P marginal is completely unchanged because the redirected R acts only on its complement.
+
+This is a decisive adverse control: a positive signal on the other receiver does not authenticate a native action of the same-written-carrier exchange. It can manufacture a signal even on the exact original idle source. Treating P and S as interchangeable would silently provide the missing interaction/custody arrow and promote a conditional construction to the native rule.
+
+### The actual missing arrow now has a concrete necessary and sufficient support test
+
+For the exact raw loss source, the original a_t token component immediately after V has P=x and S=z, with total mass kappa rho_raw,uu. The original b_t token is absent. For ANY subsequent operation on P,S alone (no new change of T), with complete Kraus operators M_l, the actual original same-carrier exchange mass is therefore
+
+    m_native = kappa rho_raw,uu sum_l || <z|_P M_l (|x>_P tensor |z>_S) ||².
+
+Here the norm is over the existing S space, and the sum includes every outcome branch. The absence of b_t guarantees that this mass is exactly the u population gain at P under the same full R; a positive mass is necessary and sufficient for that particular source response, when kappa rho_raw,uu>0. The original caller's controlled U_p makes every displayed term zero. The Sec.97 stopped receiver graft on P makes the sum 1/2, but this handoff is not in the actual PR365 unread path, which applies the receiver only on S. Moreover the resulting R would still act on T,P alone, so S's marginal could not change directly at that step. Any observable S-side consequence must have a genuinely existing later interaction; it cannot count simply because a new pointer-side signal is present.
+
+This identifies the unsupported part with more precision: the native continuation must move the earlier a_t-associated P=x component into its P=z coordinate without changing the source identity, and preserve its new record into the original exchange. The response must then reach the actual old separate S using an existing interaction. Changing the target label, selecting a weak ray, or inventing a new control action does not derive that requirement.
+
+**Premise ledger:** DERIVED: exact same-carrier quietness of the actual unread PR365 caller on all original P,S inputs even with hypothetical T retention; original four historical route probabilities; exact positive wrong-target diagnostic including on the original idle route; necessary and sufficient carrier-changing support predicate for this source and same exchange. CONDITIONAL: granting T retention beyond its actual trace, hypothetical redirected R as an adverse test, general P,S operation for the support identity. RULED OUT: actual old controlled target mixer alone activates the original same-written-carrier exchange; a positive result from redirecting R to the separate receiver demonstrates native handoff. NOT_DERIVED: actual native P-changing invocation, physical custody through its occurrence, consequential read on the correct S, compulsory first act. Next: seek an original inherited P-changing source operation and its actual lawful caller, not a target-only read or standalone mathematical projector. Re-examine old source-local continuation and compatibility rules with this exact support test, and keep the original target identity fixed.
+
+**Verification:** direct original raw source covariance, canonical transport matrices and all four actual target-controlled routes at three original weak strengths; full nine-dimensional input isometry and same-carrier exchange identity, exact original unread K2 probabilities, wrong-target markers and no change of the original pointer marginal. 21,046 new assertions PASS; cumulative expected 5,771,694 pending immutable full replay. Source code inspected and mathematical matrices independently implemented; no archived Python runtime replay or external review.
