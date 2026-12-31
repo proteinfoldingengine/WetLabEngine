@@ -138,6 +138,12 @@ In [the new same-source comparison proof](https://github.com/proteinfoldingengin
 
 This is a conditional mathematical realization of Aaron's proposed direction: internal comparison, informational memory and relative change through existing relationships. It is not proof that physical occurrences or the joint read are natively compelled. The original exchange input roles still need an actual source-bound access derivation, and preservation of a purely locally unread density is not global protection of every record.
 
+### O. Four matched original relationships can compare two relative differences (§76)
+
+[The new all-depth result](https://github.com/proteinfoldingengine/WetLabEngine/blob/ac99ed0b6abb90a0036c134c891427e25b54e92e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) connects the historical ancestry and coherent-history research to the same-source Fourier-reference model. When intermediate signs are unread, the original recurrence leaves an exact n-body relational correlation, and all proper marginals are fully mixed. A common-phase invariant can remain in even balanced charge sectors. Four original source occurrences carry the difference of two relative phases, with a conclusive comparison weight of 1/8 for equal versus opposite relative differences and no false conclusive outcome. The accessible sign-unread state is undisturbed by the nonselective comparison at those alternatives.
+
+This is a mathematical step toward Aaron's proposed information recognizing its own relative differences; it is not a physical clock, a causal initiation result, or a proven native four-record read. It connects earlier noncommuting history and record-capacity work to a concrete higher-order reference-retention test.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -149,7 +155,7 @@ This is a conditional mathematical realization of Aaron's proposed direction: in
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test whether the actual old same-occurrence joint operator can read the matched source-derived two-record relation without reassigning token and receiver roles, and whether the previous record is truly retained in the physical algebra. Mathematical relational comparison is now available in the conditional two-occurrence model; invocation, coherent record access and physical initiation remain open.
+The next investigation should test whether the four-record comparison follows by recursively composing the original two-record relational operators rather than being supplied as a new four-way port. The exact conditional higher-order phase relation now exists; required physical access, operation selection and initiation remain open.
 
 ## 4. Evidence and scientific interpretation
 
