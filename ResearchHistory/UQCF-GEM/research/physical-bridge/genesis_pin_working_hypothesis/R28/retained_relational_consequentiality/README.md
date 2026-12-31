@@ -870,3 +870,39 @@ It is nonzero for interior θ, so an unread sharp central measurement also neces
 **Disposition:** DERIVED: one intermediate central expectation relative to final state's central baseline recovers the binary final class in the matched family without knowing source label or phase; the existing P_h probability also suffices at the four inherited nonzero imbalances. Both signals require actual intermediate access, and generic sharp readings are disturbing. CONDITIONAL: two actual archived root weak occurrences and exact intermediate expectation retained or made available; family of constructed orthonormal ray pairs. RULED OUT: regarding either sharp measurement as a generally passive addition, or deriving actual intermediate memory from these algebraic identities. NOT_DERIVED: a native mechanism that preserves the distinguishing intermediate relationship without performing a supplied read, or why the first occurrence happens. Next: look for the same information in the pre-existing joint quantum completion of the two weak occurrences; a witness that is already present in conserved correlations would remove the extra intermediate-read premise, though its native accessibility would still need proof.
 
 **Numerical controls:** 8,429 assertions PASS, including 72 intermediate-read controls across four source states, six angles and three relative phases. Maximum residual 1.77×10⁻¹⁴. Historical runtime replay and independent review pending.
+
+
+## 32. Unreviewed continuation — a deferred conserved-correlation witness without an intermediate system read
+
+**Added December 31, 2026, 03:45 UTC.** Section 31 found an intermediate central expectation that distinguishes the matched nonquiet histories, but sharp reading of the intermediate system generally disturbs it. Test a globally reversible completion of the exact inherited unread weak channel instead. This is a conditional completion, not proof that an additional physical record is natively available.
+
+For d=4, let the second weak strength be η_2, c_2=√(1+3η_2)−√(1−η_2), λ_2=1−c_2²/5. Use an orthogonal unitary operator basis U_j containing I and the already intrinsic central involution D, Tr(U_j†U_k)=4δ_jk. The standard two-by-two matrix tensor basis is one representation of this operator space; no separate physical partition is inferred. Define p_0=(1+15λ_2)/16 and p=(1−λ_2)/16. The exact second unread channel has a minimal pure isometry
+```text
+V|ψ> = √p_0 |0>⊗|ψ> + √p Σ_{j≠0}|j>⊗U_j|ψ>.
+```
+Indeed p_0+15p=1, p_0−p=λ_2, and the complete unitary basis twirl gives the inherited depolarizing channel. Identity and D correspond to the respective scalar and traceless operator-space directions; the other basis choices do not affect this witness.
+
+On the second environment define X_D=|0><D|+|D><0|. It has eigenvalues +1, −1 and zeros elsewhere. The complementary channel satisfies, for every input operator τ, 
+```text
+Tr[X_D Λ_2^c(τ)]= 2√(p_0 p) Tr(Dτ) = S Tr(Dτ).
+```
+This follows directly from the (0,D) and (D,0) Kraus coherence entries; it is not an additional operation on the intermediate state. Deferring the witness read until the whole second isometry has acted reproduces the intermediate expectation up to a known factor. With η_2=.5, S=.18090169943749476. Conditional on the first selected weak event of §30, the second environment's binary effect G_+=(I+X_D)/2 has probability difference S dη_1 m/z_1 between the two endpoint intermediate states. At η_1=η_2=.5 this is 0.087816–0.090041 over the four inherited sources (about nine percentage points). The second event here is **unread**, not fixed to the special complementary fine ray used in the exact collision. The witness does not identify the terminal fine event when that fine event is also prescribed.
+
+### A genuinely deferred two-record correlation
+
+Now leave both weak channels unread. Let the first environment be any minimal pure dilation of the exact original coarse-compatible instrument, with F_± its effects for the two central-dominance regions of §19 and H=F_+−F_-. Apply the second channel to the existing carrier, without measuring it between occurrences. Because first-environment effects commute with the second isometry, reading H on the first environment and X_D on the second at the end gives
+```text
+< H ⊗ X_D > = S Tr[D(E_+(ρ)−E_-(ρ))] = S (3η_1/8),
+< H > = (3η_1/8) δ,
+< X_D > = S λ_1 δ,
+Cov(H,X_D) = S (3η_1/8)(1−λ_1 δ²).
+```
+Here δ=Tr Dρ and the exact coarse difference of §20 holds for every initial block-diagonal density operator. Thus the raw cross-record expectation is independent even of source imbalance. The connected correlation remains strictly positive for η_1,η_2>0 and |δ|≤1 in the normal weak-channel range. At equal half strength the raw correlation is .033919068644530266. If these two binary effects are physically available, their signs agree with probability (1+.0339190686)/2=.5169595343. This is a small but exact statistical witness of a relationship crossing the two occurrences, including at δ=0. Neither intermediate read nor a newly supplied classical history flag is required *within this specified pure dilation and deferred-read model*. No native choice of that realization or joint access is inferred.
+
+### Why the deferred read cannot also be counted as the original exact fine record
+
+The fine event POVM on a minimal pure environment consists of rank-one densities F_Q from the analytic Kraus frame of K_Q. This frame spans the full minimal operator space; for any nonzero vector its overlap is a nonzero real-analytic function of ray coordinates, with zero set of Haar measure zero. A POVM jointly measurable with this rank-one fine POVM must be a classical postprocessing: every subordinate joint effect density is proportional to F_Q by positivity. Any nontrivial binary postprocessing of the fine POVM therefore has effect G=∫f(Q)F_Q dQ with 0<G<I, provided both f and 1−f are nonzero on positive-measure sets. (Each quadratic form has strictly positive integral by the analytic span property.) But the deferred binary effect G_+=(I+X_D)/2 has both a zero and a unit eigenvalue, and is not trivial. It cannot be implemented simultaneously with the complete unchanged fine event POVM in the same minimal environment by classical refinement. The exact fine-event data of the §30 matched path and this additional sharp environmental-coherence witness are not automatically compatible records. This is a measurement-compatibility obstruction rather than a lack of global information.
+
+**Disposition:** DERIVED: a no-intermediate-system-read environmental witness of the existing intermediate D expectation, an exact positive two-record covariance in the specified pure completion, and incompatibility of that sharp witness with exact simultaneous fine outcome registration. CONDITIONAL: two actual weak occurrences, a pure minimal coherent realization of their unread channels and access to its indicated record effects. RULED OUT: counting the deferred coherence read and complete fine ray label as freely coexisting compatible measurements on that minimal environment. NOT_DERIVED: native completion/record accessibility, selection of the two occurrences, or an explanation of physical initiation. Next: determine the greatest compatible unsharp version of the environmental witness available through the original fine event law, or locate a natively preserved relative observable that avoids needing both incompatible reads.
+
+**Numerical controls:** 9,268 assertions PASS, including 24 deferred-environment controls verifying the exact unread channel against the canonical Pauli completion, plus connected correlation identities for all four sources. Maximum residual 1.77×10⁻¹⁴. No original runtime replay or independent review claimed.
