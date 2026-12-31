@@ -2574,3 +2574,51 @@ No numerical value of z enters. The equality required by the old retained-state 
 **Premise ledger:** DERIVED: original three live event effects with idle anchor have exact algebra M3⊕C; the same old coherent guard enlarges its generated algebra to M4 and removes centrality; on the complete accessible guarded face the original retained-state theorem fixes alpha=1 without a separate CP-atomicity premise; exact source-ray and guard-return read witness distinguishes both alternatives for every stage. CONDITIONAL: actual existence/access of the same coherent guard in that relational algebra, operational closure under its actions, and application of the earlier nondisturbance rule to the complete retained face (not just canonical branch blocks). RULED OUT: inferring complete retained coherence from original separated readouts, or claiming access to a full algebra alone forbids dephasing. NOT_DERIVED: why the same coherent guard is physically available/returned and why the source's entire relational face is the actual nondisturbed event domain. Next: pursue the narrower native-access question: can the original pre-existing guard relationship, not a separate externally invoked inverse, select the return as the least necessary operation for retaining the already established record geometry? Inspect the archived closure-return and event-order law on this exact guard, and test whether leaving it separate can still preserve the same source-bound consequence. Do not treat mathematical closure as physical invocation.
 
 **Verification:** exact original loss projector products and live dyads, 24 unknown coherent guard phases, full guard-connected matrix units, 1,728 inherited-ray/phase/stage controls including separated read blindness, identical retained support and precise old return-read differences. Cumulative 611,580 assertions PASS; maximum residual 1.77×10⁻¹⁴. Original sources inspected, not historical runtime replay or independent review.
+
+
+## 69. One inherited coherent source ray determines the guard return geometrically, without supplying its unknown phase or the inverse gate (2026-12-31 14:40 UTC)
+
+The remaining native-access step in Sec.68 is sharpened by the actual old [event_geometry.canonical_transport](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/event_geometry.py). It constructs a ray transport from distinct nonorthogonal projectors. The old [process-phase study](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/PROCESS_PHASE.md) distinguishes phase-bearing operator products from separate CP maps. And the original [PR348 raw loss construction](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md) supplies the nonorthogonal N1 ray. Can those already existing operands determine the return rather than assuming a calibrated inverse Julia gate? They can, if the coherent guarded source relationship itself is physically available as a ray projector.
+
+### A source-derived cross amplitude
+
+On the actual guarded four-dimensional space write s=|survivor,e0>, x=|survivor,e1>, u=|survivor,e2>, a=|entry-abort,e0>. Let S,X,A denote their respective rank-one projectors (x corresponds to X). These carrier and record directions come from the original P0 split and N1 projected active direction. The original raw N1 ray in the live coordinate is
+
+    q=(s+x)/sqrt(2), Q=|q><q|.
+
+The SAME source after its original coherent entry guard has ray
+
+    g=(z a+x)/sqrt(2), G=|g><g|,
+
+where z is its unknown physical entry phase and the entry guard fixes the active component. This is not a separately prepared reference state. The pre-guard ray q is already a projector of the original event geometry; g is the state carried by that original ray through its given entry guard. The question is whether G is available as an operator in the actual relational algebra. Even if q and g are both mathematical descriptions of the same source relationship, their joint operator access is not a consequence of that fact alone.
+
+From these existing geometric operands the product has the exact identity
+
+    W = 4 S Q X G A = conj(z) |s><a|.
+
+In particular it is a rank-one partial isometry between the old idle and original anchor coordinates with the precise missing phase. This formula obtains the phase from the old common retained direction x; no numerical calibration or chosen phase angle enters. It uses only existing projections and their composition, not the guard inverse. At the amplitude level the unscaled product is the original sequence of five projectors and has probability 1/16 on a; that would be a supplied selected sequence, not a native deterministic return. The scaled polar partial isometry W is a mathematical determination of the reference, not a physically amplified operation.
+
+### Constructive return using only the original canonical ray-transport rule
+
+The two endpoint rays A and S are orthogonal, so the original canonical transport cannot connect them directly. But W determines a unique, positively phased midpoint ray with projector
+
+    C=(S+A+W+W†)/2 = |(s+z a)/sqrt(2)><(s+z a)/sqrt(2)|.
+
+Its overlaps with A,S are both 1/2. Apply the existing canonical_transport rule on (A,C) and (C,S). Their product T(C,S) T(A,C) maps z a to s and preserves both x and u, since the two transports act in span(s,a) and are identity on its orthogonal complement. Thus it exactly returns the actual guarded occupied input code span(x,u,z a) to the old original qutrit without a prescribed numerical entry phase and without requiring the original inverse Julia gate itself to be an operand. It is equivalent on that occupied code to the inverse guard of Sec.66, though its action on the spare unoccupied direction can differ.
+
+This is also unique on the occupied code under the already established identity requirements. Suppose a return is unitary, leaves every state of the live plane unchanged, and restores the original N1 ray q from g (both rays, not their selected state-vector phases). Its action on the live plane must be a common scalar lambda; write U g=eta q. Preservation of the nonzero overlap <x,g>=<x,q>=1/sqrt(2) implies eta=lambda. Hence U(z a)=lambda s. The reference cannot choose an independent phase if it preserves these exact existing relationships. Apart from its irrelevant global phase, the required return on the occupied code is geometrically determined.
+
+### Adverse case: the source loses its cross amplitude
+
+Let the accessible guarded state instead have its diagonal blocks unchanged but its live/idle cross coefficient multiplied by an unknown alpha, |alpha|<=1, as in Secs.65–68. Its density is
+
+    G_alpha = (X+A+alpha conj(z)|x><a|
+                       +conj(alpha) z|a><x|)/2.
+
+The same exact old operator product gives W_alpha=alpha conj(z)|s><a|. If alpha=0 this is identically zero, not a phase choice. In that case the new midpoint ray cannot be reconstructed from these operands. The separated state lives in the same live⊕idle block algebra, which provides no cross dyad. If alpha is nonzero but has modulus less than one, its polar factor determines the phase of the remaining coherence, not the independent original z and alpha separately; transport can align what remains but cannot restore coherence already unavailable to the source. At alpha=1 the complete return follows exactly for any unknown entry phase.
+
+This identifies a genuinely source-dependent alternative to handing the same Julia inverse: it is enough that the originally prepared geometry and its coherent guarded ray remain available as operator relations. In this model the intended return is then fixed, not numerically calibrated or selected by an external optimization. Yet the current source archive only computes canonical transports from supplied projectors. It does not identify an unchanged caller that converts the new guarded state itself into the projector G, assembles this relational product, or invokes the two transports. A known mathematical state vector or density does not automatically supply an available coherent operation. The original raw source may also have been transported to its settled anchor before the relevant relationship could be accessed. No newly prepared probe is proposed and no access or invocation is attributed to the historical implementation beyond its actual evidence.
+
+**Premise ledger:** DERIVED: original pre/post coherent source ray relationship determines the exact cross partial isometry, source-derived nonorthogonal midpoint and old canonical-return composition; uniqueness on the occupied code given existing live-plane and source-ray nondisturbance; exact failure of this route when the old guarded source is dephased. CONDITIONAL: actual coherent guarded ray G as an accessible operator (not just a known/prepared density), original source/label relationship and availability/enactment of existing projectors and canonical transport. RULED OUT: deriving the return phase from separated source populations or directly transporting the orthogonal endpoints by the old transport formula. NOT_DERIVED: the physical old record law makes the guarded ray projectively accessible and requires those exact relational operations to happen. Next: trace the inherited actualization rule for its treatment of an already produced pure state as an accessible *projector*; try to derive projector ownership from its existing quantum relationship rather than insert a state-dependent measurement. The remaining source-to-operation arrow is specifically G as an actually usable operand.
+
+**Verification:** 2,880 original-ray, unknown entry-phase and partial-coherence controls; exact operator product, source midpoint projector, pair of old canonical transports, active-plane preservation, correct entire occupied-code return and alpha=0 adverse control. Cumulative 983,292 assertions PASS; maximum residual 1.77×10⁻¹⁴. Primary source inspected; no historical runtime replay or independent review.
