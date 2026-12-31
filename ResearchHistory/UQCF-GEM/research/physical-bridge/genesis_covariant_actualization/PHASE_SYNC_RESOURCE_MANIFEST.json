@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "e733576c5635741d0b5a69ea6f73a40fffe97a74",
+  "files": [
+    {
+      "path": "HOLONOMY_SYNCHRONIZATION_RESOURCE_BOUNDARY.md",
+      "git_blob_sha": "ed1c9eeb22cd0ace8567aeb69e35769a35d7d5da"
+    },
+    {
+      "bytes": 4233,
+      "path": "phase_sync_resource.py",
+      "sha256": "547471585d99c880577d725dab0daffd1a9f74f6996a43e939c4e87d2438e7ce",
+      "git_blob_sha": "4e131351eec248d34eacc06775b7a7dd5cb8c64c"
+    },
+    {
+      "bytes": 2716,
+      "path": "test_phase_sync_resource.py",
+      "sha256": "4d3973789ae3d9bf9e77995067488380c77990e1de5ef3d3552047ecaad8d300",
+      "git_blob_sha": "eeb24fe11be168ca83f8f4f714717d6565d4bd51"
+    },
+    {
+      "bytes": 1353,
+      "path": "verify_phase_sync_resource.py",
+      "sha256": "b9a05d6d53aee564d49e8e32d826c36038903c8920056e2d5c2680bc45fbbedc",
+      "git_blob_sha": "8fed32473e2c50473253ac2a9dadf443d687e1cd"
+    },
+    {
+      "bytes": 452,
+      "path": "phase_sync_resource_expected.json",
+      "sha256": "64906004d352bb3a90be092a040c17debdd48fcaeb5c5bd507babf408d4d3acd",
+      "git_blob_sha": "061789c72e4b1ab0245b0b8d02b14d3caf06de27"
+    }
+  ],
+  "verification": {
+    "tdd_red": "PASS: test collection failed before implementation with ModuleNotFoundError",
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "6 passed",
+    "scope": "phase-sync/resource package only; repository-wide suite not run in this container"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_PHASE_SYNCHRONIZATION_RESOURCE_BOUNDARY"
+}

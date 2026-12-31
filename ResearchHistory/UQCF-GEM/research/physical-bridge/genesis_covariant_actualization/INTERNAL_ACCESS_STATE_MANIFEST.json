@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "b2f07e9f35e5423d26f72efef41ebf4da5a3b87c",
+  "files": [
+    {
+      "bytes": 11724,
+      "path": "INTERNAL_ACCESS_STATE.md",
+      "sha256": "ee9e626bbdc0736bb6957e23fa0b339f58070815440a36874f023ed139228106",
+      "git_blob_sha": "fae72102b646857086fe9d049ed05a49fb29f3b2"
+    },
+    {
+      "bytes": 8618,
+      "path": "internal_access_state.py",
+      "sha256": "6c51736180cb14f48bcdaacb8f5ac2f9efe67b827a4674cd0d8c2ceb848b206e",
+      "git_blob_sha": "c550f9e8c5bf28d6ea201c3eb6450d6bef9d26a3"
+    },
+    {
+      "bytes": 2576,
+      "path": "test_internal_access_state.py",
+      "sha256": "c579280a886a39f14a299fe29ee18656fec5599cc3db0c14cfb4421d324b8cc7",
+      "git_blob_sha": "3ab705e9f5033e450e18977668c079bc48cd8e8f"
+    },
+    {
+      "bytes": 602,
+      "path": "verify_internal_access_state.py",
+      "sha256": "ef8e23008c1f378687413b23f2585d9f6f5466d6bca903fb63e62af60f57d826",
+      "git_blob_sha": "90a436aac808c97f0e3f140c61a0e559473f42f5"
+    },
+    {
+      "bytes": 584,
+      "path": "internal_access_state_expected.json",
+      "sha256": "49dc45e48122954ed7fc6e26a18693d8af28270d3a8e3603ce5a1b6f6d517493",
+      "git_blob_sha": "4ca0c59aa5fb8db90a6c1b0fc88fd7d016184b71"
+    }
+  ],
+  "verification": {
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "8 passed"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_INTERNAL_ACCESS_STATE"
+}

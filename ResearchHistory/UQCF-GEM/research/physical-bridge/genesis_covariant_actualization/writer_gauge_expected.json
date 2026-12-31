@@ -1,0 +1,34 @@
+{
+  "branch_map_phase_gauge_error": 0.0,
+  "classical_record_probabilities": [
+    0.333333333333,
+    0.333333333333,
+    0.333333333333
+  ],
+  "first_closure_concurrence": 0.827586206897,
+  "first_closure_entanglement_bits": 0.758943458613,
+  "first_closure_survival_weight": 0.402777777778,
+  "fourier_probabilities_gauged": [
+    0.166666666667,
+    0.666666666667,
+    0.166666666667
+  ],
+  "fourier_probabilities_original": [
+    0.666666666667,
+    0.166666666667,
+    0.166666666667
+  ],
+  "hundredth_closure_concurrence": 1.28e-13,
+  "pointer_eigenvalues_gauged": [
+    0.166666666667,
+    0.166666666667,
+    0.666666666667
+  ],
+  "pointer_eigenvalues_original": [
+    0.166666666667,
+    0.166666666667,
+    0.666666666667
+  ],
+  "status": "PASS",
+  "tenth_closure_entanglement_bits": 0.002149407147
+}

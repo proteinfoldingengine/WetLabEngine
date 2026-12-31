@@ -1,0 +1,15 @@
+{
+  "adaptive_sequence_scale_invariant": true,
+  "coherent_overlap_0_1": 0.666666666667,
+  "cp_output_linear": true,
+  "cp_output_scale_invariant": true,
+  "cp_probability_scale_invariant": true,
+  "exact_single_copy_discrimination": false,
+  "finite_family_overlaps_positive": true,
+  "minimum_orthogonal_labels_for_25_histories": 25,
+  "one_copy_helstrom_error": 0.12732200375,
+  "reverse_weight_0": "1",
+  "reverse_weight_1": "4/9",
+  "status": "PASS",
+  "ten_copy_helstrom_error": 7.5187818e-05
+}

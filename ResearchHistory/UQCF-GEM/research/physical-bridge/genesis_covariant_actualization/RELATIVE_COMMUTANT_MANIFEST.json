@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "80ffa1d3f4e5858067a959165d51f4066f6945d7",
+  "files": [
+    {
+      "bytes": 11657,
+      "path": "RELATIVE_COMMUTANT_RECORD.md",
+      "sha256": "eef873380b0b1110f45352c8db045d82584f708e30632b797b2991295e04e8b5",
+      "git_blob_sha": "8e439e6632aa7c08204359e76f5919f82229d662"
+    },
+    {
+      "bytes": 5866,
+      "path": "relative_commutant.py",
+      "sha256": "24b779d0a82f0c3776fa890e372d7e4c8b19fa7ac6f9bc44420cd7d378c001ae",
+      "git_blob_sha": "f5854faba4e3405e93fed928995ecdb2806d20bc"
+    },
+    {
+      "bytes": 3210,
+      "path": "test_relative_commutant.py",
+      "sha256": "c5a239d763709f0dc66041ccedb010416aa55a0857afd04ed127e0d04837c6cb",
+      "git_blob_sha": "9de99f18b988ceedef98289ccf1dc7319ba9cd6d"
+    },
+    {
+      "bytes": 2479,
+      "path": "verify_relative_commutant.py",
+      "sha256": "ee508f72c8dca2823e52948374fd062fa31b0dbf3bf624d135bef63077b714bd",
+      "git_blob_sha": "82812ef95f3061a63a995d93865885b25ab881db"
+    },
+    {
+      "bytes": 657,
+      "path": "relative_commutant_expected.json",
+      "sha256": "9e9705ef47ee74ccb601703d0dc49f1623b6eaed4d889e097cfcfae6d677cf5f",
+      "git_blob_sha": "82e93ed313af0e6c0a3a843bb6daf1d23b6361fc"
+    }
+  ],
+  "verification": {
+    "tdd_red": "PASS: test collection failed before implementation with ModuleNotFoundError",
+    "python_compile": "PASS",
+    "frozen_output_cmp": "PASS",
+    "pytest": "6 passed",
+    "scope": "relative-commutant package only; repository-wide suite not run in this container"
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_RELATIVE_COMMUTANT_RECORD"
+}

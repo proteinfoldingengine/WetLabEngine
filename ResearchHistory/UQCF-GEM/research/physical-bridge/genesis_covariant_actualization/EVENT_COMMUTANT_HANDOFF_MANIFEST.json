@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "parent_head": "bbcf9ac1c8b62d7b04fe8e0ef593590402f221eb",
+  "files": [
+    {
+      "path": "EVENT_COMMUTANT_HANDOFF_BOUNDARY.md",
+      "git_blob_sha": "d7b6c0c7294611e962e53c6a1254ae63b0b30639"
+    },
+    {
+      "path": "event_commutant_handoff.py",
+      "git_blob_sha": "69d7dda4c9807cb82458e47257eb152f951479e3"
+    },
+    {
+      "path": "test_event_commutant_handoff.py",
+      "git_blob_sha": "2644e817b843aaec9ed1db8a30c5afceefb49714"
+    },
+    {
+      "path": "verify_event_commutant_handoff.py",
+      "git_blob_sha": "259cd71d4281416511441dc8db8e89e18bea3913"
+    },
+    {
+      "path": "event_commutant_handoff_expected.json",
+      "git_blob_sha": "c34b1e977d4260840d8f25458298fd450962dff2"
+    }
+  ],
+  "verification": {
+    "prepublication_python_compile": "PASS",
+    "prepublication_frozen_output_cmp": "PASS",
+    "prepublication_pytest": "6 passed",
+    "scope": "event-commutant package only; repository-wide suite not run",
+    "published_blob_ids_pinned": true
+  },
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_EVENT_COMMUTANT_HANDOFF_BOUNDARY"
+}

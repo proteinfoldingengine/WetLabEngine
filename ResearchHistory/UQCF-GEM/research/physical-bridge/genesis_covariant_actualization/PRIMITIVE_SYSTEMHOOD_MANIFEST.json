@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "parent_head": "6d83ea9c661f04f42e31358171151ea87da9b1bd",
+  "files": [
+    {
+      "bytes": 12108,
+      "path": "PRIMITIVE_SYSTEMHOOD.md",
+      "sha256": "673215756e0592aac1076463ec4733b96272ef9ce65d2e4b46e6543b04292a4e"
+    },
+    {
+      "bytes": 1866,
+      "path": "primitive_systemhood.py",
+      "sha256": "d901467144bc59eeef0bffeae9930a76a81fa67be772c0455ceb4ed1110ba66a"
+    },
+    {
+      "bytes": 4731,
+      "path": "test_primitive_systemhood.py",
+      "sha256": "ca1fc648c468aff6b9e82ea232489cfd53691bc414f4b37a4a15b0eea4963f8a"
+    },
+    {
+      "bytes": 4297,
+      "path": "verify_primitive_systemhood.py",
+      "sha256": "091028aa4a220bc77d72edda4fd76fe182a35f6c5d95b5bcb55cac400f693b14"
+    },
+    {
+      "bytes": 681,
+      "path": "primitive_systemhood_expected.json",
+      "sha256": "48ad79e93a8b9c036dd7112df46e81e222ac77b86f7fefd3a32f7d403698abe1"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_PRIMITIVE_SYSTEMHOOD"
+}

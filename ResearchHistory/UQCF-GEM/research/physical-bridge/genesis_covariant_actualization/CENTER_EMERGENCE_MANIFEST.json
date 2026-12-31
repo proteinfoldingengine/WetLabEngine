@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-02",
+  "parent_head": "ba3908f024d9bb8810a9276647061f0cd18d5bd6",
+  "files": [
+    {
+      "bytes": 15295,
+      "path": "CENTER_EMERGENCE.md",
+      "sha256": "53c5ca94671d1f763a25ea99a4c0fbeb2d24f7cc716f174cd951decca6840d56",
+      "git_blob_sha": "d08ab819a36e75414bf205bc22a5bafcf528dc06"
+    },
+    {
+      "bytes": 4445,
+      "path": "center_emergence.py",
+      "sha256": "c3cef25a08e840f062bf95422f61a3669d126f177929ad3ed79d9e287e7781e0",
+      "git_blob_sha": "e0e13b924e36f48e8834373837ed890bf70314c0"
+    },
+    {
+      "bytes": 3443,
+      "path": "test_center_emergence.py",
+      "sha256": "fcda6a85e17809f762e0615db0bc22c09691010cf8b480f34934262f10f6632a",
+      "git_blob_sha": "3566639208caee915b53cd495ed68f7ea8f41eb7"
+    },
+    {
+      "bytes": 2749,
+      "path": "verify_center_emergence.py",
+      "sha256": "f89aca0b05809485bd6ecd63e49ad239fb97527c27411b66d9e69ca29d2dea87",
+      "git_blob_sha": "791e65071d45e06a07952045ef516b8e21b7d088"
+    },
+    {
+      "bytes": 645,
+      "path": "center_emergence_expected.json",
+      "sha256": "0e6d65b30751b9266ae7b2ca482188597214d91a5afef8f3f057fac15e5c086c",
+      "git_blob_sha": "18044316008acbfb4c0727f8d1df1fa2161c1fcb"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_CENTER_EMERGENCE"
+}

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02",
+  "parent_head": "57fc01788e07488f24bc182e3038fdbd74f5bc3f",
+  "files": [
+    {
+      "bytes": 9492,
+      "path": "RANK_SELECTION.md",
+      "sha256": "a91a4f03036ae5281b0ac99ca9daf6f8cb5e644ec1069efbcbb9b4e16c989ac3"
+    },
+    {
+      "bytes": 3411,
+      "path": "rank_selection.py",
+      "sha256": "0d997e1f4051d3cdb9abe85ce8f84706b90dc7c591e0af0cb4edf4c044a8315b"
+    },
+    {
+      "bytes": 2582,
+      "path": "test_rank_selection.py",
+      "sha256": "352816f3447e868ee34b24982fb9d578e9473421c433018da83368b8baef895e"
+    },
+    {
+      "bytes": 2566,
+      "path": "verify_rank_selection.py",
+      "sha256": "9702b2a51383ba0e7bc37629713440a8aeb83090fbe535e2196e2299c8537df5"
+    },
+    {
+      "bytes": 589,
+      "path": "rank_selection_expected.json",
+      "sha256": "feea30cdb64f03773a17ee334166ee1a7cd4c159a8531f9ff07c5455ddeb81b3"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_RANK_SELECTION"
+}

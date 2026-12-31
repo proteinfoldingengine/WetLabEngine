@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-03",
+  "parent_head": "69e554088976719bb3f6a90e6c053f91b3e0c816",
+  "files": [
+    {
+      "bytes": 12265,
+      "path": "SOFT_DESCENT_COMPRESSION.md",
+      "sha256": "335304c8c3ebacdf44908fccd7b045e5843e06b5cefa94ad1b26d78583b8c852",
+      "git_blob_sha": "8982f609d76ef469536a20f366249ed627404453"
+    },
+    {
+      "bytes": 4960,
+      "path": "soft_descent.py",
+      "sha256": "5a1f039ea2382ae9915e5171041efe2723683d2ff4f7d965d77863da402243bf",
+      "git_blob_sha": "cd7dd91c5fb2d74c7b5485df190874757ac6d1c5"
+    },
+    {
+      "bytes": 3601,
+      "path": "test_soft_descent.py",
+      "sha256": "ccc8282634b8866066db0dcad56845d53c5fd072dd9039ffde8ddecd385d0b2f",
+      "git_blob_sha": "df85ea27fac4376e809bc8f4b389443fd9b5760a"
+    },
+    {
+      "bytes": 2417,
+      "path": "verify_soft_descent.py",
+      "sha256": "01973a2c67dbcb0faaf2d7da884f33ec48e478e35603022fe29821820779c27d",
+      "git_blob_sha": "d9af3edbd6aff17d409d23bd00f2354b9366e06d"
+    },
+    {
+      "bytes": 665,
+      "path": "soft_descent_expected.json",
+      "sha256": "5302cbda03898fcef3a8692a3ba8334ed70a2db252592ddff904b19e11482216",
+      "git_blob_sha": "99c96a3ec9c1a3e86aaa6a1df7d08682023ab897"
+    }
+  ],
+  "native_bridge_status": "NOT_DERIVED",
+  "scientific_breakthrough": false,
+  "status": "AUTHOR_ANALYTICAL_RESULT_UNREVIEWED_WITH_SOFT_DESCENT_COMPRESSION"
+}

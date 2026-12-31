@@ -1,0 +1,23 @@
+{
+  "absorbing_channel_kraus_count": 3,
+  "absorbing_channel_kraus_rank": 3,
+  "absorbing_channel_tp_error": 0.0,
+  "absorbing_lift_update_error": 0.0,
+  "anchor_weight": 0.5,
+  "defect_determinant": 0.305555555556,
+  "defect_rank": 2,
+  "lift_trace": 1.0,
+  "minimum_coherent_writer_dimension": 4,
+  "native_closure_active_block_error": 0.0,
+  "native_closure_weight": 0.243055555556,
+  "native_readings": [
+    0.5,
+    0.655,
+    0.713333333333
+  ],
+  "next_success_weight_direct": 0.243055555556,
+  "next_success_weight_from_readings": 0.243055555556,
+  "reconstruction_error": 0.0,
+  "scale_readout_gap_control": 0.4,
+  "status": "PASS"
+}

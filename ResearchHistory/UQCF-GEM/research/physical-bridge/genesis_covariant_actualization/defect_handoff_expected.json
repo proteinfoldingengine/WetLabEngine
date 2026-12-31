@@ -1,0 +1,21 @@
+{
+  "common_transport_completeness_error": 0.0,
+  "common_transport_polar_error": 0.0,
+  "example_archived_weight": 0.243055555556,
+  "example_successor_weight": 0.256944444444,
+  "handoff_isometry_error": 0.0,
+  "handoff_unitarity_error": 0.0,
+  "minimum_coherent_handoff_dimension": 4,
+  "minimum_scalar_record_multiplicity": 2,
+  "polar_transport_angle": 0.278299659005,
+  "predictive_record_algebra_dimension": 5,
+  "predictive_record_center_dimension": 2,
+  "qutrit_handoff_kraus_count": 3,
+  "qutrit_handoff_kraus_rank": 3,
+  "qutrit_handoff_tp_error": 0.0,
+  "qutrit_handoff_update_error": 0.0,
+  "record_reuse_commutator_norm": 1.545603082583,
+  "record_weight_for_carrier": 0.555555555556,
+  "status": "PASS",
+  "successor_weight_for_carrier": 0.444444444444
+}
