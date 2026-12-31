@@ -2370,4 +2370,50 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.higherOrderRelationalPhaseControls=words+576;
 }
 
+
+// Hierarchical coarse parity recoding via actual projector Julia formula, exact recursive relative comparison.
+{
+ const ph=t=>C(Math.cos(t),Math.sin(t)),conj=z=>C(z[0],-z[1]),abs2=z=>z[0]**2+z[1]**2,
+ pop=x=>{let n=0;while(x){n+=x&1;x>>=1}return n},bit=(b,j)=>(b>>j)&1,mulall=v=>v.reduce(mul,C(1)),
+ nearC=(v,w,msg)=>{near(v[0],w[0],msg);near(v[1],w[1],msg);},
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>nearC(v,B[i][j],msg))),
+ comp=(b,n)=>b^((1<<n)-1),
+ coeff=(b,z)=>mulall(z.map((v,j)=>bit(b,j)?conj(v):v)),
+ density=(z,s)=>{let n=z.length,N=1<<n;return Array.from({length:N},(_,i)=>Array.from({length:N},(_,j)=>i===j?C(1/N):j===comp(i,n)?sc(coeff(j,z),s/N):C()));},
+ map=(b,g,m)=>{let r=0,p=0,phase=C(1);for(let i=0;i<m;i++){let a=bit(b,2*i),c=bit(b,2*i+1),q=a^c;r|=a<<i;p|=q<<i;phase=mul(phase,a?(c?conj(g[i]):g[i]):C((-1)**c));}return {out:(p<<m)|r,phase}},
+ trans=(M,g,m)=>{let N=M.length,R=Array.from({length:N},()=>Array.from({length:N},()=>C()));for(let i=0;i<N;i++)for(let j=0;j<N;j++){let a=map(i,g,m),b=map(j,g,m);R[a.out][b.out]=mul(M[i][j],mul(a.phase,conj(b.phase)));}return R;},
+ phase=(a,b,p,g)=>mul(mul(a,p?conj(b):b),p?sc(g,-1):conj(g)),
+ port=(M,i,j,sg)=>.5*(M[i][i][0]+M[j][j][0]+2*sg*M[i][j][0]);
+ for(let k=0;k<24;k++)for(let l=0;l<24;l++){
+  let z=[ph(k*Math.PI/12),ph(l*Math.PI/12),ph((k+1)*Math.PI/13),ph((l+3)*Math.PI/17)],g=[ph(k*Math.PI/19),ph(l*Math.PI/23)],M=density(z,1),N=trans(M,g,2);
+  // All original four records retained under fixed local pair Julia recodings.
+  for(let r=0;r<4;r++)for(let p=0;p<4;p++){
+   let W=[phase(z[0],z[1],bit(p,0),g[0]),phase(z[2],z[3],bit(p,1),g[1])],B=density(W,1);
+   for(let c=0;c<4;c++)nearC(N[4*p+r][4*p+c],sc(B[r][c],1/4),'conditional same original two-record density after parity recoding');
+   for(let q=0;q<4;q++)if(q!==p)for(let c=0;c<4;c++)nearC(N[4*p+r][4*q+c],C(),'coarse pair parity is already exact block diagonal');
+  }
+  let same=trans(M,[g[0],g[0]],2),delta=mul(mul(z[0],z[3]),conj(mul(z[1],z[2]))),
+  pPlus=port(same,13,14,1),pMinus=port(same,13,14,-1);
+  near(pPlus,(1+delta[0])/16,'recursive old two-record port reproduces original 4-record comparison');near(pMinus,(1-delta[0])/16,'recursive old two-record opposite port');
+  let shift=mul(g[0],conj(g[1]));near(port(N,13,14,1),(1+mul(delta,shift)[0])/16,'independent pair Julia phase causes exact relative calibration drift');
+ }
+ // Coarse pair parity is nondisturbing; fine local charge kills relational complementary pairs.
+ let lossAll=0,lossBal=0;
+ for(let b=0;b<16;b++){let c=comp(b,4);if(b>=c)continue;
+   let pa=bit(b,0)^bit(b,1),pb=bit(b,2)^bit(b,3),qa=bit(c,0)^bit(c,1),qb=bit(c,2)^bit(c,3);
+   near(pa,qa,'complements share first pair parity');near(pb,qb,'complements share second pair parity');
+   let fine=pa===1&&pb===1;if(!fine){lossAll++;if(pop(b)===2)lossBal++;}
+ }
+ near(lossAll/16,3/8,'fine charge pinching loses exact global relational trace distance');
+ near(lossBal/16,1/16,'fine pair charge pinching loses one balanced relational block');
+ // Check recursive exact gauge cancellation through 8 records: pair blocks are logical source family.
+ for(let k=0;k<24;k++){
+  let z=Array.from({length:8},(_,j)=>ph((j+1)*(k+2)*.173)),g1=ph(.37+k/20),g2=ph(.79+k/30),
+   w=Array.from({length:4},(_,i)=>phase(z[2*i],z[2*i+1],1,g1)),v=Array.from({length:2},(_,i)=>phase(w[2*i],w[2*i+1],1,g2));
+  let expected=mul(mul(mul(z[0],z[3]),mul(z[5],z[6])),conj(mul(mul(z[1],z[2]),mul(z[4],z[7]))));
+  nearC(mul(v[0],conj(v[1])),expected,'recursive equal-parity original gate frame cancels at each comparison level');
+ }
+ counts.recursiveRelationalPairControls=600;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
