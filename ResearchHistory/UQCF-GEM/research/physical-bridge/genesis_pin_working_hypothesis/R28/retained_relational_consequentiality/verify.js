@@ -3068,4 +3068,48 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.r29StaticPreservationOrbitControls=576;
 }
 
+
+
+// Original stopped relation gives a strict, non-reflexive native-type dependency on active support, but not invocation.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],I3=id(3),z=basis(3,0),x=basis(3,1),u=basis(3,2),
+ Q0=out(z,z),n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),
+ Q1=out(n1,n1),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ adj=(K,E)=>mMul(mMul(dag(K),E),K),act=(K,r)=>mMul(mMul(K,r),dag(K)),
+ phi=r=>legs.map(K=>act(K,r)).reduce(mAdd),expect=(P,r)=>tr(mMul(P,r))[0],
+ nearM=(a,b,msg)=>a.forEach((row,i)=>row.forEach((v,j)=>{near(v[0],b[i][j][0],msg);near(v[1],b[i][j][1],msg)}));
+ const L=mSub(legs.map(K=>adj(K,Q0)).reduce(mAdd),Q0),
+ exact=[[C(),C(),C()],[C(),C(.5),C(1/6)],[C(),C(1/6),C(2/9)]],
+ lo=(13-Math.sqrt(61))/36,hi=(13+Math.sqrt(61))/36,
+ minSurv=1-hi,maxSurv=1-lo;
+ nearM(L,exact,'original complete receiver anchor gain operator exactly positive definite on active plane');
+ nearM(legs.map(K=>adj(K,I3)).reduce(mAdd),I3,'original complete stopped channel trace preserving');
+ nearM(phi(Q0),Q0,'original anchor unique candidate idle carrier');
+ const eig=l=>{let v=[C(),C(1),C(6*(l-.5))],n=Math.sqrt(v.reduce((s,z)=>s+z[0]**2,0));return v.map(z=>sc(z,1/n))};
+ for(let l of [lo,hi]){let r=out(eig(l),eig(l));near(expect(Q0,phi(r)),l,'sharp original active leakage bound attained by its eigenray');}
+ for(let k=0;k<48;k++){
+  let q=Array.from({length:3},(_,i)=>C(Math.cos((i+1)*(k+1)*.37),Math.sin((i+2)*(k+3)*.23))),norm=Math.sqrt(q.reduce((s,z)=>s+z[0]**2+z[1]**2,0)),r=out(q.map(z=>sc(z,1/norm)),q.map(z=>sc(z,1/norm))),p=expect(P0,r);
+  for(let n=0;n<24;n++){
+   let current=expect(P0,r),next=phi(r),v=expect(P0,next);
+   near(v,current-expect(L,r),'actual local continuation active measure exact difference');
+   test(v<=maxSurv*current+1e-12&&v>=minSurv*current-1e-12,'strict two-sided native active-dependence contraction');
+   if(current>1e-9)test(v<current,'non-anchor state cannot be an idle self-consistent old successor');
+   r=next;
+   test(expect(P0,r)<=p*maxSurv**(n+1)+1e-12&&expect(P0,r)>=p*minSurv**(n+1)-1e-12,'finite chain positive active weight upper/lower bounds');
+  }
+ }
+ // A static relational encoding of a supplied continuation, using the same original typed entangled source.
+ // Token A=z/u contains the source-axis marker, C=z/x; coherent old receiver gives exact global isometry.
+ const A0=legs.flatMap(K=>K.map(r=>r[0])),A1=legs.flatMap(K=>K.map(r=>r[1])),
+ n=v=>v.reduce((s,z)=>s+z[0]**2+z[1]**2,0),
+ overlap=A0.reduce((s,v,i)=>add(s,mul(conj(v),A1[i])),C());
+ near(n(A0),1,'old coherent anchor output norm');near(n(A1),1,'old coherent active output norm');near(overlap[0],0,'old coherent source directions remain distinguishable');near(overlap[1],0,'old coherent source directions remain distinguishable imaginary');
+ let active=0;for(let j=0;j<15;j++)if(j%3!==0)active+=.5*(A0[j][0]**2+A0[j][1]**2+A1[j][0]**2+A1[j][1]**2);
+ near(active,.25,'static typed equal-weight source relation has output active population one quarter');
+ counts.originalDirectedContinuationControls=48*24;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
