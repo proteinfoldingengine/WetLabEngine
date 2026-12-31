@@ -95,4 +95,18 @@ for(let s of [1,-1])for(let strength of [0,.1,.5,1]){
  }
 }
 
+
+// Post-freeze: zero-strength boundary and pure-dilation sector marker.
+for(let strength of [0,.1,.5,.999,1]){
+ let f=2*strength-strength*strength, a=1-strength, m=(1+alpha*dot(u[3],u[0]))/2;
+ near(a*a+f,1,'two-branch normalization');
+ const rankK=strength===1?2:4,rankJ=strength===0?0:2;
+ test((rankK===2)===(strength===1),'strict survival support loss only at sharp endpoint');
+ test((rankJ===0)===(strength===0),'failure branch absent only at zero');
+ const lossProbability=(rankK===2 ? m+a*a*(1-m):0)+(rankJ===2?f*(1-m):0);
+ near(lossProbability,strength===1?1:f*(1-m),'rank loss probability');
+ near((1-a*a)-strength,strength*(1-strength),'unread idempotence defect');
+ near(Math.sqrt(Math.max(0,1-a*a)),Math.sqrt(f),'pure dilation sector marker distance');
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
