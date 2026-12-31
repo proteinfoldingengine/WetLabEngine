@@ -2583,4 +2583,60 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.unavoidableComparisonControls=phases.length;
 }
 
+
+
+// Exact original continuation of hidden parity and archived exchange: conditional old token ownership without new parity gate.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),basis=(n,i)=>id(n)[i],
+ idx=(a,b,c)=>(3*a+b)*3+c,I3=id(3),I27=id(27),a=idx(2,1,0),b=idx(0,1,2),
+ g=basis(27,a).map((v,i)=>sc(add(v,sc(basis(27,b)[i],-1)),Math.SQRT1_2)),R=mSub(I27,mSc(out(g,g),2)),
+ Q0=out(basis(3,0),basis(3,0)),Q1=out([C(Math.SQRT1_2),C(Math.SQRT1_2),C()],[C(Math.SQRT1_2),C(Math.SQRT1_2),C()]),
+ n2=Array.from({length:3},()=>C(1/Math.sqrt(3))),Q2=out(n2,n2),P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ legs=[Q0,mMul(Q1,P0),[Q2,P1,P0].reduce(mMul),[Q0,P2,P1,P0].reduce(mMul),[P0,P2,P1,P0].reduce(mMul)],
+ lift=M=>I27.map((r,i)=>r.map((_,j)=>Math.floor(i/3)===Math.floor(j/3)?M[i%3][j%3]:C())),
+ redC=R=>I3.map((row,i)=>row.map((_,j)=>Array.from({length:9},(_,k)=>R[3*k+i][3*k+j]).reduce(add,C()))),
+ redT=R=>id(9).map((row,i)=>row.map((_,j)=>[0,1,2].map(c=>R[3*i+c][3*j+c]).reduce(add,C()))),
+ act=(K,r)=>mMul(mMul(K,r),dag(K)),code=[idx(0,1,0),idx(0,1,1),idx(2,1,0),idx(2,1,1)],
+ embed=(p,z)=>{let w=basis(27,code[p]).map((x,i)=>sc(add(x,i===code[3-p]?z:C()),Math.SQRT1_2));return out(w,w)},
+ weights=s=>legs.map(k=>tr(act(k,s))[0]),diag=s=>s.map((r,i)=>r[i][0]),expect=[.5,.25,0,.125,.125];
+ nearM(legs.map(k=>mMul(dag(k),k)).reduce(mAdd),I3,'actual old stopped receiver complete');
+ // Each leg is rank at most one on the original z,x carrier support, with no interference between input axes.
+ for(let j=0;j<legs.length;j++){
+   let k=legs[j],s0=k.map(r=>r[0]),s1=k.map(r=>r[1]);
+   near(tr(out(s0,s0))[0],j===0?1:0,'old abort only nonzero on original z input');
+   near(tr(out(s1,s1))[0],2*expect[j]-(j===0?1:0),'old continued branches only on original x input');
+ }
+ for(let k=0;k<24;k++){
+  let phase=C(Math.cos(k*.37),Math.sin(k*.37));
+  for(let parity=0;parity<2;parity++){
+   let r=embed(parity,phase),initial=redC(r),before=weights(initial),afterR=weights(redC(act(R,r)));
+   for(let j=0;j<5;j++)near(before[j],expect[j],'all original old local continuation probabilities parity blind');
+   let branch=legs.map(K=>act(lift(K),r));
+   for(let j=0;j<5;j++){
+    near(tr(branch[j])[0],expect[j],'all five stopped branches counted without selected outcome');
+    let tok=redT(branch[j]),t=(j===0?parity:1-parity)?7:1;
+    nearM(tok,mSc(out(basis(9,t),basis(9,t)),expect[j]),'each nonzero old branch forces parity into actual original token coordinate');
+   }
+   let unread=branch.reduce(mAdd),tok0=redT(r);
+   nearM(redT(unread),tok0,'unread old carrier outcomes erase local parity ownership from token');
+   let surv=branch.slice(1).reduce(mAdd),t=parity?1:7;
+   nearM(redT(surv),mSc(out(basis(9,t),basis(9,t)),.5),'every nonabort old continuation carries parity in token without choosing a later outcome');
+   let forward=redC(act(R,unread)),forwardSurv=redC(act(R,mSc(surv,2))),
+   expectDiag=parity?[.25,.25,.5]:[.5,.25,.25],
+   expectSurv=parity?[.5,.5,0]:[0,.5,.5];
+   for(let j=0;j<3;j++){near(diag(forward)[j],expectDiag[j],'old exchange after all stopped branches transfers parity contrast to carrier');near(diag(forwardSurv)[j],expectSurv[j],'same old exchange after nonabort continuation yields conditional carrier contrast');}
+   near(weights(forward)[2],parity?1/6:1/12,'fixed original K2 reads parity distinction after all old outputs; no outcome selected');
+   near(weights(forwardSurv)[2],parity?0:1/6,'fixed old K2 after nonabort continuation detects only one parity');
+   near(afterR[0],parity?0:.5,'original exchange before stopped receiver: old Q0 unambiguously certifies even parity');
+   near(afterR[2],parity?1/6:0,'original exchange before stopped receiver: old K2 unambiguously certifies odd parity');
+   // Old carrier P0 only: continued branch x does not itself activate old R.
+   let continued=act(lift(P0),r);nearM(act(R,continued),continued,'initial sharp entry continuation leaves stock exchange idle');
+  }
+ }
+ counts.oldNativeContinuationParityControls=48;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
