@@ -1250,3 +1250,65 @@ For 0<η<1, a/b>1, so this tends to zero. Although the rank and every one-step f
 **Disposition:** DERIVED: exact fourth-power weakening of the collective contrast; sharp state-uniform positive probability of arbitrarily small event-ray overlap even at sharp strength; conditional collective window escape bound; exact one-step root-state fidelity floor; explicit existing-source words driving old support population arbitrarily close to zero. CONDITIONAL: supplied occurrences obeying the inherited fine probability law. RULED OUT: identifying a nonzero geometric likelihood difference or high one-step fidelity with a law enforcing long-run absolute relational strength or persistence of a particular collective event-window class. NOT_DERIVED: intrinsic trigger, physical availability of a separate conserving record, or whether other unchanged native constraints actually rule out the weaken-and-escape paths. Next: ask which additional *already inherited* conservation or compatibility requirement could prohibit such drift without independently prescribing a strength threshold or directing outcome selection.
 
 **Numerical controls:** 131,980 assertions PASS. Includes 150 state/strength/threshold weak-overlap controls; one-step fidelity controls over four nonsharp strengths; direct matrix propagation for every inherited source over seven continuation lengths; independent Gram determinant expansion across five weakening factors. Maximum residual 1.77×10⁻¹⁴. Analytic proof exact; no historical runtime replay or independent external peer review claimed.
+
+
+## 39. Unreviewed continuation — two nonparallel native conservation constraints forbid complementary source readout, but do not lock the whole geometry
+
+**Added December 31, 2026, 04:42 UTC.** Section 38 showed global likelihood contrast does not by itself enforce persistent absolute strengths. Test the conservation premise directly: what if some already existing local pairwise distinguishabilities remain intact while global quantum information is preserved? Use the original R28 quartet rather than introduce a target record or a new conserved quantity. The question is conditional on local conservation being enforced; the thesis has not yet derived that requirement from global preservation alone.
+
+The four source states are
+```text
+ρ_u=(I+σ_u⊗diag(p,−q))/4,
+p=.75, q=.70, α=(p+q)/2=.725, β=(p−q)/2=.025,
+u=x,y,z,h,     h=−(2x+3y+6z)/7.
+```
+Every difference X=ρ_u−ρ_v is full rank for u≠v, with sign S_n=σ_n⊗Z, n=(u−v)/|u−v|, trace norm ||X||_1=α|u−v| and minimum absolute eigenvalue m_X=q|u−v|/4. Take any channel Φ described by an isometry V from the original carrier into an output carrier and a complement. No output dimension is fixed in the following no-leak theorem.
+
+### Exact two-pair conservation forbids source discrimination in the complementary marginal
+
+Suppose Φ preserves the trace distance of a chosen original pair. With B=sgn Φ(X) (Hermitian contraction, choose zero on its kernel), equality in trace-norm contraction gives `Tr[S_n X]=Tr[B Φ(X)]`. In an eigenbasis of full-rank X, each diagonal entry of Φ†(B) is in [−1,1]; equality of the weighted sum with the strictly positive |X| eigenvalues forces Φ†(B)=S_n. An explicit isometric-chain argument also gives
+```text
+(B⊗I)V = V S_n.
+```
+Indeed the squared Hilbert–Schmidt norm of the difference is no larger than 2 Tr[I−S_n Φ†(B)], which vanishes. For any complementary Hermitian contraction E, let M=V†(I⊗E)V. The intertwining identity implies [M,S_n]=0. This conclusion concerns arbitrary complementary effects, not a specific proposed detector.
+
+Now preserve exactly two original pairs whose directions n_1,n_2 are nonparallel. For every such complementary effect, the two diagonal central blocks of M must commute with both σ_{n_1} and σ_{n_2}; hence each is scalar on its two-dimensional sector. Its possible off-central blocks contribute zero to our block-diagonal source states. Since *every* original quartet state has identical central-sector weights 1/2, Tr(Mρ_u) is independent of u. Therefore
+```text
+Φ^c(ρ_x)=Φ^c(ρ_y)=Φ^c(ρ_z)=Φ^c(ρ_h).
+```
+This is an exact general no-leak result for the complement of any such isometry, in any allowed output dimensions. Preserving only two nonparallel source pair distances at the output is enough to prevent the complement from discriminating even the other source labels. It does not prohibit source information residing in joint correlations of output and complement.
+
+One conserved pair does not suffice. The original sign dephasing channel built from P_n=(I+S_n)/2 and its complement preserves that pair's difference exactly; its ordinary coherent completion records the two sign outcomes with probabilities (1+α n·u)/2 and complementary probabilities. That complementary classical record retains the full trace distance of the selected source pair. This is a conditional counterexample using already available sign operators, not a proposed native invocation.
+
+### Quantitative approximate conservation
+
+Let ℓ_i=||X_i||_1−||Φ(X_i)||_1 be the actual trace-norm loss of each of two preserved-to-accuracy pair differences, and m_i its minimum absolute eigenvalue. For B_i=sgn Φ(X_i), expanding the isometric error gives
+```text
+|| (B_i⊗I)V−V S_i ||_∞
+ ≤ || (B_i⊗I)V−V S_i ||_HS
+ ≤ sqrt(2ℓ_i/m_i) = ε_i.
+```
+The inequality uses B_i²≤I and the weighted diagonal loss ℓ_i≥m_i Tr(I−S_i Φ†B_i), which follows termwise in the eigenbasis of X_i. For any complementary contraction E this bounds ||[M,S_i]||∞≤2ε_i. Write the two diagonal central blocks of M as a_s I+v_s·σ. Compressing the commutator into either block gives |n_i×v_s|≤ε_i. The smallest eigenvalue of 2I−n_1n_1^T−n_2n_2^T is 1−|n_1·n_2|. Hence
+```text
+|v_s| ≤ sqrt[(ε_1²+ε_2²)/(1−|n_1·n_2|)] = R,
+D(Φ^c(ρ_u),Φ^c(ρ_v)) ≤ min(1,R) D(ρ_u,ρ_v).
+```
+Here D is trace distance in this formula, not the central involution. The last inequality follows by taking the supremum over E, because the source expectation difference is (p v_+−q v_-)·(u−v)/2. The extra bound by one is ordinary trace-distance contractivity. This is an explicit native information-conservation/readout tradeoff, not a statement that any nonzero small loss guarantees a signal. For the disjoint original pairs (x,y) and (z,h), |n_1·n_2|=1/√364≈.05241424. If both relative trace-norm losses are at most 1%, then R≤.4181872; if both vanish, the exact no-leak result returns. In general the bound is conservative, not asserted sharp for positive losses.
+
+### Two required distances still cannot enforce the complete geometry
+
+There is a further exact counterexample. Let n_⊥ be the normal of the plane spanned by those two pair directions. On the plus central sector act identically on the spin representation; on the minus sector apply a π rotation about n_⊥. Then put the rotated spin in the output and the original central label in a complement. This is a full isometry from the original four-dimensional carrier (it can be embedded into larger output spaces if desired). The output spin state's Bloch vector for each source is
+```text
+r_u = α u_plane + β u_normal.
+```
+Its trace distances for any original pair are exactly
+```text
+D_out(u,v) = (1/2) sqrt(α² |(u−v)_plane|²+β² |(u−v)_normal|²).
+```
+Both selected pair distances are unchanged, but independent normal distinctions shrink by β/α=1/29. The other four R28 pair differences have nonzero normal component for the selected (x,y),(z,h) plane, so their distances contract. The complementary sector label is I/2 for all sources, exactly as the no-leak theorem requires. Global distinguishability is conserved by the isometry, but extra distinctions are now in the joint spin–sector state rather than either marginal alone. Thus even this substantial conditional local conservation is insufficient to ensure the complete original pairwise geometry persists.
+
+For comparison, if three linearly independent native pair directions are preserved, the same intertwining proof supplies output representatives for the full algebra generated by S_x,S_y,S_z, including the central involution. The exact two-pair no-leak proof needs no third constraint; whether full geometry preservation enforces an actual operation rather than merely permitting identity remains a separate problem.
+
+**Disposition:** DERIVED: exact complementary source-blindness from two nonparallel locally conserved quartet pair distances; sharp one-pair counterexample; explicit stability bound for approximate conservation; global reversible example preserving the two imposed pair distances while weakening others and retaining the remaining distinction only jointly. CONDITIONAL: actual conservation of specified local pairwise trace distances and a joint quantum isometric completion, not merely preservation of global information. RULED OUT: using two exactly conserved nonparallel pair distances both to guarantee their persistence and to infer a distinct complementary source readout; claiming they protect every original pair geometry. NOT_DERIVED: why any chosen local pair distances must be preserved, native accessibility of joint distinction, or physical initiation. Next: investigate whether the original collective compatibility and global information constraints force a third independent conserved relational direction or enforce a joint consequence without independently assigning local conservation or a receiver.
+
+**Numerical controls:** 132,395 assertions PASS, including 360 complementary-distance tradeoff controls in partial sign-dephasing channels, one-pair exact leakage, unchanged central weights and the two-pair geometry-contraction example. Maximum residual 1.77×10⁻¹⁴. The general isometric proof is exact; no historical runtime replay or independent review claimed.
