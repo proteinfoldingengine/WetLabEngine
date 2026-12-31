@@ -1014,3 +1014,60 @@ Holding h_2=+1, changing h_1 shifts that conditional expectation by 2q(λ−q)/(
 **Disposition:** DERIVED: exact closed binary-state law, classical two-state representation for every full sign word, all-order sign moments, single-scale autocorrelation and exact spectral density, and non-first-order-Markov observed signs. CONDITIONAL: original weak CP operations occur and the central-dominance record grouping is accessible. RULED OUT: claiming a native hierarchy of retention scales from these particular sign statistics, or identifying these statistics alone as evidence of uniquely quantum behavior. NOT_DERIVED: native origin of further events, intrinsic feedback selection or retention of the full quantum relationships beyond the binary projection. Next: examine the unused traceless within-sector and off-sector modes of the original fine law for a genuinely distinct hierarchy or proof that the fine process also collapses to a single-scale mechanism; avoid choosing a new reader merely to manufacture such a signal.
 
 **Numerical controls:** 125,555 assertions PASS. Independent full diagonal 4×4 coarse-map integration matches the two-state reduction in 3,200 seven-occurrence histories across five strengths and five source imbalances; all 3,175 arbitrary nonempty moment subsets agree with the exact formula. Maximum residual 1.77×10⁻¹⁴. Original Python runtime replay and independent review pending.
+
+
+## 35. Unreviewed continuation — full fine law has one unread-gap scale, but a collective four-score relation invisible to pairs
+
+**Added December 31, 2026, 04:06 UTC.** Section 34 showed that the original central sign record is exactly a two-state classical process with one retention scale. The full quantum ray instrument has fifteen traceless informational directions. Test whether they yield additional scales or collective structure that the two-state projection discards. Use only the same inherited root weak amplitude and its original fine outcomes; no new detector physically invoked.
+
+For any bounded real function f of a fine ray Q, define the signed insertion map L_f(X)=∫ f(Q)K_Q X K_Q dμ(Q), and let G_f=L_f†(I). The unbiased R28 weighted centroid I/d is stationary under the unread map Λ. At this centroid, `bar f=Tr L_f(I/d)=∫ f dμ`. For two separated supplied occurrences, with n intervening unrecorded outcomes, the exact covariance is
+```text
+Cov(f_i,g_j)=Tr[G_g Λ^n(L_f(I/d)−bar f I/d)]
+            = λ^n Tr[G_g (L_f(I/d)−bar f I/d)].
+```
+The reason is that every traceless operator, not only the central one, has the same unread-channel eigenvalue λ. Thus no choice of fine outcome score or native informational direction creates a second two-point unread-gap scale in this fixed-strength model at the centroid. For arbitrary higher-point record functions, each unread gap independently contributes the linear combination Π_identity+λ^n Π_traceless. Products of these factors can arise as gaps vary; they are combinations of the same exact decay, not new independently generated retention eigenvalues. These statements concern unread gaps and unconditioned stationary moments, not all possible nonlinear conditioned trajectories.
+
+### Exact native quantum score insertion
+
+Use a traceless Hermitian native operator A and score f_A(Q)=Tr(AQ), a number already determined by the fine outcome. If ||A||∞≤1 then |f_A|≤1. Haar second and third moments in dimension d give
+```text
+M_A(X)= ∫ Tr(AQ) K_Q X K_Q dμ(Q)
+      = L {A,X} + M(Tr X A + Tr(AX) I),
+L = bc/[d(d+1)] + c²/[d(d+1)(d+2)],
+M = c²/[d(d+1)(d+2)].
+g = 2L+dM = η/(d+1).
+```
+Here `Tr X A` in the parenthesis means `(Tr X) A`. In particular the weighted third projector moment is
+```text
+∫ Tr(AQ) QXQ dμ
+ = [(Tr X)A + Tr(AX)I + AX+XA]/[d(d+1)(d+2)].
+```
+It follows by summing the six tensor permutations of the third Haar moment, with Tr A=0. The trace and centroid insertion laws are Tr M_A(X)=g Tr(AX) and M_A(I/d)=g A/d. Thus for traceless A,B and n unrecorded occurrences,
+```text
+E[f_A(Q_i) f_B(Q_j)] = (g²/d) Tr(AB) λ^n.
+```
+Orthogonal native operator scores have zero pair correlation at every separation at this stationary centroid. The three-score moment is proportional to Tr(C{B,A}), a Jordan relation rather than a signature of ordered associative chirality.
+
+### An exact four-score relational witness
+
+For four successive scored occurrences at the centroid, use A,B,C,D' as score operators (D' is not the prior central D). Applying the insertion maps yields
+```text
+E[f_A f_B f_C f_D'] =
+(g²/d) [ L² Tr({A,B}{C,D'}) + M(2L+g) Tr(AB) Tr(CD') ].
+```
+Take the original four mutually Hilbert–Schmidt orthogonal native directions
+```text
+A=S_x=σ_x⊗Z, B=T_x=σ_x⊗I,
+C=S_y=σ_y⊗Z, D'=T_y=σ_y⊗I.
+```
+These belong to the pre-existing native R28 algebra; the representation does not prescribe a new physical factorization. Every cross-pair trace is zero. Each single-score expectation at the centroid is zero; all distinct-mode pair covariance terms vanish for every gap. Yet {S_x,T_x}={S_y,T_y}=2D, with D=I⊗Z, so
+```text
+E[f_Sx f_Tx f_Sy f_Ty] = 4g²L² >0  for η>0.
+```
+Reorder the same four distinct score functions as (S_x,S_y,T_x,T_y). Now {S_x,S_y}=0 and Tr(S_x S_y)=0; M_Sy(S_x)=0, so that fourth moment vanishes exactly. All six pair statistics remain zero in both arrangements, so the difference cannot be explained using just those pair statistics. The nonzero fourth moment is also the connected four-point cumulant for these four scores. At η=.5, it is exactly 1/18000≈0.00005555556 for consecutive occurrences, versus zero after the specified reordering. For unread gaps n_1,n_2,n_3 it acquires precisely λ^(n_1+n_2+n_3), since the successive relevant inserted operators stay traceless until the last trace. Thus this is collective informational structure beyond the binary process and pairwise correlations, but it still does not provide a second intrinsic unread decay scale.
+
+This uses score functions of recorded rays, not an additional sharp measurement of each A. The score sequence is a diagnostic probe of the law: no assertion that nature selects that particular ordering or that a new physical observer exists. A classical model with enough hidden structure might also produce these higher-order correlations; the result does not establish a nonclassicality inequality or an independent physical event. It identifies exactly where the binary reduction misses a distinction.
+
+**Disposition:** DERIVED: universal one-scale stationary two-point law for every bounded fine score; arbitrary higher-gap dependence generated by the same two spectral projectors; explicit native four-score connected relation invisible to all pair statistics, sensitive to ordering of score insertions. CONDITIONAL: supplied original weak occurrences, access to their original fine outcomes and the inherited stationary centroid preparation. RULED OUT: explaining this collective witness using only pairwise statistics, or claiming a new hierarchy of unread-gap scales from it. NOT_DERIVED: native fine-record access, physical ordering, scale-generating interactions or physical initiation. Next: determine whether the collective witness has any unavoidable signature in the coarse native record rather than requiring chosen fine score functions, and whether it separates distinct informational geometries rather than simply testing the original Jordan algebra.
+
+**Numerical controls:** 129,831 assertions PASS, including 120 independent explicit third-Haar-tensor map comparisons over five strengths and native score/input matrices, two-score and four-score checks with variable gaps. The independent integral implementation sums all six tensor permutations directly. Maximum residual 1.77×10⁻¹⁴. No original runtime replay or external review claimed.
