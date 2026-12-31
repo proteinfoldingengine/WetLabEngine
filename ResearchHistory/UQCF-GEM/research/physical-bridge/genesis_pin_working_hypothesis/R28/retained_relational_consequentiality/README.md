@@ -4304,3 +4304,61 @@ For target-only continuation after fixing the later record and current P, one bi
 **Premise ledger:** DERIVED: coordinate-phase covariance from actual writer and transport matrices; exact phase blindness for all finite forward words and recorded invariant outcome choices within the specified menu; same tested statistics for actual conditional state and its dephased version but nonzero exact full/local trace distance; binary predictive label sufficiency for target-only continuation, and first-label nonorthogonality obstruction without original token. CONDITIONAL: original two calls and coherent token custody; the particular existing invariant menu and access to its mathematical effects; optional classical label comparison. RULED OUT: old tested unselected continuation/old support tests/same-carrier R automatically expose every retained quantum distinction; matching all those readouts proves full coherent information retention. NOT_DERIVED: native requirement to retain or access the phase itself, phase-breaking operation without supplied reference, compulsory execution, first physical actor. Next: trace a lawful source-relative phase reference within the actual inherited operation calls (not an arbitrary new phase-sensitive read), or determine the exact boundary of this restricted menu and which earlier native relationship might lift it. Maintaining an invariant predictive distinction and maintaining complete quantum information must remain distinct.
 
 **Verification:** actual writer basis matrices at four stock strengths, all coordinate-charge entry checks for old Pi,A,Q,D, original R, controlled target transport, C-only receiver legs and original vectorized Kraus branches; 192 finite forward word controls on both source-conditioned columns; exact actual conditional coherence and earlier label calculations on both later token choices. 734,493 new numerical assertions PASS (primarily entrywise charge checks); cumulative expected 6,587,048 pending immutable full replay. No archived full Python runtime replay or independent scientific review.
+
+
+## 104. An original two-record source contains a phase-relative comparison without an external phase reference, but it does not reveal the earlier cross-sector phase (2026-12-31 21:32 UTC)
+
+Sec.103 derived a phase-invariance boundary for the original unselected source and its known same-carrier operations. Does the original mathematical recurrence nonetheless produce a relational phase comparison without an externally calibrated phase? Reconnect two older results: the actual original [PR367 twice-unread pointer-writer and controlled-target sequence](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), and the earlier original [PR225 process_phase.coherent_port](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/process_phase.py), which computes equal-weight coherent recombination of two history amplitudes. Secs.50–51 already applied its antisymmetric version to a DIFFERENT original stopped-writer source; here test the actual PR367 intact weak writers and original raw source, with their full two records, the original written carrier P and separate old receiver C unchanged. The antisymmetric port must be physically accessible to use it; this is an assembled comparison, not a native scheduling claim.
+
+### The two old records naturally contain swapped histories with the same source and final carrier
+
+For the stock weak writer V, label its actual vectorized record entries (i,j). On the carrier this entry has Kraus amplitude h|j><i| + k delta_ij I, h=sqrt(kappa), k=(sqrt(3−8 kappa)−h)/3. The original controlled target U subsequently acts on C according to the resulting pointer coordinate. Take the two EXISTING record coordinates
+
+    d=|z,z>,   a=|u,x>.
+
+Within the actual unselected two-round sequence the order (d,a) and (a,d) both have original input P=u and final P=x. The first order leaves P=u in the first call and changes it to x in the second; the second changes P to x in the first call and leaves it there in the second. Both amplitudes are exactly kh. In the actual raw source the earlier P=u component has C=z. Thus the two final existing receiver rays are r=U_x z and U_x r respectively, with the SAME source P, same final P=x, and same multiset of original token labels. For the original old controlled target U_x=R(n2,z), their u amplitudes are −1/sqrt(3) and −2/3.
+
+Apply the old antisymmetric recombination to these two retained record histories. Its relative minus sign is defined by exchanging the two record positions, not by referring to an absolute external phase. Any shared per-token label phase multiplies both histories by the same product of phases for d and a. This is also invariant under common coordinate-phase change from Sec.103. With the original old K2 effect |u><u|/3 on C, their joint port-and-read probability is exactly
+
+    P_coherent(pair,K2) = (5/14)(kh)^2 / 2 × (1/3−2/(3 sqrt(3)))².
+
+Destroying only coherence between these swapped alternatives gives instead
+
+    P_dephased(pair,K2) = (5/14)(kh)^2 / 2 × (1/9+4/27).
+
+At the stock eta=1/2 these are 0.00000448832401041 and 0.00043760002286237 respectively. This conditional comparison reveals a phase RELATION between two existing histories of the same original source, not an externally referenced phase or a copy of an independently prepared source. Those histories are terms of the full coherent original source, not two required selected classical branches.
+
+### The complete two-record swap comparison requires no selection of those labels
+
+The original equal-weight coherent history-port formula extends to the antisymmetric projection (I−Swap_T1T2)/2 of the two corresponding token spaces, using all 36 unordered distinct coordinate pairs rather than selecting (d,a). Here Swap compares whole retained token slots, leaving their actual P and C unchanged. It commutes with any common transformation F tensor F on the two record spaces, including independent coordinate label phases shared across the two uses. A matching physical identification of both token slots is still needed; it is not inferred merely because the matrix dimensions are equal. This is the same comparison principle as the older stopped-history Sec.51, but the present full source is the actual different PR367 unselected covariant weak-writer sequence.
+
+For the original source and stock eta=1/2, the exact full old K2 probability before the port is
+
+    30319/435456 − sqrt(2)/24192 − sqrt(3)/32256 − sqrt(6)/24192
+    = 0.06941245649297528.
+
+The full unselected joint probability of the antisymmetric port and old K2 is
+
+    4183/870912 − sqrt(2)/48384 − 569 sqrt(3)/580608 − sqrt(6)/48384
+    = 0.00302573391599513.
+
+The same complete source with its two record-coordinate histories dephased, and otherwise identical, has joint probability
+
+    6817/290304 − sqrt(2)/48384 − sqrt(3)/64512 − sqrt(6)/48384
+    = 0.02337557715889209.
+
+The exact difference simplifies to
+
+    −581/31104 − 5 sqrt(3)/5184 ≈ −0.02034984324289696.
+
+This is a sizable 2.034984324 percentage-point difference in the joint probability, WITHOUT selecting a weak ray, prescribing a specific history pair, redirecting the receiver, preparing a second independent source, or calibrating an absolute phase. The two original complete weak writers and controls are the same in both arms. The probabilities still rely on the original repeated calls and a coherent comparison of the retained tokens; neither its physical access nor its trigger is derived. The dephasing control distinguishes the coherent complete process from its coordinate-history classical mixture, not the original source state from a different preparation.
+
+### A crucial distinction: relational history phase is not the earlier source phase
+
+The port Swap commutes with the simultaneous coordinate-phase representation on both original tokens. The two swapped history terms above correspond to the SAME earlier source. Hence this comparison can respond to coherence WITHIN a total charge sector, whereas Sec.103's earlier-source phase lies BETWEEN distinct sectors. Directly replacing only the raw input's off-diagonal covariance between P=x and P=u by zero leaves this joint antisymmetric-port/K2 probability exactly unchanged, for the actual source and all tested strengths. This agrees with the exact Sec.103 symmetry, rather than circumventing it. We have produced a conditional comparison with no absolute phase reference by using an internal relative history, but NOT an absolute or relative reference capable of recovering the specific earlier cross-sector source coherence of Sec.103.
+
+The distinction matters physically. Within a coherent retained source, different internal histories can carry a common informational reference that makes their relative phase accessible by a gauge-invariant comparison. This does not imply that all globally preserved coherence is accessible, or that a physically instantiated record comparison occurs automatically. Deriving a native operation which consumes this actual internal relationship, instead of supplying the old mathematical port, remains an unresolved arrow. Even if that port is available, the first-actor problem remains.
+
+**Premise ledger:** DERIVED: actual same-source swapped history amplitudes and exact conditional port contrast; full two-token antisymmetric joint K2 contrast across every label pair, exact radical certificate; invariance under a common record phase/frame; no response to earlier raw cross-sector coherence. CONDITIONAL: original two prescribed recontacts, coherent retention and physical correspondence of both record slots after the original reduced caller, old antisymmetric port invocation and later original K2 access. RULED OUT: need for external absolute phase or additional chosen pair for this conditional internal-history phase contrast; the invariant same-record swap comparison can reveal the earlier cross-sector phase of Sec.103. NOT_DERIVED: native custody/port action or first act, reference lifting the raw source phase. Next: trace an actual original coherent comparison of corresponding record slots that acts without a separately supplied port or phase reference; distinguish invariant internal-history coherence from original cross-sector source coherence.
+
+**Verification:** complete actual original two-writer coherent source at four stock strengths, total antisymmetric and classical-coordinate-dephased joint K2 read, shared phase controls and full raw-source dephasing control. Exact arithmetic independently constructs the entire 729×2 amplitude map in Q(sqrt(2),sqrt(3)) and verifies the rational-radical totals above. 483 new numerical/exact-replay comparisons PASS; cumulative expected 6,587,531 pending immutable full replay. Old process_phase mathematical routine inspected, not proof of native coherent swap invocation. No independent external scientific review.
