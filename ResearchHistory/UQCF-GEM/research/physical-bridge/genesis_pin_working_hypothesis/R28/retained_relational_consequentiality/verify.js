@@ -1109,4 +1109,37 @@ for(let strength of [.1,.5,1]){
  counts.nativeQutritEffectClosureWordControls=words;
  }
 
+
+ // Existing complex weak ray plus unchanged real qutrit consumer.
+ {
+ const J=Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>C(+(i===j)))),conj=A=>A.map(r=>r.map(([x,y])=>C(x,-y))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),traceReal=A=>tr(A)[0],
+ Q=v=>{let n=v.reduce((s,[x,y])=>s+x*x+y*y,0);return v.map(x=>v.map(([y,z])=>sc(mul(x,C(y,-z)),1/n)))},
+ F=J.map((r,i)=>r.map((_,j)=>C(0,i===1&&j===2?1:i===2&&j===1?-1:0))),
+ plus=mAdd(mSc(J,1/3),mSc(F,1/12)),minus=conj(plus),
+ P=[[1,0,0],[1,1,0],[1,1,1]].map(v=>mSub(J,Q(v.map(x=>C(x))))),
+ B=mMul(mMul(mMul(P[0],P[2]),P[1]),P[0]),E=mMul(dag(B),B),
+ ray=Q([C(),C(1),C(0,-1)]),bb=Math.sqrt(.5),aa=Math.sqrt(2),
+ weak=(rho,q)=>{let K=mAdd(mSc(J,bb),mSc(q,aa-bb)),X=mMul(mMul(K,rho),dag(K)),z=traceReal(X);return {z,X,r:mSc(X,1/z)}},
+ read=(rho,e)=>traceReal(mMul(e,rho));
+ const a=weak(plus,ray),b=weak(minus,ray);
+ near(a.z,9/8,'complex ray density plus');near(b.z,7/8,'complex ray density minus');
+ near(a.X[0][0][0],1/6,'fixed anchor weight plus');near(b.X[0][0][0],1/6,'fixed anchor weight minus');
+ near(read(a.r,P[0]),23/27,'real consumer plus');near(read(b.r,P[0]),17/21,'real consumer minus');
+ near(read(a.r,P[0])-read(b.r,P[0]),8/189,'normalized original real effect gap');
+ near(read(a.r,E)-read(b.r,E),29/1701,'normalized original closure gap');
+ near(read(a.X,E)-read(b.X,E),29/288,'joint original closure density contrast');
+ let effects=[J,...P,E,mMul(mMul(P[0],P[1]),P[0]),mMul(mMul(P[0],P[2]),P[0])];
+ let rays=[ray,conj(ray),Q([C(1),C(1,2),C(-2,1)]),Q([C(1,-1),C(2),C(1,1)]),Q([C(1),C(),C()])];
+ let n=0;
+ function visit(r,s,z,w,depth){
+  near(z,w,'paired cumulative likelihood identical');
+  for(let i=0;i<3;i++)for(let j=0;j<3;j++){near(r[i][j][0],s[i][j][0],'paired real components');near(r[i][j][1],-s[i][j][1],'paired imaginary components');}
+  for(const e of effects)near(z*read(r,e),w*read(s,e),'paired joint scalar and real read density');
+  if(depth===3)return;for(const q of rays){const A=weak(r,q),B=weak(s,conj(q));near(A.z,B.z,'paired individual branch likelihoods');n++;visit(A.r,B.r,z*A.z,w*B.z,depth+1);}
+ }
+ visit(plus,minus,1,1,0);
+ for(const e of effects){near(read(a.X,e)+read(weak(plus,conj(ray)).X,e),read(b.X,e)+read(weak(minus,conj(ray)).X,e),'conjugate bin exact cancellation');}
+ counts.weakQutritConjugateHistoryControls=n;
+ }
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
