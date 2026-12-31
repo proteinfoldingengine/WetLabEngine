@@ -2680,3 +2680,61 @@ Thus the old token genuinely has the right kind of phase-bearing information, un
 **Premise ledger:** DERIVED: single ordinary guarded ray cannot program its exact rank-one projector; exact desired return is a strictly weaker task with sharp half-probability program benchmark; original selected qutrit token contains a third Fourier mode and conditionally supports sharp two-thirds exact-return and projector benchmarks; original archived source requires a supplied projector and a different physical qutrit domain. CONDITIONAL: source-appropriate, already accessible program record and distinct existing target relation; matched source phase; fixed coherent joint success processor (not an original complete caller). RULED OUT: treating one unknown prepared ray as a generally available projector operation; identifying the old qutrit token with the guarded joint relation by dimension alone; treating conditional benchmark success as an intrinsic physical invocation. NOT_DERIVED: the old actualization law supplies this guarded ray as its selected operator-valued record, physically connects it to the next receiver without supplying another source, or enacts the return. Next: inspect whether the original selected writer and prior same-occurrence record have a genuinely typed **joint source-binding relation** that delivers the program on the guarded support without first assuming G_z as an input. Prefer tracing a specific old operation over constructing another fixed processor.
 
 **Verification:** original token Fourier coefficient identities, exact contraction of all program Kraus benchmarks, 48 independent phase settings, return CP map on all target matrix units and exact programmed projector amplitude. Cumulative 995,508 assertions PASS; maximum residual 1.77×10⁻¹⁴. Original code inspected; no historical runtime replay or independent review.
+
+
+## 71. The original token's dual factor must receive the reciprocal phase, and the original gate can supply it without a numerical calibration (2026-12-31 14:48 UTC)
+
+The old [PR358 paired writer](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py) uses a vectorized matrix token, not a physical copy of a qutrit ray. Its late controls explicitly discuss the two operator-coordinate factors and use conjugated projectors on the second. This is mathematical evidence of the conjugate representation and potential joint observables, not an actual controlled Julia call on the token. The Dec 3 [original writer-phase and synchronization study](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/HOLONOMY_SYNCHRONIZATION_RESOURCE_BOUNDARY.md) identified phase synchronization as missing. The new test asks whether the original unguarded N1 token specifically can carry the required guard-relative phase if its existing factors suffer the actual same guard response, rather than directly asking the writer to produce a selected guarded G.
+
+### Exact return-program capacity for phase characters, weighted by the original amplitudes
+
+Write the original N1 ray q=(e0+e1)/sqrt(2). The actual original normalized token in matrix coordinates is
+
+    phi(q) = vec([[2,3,0],[3,2,0],[0,0,−1]])/(3 sqrt(3)).
+
+It has exactly the displayed entries; no new quantum program basis is assumed. An entry guard embeds the old carrier e0 into the guarded anchor with unit scalar z and fixes both active directions. The same logical return L_z of Sec.70 requires the two target amplitudes z^(-1) A_return and P_live.
+
+Generalize the exact program bound from Sec.70 as follows. Any token obtained by the same physical phase actions decomposes into orthogonal program modes indexed by phase characters k, with weights p_k (sum one). Denote by e the character corresponding to z. A fixed exact successful return Kraus has output c_j(z,...) L_z. The coefficient function must have Fourier support only where both k and k−e are program modes; otherwise one of the two nonzero orthogonal target-sector amplitudes would require a missing program mode. At each such mode, trace nonincrease restricted to either of the target sectors implies
+
+    sum_j |c_(j,k)|² <= min(p_k,p_(k−e)).
+
+The worst-case exact success probability is bounded by its phase average, hence by the sum of those minima. It is attained by one fixed success Kraus for each adjacent mode pair, using the two orthogonal target-sector maps with the respective amplitudes sqrt(min(p_k,p_(k−e))/p_k) and sqrt(min(p_k,p_(k−e))/p_(k−e)). Distinct success outcomes consume the program, while every successful output is the identical logical return up to a scalar phase. Thus
+
+    p* = sum_k min(p_k,p_(k−e))
+
+for this actual orthogonal-character program family. This is a worst-case quantum-decoding bound, not a law that selects a desirable phase configuration or a prescribed optimization in Genesis.
+
+Directly group the squares of the nine original token entries under the relevant actions. The five nonzero squared-entry contributions, aggregated by whether row and column are in the original anchor, have weights 4/27 (anchor-anchor), 9/27 each (anchor-live and live-anchor), and 5/27 (live-live). Consequently:
+
+| Physical relation of token factors to the same target guard | Actual phase-character weights | Sharp guaranteed exact return |
+|---|---|---:|
+| Neither factor shares the guard; only the carrier does | one fixed weight 1 | 0 |
+| Only the token's ket factor has z | (14/27,13/27) | 13/27 = 48.1481% |
+| Only the dual factor has reciprocal z | (13/27,14/27) | 13/27 |
+| Ket receives z and dual receives its reciprocal | (1/3,1/3,1/3), modes −1,0,+1 | 2/3 = 66.6667% |
+| Both receive z with the same sign | (5/27,18/27,4/27), modes 0,1,2 | 1/3 |
+| Dual receives an independent unknown phase unrelated to z | four two-variable modes, weights 5/27,9/27,9/27,4/27 | 1/3 |
+
+This comparison isolates exactly what the original vectorized token offers. Merely retaining two quantum factors, or applying the same-sign action to both, does not yield the stronger 2/3 return. The reciprocal action is physically meaningful once the two record factors and the target are correlated. Under same-sign or independently gauged dual action the capacity is lower than for a single guarded factor. When no token factor shares the target phase there is no guaranteed exact program even if the old token is perfectly retained. These bounds refer to the logical return of an arbitrary existing target, not to replacing a known ray after discarding it.
+
+### The old original Julia gate gives a constructive way to obtain the reciprocal action
+
+The direct mathematical transform of a vectorized operator is U tensor conjugate(U). That is a representation identity, not evidence of physical access to the conjugate action. But the actual old projector Julia gate from [julia_recurrence.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/julia_recurrence.py) has a more specific property. For P=P0 and Q=I−P, in its two old labels the phase-bearing gate is
+
+    U_z = [[P,conj(z) Q],[z Q,−P]].
+
+It is Hermitian. Let S exchange the two labels, and D=Q−P be the fixed original sharp projector sign on the carrier, extended identically over the two labels. Directly,
+
+    diag(D,D) S U_z S = U_conj(z) = conj(U_z)
+
+in the original real carrier projector frame. This uses the SAME unknown physical Julia implementation, opposite label orientation and an already known projector sign; there is no independent phase conjugator or numerical reference. Equivalently start the dual factor in the opposite original blank label, apply the same guard, and compare its two label roles oppositely with the fixed sign on the active support. The reciprocal phase required by the actual old token is obtained exactly. Any common overall scalar of the gate is irrelevant in this result. The sign correction and the opposite labeling have to be physically implementable on the actual quantum token, and the same guard must be available on the relevant factor across occurrences.
+
+If the actual original N1 token were coherently bound to both of these same-source guard actions, the resulting operator vector would be exactly the guarded token's matrix relation: the minus and plus modes of the reciprocal case are present, with the unchanged common live identity on its occupied qutrit image. This supplies a constructive mathematical route from the *existing selected unguarded token*, rather than directly selecting G as the writer operand.
+
+### The remaining typed physical-access boundary
+
+The original paired source uses a nine-dimensional pointer with a specific operator-vector basis. It evaluates a supplied selected ray q and checks the associated token/updated carrier pair. The conjugated-coordinate factors in its algebraic tests are mathematical factor directions in that token. The archive does not show that the original physical guard acts on either of those factors, or that the opposite label convention and D correction are available as actual native operations in the token. The guarded target code here is a joint carrier/entry-record relation, not a named qutrit factor of the original pointer. The constructive conjugate-gate identity therefore reduces the missing phase-binding requirement without supplying its native cross-record access. A common *formal* frame change must not be counted as two physical operations, nor should a separately prepared reference be smuggled in by calling the vectorized coordinates a physical pair of registers.
+
+**Premise ledger:** DERIVED: sharp general phase-character exact return bound; exact original N1 token weights under different ket and dual guard relationships; same original projector Julia with swapped label roles and fixed old projector sign realizes the reciprocal action without numerical phase knowledge. CONDITIONAL: actual matched phase-controlled access to the two existing operator-token factors and target, actual same original guard and its label/sign operations, available coherent processor. RULED OUT: interpreting the old token as automatically having the needed reciprocal physical phase from its algebraic vectorization, or treating same-sign/independent phase actions as equivalent to shared conjugate action. NOT_DERIVED: the actual old guard has native joint access to either token factor and binds both to the same occurrence without a control being externally prescribed. Next: inspect the original same-occurrence exchange operation on the actual vectorized token/carrier pair for a concrete source-bound reason that the required reciprocal guard action is accessible there. Test its actual matrix factors and occupied support with the exact phase weights above; do not create an additional readout or assume the physical identity of mathematical tensor factors.
+
+**Verification:** exact original normalized N1 token entry groupings under six guard relationships; sharp phase-character benchmark contractions and phase-dependent return controls; 48 unknown phases for the same-gate conjugate identity. Cumulative 1,002,819 assertions PASS; maximum residual 1.77×10⁻¹⁴. Original sources inspected, no historical runtime replay or independent review.
