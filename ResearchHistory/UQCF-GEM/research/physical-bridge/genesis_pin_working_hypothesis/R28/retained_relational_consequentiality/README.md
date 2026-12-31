@@ -474,3 +474,32 @@ For the four actual h-prune source magnitudes at η=.5, the conditional central 
 **Disposition:** DERIVED: exact same-carrier partial retention of a binary weak event; no perfect same-carrier record; uniformly optimal central read available within the native algebra. CONDITIONAL: actual weak event in the declared law, conceptual coarse outcome and physically available post-event state; reading C_± remains conditional. RULED OUT: describing a full-rank coarse output as an exact self-identifying support like §13, or assuming exact event registration follows from partial retention. NOT_DERIVED: actual native grouping/read, a required additional record, or operation initiation. Next: test whether the remaining uncertainty is forced into correlations under globally conserved realization of this *same coarse event*, and whether any existing joint relationship has independently accessible contrast without a new classical flag.
 
 **Numerical controls:** 3,586 scalar assertions, including 16 source/strength cases for full rank, event mass, correct Helstrom signs and success bound. Max residual 7.78×10⁻¹⁶. Analytic formulas exact; no new peer review or old Python replay.
+
+
+## 21. Post-freeze continuation — exact binary outcome registration has a sharp coherent capacity cost
+
+**Added December 31, 2026, 03:16 UTC.** The coarse central-dominance event of §§19–20 is partially inferable from the existing carrier. Does the old unread weak channel's minimum coherent complement automatically have room for an exact sharp binary record of that event?
+
+For the rank-two selected logical support P in ambient d=4, let E:C²→C⁴ be its isometric embedding. The two coarse completely positive maps integrate K_r E over the two nonempty open half-regions R_±. For every 0<η≤1, c>0; their Choi matrices have **full rank eight separately** on the input-output operator space Hom(C²,C⁴). Proof: if X is Hilbert–Schmidt orthogonal to the Kraus amplitudes in one region almost everywhere, then
+```text
+0=Tr(X†K_r E)= b Tr(X†E)+c <r|E X†|r>.
+```
+The expression is real-analytic in ray coordinates (real and imaginary components). Vanishing on the open region implies vanishing everywhere on the connected unit sphere. A complex matrix with constant quadratic form on all unit vectors is a scalar multiple of I by polarization. Hence E X† is scalar; rank≤2<4 forces zero, so X=0. Equivalently the positive Choi quadratic form integrates the squared amplitude and has no nonzero kernel. For full-carrier input (E=I₄), the same argument forces X†=k I and then (4b+c)k=0, so rank16 for each bin. This also holds at η=1 (b=0,c>0); η=0 is exceptional and produces a rank-one identity channel per bin.
+
+Let J_± denote these Choi operators and J=J_++J_- the unread channel Choi operator. On their common space, both are positive definite, so
+```text
+0 < J^{-1/2} J_+ J^{-1/2} < I .
+```
+In a minimal pure Stinespring environment the unique effect implementing the corresponding CP submap is this operator up to the standard basis transpose/isometry. Therefore it is neither a projection nor a perfectly distinguishing outcome flag: no eigenvalue zero or one. The existing minimum environmental dimension for the unread map does not by itself supply orthogonal event subspaces. This applies the Choi/Kraus rank and CP Radon–Nikodym correspondence; no optimization law is assumed.
+
+For exact coherent registration of two outcomes in orthogonal environmental subspaces, each subspace must have dimension at least its event-map Choi rank (a Kraus amplitude per environment basis vector). Therefore the sharp minimal pure complement dimensions are:
+| Input interface | Unread channel | Orthogonal exact binary event sectors |
+|---|---:|---:|
+| rank-two native support, output C⁴ | 8 | 16 |
+| complete C⁴ input, output C⁴ | 16 | 32 |
+
+Direct sum of minimum Kraus realizations for each submap attains the larger bound. This is conditional representation capacity, not a proof that physically new dimensions are created. Mixed or correlated initial auxiliaries can relocate accessibility; without a pure isometric completion an assertion about physically separate environment dimension is not licensed. Perfect classical label retention was the test requirement, not a native law. The earlier same-carrier imperfect record remains a consistent alternative and no independently accessible register is selected by this proof.
+
+**Disposition:** DERIVED: both coarse maps full Kraus/Choi rank despite partitioning the same continuum of rays, and exact binary orthogonal record doubles minimal coherent complement dimension in this interface. RULED OUT: treating a nonprojective environment effect of a minimal unread dilation as an already existing sharp branch marker. CONDITIONAL: specified weak instrument and coarse event grouping; exact orthogonal pure-dilation record is a hypothetical extra requirement. NOT_DERIVED: availability of the higher capacity, whether exact recording is physically necessary, actual native read/retention, first actor. Next: investigate whether a weaker relationally sufficient record can live in the minimal complement and be used by an inherited operation without imposing exact registration or a new independent reader.
+
+**Numerical controls:** 3,590 assertions; four added numerical rank checks using 32 seeded rays per region for selected-support and full-carrier operator matrices. The rank theorem is analytic and does not rest on sampled ranks or a tolerance. Maximum scalar residual 7.78×10⁻¹⁶. No independent review or historical Python replay.
