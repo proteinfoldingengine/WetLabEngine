@@ -144,6 +144,12 @@ This is a conditional mathematical realization of Aaron's proposed direction: in
 
 This is a mathematical step toward Aaron's proposed information recognizing its own relative differences; it is not a physical clock, a causal initiation result, or a proven native four-record read. It connects earlier noncommuting history and record-capacity work to a concrete higher-order reference-retention test.
 
+### P. The comparison can be recursively composed from the original pair operation (§77)
+
+[The new recursive proof](https://github.com/proteinfoldingengine/WetLabEngine/blob/4f9011e1f859fe69088ea085eb6df9761ab34b4d/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/README.md) uses the old projector Julia with an existing record projector as carrier and the other record as its label. It reversibly encodes each old pair into its coarse parity and a logical relative phase. Conditional on the two original odd parities, the exact old two-record relational density reappears on the two derived logical records. Repeating the old two-port comparison yields the four-record difference of differences without introducing a separate four-way mathematical detector. The shared unknown pair gate phase cancels.
+
+The original selective-retention issue also becomes precise: coarse pair parity can be read without disturbing the full sign-unread relationship, but exact fine pair-charge labels destroy another valid balanced phase comparison. All parity blocks must be retained to claim information preservation. The original record-to-record coupling and native recursive invocation remain to be derived.
+
 ## 3. What is derived, and what is the next research target?
 
 | Claim | Disposition |
@@ -155,7 +161,7 @@ This is a mathematical step toward Aaron's proposed information recognizing its 
 | The underlying informational law itself compels coherent branch identity rather than mutually exclusive outcomes. | NOT_DERIVED. Highest priority. |
 | A first physical event or unavoidable physical activation arises without prescribing interaction, time or receiver. | NOT_DERIVED. |
 
-The next investigation should test whether the four-record comparison follows by recursively composing the original two-record relational operators rather than being supplied as a new four-way port. The exact conditional higher-order phase relation now exists; required physical access, operation selection and initiation remain open.
+The next investigation should test whether the original accessible record law physically compels the coarse parity split and permits the next record-to-record Julia operation on the retained logical relationship. Recursive mathematical comparison is now established; native operation selection and initiation are not.
 
 ## 4. Evidence and scientific interpretation
 
