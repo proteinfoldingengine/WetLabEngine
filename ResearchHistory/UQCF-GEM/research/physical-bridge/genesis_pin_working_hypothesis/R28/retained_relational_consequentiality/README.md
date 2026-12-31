@@ -740,3 +740,52 @@ Despite opposite coarse memberships, all 16 density entries agree. All six inher
 **Disposition:** DERIVED: exact opposite-bin collision of the complete normalized output state for all six distinct inherited source pairs, and necessary likelihood-density difference for this construction. CONDITIONAL: inherited h-pruned inputs and actual selected fine positive-root weak branch, but no source label or explicit region memory provided to the later reader. RULED OUT: universal exact reconstruction of the coarse-region identity from the normalized current state alone on this interface, even with arbitrary subsequent quantum operations on that state. The individual exact witnesses need not have positive Haar probability or eliminate statistical inference; neither global information erasure nor a generic impossibility of statistical memory is claimed. NOT_DERIVED: native event, retention/delivery of the likelihood distinction, any general joint-state/likelihood decoder, or requirement for a physical transition. Next: examine whether the already computed likelihood can close the ambiguity uniformly without a separate event label, or whether even the state-plus-likelihood interface has matched opposite-bin collisions.
 
 **Numerical controls:** 3,845 assertions PASS; maximum residual 2.28×10⁻¹⁵. All six collisions checked by direct real 4×4 matrix multiplication as well as the exact identities. Independent review and archival runtime replay pending.
+
+
+## 29. Unreviewed continuation — state and existing likelihood recover the fine relation away from exact silence
+
+**Added December 31, 2026, 03:36 UTC.** Section 28 showed that normalized state alone need not identify even the binary fine-event class. Now include only the scalar likelihood density already returned by the archival weak branch, not a new history variable. Work with the same h-pruned support P, positive-root amplitude K=bI+cQ, 0<η<1, a=b+c=√(1+3η), b=√(1−η), and a full-rank density operator ρ on P. The present issue is information identifiability, not physical readout or onset.
+
+Let Z=Tr(KρK), σ=KρK/Z, X=Zσ. Write |r>=√t v+√(1−t)w, unit v in P and w in P^⊥, t=Tr(PQ), and m=<v|ρ|v>>0. Then
+```text
+Z=b²+4η t m,
+Tr(P^⊥ X)=c² t(1−t)m.
+```
+Thus whenever Z>b² the original ray's support overlap is uniquely determined by
+```text
+t=1−(4η/c²) Tr(P^⊥X)/(Z−b²).
+```
+This eliminates the unknown source population m exactly. It does not use a source label, one of the four original δ values, or a chosen coarse event.
+
+### Generic full-ray and source reconstruction
+
+For 0<t<1, identify the support graph directly from the output:
+```text
+M = P^⊥ X P (P X P)^−1
+  = [c√(t(1−t))/(b+ct)] |w><v|,
+g = ||M||_F > 0.
+```
+The inverse acts on P only. Indeed P K P=bI_P+ct |v><v| is invertible and full-rank ρ cancels in that expression for M. Hence the entire original ray projector, including relative phase between the two support directions, is determined by
+```text
+P Q P     = t M† M/g²,
+P^⊥ Q P^⊥ = (1−t) M M†/g²,
+P^⊥ Q P   = √(t(1−t)) M/g.
+```
+The other block is its adjoint. These are invariant operator formulas, not ray-label matching. In particular Tr(C_+Q) and its coarse central class are determined. Once Q is recovered, ρ=K^−1 X K^−1 gives the entire earlier source density. This generic proof holds for every full-rank ρ on the common supplied support, including complex vectors, not merely the four archival source states. An algebraic inverse is not a native quantum operation or a guaranteed single-copy measurement.
+
+For t=1, M vanishes but the inherited four-source family allows exact recovery. Since X is then supported on P, det_P X=a²b² det_P ρ=a²b²(1−δ²)/4. All four |δ| are distinct. Thus it identifies the source, and the unique positive K_P solving X=K_PρK_P is ρ^−1/2(ρ^1/2 Xρ^1/2)^1/2ρ^−1/2. Q=(K_P−bI_P)/c. This boundary argument uses the inherited four-source menu, unlike the generic proof.
+
+### Exact silence is an obstruction, not just a missing decoder
+
+At t=0, Z=b² and σ=ρ regardless of which ray lies entirely in P^⊥. In particular the two existing sector rays f_+ and f_- are in opposite central bins, but their states and scalar likelihoods are identical for each of the four sources. No later operation on the given state plus likelihood can determine which of these exact fine events occurred. These individual outcomes are Haar-null, as is the plane t=1; generic identifiability under the fine Haar law follows on the open full-measure region 0<t<1. No measure-zero outcome is treated as a finite-probability event.
+
+Moreover the inverse has no uniform robustness for coarse classification, even restricting away from exact endpoints. For the same source and r_±=√t e_++√(1−t) f_±, every t in (0,1/2) gives opposite coarse memberships and exactly equal Z. The normalized output weight in the updated e_+ direction is W=w L(t)/Z, where w=(1+δ)/2 and L(t)=b²+4ηt. The untouched e_- component agrees. The two updated pure directions overlap (b+ct)²/L(t), so their trace distance is exactly
+```text
+D(σ_+,σ_−)=W √[1−((b+ct)²/L(t))²]
+           ≤ (√2 c/b)√t.
+```
+The inequality follows from 1−overlap=c²t(1−t)/L(t), W≤1, and L(t)≥b². Therefore opposite coarse identities remain exactly distinct while the observable current states become arbitrarily close at identical likelihood. This rules out a uniformly separated readout signature, not statistical inference for a fixed nonquiet event.
+
+**Disposition:** DERIVED: generic algebraic recovery of full fine ray and source from normalized state and original scalar likelihood, exact inherited in-plane recovery, exact silent ambiguity and near-silent lack of uniform distinguishability. CONDITIONAL: actual fine root branch, fixed pre-existing support, exact state and likelihood as mathematical data. RULED OUT: universal exact event identification even with the existing likelihood, and a uniformly robust coarse signature. NOT_DERIVED: ability of an existing receiver to access exact state-plus-likelihood, native custody of the scalar, physical invocation or origin. The next target is an operationally native version of recovery: does the inherited read/update rule consume the required scalar together with the available state, or merely calculate it while leaving the necessary joint access unprovided?
+
+**Numerical controls:** 6,641 assertions PASS, including 120 generic full-ray/source reconstructions, 16 in-plane source identifications, four exact silent pairs and near-silent controls. Maximum residual 1.77×10⁻¹⁴. Independent review and historical runtime replay pending.
