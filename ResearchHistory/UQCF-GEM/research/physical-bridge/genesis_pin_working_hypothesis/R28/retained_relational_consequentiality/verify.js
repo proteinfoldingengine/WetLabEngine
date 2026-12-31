@@ -439,4 +439,42 @@ for(let strength of [.1,.5,1]){
  counts.genericStateLikelihoodRecoveries=generic;counts.inPlaneSourceRecoveries=boundary;
 }
 
+
+
+// Two fine weak occurrences: a continuum of distinct final fine rays can
+// have exactly the same normalized output and even identical per-step likelihoods.
+{
+ const bb=Math.sqrt(.5),aa=Math.sqrt(2.5),cc=aa-bb;
+ const tr=A=>A.reduce((s,row,i)=>s+row[i],0);
+ const mm=(A,B)=>A.map(row=>B[0].map((_,j)=>row.reduce((s,x,k)=>s+x*B[k][j],0)));
+ const matNear=(A,B,msg)=>A.forEach((row,i)=>row.forEach((x,j)=>near(x,B[i][j],msg)));
+ const K=r=>r.map((x,i)=>r.map((y,j)=>cc*x*y+(i===j?bb:0)));
+ const rhoFor=x=>Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>i===j?(i===0?(1+x)/2:i===1?(1-x)/2:0):0));
+ const scale=(A,x)=>A.map(row=>row.map(v=>v*x));
+ let matches=0;
+ for(const dlt of deltas[3]){
+  const wp=(1+dlt)/2,wm=(1-dlt)/2,m=Math.min(wp,wm)/2;
+  const tp=m/wp,tm=m/wm;
+  const ep=[Math.sqrt(tp),0,Math.sqrt(1-tp),0],em=[0,Math.sqrt(tm),0,Math.sqrt(1-tm)];
+  const Pi=ep.map((x,i)=>ep.map((y,j)=>x*y+em[i]*em[j]));
+  const prod=Pi.map((row,i)=>row.map((x,j)=>bb*cc*x+(i===j?bb*bb:0)));
+  const R=rhoFor(dlt),X=mm(mm(prod,R),prod),Z=tr(X),z1=bb*bb+4*eta*m,z2=Z/z1;
+  near(Z,bb**4+2*bb*bb*4*eta*m,'common two-step total density');
+  test(z1>bb*bb&&z2>bb*bb,'each occurrence strictly above quiet density');
+  for(const th of [0,.12,.48,.77,Math.PI/4,.95,1.21,Math.PI/2]){
+   const r=ep.map((x,i)=>Math.cos(th)*x+Math.sin(th)*em[i]),s=ep.map((x,i)=>-Math.sin(th)*x+Math.cos(th)*em[i]);
+   near(r.reduce((a,x,i)=>a+x*s[i],0),0,'orthogonal fine rays');
+   const Kr=K(r),Ks=K(s);
+   matNear(mm(Ks,Kr),prod,'basis-independent total amplitude');
+   const X1=mm(mm(Kr,R),Kr),actual1=tr(X1),sigma1=scale(X1,1/actual1);
+   const X2=mm(mm(Ks,sigma1),Ks),actual2=tr(X2);
+   near(actual1,z1,'identical first density');near(actual2,z2,'identical second density');
+   matNear(scale(X2,1/actual2),scale(X,1/Z),'identical complete final normalized state');
+   near(s[0]**2+s[2]**2,Math.sin(th)**2,'last fine ray central weight spans both bins');
+   matches++;
+  }
+ }
+ counts.twoStepFullLikelihoodTranscriptCollisionHistories=matches;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
