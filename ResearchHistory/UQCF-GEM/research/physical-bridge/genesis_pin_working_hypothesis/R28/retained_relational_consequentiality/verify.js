@@ -3507,4 +3507,93 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.oldRselfNormalizingRecord={...focus,grid:grid.length,phaseTests:32};
 }
 
+
+// §97: actual intact weak writer, complete original stopped receiver, and original R, without selecting a weak ray.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ tr=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),
+ kron=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ mulR=(A,B)=>A.map(r=>Array.from({length:B[0].length},(_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ adj=A=>Array.from({length:A[0].length},(_,i)=>A.map(r=>conj(r[i]))),
+ act=(A,r)=>mulR(mulR(A,r),adj(A)),I3=id(3),I9=id(9),I27=id(27),
+ pr=v=>out(v,v),Q0=pr([C(1),C(),C()]),Q1=pr([C(Math.SQRT1_2),C(Math.SQRT1_2),C()]),Q2=pr(Array(3).fill(C(1/Math.sqrt(3)))),
+ P0=mSub(I3,Q0),P1=mSub(I3,Q1),P2=mSub(I3,Q2),
+ K=[Q0,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),mMul(mMul(mMul(P0,P2),P1),P0)],
+ idx=(a,b,c)=>9*a+3*b+c,at=7,bt=1,a=idx(2,1,0),b=idx(0,1,2),
+ perm=Array.from({length:27},(_,i)=>i===a?b:i===b?a:i),
+ R=I27.map((_,i)=>I27[perm[i]]),
+ rdT=r=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>[0,1,2].reduce((s,k)=>add(s,r[3*i+k][3*j+k]),C()))),
+ rdC=r=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>Array.from({length:9},(_,k)=>r[3*k+i][3*k+j]).reduce(add,C()))),
+ source=[[C(),C(),C()],[C(),C(9/14),C(-Math.sqrt(12)/14)],[C(),C(-Math.sqrt(12)/14),C(5/14)]];
+ nearM(K.map(k=>mMul(dag(k),k)).reduce(mAdd),I3,'original stopped receiver complete');
+ near(K.reduce((s,k)=>s+mul(k[0][1],conj(k[0][1]))[0],0),.5,'actual receiver sends half x mass to z');
+ K.forEach(k=>near(mul(k[2][1],conj(k[2][1]))[0],0,'each original receiver leg has zero x-to-u amplitude'));
+ nearM(mMul(dag(K[2]),K[2]),mSc(pr([C(),C(),C(1)]),1/3),'actual K2 effect');
+ // First nonzero legal stopped prefix and exact rank of the original full receiver.
+ const prefixes=[[Q0,P0],[Q0,mMul(Q1,P0),mMul(P1,P0)],K];
+ const det=A=>{if(A.length===1)return A[0][0];return A[0].reduce((v,x,j)=>v+(j%2?-1:1)*x*det(A.slice(1).map(r=>r.filter((_,i)=>i!==j))),0)};
+ let minor=[[0,0],[1,1],[0,1],[1,2],[2,2]].map(([i,j])=>K.map(L=>L[i][j][0]));
+ near(Math.abs(det(minor)),1/12,'five original stopped Kraus operators independent by exact nonzero minor');
+ for(let p=0;p<3;p++){
+  let legs=prefixes[p];nearM(legs.map(l=>mMul(dag(l),l)).reduce(mAdd),I3,'each original stopped prefix complete without selected outcome');
+  near(legs.reduce((s,l)=>s+l[0][1][0]**2,0),p===0?0:.5,'earliest legal stopped prefix with actual x-to-z response');
+  legs.forEach(l=>near(l[2][1][0],0,'every prefix retains zero x-to-u transfer'));
+ }
+ let checksFocus={},samples=0;
+ for(let eta of [.25,.5,.75]){
+  let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3,
+   V=Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));})),
+   W=K.map(L=>mulR(kron(I9,L),V)),WR=W.map(L=>mulR(R,L));
+  nearM(mulR(adj(V),V),I3,'original intact writer is isometry');
+  nearM(mulR(R,V),V,'exchange before receiver is silent on full intact writer');
+  nearM(W.map(L=>mulR(adj(L),L)).reduce(mAdd),I3,'complete coherent old receiver retains global input isometrically');
+  // Recover each K matrix element from actual intact-code rows with token i != j.
+  let codeMinor=[[0,0],[1,1],[0,1],[1,2],[2,2]].map(([c,j])=>{let i=(j+1)%3;return W.map(L=>L[idx(i,j,c)][i][0]);});
+  near(Math.abs(det(codeMinor)),h**5/12,'actual intact writer code preserves full five-dimensional Kraus rank');
+  nearM(WR.map(L=>mulR(adj(L),L)).reduce(mAdd),I3,'original R after coherent old receiver retains global input isometrically');
+  W.forEach((L,j)=>{
+   for(let d=0;d<3;d++){
+    near(L[a][d][0],d===2?h*K[j][0][1][0]:0,'a row of actual complete receiver from original input u');
+    near(L[b][d][0],0,'b row absent on all original receiver legs');
+   }
+  });
+  let inputs=[source];
+  for(let i=0;i<3;i++){let v=I3[i];inputs.push(pr(v));for(let j=i+1;j<3;j++)for(let phase of [C(1),C(-1),C(0,1),C(0,-1)]){let t=v.map((x,d)=>sc(add(x,mul(phase,I3[j][d])),Math.SQRT1_2));inputs.push(pr(t));}}
+  for(let rho of inputs){
+   let before=act(V,rho),branches=W.map(L=>act(L,rho)),without=branches.reduce(mAdd),after=WR.map(L=>act(L,rho)).reduce(mAdd),
+    c0=rdC(without),c1=rdC(after),t0=rdT(without),t1=rdT(after),m=kap*rho[2][2][0]/2;
+   nearM(act(R,before),before,'actual R before old receiver fixes arbitrary original input');
+   nearM(act(R,without),after,'all original outcome labels unread gives same R response');
+   near(tr(after)[0],1,'complete original sequence normalized without selected ray');
+   near(without[a][a][0],m,'complete old receiver opens exact a coordinate');
+   near(without[b][b][0],0,'b coordinate absent after complete old receiver');
+   near(after[b][b][0],m,'original exchange transfers entire a mass to b');
+   near(after[a][a][0],0,'original exchange empties old a coordinate');
+   near(c0[0][0][0]-c1[0][0][0],m,'opposite original Q0 response from intact-input route');
+   near(c1[2][2][0]-c0[2][2][0],m,'old carrier u gain from unselected intact writer');
+   near(c1[1][1][0],c0[1][1][0],'old x population unchanged');
+   near(t0[at][at][0]-t1[at][at][0],m,'same old token a marginal loses transfer mass');
+   near(t1[bt][bt][0]-t0[bt][bt][0],m,'same old token b marginal gains transfer mass');
+   near((c1[2][2][0]-c0[2][2][0])/3,m/3,'next actual K2 observation responds without selecting weak ray');
+   near(after[b][b][0]/3,m/3,'joint existing token b and next K2 read has exact new weight');
+   // Both originally nonzero contributing histories give exactly one quarter of u weight times kappa.
+   for(let j=0;j<5;j++)near(branches[j][a][a][0],j===1||j===3?kap*rho[2][2][0]/4:0,'both contributing old receiver outcomes included, no branch choice');
+   for(let p=0;p<2;p++){
+    let Wp=prefixes[p].map(L=>mulR(kron(I9,L),V)),pre=Wp.map(L=>act(L,rho)).reduce(mAdd),post=act(R,pre),gain=rdC(post)[2][2][0]-rdC(pre)[2][2][0];
+    near(gain,p===0?0:m,'first legal stopped prefix silent, second already reaches full original exchange gain');
+    near(pre[b][b][0],0,'no old prefix contains occupied b before R');
+   }
+   if(eta===.5&&rho===source){near(m,5/672,'original source exact transfer');near(c0[2][2][0]/3,85/1296,'original prior K2 probability');Object.assign(checksFocus,{priorK2:c0[2][2][0]/3,afterK2:c1[2][2][0]/3,transfer:m,oldTokenA:t1[at][at][0],oldTokenB:t1[bt][bt][0]});}
+   samples++;
+  }
+  // Entanglement-recovery adverse control: if the original outcome is discarded, K0's code effect is non-scalar.
+  let effect=mulR(adj(W[0]),W[0]);
+  nearM(effect,mAdd(mSc(Q0,1-3*kap),mSc(I3,kap)),'unread exact error-correction obstruction from original K0 effect');
+  test(effect[0][0][0]>effect[1][1][0]+.1,'unread stopped receiver not reversibly correctable on full writer code');
+ }
+ counts.intactWriterOldReceiverExchange={...checksFocus,samples};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
