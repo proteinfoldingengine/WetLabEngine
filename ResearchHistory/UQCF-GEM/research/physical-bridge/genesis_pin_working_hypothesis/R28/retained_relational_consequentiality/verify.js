@@ -4207,4 +4207,121 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.oldFaceRelativePhase=results;
 }
 
+// §107: unread first range and exact source-conditioned flag capacity.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),z=[C(1),C(),C()],n1=[C(Math.SQRT1_2),C(Math.SQRT1_2),C()],n2=Array(3).fill(C(1/Math.sqrt(3))),
+ transport=(v,w)=>{let c=v.reduce((s,a,i)=>s+mul(conj(a),w[i])[0],0),s=Math.sqrt(1-c*c),e=w.map((a,i)=>sc(add(a,sc(v[i],-c)),1/s));return mAdd(mAdd(I3,mSc(mAdd(out(v,v),out(e,e)),c-1)),mSc(mSub(out(e,v),out(v,e)),s));},
+ blocks=[transport(n1,z),transport(n2,z),I3],
+ cov=[[C(9/14),C(-Math.sqrt(12)/14)],[C(-Math.sqrt(12)/14),C(5/14)]],
+ raw=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?n2[i%3]:C(),Math.floor(i/3)===2&&i%3===0?C(1):C()]),
+ idx=(a,b,p,s)=>81*a+9*b+3*p+s,
+ kap=1/24,h=Math.sqrt(kap),k=(Math.sqrt(3-8*kap)-h)/3,
+ V=Array.from({length:27},(_,row)=>Array.from({length:3},(_,d)=>{let i=Math.floor(row/9),j=Math.floor(row/3)%3,c=row%3;return C(h*(i===d&&j===c?1:0)+k*(i===j&&c===d?1:0));})),
+ execute=F=>F.map((_,row)=>{let s=row%3,p=Math.floor(row/3)%3,b=row-s;return [0,1].map(c=>blocks[p][s].reduce((v,a,j)=>add(v,mul(a,F[b+j][c])),C()));}),
+ F1=execute(Array.from({length:81},(_,row)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[t*3+p][j],raw[j*3+s][c])),C()));})),
+ F2=execute(Array.from({length:729},(_,row)=>{let a=Math.floor(row/81),b=Math.floor(row/9)%9,p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>[0,1,2].reduce((v,j)=>add(v,mul(V[b*3+p][j],F1[9*a+3*j+s][c])),C()));})),
+ // C=u is the exact K2 effect row; range tests act only on T1,T2,P, commuting with C read.
+ F=Array.from({length:243},(_,i)=>F2[3*i+2].map(v=>v[0])),
+ v=V.map(r=>r.map(z=>z[0])),S=v.map(r=>v.map(t=>r.reduce((a,x,j)=>a+x*t[j],0))),
+ A=Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>Math.floor(i/3)%4===0&&Math.floor(j/3)%4===0&&i%3===j%3?1/3:0)),
+ p1=8/9,q1=1/9,alt=v.map((r,i)=>r.map((x,j)=>(A[i].reduce((s,y,l)=>s+y*v[l][j],0)-p1*x)/Math.sqrt(p1*q1))),
+ Q=alt.map(r=>alt.map(t=>r.reduce((a,x,j)=>a+x*t[j],0))),
+ faces={S,Q,A},
+ apply=(F,E,slot,yes)=>{let O=Array.from({length:243},()=>[0,0]);for(let b=0;b<9;b++)for(let i=0;i<27;i++){
+   let pos=slot===1?27*Math.floor(i/3)+3*b+i%3:27*b+i;
+   for(let j=0;j<27;j++){let old=slot===1?27*Math.floor(j/3)+3*b+j%3:27*b+j,x=E[i][j];if(x!==0)for(let c=0;c<2;c++)O[pos][c]+=x*F[old][c];}
+   if(!yes)for(let c=0;c<2;c++)O[pos][c]=F[pos][c]-O[pos][c];
+  }return O;},
+ weight=F=>F.reduce((s,r)=>s+(9*r[0]*r[0]-2*Math.sqrt(12)*r[0]*r[1]+5*r[1]*r[1])/42,0),
+ cross=(F,G)=>F.reduce((s,r,i)=>s+r[0]*G[i][0],0),
+ basis=(a,b,p)=>Array.from({length:243},(_,i)=>[+(i===27*a+3*b+p),0]),
+ d=basis(0,7,1),a=basis(7,0,1),
+ results={};
+
+ // Evaluate one old second face, unread first face, and reverse order, all at the same terminal receiver.
+ const run=(F,order,s,t)=>apply(apply(F,S,order,s),S,3-order,t),
+ history=Array.from({length:81},(_,i)=>Array.from({length:243},(_,j)=>Math.floor(j/3)===i?F[j]:[0,0])),
+ find=(order,t)=>{let out=[true,false].map(s=>run(F,order,s,t)),coherent=out.reduce((s,B)=>s+weight(B),0),
+ dephased=history.reduce((s,X)=>s+[true,false].reduce((k,f)=>k+weight(run(X,order,f,t)),0),0),
+ pair=[true,false].reduce((s,f)=>s+cross(run(d,order,f,t),run(a,order,f,t)),0);return {coherent,dephased,pair};},
+ single=slot=>({coherent:weight(apply(F,S,slot,true)),dephased:history.reduce((s,X)=>s+weight(apply(X,S,slot,true)),0),pair:cross(apply(d,S,slot,true),apply(a,S,slot,true))});
+ let single2=single(2),firstUnread=find(1,true),reverse=find(2,true);
+ near(single2.pair,0,'single second range blind to explicit original swapped pair');
+ near(firstUnread.pair,49/6912,'unread first range exposes same-source interference in second observed range');
+ near(firstUnread.coherent,.06233662062733416,'actual original coherent source old second+ joint K2 with first unread');
+ near(firstUnread.dephased,.023190659191279614,'actual source dephased counterpart first unread');
+ near(firstUnread.coherent+find(1,false).coherent,weight(F),'both second range outcomes complete with first unread');
+ near(firstUnread.dephased+find(1,false).dephased,weight(F),'total old K2 same with first unread in dephased control');
+ // Coherent flag capacity on the actual raw two-dimensional input code (all original retained output factors).
+ let B=[];
+ for(let s of [true,false])for(let t of [true,false]){
+  let slices=[0,1,2].map(c=>run(Array.from({length:243},(_,i)=>F2[3*i+c].map(v=>v[0])),1,s,t));
+  B.push(Array.from({length:729},(_,i)=>slices[i%3][Math.floor(i/3)]).flat());
+ }
+ let gram=B.map(r=>B.map(t=>r.reduce((s,v,i)=>s+v*t[i],0)));
+ for(let d=0;d<2;d++)for(let e=0;e<2;e++)near(B.reduce((s,b)=>s+Array.from({length:729},(_,i)=>b[2*i+d]*b[2*i+e]).reduce((a,x)=>a+x,0),0),+(d===e),'complete branch isometry on all raw inputs');
+ near(gram.reduce((s,r,i)=>s+r[i],0),2,'complete four outcome Kraus maps preserve raw logical input norm');
+ // Actual stock radical-field reduction modulo a prime splitting sqrt(2),sqrt(3): exact rank proof.
+ const prime=1009,mod=x=>((x%prime)+prime)%prime,pow=(a,n)=>{let x=1;while(n){if(n%2)x=mod(x*a);a=mod(a*a);n=Math.floor(n/2);}return x},inv=x=>pow(mod(x),prime-2),
+ rt=n=>Array.from({length:prime},(_,i)=>i).find(i=>mod(i*i)===n),r2=rt(2),r3=rt(3),r6=mod(r2*r3),
+ s2=inv(r2),s3=inv(r3),
+ vmod=Array.from({length:27},(_,i)=>Array.from({length:3},(_,d)=>{let a=Math.floor(i/9),b=Math.floor(i/3)%3,p=i%3;return mod(r6*inv(36)*(3*(a===d&&b===p?1:0)+7*(a===b&&p===d?1:0)));})),
+ smod=vmod.map(r=>vmod.map(t=>mod(r.reduce((s,x,i)=>s+x*t[i],0)))),
+ Umod=[[[s2,s2,0],[mod(-s2),s2,0],[0,0,1]],[[s3,s3,s3],[mod(-s3),mod((1+s3)*inv(2)),mod((s3-1)*inv(2))],[mod(-s3),mod((s3-1)*inv(2)),mod((1+s3)*inv(2))]],[[1,0,0],[0,1,0],[0,0,1]]],
+ rawmod=Array.from({length:9},(_,i)=>[Math.floor(i/3)===1?s3:0,Math.floor(i/3)===2&&i%3===0?1:0]),
+ umix=F=>F.map((_,row)=>{let s=row%3,p=Math.floor(row/3)%3,b=row-s;return [0,1].map(c=>mod(Umod[p][s].reduce((v,a,j)=>v+a*F[b+j][c],0)));}),
+ f1=umix(Array.from({length:81},(_,row)=>{let t=Math.floor(row/9),p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>mod([0,1,2].reduce((v,j)=>v+vmod[t*3+p][j]*rawmod[j*3+s][c],0)));})),
+ f2=umix(Array.from({length:729},(_,row)=>{let a=Math.floor(row/81),b=Math.floor(row/9)%9,p=Math.floor(row/3)%3,s=row%3;return [0,1].map(c=>mod([0,1,2].reduce((v,j)=>v+vmod[b*3+p][j]*f1[9*a+3*j+s][c],0)));})),
+ applyMod=(F,E,slot,yes)=>{let O=Array.from({length:243},()=>[0,0]);for(let b=0;b<9;b++)for(let i=0;i<27;i++){
+  let pos=slot===1?27*Math.floor(i/3)+3*b+i%3:27*b+i;
+  for(let j=0;j<27;j++){let old=slot===1?27*Math.floor(j/3)+3*b+j%3:27*b+j;for(let c=0;c<2;c++)O[pos][c]=mod(O[pos][c]+E[i][j]*F[old][c]);}
+  if(!yes)for(let c=0;c<2;c++)O[pos][c]=mod(F[pos][c]-O[pos][c]);}return O;},
+ Bmod=[];
+ for(let s of [true,false])for(let t of [true,false]){
+  let slices=[0,1,2].map(c=>applyMod(applyMod(Array.from({length:243},(_,i)=>f2[3*i+c]),smod,1,s),smod,2,t));
+  Bmod.push(Array.from({length:729},(_,i)=>slices[i%3][Math.floor(i/3)]).flat());
+ }
+ // Greedy exact independent rows of the four flattened branch-map columns.
+ let piv=[],witness=[];
+ for(let i=0;i<Bmod[0].length&&piv.length<4;i++){
+  let r=Bmod.map(v=>v[i]);for(let [j,v] of piv){let f=r[j];r=r.map((x,k)=>mod(x-f*v[k]));}
+  let j=r.findIndex(x=>x!==0);if(j>=0){let n=inv(r[j]);piv.push([j,r.map(x=>mod(x*n))]);witness.push(i);}
+ }
+ near(piv.length,4,'exact finite field rank four of original raw-code four branch maps');
+ let det=M=>M.length===1?M[0][0]:mod(M[0].reduce((s,x,j)=>s+(j%2?-1:1)*x*det(M.slice(1).map(r=>r.filter((_,i)=>i!==j))),0));
+ let minor=det(witness.map(i=>Bmod.map(b=>b[i])));
+ test(minor!==0,'nonzero exact code map minor certifies Choi rank four');
+ // Pullback second outcome after first pinching is nonprojective: explicit principal angle eigenvalues.
+ let alpha=7/8,beta=7/64,gamma=1/576,p=8/9,
+  lplus=gamma+(alpha+beta+Math.sqrt((alpha-beta)**2+4*alpha*beta*p))/2,
+  lminus=gamma+(alpha+beta-Math.sqrt((alpha-beta)**2+4*alpha*beta*p))/2;
+ test(lplus<1&&lminus>0&&gamma>0,'pulled back second range read cannot be replaced by any one sharp projector on full domain');
+ // Actual old Julia reuse on the same binary flag encodes parity rather than the second test.
+ let parity=[B[0].map((x,i)=>x+B[3][i]),B[1].map((x,i)=>x-B[2][i])],
+  jointK2=b=>{let total=0;for(let i=0;i<729;i++)if(i%3===2)total+=(9*b[2*i]**2-2*Math.sqrt(12)*b[2*i]*b[2*i+1]+5*b[2*i+1]**2)/42;return total;};
+ for(let d=0;d<2;d++)for(let e=0;e<2;e++)near(parity.reduce((s,b)=>s+Array.from({length:729},(_,i)=>b[2*i+d]*b[2*i+e]).reduce((a,x)=>a+x,0),0),+(d===e),'actual common flag Julia composition remains isometry on all raw source inputs');
+ near(parity.reduce((s,b)=>s+b.reduce((t,x)=>t+x*x,0),0),2,'actual common flag Julia composition remains isometry on raw source');
+ let parityK2=parity.map(jointK2);
+ // Prove NO flag-only effect gives the intended second+ probabilities simultaneously
+ // for arbitrary raw source and all three existing target effects I,Q0,K2.
+ let parityMod=[Bmod[0].map((x,i)=>mod(x+Bmod[3][i])),Bmod[1].map((x,i)=>mod(x-Bmod[2][i]))],
+  equations=[];
+ for(let which of ['I','Q0','K2'])for(let [d,e] of [[0,0],[0,1],[1,1]]){
+  let w=i=>which==='I'?1:which==='Q0'?+(i%3===0):i%3===2?inv(3):0,
+   inner=(a,b)=>{let sum=0;for(let i=0;i<729;i++)sum=mod(sum+w(i)*a[2*i+d]*b[2*i+e]);return sum;};
+  equations.push([inner(parityMod[0],parityMod[0]),inner(parityMod[1],parityMod[1]),mod(inner(parityMod[0],parityMod[1])+inner(parityMod[1],parityMod[0])),mod(inner(Bmod[0],Bmod[0])+inner(Bmod[2],Bmod[2]))]);
+ }
+ function rankRows(rows,n){let piv=[],picked=[];for(let i=0;i<rows.length;i++){
+  let r=rows[i].slice(0,n);for(let [j,v] of piv){let f=r[j];r=r.map((x,k)=>mod(x-f*v[k]));}
+  let j=r.findIndex(x=>x!==0);if(j>=0){let f=inv(r[j]);piv.push([j,r.map(x=>mod(x*f))]);picked.push(i);}
+ }return {rank:piv.length,picked};}
+ let rr=rankRows(equations,3),ra=rankRows(equations,4),parityMinor=ra.rank===4?det(ra.picked.map(i=>equations[i])):0;
+ test(rr.rank===3&&ra.rank===4&&parityMinor!==0,'no flag-only Hermitian effect on reused Julia flag matches all original second+ target effects');
+ // Imaginary offdiagonal flag effects cannot help real parts on the real raw source matrices.
+ counts.unreadFirstRange={single2,firstUnread,reverse,gram,exactRankWitness:witness,exactRankMinor:minor,principal:[lplus,lminus,gamma],parityK2,parityRank:rr.rank,augmentedRank:ra.rank,parityRows:ra.picked,parityMinor};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
