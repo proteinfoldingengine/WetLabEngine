@@ -5118,3 +5118,87 @@ But the exact charge decomposition also supplies the boundary: all raw-versus-de
 **Premise ledger:** DERIVED: exact second-record increase on original archived source, first record unchanged by later system-only operations, exact complementary trace-distance expressions inherited from §6, original charge-block decomposition of complete two-record difference and rigorous strict joint-record advantage; relative phase still invisible to invariant restricted menu. CONDITIONAL: actual original raw preparation and stipulated two-round call, coherent custody of both original writer records for record-marginal analysis, matched dephased control and arbitrary coherent access when interpreting trace distance. RULED OUT: a separate new read/gate between the old calls is mathematically necessary to transfer increased local phase into the second existing record; either marginal alone exhausts the two-record phase contrast; these gains automatically supply an invariant reader. NOT_DERIVED: native cause of the first and second calls, actual coherent token availability, phase-breaking access or a first physical event. All results are within standard QIT with no independent external review.
 
 **Verification:** 3 original writer strength variants; complete vectorized-coordinate writer reconstruction on all matrix units, marginal matches, exact §6 record-contrast ratio, total-charge support, isolated/central decomposition, joint spectral reconstruction with orthogonality, positivity/data-processing checks and exact rational strict-advantage bounds. 155,003 numerical comparisons passed; full candidate replay 7,206,800 assertions PASS, maximum residual 1.7694179454963432e−14. The exact individual distances and the strict joint advantage follow analytically; only the displayed joint norm and singular values are numerical.
+
+## 119. An inherited compatibility task forces coherent loss-to-record relocation, but the weak writer makes complete reset impossible on the old two-factor output alone (2027-01-01 01:00 UTC)
+
+Sec.118 found that the original two-round quantum interaction writes stronger phase contrast into its second record because the first controlled transport aligns the source-associated receiver rays. Is that alignment just an arbitrarily chosen transport, or is it required by an already existing compatibility task? We trace the original source law, including its actual state-level closure requirement, and then test the precise place where it can and cannot apply to the newer repeated interaction. No new reset or operation is appended to the actual two-round caller.
+
+### Exact source: which ingredients were actually inherited?
+
+The original [PR348 defect custody transport](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md) gives the stopped loss matrices N_i=n_i r_i, where the existing event rays are n1=(z+x)/sqrt(2), n2=(z+x+u)/sqrt(3), n0=z. The rows are r1=(1/sqrt(2),0), r2=(0,1/sqrt(3)), r0=(-1/2,-1/3). Write T for their 3×2 stack in the original label order z,x,u. The original active contraction M=[[1/2,−1/3],[0,2/3]] and loss rows satisfy T†T=H=I−M†M. Let D=sqrt(H) and R=T D^(-1). The normalized raw defect encoding C has columns stacked as n_i R_i and is isometric, as is R, with exactly derived R R†=I−|chi><chi| and chi=(sqrt(3),sqrt(2),sqrt(6))/sqrt(11). No new pointer support is selected here.
+
+The [original predictive_consumer.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py) explicitly specifies a canonical qutrit state-level completion: active block M tau M†, with missing trace stored in the old anchor z. Its qutrit_absorbing_channel_kraus constructs the corresponding channel, and the exact reduced absorber condition is
+
+    rho_target_out = B tau B† + Tr(H tau) |z><z|,
+
+where B=J M is the original active embedding. These are supplied physical-map specifications, although z itself is the original p0 complement rather than an extra target chosen for the present analysis. The archived [event_geometry.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/successor_coordinate_consumption/event_geometry.py) then returns canonical_transport(p,q) from two supplied distinct nonorthogonal rays. Its rank-two support and commutator formula maps p to q and fixes the orthogonal complement. This is an operation constructor, not a rule that demands invocation.
+
+PR348 already explicitly supplied a controlled joint composition on the existing labels. It used identity on the survival record and U_i taking n_i to the original anchor n0 on each loss record, obtaining U C=(I_pointer tensor z)R. The following generalizes the necessity statement of that existing absorber TASK, instead of inferring it from the existence of the canonical helper.
+
+### The anchor task enforces full defect relocation, even without a controlled-coupling assumption
+
+**Theorem (conditional on the original absorber/task).** Suppose an arbitrary loss-block isometry V sends the normalized original two-dimensional defect code to the same existing three-dimensional pointer and three-dimensional carrier, with no additional destination. Suppose it realizes the original exact reduced absorber on all active inputs while keeping the original survival sector separate and its amplitude unchanged. Then V=W tensor |z> in the loss sector for an isometry W from the logical defect to the existing pointer. If it also preserves the original loss-label effects for every logical defect state, W=diag(exp(i theta_j))R for some three phases. The same result holds when testing reference-entangled inputs, because the equality is an operator identity.
+
+Proof. Keeping the survival sector and amplitude means its reduced contribution is B tau B†. Subtract it from the absorber task, using the orthogonality of loss and survival register labels. The remaining completely positive reduced loss map must be exactly Tr(H tau)|z><z|. D is nonsingular, so passing to the normalized defect takes arbitrary normalized logical input states to the same reduced pure carrier |z><z|.
+
+For any pure logical input, purity of this reduced carrier forces its bipartite isometric output to be a product with z. By linearity, V's entire image lies in pointer tensor span(z). Define W=(I tensor <z|)V, so W†W=I_2 and V=W tensor z. This did not assume a block-diagonal unitary, a specific canonical transport, a particular ray-phase gauge, or a minimum record dimension. It proves where the logical defect must reside IN EVERY realization that meets the exact absorber requirement on this stated loss-block interface.
+
+The original label effects for normalized defect states are R_i†R_i. Preserving them means W_i†W_i=R_i†R_i for each row i, using all logical input states and hence all matrix elements. Each nonzero right-hand side has rank one, so W_i=exp(i theta_i)R_i. Conversely such row phases preserve all label effects and the reduced anchor task. The existing canonical normalized overlaps select a particular relative phase convention, but the absorber and label probabilities alone do not force those phases. Without preserving the individual label effects, W need only be an isometry. No claim is made that choosing the output map from this task is a native physical event. QED.
+
+Thus if exact anchor compatibility is independently required, coherent relocation to the existing record is not itself a freely chosen extra operation on the stated output interface: it follows from the pure carrier requirement and isometric retention. But that compatibility requirement is not an unconditional consequence of global preservation. The raw original C is already an isometry and already preserves its original label effects, while its carrier output is not the settled anchor. Identity on that raw code is an explicit valid global-preservation alternative. Conversely, removing purification/custody and merely requiring the reduced state-level absorber does not require this particular coherent relocation; a CPTP absorbing channel with extra defect Kraus outcomes may export the information elsewhere.
+
+### The stock weak writer changes the situation: full pure anchor reset on P,S becomes impossible without another information-bearing factor
+
+The actual later PR365 raw source uses the upstream selected x,u loss pair (covariance [[9,−sqrt(12)],[−sqrt(12),5]]/14). Its carrier support is the span of n2 and z. At the first old unread writer, the actual reduced P,S state is
+
+    rho_w = lambda rho_raw + kappa I_P tensor rho_S,
+    rho_S = (9 |n2><n2| + 5 |z><z|)/14.
+
+The two eigenvalues of this original target density on its occupied support are mu_±=(1±sqrt(19)/7)/2: the overlap squared is 1/3, and the two mixture weights 9/14,5/14 give determinant 15/98. Both are strictly positive. Since rho_raw already lies in the six-dimensional product of the three pointer dimensions and span(n2,z), and kappa>0, the positive second term makes the rank of rho_w exactly six, with
+
+    rho_w >= kappa mu_- (I_P tensor P_span).
+
+The original controlled target transport is unitary on P,S, so it retains this rank and spectral lower bound on the transformed support.
+
+An exact pure carrier anchor on this same P,S output interface would restrict the output state to a subspace of dimension three (arbitrary pointer, fixed carrier). A unitary on P,S alone cannot do that: rank is preserved. More generally, an isometry from the full rank-six support that retains the entire post-writer state with carrier fixed must have at least two complementary dimensions beyond the three-dimensional pointer (six<=3 d_extra). This is a rank-support lower bound under exact coherent retention of that six-dimensional support; it is not a proof that any such additional factor is freshly created, actually accessible, or has exactly the minimum dimension. The already existing writer token is one possible destination if its custody is physically available.
+
+There is a quantitative version, independent of the choice of a P,S unitary. For any rank-three anchor projection Z after a P,S unitary V,
+
+    1−Tr(Z V rho_w V†) >= kappa mu_- Tr[(I−Z)V(I_P tensor P_span)V†]
+                       >= 3 kappa mu_-.
+
+The last inequality is the dimension intersection bound: a rank-three projection captures at most three of six occupied support directions. At the stock kappa=1/24 this lower bound on unavoidable residual carrier non-anchor weight is (1−sqrt(19)/7)/16 ≈ 2.35813%. Direct replay of the actual original U gives anchor probability exactly 1927/2016=0.955853174603 and non-anchor weight 89/2016, about 4.41468%; it respects the bound. The exact anchor probability follows because the no-replacement part contributes lambda, while the original three target rotations contribute a replacement coefficient (9/14)·2+(5/14)·(11/6)=163/84 multiplied by kappa. Thus the original archival writer automatically creates an obstacle to reusing the older *complete* anchor-reset task using the P,S interface alone, even though its original coherent lift globally preserves information.
+
+There is a sharper boundary if the preserved pointer labels must continue controlling separate receiver unitaries, as in the actual caller. Put a_p=(9/14)(kappa+lambda delta_(p,x)), b_p=(5/14)(kappa+lambda delta_(p,u)). The p-th pointer diagonal target block is B_p=a_p |n2><n2|+b_p |z><z|. Any controlled target unitary can send at most its maximal eigenvalue to the anchor; all three such maxima are attainable by independently rotating the respective eigenvectors to z (as a mathematical optimization, not an inherited operation). Therefore the sharp controlled-update upper bound is
+
+    p_anchor,max = sum_p [ a_p+b_p + sqrt((a_p−b_p)²+4 a_p b_p/3) ]/2.
+
+At the stock parameters it is approximately 0.964945889071, so even the best such controlled alignment leaves at least 3.50541% non-anchor population. The original geometric transport is not the optimizer of that substituted whole-output cost: it aligns the source-associated rays, not the dominant mixed blocks' eigenvectors. This separates the original compatibility prescription from an imposed optimization principle.
+
+It would be incorrect to claim that the entire weak-written carrier has been reset merely because the coherent raw comparison term happens to align.
+
+### What remains forced for the raw phase comparison, even without prescribing the old canonical angle
+
+The earlier positive result concerns the cross-label source matrix unit O=E_xu tensor |n2><z|, not the entire rho_w. For any controlled transport with blocks V_x,V_u, the original unread writer gives
+
+    O_out=lambda E_xu tensor |V_x n2><V_u z|.
+
+For the matched raw coherence comparison the pointer-only trace distance is
+
+    d_out=|c| lambda |<V_u z,V_x n2>|, d_in=|c|/sqrt(3).
+
+Consequently a gain in local visibility occurs exactly when
+
+    |<V_u z,V_x n2>| > 1/(sqrt(3) lambda).
+
+All transports that align the two associated target rays (not necessarily to the specifically named z, and with arbitrary relative phase) give the same maximum pointer contrast d_out=|c|lambda. This is the exact reason actual old U achieves the 51.55% gain at stock strength: its source-associated rays align. Completing their relative phases, the transport on the orthogonal directions, and the path's angular implementation are irrelevant to this phase-contrast magnitude. At stock lambda=7/8, the gain threshold is 8/(7sqrt(3))≈0.6598288791, above the original unaligned value 1/sqrt(3). An identity comparison transport would leave overlap unchanged and make the local contrast shrink by lambda. No claim is made that any allowed controlled unitary must satisfy the gain criterion.
+
+The task-oriented PR348 result conditionally demands complete loss-to-anchor relocation *on the original coherent defect code before the unread writer enlarges the reduced support*. Its anchor task is sufficient to demand associated-ray alignment on that old code when the label effects are preserved. But the original PR367 post-writer interaction is not itself an exact full-state implementation of that anchor completion: it only aligns the surviving raw comparison term through its original associated target blocks. This distinction is a concrete reason to avoid assuming that an older exact compatibility identity automatically commands the later quantum process.
+
+### Scientific disposition
+
+We have found an exact conditional necessity rather than just another selected transport: the already specified original absorber would force coherent defect relocation (and its pointer encoding up to row phases) on its old interface. The old weak writer then changes the resource burden: without an additional information-bearing factor, that complete reset cannot occur on P,S at all, while the source's surviving phase relation can still become more locally visible through partial alignment. This gives a precise **boundary between global conservation compatibility, local reset compatibility, and an actual operation**. It does not establish why the physical absorber/weak writer/transport must be invoked. The original sources explicitly supply the state-level completion and controlled coupling. No source-level proof of compulsory first action is obtained by solving this constrained task.
+
+**Premise ledger:** DERIVED: exact factorization of any coherent loss-block isometry meeting the original reduced-absorber task with unchanged separate survival; original record-effect preservation fixes pointer encoding up to row phases; raw isometric counterexample to global-conservation-alone anchor selection; exact rank-six obstruction and positive residual-anchor miss bound after original unread weak writer; sharp comparison-localization overlap threshold. CONDITIONAL: original absorber task with survival and coherent full retention, original label-effect preservation for the row-phase claim, actual PR365 raw source and existing writer/transport call. RULED OUT: full exact anchor reset on the original two-factor output via unitary alone after the nonzero unread writer; alignment forced by mere global retention; local phase gain establishes full carrier reset or native invocation. NOT_DERIVED: intrinsic application of the absorber, coherent record custody, an obligatory subsequent action, physical first event. No new theory beyond established QIT or independent external review claimed.
+
+**Verification:** exact PR348 defect and raw/settled isometries, 48 full logical matrix-unit phase-labeled task controls, 12 arbitrary record phase controls and four original writer strengths tested on the exact selected PR365 source, source-support positivity/rank bound, aligned/unaligned relation threshold. 3,035 numerical comparisons supplement the exact derivations; all passed in the candidate. Full suite: 7,209,835 assertions PASS, maximum residual 1.7694179454963432e−14; not a complete historical runtime replay.
