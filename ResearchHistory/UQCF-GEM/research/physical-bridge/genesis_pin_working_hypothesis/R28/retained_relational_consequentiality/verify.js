@@ -6001,4 +6001,94 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedJointOutcomePhase=report;
 }
 
+
+ 
+// §128: actual repeated original receiver, no independence or reset of S.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),z=I3[0],x=I3[1],u=I3[2],s=1/Math.sqrt(2),t=1/Math.sqrt(3),n1=[C(s),C(s),C()],n2=[C(t),C(t),C(t)],
+ Az=[[s,s,0],[-s,s,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ Q=[out(z,z),out(n1,n1),out(n2,n2)],P=Q.map(A=>mSub(I3,A)),
+ K=[Q[0],mMul(Q[1],P[0]),mMul(mMul(Q[2],P[1]),P[0]),mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0]),mMul(mMul(mMul(P[0],P[2]),P[1]),P[0])],
+ apply=(A,B)=>mMul(mMul(A,B),dag(A)),tr=A=>A.reduce((z,r,i)=>z+r[i][0],0),all=A=>K.map(k=>apply(k,A)),sum=A=>A.reduce(mAdd),
+ kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,absGamma=Math.sqrt(3)/7,
+ M=[[0,0,0],[0,.5,-1/3],[0,0,2/3]].map(r=>r.map(v=>C(v))),
+ raw=(q,eta,gam)=>{let W=mAdd(mSc(I3,Math.sqrt(1-eta)),mSc(out(q,q),Math.sqrt(1+2*eta)-Math.sqrt(1-eta))),
+ a=mv(W,x),b=mv(W,u),v=blocks.map(B=>mv(B,n2)),w=blocks.map(B=>mv(B,z)),
+ D=sum(v.map((r,p)=>mAdd(mSc(out(r,r),9/14*dot(a[p],a[p])),mSc(out(w[p],w[p]),5/14*dot(b[p],b[p]))))),
+ T=sum(v.map((r,p)=>{let c=mul(gam,mul(a[p],conj(b[p]))),B=out(r,w[p]).map(row=>row.map(e=>mul(c,e)));return mAdd(B,dag(B));}));
+ return [D,T];},
+ report={cases:0,depthControls:0,stock:{}};
+ nearM(K[4],M,'old survivor matrix on original target');
+ let fixed=[z,n1,n2,z];
+ for(let l=0;l<4;l++)for(let j=0;j<3;j++){
+  let v=mv(K[l],I3[j]),B=out(v,v);nearM(B,mSc(out(fixed[l],fixed[l]),tr(B)),'first four outcomes reset to their original pure ray');
+ }
+ let phases=[0,.42,Math.PI/2,2.3,Math.PI],etas=[.125,.25,.5,.75,1],qList=[n2,x,u,z,n1,[C(),C(s),C(s)]];
+ for(let i=1;i<=8;i++)for(let j=1;j<=8;j++)for(let theta of [0,.7,Math.PI/2,2.4]){
+  let p=i/9,px=(1-p)*j/9,pu=1-p-px;
+  qList.push([C(Math.sqrt(p)),C(Math.sqrt(px)*Math.cos(theta),Math.sqrt(px)*Math.sin(theta)),C(Math.sqrt(pu))]);
+ }
+ for(let eta of etas)for(let q of qList)for(let theta of phases){
+  let gam=C(-absGamma*Math.cos(theta),-absGamma*Math.sin(theta)),[D,T]=raw(q,eta,gam),
+   R=mul(gam,mul(conj(q[1]),q[2]))[0],pz=dot(q[0],q[0]),delta=4*kap(eta)*s*t*pz*R,base=6*eta*t*R,
+   dt=all(T),d0=all(D),f=dt.map(tr);
+  [base,0,0,-delta,delta].forEach((v,i)=>near(f[i],v,'first law from actual weak branch and original receiver'));
+  nearM(dt[0],mSc(out(z,z),base),'first anchor resets source distinction to weight');
+  nearM(dt[3],mSc(out(z,z),-delta),'first third failure resets target');
+  let H=dt[4],G=d0[4],B=H[1][2],im=B[1];
+  near(H[1][1][0],delta,'surviving population contrast');near(H[2][2][0],0,'surviving u population is phase blind');
+  near(B[0],-delta,'surviving real cross contrast is minus population difference');
+  let sTV=0,neg=0;
+  for(let j=0;j<16;j++){
+   let d=delta*(4*(1/3)**j-3*(1/4)**j),h=-delta*(1/3)**j,dh=all(H).map(tr);
+   near(H[1][1][0],d,'all-survivor population contrast recurrence');
+   near(H[1][2][0],h,'all-survivor real cross contrast recurrence');
+   near(H[1][2][1],im*(1/3)**j,'imaginary contrast retained but invisible to real S effects');
+   let expected=[0,d/2,0,d/4+h/3,d/4-h/3];
+   expected.forEach((v,k)=>near(dh[k],v,'complete next original receiver contrast'));
+   near(dh.reduce((a,b)=>a+b),tr(H),'conditional state trace balance');
+   if(Math.abs(delta)>1e-9&&j<6){
+    test(Math.sign(dh[3])===Math.sign(delta)*(j===0?-1:1),'only the first survivor has opposite later K3 sign');
+   }
+   for(let l=0;l<4;l++)sTV+=Math.abs(dh[l]);
+   H=apply(K[4],H);G=apply(K[4],G);report.depthControls++;
+  }
+  near(sTV+Math.abs(tr(H)),7*Math.abs(delta)/6,'all 16 later outcomes preserve exactly one extra opposite sign split');
+  // Original first-hit K2 stopping process, no reset and all other branches summed.
+  let Ht=T,Dt=D;for(let j=0;j<16;j++){
+   let hs=all(Ht),ds=all(Dt);near(tr(hs[2]),0,'old first-hit K2 joint phase difference exactly zero');
+   near(tr(ds[2]),D[2][2][0]/3*(4/9)**j,'actual original first-hit formula');
+   Ht=sum(hs.filter((_,i)=>i!==2));Dt=sum(ds.filter((_,i)=>i!==2));
+  }
+  if(eta===.5&&q===n2&&theta===0){
+   let A=d0[4],B=mAdd(A,dt[4]),pA=all(A).map(k=>tr(k)/tr(A)),pB=all(B).map(k=>tr(k)/tr(B));
+   report.stock={p4Deph:tr(A),p4Raw:tr(B),delta,conditionalNextDeph:pA,conditionalNextRaw:pB,conditionalTV:pA.reduce((z,v,i)=>z+Math.abs(v-pB[i]),0)/2};
+   test(pA[0]===0&&pA[2]>0,'survivor predicts next law different from first anchor despite same K3 bit');
+   test(Math.abs(pA[2]-pB[2])>1e-5,'phase makes actual old conditional next probability differ');
+  }
+  report.cases++;
+ }
+ // Complete word TV: analytic Haar moments from §127. All later refinements after
+ // the second observation have no sign reversal and no further gain.
+ let bare=1/28,inc=Math.sqrt(2)/2016;report.stock.bareTV=bare;report.stock.firstTV=bare+inc;
+ report.stock.secondAndAllLaterTV=bare+13*inc/12;
+ report.stock.additionalTV=inc/12;
+ // Dreamer positive control: two *independent* preparations with shared unknown
+ // phase origin, not the actual old sequential state. The uniform angular mean
+ // of cos(t1+theta)cos(t2+theta) gives cos(t1-t2)/2.
+ for(let a of [0,.4,2.1])for(let b of [0,.7,2.6]){
+   let common=0,independent=0,meanA=0,meanB=0;
+   for(let k=0;k<128;k++){let phi=2*Math.PI*k/128;common+=Math.cos(a+phi)*Math.cos(b+phi)/128;meanA+=Math.cos(a+phi)/128;meanB+=Math.cos(b+phi)/128;}
+   near(common,Math.cos(a-b)/2,'independent preparations sharing unknown frame exact quadratic correlation');
+   near(meanA*meanB,0,'independently averaged frames erase pair contrast');
+ }
+ report.sharedFrameIndependentControl={pairTV:Math.PI/2*(bare+inc)**2,qOnlyTV:Math.PI/2*bare**2};
+ counts.archivedRepeatedOutcomePhase=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
