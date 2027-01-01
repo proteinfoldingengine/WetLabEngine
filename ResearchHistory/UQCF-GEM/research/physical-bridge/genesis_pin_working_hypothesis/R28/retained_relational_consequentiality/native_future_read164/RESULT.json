@@ -1,0 +1,409 @@
+{
+  "contexts": [
+    {
+      "context": "ROOT",
+      "d": 16,
+      "full_operator_dim": 256,
+      "max_intermediate_map_change": 0.4677071733467427,
+      "minimal_probability_algebra_dim": 16,
+      "ready": 2,
+      "schedules": 5
+    },
+    {
+      "context": "A1=0",
+      "d": 8,
+      "full_operator_dim": 64,
+      "max_intermediate_map_change": 0.43301270189221924,
+      "minimal_probability_algebra_dim": 8,
+      "ready": 2,
+      "schedules": 3
+    },
+    {
+      "context": "A1=0|A2=0",
+      "d": 4,
+      "full_operator_dim": 16,
+      "max_intermediate_map_change": 0.3535533905932738,
+      "minimal_probability_algebra_dim": 4,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=0|B1=0",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=0|B1=0|B2=0",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=0|B1=0|B2=1",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=0|B1=1",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=0|B1=1|B2=0",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=0|B1=1|B2=1",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=1",
+      "d": 4,
+      "full_operator_dim": 16,
+      "max_intermediate_map_change": 0.3535533905932738,
+      "minimal_probability_algebra_dim": 4,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=1|B1=0",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=1|B1=0|B2=0",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=1|B1=0|B2=1",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=1|B1=1",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=1|B1=1|B2=0",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|A2=1|B1=1|B2=1",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1",
+      "d": 8,
+      "full_operator_dim": 64,
+      "max_intermediate_map_change": 0.43301270189221924,
+      "minimal_probability_algebra_dim": 8,
+      "ready": 2,
+      "schedules": 3
+    },
+    {
+      "context": "A1=1|A2=0",
+      "d": 4,
+      "full_operator_dim": 16,
+      "max_intermediate_map_change": 0.3535533905932736,
+      "minimal_probability_algebra_dim": 4,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=0|B1=0",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=0|B1=0|B2=0",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=0|B1=0|B2=1",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=0|B1=1",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=0|B1=1|B2=0",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=0|B1=1|B2=1",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=1",
+      "d": 4,
+      "full_operator_dim": 16,
+      "max_intermediate_map_change": 0.3535533905932736,
+      "minimal_probability_algebra_dim": 4,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=1|B1=0",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=1|B1=0|B2=0",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=1|B1=0|B2=1",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=1|B1=1",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=1|B1=1|B2=0",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|A2=1|B1=1|B2=1",
+      "d": 1,
+      "minimal_probability_algebra_dim": 1,
+      "ready": 0,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|B1=0",
+      "d": 4,
+      "full_operator_dim": 16,
+      "max_intermediate_map_change": 0.3535533905932737,
+      "minimal_probability_algebra_dim": 4,
+      "ready": 2,
+      "schedules": 2
+    },
+    {
+      "context": "A1=0|B1=1",
+      "d": 4,
+      "full_operator_dim": 16,
+      "max_intermediate_map_change": 0.3535533905932737,
+      "minimal_probability_algebra_dim": 4,
+      "ready": 2,
+      "schedules": 2
+    },
+    {
+      "context": "A1=1|B1=0",
+      "d": 4,
+      "full_operator_dim": 16,
+      "max_intermediate_map_change": 0.35355339059327373,
+      "minimal_probability_algebra_dim": 4,
+      "ready": 2,
+      "schedules": 2
+    },
+    {
+      "context": "A1=1|B1=1",
+      "d": 4,
+      "full_operator_dim": 16,
+      "max_intermediate_map_change": 0.35355339059327373,
+      "minimal_probability_algebra_dim": 4,
+      "ready": 2,
+      "schedules": 2
+    },
+    {
+      "context": "A1=0|B1=0|B2=0",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|B1=0|B2=1",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|B1=1|B2=0",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=0|B1=1|B2=1",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|B1=0|B2=0",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|B1=0|B2=1",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|B1=1|B2=0",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "A1=1|B1=1|B2=1",
+      "d": 2,
+      "full_operator_dim": 4,
+      "max_intermediate_map_change": 0.0,
+      "minimal_probability_algebra_dim": 2,
+      "ready": 1,
+      "schedules": 1
+    },
+    {
+      "context": "B1=0",
+      "d": 8,
+      "full_operator_dim": 64,
+      "max_intermediate_map_change": 0.43301270189221897,
+      "minimal_probability_algebra_dim": 8,
+      "ready": 1,
+      "schedules": 2
+    },
+    {
+      "context": "B1=1",
+      "d": 8,
+      "full_operator_dim": 64,
+      "max_intermediate_map_change": 0.4330127018922189,
+      "minimal_probability_algebra_dim": 8,
+      "ready": 1,
+      "schedules": 2
+    }
+  ],
+  "root_control": {
+    "after_other_event_distance": 1.0,
+    "native_complete_history_probability_max_gap": 1.942890293094024e-15,
+    "native_complete_history_total_variation": 2.1471730273967164e-15,
+    "old_root_full_algebra_dim": 256,
+    "pinch_pair_distance": 2.129883156657538e-15,
+    "root_probability_algebra_dim": 16,
+    "source_pair_distance": 0.9999999999999998
+  },
+  "source": {
+    "adaptive.py": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+    "vendor/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "vendor/v1513.py": "95d0303d617422d74e61ae017f0354233ec9454b"
+  },
+  "source_model_blob": "0d6f625cc398ce1cd3e2edeac93156ad7b6c5f8e",
+  "stats": {
+    "complete_map_pin": 1.2809273086827756e-15,
+    "complete_maps": 240,
+    "completeness": 1.2373303276086143e-14,
+    "contexts": 45,
+    "intermediate_map_changed": 448,
+    "intermediate_map_pin_max": 0.4677071733467427,
+    "orthogonality": 1.232099706642944e-15,
+    "prefix_pin": 1.596652071532881e-14,
+    "prefix_sum": 8.183769405861728e-15,
+    "prefixes": 688,
+    "projector": 3.828389685860864e-15,
+    "schedule_effect": 7.519925930586358e-16,
+    "schedule_map": 5.113862271790353e-16,
+    "schedules": 59,
+    "trace": 3.885780586188048e-15
+  }
+}
