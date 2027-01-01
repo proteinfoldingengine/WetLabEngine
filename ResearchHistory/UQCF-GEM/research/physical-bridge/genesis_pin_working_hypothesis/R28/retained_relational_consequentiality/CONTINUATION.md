@@ -1293,3 +1293,93 @@ For orientation, replacing the actual original two-token state by the product of
 **Next:** The information dependency is now not merely a dimension-count compression: the two original records necessarily have coherent association on the derived support and existing records can certify it. Return to the first unsupported step. Does an actual earlier transfer or retained-record mechanism generate continued source-bound custody of these two coherent tokens without handing their association or a separate initiating caller? Compare the original PR358 paired/custody operations, actual PR367 recontact and inherited reader/control relation. Test one source-bound route on the exact same matched construction; do not add an entangling gate, independent sensor, selected history or temporal schedule simply because the conditional state is now demonstrably nonseparable.
 
 **Verification:** all original coefficient/dual pairings; exact matched-support partial transpose entries and dual norm identities for original covariance and five distinct diagnostic priors; orthogonal negative witness bounds; exact first-read pullback zeros on each fixed-k source block and original x/u read-density witnesses; matched-marginal product control on both actual token states. Standalone 1,050 assertions PASS (maximum residual 1.7053025658242404e−13). Full candidate replay 9,905,419 assertions PASS (maximum residual 1.7053025658242404e-13).
+
+## §139 — The original second writer opens a previously dark original exchange line without any outcome selection
+
+**Target: earlier unsupported step.** §§134–138 derived consequential coherent record relationships *given* two old writes. Instead of introducing a new receiver, ask whether an actual already-existing quantum operation can create availability of the first retained record for an original exchange, when the first record has never been selected or read. A positive result would remove the first-read prerequisite for that particular existing exchange interface; it would not, by itself, generate the second write or compel the exchange operation.
+
+**Exact source provenance.** [Original PR358 paired.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), blob 22344bc87078f992bade8ed5ead9e297a0d144b9, defines op, writer, exchanged(x,u,z), transfer, pinched; it verifies intact_writer darkness, and conditionally applies its original exchange phase/reflection to the *selected* original token/carrier state. [PR367 recontact audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6, defines original repeated unread stock weak writer on P followed by the original controlled U on P×S. [PR365 receiver.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), blob 288277a5e2e6e2054342d177aa748f68d029cc7d, defines original raw two-source code, controlled U and five-leg old S instrument. The original PR358 x,u,z are used as the actual same P-coordinate labels in the PR365 source model; no new axis, additional S receiver, or new coupling generator is constructed. However physically applying the PR358 exchange to the retained first token of PR365/367 is a new *composition of archived operations*, not an already documented combined runtime. This composition and its invocation must remain conditional.
+
+### Exact activation by a subsequent actual writer, not by selecting the first record
+
+Use original seed a=|x,n2>, b=|u,z>, with arbitrary density rho on that two-dimensional code, p=rho_bb. First weak writer V1 has scalar/traceless coefficients as in PR358 for arbitrary eta1∈[0,1] and h²=kappa1 from the original formula. Keep its original 9D token T1 coherent, and use the same old controlled U on P×S,
+
+    U= |z><z|⊗U_z + |x><x|⊗U_x + |u><u|⊗I_S.
+
+Original exchange line on *first* token and original P, exactly PR358 exchanged(x,u,z):
+
+    alpha = op(|u><x|), beta = op(|z><x|),
+    a_g=alpha⊗z, b_g=beta⊗u,
+    g=(a_g−b_g)/sqrt(2), G=|g><g|.
+
+Here alpha,beta are orthonormal traceless operator-coordinate vectors; they are not the scalar/traceless sign-rotated q-record read choices of §134. Their contractions against the actual intact V1 follow from completeness of its Hermitian F basis:
+
+    (<alpha|⊗I_P)V1=h |x><u|,
+    (<beta|⊗I_P)V1=h |x><z|.
+
+In particular each product a_g,b_g separately annihilates the intact writer (not merely a cancellation of their difference). The original controlled U, diagonal on P, does not change this: the alpha component is in P=x, the beta component is absent on the actual source support {x,u}; neither is the corresponding target coordinate P=z or P=u of g. Thus for the actual fully coherent first output Omega on T1,P,S, after the original first U and *without a q1 read*, G Omega = Omega G = 0. A reflection on the line is exactly silent at this point, reproducing and extending the original intact_writer result to the specific old carrier control.
+
+Now apply the actual stock unread second writer to P, with all original T1/S associations intact and no selected q2 (stock eta=.5 gives kappa2=1/24). Its original unread channel acts as
+
+    Omega_2 = (7/8)Omega + (1/24)(I_P⊗Tr_P Omega),
+
+in the indicated tensor ordering, preserving T1 and S. This is exactly the original PR367 depol_pointer formula extended by identity on the existing first token (or obtained by retaining and tracing the original second token's actual isometry; no separate fresh outcome store is supplied). The first term remains dark on G. In Tr_P Omega the alpha marginal on S is
+
+    <alpha|(Tr_P Omega)|alpha> = kappa1 p |v><v|,
+    v=U_x z=(z−x−u)/sqrt(3),
+
+and its beta marginal and all beta cross blocks vanish, because no original source component occupies input P=z. It follows from orthogonality of P=z,u that the actual exchange-line population after the second writer is exactly
+
+    Tr[(G⊗I_S) Omega_2] = kappa1 kappa2 p / 2.
+
+The previously dark original line is now **strictly occupied whenever eta1>0 and p>0**, even though neither original coherent quantum record has been read or its outcome selected. For the same matched first writer eta1=5/6 and actual raw prior p=5/14, the weight is exactly 5/5376 ≈ 0.00093005952381. For the original pure x source it remains exactly zero, for the original pure u source it is kappa1/48, and the cross phase of the source covariance is irrelevant. The derived opening law depends only on the source weight at this inherited relationship, not a fitted phase or handoff label. This provides a concrete conditional removal of the historical selected-first-q prerequisite for occupying the original exchange line. It does not establish whether the system measures that line or why the stock second writer occurs.
+
+### The original exchange phase now has a receiver-owned consequence through the original remaining controlled U
+
+Conditionally invoke the exact original PR358 reflection R=I−2G on T1,P, leaving S untouched, before the already-existing second controlled U of PR367. R exchanges a_g and b_g and fixes their orthogonal complement. In the second-writer mixture, only the depolarizing term contributes because the intact term remains dark. Because beta has no old source amplitude, the reflection transfers exactly kappa1 kappa2 p of the alpha,z component to beta,u, preserving the S state |v><v|. When T1 is traced all cross terms with other token directions vanish (including beta, which was absent before the exchange); the affected P diagonals of the depolarizing term were product I_P. Thus the exact difference on P×S before second U is
+
+    Delta_PS = kappa1 kappa2 p ( |u><u|−|z><z| )⊗|v><v|.
+
+This is a source-associated transfer of the original P record relative to S, not a new S operation. The S marginal alone is initially unchanged, as required by the locality of the original reflection. The same old remaining U then gives
+
+    Delta_S = kappa1 kappa2 p [ |v><v|−U_z |v><v| U_z† ],
+    U_z v=(0,−sqrt(2/3),−1/sqrt(3)) in (z,x,u) order.
+
+Taking *all five original PR365 flags*, in their usual order, the exact probability vector change is
+
+    kappa1 kappa2 p (1/3, −1/6, 0, 1/36−sqrt(2)/9, −7/36+sqrt(2)/9).
+
+This follows by contracting the exact old effects E0,...,E4 from §126; K2 stays silent because U_z preserves u and the original E2 is |u><u|/3. For the actual raw source and eta1=5/6, K0 increases by 5/8064 ≈ 0.00062003968254 (0.0620 percentage points). All other nonzero changes have opposite sign, so that is also the full five-flag TV. Unlike the earlier §135 conditional-q example, this output difference does not require either q label or an added measurement. The difference is specifically between conditionally invoking the already-existing PR358 reflection and not invoking it. This is a modest but exact old receiver response. For the original phase family I+(exp(i theta)−1)G rather than the full reflection, the population transfer and entire old flag change scale by |1−exp(i theta)|²/4, because the two original exchange states have orthogonal token factors, and the beta amplitude was absent. In particular either original quarter phase gives exactly half. That is an amplitude identity for the actual old line, not an adopted physical phase selector.
+
+The important limitation is that nothing in this result yet makes the PR358 reflection *occur*. Original PR367's stock two-call caller does not invoke it. We have derived a real occupied line and conditional output response from existing original interactions, rather than supplied a first q selection to open it. The next unsupported arrow is whether and how that occupied original line's phase/read operation is enacted intrinsically. Simply postulating R would restore the first-actor problem.
+
+### The original source association and first token coherence are consequential, not merely more memory capacity
+
+Three exact controls test the retained information rather than choosing a new record.
+
+1. **Break association but keep both complete marginals.** Replace coherent first Omega with the product of its actual T1 marginal and actual P×S marginal. These local marginals are unchanged, but the alpha token weight is kappa1 p and its independent P=z weight is kappa1 (since the original raw source excludes z). The resulting product now gives an erroneous pre-second-writer line probability kappa1² p/2. At eta1=5/6 and p=5/14 this is 5/1792, whereas the actual first coherent line was exactly dark. The subsequent old stock writer on this mispaired product gives 145/43008 at the same original source, not the actual 5/5376. Thus separate possession of the two local descriptions does not account for the exact historically important quiet condition.
+
+2. **Pinch scalar versus traceless only.** Apply the old scalar-sector block dephasing to T1 as a conditional control (not an inherited event). Since alpha,beta are traceless and the proof of darkness/activation concerns only their joint blocks, this pinch preserves zero initial line weight and exactly the original post-second weight 5/5376. Thus a particular class of coherence need not be retained for this exchange readiness.
+
+3. **Fully dephase the first original Kraus-index token in its own Hermitian basis.** This is the original record_dilation dephase_pointer operation extended as a diagnostic on T1's actual basis. The first g is still dark: the symmetric and antisymmetric F_{ux} leave P in x,u not z, and F_{zx} leave P in z,x not u. But the second writer now gives line weight
+
+    kappa1 kappa2 (2rho_xx+rho_uu)/4 = kappa1 kappa2 (1+rho_xx)/4.
+
+Indeed the dephased token effect for alpha is the equal mixture of its symmetric and antisymmetric coordinate populations, of total expectation kappa1(rho_xx+rho_uu)/2; the beta effect has expectation kappa1 rho_xx/2. The second depolarizing term puts equal P=z,u weight beside the two token factors, giving the formula. The actual original raw source therefore yields 23/10752 instead of 5/5376. At the original pure x quiet boundary this dephased first record now develops a **false exchange opening 1/384** at eta1=5/6 despite true coherent opening probability zero.
+
+The false opening goes beyond a formal changed support. For the pure x source, the dephased alpha term retains n2 in S (first writer scatters to P=u), while beta retains U_z n2 (P=z). After the second depolarizing term, the same original R swaps P=z/u in those terms; second U sends them to n2/U_z n2 and U_z² n2/U_z n2 respectively. The total reduced S difference is
+
+    (kappa1 kappa2 /2) [ |n2><n2| + |U_z² n2><U_z² n2|
+                        −2|U_z n2><U_z n2| ],
+
+hence the five exact old receiver differences on the pure x *dephased* control at eta1=5/6 are
+
+    (−1/576, +1/1152, 0, +1/2304, +1/2304).
+
+On the unchanged coherent pure x source all five original exchange-induced differences are identically zero. In this precise instance the **traceless-coordinate coherence of the first old quantum token is what prevents the quiet source from falsely acting as an active source**. This extends §§136–138: the informative distinction is not simply that every quantum coherence must be kept; rather the old relation has one exact quiet/active information requirement that survives scalar pinching but fails under full index classicalization. It arises from the actual original operation laws, not from a chosen noise model or a memory-optimality assumption.
+
+**Premise ledger.** INHERITED: original PR358 writer formula, exchange line and phase/reflection family, intact dark constraint; original PR365 raw source and U/S effects; original PR367 stock second unread writer→U. DERIVED: exact untouched-first dark constraint even after its controlled U, exact second-write activation with neither q selected, source-weight law kappa1 kappa2 p/2 for all first strengths and arbitrary matched-source covariance; original line conditional phase transfer and exact old complete flag vector; association-fixed quiet constraint, false opening/matched-marginal controls and exact distinction between scalar block pinching versus full index dephasing. SUPPLIED: source and original calls, first token physically kept with same pointer/S, insertion/invocation of original PR358 exchange between original stock second writer and U; relative phase choice, product and dephasing controls. NOT_DERIVED: physical necessity of subsequent write, actual joint custody through recontact, intrinsic phase/reflection selection or physical event initiation. No alternative quantum receiver, independent reference, trigger, external time, chosen q outcome, or new state was needed for the displayed conditional activation; nevertheless this is a scoped mathematical composition and not an independently reviewed physical first-actor solution.
+
+**Next:** determine whether occupancy of this *actual original exchange line after the old stock write* intrinsically constrains the operator that acts on it, using the original record relationships/accepted preservation law and caller rather than handing the reflection. In particular test whether the actual inherited carrier operations have an explicitly generated support-selective action on this exact line, or whether the line remains a free occupied degree of freedom with both identity and consequential phases permitted. The strongest prerequisite already removed is selecting/reading the first q to open this line; do not repeat that old obstacle. The target is the next physical selection/invocation arrow on this exact coherent source.
+
+**Verification:** original full coherent first output, four first writer strengths (including zero and sharp-strength boundary), four source priors, exact original second unread map, original first-token exchange phase family and full original old S flag law; exact pre-U P×S difference, no-U S silence, true quiet boundary, matched-marginal product, scalar block and full coordinate dephasing controls. Standalone 3,751 assertions PASS (maximum residual 4.440892098500626e−16). Full candidate replay 9,909,170 assertions PASS (maximum residual 1.7053025658242404e-13).
