@@ -5005,4 +5005,80 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedRecordStrength=report;
 }
 
+
+ // §118: actual old writer complement records T1/T2 and full two-record trace distance.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),I9=id(9),E=(i,j)=>out(I3[i],I3[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ norm2=X=>X.flat().reduce((s,z)=>s+dot(z,z),0),
+ tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ inner=(a,b)=>a.reduce((s,v,i)=>add(s,mul(conj(v),b[i])),C()),act=(U,X)=>mMul(mMul(U,X),dag(U)),
+ z=I3[0],x=I3[1],u=I3[2],n2=[C(1/Math.sqrt(3)),C(1/Math.sqrt(3)),C(1/Math.sqrt(3))],
+ s2=1/Math.sqrt(2),s3=1/Math.sqrt(3),
+ Az=[[s2,s2,0],[-s2,s2,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[s3,s3,s3],[-s3,(1+s3)/2,(s3-1)/2],[-s3,(s3-1)/2,(1+s3)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],U=blocks.map((v,j)=>tens(E(j,j),v)).reduce(mAdd),
+ rawA=tk(x,n2),rawB=tk(u,z),coef=-Math.sqrt(12)/14,
+ kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ evolve=(amp,K)=>amp.flatMap(v=>K.map(k=>mv(k,v))),
+ rd=(a,b)=>a.map((v,i)=>out(v,b[i])).reduce(mAdd),
+ envCross=(a,b)=>a.map(v=>b.map(w=>inner(w,v))),
+ tr=M=>M.reduce((s,r,i)=>add(s,r[i]),C()),
+ ptrP=M=>I3.map((r,i)=>r.map((v,j)=>[0,1,2].reduce((s,k)=>add(s,M[3*k+i][3*k+j]),C()))),
+ ptrS=M=>I3.map((r,i)=>r.map((v,j)=>[0,1,2].reduce((s,k)=>add(s,M[3*i+k][3*j+k]),C()))),
+ W=(X,eta)=>act(U,mAdd(mSc(X,1-3*kap(eta)),mSc(tens(I3,ptrP(X)),kap(eta)))),
+ vecK=eta=>{let k=kap(eta),h=Math.sqrt(k),b=(Math.sqrt(3-8*k)-h)/3;return Array.from({length:9},(_,j)=>mMul(U,tens(mAdd(mSc(E(j%3,Math.floor(j/3)),h),mSc(I3,j%4===0?b:0)),I3)))},
+ trTok=(M,which)=>I9.map((r,i)=>r.map((v,j)=>Array.from({length:9},(_,k)=>k).reduce((s,k)=>add(s,which===1?M[9*i+k][9*j+k]:M[9*k+i][9*k+j]),C()))),
+ herm=M=>mAdd(M,dag(M)), 
+ // Real symmetric Jacobi spectrum with residual and reconstruction checks; used only on exact real archived matrices.
+ eig=M=>{let n=M.length,A=M.map(r=>r.map(v=>v[0])),V=id(n).map(r=>r.map(v=>v[0])),it=0;
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++){near(M[i][j][1],0,'real sector matrix');near(A[i][j],A[j][i],'symmetric sector matrix')}
+  for(let sweep=0;sweep<80;sweep++){let max=0;for(let p=0;p<n;p++)for(let q=p+1;q<n;q++){let apq=A[p][q];max=Math.max(max,Math.abs(apq));if(Math.abs(apq)<1e-15)continue;let theta=.5*Math.atan2(2*apq,A[q][q]-A[p][p]),c=Math.cos(theta),s=Math.sin(theta),app=A[p][p],aqq=A[q][q];for(let k=0;k<n;k++)if(k!==p&&k!==q){let a=A[k][p],b=A[k][q];A[k][p]=A[p][k]=c*a-s*b;A[k][q]=A[q][k]=s*a+c*b}A[p][p]=c*c*app-2*c*s*apq+s*s*aqq;A[q][q]=s*s*app+2*c*s*apq+c*c*aqq;A[p][q]=A[q][p]=0;for(let k=0;k<n;k++){let a=V[k][p],b=V[k][q];V[k][p]=c*a-s*b;V[k][q]=s*a+c*b}it++}if(max<1e-14)break;}
+  let d=A.map((r,i)=>r[i]);for(let i=0;i<n;i++)for(let j=0;j<n;j++){let rec=0,orth=0;for(let k=0;k<n;k++){rec+=V[i][k]*d[k]*V[j][k];orth+=V[k][i]*V[k][j]}near(rec,M[i][j][0],'Jacobi spectral reconstruction');near(orth,+(i===j),'Jacobi orthogonality');}return d.sort((a,b)=>a-b);
+ },
+ td=M=>eig(M).reduce((s,v)=>s+Math.abs(v),0)/2,
+ charge=(j)=>{let a=[0,0,0];a[Math.floor(j/3)]++;a[j%3]--;return a},
+ addq=(a,b)=>a.map((v,j)=>v+b[j]),key=a=>a.join(','),vectorCharge=(i,p)=>{let a=[0,0,0];a[i]++;a[p]--;return key(a)},
+ report={strengthCases:0,stock:{},controls:0};
+ for(let eta of [.25,.5,.75]){
+  let k=kap(eta),l=1-3*k,K=vecK(eta),A1=evolve([rawA],K),B1=evolve([rawB],K),A2=evolve(A1,K),B2=evolve(B1,K),
+    D1=mSc(herm(envCross(A1,B1)),coef),D12=mSc(herm(envCross(A2,B2)),coef),D1after=trTok(D12,1),D2=trTok(D12,2);
+  for(let i=0;i<9;i++)for(let j=0;j<9;j++){let e=out(I9[i],I9[j]);nearM(K.map(k=>act(k,e)).reduce(mAdd),W(e,eta),'original vectorized basis matches exact old depol/transport on all units');}
+  nearM(D1after,D1,'later TP action leaves original first retained record marginal unchanged');
+  let f=2*k+Math.sqrt(k*k+2*l*k),d1=td(D1),d2=td(D2);
+  near(d1,f/7,'original T1 phase distinction from existing §6 complement trace law');
+  near(d2,Math.abs(coef)*l*f,'original T2 phase distinction from previously aligned pointer');
+  near(d2/d1,l*Math.sqrt(3),'record transfer boost exactly tracks actual pointer localization');
+  // Independent joint contrast spectrum with charge sectors. For each current pointer p the original
+  // T1,T2 charge is input minus p, unaffected by old S transport.
+  let charges=Array.from({length:81},(_,j)=>key(addq(charge(Math.floor(j/9)),charge(j%9))));
+  for(let i=0;i<81;i++)for(let p=0;p<3;p++)for(let s=0;s<3;s++){
+   if(charges[i]!==vectorCharge(1,p))near(Math.hypot(...A2[i][3*p+s]),0,'raw a amplitude charge support');
+   if(charges[i]!==vectorCharge(2,p))near(Math.hypot(...B2[i][3*p+s]),0,'raw b amplitude charge support');
+  }
+  let isolate=[vectorCharge(1,0),vectorCharge(2,0)],central=[vectorCharge(1,1),vectorCharge(2,1),vectorCharge(1,2)],
+   ix0=charges.map((v,i)=>isolate.includes(v)?i:-1).filter(i=>i>=0),ix1=charges.map((v,i)=>central.includes(v)?i:-1).filter(i=>i>=0),
+   select=ix=>ix.map(i=>ix.map(j=>D12[i][j])),
+   group=i=>ix0.includes(i)?0:ix1.includes(i)?1:2;
+  for(let i=0;i<81;i++)for(let j=0;j<81;j++)if(group(i)!==group(j)||group(i)===2)near(Math.hypot(...D12[i][j]),0,'joint raw cross-label phase splits into isolated edge and central chain charge sectors');
+  let ev0=eig(select(ix0)),ev1=eig(select(ix1)),dtotal=[...ev0,...ev1].reduce((s,v)=>s+Math.abs(v),0)/2;
+  near(dtotal,td(D12),'charge blocks exhaust joint trace distance');
+  test(dtotal>=d1-1e-12&&dtotal>=d2-1e-12,'joint record retains at least each marginal');test(dtotal<=Math.abs(coef)+1e-12,'joint record obeys source distance data processing');
+  if(eta===.5){
+   let den=49*576**2,lo0=2200/den,lo1=150634/(2*den);
+   near(Math.sqrt(3)*f/8,d2,'stock closed form second record distance');
+   test(norm2(select(ix0))/2>=lo0-1e-12&&norm2(select(ix1))/2>=lo1-1e-12,'isolated and central squared Frobenius bounds from three explicit source overlaps');
+   test(lo0>(.0116)**2&&lo1>(.068)**2,'rational lower bound exceeds .0796');
+   test(d2<.078,'exact single second record bound below .078');
+   test(dtotal>=Math.sqrt(lo0)+Math.sqrt(lo1)-1e-12,'certified joint distance bound using only positive explicit contributions');
+  }
+  if(eta===.5)report.stock={d1,d2,dtotal,ratio:d2/d1,relativeJoint:dtotal/Math.abs(coef),isolated:ev0.filter(v=>Math.abs(v)>1e-10),central:ev1.filter(v=>Math.abs(v)>1e-10),sizes:[ix0.length,ix1.length,81-ix0.length-ix1.length],additiveMarginals:d1+d2};
+  report.strengthCases++;
+ }
+ counts.originalRecordVisibility=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
