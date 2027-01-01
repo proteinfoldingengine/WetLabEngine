@@ -5777,4 +5777,100 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedActualSourceMirror=report;
 }
 
+
+// §126: exact original five-leg read supplies one existing outcome distinction
+// that preserves an otherwise-cancelled cross-source phase in the old token.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),I9=id(9),I27=id(27),E=(i,j)=>out(I3[i],I3[j]),adj=A=>A[0].map((_,j)=>A.map(r=>conj(r[j]))),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ inner=(a,b)=>a.reduce((s,x,j)=>add(s,mul(conj(x),b[j])),C()),norm=v=>v.reduce((s,x)=>s+dot(x,x),0),
+ z=I3[0],x=I3[1],u=I3[2],s=1/Math.sqrt(2),t=1/Math.sqrt(3),n1=[C(s),C(s),C()],n2=[C(t),C(t),C(t)],
+ Az=[[s,s,0],[-s,s,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],U=tens(I9,blocks.map((m,i)=>tens(E(i,i),m)).reduce(mAdd)),
+ Q=[out(z,z),out(n1,n1),out(n2,n2)],P=Q.map(A=>mSub(I3,A)),
+ K=[Q[0],mMul(Q[1],P[0]),mMul(mMul(Q[2],P[1]),P[0]),mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0]),mMul(mMul(mMul(P[0],P[2]),P[1]),P[0])],
+ effects=K.map(A=>mMul(dag(A),A)),kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ gamma=-Math.sqrt(12)/14,absGamma=Math.abs(gamma),dec=n=>[Math.floor(n/9),Math.floor(n/3)%3,n%3],
+ redT=(a,b)=>I9.map((r,i)=>r.map((_,j)=>Array.from({length:9},(_,p)=>p).reduce((sum,k)=>add(sum,mul(a[9*i+k],conj(b[9*j+k]))),C()))),
+ redP=(a,b)=>I3.map((r,i)=>r.map((_,j)=>Array.from({length:27},(_,p)=>p).reduce((sum,k)=>{let t=Math.floor(k/3),s=k%3;return add(sum,mul(a[9*t+3*i+s],conj(b[9*t+3*j+s])))},C()))),
+ herm=A=>mSc(mAdd(A,dag(A)),gamma),
+ aTable=[[t,t,t],[0,0,0],[0,0,0],[-s*t/6,0,0],[s*t/6,0,0]],
+ // Real symmetric numerical eigensolver for independent trace-norm controls.
+ dist=A=>{let M=A.map(r=>r.map(v=>v[0]));for(let it=0;it<500;it++){
+  let i=0,j=1;for(let k=0;k<M.length;k++)for(let l=k+1;l<M.length;l++)if(Math.abs(M[k][l])>Math.abs(M[i][j])){i=k;j=l;}
+  if(Math.abs(M[i][j])<1e-15)break;
+  let phi=.5*Math.atan2(2*M[i][j],M[j][j]-M[i][i]),c=Math.cos(phi),s=Math.sin(phi),a=M[i][i],b=M[j][j],x=M[i][j];
+  for(let k=0;k<M.length;k++)if(k!==i&&k!==j){let u=M[k][i],v=M[k][j];M[k][i]=M[i][k]=c*u-s*v;M[k][j]=M[j][k]=s*u+c*v;}
+  M[i][i]=c*c*a-2*s*c*x+s*s*b;M[j][j]=s*s*a+2*s*c*x+c*c*b;M[i][j]=M[j][i]=0;
+ }return M.reduce((s,r,i)=>s+Math.abs(r[i]),0)/2},
+ report={strengthCases:0,effectControls:0,coarseControls:0,stock:{}};
+ nearM(effects.reduce(mAdd),I3,'original five-leg instrument complete');
+ let Eexact=[[[1,0,0],[0,0,0],[0,0,0]],[[0,0,0],[0,1/2,0],[0,0,0]],[[0,0,0],[0,0,0],[0,0,1/3]],[[0,0,0],[0,1/4,1/6],[0,1/6,1/9]],[[0,0,0],[0,1/4,-1/6],[0,-1/6,5/9]]];
+ for(let l=0;l<5;l++){
+  nearM(effects[l],Eexact[l].map(r=>r.map(v=>C(v))),'exact original S outcome effect');
+  for(let p=0;p<3;p++)near(inner(mv(blocks[p],z),mv(effects[l],mv(blocks[p],n2)))[0],aTable[l][p],'exact original outcome cross amplitude');
+ }
+ for(let eta of [.125,.25,.5,.75,1]){
+  let k=kap(eta),h=Math.sqrt(k),b=(Math.sqrt(3-8*k)-h)/3,lam=1-3*k,
+   V=I27.map((r,v)=>{let [i,j,p]=dec(v);return I3[0].map((_,d)=>C(h*+(i===d&&j===p)+b*+(i===j&&p===d)))}),
+   psi=adj(V).map(r=>r.map(conj)),a=mv(U,tk(psi[1],n2)),bb=mv(U,tk(psi[2],z)),
+   da=I9[0].map((_,i)=>C(i%4===0?b+h*+(i===4):0)),db=I9[0].map((_,i)=>C(i%4===0?b+h*+(i===8):0)),
+   A0=mSc(out(I9[3],I9[6]),k),A1=mSc(out(da,I9[7]),h),A2=mSc(out(I9[5],db),h),
+   blocksT=[A0,A1,A2],
+   unT=herm(redT(a,bb)),unP=herm(redP(a,bb)),
+   D=(v)=>absGamma*(k*Math.abs(v[0])+h*Math.sqrt((1-2*k)*(v[1]**2+v[2]**2)+2*Math.abs(v[1]*v[2])*Math.sqrt(k*(2-5*k)))),
+   df0=D([t,t,t]),delta=absGamma*k*s*t/6,ft=[],fp=[],probs=[],ds=[];
+  near(norm(da),1-2*k,'actual diagonal token vector norm');
+  near(norm(db),1-2*k,'actual diagonal token vector norm');
+  near(inner(da,db)[0],lam,'old diagonal token vectors overlap');
+  near(dist(unT),df0,'independently diagonalized actual token phase contrast');
+  near(dist(unP),absGamma*lam,'actual written pointer cross contrast');
+  for(let l=0;l<5;l++){
+   let S=tens(I27,K[l]),aa=mv(S,a),b1=mv(S,bb),T=herm(redT(aa,b1)),R=herm(redP(aa,b1)),prob=9/14*norm(aa)+5/14*norm(b1),expected=herm(blocksT.map((m,i)=>mSc(m,aTable[l][i])).reduce(mAdd));
+   near(inner(aa,b1)[0],0,'old S outcome probability blind to original relative phase');
+   nearM(T,expected,'exact original token phase difference conditioned on this receiver leg');
+   nearM(R,l===0?unP:mSc(unP,0),'old pointer phase contrast entirely in native anchor flag');
+   near(dist(T),D(aTable[l]),'independent trace norm on actual token outcome');
+   ft.push(T);fp.push(R);probs.push(prob);ds.push(D(aTable[l]));report.effectControls++;
+  }
+  near(probs.reduce((x,y)=>x+y),1,'all original outcomes retained, no selected branch');
+  nearM(ft.reduce(mAdd),unT,'ignoring original receiver result cancels signed phase gains');
+  nearM(fp.reduce(mAdd),unP,'unread receiver cannot alter pointer marginal');
+  nearM(ft[3],mSc(ft[4],-1),'two final original outcomes carry exactly opposite difference');
+  nearM(ft[0],unT,'original anchor flag carries all original unflagged token difference');
+  let total=ds.reduce((a,b)=>a+b);near(total,df0+2*delta,'all-outcome token trace distance exact improvement');
+  near(fp.map(dist).reduce((a,b)=>a+b),dist(unP),'flag alone cannot improve old pointer phase access');
+  // Every binary deterministic coarse outcome map, including trivial all/none.
+  let optimal=[];
+  for(let mask=0;mask<32;mask++){
+   let g0=mSc(unT,0),g1=mSc(unT,0);
+   for(let l=0;l<5;l++){if(mask&(1<<l))g1=mAdd(g1,ft[l]);else g0=mAdd(g0,ft[l]);}
+   let optimum=(((mask>>3)&1)!==(mask&1))&&(((mask>>3)&1)!==((mask>>4)&1)),d=dist(g0)+dist(g1);
+   near(d,optimum?total:df0,'binary retention flag exactly separates opposite phase contribution');
+   if(optimum)optimal.push(mask);
+   report.coarseControls++;
+  }
+  near(optimal.length,8,'eight binary partitions retain all enhancement including label complements');
+  near(probs.map(p=>p*df0).reduce((a,b)=>a+b),df0,'independent shuffled flag cannot improve token distinguishability');
+  // Matched omitted original U, same full writer and same complete event.
+  let nA=tk(psi[1],n2),nB=tk(psi[2],z),om=[];
+  for(let l=0;l<5;l++){let S=tens(I27,K[l]),aa=mv(S,nA),bb=mv(S,nB);om.push(herm(redT(aa,bb)));}
+  nearM(om[0],unT,'without old receiver U original anchor flag gives base token distinction');
+  for(let l=1;l<5;l++)nearM(om[l],mSc(unT,0),'without old receiver U complementary flags carry no original cross phase');
+  if(eta===.5){
+   near(df0,(2+Math.sqrt(43))/168,'earlier original token contrast');
+   near(2*delta,Math.sqrt(2)/1008,'exact additional native outcome-record contrast');
+   near(dist(unP),Math.sqrt(3)/8,'earlier original pointer contrast');
+   report.stock={probs,perOutcome:ds,conditional:ds.map((x,i)=>x/probs[i]),unflagged:df0,flagged:total,gain:2*delta,relativeGain:2*delta/df0,binaryMasks:optimal,pointer:dist(unP)};
+  }
+  report.strengthCases++;
+ }
+ counts.archivedOutcomePhaseRetention=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
