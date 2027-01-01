@@ -1616,3 +1616,118 @@ These statements characterize the old read of the conditional joint block, not a
 **Next:** the original second coherent record contains the exact source distinction in the otherwise wrong-source beta/B branch. Test the actual old operations on that T2/P relationship, especially the original second writer's own range and scalar projectors, using the original next recontact and unchanged earlier T1 rather than a new T2-conditioned gate or chosen q. Does one of those existing relationships cause a source-dependent old outcome or change without invoking an extra read or source label? Distinguish actual full joint correlations from a conditional beta/B diagnostic; test quiet source and matched-marginal controls. If action on T2 is merely possible, identify the exact unsupported invocation rather than mistaking its retained information for a physical actor.
 
 **Verification:** initial standalone 16,976 assertions PASS and full candidate replay 9,950,831 assertions PASS (maximum residual 1.7053025658242404e-13); extended standalone including receiver-inclusive CP bounds 17,001 assertions PASS (maximum residual 2.220446049250313e-16). The verification program extends the initial full replay by 25 checks. Exact historical coefficient basis, coherent source columns for four first strengths, both branches of original unread face, arbitrary source covariance, exact third-write coherent B subblock, old read density and sharp local quiet floor tested, including general joint P/S controls. Immutable extended full verifier replay recorded in the historical connection map. Numerical controls are not a replay of the original Python runtime.
+
+
+## §143 — Existing record recontact returns a portion of the original source to the pointer while preserving the complete joint source
+
+2027-01-01 UTC | Independent mathematical continuation, not independent peer review. §142 located the exact original source in the coherent second record T2 in a component where the first retained record T1 fails the local quiet/active test. The next question is whether an existing operation uses that actual T2 information to change another original relationship, without a supplied source label, selected q, new state, or a new interaction generator. We test the original joint range face of [PR342 intact-record reactivation](https://github.com/proteinfoldingengine/WetLabEngine/blob/4db5d452cd7e3affdcfc235a29eff84c98a7b6e8/ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation/README.md), blob 86e598cea1aa66946fcd89c6b00979f66f732866, using the original [atomic_actualization.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/atomic_actualization.py), blob 3861dcad6b21d5f29a2888603fa94bb32e6d3c2c. The first and second coherent writers are exactly [PR358 paired.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), blob 22344bc87078f992bade8ed5ead9e297a0d144b9. Use the original [PR365 raw source and complete five-leg receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), blob 288277a5e2e6e2054342d177aa748f68d029cc7d, and [PR367 repeated stock writer and U](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6. PR342 defines and applies a range face to its own record/carrier in a conditional experiment; the original reduced PR367 caller does not keep T2 and does not invoke this phase-independent joint face. The present composition is a conditional test of the inherited operation, not an assertion that the old runtime executes it.
+
+### 1. The next original writer makes the previously retained T2 range relationship available
+
+From §142 let rho denote the original source density on the x/u code, W|d>=e_d=op(E_dz) for d=x,u, and beta=op(E_zx) on T1. The exact beta block after the first old joint face F_s on T1/P is
+
+    b_s (W rho W†)_T2⊗|beta,x,z><beta,x,z|_(T1,P,S),
+    b_s=2s kappa1 kappa2 lambda1².
+
+The already-existing second U sends its target S=z to v=U_x z while leaving the pointer P=x. Let V2 be the actual stock second writer (kappa2=1/24, lambda2=7/8), and let Pi2=V2 V2† denote its own original joint range face on T2×P. The particular input T2/P component e_d⊗x is outside that range:
+
+    V2†(e_d⊗|j>) = sqrt(kappa2) delta_(j,z) |d>,
+    for d=x,u and every original pointer coordinate j.
+
+It follows directly from the original vectorized token coefficients: e_d is the off-diagonal coordinate E_dz of V2|d>, and no other block matches it. Both original pure source alternatives and all their coherent superpositions are exactly dark to Pi2 on the actual beta block at P=x. A second old joint face on T2/P at this boundary is therefore the identity on that block for every strength.
+
+Invoke one more original stock pointer write with kappa3=1/24 and lambda3=7/8, retaining the preexisting T1 and T2 but ignoring only the newly written T3 for now. This is again the actual original fixed unread writer law, not a new source filter. The same compressed beta block now factorizes on T2/P/S as
+
+    b_s X(rho)⊗|v><v|_S,
+    X(rho)=W rho W†⊗tau,
+    tau=lambda3 |x><x|+kappa3 I_P.
+
+Using the contraction above, the original T2 range now has exactly
+
+    Tr(Pi2 X(rho))=kappa2 kappa3
+
+in the normalized beta block, for every original source density. The newly available original range relationship arises from the old write, with no selected q or separate source-control bit. However occupancy by itself is not execution of the joint face. This is the same distinction as §§139–140, now on the second original record which actually carries the complete source information.
+
+### 2. The original unread T2 range face returns a scaled copy of the source distinction to the current pointer
+
+Test the identical original minimal-face-path operation on Pi2, with strength t in [0,1]. Sum both outcomes, as originally defined, with no selection. At density level it is
+
+    F_t(X)=X−t(Pi2 X+X Pi2)+2t Pi2 X Pi2.
+
+For the actual product inside the beta block, the V2 contraction above gives the following exact identities:
+
+    Pi2 X Pi2 = kappa2 kappa3 V2 rho V2†,
+    Pi2 X = sqrt(kappa2) kappa3 V2 rho R_z†,
+
+where R_z|d>=e_d⊗z. In particular the T2 trace of Pi2 X is kappa2 kappa3 |z><z| (Tr rho=1), since tracing the second token selects exactly its e_d component. The T2 trace of the quadratic term is kappa2 kappa3 D2(rho), where D2 is the original stock channel extended to the embedded x/u source. Thus the normalized beta component's actual pointer density after the old T2 range operation is exactly
+
+    rho_P' = tau + r [ D2(rho) − |z><z| ],
+    r = 2t kappa2 kappa3,
+    D2(rho)=lambda2 rho+kappa2 I.
+
+The unnormalized contribution to the whole original pointer state is b_s times this density. This equation holds for every allowed original source coherence. Before the operation the pointer tau was completely source-independent in this beta component; afterwards for any two original source densities rho,sigma,
+
+    rho_P'(rho)−rho_P'(sigma) = r lambda2 (rho−sigma),
+    D_tr(rho_P'(rho),rho_P'(sigma)) = r lambda2 D_tr(rho,sigma).
+
+The complete original complex source distinction is returned to the current pointer in a uniformly scaled form by the existing T2/P range relationship, with no copied source label or selected read. At t=1 and stock kappa2=kappa3=1/24, r lambda2=7/2304≈0.00303819444. Quiet x and active u, completely identical before in this beta component's pointer, are now distinguishable there by that exact trace distance; their unnormalized contribution to the original pointer difference is 175/14155776≈0.00001236244 at b_s=25/6144. The off-diagonal logical matrix unit |x><u| returns with exactly the same coefficient, not just a classical population contrast.
+
+This is a conditional source-dependent physical-output law under an existing mathematical interaction, not mere existence of information in a record. It does not establish the native occurrence of that interaction or a quiet-source rule: the change of P=u population from tau is r kappa2 for the pure x source and r(lambda2+kappa2) for the pure u source, so their ratio is still 1/22. The operation redistributes source information and produces distinct effects, but both source alternatives react. We have not derived the exact source-selective exchange of §139.
+
+An existing read can statistically recognize the returned distinction: for the stock weak pointer-ray effect E(q)=(I+3Q_q)/2, the complete read density difference on the normalized beta component is (3/2)r lambda2 <q|(rho−sigma)|q>. This uses the original qutrit pointer-read effect and does not choose a ray. The same Haar separation of z modulus and the x/u direction as in §142 gives TV=(r lambda2/4)D_tr(rho,sigma), since E(1−|q_z|²)=2/3 and the Bloch sphere mean of |(r_src−s_src)·n| is ||r_src−s_src||/2. At stock and t=1 the factor is 7/9216. The bin |q_u|²>|q_x|² obtains that exact difference for the x/u alternatives. Again this is the mathematical contribution of the beta block to the old read, not a separately invoked beta measurement.
+
+### 3. Exact joint preservation accompanies the source return; no added record is required
+
+The state X(rho) has a two-dimensional source code in each of three existing pointer coordinates. Let R_j|d>=e_d⊗j for j=x,u,z. V2 maps the original x/u source code isometrically to its own range, with V2† R_z=√kappa2 I and V2† R_x=V2† R_u=0. Define another isometric column embedding on the already available T2/P space,
+
+    J=(R_z−sqrt(kappa2)V2)/sqrt(1−kappa2).
+
+The four embeddings R_x,R_u,V2,J have pairwise orthogonal ranges on the original two-dimensional code. This follows from their exact contractions, not a newly introduced fourth subsystem. Indeed R_z=√kappa2 V2+√(1−kappa2)J. Pi2 acts as identity on V2 and zero on the other three. In the sector order (R_x,R_u,V2,J), F_t(X(rho)) is exactly the image of Q_t⊗rho under the isometry given by these four column embeddings, where
+
+    Q_t = diag(lambda3+kappa3, kappa3) direct_sum
+          kappa3 [[kappa2, (1−t)sqrt(kappa2(1−kappa2))],
+                   [(1−t)sqrt(kappa2(1−kappa2)), 1−kappa2]].
+
+Q_t is positive and trace one for every t∈[0,1], independent of rho. Its lower block determinant is kappa3² kappa2(1−kappa2)(2t−t²); its rank changes from one to two when t moves from zero to any positive strength. Thus the joint conditional state has rank 3 rank(rho) at t=0 and 4 rank(rho) at t>0, all within the existing record/carrier Hilbert space. Crucially the source factor remains exactly rho:
+
+    D_tr(F_t(X(rho)), F_t(X(sigma))) = D_tr(rho,sigma).
+
+This is a lossless source encoding in the complete old T2/P relationship, even with both old face outcomes ignored. It does not mean the reduced T2 still holds a full independent copy after the pointer gains that source distinction. Indeed tracing P gives
+
+    rho_T2'=(1−r) W rho W† + r D2_complement(rho),
+
+where D2_complement(rho)=Tr_P(V2 rho V2†) is the original complementary writer channel. On the W-code sector the complementary channel has weight kappa2 W rho W†; on its orthogonal complement, the pure x/u sources have the distinct off-diagonal token vectors sqrt(kappa2)op(E_xu),sqrt(kappa2)op(E_ux) and diagonal token vectors t_(x,x),t_(u,u). The latter have squared norms 1−2kappa2 and overlap lambda2. The difference of their two rank-one projectors has trace distance sqrt((1−2kappa2)^2−lambda2²). Adding the orthogonal off-diagonal contribution, the T2 marginal distance for the two pure alternatives is exactly
+
+    D_T2' = 1 − r [1−2kappa2−sqrt((1−2kappa2)^2−lambda2²)].
+
+This factor applies uniformly to every difference of source densities: diagonalize their traceless two-by-two difference by a unitary fixing z; the original covariant V2 and W embedding conjugate the T2 output accordingly and preserve its trace norm. For stock and full t=1,
+
+    original joint T2/P trace-distance factor = 1,
+    retained T2-only factor = 1−(22−sqrt(43))/6912 ≈ 0.9977658331,
+    new P-only factor = 7/2304 ≈ 0.0030381944.
+
+The exact old record loses a small portion of its standalone source distinction as the old pointer gains a source-dependent distinction; the complete relationship retains everything. Distances on the two separate margins need not add to the joint distance. No extra record has been added by the second joint face; its four sector coordinates are subspaces of the existing T2/P space. The beta weight itself remains b_s and is unchanged, since the second joint face and subsequent receiver operations never act on T1.
+
+### 4. Complete old output controls: local restoration on this block is not overall amplification
+
+Pi_beta acts only on T1, and every operation just tested acts on T2,P or P,S. All final old pointer/receiver effects therefore commute with Pi_beta. The beta contribution is an exact additive contribution to the original complete outcome law, without any intervening beta read. In particular the old remaining U and the five original S flag effects give the exact change contributed by this component:
+
+    Delta p_l(beta) = b_s r Tr[(I_P⊗E_l) U ([D2(rho)−|z><z|]⊗|v><v|) U†].
+
+The old S-only receiver sees the source population contributions here, not the off-diagonal source phase (tracing P kills it). We verified the complete original coherent source state, summing both original first-face outcomes, all subsequent original third-write Kraus indices and both original second-face outcomes. At the matched raw source and s=t=1, the beta component adds the exact formula above (numerically +0.00000261639044 to old K0); in the complete original receiver state K0 actually decreases from 0.3587784411 to 0.3482609862. Likewise the complete old pointer's pure-x/pure-u trace distance falls from ~0.3875773215 to ~0.3489472292; its full logical cross-matrix-unit coefficient falls from ~0.3250268309 to ~0.2994613806. These are numerical controls on the actual old matched source, not a general bound on arbitrary other inputs.
+
+Consequently it would be misleading to claim that the entire existing system's direct readout becomes better because a correct source distinction is returned in one precisely defined retained component. Its smaller beta component has the exact uniform source-return law while other components change too; the actual full output differs by source but loses some pointer-only visibility in this particular old composition. This is why the complete outcome law and source-specific controls matter. The source-independent component of §141, the full coherent source retention of §142, and the source-specific return proved here are related, but not interchangeable claims.
+
+**Global unitary preservation control.** The historical four projector-phase values 1,i,−1,−i in PR358 (the phase-on-existing-range construction already examined in §§121–124) give the same conditional range-phase type R_a=I+(a−1)Pi2, |a|=1, on this existing T2/P range. We test these old phase choices as conditional controls, not as native invocations. Each is exactly unitary on the entire original space, including all other retained factors. Because the partial traces of Pi2 X are Hermitian for the displayed beta block, the same reduced-state return identities hold with r replaced by 2(1−Re a) kappa2 kappa3. The four-sector state has the identical source factor rho with its lower sector coherence multiplied by a instead of (1−t); it therefore has rank three in the sector factor, as expected for a unitary rather than an unread face. The choices 1,±i,−1 give respectively no return, the same pointer return as the full unread face, and twice that pointer return. All preserve the entire joint quantum information globally under this conditional unitary implementation. Thus insisting on global reversible information preservation does not compel the nonzero return either. A rule selecting a nontrivial phase/face is still required, and is precisely what must be derived rather than added.
+
+### 5. The first-actor requirement remains open
+
+There is now an exact constructive chain inside the original mathematical relationships: first original recontact makes a prior relation available (§139); an original joint face acts back on its first token without selected q yet produces a wrong-source local block (§141); the source is exactly retained in the second original token in that block (§142); another actual original stock write opens the second token's own historical range relationship, and its original unread joint face transfers source distinction back to the pointer without losing joint source information (§143).
+
+But t=0 is still a member of the original minimal-face-path family. It gives the same joint source distinguishability and satisfies the same original sector geometry without any source return. Every positive t yields the scaled return, whereas no inherited preservation condition inspected so far forces t>0. This is the exact remaining distinction: preservation of complete information permits source-dependent redistribution, but on this interface does not compel it. The old faces and writer calls remain supplied invocations; there is no first physical action, intrinsic trigger, externally validated physical law, or emergent time established.
+
+**Premise ledger:** INHERITED: original V1/V2 and coherent coefficient basis, historical PR342 unread range face on its own writer/record, PR365 old source/target/receiver, PR367 stock unread write and U. DERIVED: dark-to-open actual T2 range weight kappa2 kappa3 after old third write; exact source-return channel on existing pointer in beta component, old complete Haar weak-read contrast, exact four-sector source factorization and full joint preservation, offset source-state factor and reduced T2/pointer visibility tradeoff, exact additive beta flag law and complete original numerical adverse controls; exact original phase-type global-unitary preservation/idle controls. SUPPLIED: source and actual old calls, coherent record custody; first and second old joint face invocation at stated boundaries and strengths; actual read when comparing probabilities. Beta block used only as additive mathematical decomposition. NOT_DERIVED: that native informational relationships demand either range face or choose a nonzero strength, correct exchange quiet rule, actual native first physical event. No new source-control operator or selected q was required for the conditional returned distinction.
+
+**Next:** can the original existing relationships between T2 range availability, returned P information and jointly preserved source forbid the idle t=0 choice by an independently inherited relational requirement? Do not add a rule that the system must return information. Search the original accepted preservation/compatibility predicates and original operation caller for a constraint that failure to act would violate. Test the actual idle model and the nonzero old operation under precisely the same original predicates. Preserve the exact source-specific route even if native timing/invocation remains underdetermined; do not infer compulsory action from the presence of a source instruction encoded in a record.
+
+**Verification:** initial standalone 25,693 assertions PASS and full candidate 9,976,549 assertions PASS (maximum residual 1.7053025658242404e-13); extended standalone including four original phase-type unitary controls 57,733 assertions PASS (maximum residual 3.9968028886505635e-15). Exact complete coherent source matrix units, both original joint face branches, all third-write Kraus indices, all five original receiver effects, beta additive contribution, four-sector factorization and covariance-based source-distance formula, full-output adverse controls. Immutable extended full replay recorded separately in the historical connection map. Numerical matrix checks do not constitute original historical runtime replay or independent review.
