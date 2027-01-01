@@ -1,0 +1,967 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "i": 0,
+      "j": 1,
+      "mode": "pp",
+      "A": {
+        "survival": "10865/139968",
+        "conditional": "17409/21730",
+        "joint": "5803/93312",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "10865/139968",
+        "conditional": "17409/21730",
+        "joint": "5803/93312",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 0,
+      "i": 0,
+      "j": 1,
+      "mode": "np",
+      "A": {
+        "survival": "41/15552",
+        "conditional": "57/82",
+        "joint": "19/10368",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "41/15552",
+        "conditional": "57/82",
+        "joint": "19/10368",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 0,
+      "i": 0,
+      "j": 1,
+      "mode": "up",
+      "A": {
+        "survival": "5617/69984",
+        "conditional": "8961/11234",
+        "joint": "2987/46656",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "5617/69984",
+        "conditional": "8961/11234",
+        "joint": "2987/46656",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 0,
+      "i": 0,
+      "j": 1,
+      "mode": "uu",
+      "A": {
+        "survival": "2993/34992",
+        "conditional": "4737/5986",
+        "joint": "1579/23328",
+        "returnComplementWeight": "1/4"
+      },
+      "B": {
+        "survival": "2993/34992",
+        "conditional": "4737/5986",
+        "joint": "1579/23328",
+        "returnComplementWeight": "1/4"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 0,
+      "i": 0,
+      "j": 2,
+      "mode": "pp",
+      "A": {
+        "survival": "22645/314928",
+        "conditional": "7041/9058",
+        "joint": "11735/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "22645/314928",
+        "conditional": "7041/9058",
+        "joint": "11735/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 0,
+      "i": 0,
+      "j": 2,
+      "mode": "np",
+      "A": {
+        "survival": "1073/157464",
+        "conditional": "1857/2146",
+        "joint": "619/104976",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "1073/157464",
+        "conditional": "1857/2146",
+        "joint": "619/104976",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 0,
+      "i": 0,
+      "j": 2,
+      "mode": "up",
+      "A": {
+        "survival": "24791/314928",
+        "conditional": "38919/49582",
+        "joint": "12973/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "24791/314928",
+        "conditional": "38919/49582",
+        "joint": "12973/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 0,
+      "i": 0,
+      "j": 2,
+      "mode": "uu",
+      "A": {
+        "survival": "26267/314928",
+        "conditional": "40971/52534",
+        "joint": "13657/209952",
+        "returnComplementWeight": "2/9"
+      },
+      "B": {
+        "survival": "26267/314928",
+        "conditional": "40971/52534",
+        "joint": "13657/209952",
+        "returnComplementWeight": "2/9"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 1,
+      "i": 1,
+      "j": 0,
+      "mode": "pp",
+      "A": {
+        "survival": "10865/139968",
+        "conditional": "17409/21730",
+        "joint": "5803/93312",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "10865/139968",
+        "conditional": "17409/21730",
+        "joint": "5803/93312",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 1,
+      "i": 1,
+      "j": 0,
+      "mode": "np",
+      "A": {
+        "survival": "41/15552",
+        "conditional": "57/82",
+        "joint": "19/10368",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "41/15552",
+        "conditional": "57/82",
+        "joint": "19/10368",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 1,
+      "i": 1,
+      "j": 0,
+      "mode": "up",
+      "A": {
+        "survival": "5617/69984",
+        "conditional": "8961/11234",
+        "joint": "2987/46656",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "5617/69984",
+        "conditional": "8961/11234",
+        "joint": "2987/46656",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 1,
+      "i": 1,
+      "j": 0,
+      "mode": "uu",
+      "A": {
+        "survival": "2993/34992",
+        "conditional": "4737/5986",
+        "joint": "1579/23328",
+        "returnComplementWeight": "1/6"
+      },
+      "B": {
+        "survival": "697/7776",
+        "conditional": "1113/1394",
+        "joint": "371/5184",
+        "returnComplementWeight": "1/6"
+      },
+      "conditionalGap": "-360/50881",
+      "jointGap": "-181/46656"
+    },
+    {
+      "index": 1,
+      "i": 1,
+      "j": 2,
+      "mode": "pp",
+      "A": {
+        "survival": "13817/314928",
+        "conditional": "21513/27634",
+        "joint": "7171/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "13817/314928",
+        "conditional": "21513/27634",
+        "joint": "7171/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 1,
+      "i": 1,
+      "j": 2,
+      "mode": "np",
+      "A": {
+        "survival": "164/19683",
+        "conditional": "33/41",
+        "joint": "44/6561",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "164/19683",
+        "conditional": "33/41",
+        "joint": "44/6561",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 1,
+      "i": 1,
+      "j": 2,
+      "mode": "up",
+      "A": {
+        "survival": "16441/314928",
+        "conditional": "25737/32882",
+        "joint": "8579/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "16441/314928",
+        "conditional": "25737/32882",
+        "joint": "8579/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 1,
+      "i": 1,
+      "j": 2,
+      "mode": "uu",
+      "A": {
+        "survival": "19393/314928",
+        "conditional": "29841/38786",
+        "joint": "9947/209952",
+        "returnComplementWeight": "8/27"
+      },
+      "B": {
+        "survival": "21689/314928",
+        "conditional": "34185/43378",
+        "joint": "11395/209952",
+        "returnComplementWeight": "8/27"
+      },
+      "conditionalGap": "-191808/10258897",
+      "jointGap": "-181/26244"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 0,
+      "mode": "pp",
+      "A": {
+        "survival": "119021/1259712",
+        "conditional": "184881/238042",
+        "joint": "61627/839808",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "104141/1259712",
+        "conditional": "163533/208282",
+        "joint": "54511/839808",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "-105084486/12394965961",
+      "jointGap": "593/69984"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 0,
+      "mode": "np",
+      "A": {
+        "survival": "1325/1259712",
+        "conditional": "57/106",
+        "joint": "475/839808",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "845/1259712",
+        "conditional": "129/130",
+        "joint": "559/839808",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "-1566/3445",
+      "jointGap": "-7/69984"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 0,
+      "mode": "up",
+      "A": {
+        "survival": "60173/629856",
+        "conditional": "93153/120346",
+        "joint": "31051/419904",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "52493/629856",
+        "conditional": "82605/104986",
+        "joint": "27535/419904",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "-40355118/3158661289",
+      "jointGap": "293/34992"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 0,
+      "mode": "uu",
+      "A": {
+        "survival": "64273/629856",
+        "conditional": "99753/128546",
+        "joint": "33251/419904",
+        "returnComplementWeight": "25/171"
+      },
+      "B": {
+        "survival": "26669/314928",
+        "conditional": "42141/53338",
+        "joint": "14047/209952",
+        "returnComplementWeight": "13/333"
+      },
+      "conditionalGap": "-24107868/1714096637",
+      "jointGap": "191/15552"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 1,
+      "mode": "pp",
+      "A": {
+        "survival": "13817/314928",
+        "conditional": "21513/27634",
+        "joint": "7171/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "208301/5038848",
+        "conditional": "319917/416602",
+        "joint": "106639/3359232",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "30443112/2878094917",
+      "jointGap": "2699/1119744"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 1,
+      "mode": "np",
+      "A": {
+        "survival": "164/19683",
+        "conditional": "33/41",
+        "joint": "44/6561",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "41093/5038848",
+        "conditional": "633/754",
+        "joint": "22999/3359232",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "-1071/30914",
+      "jointGap": "-157/1119744"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 1,
+      "mode": "up",
+      "A": {
+        "survival": "16441/314928",
+        "conditional": "25737/32882",
+        "joint": "8579/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "124697/2519424",
+        "conditional": "194457/249394",
+        "joint": "64819/1679616",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "6129576/2050143377",
+      "jointGap": "1271/559872"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 1,
+      "mode": "uu",
+      "A": {
+        "survival": "21689/314928",
+        "conditional": "34185/43378",
+        "joint": "11395/209952",
+        "returnComplementWeight": "64/171"
+      },
+      "B": {
+        "survival": "153037/2519424",
+        "conditional": "250701/306074",
+        "joint": "83567/1679616",
+        "returnComplementWeight": "109/333"
+      },
+      "conditionalGap": "-102942072/3319219493",
+      "jointGap": "2531/559872"
+    },
+    {
+      "index": 9,
+      "i": 2,
+      "j": 0,
+      "mode": "pp",
+      "A": {
+        "survival": "26645/314928",
+        "conditional": "4071/5329",
+        "joint": "6785/104976",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "26645/314928",
+        "conditional": "4071/5329",
+        "joint": "6785/104976",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 9,
+      "i": 2,
+      "j": 0,
+      "mode": "np",
+      "A": {
+        "survival": "73/157464",
+        "conditional": "3/4",
+        "joint": "73/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "73/157464",
+        "conditional": "3/4",
+        "joint": "73/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 9,
+      "i": 2,
+      "j": 0,
+      "mode": "up",
+      "A": {
+        "survival": "26791/314928",
+        "conditional": "40929/53582",
+        "joint": "13643/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "26791/314928",
+        "conditional": "40929/53582",
+        "joint": "13643/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 9,
+      "i": 2,
+      "j": 0,
+      "mode": "uu",
+      "A": {
+        "survival": "27083/314928",
+        "conditional": "41367/54166",
+        "joint": "13789/209952",
+        "returnComplementWeight": "1/63"
+      },
+      "B": {
+        "survival": "27083/314928",
+        "conditional": "41367/54166",
+        "joint": "13789/209952",
+        "returnComplementWeight": "1/63"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 9,
+      "i": 2,
+      "j": 1,
+      "mode": "pp",
+      "A": {
+        "survival": "14273/314928",
+        "conditional": "21249/28546",
+        "joint": "787/23328",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "14273/314928",
+        "conditional": "21249/28546",
+        "joint": "787/23328",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 9,
+      "i": 2,
+      "j": 1,
+      "mode": "np",
+      "A": {
+        "survival": "545/78732",
+        "conditional": "9/10",
+        "joint": "109/17496",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "545/78732",
+        "conditional": "9/10",
+        "joint": "109/17496",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 9,
+      "i": 2,
+      "j": 1,
+      "mode": "up",
+      "A": {
+        "survival": "16453/314928",
+        "conditional": "25173/32906",
+        "joint": "2797/69984",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "16453/314928",
+        "conditional": "25173/32906",
+        "joint": "2797/69984",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 9,
+      "i": 2,
+      "j": 1,
+      "mode": "uu",
+      "A": {
+        "survival": "23429/314928",
+        "conditional": "5091/6694",
+        "joint": "11879/209952",
+        "returnComplementWeight": "1744/4599"
+      },
+      "B": {
+        "survival": "23429/314928",
+        "conditional": "5091/6694",
+        "joint": "11879/209952",
+        "returnComplementWeight": "1744/4599"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 10,
+      "i": 0,
+      "j": 1,
+      "mode": "pp",
+      "A": {
+        "survival": "8225/139968",
+        "conditional": "15201/16450",
+        "joint": "563/10368",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "8225/139968",
+        "conditional": "15201/16450",
+        "joint": "563/10368",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 10,
+      "i": 0,
+      "j": 1,
+      "mode": "np",
+      "A": {
+        "survival": "1249/139968",
+        "conditional": "1/2",
+        "joint": "1249/279936",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "1249/139968",
+        "conditional": "1/2",
+        "joint": "1249/279936",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 10,
+      "i": 0,
+      "j": 1,
+      "mode": "up",
+      "A": {
+        "survival": "1579/23328",
+        "conditional": "8225/9474",
+        "joint": "8225/139968",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "1579/23328",
+        "conditional": "8225/9474",
+        "joint": "8225/139968",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 10,
+      "i": 0,
+      "j": 1,
+      "mode": "uu",
+      "A": {
+        "survival": "2993/34992",
+        "conditional": "4737/5986",
+        "joint": "1579/23328",
+        "returnComplementWeight": "1249/5986"
+      },
+      "B": {
+        "survival": "2993/34992",
+        "conditional": "4737/5986",
+        "joint": "1579/23328",
+        "returnComplementWeight": "1249/5986"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 10,
+      "i": 0,
+      "j": 2,
+      "mode": "pp",
+      "A": {
+        "survival": "26645/314928",
+        "conditional": "4071/5329",
+        "joint": "6785/104976",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "26645/314928",
+        "conditional": "4071/5329",
+        "joint": "6785/104976",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 10,
+      "i": 0,
+      "j": 2,
+      "mode": "np",
+      "A": {
+        "survival": "73/157464",
+        "conditional": "3/4",
+        "joint": "73/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "73/157464",
+        "conditional": "3/4",
+        "joint": "73/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 10,
+      "i": 0,
+      "j": 2,
+      "mode": "up",
+      "A": {
+        "survival": "26791/314928",
+        "conditional": "40929/53582",
+        "joint": "13643/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "26791/314928",
+        "conditional": "40929/53582",
+        "joint": "13643/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    },
+    {
+      "index": 10,
+      "i": 0,
+      "j": 2,
+      "mode": "uu",
+      "A": {
+        "survival": "2993/34992",
+        "conditional": "41075/53874",
+        "joint": "41075/629856",
+        "returnComplementWeight": "2/369"
+      },
+      "B": {
+        "survival": "2993/34992",
+        "conditional": "41075/53874",
+        "joint": "41075/629856",
+        "returnComplementWeight": "2/369"
+      },
+      "conditionalGap": "0/1",
+      "jointGap": "0/1"
+    }
+  ],
+  "focus": [
+    {
+      "index": 4,
+      "i": 2,
+      "j": 1,
+      "mode": "pp",
+      "A": {
+        "survival": "13817/314928",
+        "conditional": "21513/27634",
+        "joint": "7171/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "208301/5038848",
+        "conditional": "319917/416602",
+        "joint": "106639/3359232",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "30443112/2878094917",
+      "jointGap": "2699/1119744"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 1,
+      "mode": "np",
+      "A": {
+        "survival": "164/19683",
+        "conditional": "33/41",
+        "joint": "44/6561",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "41093/5038848",
+        "conditional": "633/754",
+        "joint": "22999/3359232",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "-1071/30914",
+      "jointGap": "-157/1119744"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 1,
+      "mode": "up",
+      "A": {
+        "survival": "16441/314928",
+        "conditional": "25737/32882",
+        "joint": "8579/209952",
+        "returnComplementWeight": "0/1"
+      },
+      "B": {
+        "survival": "124697/2519424",
+        "conditional": "194457/249394",
+        "joint": "64819/1679616",
+        "returnComplementWeight": "0/1"
+      },
+      "conditionalGap": "6129576/2050143377",
+      "jointGap": "1271/559872"
+    },
+    {
+      "index": 4,
+      "i": 2,
+      "j": 1,
+      "mode": "uu",
+      "A": {
+        "survival": "21689/314928",
+        "conditional": "34185/43378",
+        "joint": "11395/209952",
+        "returnComplementWeight": "64/171"
+      },
+      "B": {
+        "survival": "153037/2519424",
+        "conditional": "250701/306074",
+        "joint": "83567/1679616",
+        "returnComplementWeight": "109/333"
+      },
+      "conditionalGap": "-102942072/3319219493",
+      "jointGap": "2531/559872"
+    }
+  ],
+  "decoder": {
+    "C": [
+      "0/1",
+      "-44/243",
+      "46/243"
+    ],
+    "D": [
+      "0/1",
+      "-44/243",
+      "46/243"
+    ],
+    "commonSubnormalizedState": [
+      "1936/59049",
+      "-2024/59049",
+      "2116/59049"
+    ],
+    "commonTrace": "4052/59049",
+    "scope": "not binary-only decoder"
+  },
+  "signalIndices": [
+    [
+      "pp",
+      [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    ],
+    [
+      "np",
+      [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    ],
+    [
+      "up",
+      [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    ],
+    [
+      "uu",
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    ]
+  ]
+}
