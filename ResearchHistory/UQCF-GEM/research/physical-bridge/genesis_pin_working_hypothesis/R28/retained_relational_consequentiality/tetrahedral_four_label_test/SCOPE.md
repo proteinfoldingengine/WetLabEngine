@@ -1,0 +1,11 @@
+# Does information require exclusion of a qutrit direction?
+
+Exploratory follow-up for Aaron Spradlin to [#819](https://github.com/proteinfoldingengine/WetLabEngine/pull/819) at a82f43ae67d15deceff9029f77d6af62e11aba30. Working base f37cb7186927de0d9221b2aaf83d525988f8b482. Original qutrit implementation at 6f747e7c2226116e8d8d390c727176a6ff1bb752, history_algebra.py blob 44dfe458bfb620ca219c2351f4d4c5fc1d133613. No numbered-stage, novelty or physical-event claim.
+
+## Prior exploration disclosed
+
+The original labelled projections exclude a direction by definition. The unread carrier map admits very different refinements. Algebra done before this scope suggests that full-rank operators can match the entire pair table, all native one-read TV values, both original history distributions for a further read, or even the maximum one-read TV for that pair in separate constructions. Exploratory calculations include radical formulas for the last two examples. A proposed self-consistency proof uses the reversed-prefix Gram matrix and the channel trace invariant to force the native projectors when the full four-outcome-string table is fixed. Statements about four consecutive outcomes concern their exact joint law, never one actual word or four samples.
+
+## Verification plan
+
+Preserve the original uniform start, qutrit dimension and unread channel. Compare arbitrary four-label completely positive instruments used identically at each position with no extra retained memory. Verify all native words through length four (341 including the empty word), the reversed-prefix matrix for lengths through two, its exact rank and minor, and both transfer identities. Verify the paired full-rank counterexample on all words through length two and its third-step rejection. Check the exact matched and maximal single-read constructions on the named pair, all nine matrix units for full-channel identity, determinants and probability normalizations. Cross-check by separate floating evaluation against the pinned original. Preserve corrections. The algebraic proof, not these finite replays, must cover the arbitrary-instrument claim. No optimization, prescribed missing direction or new physical law is introduced. Do not infer physical execution or a minimal sufficient length from a sufficient upper bound.
