@@ -6199,4 +6199,92 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedThreeLabelClosure=report;
 }
 
+
+ 
+// §130: full original stopped stack and unwhitened existing outcome word effects.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),I2=id(2),z=I3[0],x=I3[1],u=I3[2],s=1/Math.sqrt(2),t=1/Math.sqrt(3),n1=[C(s),C(s),C()],n2=[C(t),C(t),C(t)],
+ Q=[out(z,z),out(n1,n1),out(n2,n2)],P=Q.map(A=>mSub(I3,A)),
+ K=[Q[0],mMul(Q[1],P[0]),mMul(mMul(Q[2],P[1]),P[0]),mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0]),mMul(mMul(mMul(P[0],P[2]),P[1]),P[0])],
+ E=K.map(k=>mMul(dag(k),k)),active=A=>A.slice(1).map(r=>r.slice(1)),M=active(K[4]),
+ tr=A=>A.reduce((s,r,i)=>s+r[i][0],0),trC=A=>A.reduce((s,r,i)=>add(s,r[i]),C()),apply=(A,B)=>mMul(mMul(A,B),dag(A)),sum=A=>A.reduce(mAdd),
+ gram=(v,w)=>v.reduce((a,x,j)=>add(a,mul(x,conj(w[j]))),C()),project=v=>mSc(out(v,v),1/gram(v,v)[0]),
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ rows=[[C(s),C()],[C(),C(t)],[C(-.5),C(-1/3)],...M],
+ H=rows.map(r=>out(r.map(conj),r.map(conj))).reduce(mAdd),G=rows.map(r=>rows.map(w=>sc(gram(r,w),.5)));
+ nearM(M,[[C(.5),C(-1/3)],[C(),C(2/3)]],'original active survivor matrix');
+ nearM(H,I2,'complete actual stopped loss/survivor stack is isometric without whitening');
+ nearM(mMul(G,G),mSc(G,.5),'actual full retained rank-two uniform-prior covariance');
+ const cyc=(A,i,j,k)=>mul(mul(A[i][j],A[j][k]),A[k][i]),
+ quad=(A,i,j,k,l)=>mul(mul(A[i][j],A[j][k]),mul(A[k][l],A[l][i]));
+ near(cyc(G,2,3,4)[0],-5/5832,'unwhitened cycle through actual survivor coordinates');
+ near(cyc(G,1,3,4)[0],1/486,'positive dependent survivor triangle');
+ // The real four-row cycle is present without a separate coherent stack read:
+ // actual first three loss effects and original K4 then K1, K2 effect.
+ const A=active(E[1]),B=active(E[2]),C3=active(E[3]),D=active(mMul(mMul(dag(K[4]),E[1]),K[4])),F=active(mMul(mMul(dag(K[4]),E[2]),K[4])),
+ fa=mSc(A,1/tr(A)),fb=mSc(B,1/tr(B)),fc=mSc(C3,1/tr(C3)),fd=mSc(D,1/tr(D)),ff=mSc(F,1/tr(F));
+ nearM(A,[[C(.5),C()],[C(),C()]],'actual first loss effect A');
+ nearM(B,[[C(),C()],[C(),C(1/3)]],'actual first loss effect B');
+ nearM(C3,[[C(1/4),C(1/6)],[C(1/6),C(1/9)]],'actual third loss effect C');
+ nearM(D,[[C(1/8),C(-1/12)],[C(-1/12),C(1/18)]],'actual K4 then K1 original word effect D');
+ nearM(F,[[C(),C()],[C(),C(4/27)]],'actual K4 then K2 original word effect E');
+ nearM(ff,fb,'fifth coordinate same normalized effect as B');
+ nearM(mAdd(fa,fb),I2,'first two normalized effect rays are orthogonal complete plane');
+ for(let v of [fc,fd]){near(tr(mMul(fa,v)),9/13,'effect ray squared x component');near(tr(mMul(fb,v)),4/13,'effect ray squared u component');}
+ near(tr(mMul(fc,fd)),25/169,'matched pair overlap exactly extremal difference');
+ near(tr(mMul(mMul(fb,fc),fd)),-20/169,'negative invariant triangle of actual old word effects');
+ near(tr(mMul(mMul(fa,fc),fd)),45/169,'positive invariant triangle of actual old word effects');
+ near(tr(mMul(mMul(mMul(fa,fc),fb),fd)),-36/169,'negative invariant quadrilateral of actual old word effects');
+ near(tr(mMul(mMul(B,C3),D)),-5/1944,'actual unnormalized word effect triangle');
+ near(tr(mMul(mMul(mMul(A,C3),B),D)),-1/432,'actual unnormalized word effect quad');
+ nearM(mAdd(C3,mSc(D,2)),[[C(.5),C()],[C(),C(2/9)]],'opposite phase roles cancel in weighted total');
+ nearM(mSub(C3,mSc(D,2)),[[C(),C(1/3)],[C(1/3),C()]],'existing word probability difference exactly isolates original coherence');
+ // Complete two-call word outcomes, not heralded conditioning on first survivor.
+ const all=A=>K.map(k=>apply(k,A)),p=A=>all(A).map(tr),
+ report={densityCases:0,depthControls:0,phaseGauge:0,sourceCycles:[cyc(G,2,3,4)[0],cyc(G,1,3,4)[0]],triangle:[-20/169,45/169],quad:-36/169,stock:{}};
+ const first=[1,2,3].map(i=>active(E[i])),second=E.map(e=>active(mMul(mMul(dag(K[4]),e),K[4])));nearM(sum([...first,...second]),I2,'complete first exit or two receiver outcomes on original active plane');
+ for(let i=0;i<=16;i++)for(let j=0;j<20;j++)for(let q of [0,.35,1]){
+  let px=i/16,phase=2*Math.PI*j/20,b=q*Math.sqrt(px*(1-px))*Math.cos(phase),im=q*Math.sqrt(px*(1-px))*Math.sin(phase),
+    initial=[[C(),C(),C()],[C(),C(px),C(b,im)],[C(),C(b,-im),C(1-px)]],ref=[[C(),C(),C()],[C(),C(px),C()],[C(),C(),C(1-px)]],
+    a=all(initial),r=all(ref),rawP=a.map(tr),refP=r.map(tr),aa=all(a[4]),rr=all(r[4]),dif=p(a[4]).map((v,k)=>v-p(r[4])[k]);
+  near(rawP[3],px/4+(1-px)/9+b/3,'original K3 word probability');
+  near(tr(aa[1]),px/8+(1-px)/18-b/6,'original K4 then K1 probability');
+  near(rawP[3]-2*tr(aa[1]),2*b/3,'original unconditional two-word comparison recovers Re coherence');
+  near(rawP[1]+rawP[2]*1.5, .5,'first two loss outcomes fix populations as control');
+  near(rawP[3]-refP[3],b/3,'first third-loss signed difference');
+  near(rawP[4]-refP[4],-b/3,'survivor signed difference');
+  dif.forEach((v,k)=>near(v,[0,-b/6,0,b/36,-7*b/36][k],'complete actual second survivor-word contrast'));
+  let dlt=mSub(initial,ref),tv=0;
+  for(let m=0;m<16;m++){
+   let d=-4*b*((1/3)**m-(1/4)**m),h=b*(1/3)**m;
+   near(dlt[1][1][0],d,'unwhitened survivor recurrence population difference');near(dlt[1][2][0],h,'unwhitened survivor recurrence real phase');
+   near(dlt[1][2][1],im*(1/3)**m,'unwhitened imaginary phase silent in same old read');
+   let probs=p(dlt);near(probs[3],d/4+h/3,'all depth K3 first exit signed weight');near(probs[1],d/2,'all depth K1 first exit');near(probs[2],0,'all depth K2 first hit phase blind');
+   near(probs.reduce((a,b)=>a+b),tr(dlt),'complete original outcome balance');
+   tv+=probs.slice(0,4).reduce((a,b)=>a+Math.abs(b),0)/2;dlt=apply(K[4],dlt);report.depthControls++;
+  }
+  near(tv+Math.abs(tr(dlt))/2,13*Math.abs(b)/36,'exact all-depth original word TV saturates after two');
+  if(i===8&&j===0&&q===1)report.stock.plus={first:rawP,afterK4:aa.map(tr),jointTV:13*Math.abs(b)/36};
+  if(i===8&&j===10&&q===1)report.stock.minus={first:rawP,afterK4:aa.map(tr),jointTV:13*Math.abs(b)/36};
+  report.densityCases++;
+ }
+ // Arbitrary rephasings of the five coherent row coordinates cannot change
+ // cycles, and the nonzero four-edge phase persists for any nondegenerate
+ // diagonal source prior without whitening. Coherent output remains conditional.
+ for(let j=1;j<20;j++){
+  let px=j/20,prior=[px,1-px],g=rows.map((r,i)=>rows.map((w,k)=>{let val=r.reduce((s,v,l)=>add(s,sc(mul(v,conj(w[l])),prior[l])),C());return mul(val,C(Math.cos((i-k)*.73),Math.sin((i-k)*.73)))}));
+  let q=quad(g,0,2,1,3);near(q[0],-px*px*(1-px)**2/216,'unwhitened negative quadrilateral independent of nondegenerate diagonal input weighting');near(q[1],0,'quadrilateral gauge invariant');report.phaseGauge++;
+ }
+ // Pairwise geometry forces the phase: any PSD Gram representation with
+ // matching A,B orthogonality, C,D overlaps to A,B saturates Bessel.
+ // With C,D component moduli fixed, |9+4e^{i theta}|=5 iff theta=pi.
+ for(let j=0;j<256;j++){let ph=2*Math.PI*j/256,mag=dot(add(C(9),sc(C(Math.cos(ph),Math.sin(ph)),4)),add(C(9),sc(C(Math.cos(ph),Math.sin(ph)),4)));
+  near(mag,97+72*Math.cos(ph),'exact mutual overlap phase formula');if(j===128)near(mag,25,'unique saturated lower overlap');else test(mag>25,'other relative phases increase pair overlap');
+ }
+ counts.archivedUnwhitenedEffectCycle=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
