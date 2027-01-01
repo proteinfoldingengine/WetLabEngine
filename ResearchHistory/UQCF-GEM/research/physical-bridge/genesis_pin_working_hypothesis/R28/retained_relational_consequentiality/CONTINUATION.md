@@ -727,3 +727,141 @@ For example D=9 gives a necessary epsilon≥1−sqrt(8/9)≈0.05719 to attain av
 **Premise ledger:** INHERITED: original coordinate-plane instrument with given coordinate frame and CP amplitudes, original three-coordinate record projectors and uniform pin, original full ambient covariant law from December 2. DERIVED: original finite discrete same-instrument rank-loss probability 1/2 from prior rank2, rank-loss probability bound D_P≤P/2 for isotropic ambient normal laws and finite simultaneous equality geometry, exact word-state and support-class sufficiency, six-class minimal uniform-pin classical predictive record and conditional arbitrary-fiber 9D bound, explicit 9D isometric grouped-history code (conditional on coherent word custody), ordinary pointer-trace mismatch and fixed finite closed-unitary recurrence obstruction, original first-record Fourier blind control, finite-quantum-program classical relative-ray incidence and approximate dimension bound. CONDITIONAL: invoking original instrument again, original specified geometry, actual availability and retention of outcome words, coherent phase convention/custody for compression. SUPPLIED for diagnostics: finite tetrahedral comparison family, grouping operation and joint class read, hypothetical fixed finite quantum-to-classical next device. RULED OUT: same-instrument support descent impossible for every original law; finite discreteness alone guarantees it; matching maximal probability for every first finite isotropic plane permits nonorthogonal distinct normals; exact complete ordering required merely for predicting original coordinate law; same 9D compact full-history code plus ordinary pointer trace realizes original unread channel automatically; fixed finite closed unitary with unchanged observable can reproduce its infinite absorbing class decay; finite quantum record alone under a fixed POVM realizes exact Haar relative classical ray output almost everywhere. NOT_DERIVED: natural selection of a preferred coordinate frame or maximal-pruning law, nontrivial event invocation, endogenous domain-label delivery, physically executed record comparison/update. No independent review.
 
 **Verification:** original CP normalization and finite isotropic-frame controls (168 cases), 2,226 nonzero or candidate word-segment controls across 8 depths, six exact predictive vectors, complete rank-change probability, 16 depths of original 9D grouped isometry and class CP matrices, original pointer-trace distinction, first record overlaps and Fourier probabilities, exact Haar incidence-band integral. Fubini and finite unitary recurrence arguments are analytic; numerical checks do not assert full physical invocation or original Python runtime replay. Standalone candidate 44,564 assertions PASS, maximum residual 2.4424906541753444e−15. Full local candidate replay 9,824,543 assertions PASS, maximum residual 2.842170943040401e−14.
+
+
+## §133. Exact support pruning and noncommuting relational geometry are different physical conditional consequences
+
+2027-01-01 UTC | Independent mathematical continuation; not independently reviewed. §132 established that the old finite coordinate-plane instrument has maximal conditional support descent among isotropic corank-one ambient laws. This pass tests the implications for the original noncommuting closure projectors. Maximizing the elimination of an occupied direction would select a commuting geometry that cannot express the original phase-sensitive word contrast. Conversely a noncommuting geometry can produce substantial change in the occupied support without another loss of rank. Exact rank-loss probability is not determined even by all finite-order geometric moment constraints. These conclusions do not prescribe an objective for Genesis or derive the occurrence of an interaction.
+
+### Source and common conditional law
+
+Re-inspected the old [predictive_consumer.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py), blob 9ecbd92ccde7c8e60b245d5939551ed02e384ae0, active_event_projectors() and full_qutrit_closure_amplitude(). Original ordered qutrit face normals are n0=z, n1=(z+x)/sqrt(2), n2=(z+x+u)/sqrt(3), and the original survivor amplitude is P0 P2 P1 P0 (active M=[[1/2,-1/3],[0,2/3]]). These ordered faces are not asserted to be a complete isotropic repeated ambient instrument. Also re-inspected original [ATOMIC_ACTUALIZATION.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/ATOMIC_ACTUALIZATION.md), blob 3c4652da3ed31c249d96ca73e7b0deffa681f1f6, which conditionally derives the d=3 Haar density (3/2) P rho P. Original finite coordinate_law is [record_dilation.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/record_dilation.py), blob 2b722dc944b0c36361265fcdc6e37bc2d841067b.
+
+Consider exactly the common first-moment comparison class of §132: normal-ray probability measure mu on complex projective qutrit space such that integral |n><n| dmu(n)=I/3, with branch density (3/2) P_n rho P_n relative to mu, where P_n=I−|n><n|. This includes the archived original fully covariant Haar law and the original finite coordinate ensemble; any other finite law used below is a diagnostic comparison, not an adopted physical mechanism. For original uniform input I/3, the first event has density one relative to mu and leaves P_n/2.
+
+Use independent **base-measure variables** n,m∼mu to calculate the complete conditional two-event distribution; actual outcomes are NOT declared independent. Write X=|<n,m>|². The old second branch probability relative to its base measure conditional on n is
+
+    p(m|n)=(3/4)(1+X).
+
+It integrates to one for every n by isotropy. Therefore actual joint expectation of a normal-pair function is the base-pair expectation weighted by (3/4)(1+X). These are derived conditional sequential laws of the original comparison class, not a claim of independent physical preparations or a self-invoking process.
+
+### Exact pruning, support rotation and unchanged support partition the conditional repeat
+
+Let L be probability of exact occupied-rank loss on the second branch; I_same the probability of the identical plane and unchanged state; R_move the probability of a different rank-two support. With the uniform first conditional state P_n/2 and the original ambient branch:
+
+    L       = (3/4) Pr_base(X=0),
+    I_same  = (3/2) Pr_base(X=1),
+    R_move  = (3/4) E_base[(1+X) 1_(0<X<1)].
+
+They sum to one. If X=0 the state is the normalized rank-one geometric intersection of the two planes. If X>0 the actual second output is rank two on P_m, with eigenvalues 1/(1+X), X/(1+X). If X=1 the prior uniform state is unchanged. Thus the existence of a geometric line of intersection is not by itself a reason that the physical state becomes that line; this explicitly includes all possible outcomes rather than selecting an attractive branch.
+
+Isotropy implies E_base X=1/3. Define the exact positive nonorthogonality residue
+
+    delta = E_base[(1−X) 1_(X>0)].
+
+Since Pr_base(X>0)−E_base X=delta, the §132 rank-drop upper bound sharpens to the identity
+
+    L = 1/2 − (3/4) delta.
+
+Every positive base-measure set of distinct nonorthogonal normal pairs lowers L below 1/2. Equality holds exactly when X∈{0,1} almost surely. For a complete finite isotropic law, §132 gave the equivalent three orthogonal classes with total weights 1/3 each. No assumption that the system tries to maximize this quantity has entered its calculation.
+
+### Noncommuting geometry trades off with support loss and purification, but increases geometric motion
+
+For original ambient projections the exact squared commutator norm is
+
+    ||[P_n,P_m]||_F²=2X(1−X).
+
+Write C for its base-pair mean. Thus C=2(1/3−E_base X²). The elementary inequality X(1−X)≤(1−X)1_(X>0) yields
+
+    L ≤ 1/2−(3/8) C.
+
+A stronger bound using Cauchy–Schwarz on X 1_(X>0) is Pr_base(X>0)≥(E X)²/E X²=1/(3−(9/2)C), hence
+
+    L ≤ (3/4)[1−1/(3−(9/2)C)].
+
+These bound the *actual conditional loss probability* in this comparison class. Equality in the original coordinate bound L=1/2 requires C=0, not a phase-generating noncommuting projector arrangement. The maximum C itself is 1/3: the positive trace-one second moment Ω=integral (|n><n|)^{tensor2} dmu is supported in the six-dimensional symmetric tensor subspace, so Tr Ω²≥1/6, with equality iff Ω is proportional to the identity there. Since Tr Ω²=E X², this is the moment bound. Haar attains it; full covariance is not required for equality of that second moment alone.
+
+There is a different exact consequence for geometric motion. On the ambient plane labels, define squared Frobenius displacement ||P_n−P_m||_F²=2(1−X), not a physical distance or clock. Its mean under actual original two-event outcomes is
+
+    E_actual ||P_n−P_m||_F² = 1+(3/4) C.
+
+For the *actual occupied support* S' of the second normalized state, the squared displacement from prior P_n is the same when X>0, but equals 1 rather than 2 on the rank-loss branch X=0, since S' is the contained rank-one intersection. Hence
+
+    E_actual ||P_n−S'||_F² = 1+(3/4) C−L.
+
+The old noncommutator mean increases the typical relative support displacement in the ambient law, while exact elimination of an occupied direction has the opposite relationship. Thus reducing rank fastest is not equivalent to generating the strongest change in geometry. These are exact mathematical geometry functionals of the conditional states; neither is asserted to be an independently established old single-event measurement.
+
+Similarly the mean actual second-state purity is
+
+    U=(3/4) E_base[(1+X²)/(1+X)].
+
+The linear upper envelope of 1/(1+X) on [0,1] yields the identity
+
+    3/4−U=(3/4) E_base[X(1−X)/(1+X)],
+
+and in particular
+
+    3/4−(3/8)C ≤ U ≤ 3/4−(3/16)C.
+
+The original coordinate law maximizes this purity mean at 3/4 simultaneously with L=1/2. It is nonetheless the commuting case. The original Haar continuation from §131 yields higher plane motion but mean purity 6 log(2)−7/2 rather than 3/4, even though it conditionally changes the state on almost every next call. No need for irreversible rank descent has been assumed to recognize a geometric change.
+
+### Identical low-order geometry does not determine exact pruning
+
+For concrete comparisons, keep the same isotropic first moment and old conditional branch formula. In addition to the actual original coordinate law and Haar law, consider two supplied diagnostic normal ensembles. The tetrahedral diagnostic is as in §132. A second finite diagnostic consists of four mutually unbiased qutrit bases: the original coordinate basis and three bases with components
+
+    v_(a,b)(k)=exp(2 pi i (a k²+b k)/3)/sqrt(3),
+    a,b,k in {0,1,2}.
+
+Use equal base weights on the 12 listed rays. Direct finite inner-product calculation gives X=1 with probability 1/12, X=0 with probability 1/6, and X=1/3 with probability 3/4. The first moment is isotropic, E X²=1/6, so its symmetric second tensor moment equals the Haar one by the equality condition above. Nevertheless the probability of exact occupied-rank descent is 1/8, whereas for Haar it is 0. The two laws agree on the pairwise second moment, average commutator and mean ambient-plane motion, but not on the physical conditional rank-loss event. This is a diagnostic existence proof, not a proposal to add those twelve rays to the actual user thesis.
+
+| Conditional repeat law | Base E X² | Base C | Actual rank loss L | Actual same rank2 plane | Actual different rank2 plane | Mean squared occupied-support motion | Mean purity |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Original coordinate | 1/3 | 0 | 1/2 | 1/2 | 0 | 1/2 | 3/4 |
+| Tetrahedral diagnostic | 7/27 | 4/27 | 0 | 3/8 | 5/8 | 10/9 | 7/10 |
+| Four bases diagnostic | 1/6 | 1/3 | 1/8 | 1/8 | 3/4 | 9/8 | 21/32 |
+| Original Haar | 1/6 | 1/3 | 0 | 0 | 1 | 5/4 | 6 log(2)−7/2 |
+
+### Stronger operational distinction: the same unread quantum channel has different actualized support histories
+
+The finite four-bases diagnostic and original Haar law do not merely match the two overlap moments. They yield **identical unread maps on every qutrit matrix unit**, even with arbitrary ancillary entanglement and any sequence of fixed subsequent channel uses without the outcomes. Indeed
+
+    Phi_mu(rho)=(3/2) integral (I−Q)rho(I−Q) dmu
+               = rho/2+(3/2) integral Q rho Q dmu.
+
+The second tensor moment Ω determines that last term (entrywise, each coefficient is an entry of Ω). For the Haar second moment Ω=Π_sym/6=(I+Swap)/12 the integral is (rho+Tr(rho)I)/12. The four-bases diagnostic has exactly this same tensor moment by the purity equality above, so both unread laws yield
+
+    Phi(rho)=5rho/8+Tr(rho)I/8,
+    Phi^n(rho)=(5/8)^n rho+[1−(5/8)^n]Tr(rho)I/3.
+
+The original December 2 note already derives the Haar map; what is new here is its match by a finite diagnostic with a different actual conditional rank-descent probability (1/8 rather than zero). Equality as linear maps gives equality on extensions by identity channels and on arbitrary experiments using the unread channel with common chosen interventions, but not on access to the original outcome labels or instrument dilations. This is an exact instance in which the full reduced state evolution does not identify the original conditional support history, not just a comparison of aggregate scalar geometry. The historical records, if they are physically generated and retained, carry a distinction left out of the unread description. On the uniform pin the unread state is even stationary at I/3 while the conditional support laws differ. This is directly relevant to the Genesis question of what an informational record contributes beyond an evolving ensemble density; it does not make its production inevitable.
+
+The exact atom of probability at orthogonality matters: no positive mass at X=0 can be inferred from these low-order averages. In fact this is not restricted to second moments. For any finite collection of continuous real geometric moment functions on projective qutrit space (including all tensor moment entries through an arbitrary fixed finite degree), their Haar expectation h belongs to the relative interior of the convex hull of the compact moment image. Otherwise a supporting affine functional, nonconstant on that affine hull and nonnegative on the image, would vanish in integral; continuity and Haar full support would force it to vanish everywhere, contradiction. Add to a finite-design diagnostic a sufficiently small positive mass epsilon on each of any prescribed pair of orthogonal rays: after assigning a total mass epsilon to their equally weighted moment vector m, the remainder target (h−epsilon m)/(1−epsilon) still lies in that convex hull for sufficiently small epsilon. Finite-dimensional convex representation then supplies a finite residual probability measure attaining it (a finite convex combination of moment points). This diagnostic matches **all specified finite moments exactly**, yet has positive base mass on orthogonal pairs and hence positive second rank loss. Haar matches the same moments but has zero probability of that event. Include the first moment in the list so that the instrument remains normalized. This is an analytic existence argument, not a derived physical replacement for Haar, not an implemented generator, and not a claim that equality of all infinitely many moments leaves the measure undetermined. Its significance is that no such finite set of geometric moment constraints by itself identifies the exact pruning law.
+
+### The actual original noncommuting closure is not a complete three-outcome isotropic repeated law
+
+The original old normals z,n1,n2 have pairwise squared overlaps 1/2, 1/3, 2/3 in order 01,02,12. So if any finite isotropic completion contains those rays with positive weights w0,w1,w2, their contributions alone imply
+
+    C ≥ w0 w1 +(8/9)(w0 w2+w1 w2)>0,
+    L ≤ 1/2−(3/4)w0w1−w0w2−(1/2)w1w2 < 1/2.
+
+The old phase-bearing projectors cannot be kept as positively weighted atoms while attaining the coordinate maximal pruning condition. In the original actual ordered closure, K3 on the active plus/minus comparison yields probability difference 1/3, and the K4 survivor yields the opposite −1/3; every word of the old commuting coordinate-plane instrument is blind to this input coherence in the coordinate frame. These are known old effect relations reproduced here on the two actual geometries, not a claim that one geometry is physically preferable. The distinction relevant to Genesis is that a maximally pruning law drops this phase-dependent consequence, whereas the original noncommuting closure expresses it conditionally.
+
+There is also a precise minimum-size boundary if one tries to treat the old three closure rays as positively weighted parts of a finite ambient isotropic instrument. Let S=sum_i w_i Q_i with Q_i=|n_i><n_i|. Its positive-weight Gram matrix is real with *strictly positive entries* since all three old normals have positive overlaps in the inherited phase convention. Their linear independence means S has the same nonzero eigenvalues as that square Gram. A strictly positive real symmetric Gram has simple largest eigenvalue (e.g. the Perron eigenvector theorem, or the Rayleigh quotient with strict positivity). For a complete isotropic law the residual T=I/3−S must be positive. A rank-zero or rank-one T would require the largest eigenvalue of S to equal 1/3 with multiplicity at least two, impossible. Therefore any isotropic finite law retaining all three original normals with positive masses needs **at least two additional nonzero rank-one normal contributions**. Closely related, three nonzero rank-one normals can form a full tight frame of three-dimensional space only if mutually orthogonal; the original ordered closure is not itself such a frame.
+
+For an exact attainability diagnostic, set each old weight to w=1/(3 lambda_max(S0)), S0=Q0+Q1+Q2. The exact characteristic polynomial of S0 is
+
+    lambda³−3lambda²+(3/2)lambda−1/6=0.
+
+The three roots are approximately 0.15898389999, 0.43586652151, 2.40514957850. Thus w≈0.13859151893; total old-ray base mass ≈0.41577455678. The residual has rank two and eigenweights ≈0.31129951315 and 0.27292593007. Its two orthogonal eigenrays provide an exact five-atom completion of the first-moment isotropy relation; this proves the two-additional-ray lower bound is attainable, without claiming that the equal-weight choice or these extra outcomes are inherited. The remaining eigenrays depend on the original supplied nonorthogonal triple. No native face selector has been identified to supply them.
+
+For this diagnostic, an exact integer check with 6S0 and the unnormalized old normals (1,0,0), (1,1,0), (1,1,1) gives Krylov determinants det[v,(6S0)v,(6S0)²v] equal to 12,24,−108 respectively. Since the eigenvalues are distinct, each original normal has nonzero projection onto each of the three eigenrays. The only orthogonal distinct pair in this five-atom completion is therefore its two added eigenrays. The exact second rank-loss probability is (3/2) times the product of their eigenweights, approximately 0.12744256373; the average commutator ≈0.12970489885 and squared occupied-support motion ≈0.96983611041. These are predictions of a comparison completion, not results of the original old ordered caller. No completion is imposed in the Genesis thesis.
+
+### The narrower first-principles issue
+
+There are two separate findings relevant to the distinction between information, geometry and physical consequence. First, conditionally on a second event, noncommuting informational geometry can force relative support motion and phase-dependent effect laws without compelling the destruction of another support direction. Second, neither these geometric relations nor finite-moment matching specifies every conditional physical consequence; exact orthogonality atoms matter, and the original ordered triple is not a complete finite ambient law on its own. This undermines an inference that a principle of "maximal pruning" would automatically generate the original noncommuting comparison geometry. No maximality, added atom, finite frame or time parameter has been accepted as a new primitive.
+
+The remaining task is to examine an existing relational law that can tie the original active distinction to a subsequent event without supplying either an isotropic completion or the call itself. In particular, one needs to distinguish recovery of the original effect geometry (possible and quantified here) from establishing native physical availability of the ordered relative record/coupling. The inherited minimal-face identity endpoint from §131 remains admissible until a physical nontriviality requirement is actually derived.
+
+**Premise ledger:** INHERITED: original uniform pin and original conditional corank-one covariant branch formula, actual coordinate-plane law, actual old P0,P1,P2 and K3/K4 ordered closure effects. DERIVED: exact pruning deficit, conditional probability partition, commutator/purity/support motion identities and bounds, second-moment extremality and its failure to determine exact rank loss, analytic finite-moment ambiguity, actual old phase contrast versus all commuting coordinate-word effects, exact equality of full unread CPTP maps for Haar and finite four-bases diagnostic despite different conditional support histories, exact minimum two extra normals in any isotropic finite completion including original triple and an attainability witness. SUPPLIED only for diagnostic comparisons: tetrahedral and four-bases ray ensembles, equal-weight old five-ray completion and its extra atoms; comparison class with first-moment isotropy instead of full covariance. CONDITIONAL: original preparation and invocation of the actual specified instrument (and any repeated call), physical access to relevant outputs. RULED OUT: maximal rank reduction under this isotropic model simultaneously retains noncommuting normal geometry; even the complete unread channel or matching an arbitrary finite list of continuous moments enforces Haar's exact pruning probability; old nonorthogonal triple alone is complete as a finite isotropic ambient law; interpreting a diagnostic completion as inherited from the old caller solely because it is algebraically constructible. NOT_DERIVED: actual law selects any extremum, creates extra rays, compels invocation or makes a physical record response necessary. No independent review; no broad claim that time, gravity or Genesis origin has been derived.
+
+**Verification:** exact old normal/closure source matrices; 194 direct pair controls of original and diagnostic ensembles; complete conditional outcome probability, rank/support and purity identities; exact isotropy, commutator, Cauchy bounds and extremal second-moment comparison; characteristic polynomial, integer Krylov determinants and residual completion controls; original phase-sensitive versus commuting word laws; Haar moment quadrature and all 9 unread matrix units with 8 repeated-map depths. The finite-moment argument uses analytic convex geometry, not statistical sampling. Standalone candidate 3,240 assertions PASS, maximum residual 3.6914915568786455e−15. Full local candidate replay 9,827,783 assertions PASS, maximum residual 2.842170943040401e−14.
