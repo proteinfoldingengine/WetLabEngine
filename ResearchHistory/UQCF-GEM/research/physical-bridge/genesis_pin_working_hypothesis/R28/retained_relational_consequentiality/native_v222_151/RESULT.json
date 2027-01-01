@@ -1,0 +1,705 @@
+{
+  "cases": [
+    {
+      "after_first_update_max_difference": {
+        "addressability": 0.0,
+        "holonomy": 0.0,
+        "load": 0.0,
+        "register": 3.060000000000042e-05,
+        "rotation": 0.0,
+        "route_memory": 0.017
+      },
+      "first_route_difference": null,
+      "first_source_edge": [
+        16,
+        14
+      ],
+      "omission_final": {
+        "late_M2": 0.02501619415876337,
+        "late_action": 2.8876353757714686,
+        "late_changed": 0.4666666666666667,
+        "late_fs": 0.6867699240723035,
+        "late_saving": 0.017343881349891926,
+        "residual": 0.9754340913512806,
+        "scar_action_ratio": 2.785785495789279,
+        "scar_avoidance": 0.014444444444444482,
+        "scar_field_ratio": 3.735236008447848,
+        "slope_action": -0.1393456156179118,
+        "slope_field": 0.030848609961027784,
+        "triggers": 18.0,
+        "updates": 332.0
+      },
+      "params": {
+        "congestion": 1.7464412842187391,
+        "cycles": 5,
+        "decay": 0.9133276653298451,
+        "intervention": true,
+        "repair": 1.3532782608482394,
+        "seed": 70000,
+        "separation": "far",
+        "shock": 1.1394880638847746
+      },
+      "stock_final": {
+        "late_M2": 0.025016219268625944,
+        "late_action": 2.887635316239577,
+        "late_changed": 0.4666666666666667,
+        "late_fs": 0.6867698991558663,
+        "late_saving": 0.01734389984607291,
+        "residual": 0.9754776456912527,
+        "scar_action_ratio": 2.785785436395105,
+        "scar_avoidance": 0.014444444444444482,
+        "scar_field_ratio": 3.7352358830080457,
+        "slope_action": -0.13934530494624653,
+        "slope_field": 0.030848712746590512,
+        "triggers": 18.0,
+        "updates": 332.0
+      }
+    },
+    {
+      "after_first_update_max_difference": {
+        "addressability": 0.0,
+        "holonomy": 0.0,
+        "load": 0.0,
+        "register": 3.060000000000042e-05,
+        "rotation": 0.0,
+        "route_memory": 0.017
+      },
+      "first_route_difference": null,
+      "first_source_edge": [
+        7,
+        1
+      ],
+      "omission_final": {
+        "late_M2": 0.06499436400808117,
+        "late_action": 3.2017492702573667,
+        "late_changed": 0.48888888888888893,
+        "late_fs": 0.8111664054599027,
+        "late_saving": 0.0827751019906151,
+        "residual": 1.137122446535411,
+        "scar_action_ratio": 3.5296016207361545,
+        "scar_avoidance": 0.03206349206349213,
+        "scar_field_ratio": 4.5188459991352135,
+        "slope_action": -0.1529626241976243,
+        "slope_field": 0.03486981041885551,
+        "triggers": 20.0,
+        "updates": 572.0
+      },
+      "params": {
+        "congestion": 1.3005843907502574,
+        "cycles": 8,
+        "decay": 0.8732712224487579,
+        "intervention": true,
+        "repair": 1.1988410762603774,
+        "seed": 70023,
+        "separation": "near",
+        "shock": 1.2998601469090505
+      },
+      "stock_final": {
+        "late_M2": 0.0649943624523698,
+        "late_action": 3.2017492400062992,
+        "late_changed": 0.48888888888888893,
+        "late_fs": 0.8111663974041406,
+        "late_saving": 0.08277509053563338,
+        "residual": 1.1371746020070617,
+        "scar_action_ratio": 3.529601604553632,
+        "scar_avoidance": 0.03206349206349213,
+        "scar_field_ratio": 4.518846013930769,
+        "slope_action": -0.1529623036468779,
+        "slope_field": 0.03486994890516537,
+        "triggers": 20.0,
+        "updates": 572.0
+      }
+    },
+    {
+      "after_first_update_max_difference": {
+        "addressability": 0.0,
+        "holonomy": 0.0,
+        "load": 0.0,
+        "register": 3.059999999999955e-05,
+        "rotation": 0.0,
+        "route_memory": 0.017
+      },
+      "first_route_difference": {
+        "cost_index": 1,
+        "costs_omission": [
+          13.879252113305554,
+          13.878919986469398
+        ],
+        "costs_stock": [
+          13.878817212509844,
+          13.878818226605905
+        ],
+        "next_step_state_max_difference": {
+          "addressability": 1.063182140834118e-05,
+          "holonomy": 0.0006475934668070948,
+          "load": 0.030000000000000027,
+          "register": 0.00010915103080288979,
+          "rotation": 0.010191186743607306,
+          "route_memory": 0.019150597037322692
+        },
+        "omission_only_edges": [
+          [
+            1,
+            7
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "omission_path": [
+          1,
+          7,
+          15,
+          16,
+          11
+        ],
+        "other_pairs_changed": 1,
+        "pair": 1,
+        "state_max_difference": {
+          "addressability": 1.0293022311147482e-05,
+          "holonomy": 5.052126585658456e-05,
+          "load": 0.0,
+          "register": 7.834116773808297e-05,
+          "rotation": 3.415451106131284e-05,
+          "route_memory": 0.002178923036801006
+        },
+        "stock_only_edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "stock_path": [
+          1,
+          2,
+          0,
+          11
+        ],
+        "t": 159
+      },
+      "first_source_edge": [
+        2,
+        0
+      ],
+      "omission_final": {
+        "late_M2": 0.14707317539190098,
+        "late_action": 2.5955796354813003,
+        "late_changed": 0.6222222222222222,
+        "late_fs": 0.5261945674019893,
+        "late_saving": 0.050024054276418935,
+        "residual": 0.479275721260731,
+        "scar_action_ratio": 2.0702823905045085,
+        "scar_avoidance": -0.19851851851851848,
+        "scar_field_ratio": 1.9056236947218512,
+        "slope_action": -1.1658980045301441,
+        "slope_field": -0.23158858534760351,
+        "triggers": 18.0,
+        "updates": 644.0
+      },
+      "params": {
+        "congestion": 1.2949113777637642,
+        "cycles": 4,
+        "decay": 0.7625533100936492,
+        "intervention": true,
+        "repair": 1.0510782197062642,
+        "seed": 70046,
+        "separation": "cluster",
+        "shock": 0.8779602959398194
+      },
+      "stock_final": {
+        "late_M2": 0.07652086631116546,
+        "late_action": 2.5954219424551934,
+        "late_changed": 0.6,
+        "late_fs": 0.5261182792643538,
+        "late_saving": 0.02923339831400784,
+        "residual": 0.4791762119472286,
+        "scar_action_ratio": 2.0748327935014315,
+        "scar_avoidance": -0.1707407407407407,
+        "scar_field_ratio": 1.9147396372708358,
+        "slope_action": -1.1660159108823462,
+        "slope_field": -0.2316599087568657,
+        "triggers": 18.0,
+        "updates": 643.0
+      }
+    },
+    {
+      "after_first_update_max_difference": {
+        "addressability": 0.0,
+        "holonomy": 0.0,
+        "load": 0.0,
+        "register": 3.060000000000042e-05,
+        "rotation": 0.0,
+        "route_memory": 0.017
+      },
+      "first_route_difference": null,
+      "first_source_edge": [
+        2,
+        3
+      ],
+      "omission_final": {
+        "late_M2": 0.011616702960734693,
+        "late_action": 2.3496146084564438,
+        "late_changed": 0.2222222222222222,
+        "late_fs": 0.45845933177488984,
+        "late_saving": 0.007695850459240529,
+        "residual": 0.6283349028793652,
+        "scar_action_ratio": 4.60794015001969,
+        "scar_avoidance": 0.055555555555555525,
+        "scar_field_ratio": 20.67003611927718,
+        "slope_action": -0.062321151473733405,
+        "slope_field": 0.04592830563521361,
+        "triggers": 9.0,
+        "updates": 423.0
+      },
+      "params": {
+        "congestion": 1.6019737007164139,
+        "cycles": 6,
+        "decay": 0.8963468365997381,
+        "intervention": true,
+        "repair": 1.3404198802940672,
+        "seed": 70069,
+        "separation": "near",
+        "shock": 1.023937145594782
+      },
+      "stock_final": {
+        "late_M2": 0.011615322150279836,
+        "late_action": 2.3496022056392496,
+        "late_changed": 0.2222222222222222,
+        "late_fs": 0.4584569442249862,
+        "late_saving": 0.007694900850195542,
+        "residual": 0.6283692232181927,
+        "scar_action_ratio": 4.607908436174478,
+        "scar_avoidance": 0.055555555555555525,
+        "scar_field_ratio": 20.669921184519378,
+        "slope_action": -0.06231196949166096,
+        "slope_field": 0.045928563067343,
+        "triggers": 9.0,
+        "updates": 423.0
+      }
+    },
+    {
+      "after_first_update_max_difference": {
+        "addressability": 0.0,
+        "holonomy": 0.0,
+        "load": 0.0,
+        "register": 3.060000000000042e-05,
+        "rotation": 0.0,
+        "route_memory": 0.017
+      },
+      "first_route_difference": null,
+      "first_source_edge": [
+        14,
+        3
+      ],
+      "omission_final": {
+        "late_M2": 0.13461338805899747,
+        "late_action": 4.002877188135127,
+        "late_changed": 0.6888888888888888,
+        "late_fs": 1.1067255367693594,
+        "late_saving": 0.22481000633564033,
+        "residual": 1.6022599729570945,
+        "scar_action_ratio": 4.09149167761584,
+        "scar_avoidance": -0.042592592592592515,
+        "scar_field_ratio": 5.31420629171112,
+        "slope_action": -0.24108767674734288,
+        "slope_field": 0.054862614310465796,
+        "triggers": 12.0,
+        "updates": 588.0
+      },
+      "params": {
+        "congestion": 1.6169172823664058,
+        "cycles": 5,
+        "decay": 0.7999033610139463,
+        "intervention": true,
+        "repair": 1.001134667726285,
+        "seed": 70092,
+        "separation": "far",
+        "shock": 1.4601413124834148
+      },
+      "stock_final": {
+        "late_M2": 0.1382429860964036,
+        "late_action": 4.008153188941208,
+        "late_changed": 0.6888888888888888,
+        "late_fs": 1.1091570002174629,
+        "late_saving": 0.23224606454161917,
+        "residual": 1.6073928574718837,
+        "scar_action_ratio": 4.098367301305234,
+        "scar_avoidance": -0.042592592592592515,
+        "scar_field_ratio": 5.328353192060923,
+        "slope_action": -0.23558653097099302,
+        "slope_field": 0.05732395742340679,
+        "triggers": 12.0,
+        "updates": 588.0
+      }
+    },
+    {
+      "after_first_update_max_difference": {
+        "addressability": 0.0,
+        "holonomy": 0.0,
+        "load": 0.0,
+        "register": 3.059999999999955e-05,
+        "rotation": 0.0,
+        "route_memory": 0.017
+      },
+      "first_route_difference": {
+        "cost_index": 1,
+        "costs_omission": [
+          13.802904925343839,
+          13.802565438480244
+        ],
+        "costs_stock": [
+          13.802365956296587,
+          13.802471798315539
+        ],
+        "next_step_state_max_difference": {
+          "addressability": 6.437615952155362e-07,
+          "holonomy": 0.001298512495438331,
+          "load": 0.06000000000000005,
+          "register": 3.7064748488857546e-05,
+          "rotation": 0.021119700173153788,
+          "route_memory": 0.03951726762833463
+        },
+        "omission_only_edges": [
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        "omission_path": [
+          2,
+          11,
+          3,
+          0
+        ],
+        "other_pairs_changed": 2,
+        "pair": 0,
+        "state_max_difference": {
+          "addressability": 5.84888545724499e-07,
+          "holonomy": 0.00022417213713321615,
+          "load": 0.0,
+          "register": 3.71197944417645e-05,
+          "rotation": 8.253861498941362e-05,
+          "route_memory": 0.0055899368068235145
+        },
+        "stock_only_edges": [
+          [
+            2,
+            3
+          ]
+        ],
+        "stock_path": [
+          2,
+          3,
+          0
+        ],
+        "t": 87
+      },
+      "first_source_edge": [
+        2,
+        3
+      ],
+      "omission_final": {
+        "late_M2": 0.011061878068600269,
+        "late_action": 3.560467723859846,
+        "late_changed": 0.4222222222222222,
+        "late_fs": 0.912433970972072,
+        "late_saving": 0.011890802717743771,
+        "residual": 1.2165755788437562,
+        "scar_action_ratio": 4.718935010069711,
+        "scar_avoidance": 0.06814814814814818,
+        "scar_field_ratio": 7.180248536109517,
+        "slope_action": -0.7960715340329525,
+        "slope_field": -0.20241437284455321,
+        "triggers": 12.0,
+        "updates": 444.0
+      },
+      "params": {
+        "congestion": 1.2743127280359259,
+        "cycles": 8,
+        "decay": 0.8215388993416493,
+        "intervention": true,
+        "repair": 1.0098535891856233,
+        "seed": 70115,
+        "separation": "near",
+        "shock": 1.3151648558161144
+      },
+      "stock_final": {
+        "late_M2": 0.010972907399236627,
+        "late_action": 3.5604556854328484,
+        "late_changed": 0.4222222222222222,
+        "late_fs": 0.9124319403944752,
+        "late_saving": 0.01178260225039875,
+        "residual": 1.2166255436575044,
+        "scar_action_ratio": 4.718909561125295,
+        "scar_avoidance": 0.06814814814814818,
+        "scar_field_ratio": 7.180213267023769,
+        "slope_action": -0.7960621822127019,
+        "slope_field": -0.20241524610587547,
+        "triggers": 12.0,
+        "updates": 444.0
+      }
+    },
+    {
+      "after_first_update_max_difference": {
+        "addressability": 0.0,
+        "holonomy": 0.0,
+        "load": 0.0,
+        "register": 3.060000000000042e-05,
+        "rotation": 0.0,
+        "route_memory": 0.017
+      },
+      "first_route_difference": {
+        "cost_index": 1,
+        "costs_omission": [
+          4.863796262688562,
+          4.8637828516485255
+        ],
+        "costs_stock": [
+          4.863695969761103,
+          4.86373643746612
+        ],
+        "next_step_state_max_difference": {
+          "addressability": 0.0,
+          "holonomy": 0.00039866344239483653,
+          "load": 0.030000000000000013,
+          "register": 0.0,
+          "rotation": 0.0029007994886609406,
+          "route_memory": 0.017000000000000015
+        },
+        "omission_only_edges": [
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "omission_path": [
+          11,
+          9,
+          8,
+          12
+        ],
+        "other_pairs_changed": 1,
+        "pair": 1,
+        "state_max_difference": {
+          "addressability": 0.0,
+          "holonomy": 0.0001019319319268408,
+          "load": 0.0,
+          "register": 0.0,
+          "rotation": 3.8819922365124215e-05,
+          "route_memory": 0.0010890579307740733
+        },
+        "stock_only_edges": [
+          [
+            8,
+            13
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        "stock_path": [
+          11,
+          10,
+          13,
+          8,
+          12
+        ],
+        "t": 212
+      },
+      "first_source_edge": [
+        3,
+        13
+      ],
+      "omission_final": {
+        "late_M2": 0.48167316151205875,
+        "late_action": 1.0842036556953996,
+        "late_changed": 0.4222222222222223,
+        "late_fs": 0.1188209047595309,
+        "late_saving": 0.015738235915119067,
+        "residual": 0.05220183238788856,
+        "scar_action_ratio": 1.1745845140218303,
+        "scar_avoidance": 0.05370370370370381,
+        "scar_field_ratio": 2.1249431487747517,
+        "slope_action": -1.1992458576007594,
+        "slope_field": -0.35238802740455244,
+        "triggers": 8.0,
+        "updates": 174.0
+      },
+      "params": {
+        "congestion": 0.796764413629574,
+        "cycles": 2,
+        "decay": 0.8702476647723083,
+        "intervention": true,
+        "repair": 1.560898079841804,
+        "seed": 70138,
+        "separation": "cluster",
+        "shock": 1.6982115578989103
+      },
+      "stock_final": {
+        "late_M2": 0.3936227311349061,
+        "late_action": 1.0842486914481706,
+        "late_changed": 0.3777777777777778,
+        "late_fs": 0.11884942011799662,
+        "late_saving": 0.013525823319009514,
+        "residual": 0.05223043411048109,
+        "scar_action_ratio": 1.174664457609748,
+        "scar_avoidance": 0.05370370370370381,
+        "scar_field_ratio": 2.1256330951378795,
+        "slope_action": -1.1990422700897632,
+        "slope_field": -0.3523044264283819,
+        "triggers": 8.0,
+        "updates": 174.0
+      }
+    },
+    {
+      "after_first_update_max_difference": {
+        "addressability": 0.0,
+        "holonomy": 0.0,
+        "load": 0.0,
+        "register": 3.060000000000042e-05,
+        "rotation": 0.0,
+        "route_memory": 0.017
+      },
+      "first_route_difference": {
+        "cost_index": 1,
+        "costs_omission": [
+          17.044843957252898,
+          17.043678744695313
+        ],
+        "costs_stock": [
+          17.042171377859283,
+          17.042927349851972
+        ],
+        "next_step_state_max_difference": {
+          "addressability": 2.238013771145575e-07,
+          "holonomy": 0.0007891595642353089,
+          "load": 0.030000000000000027,
+          "register": 0.0015128144859747339,
+          "rotation": 0.006563102984410596,
+          "route_memory": 0.024652357203775233
+        },
+        "omission_only_edges": [
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            16
+          ]
+        ],
+        "omission_path": [
+          16,
+          2,
+          5,
+          11,
+          12,
+          15,
+          7
+        ],
+        "other_pairs_changed": 1,
+        "pair": 0,
+        "state_max_difference": {
+          "addressability": 2.069469354007425e-07,
+          "holonomy": 6.0131494168780275e-05,
+          "load": 0.0,
+          "register": 0.0014627115731414841,
+          "rotation": 3.298611229873849e-05,
+          "route_memory": 0.007753148129458265
+        },
+        "stock_only_edges": [
+          [
+            5,
+            16
+          ]
+        ],
+        "stock_path": [
+          16,
+          5,
+          11,
+          12,
+          15,
+          7
+        ],
+        "t": 62
+      },
+      "first_source_edge": [
+        16,
+        5
+      ],
+      "omission_final": {
+        "late_M2": 0.06516219117041208,
+        "late_action": 3.3285485735750577,
+        "late_changed": 0.6000000000000001,
+        "late_fs": 0.7019445190190791,
+        "late_saving": 0.044259545331676135,
+        "residual": 0.6820167967122325,
+        "scar_action_ratio": 2.7822349116069525,
+        "scar_avoidance": 0.0,
+        "scar_field_ratio": 1.8495408361502976,
+        "slope_action": -0.2747486287186942,
+        "slope_field": 0.01474308973739602,
+        "triggers": 18.0,
+        "updates": 684.0
+      },
+      "params": {
+        "congestion": 1.6997445767082215,
+        "cycles": 6,
+        "decay": 0.7981168916956118,
+        "intervention": true,
+        "repair": 0.7674615640487372,
+        "seed": 70161,
+        "separation": "near",
+        "shock": 0.8894255308235172
+      },
+      "stock_final": {
+        "late_M2": 0.06515188613569135,
+        "late_action": 3.328548717275807,
+        "late_changed": 0.6000000000000001,
+        "late_fs": 0.7019446786838668,
+        "late_saving": 0.044249130013518476,
+        "residual": 0.6820963150586646,
+        "scar_action_ratio": 2.782232836426463,
+        "scar_avoidance": 0.0,
+        "scar_field_ratio": 1.8495386341527829,
+        "slope_action": -0.27475896407390676,
+        "slope_field": 0.014737830507971839,
+        "triggers": 18.0,
+        "updates": 684.0
+      }
+    }
+  ],
+  "route_divergence_count": 4,
+  "scope": "original first eight calibration cases, instrumentation unchanged baseline, one non-native omission at t=1",
+  "source_blob": "c0233e203257c9703d89587f7c4f585ed52b6c1c"
+}
