@@ -1,0 +1,168 @@
+{
+  "prefix9Incoming": [
+    {
+      "word": "010121020",
+      "rank": 2,
+      "supportPlane": 0,
+      "exactSupport": true,
+      "amplitudeInteger": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1679616",
+          "-2239488"
+        ],
+        [
+          "0",
+          "-839808",
+          "4478976"
+        ]
+      ]
+    },
+    {
+      "word": "012020101",
+      "rank": 2,
+      "supportPlane": 1,
+      "exactSupport": true,
+      "amplitudeInteger": [
+        [
+          "0",
+          "-839808",
+          "1119744"
+        ],
+        [
+          "0",
+          "839808",
+          "-1119744"
+        ],
+        [
+          "0",
+          "-1679616",
+          "5598720"
+        ]
+      ]
+    }
+  ],
+  "identicalAfterPenultimate": true,
+  "records": [
+    {
+      "r": [
+        "0",
+        "1"
+      ],
+      "rank": 2,
+      "ker": [
+        "1",
+        "1",
+        "1"
+      ],
+      "exactKernel": true,
+      "normalKernel": [
+        false,
+        false,
+        true
+      ],
+      "sharedLineImage": [
+        "0",
+        "-12",
+        "24"
+      ]
+    },
+    {
+      "r": [
+        "1",
+        "4"
+      ],
+      "rank": 2,
+      "ker": [
+        "6",
+        "3",
+        "3"
+      ],
+      "exactKernel": true,
+      "normalKernel": [
+        false,
+        false,
+        false
+      ],
+      "sharedLineImage": [
+        "0",
+        "-36",
+        "108"
+      ]
+    },
+    {
+      "r": [
+        "1",
+        "2"
+      ],
+      "rank": 2,
+      "ker": [
+        "4",
+        "1",
+        "1"
+      ],
+      "exactKernel": true,
+      "normalKernel": [
+        false,
+        false,
+        false
+      ],
+      "sharedLineImage": [
+        "0",
+        "-12",
+        "60"
+      ]
+    },
+    {
+      "r": [
+        "3",
+        "4"
+      ],
+      "rank": 2,
+      "ker": [
+        "10",
+        "1",
+        "1"
+      ],
+      "exactKernel": true,
+      "normalKernel": [
+        false,
+        false,
+        false
+      ],
+      "sharedLineImage": [
+        "0",
+        "-12",
+        "132"
+      ]
+    },
+    {
+      "r": [
+        "1",
+        "1"
+      ],
+      "rank": 2,
+      "ker": [
+        "3",
+        "0",
+        "0"
+      ],
+      "exactKernel": true,
+      "normalKernel": [
+        true,
+        false,
+        false
+      ],
+      "sharedLineImage": [
+        "0",
+        "0",
+        "36"
+      ]
+    }
+  ]
+}
