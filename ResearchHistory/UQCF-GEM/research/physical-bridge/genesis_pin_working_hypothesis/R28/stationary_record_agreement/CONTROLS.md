@@ -1,0 +1,6 @@
+# Adversarial controls
+- Full fixed-label equality with commuting nonabelian embeddings impossible; if pi=tau, agreement is trivial but commutation premise fails.
+- On Omega all diagonal labels agree in both orientations; off-diagonal controls reject full same-order agreement. Same-order products in opposite embedding give squared discrepancy 2/d; reverse products agree.
+- Faithful uniform rho gives positive defect in both orientations. Opposite zero possible with singular rho and rank<=m only with support placement. Align/reverse/cyclically shift strictly positive integer eigenweights in explicit orthogonal eigenbases to test sharp spectral minima. These weights are diagnostics, not additional physical states in the original model.
+- Explicit matrix-entry K check for each orientation, dimension and multiplicity; independently construct integer eigenvectors, check all pairwise orthogonality and exact eigenvalues. Reverse common coordinate labels and verify K invariant. These finite tests do not prove general algebra representation theorem.
+- Full matrix-unit recovery for swap inverse; swap fixes the pure witness exactly; identity fixes the full fixed tuple including all correlations. No event simulation. Same author execution environment; no CI, publication or numbered-stage closure.
