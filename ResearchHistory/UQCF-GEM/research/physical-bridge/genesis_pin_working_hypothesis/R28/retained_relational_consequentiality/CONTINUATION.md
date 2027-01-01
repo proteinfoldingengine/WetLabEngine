@@ -865,3 +865,84 @@ The remaining task is to examine an existing relational law that can tie the ori
 **Premise ledger:** INHERITED: original uniform pin and original conditional corank-one covariant branch formula, actual coordinate-plane law, actual old P0,P1,P2 and K3/K4 ordered closure effects. DERIVED: exact pruning deficit, conditional probability partition, commutator/purity/support motion identities and bounds, second-moment extremality and its failure to determine exact rank loss, analytic finite-moment ambiguity, actual old phase contrast versus all commuting coordinate-word effects, exact equality of full unread CPTP maps for Haar and finite four-bases diagnostic despite different conditional support histories, exact minimum two extra normals in any isotropic finite completion including original triple and an attainability witness. SUPPLIED only for diagnostic comparisons: tetrahedral and four-bases ray ensembles, equal-weight old five-ray completion and its extra atoms; comparison class with first-moment isotropy instead of full covariance. CONDITIONAL: original preparation and invocation of the actual specified instrument (and any repeated call), physical access to relevant outputs. RULED OUT: maximal rank reduction under this isotropic model simultaneously retains noncommuting normal geometry; even the complete unread channel or matching an arbitrary finite list of continuous moments enforces Haar's exact pruning probability; old nonorthogonal triple alone is complete as a finite isotropic ambient law; interpreting a diagnostic completion as inherited from the old caller solely because it is algebraically constructible. NOT_DERIVED: actual law selects any extremum, creates extra rays, compels invocation or makes a physical record response necessary. No independent review; no broad claim that time, gravity or Genesis origin has been derived.
 
 **Verification:** exact old normal/closure source matrices; 194 direct pair controls of original and diagnostic ensembles; complete conditional outcome probability, rank/support and purity identities; exact isotropy, commutator, Cauchy bounds and extremal second-moment comparison; characteristic polynomial, integer Krylov determinants and residual completion controls; original phase-sensitive versus commuting word laws; Haar moment quadrature and all 9 unread matrix units with 8 repeated-map depths. The finite-moment argument uses analytic convex geometry, not statistical sampling. Standalone candidate 3,240 assertions PASS, maximum residual 3.6914915568786455e−15. Full local candidate replay 9,827,783 assertions PASS, maximum residual 2.842170943040401e−14.
+
+## §134 — The archived weak and sharp event laws are different readings of one original quantum writer; its existing receiver can erase the distinction
+
+**Boundary:** first unsupported arrow is selection/execution of the reader on the original retained quantum token. No external trigger, selector, receiver or physical time is supplied to resolve it. This is a source-bound comparison of two old mathematical mechanisms, not a new native interaction or claim of novelty versus quantum instrument theory.
+
+**Pinned sources.** [PR358 paired writer](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), blob 22344bc87078f992bade8ed5ead9e297a0d144b9 (functions F, op, token, writer, pair, alg and A0); [original weak ray](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/weak_ray.py), blob 1fb8d150a2e1373a094346dcceb8886e7b37ae65 (effect, kraus); [Dec 2 primitive actuality](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/ATOMIC_ACTUALIZATION.md), blob 3c4652da3ed31c249d96ca73e7b0deffa681f1f6, §§3–5; [PR365 original receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), blob 288277a5e2e6e2054342d177aa748f68d029cc7d (archived controlled U, five original legs and repeat). Raw source is the same unprojected source used in §§126–128 of this paper. PR365 supplies its eta=.5 caller, not the eta=5/6 setting used here; matching at the latter is a mathematical choice of the *inherited parameter family*.
+
+### One actual original writer, three physically inequivalent conditional laws
+
+Use the actual orthonormal Hermitian operator coordinates F0=I/sqrt(3), F1,...,F8 (traceless). At eta=5/6 the original formula kappa=(sqrt(1+2eta)−sqrt(1−eta))²/12 gives kappa=1/8. Its stacked isometry V has blocks A0=sqrt(2) F0 and Aj=Fj/sqrt(8) for j>0 (the use of A0 for a block here is distinct from the projector called A0 in paired.py). Its original unread map on every matrix unit, hence with arbitrary untouched reference, is
+
+    Phi(rho) = (5/8)rho+(1/8)Tr(rho) I,
+
+exactly the Dec 2 corank-one law from §5 of the old note.
+
+Let Q=|q><q| be an original projective ray and use the actual original token coordinates op(M). The original token is
+
+    v_+(q)=op( I/(3sqrt(3)) + 2(Q−I/3)/sqrt(3) ).
+
+Define on the existing token space the scalar projection Pi0=|F0><F0| (the original paired.py generator A0 is Pi0⊗I_carrier). For any relative phase theta the following read vectors use only that space:
+
+    v_theta(q) = op(I/(3sqrt(3)) + 2 exp(i theta)(Q−I/3)/sqrt(3))
+               = [Pi0+exp(i theta)(I−Pi0)] v_+(q).
+
+They are unit vectors; the original Haar POVM has density 9|v_+><v_+| and resolves I9 (traceless isotropic moment and scalar weight 1/9). Conjugation by the displayed unitary preserves that exact resolution for every theta. Applying the original writer, not a new carrier generator, gives the contraction
+
+    3(<v_theta|⊗I)V = K_theta(Q)
+                     = [(2−exp(−i theta))I+3exp(−i theta)Q]/sqrt(6).
+
+The coefficient at F0 follows directly from sqrt(2) and scalar token coordinate 1/3; the traceless coefficient from 1/sqrt(8). Thus
+
+    K_0(Q)=(I+3Q)/sqrt(6)=the original weak_ray.kraus(Q,5/6),
+    K_pi(Q)=sqrt(3/2)(I−Q)=the original Dec 2 corank-one branch amplitude.
+
+At theta=pi the original token scalar/traceless reflection 2Pi0−I sends v_+ exactly to v_−=op((I−2Q)/sqrt(3)). No extra Hilbert space is necessary for this instrument-level relationship. The scalar projector already occurs in the original PR358 algebra; the phase transform is an algebraically available reflection of that projector, NOT an established invocation of such an operation or inherited selection of a reader.
+
+For c=cos(theta),
+
+    K_theta† K_theta = [(5−4c)/6] I + [(3+12c)/6] Q.
+
+Consequently all theta have the same unit-density q record on the uniform pin I/3 and the identical unread evolution of *all* states above; nevertheless:
+- theta=0 has eigenamplitude magnitudes sqrt(8/3),sqrt(1/6),sqrt(1/6), leaving every faithful input full rank.
+- theta=pi has magnitude zero on Q and sqrt(3/2) on its complement, taking every faithful input to rank two.
+- cos(theta)=−1/4 gives K_theta†K_theta=I, i.e. every outcome-conditioned operation is unitary and the q outcome density contains **no input information whatsoever**, even for arbitrary nonuniform inputs.
+
+For every other theta the amplitude is nonsingular: the Q eigenvalue is (2+2 exp(−i theta))/sqrt(6), the complement eigenvalue (2−exp(−i theta))/sqrt(6). Only theta=pi is proportional to a proper projector. Thus the old atomic repeatability plus proper support-loss requirement identifies this reader phase *within this orbit*, but neither the stationary uniform state, covariance, complete CP instrument, the original isometry, nor identical unread evolution prescribes that requirement. The trace-nonincreasing repeatability theorem concerns a normalized branch amplitude, not literal idempotence of the Haar density with weight 3/2.
+
+All weak and sharp effects are rank one on the token, but their rays are never identical: same scalar coordinate fixes the global phase, requiring Q+R=2I/3 if a weak ray and a sharp ray coincided, impossible since two rank-one projectors have sum of rank at most two. There is no common classical joint POVM refinement of both complete readouts. Indeed, disintegrate any putative joint positive operator measure with respect to its scalar trace measure; the two rank-one marginal densities force each positive conditional contribution to have range in both of the marginal one-dimensional ranges (positivity, tested on the orthogonal complements). Their intersections are all zero. This is incompatible with a nonzero normalized total measure. It is not enough to tell the same original token that both decompositions are available; a choice of actual read remains an obligation. This does not deny a coherent apparatus for comparing different possible reads or a completely different joint quantum output.
+
+### The actual old receiver provides a stronger adverse control: the same complete record, but different retained carrier coherence
+
+Use the original raw source on pointer P and old receiver S, in the ordered basis (z,x,u). The two source vectors a=|x,n2>, b=|u,z> have covariance on their orthonormal span [[9,-2sqrt(3)],[-2sqrt(3),5]]/14. The original controlled transports map n2 to z in the x-pointer sector and leave z fixed in the u-pointer sector; the matrix U is exactly that in §126, from the PR365 caller. Let rho denote this full source. Substitute K_theta for the old weak member at the matched setting eta, and run the *unchanged* archived U and five S-only receiver legs (same old operation sequence is supplied as an already-realized test; no new S read is introduced). The q density is
+
+    p_theta(q)=(5−4c)/6 + (3+12c)r/6,
+    r=Tr(Q rho_P)=(9|q_x|²+5|q_u|²)/14−(2/7)Re(conj(q_x)q_u).
+
+For each theta, the original E2=|u><u|/3 event has the same unnormalized joint density:
+
+    p(q,K2) = [(9/14)|q_z|²|q_x|²+|q_x|²|q_u|²]/6.
+
+This follows because only off-diagonal pointer moves expose the S component at u, with modulus |3 exp(−i theta)/sqrt(6)| independent of theta, and the contributing branches have one source component per pointer value. More generally **all four non-K0 flags** have unchanged joint density for every theta. In the expansion of K_theta rho K_theta†, the Q rho Q term has fixed coefficient |B|²=3/2; the other terms have at least one unmodified original pointer leg. Under the archived U that unmodified source leg maps S to z, and K1,...,K4 all annihilate z. Thus only K0 can carry the phase-reader difference through the total q density. The full old q+receiver record therefore has exactly the same total variation discrimination between phases as the q record alone; later repeated old S calls cannot repair a branch difference destroyed at the first S read.
+
+In particular take the original ray-label test q=(z+x+i u)/sqrt(3). Then r=1/3, all theta have matched density 1, and all five original S flag probabilities agree between the old weak, old sharp, and unitary-read cases:
+    
+    (415/504, 43/1008, 23/756, 907/18144, 971/18144)
+    ≈ (0.823412698412698, 0.0426587301587302, 0.0304232804232804,
+       0.0499889770723105, 0.0535163139329806).
+
+But before those five old legs, the conditional reduced S density difference between the original weak and sharp readings is exactly
+
+    Delta = [ [0, 4i/21, 4i/21],
+              [−4i/21, 0, 0],
+              [−4i/21, 0, 0] ].
+
+To derive it, K_0 rho K_0†−K_pi rho K_pi† = −(4/3)rho+2{Q,rho} (with Q acting on P). Under U the diagonal contributions go to z; the cross terms in the x and u sectors involve v=U_x z=(z−x−u)/sqrt(3) and n2=(z+x+u)/sqrt(3), with gamma=−sqrt(3)/7. The diagonal difference is 4(r−1/3)|z><z|, and the remaining z-to-x,u entries are (4i/7)Im(q_u conj(q_x)); substituting q gives Delta. Its nonzero eigenvalues are ±4sqrt(2)/21, hence trace distance 4sqrt(2)/21≈0.269374. Yet K0 projects onto z and K1,...,K4 annihilate z, so **K_l Delta K_l†=0 for every old branch**, not just equality of a selected outcome statistic. This means every later receiver-only word using this unchanged original instrument is also blind to the difference, even if one retains all old flag records. At the moment of the old comparison a sizable record distinction resides in the actual receiver's coherent state, but its original read interface destroys rather than reveals it. The source association was preserved in this calculation; there is no supplied replacement measurement, swapped receiver or new detector.
+
+These are two independent levels of insufficiency: the unchanged unread writer cannot select its conditional event law, and the unchanged old receiver, even on the same matched q occurrence, cannot identify which of the contrasted laws produced its coherent input. This does not make physical readout impossible in principle. It specifically isolates the remaining question: can an existing source-bound retained comparison put the z-reference coherence into an originally accessible old flag *before* the old receiver annihilates it? If so it would remove an actual record-access premise; if not, a distinguishable physical continuation cannot be inferred merely because the underlying state and both conditional histories differ.
+
+**Premise ledger:** INHERITED: actual PR358 writer/weak token and scalar projection; its parameter family; Dec 2 proper atomic projector amplitudes, covariance and conditional law; PR365 actual raw source, original U, full old S leg sequence. DERIVED: exact equivalence of the unread maps, common original isometry and token-space read orbit for both actual historical amplitudes, unitary/no-information branch family, uniqueness of corank-one phase in this orbit, disjoint rank-one readouts (no joint classical refinement), exact q+old flag law invariance beyond q-only information, same-density same-all-flags witness with 4sqrt(2)/21 actual S coherence distance and equality of all later old receiver-only words. SUPPLIED/CONDITIONAL: setting eta=5/6 (chosen to match old laws, not physically derived); actual source preparation and original caller execution; selecting any particular reader phase/record occurrence. NOT_DERIVED: physical phase operation/selection, native occurrence of any event, routing before first read or required access to a different physical operation. The source-matrix computation is a reconstruction on pinned formulas, not full original Python runtime execution or independent peer review. No claim of a new physical law, spacetime, gravity or unique physical continuation.
+
+**Verification:** 45 actual/diagnostic rays, seven token phases, all nine matrix units of the original unread channel, full 9D operator basis and Haar token POVM (exact polynomial quadrature), all five archived receiver flags plus full branch matrices at the matched witness. Standalone matrix controls: 19,469 assertions PASS (maximum residual 2.886579864025407e−15). Full candidate replay: 9,847,252 assertions PASS (maximum residual 2.842170943040401e-14).
