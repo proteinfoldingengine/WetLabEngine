@@ -6996,4 +6996,77 @@ for(let t of [0,.3,1]){let Q=[[C(ll+kk),C(),C(),C()],[C(),C(kk),C(),C()],[C(),C(
 const tx=V2[0],tu=V2[1],Txx=Array.from({length:9},(_,i)=>tx[3*i+1]),Tuu=Array.from({length:9},(_,i)=>tu[3*i+2]);near(vd(Txx,Txx)[0],1-2*kk,'old diagonal token norm');near(vd(Tuu,Tuu)[0],1-2*kk,'other old diagonal token norm');near(vd(Txx,Tuu)[0],ll,'old diagonal overlap');near(Math.sqrt((1-2*kk)**2-ll*ll),Math.sqrt(43)/24,'exact complementary source distance term');info.jointTraceDistanceFactor=1;info.retainedT2Factor=1-(22-Math.sqrt(43))/6912;info.pointerReturnFactor=7/2304;info.pointerOldWeakReadTVFactor=7/9216;counts.sourceReturnSecondRangeFace=info;
 }
 
+{
+const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),zero=n=>mSc(id(n),0),I=id(3),tr=M=>M.reduce((a,r,k)=>add(a,r[k]),C()),norm=v=>Math.sqrt(v.reduce((a,z)=>a+z[0]**2+z[1]**2,0)),conj=z=>C(z[0],-z[1]),outer=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),unit=v=>v.map(z=>sc(z,1/norm(v))),mv=(M,v)=>M.map(r=>r.reduce((a,z,j)=>add(a,mul(z,v[j])),C())),scalar=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),pr=v=>outer(v,v),mn=(a,b,tag)=>{for(let i=0;i<a.length;i++)for(let j=0;j<a[i].length;j++)for(let k=0;k<2;k++)near(a[i][j][k],b[i][j][k],tag)},kron=(a,b)=>a.flatMap(r=>b.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),F=[mSc(I,1/Math.sqrt(3)),[[C(1),C(),C()],[C(),C(-1),C()],[C(),C(),C()]].map(r=>r.map(z=>sc(z,1/Math.sqrt(2)))),[[C(1),C(),C()],[C(),C(1),C()],[C(),C(),C(-2)]].map(r=>r.map(z=>sc(z,1/Math.sqrt(6))))];
+ for(let [i,j] of [[0,1],[0,2],[1,2]]){let E=outer(I[i],I[j]);F.push(mSc(mAdd(E,dag(E)),1/Math.sqrt(2)),scalar(mSub(E,dag(E)),C(0,1/Math.sqrt(2))))}
+ const op=M=>F.map(f=>tr(mMul(dag(f),M))),kap=(Math.sqrt(1+2*5/6)-Math.sqrt(1-5/6))**2/12,blocks=F.map((f,j)=>mSc(f,Math.sqrt(j?kap:3*(1-3*kap)+kap))),read=(v)=>blocks.reduce((a,b,j)=>mAdd(a,scalar(b,sc(conj(v[j]),3))),zero(3)),token=(Q,th)=>op(mAdd(mSc(I,1/(3*Math.sqrt(3))),scalar(mSub(Q,mSc(I,1/3)),sc(C(Math.cos(th),Math.sin(th)),2/Math.sqrt(3))))),K=(Q,th)=>scalar(mAdd(scalar(I,add(C(2),sc(C(Math.cos(th),-Math.sin(th)),-1))),scalar(Q,sc(C(Math.cos(th),-Math.sin(th)),3))),C(1/Math.sqrt(6))),act=(k,r)=>mMul(mMul(k,r),dag(k));
+ near(kap,1/8,'same strength');for(let i=0;i<9;i++)for(let j=0;j<9;j++)near(tr(mMul(F[i],F[j]))[0],+(i===j),'archived basis');mn(blocks.reduce((a,b)=>mAdd(a,mMul(dag(b),b)),zero(3)),I,'archived isometry');
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){let E=outer(I[i],I[j]);mn(blocks.reduce((a,b)=>mAdd(a,act(b,E)),zero(3)),mAdd(mSc(E,5/8),mSc(I,+(i===j)/8)),'unread exact units')}
+ let phases=[0,Math.PI,Math.acos(-1/4),-Math.acos(-1/4),.3,1.2,2.8];let rays=I.slice();for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)for(let phase of [C(1),C(0,1)])rays.push(unit(I[i].map((z,k)=>add(z,mul(phase,I[j][k])))));
+ for(let j=1;j<=36;j++)rays.push(unit([C(Math.sin(j*.7),Math.cos(j*.6)),C(Math.cos(j*.4),Math.sin(j*.8)),C(Math.sin(j*.3),Math.cos(j*.9))]));
+ let s=1/Math.sqrt(2),t=1/Math.sqrt(3),z=I[0],x=I[1],u=I[2],n1=unit([C(1),C(1),C()]),n2=unit([C(1),C(1),C(1)]),Uz=[[s,s,0],[-s,s,0],[0,0,1]].map(r=>r.map(v=>C(v))),Ux=[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]].map(r=>r.map(v=>C(v))),U=[Uz,Ux,I].reduce((a,b,i)=>mAdd(a,kron(pr(I[i]),b)),zero(9)),P=[z,n1,n2].map(v=>mSub(I,pr(v))),[P0,P1,P2]=P,Q0=pr(z),Q1=pr(n1),Q2=pr(n2),legs=[Q0,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),mMul(mMul(mMul(P0,P2),P1),P0)],E=legs.map(k=>mMul(dag(k),k)),effects=E.map(e=>kron(I,e)),a=x.flatMap(v=>n2.map(w=>mul(v,w))),b=u.flatMap(v=>z.map(w=>mul(v,w))),rho=mAdd(mAdd(mSc(pr(a),9/14),mSc(pr(b),5/14)),mSc(mAdd(outer(a,b),outer(b,a)),-Math.sqrt(3)/7));
+
+
+
+
+
+const vd=(a,b)=>a.reduce((s,z,j)=>add(s,mul(conj(z),b[j])),C()),vnorm=v=>Math.sqrt(vd(v,v)[0]),cp=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),g=unit(cp(op(outer(u,x)),z).map((v,i)=>add(v,sc(cp(op(outer(z,x)),u)[i],-1)))),G=pr(g),gfull=kron(G,I),R=mSub(id(81),mSc(gfull,2)),source=(p,r,im)=>mAdd(mAdd(mSc(pr(a),p),mSc(pr(b),1-p)),mAdd(scalar(outer(a,b),C(r,im)),scalar(outer(b,a),C(r,-im)))),coherent=(ls,prior)=>{let b=ls.map(l=>ls.map(r=>mMul(mMul(l,prior),dag(r))));return Array.from({length:81},(_,i)=>Array.from({length:81},(_,j)=>b[Math.floor(i/9)][Math.floor(j/9)][i%9][j%9]))},partialP=M=>Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>[0,1,2].reduce((a,k)=>add(a,M[Math.floor(i/3)*9+3*k+i%3][Math.floor(j/3)*9+3*k+j%3]),C()))),I_P=M=>Array.from({length:81},(_,i)=>Array.from({length:81},(_,j)=>Math.floor(i%9/3)===Math.floor(j%9/3)?M[Math.floor(i/9)*3+i%3][Math.floor(j/9)*3+j%3]:C())),redT=M=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>[0,1,2,3,4,5,6,7,8].reduce((a,k)=>add(a,M[k*9+i][k*9+j]),C()))),redP=M=>I.map((r,i)=>r.map((_,j)=>[0,1,2].reduce((a,k)=>add(a,M[3*k+i][3*k+j]),C()))),redToken=M=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>Array.from({length:9},(_,k)=>M[9*i+k][9*j+k]).reduce(add,C()))),prob=M=>effects.map(e=>tr(mMul(e,act(U,redT(M))))[0]),traceG=M=>tr(mMul(gfull,M))[0],mix=M=>mAdd(mSc(M,7/8),mSc(I_P(partialP(M)),1/24)),dephase=M=>M.map((r,i)=>r.map((v,j)=>Math.floor(i/9)===Math.floor(j/9)?v:C())),blockPin=M=>M.map((r,i)=>r.map((v,j)=>(Math.floor(i/9)===0)===(Math.floor(j/9)===0)?v:C())),kw=eta=>{let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12;return {kap,As:F.map((f,j)=>kron(mSc(f,Math.sqrt(j?kap:3*(1-3*kap)+kap)),I))}},
+ v=mv(Ux,z),vp=mv(Uz,v),effectlaw=[1/3,-1/6,0,1/36-Math.sqrt(2)/9,-7/36+Math.sqrt(2)/9],Z=mSub(pr(u),pr(z));
+ 
+
+
+
+
+const beta=op(outer(z,x)),w2=kw(.5),vecAdd=(a,b)=>a.map((z,i)=>add(z,b[i])),vecSc=(a,c)=>a.map(z=>sc(z,c)),vecC=(a,c)=>a.map(z=>mul(z,c)),vecZero=n=>Array.from({length:n},()=>C()),seg=(a,j)=>a.slice(9*j,9*j+9),applyLocal=(M,a)=>Array.from({length:a.length/9},(_,j)=>mv(M,seg(a,j))).flat(),projectV=(As,a)=>{let y=As.reduce((acc,A,j)=>vecAdd(acc,mv(dag(A),seg(a,j))),vecZero(9));return As.flatMap(A=>mv(A,y))},
+proj1=(As,a)=>Array.from({length:9},(_,j)=>projectV(As,a.slice(81*j,81*j+81))).flat(),swap=a=>Array.from({length:9},(_,j)=>Array.from({length:9},(_,i)=>a.slice(81*i+9*j,81*i+9*j+9)).flat()).flat(),proj2=a=>{let other=swap(a);return swap(Array.from({length:9},(_,j)=>projectV(w2.As,other.slice(81*j,81*j+81))).flat())},
+norm2=a=>vd(a,a)[0],phaseOp=(a,P,l)=>vecAdd(a,vecC(P(a),add(l,C(-1)))),face=(a,S,t)=>[vecAdd(vecSc(a,1-t),vecSc(S,t)),vecSc(vecAdd(a,vecSc(S,-1)),Math.sqrt(2*t-t*t))],
+cutBeta=a=>Array.from({length:81},(_,k)=>{let j=Math.floor(k/9),i=k%9;return beta.reduce((s,v,l)=>add(s,mul(conj(v),a[81*j+9*l+i])),C())}),
+redCross=(aa,bb)=>aa.reduce((sum,c,idx)=>{let v=bb[idx];for(let j=0;j<c.length/9;j++)sum=mAdd(sum,outer(seg(c,j),seg(v,j)));return sum},zero(9)),redP0=M=>I.map((r,i)=>r.map((_,j)=>[0,1,2].reduce((s,k)=>add(s,M[3*i+k][3*j+k]),C()))),
+build=(As)=>[a,b].map(s=>{let first=As.flatMap(A=>mv(mMul(U,A),s));return w2.As.flatMap(B=>applyLocal(B,first))}),crossMat=(cols,d,e)=>redCross(cols[d],cols[e]),rhoOut=(cols,p,r,im)=>mAdd(mAdd(mSc(crossMat(cols,0,0),p),mSc(crossMat(cols,1,1),1-p)),mAdd(scalar(crossMat(cols,0,1),C(r,im)),scalar(crossMat(cols,1,0),C(r,-im)))),diag=M=>M.map((r,i)=>r[i][0]),flags=M=>effects.map(e=>tr(mMul(e,M))[0]),nearC=(x,y,tag)=>{near(x[0],y[0],tag);near(x[1],y[1],tag)},info={};
+for(let eta of [0,.125,.5,5/6,1]){
+ let {kap,As}=kw(eta),w=1-2*kap,l=1-3*kap,common=w*w+2*kap*kap,kk=w2.kap,ll=1-3*kk,
+ pp=[ll*(common+2*w*kap*(Math.sqrt(2/3)+1/Math.sqrt(3))+2*kap*kap*(Math.sqrt(2)+1)/3)+kk*(common+2*l*l),
+ ll*(common+2*w*kap*(1/Math.sqrt(2)+1/Math.sqrt(3))+2*kap*kap*Math.sqrt(2/3))+kk*(common+2*l*l)],
+ psi=build(As),P=psi.map(a=>proj1(As,a)),N=psi.map((a,i)=>vecAdd(a,vecSc(P[i],-1)));
+ for(let i=0;i<2;i++)for(let j=0;j<2;j++){
+ nearC(vd(psi[i],psi[j]),C(+(i===j)),'full original two-write isometry');
+ nearC(vd(psi[i],P[j]),C(i===j?pp[i]:0),'exact original first range compression');
+ nearC(vd(P[i],N[j]),C(),'range/complement orthogonal');
+ nearC(vd(N[i],N[j]),C(i===j?1-pp[i]:0),'exact full source complement compression');}
+ if(kap===0){for(let j=0;j<2;j++)near(pp[j],1,'zero-strength first face always in range');continue;}
+ test(pp[0]>pp[1]&&pp[1]>0&&pp[0]<1,'positive original first strength unequal interior compression');
+ let basis=[P[0],N[0],P[1],N[1]].map(a=>vecSc(a,1/Math.sqrt(norm2(a))));
+ for(let i=0;i<4;i++)for(let j=0;j<4;j++)nearC(vd(basis[i],basis[j]),C(+(i===j)),'full code sector columns orthonormal');
+ let A=Math.sqrt(pp[0]*pp[1])+Math.sqrt((1-pp[0])*(1-pp[1])),B=Math.sqrt(pp[0]*(1-pp[1]))-Math.sqrt((1-pp[0])*pp[1]);near(A*A+B*B,1,'two-source compression complement identity');
+ for(let s of [0,.25,.5,1]){
+ let out=psi.map((v,i)=>face(v,P[i],s)),M=[[0,1],[2,3]].map(()=>null);M=[0,1].map(i=>[0,1].map(j=>out[0].reduce((sum,v,k)=>add(sum,mul(vd(basis[i],v),vd(out[1][k],basis[j+2]))),C())));let expected=[[C(Math.sqrt(pp[0]*pp[1])),C((1-s)*Math.sqrt(pp[0]*(1-pp[1])))],[C((1-s)*Math.sqrt((1-pp[0])*pp[1])),C(Math.sqrt((1-pp[0])*(1-pp[1])))]];
+ mn(M,expected,'exact full retained source phase difference matrix');
+ let det=add(mul(M[0][0],M[1][1]),sc(mul(M[0][1],M[1][0]),-1));
+ let nuc=Math.sqrt(M.flat().reduce((a,z)=>a+z[0]**2+z[1]**2,0)+2*Math.hypot(det[0],det[1]));near(nuc,Math.sqrt(A*A+(1-s)**2*B*B),'exact trace distance of orthogonal source plus/minus');if(s===0)near(nuc,1,'idle preserves full source contrast');else test(nuc<1,'nonzero unread first face loses part of full source phase contrast');
+ // K_s^2 differs from K_s by -s(1-s)N; trace effect remains full on input code before sharp case.
+ for(let d=0;d<2;d++){let k=out[d][0],j=out[d][1],k2=face(k,proj1(As,k),s)[0];near(norm2(vecAdd(k2,vecSc(k,-1))),s*s*(1-s)**2*(1-pp[d]),'original branch idempotence defect on actual code');near(norm2(k)+norm2(j),1,'complete branch normalization');if(s===1){near(norm2(k),pp[d],'sharp range branch has nonzero logical support');near(norm2(j),1-pp[d],'sharp complement branch full logical support');}}
+ if(eta===5/6&&s===1){info.firstRangeEffect=pp;info.fullUnreadPhaseDistance=nuc;info.loss=1-nuc;info.sharpOnCodeRanks=[2,2];}
+ }
+ // Keeping a two-outcome face record coherently, rather than ignoring it, is an isometry.
+ for(let s of [.3,1]){let aa=psi.map((a,i)=>face(a,P[i],s).flat());for(let i=0;i<2;i++)for(let j=0;j<2;j++)nearC(vd(aa[i],aa[j]),C(+(i===j)),'coherent face outcome isometry');}
+}
+// Old range-phase controls with every original writer record retained, including T3.
+{
+const {kap,As}=kw(5/6),lam=1-3*kap,kk=w2.kap,ll=1-3*kk,psi=build(As),P1=a=>proj1(As,a),tau=mAdd(mSc(pr(x),ll),mSc(I,kk)),vS=pr(v),
+rhoCode=(p,r,im)=>mAdd(mAdd(mSc(pr(x),p),mSc(pr(u),1-p)),mAdd(scalar(outer(x,u),C(r,im)),scalar(outer(u,x),C(r,-im)))),dep=R=>mAdd(mSc(R,ll),mSc(I,kk*tr(R)[0])),phases=[C(1),C(0,1),C(-1),C(0,-1)];
+for(let q1 of phases){
+ let to3=psi.map(a=>{let rot=phaseOp(a,P1,q1);return w2.As.map(B=>applyLocal(B,applyLocal(U,rot)))}),beta0=to3.map(bs=>bs.map(cutBeta)),weight=((q1[0]-1)**2+q1[1]**2)*kap*kk*lam*lam;
+ for(let q2 of phases){
+ let out=to3.map(bs=>bs.map(a=>phaseOp(a,proj2,q2))),beta1=out.map(bs=>bs.map(cutBeta)),r0=2*(1-q2[0])*kk*kk;
+ for(let d=0;d<2;d++)for(let e=0;e<2;e++)nearC(vd(out[d].flat(),out[e].flat()),C(+(d===e)),'complete coherent original records preserve full source under range phase controls');
+ for(let [p,r,im] of [[9/14,-Math.sqrt(3)/7,0],[1,0,0],[0,0,0],[.5,.2,.1]]){
+ let R=rhoCode(p,r,im),B0=rhoOut(beta0,p,r,im),B1=rhoOut(beta1,p,r,im);mn(B0,mSc(kron(tau,vS),weight),'actual coherent first range phase beta block before T2 action');mn(mSub(B1,B0),mSc(kron(mSub(dep(R),pr(z)),vS),weight*r0),'two old coherent range phases actual beta source return');
+ let f0=rhoOut(to3,p,r,im),f1=rhoOut(out,p,r,im);near(tr(f0)[0],1,'all coherent writer records before phase');near(tr(f1)[0],1,'all coherent writer records after phase');if(p===9/14&&q1[0]===-1&&q2[0]===-1){info.coherentPath={betaWeight:weight,betaSourceReturnCoefficient:weight*r0*ll,pointerBefore:diag(redP0(f0)),pointerAfter:diag(redP0(f1)),flagsBefore:flags(act(U,f0)),flagsAfter:flags(act(U,f1))};}
+ }
+ }
+}
+}
+counts.fullSourcePreservation=info;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
