@@ -1731,3 +1731,104 @@ But t=0 is still a member of the original minimal-face-path family. It gives the
 **Next:** can the original existing relationships between T2 range availability, returned P information and jointly preserved source forbid the idle t=0 choice by an independently inherited relational requirement? Do not add a rule that the system must return information. Search the original accepted preservation/compatibility predicates and original operation caller for a constraint that failure to act would violate. Test the actual idle model and the nonzero old operation under precisely the same original predicates. Preserve the exact source-specific route even if native timing/invocation remains underdetermined; do not infer compulsory action from the presence of a source instruction encoded in a record.
 
 **Verification:** initial standalone 25,693 assertions PASS and full candidate 9,976,549 assertions PASS (maximum residual 1.7053025658242404e-13); extended standalone including four original phase-type unitary controls 57,733 assertions PASS (maximum residual 3.9968028886505635e-15). Exact complete coherent source matrix units, both original joint face branches, all third-write Kraus indices, all five original receiver effects, beta additive contribution, four-sector factorization and covariance-based source-distance formula, full-output adverse controls. Immutable extended full replay recorded separately in the historical connection map. Numerical matrix checks do not constitute original historical runtime replay or independent review.
+
+
+## §144 — Full-source conservation excludes an unread actualization in this old interface; the coherent alternative preserves information but does not require an event
+
+2027-01-01 UTC | Independent mathematical continuation. §143 proved exact source return and joint preservation in the explicitly defined beta component using the original T2/P range relationship, and exposed the limitation of the idle option. Here we test the stronger requirement of preservation of the *complete original source* on the actual original coherent two-record input, not just the diagnostic beta block. We also test whether the original actualization predicates apply to this particular joint range face. Sources: [PR358 paired.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), blob 22344bc87078f992bade8ed5ead9e297a0d144b9, defines V1, original scalar/intact range and exchange phases; [PR342 intact-record reactivation](https://github.com/proteinfoldingengine/WetLabEngine/blob/4db5d452cd7e3affdcfc235a29eff84c98a7b6e8/ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation/README.md), blob 86e598cea1aa66946fcd89c6b00979f66f732866, defines the unread scalar/range face; [PR365 receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), blob 288277a5e2e6e2054342d177aa748f68d029cc7d, and [PR367 original repeated writer/U](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6, supply the same raw x/u source and actual original operations. The actual primitive-actuality clauses are frozen in [December 2 ATOMIC_ACTUALIZATION.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/ATOMIC_ACTUALIZATION.md), blob 3c4652da3ed31c249d96ca73e7b0deffa681f1f6, which proves a conditional atomic-repeatability theorem and expressly retains the actuality question. This section does not move those clauses into the inherited-physical-law category.
+
+### 1. The actual first joint range face has different probabilities on the two original source columns
+
+Use the full coherent original two-write lift of §§136–142, with raw two-dimensional input code d=x,u and basis images psi_d in T2×T1×P×S. No writer token is dropped. Pi1=V1 V1† on the original T1/P, extended by identity on T2/S. For the first writer put k=kappa1, lambda=1−3k, w=1−2k; second writer k2=1/24, lambda2=7/8. The actual old first U aligns U_x n2=z and U_u z=z but still acts on the other pointer-coordinate components. We compute the *complete* code compression of Pi1, not the beta subblock.
+
+Let w_j^(d)=||t_(d,j)||², equal to w if j=d and k otherwise. Projecting the actual first post-U column onto the original V1 range leaves only logical label d and target vector
+
+    a_d = sum_j w_j^(d) U_j s_d,
+    s_x=n2, s_u=z.
+
+Indeed at fixed P=j, t_(e,j) is orthogonal to t_(d,j) for e≠d. The old second writer gives on T1/P/S the exact channel lambda2 Omega + k2 I_P⊗Tr_P Omega. Its second-term contribution to the Pi1 probability is the same for both old source columns: the matching logical label contributes sum_j (w_j^(d))²=w²+2k²; each other logical label contributes lambda² by the old overlap of diagonal token coordinates. The original x/u code's off-diagonal compression entry is zero. For the first term this follows from the orthogonal logical labels. For the depolarizing term Tr_P fixes the same j in both old amplitudes; a t_(f,l) from V1 overlaps t_(d,j) only when f=d,l=j or when f≠d,l=f,j=d (diagonal overlap). No common (f,l,j) satisfies these conditions for both d=x and d=u. These are actual original coefficient identities, not assumptions of orthogonality of the two reduced receiver states.
+
+Thus with c0=w²+2k² the full source effect is
+
+    C1 = [<psi_d|Pi1|psi_e>]_(d,e) = diag(p_x,p_u),
+    p_d = lambda2 ||a_d||² + k2(c0+2lambda²).
+
+The exact original target rotations give
+
+    p_x = lambda2 [c0 + 2wk(sqrt(2/3)+1/sqrt(3))
+                       + 2k²(sqrt(2)+1)/3]
+                       + k2(c0+2lambda²),
+    p_u = lambda2 [c0 + 2wk(1/sqrt(2)+1/sqrt(3))
+                       + 2k² sqrt(2/3)]
+                       + k2(c0+2lambda²).
+
+For example, for x the first U maps the matched target n2 to z and its other two target components are U_z n2 and n2; for u the corresponding nonidentity target components are U_z z and U_x z. This gives the displayed unequal overlaps from the original source, rather than introducing a different receiver.
+
+At the original matched k=1/8, p_x=0.827505466212758 and p_u=0.809880229878750. In fact for every k in the original nonzero strength range (0,1/4], 0<p_u<p_x<1. Positivity follows from the second-term contribution; p_d<1 since ||a_d||≤1 and c0+2lambda²=3−16k+24k²<3. For the strict difference put A0=sqrt(2/3)−1/sqrt(2)>0 and B0=(sqrt(2)+1)/3−sqrt(2/3). Then p_x−p_u=2lambda2 k (w A0+k B0), and w≥2k. The lower bound 2A0+B0=sqrt(2/3)−(2sqrt(2)−1)/3 is positive. The exact code compression is therefore not proportional to the identity except at zero first strength, where both p values are one. All the original first/second coherent source columns have norm one and are mutually orthogonal; this is the unaltered writer isometry.
+
+### 2. The unread first face loses a definite part of the complete original source-phase distinction, even though the beta block preserves it
+
+Use the original unread minimal-face path with strength s on Pi1. With N1=I−Pi1,
+
+    K_s=Pi1+(1−s)N1,
+    J_s=sqrt(2s−s²)N1.
+
+Both outcome maps are summed; all original writer records T1,T2 and original P,S are retained. No *face-outcome* record is coherently kept in this calculation. As in §143, this distinction matters; claims about global information cannot equate the different choices of retained factors.
+
+Consider the two orthogonal original source superpositions with columns psi_+=(psi_x+psi_u)/sqrt(2), psi_-=(psi_x−psi_u)/sqrt(2). The difference of their input density matrices is psi_x psi_u†+psi_u psi_x†. The two normalized range/complement columns for each d are pairwise orthogonal across d and across sectors because C1 is diagonal. In the four-dimensional span formed by these original projections, the difference after the unread face has source-off-diagonal block
+
+    M_s = [[sqrt(p_x p_u), (1−s) sqrt(p_x(1−p_u))],
+           [(1−s) sqrt((1−p_x)p_u), sqrt((1−p_x)(1−p_u))]].
+
+The complete Hermitian difference has trace norm 2||M_s||_*, where the latter is the singular-value sum of this two-by-two block. Put
+
+    A=sqrt(p_x p_u)+sqrt((1−p_x)(1−p_u)),
+    B=sqrt(p_x(1−p_u))−sqrt((1−p_x)p_u).
+
+Then A²+B²=1 and direct evaluation of the two singular values gives the exact full retained source trace distance
+
+    D_full(s) = sqrt(A²+(1−s)² B²).
+
+It equals one at s=0. For all original nonzero first strengths we have p_x≠p_u and therefore B≠0, so *every s>0* causes strict loss of complete source phase distinguishability in the retained writer-record interface. At matched k=1/8 and a full sharp unread face s=1 this distance is 0.999738268219712, a loss of approximately 0.000261731780288 from the initial perfectly distinguishable original quantum pair. The loss is small but strictly nonzero; it is not erased by checking many matrix entries. By contrast the pure x/u population alternatives remain perfectly distinguishable in the complete retained interface because both range/complement source sectors remain orthogonal across those labels. Thus the effect has a genuine selective-retention character: it leaves the logical population distinction intact while reducing access to a relative source phase. The previous exact source preservation in the beta component of §§142–143 is entirely consistent with this result, but is not global preservation of every source distinction by the complete unread path.
+
+If full source conservation is imposed on only these retained factors, this unread nontrivial first face is not admissible as an exactly lossless transformation. That is a scoped statement about recoverability, not a fundamental destruction of quantum information. The two-outcome operation can always be represented coherently as the isometry psi -> |0>⊗K_s psi+|1>⊗J_s psi; keeping that outcome register preserves the full input trace distances because K_s†K_s+J_s†J_s=I. The original calculation discarded that outcome register. Merely positing an additional coherent outcome store would be a further custody/operation premise here, not a derived Genesis primitive.
+
+### 3. The original atomic-actualization predicates constrain this interface, but do not compel its first action
+
+Read the original 2026-12-02 ATOMIC_ACTUALIZATION.md §§2–5,8–10 as stated, not as a new physical postulate. Atomic trace-nonincreasing CP branch + repeatability forces an orthogonal projector. Sequential primitivity of an *exact proper support loss* fixes corank one. Covariance of that specified class fixes its normalized orbit law. Section 8 explicitly has the stable identity/no-event endpoint s=0 as well as the nontrivial sharp endpoint s=1; its final boundary explicitly leaves the occurrence of a singular branch and native provenance order open.
+
+The current first range-face family makes the difference concrete. Its K_s branch obeys
+
+    K_s²−K_s=−s(1−s)N1.
+
+Thus for 0<s<1 the actual amplitude cannot be a repeatable atomic branch in the sense of that theorem. Its trace-decreasing complement J_s has the same endpoint restriction. At s=0 the original identity is atomic and repeatable but does not create proper support loss; J_0 is zero. At s=1 both nonzero branch amplitudes are orthogonal projectors and repeatable. However on the original T1×P Hilbert space of dimension 27, Pi1 has rank 3 and N1 has rank 24. Neither is a corank-one projector there; each proper loss factors through a larger proper intermediate face, so neither qualifies as a primitive corank-one loss on this ambient interface. Extending them by identity on the other already-existing factors does not fix that rank deficiency. More specifically on the *actual original two-source input code*, the exact effect C1 has both eigenvalues strictly between zero and one. Both sharp branches have rank two when applied to those source columns. Neither loses a logical source direction, despite changing its weights and projecting its ambient support. The first joint range face cannot be identified with a primitive first support-loss event on that logical code either.
+
+These facts do not rule out the original primitive-actuality theorem on an appropriate active carrier or a different source interface. They show that the particular successful conditional source-return route under examination is not an invocation of that theorem that forces a first event: the actual required proper primitive loss is not established, and assuming that it happened would supply the very missing occurrence.
+
+### 4. A fully coherent original range-phase route exists without a newly added outcome register
+
+There is also a direct old-operation alternative to the unselected unread faces. PR358 explicitly tested the four projector phases 1,i,−1,−i, including idle; §§121–124 derived the corresponding conditional phase type on the original intact/scalar range projectors. On the existing original range Pi1 or Pi2 define
+
+    R_j(a)=I+(a−1)Pi_j, |a|=1.
+
+This is unitary on the entire existing space. Test the same historical phase choices rather than inventing a continuous calibrated phase or an outcome store. Retain all three original writer records coherently, invoke R1(a) after the original second write, the remaining original U and third original write, then R2(b) on the original second record and current P, then the original receiver U. No q or range outcome is selected. All writers are the original isometries, all range-phase and controlled-U operations unitary. The full original source columns remain orthonormal throughout for every pair of those four phases; thus the entire source state, including its complex phase and any entanglement with an external reference, is exactly preserved by the complete conditional isometric path. Strict unitary/global information conservation does not require discarding the quantum record or adding a separate face-outcome state.
+
+Projecting mathematically onto the same beta component as in §142, R1(a) replaces the unread-face weight by
+
+    beta weight b_a=|a−1|² kappa1 kappa2 lambda1²,
+
+and still leaves the same exact source isometry W rho W† in its coherent T2. After the third original writer and the old R2(b), the same source-return formula in §143 holds with r_b=2(1−Re b)kappa2 kappa3. In particular
+
+    Delta rho_P^(beta) = b_a r_b [D2(rho)−Q_z].
+
+Both signs a=b=−1 give beta mass 25/3072 at the matched source and a source-return matrix-unit factor 175/3538944≈0.00004944977937 (four times the earlier two unread sharp faces). A first idle a=1 produces no beta block at all; second idle b=1 produces no return from that block. These are exact complete-source-preserving alternatives using the same existing writer, carrier relationships and original phase-operation type.
+
+Numerical full-output controls on the actual matched raw state with both signs give complete old K0=0.3199699984 immediately before the second sign and 0.3042062256 afterwards (after the same old final U). This is not interpreted as a uniform improvement of the full receiver; the exact source-specific effect in the beta contribution is the narrow positive result. All original writer records were retained in the complete isometry; tracing them only for the requested outcome statistics is not a claim of globally lost source information. The beta block is used as a mathematical additive decomposition, not a physically selected branch.
+
+These coherent alternatives sharpen the remaining problem. Full information conservation really matters here: it excludes the nontrivial unread face on the complete retained source interface but permits both a consequential coherent phase and its idle counterpart. The original primitive-actuality theorem cannot select either nonzero phase as a proper atomic-repeatable support-loss event: each nonidentity range sign is invertible and its CP action is not idempotent as a branch (squaring the full reflection gives identity, not that reflection). Conversely identity is no proper support loss. The full coherent conditional route remains possible but not inevitable. We have not derived a rule choosing phase or compelling an initial physical event from the existing informational relationships.
+
+**Premise ledger:** INHERITED: original V1/V2 coherent weak writer, raw x/u source, original pointer-controlled U, old PR342 unread faces, original PR358 projector-phase type, and historical conditional atomicity/repeatability/primitivity/covariance predicates. DERIVED: exact complete code effect diag(p_x,p_u) with strict inequality for every nonzero first strength; exact unread full-source phase-distance formula and surviving population contrast; sharp branch logical rank two and ambient composite proper losses, so no original primitive actualization from this range alone; exact coherent two-range-phase path preserving complete joint source info and its source-dependent return on the same retained component; identity alternative preserves information too. SUPPLIED: initial source and writer/U calls, coherent custody of old records, conditional first/second range phase or face invocation; the coherent outcome-isometry comparison is not an inherited physical record. NOT_DERIVED: native invocation, phase/branch selection, proper primitive logical support loss, or first physical actor. No new selected q, source-control label, new prepared state or physical time is used in the constructive coherent controls. Still no claim of an independently accepted native physics result.
+
+**Next:** the original two-record range route has now separated (a) complete source preservation, (b) exact source-conditioned return, and (c) primitive physical actualization. It earns (a,b) conditionally under the same old coherent phase type, but does not earn (c). Do not continue optimizing invented continuations simply to increase the return. Reinspect the earliest original Genesis primitive-event/source rules and the archived native source/event milestone, focusing on whether any actually inherited relational condition demands a *proper* change in the physical information structure (as opposed to an assumed selected singular branch, prescribed support-loss task, measurement or external actor). If such a condition exists, test it on this actual coherent source or identify the exact source construction on which it is inherited. The old atomic theorem's corank-one conclusion may only be used after its stated occurrence/support-loss premise is earned; do not use that theorem to assume the first event.
+
+**Verification:** standalone 21,856 assertions PASS (maximum residual 6.7584826624056404e-15); full candidate replay 10,030,445 assertions PASS (maximum residual 1.7053025658242404e-13). Five original first strengths, actual original full coherent source vectors, exact range/complement code compressions and orthogonality, four unread strengths and complete source-phase-distance trace-norm identity, branch repeatability and coherent outcome control, all sixteen pairs of original unitary phase values with every original writer record retained, arbitrary source covariance and exact beta-source output law. Numerical matrix controls, not original historical runtime replay or independent review.
