@@ -4873,3 +4873,83 @@ This gives a focused test of an inherited informational law: does it conserve ma
 **Premise ledger:** DERIVED: exact iff maximal combined squared HS strength and unique compatible CPTP continuation; arbitrary output representation and phase forced to cancel by original D; source-invariant equivalent four-word criterion; weighted single-word conditional boundary and equal-weight/trace-norm counterexample. CONDITIONAL: original hypothetical D and saturation of the indicated strength. RULED OUT: independent phase-preserving return, population preservation, covariance or minimum rank required as extra conditions in this theorem; independently retained trace norms, perfect individual opposite plus/minus distinguishability, or retained equal-weight combined word suffice for uniqueness. NOT_DERIVED: physical requirement of that local saturation, native execution or actual observation; no prediction beyond established QIT asserted.
 
 **Verification:** 15 phase/strength cases, 120 full phase/representation twist controls and unitary cancellations on every matrix unit, 30 trace-distance controls, 12 weighted-word algebra reconstructions, explicit competing channel cases; 89,961 new numerical comparisons passed. Full candidate replay: 6,986,235 assertions PASS, maximum residual 1.7694179454963432e−14. The exact proof covers the continuous classes; its numerical examples are corroboration, not independent review. 
+
+## 116. Complete-record accounting separates two different losses of relational strength, even when both logical codes are perfectly recoverable (2027-01-01 00:23 UTC)
+
+Sec.115's single maximal strength R=||Phi(E_02)||_HS²+||Phi(E_13)||_HS²=2 identifies the unique channel from the actual ring data D, without imposing rank minimization or the returned phase. The next question is whether that saturation is already entailed by retention in the complete quantum record, especially if the earlier informational relationship remains recoverable. We derive an exact complementary-record identity, then challenge it using complete record privacy and exact logical recovery rather than merely local marginal equality.
+
+### Exact relation between the retained comparison and the complete complementary record
+
+Let V be an arbitrary pure Stinespring isometry for any CPTP completion Phi of the original ring data. Define |psi_j>=V|j>, full complementary reductions sigma_j=Tr_system |psi_j><psi_j|, and system reductions rho_j=Phi(E_jj). The minimum record rank is NOT prescribed; an arbitrary pure dilation is allowed. If the physical local record is mixed, as in §114, purification belongs to this full complementary description.
+
+Write |psi_j>=sum_(a,b) (M_j)_(a,b)|a>|b>, with a system index and b complementary index. Then
+
+    Phi(E_jk)=M_j M_k†,
+    sigma_j=transpose(M_j† M_j).
+
+Cyclic trace gives the exact identity
+
+    ||Phi(E_jk)||_HS² = Tr(sigma_j sigma_k).
+
+The transposes on both factors cancel under trace. Also Tr(sigma_j²)=Tr(rho_j²), since the global |psi_j> is pure. Thus putting the two original second-order comparisons A=E_02 and B=E_13 together gives
+
+    R = Tr(sigma_0 sigma_2) + Tr(sigma_1 sigma_3),
+    2−R = (1/2) sum_j [1−Tr(sigma_j²)]
+          + (1/2)[||sigma_0−sigma_2||_HS² + ||sigma_1−sigma_3||_HS²].
+
+The two terms are separately nonnegative. The first is the accumulated impurity of each complete record, equivalently the individual system/complement linear-entropy cost for the four pure input vertices. The second is the difference of the complete complementary records within each original opposite pair. This is an exact additive accounting identity, not an assumption of classical distinguishability or an external entropy-production law.
+
+Consequently saturation of §115 is equivalent to *both* requirements: each vertex's complete record is pure, and opposite vertices leave the same complementary record within each pair. Equivalently, pairs leave identical pure complementary states; the two pairs can still differ from one another. This is independent of the choice of pure Stinespring coordinates or extensions. Combined with D the criterion fixes Phi_*. It does not require a particular rank of the full dilation. It distinguishes two physically different ways for the relational strength to be lost: distinguishable records of paired alternatives, and individual entanglement with the complement even when it contains no distinction between those alternatives.
+
+For the original real Schur family, each vertex has a pure complete record r_j, while opposite overlap a gives R=2a². Its entire deficit is record separation. For the symmetric original a=5/8 continuation at t=1/2, R=25/32 and deficit 39/32. The §115 parity-depolarizing counterexample instead has equal complementary records for each pair and loses strength wholly through per-vertex impurity. They are exact adverse controls of different terms of the same identity.
+
+### Exact privacy of both complete logical codes still does NOT impose the saturation
+
+Use the algebraically identified opposite code projectors P=E_00+E_22, Q=E_11+E_33. Consider the much stronger assumption that the full complementary map Gamma is constant on all normalized states in each code, not only on the two basis rays. By linearity this requires Gamma(X)=Tr(X) sigma_P for X in P M P and Gamma(X)=Tr(X) sigma_Q for X in Q M Q. In established quantum information theory this is equivalent to exact correctability of those subspace codes for Phi, by [Kretschmann, Kribs and Spekkens, Complementarity of private and correctable subsystems](https://arxiv.org/abs/0711.3438). We will explicitly construct the recoverable logical channels below; this is not an assumption that one universal recovery also recovers the unknown original parity.
+
+Under this *complete-record privacy* grant a sharpened structural theorem follows from the original four-dimensional system and its given unitality:
+
+1. In either code, diagonalize the common complementary density sigma with nonzero eigenvalues lambda_a, a=1,...,r. For its two orthogonal encoded vertices, write their joint pure images as sum_a sqrt(lambda_a)|u_a>|a> and sum_a sqrt(lambda_a)|v_a>|a>. Both systems of vectors are orthonormal. Gamma(E_02)=0 (or Gamma(E_13)=0 for the other code) gives <v_b|u_a>=0 for every a,b. Hence the two orthogonal families must fit in the four-dimensional output: 2r≤4, so r≤2. The output of the code projector consequently has each nonzero lambda_a twice as an eigenvalue, plus zeros if r=1.
+2. Because Phi(P)+Phi(Q)=I, if either record has rank one, Phi(P) or Phi(Q) is a rank-two projection, so its complementary output is also a rank-two projection. The other record must then have rank one as well. If the first has rank two, its record eigenvalues are lambda,1−lambda with 0<lambda<1; the other projector's output has 1−lambda,lambda each twice. Thus both complete records have the same purity.
+3. The complementary points within each code coincide, so the record separation term in the deficit identity vanishes. Hence
+
+    R = 2[lambda²+(1−lambda)²] >= 1,
+
+with lambda in [0,1] including the rank-one case. In this class, **one pure vertex output (equivalently one pure complete complementary record) suffices to force all four pure, R=2, and the unique channel Phi_***. This gives an even narrower target if full recoverability of the actual two codes can independently be established: a single no-entanglement condition on one vertex, instead of prescribing complete comparative retention or a global memory minimum. None of the code privacy or purity premises has been proved native.
+
+### A continuous family of fully recoverable competing continuations
+
+There is an explicit tight control at the original t=1/2. In the coordinate notation |position,parity> used in §115, apply identity to position and a qubit Pauli channel to parity, with multipliers lambda_x=lambda_y=t and lambda_z=s. Its weights on I,X,Y,Z are
+
+    p_I=(1+2t+s)/4, p_X=p_Y=(1−s)/4, p_Z=(1−2t+s)/4,
+    2t−1 <= s <= 1.
+
+All original H_j are off-diagonal on parity, so all channels in this family match the full original data, including both actual closing phases. The complete Kraus operators are sqrt(p_k) I_position tensor sigma_k. The complementary map depends only on the parity state and annihilates every off-diagonal position matrix unit in each fixed-parity code. Both whole logical position codes are exactly recoverable: trace out parity on the system output to recover every original position matrix unit. This is a supplied logical read/decoding map, not a native invocation or access claim. The complete record within each code is identical for *all* encoded states.
+
+For a fixed parity basis vertex, the system output parity state has eigenvalues (1+s)/2 and (1−s)/2; its complete record has the same nonzero eigenvalues. Therefore
+
+    R=1+s²,  impurity deficit=1−s²,  record-separation deficit=0.
+
+At t=1/2, s=1 gives Phi_* (R=2); s=1/2 gives the §115 depolarizing parity counterexample (R=1.25); s=0 gives R=1, exactly saturating the universal lower bound in the preceding privacy theorem. Both logical codes remain perfectly correctable even in the case attaining this lower bound. This also attains R=1 for every 0<t<=1/2. For t>1/2 the displayed family has s>=2t−1; we do not claim its minimum as the universal optimum over all private-code completions.
+
+This supports a precise distinction in the historical Dec 2 branch-completeness concept: retention as correctability of all quantum information in each mathematical branch is weaker than having a branch algebra directly preserved by the channel. Recovering a code on request is not the same as leaving its comparison strength unchanged in the unprocessed system.
+
+### Basis-only privacy plus one pure record is insufficient
+
+The purity simplification above really requires full code privacy. A two-Kraus counterexample already lies in the original D-compatible class:
+
+    K0=P+tQ, K1=sqrt(1−t²)(E_13+E_31).
+
+It is unital and trace preserving, and K0 alone supplies all cross-corner images t H_j. The even vertex complete records are both the same pure state. The odd vertex basis records are equal and mixed, with diagonal probabilities t² and 1−t². Hence the record-separation term vanishes for both opposite pairs, one code's basis vertices stay pure, but
+
+    R = 1+t⁴+(1−t²)² < 2.
+
+The complementary map on the full odd comparison E_13 has nonzero off-diagonal entries t sqrt(1−t²), and its adjoint comparison does too. Thus complete record equality on the basis labels did not imply privacy of the entire quantum relation. At t=1/2, R=13/8 and the odd coherence's complementary squared norm is 3/8. This controls the exact distinction between a local "no which label" observation and absence of any complete record of the original logical distinction.
+
+### Historical source and native-physics boundary
+
+The [original December 2 record descent theorem](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/RECORD_GEOMETRY_TRADEOFF.md) assumes a branch-complete accessible algebra when exact centrality is present; it does not derive an implemented channel or a full complementary input preparation and no-entanglement rule on its vertex outputs. R29 Supplements B–D likewise give conditional allowed maps and necessary resources, not a native requirement of purity for a vertex. The present derivation is an exact record-level interpretation of §115, not yet the physical source of saturation. A supplied reversible joint unitary keeps global quantum information but can nevertheless generate either of these separate deficits. No nature-imposed minimizer, added entropy law, physical clock, measurement or native execution follows.
+
+**Premise ledger:** DERIVED: complete record overlap identity and nonnegative loss decomposition; unique compatible channel iff paired complete records coincide purely; under full privacy of both algebraic two-dimensional codes, environment ranks at most two, equal purities, sharp R range bound 1≤R≤2, and one pure vertex suffices; continuous fully recoverable parity channel family reaches R=1 at stock t and basis-only adverse control. CONDITIONAL: actual original hypothetical input-output D, additional complete-code privacy and purity assumptions wherever invoked. RULED OUT: global reversibility, absence of any information about either complete logical code in complementary outputs, or exact logical correctability alone forces saturation; equal basis-label records plus one pure vertex suffices without full code privacy. NOT_DERIVED: native physical reason for complete code privacy and one pure record, actual location/availability of the complete record, invocation or physical consequence. No independent external review or claim beyond standard QIT.
+
+**Verification:** 20 explicit Schur completions, 17 full-private-code Pauli completions, five basis-only counterexamples, 672 matrix-unit complete-record overlaps, 136 full code recovery/complement matrix-unit controls, source attenuation and purification equalities. 19,988 new numerical comparisons PASS. Full candidate replay: 7,006,223 assertions PASS, maximum residual 1.7694179454963432e−14, supplemental to the exact general proof. 
