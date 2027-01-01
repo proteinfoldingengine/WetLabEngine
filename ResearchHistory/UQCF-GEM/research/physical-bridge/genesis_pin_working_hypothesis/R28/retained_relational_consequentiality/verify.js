@@ -5277,4 +5277,78 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedCollectiveControl=report;
 }
 
+
+ // §121: exact original-projector direct rotation bridges the existing T,P and P,S interfaces conditionally.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ nearV=(a,b,msg)=>a.forEach((v,j)=>{near(v[0],b[j][0],msg);near(v[1],b[j][1],msg)}),
+ I3=id(3),I9=id(9),I27=id(27),I81=id(81),E=(i,j)=>out(I3[i],I3[j]),
+ adj=A=>A[0].map((_,j)=>A.map(r=>conj(r[j]))),mulR=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),norm2=M=>M.flat().reduce((s,v)=>s+dot(v,v),0),
+ z=I3[0],x=I3[1],u=I3[2],s2=1/Math.sqrt(2),s3=1/Math.sqrt(3),n1=[C(s2),C(s2),C()],n2=[C(s3),C(s3),C(s3)],
+ Az=[[s2,s2,0],[-s2,s2,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[s3,s3,s3],[-s3,(1+s3)/2,(s3-1)/2],[-s3,(s3-1)/2,(1+s3)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],oldPS=blocks.map((m,i)=>tens(E(i,i),m)).reduce(mAdd),U=tens(I9,oldPS),
+ Zs=mSub(I3,mSc(E(0,0),2)),Z=tens(I27,Zs),rawRays=[n1,n2,z],
+ scalar=Array.from({length:9},(_,i)=>C(i%4===0?s3:0)),A=tens(out(scalar,scalar),I3),
+ kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ dec=n=>[Math.floor(n/9),Math.floor(n/3)%3,n%3],
+ report={strengthCases:0,fullColumnControls:0,stock:{}};
+ nearM(mMul(mMul(Z,U),Z),dag(U),'original anchor phase sign conjugates actual forward receiver rotations to inverse on complete space');
+ for(let eta of [.125,.25,.5,.75,1]){
+  let k=kap(eta),h=Math.sqrt(k),b=(Math.sqrt(3-8*k)-h)/3,p=1-8*k/3,q=1-p,
+   V=I27.map((r,v)=>{let [i,j,p]=dec(v);return I3[0].map((_,d)=>C(h*+(i===d&&j===p)+b*+(i===j&&p===d)))}),
+   psi=adj(V).map(r=>r.map(conj)),Pi=mulR(V,adj(V)),B=mSc(mulR(A,V),1/Math.sqrt(p)),Ciso=mSc(mulR(mSub(I27,A),V),1/Math.sqrt(q)),
+   Sp=mAdd(A,mulR(Ciso,adj(Ciso))),metric=mSub(I27,mMul(mSub(Pi,A),mSub(Pi,A))),
+   sqrtInv=mAdd(I27,mSc(Sp,1/Math.sqrt(p)-1)),inter=mAdd(mMul(A,Pi),mMul(mSub(I27,A),mSub(I27,Pi))),W=mMul(inter,sqrtInv),
+   JPi=mSub(I27,mSc(Pi,2)),JA=mSub(I27,mSc(A,2));
+  nearM(mulR(adj(V),V),I3,'intact writer isometry original');
+  nearM(mulR(adj(B),B),I3,'derived scalar component isometry');nearM(mulR(adj(Ciso),Ciso),I3,'derived traceless component isometry');
+  nearM(mulR(adj(B),Ciso),mSc(I3,0),'old orthogonal scalar and non-scalar encodings');
+  nearM(mulR(V,adj(V)),Pi,'old intact Pi');nearM(mulR(B,adj(B)),A,'B spans existing scalar record');
+  nearM(mMul(Sp,Sp),Sp,'derived six-dimensional common sector projector');
+  nearM(metric,mSub(I27,mSc(Sp,q)),'exact positive metric for original Kato direct rotation formula');
+  nearM(mMul(mMul(sqrtInv,metric),sqrtInv),I27,'closed-form positive inverse square root matches archived helper');
+  nearM(mMul(dag(W),W),I27,'old direct rotation full-space unitary');
+  nearM(mulR(W,V),B,'full Kato rotation takes intact source to scalar record without source phase');
+  nearM(mMul(mMul(W,Pi),dag(W)),A,'intertwines original rank-three projections');
+  nearM(mMul(mMul(JPi,W),JPi),dag(W),'same original range sign returns inverse direct rotation');
+  nearM(mMul(mMul(JA,W),JA),dag(W),'same original scalar-sector sign returns inverse direct rotation');
+  nearM(mMul(mMul(JA,JPi),I27),mMul(W,W),'two original reflections give the double-angle rotation');
+  let Wp=tens(W,I3),G=mMul(mMul(dag(Wp),U),Wp),post=mMul(G,dag(U)),JR=tens(JPi,I3),forwardOnly=mMul(mMul(mMul(mMul(mMul(mMul(JR,Wp),JR),U),Wp),Z),mMul(U,Z));
+  nearM(forwardOnly,post,'inverse-free circuit identity with old forward operations and coherent signs');
+  const tkF=Array.from({length:9},(_,n)=>{let i=Math.floor(n/3),j=n%3,M=i===j?I3:mMul(blocks[i],dag(blocks[j]));return tens(tens(out(I9[n],I9[n]),I3),M)}).reduce(mAdd);
+  nearM(mMul(dag(tkF),tkF),I81,'previous conditional direct token-to-target completion unitary');
+  let wrongOrder=mMul(mMul(dag(Wp),U),mMul(Wp,U));
+  let mismatch=0,w1=0,w2=0,w3=0;
+  for(let d=0;d<3;d++){
+   let before=tk(psi[d],rawRays[d]),want=tk(psi[d],z),fullOld=mv(U,before),mid=mv(Wp,before);
+   nearV(mid,tk(tk(scalar,I3[d]),rawRays[d]),'previously hidden source label reappears on existing pointer while scalar token derived');
+   nearV(mv(G,before),want,'conditional substitute before old rotation exactly settles all source labels');
+   nearV(mv(post,fullOld),want,'only existing two interfaces route corrects after actual old rotation');
+   nearV(mv(post,fullOld),mv(tkF,fullOld),'route equals direct token-to-target correction on original occupied input');
+   nearV(mv(forwardOnly,fullOld),want,'inverse-free route exact on same occupied source');
+   mismatch+=norm2(out(mv(U,before).map((v,i)=>add(v,sc(want[i],-1))),[C(1)]));
+   w1+=norm2(out(mv(G,fullOld).map((v,i)=>add(v,sc(want[i],-1))),[C(1)]));
+   w2+=norm2(out(mv(wrongOrder,fullOld).map((v,i)=>add(v,sc(want[i],-1))),[C(1)]));
+   w3+=norm2(out(mv(mMul(U,Wp),before).map((v,i)=>add(v,sc(want[i],-1))),[C(1)]));
+   report.fullColumnControls++;
+  }
+  test(mismatch>1e-7,'actual old U alone not full anchor settlement');
+  test(w1>1e-7,'after actual U omitting its inverse does not implement correction');
+  test(w2>1e-7,'substituting forward U for its inverse not valid alone');
+  test(w3>1e-7,'omitting original encoding restoration fails full code retention');
+  let off=norm2(mSub(post,tkF));test(off>1e-6,'equality on physical source code not same full-space gate');
+  if(eta===.5){
+   near(p,8/9,'actual scalar overlap');near(q,1/9,'actual complement overlap');
+   report.stock={p,q,theta:Math.acos(Math.sqrt(p)),offCodeSquaredDifference:off,oldOnlyErrorSquared:mismatch,omitUndoErrorSquared:w1,replaceUndoErrorSquared:w2,omitReencodeErrorSquared:w3};
+  }
+  report.strengthCases++;
+ }
+ counts.archivedRangeMediatedControl=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
