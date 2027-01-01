@@ -4859,4 +4859,73 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.strengthOnlyRingSelection=report;
 }
 
+
+ // §116: exact complementary-record loss accounting, private/correctable code controls.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I2=id(2),I4=id(4),E=(i,j)=>out(I4[i],I4[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ tr=M=>M.reduce((s,r,i)=>add(s,r[i]),C()),norm2=X=>X.flat().reduce((s,z)=>s+dot(z,z),0),
+ tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ P=mAdd(E(0,0),E(2,2)),Q=mSub(I4,P),
+ chan=(K,X)=>K.map(k=>mMul(mMul(k,X),dag(k))).reduce(mAdd),
+ comp=(K,X)=>K.map(k=>K.map(l=>tr(mMul(mMul(k,X),dag(l))))),
+ ptrParity=M=>I2.map((r,i)=>r.map((v,j)=>add(M[2*i][2*j],M[2*i+1][2*j+1]))),
+ paulis=[I2,[[C(),C(1)],[C(1),C()]],[[C(),C(0,-1)],[C(0,1),C()]],[[C(1),C()],[C(),C(-1)]]],
+ report={schurCases:0,privateCases:0,completeOverlapChecks:0,recoveryChecks:0,stock:{}};
+ function audit(K,label){
+  nearM(K.map(k=>mMul(dag(k),k)).reduce(mAdd),I4,'Kraus TP '+label);nearM(chan(K,I4),I4,'unital '+label);
+  let sys=I4.map((_,i)=>chan(K,E(i,i))),env=I4.map((_,i)=>comp(K,E(i,i))),p=env.map(norm2);
+  for(let i=0;i<4;i++){
+   near(tr(env[i])[0],1,'complete record trace one');near(p[i],norm2(sys[i]),'pure global source equal reduced purities');
+   for(let j=0;j<4;j++){
+    near(norm2(chan(K,E(i,j))),tr(mMul(env[i],env[j]))[0],'complete environment overlap exactly retained matrix-unit HS strength');
+    report.completeOverlapChecks++;
+   }
+  }
+  let R=norm2(chan(K,E(0,2)))+norm2(chan(K,E(1,3))),ent=.5*p.reduce((s,x)=>s+1-x,0),which=.5*(norm2(mSub(env[0],env[2]))+norm2(mSub(env[1],env[3])));
+  near(2-R,ent+which,'exact nonnegative entanglement impurity plus which-comparison separation deficit');
+  test(ent>=-1e-12&&which>=-1e-12,'both loss mechanisms positive');
+  return {sys,env,p,R,ent,which};
+ }
+ for(let t of [.125,.25,.5,.75,.875]){
+  for(let a of [2*t-1,t*t,(1+t*t)/2,1]){
+   let lambda=[1+2*t+a,1-2*t+a,1-a,1-a],v=Array.from({length:4},(_,j)=>[Math.sqrt(Math.max(0,lambda[0]))/2,(-1)**j*Math.sqrt(Math.max(0,lambda[1]))/2,Math.sqrt(lambda[2]/2)*Math.cos(Math.PI*j/2),Math.sqrt(lambda[3]/2)*Math.sin(Math.PI*j/2)]),
+   K=Array.from({length:4},(_,k)=>I4.map((r,i)=>r.map(z=>sc(z,v[i][k])))),o=audit(K,'Schur');
+   near(o.R,2*a*a,'Schur both opposite overlap strengths');near(o.ent,0,'diagonal pure record for each vertex');near(o.which,2*(1-a*a),'Schur deficit purely record separation');
+   if(t===.5&&(a===.625||a===1))report.stock['schur'+a]={R:o.R,ent:o.ent,which:o.which};
+   report.schurCases++;
+  }
+  // One pure source pair and equality of the complete record on the other basis pair are insufficient.
+  let Kweak=[mAdd(P,mSc(Q,t)),mSc(mAdd(E(1,3),E(3,1)),Math.sqrt(1-t*t))],weak=audit(Kweak,'basis-only privacy');
+  nearM(weak.env[0],weak.env[2],'even basis equality');nearM(weak.env[1],weak.env[3],'odd basis equality');
+  near(weak.p[0],1,'one pure vertex and even pair');near(weak.R,1+t**4+(1-t*t)**2,'basis-only privacy does not enforce full strength');
+  test(norm2(comp(Kweak,E(1,3)))>0,'odd coherent matrix unit leaks to record despite basis equality');
+  for(let phase of [C(-1),C(0,1)])for(let j=0;j<4;j++){let x=times(E(j,(j+1)%4),j===3?phase:C(1)),h=mAdd(x,dag(x));nearM(chan(Kweak,h),mSc(h,t),'basis-only privacy counterexample matches original ring');}
+  if(t===.5)report.stock.basisOnly={R:weak.R,evenPurity:weak.p[0],oddPurity:weak.p[1],oddCoherenceLeakNormSquared:norm2(comp(Kweak,E(1,3)))};
+  for(let s of [...new Set([2*t-1,t,1,...(2*t-1<=0?[0]:[])])]){
+   let w=[(1+2*t+s)/4,(1-s)/4,(1-s)/4,(1-2*t+s)/4];test(w.every(x=>x>=-1e-12),'CP region of parity Pauli family');
+   let K=paulis.map((M,k)=>mSc(tens(I2,M),Math.sqrt(Math.max(0,w[k])))),o=audit(K,'private Pauli');
+   nearM(o.env[0],o.env[2],'complete environment exactly identical for all even vertices');nearM(o.env[1],o.env[3],'complete environment exactly identical for all odd vertices');
+   nearM(comp(K,E(0,2)),mSc(I4,0),'full complex even logical relation completely private in complement');
+   nearM(comp(K,E(1,3)),mSc(I4,0),'full complex odd logical relation completely private in complement');
+   near(o.R,1+s*s,'private code strength only record purity');near(o.ent,1-s*s,'private code deficit wholly individual output impurity');near(o.which,0,'no which-comparison separation in complete complement');
+   for(let p of [0,1])for(let i of [0,1])for(let j of [0,1]){
+    let x=E(2*i+p,2*j+p),want=out(I2[i],I2[j]);
+    nearM(ptrParity(chan(K,x)),want,'full logical code exactly recovered by tracing parity on every matrix unit');
+    nearM(comp(K,x),mSc(o.env[p],+(i===j)),'complement constant on entire logical code, not merely basis pair');
+    report.recoveryChecks++;
+   }
+   for(let z of [C(-1),C(0,1),C(Math.cos(.4),Math.sin(.4))])for(let j=0;j<4;j++){
+    let x=times(E(j,(j+1)%4),j===3?z:C(1)),h=mAdd(x,dag(x));nearM(chan(K,h),mSc(h,t),'private channel still satisfies exact original D');
+   }
+   let spec=[(1+s)/2,(1-s)/2];near(norm2(o.env[0]),spec.reduce((a,x)=>a+x*x,0),'rank-two record spectrum purity');nearM(mAdd(chan(K,P),chan(K,Q)),I4,'two corrected logical-code effects sum to I');
+   if(t===.5)report.stock['private'+s]={R:o.R,ent:o.ent,which:o.which,recordSpectrum:spec};
+   report.privateCases++;
+  }
+ }
+ counts.completeRecordStrength=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
