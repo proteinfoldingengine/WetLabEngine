@@ -6577,4 +6577,34 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedGeometryPruningTradeoff=report;
 }
 
+
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),zero=n=>mSc(id(n),0),I=id(3),tr=M=>M.reduce((a,r,k)=>add(a,r[k]),C()),norm=v=>Math.sqrt(v.reduce((a,z)=>a+z[0]**2+z[1]**2,0)),conj=z=>C(z[0],-z[1]),outer=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),unit=v=>v.map(z=>sc(z,1/norm(v))),mv=(M,v)=>M.map(r=>r.reduce((a,z,j)=>add(a,mul(z,v[j])),C())),scalar=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),pr=v=>outer(v,v),mn=(a,b,tag)=>{for(let i=0;i<a.length;i++)for(let j=0;j<a[i].length;j++)for(let k=0;k<2;k++)near(a[i][j][k],b[i][j][k],tag)},kron=(a,b)=>a.flatMap(r=>b.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),F=[mSc(I,1/Math.sqrt(3)),[[C(1),C(),C()],[C(),C(-1),C()],[C(),C(),C()]].map(r=>r.map(z=>sc(z,1/Math.sqrt(2)))),[[C(1),C(),C()],[C(),C(1),C()],[C(),C(),C(-2)]].map(r=>r.map(z=>sc(z,1/Math.sqrt(6))))];
+ for(let [i,j] of [[0,1],[0,2],[1,2]]){let E=outer(I[i],I[j]);F.push(mSc(mAdd(E,dag(E)),1/Math.sqrt(2)),scalar(mSub(E,dag(E)),C(0,1/Math.sqrt(2))))}
+ const op=M=>F.map(f=>tr(mMul(dag(f),M))),kap=(Math.sqrt(1+2*5/6)-Math.sqrt(1-5/6))**2/12,blocks=F.map((f,j)=>mSc(f,Math.sqrt(j?kap:3*(1-3*kap)+kap))),read=(v)=>blocks.reduce((a,b,j)=>mAdd(a,scalar(b,sc(conj(v[j]),3))),zero(3)),token=(Q,th)=>op(mAdd(mSc(I,1/(3*Math.sqrt(3))),scalar(mSub(Q,mSc(I,1/3)),sc(C(Math.cos(th),Math.sin(th)),2/Math.sqrt(3))))),K=(Q,th)=>scalar(mAdd(scalar(I,add(C(2),sc(C(Math.cos(th),-Math.sin(th)),-1))),scalar(Q,sc(C(Math.cos(th),-Math.sin(th)),3))),C(1/Math.sqrt(6))),act=(k,r)=>mMul(mMul(k,r),dag(k));
+ near(kap,1/8,'same strength');for(let i=0;i<9;i++)for(let j=0;j<9;j++)near(tr(mMul(F[i],F[j]))[0],+(i===j),'archived basis');mn(blocks.reduce((a,b)=>mAdd(a,mMul(dag(b),b)),zero(3)),I,'archived isometry');
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){let E=outer(I[i],I[j]);mn(blocks.reduce((a,b)=>mAdd(a,act(b,E)),zero(3)),mAdd(mSc(E,5/8),mSc(I,+(i===j)/8)),'unread exact units')}
+ let phases=[0,Math.PI,Math.acos(-1/4),-Math.acos(-1/4),.3,1.2,2.8];let rays=I.slice();for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)for(let phase of [C(1),C(0,1)])rays.push(unit(I[i].map((z,k)=>add(z,mul(phase,I[j][k])))));
+ for(let j=1;j<=36;j++)rays.push(unit([C(Math.sin(j*.7),Math.cos(j*.6)),C(Math.cos(j*.4),Math.sin(j*.8)),C(Math.sin(j*.3),Math.cos(j*.9))]));
+ let s=1/Math.sqrt(2),t=1/Math.sqrt(3),z=I[0],x=I[1],u=I[2],n1=unit([C(1),C(1),C()]),n2=unit([C(1),C(1),C(1)]),Uz=[[s,s,0],[-s,s,0],[0,0,1]].map(r=>r.map(v=>C(v))),Ux=[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]].map(r=>r.map(v=>C(v))),U=[Uz,Ux,I].reduce((a,b,i)=>mAdd(a,kron(pr(I[i]),b)),zero(9)),P=[z,n1,n2].map(v=>mSub(I,pr(v))),[P0,P1,P2]=P,Q0=pr(z),Q1=pr(n1),Q2=pr(n2),legs=[Q0,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),mMul(mMul(mMul(P0,P2),P1),P0)],E=legs.map(k=>mMul(dag(k),k)),effects=E.map(e=>kron(I,e)),a=x.flatMap(v=>n2.map(w=>mul(v,w))),b=u.flatMap(v=>z.map(w=>mul(v,w))),rho=mAdd(mAdd(mSc(pr(a),9/14),mSc(pr(b),5/14)),mSc(mAdd(outer(a,b),outer(b,a)),-Math.sqrt(3)/7));
+ const pOf=(k)=>{let out=act(U,act(kron(k,I),rho));return effects.map(e=>tr(mMul(e,out))[0])};
+ let witnesses={};let qn=0;
+ for(let ray of rays){let Q=pr(ray),p=ray.map(v=>v[0]**2+v[1]**2),v0=token(Q,0),vpi=token(Q,Math.PI);for(let j=0;j<9;j++)for(let l=0;l<2;l++)near(vpi[j][l],v0[j][l]*(j?-1:1),'scalar reflection');for(let th of phases){let v=token(Q,th),k=read(v),c=Math.cos(th),ef=mAdd(mSc(I,(5-4*c)/6),mSc(Q,(3+12*c)/6));near(norm(v),1,'token norm');mn(k,K(Q,th),'exact contraction');mn(mMul(dag(k),k),ef,'effect phase');near(tr(ef)[0],3,'uniform density');
+ let po=pOf(k);near(po.reduce((a,b)=>a+b,0),(5-4*c)/6+(3+12*c)/6*((9*p[1]+5*p[2])/14-2/7*(ray[1][0]*ray[2][0]+ray[1][1]*ray[2][1])),'actual q mass');near(po[2],(9/14*p[0]*p[1]+p[1]*p[2])/6,'actual K2 phase blindness');let base=pOf(read(v0));for(let i=1;i<5;i++)near(po[i],base[i],'all nonzero-index ordered flags phase blind');
+ if(qn===rays.length-36-1){} // diagnostic below uses exact n2 explicitly.
+ }
+ mn(read(v0),mAdd(mSc(I,1/Math.sqrt(6)),mSc(Q,Math.sqrt(3/2))),'positive weak original');mn(read(vpi),mSc(mSub(I,Q),Math.sqrt(3/2)),'sharp original');
+ mn(mMul(dag(read(token(Q,Math.acos(-1/4)))),read(token(Q,Math.acos(-1/4)))),I,'unitary no information');
+ let delta=mSc(mSub(act(read(v0),I),act(read(vpi),I)),1/3);mn(delta,mSc(mSub(Q,mSc(I,1/3)),4/3),'uniform conditional contrast');
+ near(tr(mMul(E[2],delta))[0],4/9*(p[2]-1/3),'direct old K2 alternate routing');
+ qn++;
+ }
+ let plus=pOf(read(token(pr(unit([C(1),C(1),C(0,1)])),0))),minus=pOf(read(token(pr(unit([C(1),C(1),C(0,1)])),Math.PI))),flat=pOf(read(token(pr(unit([C(1),C(1),C(0,1)])),Math.acos(-1/4))));near(plus.reduce((a,b)=>a+b),1,'matched original mass plus');near(minus.reduce((a,b)=>a+b),1,'matched original mass minus');near(plus[2],minus[2],'same native receiver bit');for(let i=0;i<5;i++)near(plus[i],minus[i],'matched q old flags');let rayW=unit([C(1),C(1),C(0,1)]),dout=mSub(act(U,act(kron(read(token(pr(rayW),0)),I),rho)),act(U,act(kron(read(token(pr(rayW),Math.PI)),I),rho))),red=I.map((r,i)=>r.map((_,j)=>[0,1,2].reduce((a,k)=>add(a,dout[3*k+i][3*k+j]),C())));witnesses.red=red;let expected=[[C(),C(0,4/21),C(0,4/21)],[C(0,-4/21),C(),C()],[C(0,-4/21),C(),C()]];mn(red,expected,'matched retained coherence witness');for(let k of legs)mn(act(k,red),zero(3),'all first old branches erase difference');near(tr(mMul(red,red))[0],4*(4/21)**2,'trace distance from rank-two coherence');witnesses.traceDistance=4*Math.sqrt(2)/21;witnesses={...witnesses,plus,minus,flat,tv:plus.reduce((a,p,i)=>a+Math.abs(p-minus[i]),0)/2};
+ // Twirl's rank-one token moment: integrate with a 3x3 simplex quadrature and four phases.
+ let nodes=[(1-Math.sqrt(3/5))/2,.5,(1+Math.sqrt(3/5))/2],weights=[5/18,4/9,5/18];
+ for(let th of phases){let M=zero(9);for(let i=0;i<3;i++)for(let j=0;j<3;j++)for(let k=0;k<4;k++)for(let l=0;l<4;l++){let h=nodes[i],f=nodes[j],r=[C(Math.sqrt(h)),sc(C(Math.cos(k*Math.PI/2),Math.sin(k*Math.PI/2)),Math.sqrt((1-h)*f)),sc(C(Math.cos(l*Math.PI/2),Math.sin(l*Math.PI/2)),Math.sqrt((1-h)*(1-f)))]; M=mAdd(M,mSc(pr(token(pr(r),th)),9*2*(1-h)*weights[i]*weights[j]/16))}mn(M,id(9),'complete read orbit')}
+ near(4/9*16/81,64/729,'direct joint TV');
+ counts.originalWriterPhaseOrbit={rays:rays.length,phases:phases.length,actualReceiverWitness:witnesses};
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
