@@ -1,0 +1,289 @@
+{
+  "conditional_switch_tv": "8/25",
+  "expected_further_calls_to_switch": "8/5",
+  "histories": 5460,
+  "matched_histories": [
+    {
+      "next_probs": [
+        "41/120",
+        "3/8",
+        "17/120",
+        "17/120"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        0,
+        1
+      ]
+    },
+    {
+      "next_probs": [
+        "41/120",
+        "17/120",
+        "3/8",
+        "17/120"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        0,
+        2
+      ]
+    },
+    {
+      "next_probs": [
+        "41/120",
+        "17/120",
+        "17/120",
+        "3/8"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        0,
+        3
+      ]
+    },
+    {
+      "next_probs": [
+        "3/8",
+        "41/120",
+        "17/120",
+        "17/120"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        1,
+        0
+      ]
+    },
+    {
+      "next_probs": [
+        "17/120",
+        "41/120",
+        "3/8",
+        "17/120"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        1,
+        2
+      ]
+    },
+    {
+      "next_probs": [
+        "17/120",
+        "41/120",
+        "17/120",
+        "3/8"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        1,
+        3
+      ]
+    },
+    {
+      "next_probs": [
+        "3/8",
+        "17/120",
+        "41/120",
+        "17/120"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        2,
+        0
+      ]
+    },
+    {
+      "next_probs": [
+        "17/120",
+        "3/8",
+        "41/120",
+        "17/120"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        2,
+        1
+      ]
+    },
+    {
+      "next_probs": [
+        "17/120",
+        "17/120",
+        "41/120",
+        "3/8"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        2,
+        3
+      ]
+    },
+    {
+      "next_probs": [
+        "3/8",
+        "17/120",
+        "17/120",
+        "41/120"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        3,
+        0
+      ]
+    },
+    {
+      "next_probs": [
+        "17/120",
+        "3/8",
+        "17/120",
+        "41/120"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        3,
+        1
+      ]
+    },
+    {
+      "next_probs": [
+        "17/120",
+        "17/120",
+        "3/8",
+        "41/120"
+      ],
+      "probability": "5/96",
+      "spectrum": [
+        "0",
+        "1/10",
+        "9/10"
+      ],
+      "word": [
+        3,
+        2
+      ]
+    }
+  ],
+  "matched_pair_tv": "1/5",
+  "repeat_probability": "3/8",
+  "rows": [
+    {
+      "histories": 4,
+      "length": 1,
+      "switch_count_masses": [
+        "1"
+      ]
+    },
+    {
+      "histories": 16,
+      "length": 2,
+      "switch_count_masses": [
+        "3/8",
+        "5/8"
+      ]
+    },
+    {
+      "histories": 64,
+      "length": 3,
+      "switch_count_masses": [
+        "9/64",
+        "15/32",
+        "25/64"
+      ]
+    },
+    {
+      "histories": 256,
+      "length": 4,
+      "switch_count_masses": [
+        "27/512",
+        "135/512",
+        "225/512",
+        "125/512"
+      ]
+    },
+    {
+      "histories": 1024,
+      "length": 5,
+      "switch_count_masses": [
+        "81/4096",
+        "135/1024",
+        "675/2048",
+        "375/1024",
+        "625/4096"
+      ]
+    },
+    {
+      "histories": 4096,
+      "length": 6,
+      "switch_count_masses": [
+        "243/32768",
+        "2025/32768",
+        "3375/16384",
+        "5625/16384",
+        "9375/32768",
+        "3125/32768"
+      ]
+    }
+  ],
+  "scope": "actual normalized inherited instrument, hypothetical invocation; no forced occurrence or extra register",
+  "source_blob": "44dfe458bfb620ca219c2351f4d4c5fc1d133613",
+  "source_max_residual": 2.24139867169383e-15,
+  "switch_probability": "5/8",
+  "unread_stationary": true
+}
