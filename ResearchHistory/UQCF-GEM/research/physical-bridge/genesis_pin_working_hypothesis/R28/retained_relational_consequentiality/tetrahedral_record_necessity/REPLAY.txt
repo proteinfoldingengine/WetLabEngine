@@ -1,0 +1,14 @@
+all nine matrix units: native, silent and line-plus-idle channels agree
+negative controls: idle map, wrong phase and labelled equality rejected
+product span 9, coherent Gram rank 9, plane-preserving operator dimension 1
+Choi rank 4, invariant 6, coefficient rank 8/9, equality family dimension 1
+mean support: plane 2, line-plus-idle 2, uniform unitary 3, merge two planes 5/2
+12 directed histories and 24 ordered source pairs, five rank-minimal mixtures
+native TV 1/5, uniform TV 0, coherent distance sqrt(35)/15
+15 times Gram difference for histories (1,0) and (2,0)
+[[0, 3, -3, 0], [3, 3, 0, 2], [-3, 0, -3, -2], [0, 2, -2, 0]]
+frozen original 44dfe458bfb620ca219c2351f4d4c5fc1d133613
+9x9 channel equality, rank 8 coefficient system and 4x4 unitary mixing passed
+24 ordered comparisons: blind and maximal readouts, same carrier map
+13 control inputs: uniform marginal, native carrier map, stationary uniform whole
+all numerical residual checks below 1e-11
