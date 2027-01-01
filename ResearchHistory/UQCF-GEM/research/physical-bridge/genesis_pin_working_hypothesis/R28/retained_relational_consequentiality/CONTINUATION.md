@@ -1105,3 +1105,89 @@ If T2 is fully dephased in the original operator-coordinate basis then all G_l d
 **Next:** Now that both token labels are deferable, determine the exact intrinsic dimension needed for their joint record under the original two calls. The two original writers have 81 labeled block products, but a smaller actual span may arise from U's existing controlled structure. Test that on the full input and original rank-two source, and whether any inherited custody/quotient preserves the late original record effects without handing a separate compressor or dynamically selected event. This addresses what the original relationships require to be retained rather than how to prescribe the retention.
 
 **Verification:** complete 81-block original isometry, both late token contraction orders on original matched and diagnostic rays, three first reading phases and eleven fixed/continuous second token vectors; full nine-by-five Fourier and coordinate outcome records, exact original G_l diagonal blindness, scalar/traceless pinching controls. Independent exact number-field reconstruction within the same GPT verifier of the uniform Fourier column's five signed expressions and rational root/sign bounds. Standalone 50,367 assertions PASS (maximum residual 1.3322676295501878e−15). Full candidate replay 9,900,443 assertions PASS (maximum residual 2.842170943040401e-14).
+
+## §137 — The original repeated quantum comparison has a bounded joint record dimension, but its small record cannot preserve independent local read algebras
+
+**Target:** quantify exactly what the original relationships require to be coherently retained, rather than prescribing memory capacity, compression, or number of physical events.
+
+**Source continuity.** Use the unchanged original PR358 writer blocks and PR367 controlled transport from §§134–136 (immutable source files: [paired.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), [recontact audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py)). First writer at the matched supplied eta=5/6; all subsequent writers stock eta=.5; every writer isometry has nine blocks spanning M3 on pointer P, one scalar and eight traceless directions with nonzero coefficients. Original controlled U is diagonal in P and acts on old S by U_z,U_x,I. Each repetition of writer plus U is the archived operation type, not a claim that the old caller retains the joint tokens or compels repeats. Original rank-two raw source (x⊗n2,u⊗z) with covariance [[9,−2sqrt3],[-2sqrt3,5]]/14 as in §134. Read effects are exactly the old token vectors and old S flags of §136.
+
+### Exact joint support of two original events
+
+For first token T1 and second T2, we had the exact stack
+
+    W = sum_{i,j}|i>_{T1}|j>_{T2}⊗U(B_j⊗I) U(A_i⊗I).
+
+Write E_ab=|a><b| on P and U_k for the corresponding one of the three original controlled blocks. Since each set of nine original A_i, B_j is a basis for all of M3, their two-call product span is the same as the one spanned by
+
+    U(E_ak⊗I) U(E_lb⊗I)
+      = delta_(k,l) U(E_ab⊗U_k).
+
+The three U_k are linearly independent: U_z has a nonzero z–x off-diagonal and zero z–u entry, U_x has both z–x and z–u entries nonzero, I has neither. Thus the stack of Kraus operators spans exactly 9×3 = **27** directions, not the 81 nominal combined labels. Equivalently, 27 is the exact Choi rank of the joint two-call unread P×S channel on arbitrary joint inputs (the output U is a common unitary and does not affect rank).
+
+A stronger way to express this is in the original token coordinates, without introducing a new record basis as physics. Define the two coefficient vectors in their actual record spaces
+
+    alpha_(kb)=(A_i[k,b])_i, beta_(ak)=(B_j[a,k])_j.
+
+They are linearly independent bases in the corresponding nine-dimensional operator-coordinate spaces because the two Kraus block families each span M3. Expanding the original W shows the universal token support is
+
+    span{ beta_(ak) ⊗ alpha_(kb) : a,k,b∈{z,x,u} },
+
+a 27-dimensional subspace of the 81-dimensional nominal joint space. These 27 vectors are independent (distinct products of the two independent bases), and correspond to the 27 independent original carrier operators above. This is an explicit internally restricted joint support, not an arbitrary chosen memory target. For any input including an untouched reference, the original W already lies in it. It is not generally the product of two independently selected token subspaces.
+
+### The original source requires 18 joint dimensions, while separate local custody requires larger capacity
+
+The actual prepared source is two-dimensional, spanned by a=|x,n2>, b=|u,z>. Its 2×2 covariance is strictly positive (det=33/196>0). When restricting the full block products of W to this original input code, only the two initial pointer values x,u can occur:
+
+    U(E_ab⊗U_k)|x,n2> = delta_(b,x) U(|a>⊗U_k n2),
+    U(E_ab⊗U_k)|u,z>  = delta_(b,u) U(|a>⊗U_k z).
+
+The three original vectors (U_z n2,U_x n2,n2) independently span S and (U_z z,U_x z,z) independently span S. For example U_x n2=z, U_z n2=(sqrt(2),0,1)/sqrt(3), n2=(1,1,1)/sqrt(3); while U_z z=(1,−1,0)/sqrt(2), U_x z=(1,−1,−1)/sqrt(3), z=(1,0,0). These are readily verified independent. The block span on this input code therefore has 9 independent output directions from each of its two source columns, with the columns independent, giving exactly **18**. Its actual token support is the span of the preceding beta⊗alpha vectors restricted to b=x,u. With the positive original covariance, that is also the exact joint two-token reduced state rank; for the single pure source a it becomes exactly nine. This follows either from Gram factorization of the 81 output block amplitudes applied to the faithful source code or from the Choi rank of the channel when restricted to that code. Compressing in a way that preserves the complete carrier channel on the code cannot use fewer than 18 environment dimensions. We are discussing coherent quantum record compression, not minimum bits for one single flag.
+
+Local requirements differ. For one original writer having linearly independent full M3 amplitudes, its reduced token rank for pointer marginal rho_P of rank r is 3r: the matrix of Kraus labels is the Gram matrix of A_i sqrt(rho_P), whose span consists precisely of all 3×3 matrices acting on the r-dimensional support. The first original raw source rho_P has rank two, since its P support is x,u and it is faithful there. Therefore first token marginal rank is **6**. The second pointer marginal, before its writer, is strictly positive: after the first unread map the joint state includes the positive term I_P⊗rho_S/8. After U that term has pointer marginal I_P/8 (each U_k is a unitary and preserves the trace of rho_S); the remaining term is positive. Hence the second writer yields local token rank **9**. Later stock recontacts yield similarly positive pointer marginals by their positive I_P⊗rho_S/24 term.
+
+It follows that preservation of each separate *local coherent token* on this original source requires capacity at least 6×9=54 jointly, even though its correlated two-token support requires only 18 dimensions. For arbitrary joint inputs the local ranks may both be 9 (81 product capacity), versus universal joint Choi rank 27. These are necessary/sufficient dimensions for lossless support embeddings; this does not establish that a dynamically enacted joint compression exists, or that local record ownership can be abandoned harmlessly.
+
+### Repeated original calls: exponential nominal records, bounded coherent support
+
+The exact argument extends to n retained original writer→U calls. Replacing each nonzero full Kraus basis by matrix units for the algebraic span gives
+
+    U E_(a_n,k_(n−1)) U ... U E_(k_1,b)
+      = U(E_(a_n,b) ⊗ U_(k_(n−1)) ... U_(k_1)),
+
+where each E acts on P and is tensored with I, and nonmatching path indices give zero. Since I is one of the three U blocks, the relevant S operator span is all products of length at most n−1 in {U_z,U_x}. Consequently the exact universal environment rank is nine times the dimension of that S operator-word span; it cannot exceed 81 regardless of how many old labels exist.
+
+For this actual controlled U the rank profile is exact:
+
+| actual writer/transport calls n | nominal token Hilbert dimension | S operator-word span | required universal joint dimension | original rank-two source joint dimension |
+|---:|---:|---:|---:|---:|
+| 1 | 9 | 1 | 9 | 6 |
+| 2 | 81 | 3 | 27 | 18 |
+| 3 | 729 | 7 | 63 | 18 |
+| 4 | 6,561 | 9 | 81 | 18 |
+| every n≥4 | 9^n | 9 | 81 | 18 |
+
+For the first two span dimensions upper bounds are immediate from 1 and three possible words. At length≤2 there are only seven candidate words (I, U_z, U_x, U_z², U_x², U_z U_x, U_x U_z); direct exact reduction modulo a prime 1009 splitting sqrt2 and sqrt3 gives independent ranks 1,3,7,9 for lengths≤0,1,2,3 respectively. The rank-nine result at length 3 proves the entire three-by-three matrix space has been filled and all later spans remain rank nine. This is an exact lower-bound certificate in the original algebraic number field: nonzero modular minors imply a nonzero original determinant, with all required denominators invertible in the modular calculation. The analytic word count and ambient dimension give matching upper bounds. Numerical original-matrix ranks also reproduce this profile. On the actual rank-two source, the two-call span already equals the full space of maps from that source to the nine-dimensional carrier; for later n the span still contains those necessary S words (identity padding) and can never exceed 2×9=18. Thus it remains exactly 18 for every n≥2, *regardless of* the growing product of distinct output-token labels. This is a genuine bounded coherent-information requirement of the specific finite model, not an assertion that an arbitrary physical universe can retain all of its history in 18 dimensions.
+
+### Why joint capacity cannot be identified with independently accessible records
+
+Let J embed an orthonormal basis of the exact 18-dimensional original source-restricted token support into the original two-token space. Then every original carrier Kraus block field lies in the range of J; the exact compressed stack follows by J†. For every original pair of late token effects E1(q1), E2(q2), including the weak/sharp first alternative and the old stock second outcome, the original joint read can be retained mathematically as
+
+    F12 = J† (E1⊗E2) J
+
+on the smaller support, together with the unchanged old S receiver projection. The original joint probabilities, including conditional output carrier states, are identical by inserting JJ†=I on the supported W. No active compression/choice of new instrument is needed to state the support restriction, but physical ability to access this compressed effect has not been derived.
+
+It is not generally legitimate to replace this joint effect by the product of the individually compressed read effects F1=J†(E1⊗I)J and F2=J†(I⊗E2)J. The original local product effects commute before compression; projection to the joint quotient need not preserve the product or commutativity. In the present actual source this limitation is strict, even for original simple coordinate ray reads. Take the original rank-one weak token projectors (without their Haar density factor 9) for the first label q1=x and second q2=u, both original probe rays. On the 18-dimensional source support:
+
+    ||[F1,F2]||_F ≈ 0.129882743701808,
+    ||F1 F2 − F12||_F ≈ 0.109858936795398.
+
+The unscaled factors are deliberate: the numerical norms concern projectors on the original token, not rescaled density operators. This is not a numerical near-zero claim. In the exact explicit nonorthogonal beta⊗alpha path basis C on the source support, set H=C†C and represent a compressed operator by H^(-1)C† E C. C columns ordered a=z,x,u, then k=z,x,u, then b=x,u, with original token indices T2 outer/T1 inner. Using arithmetic in the same coefficient number field reduced modulo prime 1009 (sqrt2→439, sqrt3→149), H has full rank 18 and the row-major flattened entry index 152 (zero-based row 8, column 8) of the compressed commutator equals 105 mod 1009; of the product defect equals 523 mod 1009. All modular inversions verified; a nonzero residue certifies nonzero original algebraic entry, independently of the numerical orthonormal-basis norms. Thus a simple exact counterexample shows the smaller support does not provide separate original local read algebras with their old multiplication law. The original joint law is preserved by the projected **joint** effects, not by independently treating their projections as two original local devices.
+
+This is a useful parsimony distinction: even in the existing finite model, memory capacity and autonomous access to relational information are different physical requirements. The information may collectively need only 18 dimensions, yet independent custody needs larger local record supports. The original repeated informational dependencies establish a nonfactorized coherent support; they do not in themselves enact a compressor, replace a distributed reader, enforce a record-access architecture, or explain why an event must occur. In particular this finite rank does not bound the number of classical displayed histories or assert they can all be read simultaneously with zero cost.
+
+**Premise ledger.** INHERITED: original A/B Kraus basis families; controlled U and original source code; original token read formula and old S effects; PR367 repeated writer→U type. DERIVED: exact block-span 27 universal and 18 source-specific two-call joint token support, explicit beta⊗alpha path subspace; local record marginal ranks 6,9 versus joint 18; depth profile 9,27,63,81 and source 6→18 saturation; preservation of all original joint effects under abstract support restriction; exact noncommuting/product-defect witness for projected individual token effects, so joint capacity does not guarantee independent local record functionality. SUPPLIED: actual source/preparations, repeated two or more calls and coherent custody of their original outputs; any physical compression or accessing a projected joint effect. NOT_DERIVED: native continuation, actual preservation/selection of the required joint support, independent access to original records within a smaller physical carrier, physical time, spacetime, or gravity. No extra outcomes, frame, physical compressor, memory maximization or receiver law has been adopted.
+
+**Next:** Rather than adding a joint compressor, test whether the original support's unavoidable correlations themselves impose a *consequence* or availability of one record to the other. In particular, can the same original retained support be supplied by an actual existing transfer/compatibility relation and preserve local original read algebras, or are separate local custody and collective access fundamentally distinct requirements within this model? Compare existing old token/record ownership and actual two-call receiver sequence, preserving exact original effects and source identity.
+
+**Verification:** original 81 block product matrix rank and exact restricted span, support orthonormality and reconstruction of all amplitudes, original path-vector support basis and local ranks, fixed late read amplitude preservation, numerical compressed effect commutator/product defect, exact modular word-span and source-vector rank certificates including original support Gram and inverse plus nonzero algebraic commutator entries. Standalone 3,926 assertions PASS (maximum residual 7.771561172376096e−16). Full candidate replay 9,904,369 assertions PASS (maximum residual 2.842170943040401e-14).
