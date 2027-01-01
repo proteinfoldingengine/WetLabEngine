@@ -6287,4 +6287,99 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedUnwhitenedEffectCycle=report;
 }
 
+
+ 
+// §131: inherited minimal-face continuation and actual covariant repeat on occupied support.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),I2=id(2),z=I3[0],x=I3[1],u=I3[2],s=1/Math.sqrt(2),t=1/Math.sqrt(3),n1=[C(s),C(s),C()],n2=[C(t),C(t),C(t)],
+ Q=[out(z,z),out(n1,n1),out(n2,n2)],P=Q.map(A=>mSub(I3,A)),
+ K=[Q[0],mMul(Q[1],P[0]),mMul(mMul(Q[2],P[1]),P[0]),mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0]),mMul(mMul(mMul(P[0],P[2]),P[1]),P[0])],
+ E=K.map(k=>mMul(dag(k),k)),active=A=>A.slice(1).map(r=>r.slice(1)),M=active(K[4]),
+ tr=A=>A.reduce((s,r,i)=>s+r[i][0],0),apply=(A,B)=>mMul(mMul(A,B),dag(A)),sum=A=>A.reduce(mAdd),
+ inner=(a,b)=>a.reduce((s,x,j)=>add(s,mul(conj(x),b[j])),C()),norm=A=>Math.sqrt(A.flat().reduce((s,v)=>s+dot(v,v),0)),
+ choi=A=>out(A.flat(),A.flat()),mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ D=active(mMul(mMul(dag(K[4]),E[1]),K[4])),S=active(mMul(dag(K[4]),K[4])),
+ report={pathCases:0,ambientCases:0,mixtureControls:0,stock:{}};
+ nearM(D,[[C(1/8),C(-1/12)],[C(-1/12),C(1/18)]],'old actual K4→K1 word effect');
+ for(let i=0;i<=128;i++){
+  let strength=i/128,a=1-strength,b=2*strength-strength**2,
+   keep=mAdd(P[1],mSc(Q[1],a)),fail=mSc(Q[1],Math.sqrt(b)),
+   eff=active(mMul(mMul(dag(K[4]),mMul(dag(fail),fail)),K[4])),
+   errK=norm(mSub(choi(mMul(keep,keep)),choi(keep))),errJ=norm(mSub(choi(mMul(fail,fail)),choi(fail))),
+   restricted=active(mMul(mMul(dag(keep),keep),P[0]));
+  nearM(mAdd(mMul(dag(keep),keep),mMul(dag(fail),fail)),I3,'old inherited minimal-face path complete');
+  nearM(eff,mSc(D,b),'same old word signed effect scales by inherited strength');
+  near(errK**2,4*a*a*(1-a)**2+a**4*(1-a*a)**2,'exact CP repeatability error for old corank-one branch');
+  near(errJ,b*(1-b),'exact failure map repeatability error');
+  if(i===0||i===128){near(errK,0,'old stable endpoint');near(errJ,0,'old complementary stable endpoint');}else test(errK>0&&errJ>0,'interior path not exactly atomic-repeatable');
+  nearM(restricted,[[C(1-strength+strength*strength/2),C()],[C(),C(1)]],'actual nonhit branch remains full rank on occupied active plane');
+  test(restricted[0][0][0]>=.5,'actual nonhit branch cannot reduce occupied rank');
+  // Relative survivor conditional probability: Q1 restricted to x,u is 1/2 |x><x|.
+  nearM(active(mMul(dag(fail),fail)),[[C(b/2),C()],[C(),C()]],'actual conditional failure max b/2, min zero on survivor plane');
+  if(i>0)nearM(mSc(eff,1/tr(eff)),mSc(D,1/tr(D)),'all positive strengths preserve normalized old word geometry');
+  report.pathCases++;
+ }
+ // Inherited d=3 covariant corank-one event applied to previous rank-two support.
+ // Fix P=P0; n(V) = sqrt(t)z + sqrt(1-t)v in that support.
+ // Q restricted to P has eigenvalues 1,t, and intersection R=P-|v><v|.
+ const ray=(p,ph)=>[C(),C(Math.sqrt(p)),C(Math.sqrt(1-p)*Math.cos(ph),Math.sqrt(1-p)*Math.sin(ph))],
+ coeff=3/2;
+ for(let i=1;i<=32;i++)for(let j=1;j<=16;j++)for(let theta of [0,.71,Math.PI/2,2.17]){
+  let t0=i/33,p=j/17,v=ray(p,theta),n=[C(Math.sqrt(t0)),sc(v[1],Math.sqrt(1-t0)),sc(v[2],Math.sqrt(1-t0))],
+    Qn=mSub(I3,out(n,n)),R=mSub(P[0],out(v,v)),B=active(mMul(mMul(P[0],Qn),P[0])),
+    exp=mAdd(active(R),mSc(active(out(v,v)),t0)),N=apply(Qn,mSc(P[0],.5)),q=tr(N),post=mSc(N,1/q);
+  nearM(B,exp,'ambient original effect on occupied plane full rank 1,t');
+  nearM(mMul(Qn,R),R,'derived intersection line lies in both existing faces');
+  nearM(mMul(R,R),R,'intersection is rank-one projector');near(tr(R),1,'intersection rank');
+  near(q,(1+t0)/2,'second original ambient branch density on first uniform rank2 state');
+  near(tr(mMul(post,post)),(1+t0*t0)/(1+t0)**2,'old ambient poststate purity');
+  near(tr(mMul(post,R)),1/(1+t0),'intersection eigenvalue in actual quantum output');
+  near(tr(mMul(post,post))<1?1:0,1,'actual poststate not rank-one for t>0');
+  for(let b of [.0,.2,.5,.9,1]){
+   let rho=mAdd(mSc(R,b),mSc(out(v,v),1-b)),density=coeff*tr(apply(Qn,rho));
+   near(density,coeff*(t0+(1-t0)*b),'ambient law density depends on intersection Born weight and residual');
+  }
+  report.ambientCases++;
+ }
+ // Normalized t Haar density for C^3 is 2(1-t).
+ const N=50000;let a0=0,a1=0,mass=0,mean=0,purity=0;
+ for(let i=0;i<N;i++){let t0=(i+.5)/N,w=2*(1-t0)/N;
+  a0+=coeff*t0*w;a1+=coeff*(1-t0)*w;let born=coeff*(1+t0)/2*w;mass+=born;mean+=born*t0;purity+=born*(1+t0*t0)/(1+t0)**2;
+ }
+ test(Math.abs(a0-.5)<1e-9&&Math.abs(a1-1)<1e-9,'intersection marginal exact .5*I+R coefficients');
+ test(Math.abs(mass-1)<1e-9&&Math.abs(mean-3/8)<1e-9,'actual second ambient overlap law normalized and mean');
+ test(Math.abs(purity-(6*Math.log(2)-3.5))<1e-9,'mean second ambient purity exact integral');
+ // Relative support-only Haar mean has a different map on rank2 than the full qutrit.
+ const rel=(rho,S)=>mAdd(mSc(rho,1/3),mSc(S,1/3)),amb=rho=>mAdd(mSc(rho,5/8),mSc(I3,1/8)),
+  rho0=mSc(P[2],.5),r0=mSc(P[0],.5),r1=mSc(mSub(I3,out(u,u)),.5),mix=mSc(mAdd(r0,r1),.5),premix=mSc(mAdd(rel(r0,P[0]),rel(r1,mSub(I3,out(u,u)))),.5),postmix=amb(mix),
+  diff=mSub(postmix,premix);
+ nearM(rel(r0,P[0]),r0,'uniform first support locally unchanged by relative mean');nearM(premix,mix,'mixture of rank2 uniform relative operations unchanged');
+ nearM(diff,[[C(1/32),C(),C()],[C(),C(-1/16),C()],[C(),C(),C(1/32)]],'state-support adaptive law fails convex linearity exact witness');
+ near(diff.reduce((s,r,i)=>s+Math.abs(r[i][0]),0)/2,1/16,'adaptive mixture trace distance');
+ // Unified CP channel fixing all uniform rank2 states must fix I and all ray projections.
+ for(let ph of [0,.4,Math.PI/2,2.5])for(let i=0;i<=8;i++){
+  let v=ray(i/8,ph),R=out(v,v),comp=mSub(I3,R);nearM(mSub(I3,mSc(mSc(comp,.5),2)),R,'rank-two uniform states span all rank-one ray projectors with I');
+  let skew=mAdd(mSc(R,.8),mSc(mSub(P[0],R),.2)),e=rel(skew,P[0]);
+  test(norm(mSub(e,skew))>.1,'relative Haar law is not identity on a nonuniform rank2 source');
+  report.mixtureControls++;
+ }
+ // In a rotationally covariant postselection diagnostic, selecting only t≤epsilon
+ // approaches sharp relative Born but its total acceptance goes to zero.
+ for(let eps of [.01,.05,.1,.25,.5,.75,1]){
+  let acc=1.5*eps-.5*eps**3,floor=(1.5*eps**2-eps**3)/acc,coeffR=2*(1-floor);
+  let accN=0,zeroN=0,oneN=0,N2=10000;
+  for(let i=0;i<N2;i++){let t=(i+.5)*eps/N2,w=2*(1-t)*eps/N2;accN+=1.5*(1+t)/2*w;zeroN+=1.5*t*w;oneN+=1.5*w;}
+  test(Math.abs(accN-acc)<1e-8,'exact threshold acceptance with original Haar density');
+  test(Math.abs(zeroN/acc-floor)<1e-8,'conditioned intersection floor from original law');
+  test(Math.abs(oneN/acc-(floor+coeffR))<1e-8,'conditional relative effect normalization');
+  test(floor>0,'nonzero threshold never attains proper sharp relative outcome');
+ }
+ report.stock={maxSharpFailureOnSurvivor:.5,ambientMeanNormalOverlap:3/8,ambientMeanPurity:6*Math.log(2)-3.5,relativePurePurity:1,mixtureTV:1/16,
+ intersectionCoefficients:[.5,1],relativeCoefficients:[0,2],coarseIntersectionDensityAtOrthogonalInput:.5};
+ counts.archivedPrimitiveContinuationBoundary=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
