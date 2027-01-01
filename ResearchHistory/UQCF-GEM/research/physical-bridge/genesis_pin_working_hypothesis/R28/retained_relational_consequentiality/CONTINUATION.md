@@ -1439,3 +1439,72 @@ An occupied relation can act consequentially under the original second U without
 **Premise ledger:** INHERITED: PR358 original line, original q read and conditional phase family (sharp read alternative §134); PR365 old five effects; PR367 old unread writer→U. DERIVED: exact original U pair restriction/cross strength, coherent actual A-only continuation and nonzero old receiver contribution without a selected exchange; exact beta support obstruction to all subsequent operations not touching T1; exact finite first-record probability shift distinguishing the conditional reflection from every trace-preserving local continuation, with an arbitrary phase, quiet boundary, full outcome conservation and all supplied outcomes included. SUPPLIED: initial code/weights, archived first/second calls, original record custody, optional original phase invocation and actual original read as a test; Q compression and variant reader only mathematical diagnostics/controls. NOT_DERIVED: intrinsic call, action on T1, phase selection, physical first actor, or complete native history. The actual caller's U already supplies a physical interaction in the model; it has not been derived from information alone.
 
 **Verification:** 18,803 standalone assertions PASS (maximum residual 2.220446049250313e-16); full candidate replay 9,927,973 assertions PASS (maximum residual 1.7053025658242404e-13). Includes actual original U block identities and full coherent density controls, arbitrary source prior/cross phase and four initial strengths, exact changed beta/alpha populations, relative-phase grid and complete finite Haar bin integration. Matrices are checked in the historical coefficient basis; this is not a replay of the original historical runtime.
+
+
+## §141 — The original unread joint range face reaches the earlier record, but erases the source distinction on the required new component
+
+2027-01-01 UTC | Independent mathematical continuation. §140 isolated the required action on the *previously retained* token T1 rather than another action on the later receiver. We now test an actual original joint-record operation, not an invented selector or new interaction generator: [PR342 intact-record reactivation](https://github.com/proteinfoldingengine/WetLabEngine/blob/4db5d452cd7e3affdcfc235a29eff84c98a7b6e8/ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation/README.md), blob 86e598cea1aa66946fcd89c6b00979f66f732866, explicitly applies unread joint range and scalar faces to the intact original writer. The unchanged [atomic_actualization.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/atomic_actualization.py), blob 3861dcad6b21d5f29a2888603fa94bb32e6d3c2c, gives the complete two-outcome minimal_face_path at arbitrary strength. [Paired.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), blob 22344bc87078f992bade8ed5ead9e297a0d144b9, defines the identical writer and exchange products, and verifies its scalar and range generators annihilate both of them. [PR367](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6, supplies the actual unread writer→U calls used in §§139–140. We insert the previously documented range-face operation as a test, at the exact same boundary where §139 considered the optional exchange. The original reduced caller does not invoke this joint face there. This is a historical operation tested on an actual retained source model, not a new native interaction or an earned invocation.
+
+### 1. An existing joint face does reach the first record without selecting any outcome
+
+Retain the original first writer V on T1×P, with original qutrit parameter kappa, lambda=1−3 kappa and scalar population p0=1−8 kappa/3. Let S_V=VV† (distinguish this old joint range projector from the old receiver factor S). Use vectorized operator coordinates on T1,
+
+    V|d> = sum_j t_(d,j)⊗|j>,
+    t_(d,j) = sqrt(kappa) op(E_dj) + b delta_dj op(I),
+    b = (sqrt(3−8 kappa)−sqrt(kappa))/3.
+
+Thus ||t_(d,d)||²=1−2 kappa and <t_(z,z)|t_(d,d)>=lambda for d=x,u; off-diagonal token coordinates are orthogonal to the diagonal subspace. These are simply the original Hermitian-basis writer coefficients of PR358. The actual original first U sends the associated source n2 to z for d=x and z to itself for d=u. The fully retained source state after first U is Omega. For arbitrary original code density rho supported on a=|x,n2>, b=|u,z> (including arbitrary allowed cross phase), the old second stock unread writer produces Omega_2=(7/8)Omega+(I_P⊗Tr_P Omega)/24 as in §139.
+
+As before beta=op(E_zx), alpha=op(E_ux), A=alpha⊗z, B=beta⊗u. beta is absent from T1 on both Omega and Omega_2, by the first writer contraction h E_xz and no original z input. The original PR342 unread joint range operation, with parameter s∈[0,1] (a strength label, not time), has
+
+    N=I−S_V, K_s=S_V+(1−s)N, J_s=sqrt(2s−s²)N,
+    F_s(M)=K_s M K_s†+J_s M J_s†.
+
+The complete two-outcome law is retained nonselectively. It is identity for s=0 and the original sharp unread range face for s=1. Both operators act on the existing T1,P factors, not on the receiver S. No other record, q selection, or reflection on g is used. Let L_beta=|beta><beta|⊗I_P. Since L_beta Omega_2=Omega_2 L_beta=0, expansion of F_s gives exactly
+
+    L_beta F_s(Omega_2) L_beta
+      = 2s L_beta (S_V⊗I_S) Omega_2 (S_V⊗I_S) L_beta.
+
+The only relevant contraction is L_beta V|z>=sqrt(kappa) beta⊗x; L_beta V kills the other two input directions. The matrix element of V† Omega V in the z logical input is zero, including after original first U, because all old nonzero T1/P blocks have mismatched coordinates against V|z>. For the new depolarizing term in Omega_2, the only overlapping token from V|z> is t_(z,z). In Tr_P Omega, only the diagonal t_(x,x), t_(u,u) overlap it, each with amplitude lambda. The two logical diagonal contributions occur at distinct traced pointer coordinates, so their cross phase does not enter. Moreover the actual original first U sends both associated states to the exact same S=z. Consequently
+
+    <z|(V†⊗I_S) Omega_2 (V⊗I_S)|z>
+      = kappa2 lambda² |z><z|_S,       kappa2=1/24,
+
+independently of rho. Substitution gives the full new beta block, without a chosen outcome,
+
+    L_beta F_s(Omega_2) L_beta
+      = b_s |beta,x,z><beta,x,z|,
+    b_s = 2s kappa kappa2 lambda².
+
+At the original matched kappa=1/8 and full sharp s=1, b_1=25/6144≈0.00406901041667 (0.406901 percentage points). The old face applied before the second writer yields zero beta population instead. Thus the *same* historical joint range operation reaches a previously unavailable component of the original retained token after original recontact, without a selected q or an added state. This establishes a conditional old interaction capable of acting back on T1, answering the narrow operator-availability question posed by §140. However the entire created beta block is independent of the source density, not just its population. In particular it appears on the previously exact pure-x quiet source with exactly the same weight as on the pure-u active source. The operation is not the required consequential exchange.
+
+### 2. The old joint face is not the original exchange in disguise, even after another original recontact
+
+In §139 the optional original reflection R moves c=kappa kappa2 rho_uu from A to B and creates beta only at P=u, with S=v=U_x z, while preserving the quiet pure-x source. The old range face produces beta only at P=x, with S=z; it produces no B at all. More strongly S_V A=S_V B=0, by the original PR358 generator check, so for Q=|A><A|+|B><B| the complete old pair block obeys
+
+    (Q⊗I_S) F_s(Omega_2) (Q⊗I_S)
+      = (Q⊗I_S) Omega_2 (Q⊗I_S)
+
+for every s. This holds even for the coherent g/h cross blocks of §140; the new beta amplitude is produced elsewhere. Thus the old range face changes the earlier token but does not enact even a partial version of the occupied original exchange. This is why merely seeing a nonzero old-record response after recontact would not settle the first actor.
+
+The already existing second U rotates the new beta's S=z at P=x into v=U_x z. If one more original stock unread write is then invoked, its depolarizing term distributes the beta block to all three P coordinates and populates B with exactly
+
+    Tr[(|B><B|⊗I_S) Omega_3] = kappa2 b_s.
+
+No extra q or phase is selected. At matched strength this is 25/147456≈0.000169542100694; it is again identical for *every* original source density, with S=v, now in exactly the same product coordinate B as the putative exchange. This is a stronger countercontrol: even actual availability of the correct original beta/P/S product after further use of the old operation is insufficient to establish that it came from the retained source distinction. The original pure x source has neither A nor B after two writes, and the old joint range operation preserves that silent exchange block. Yet both previously absent alpha and beta are produced elsewhere with weight b_s, by the same proof with z and u logical inputs interchanged. The same next unread write produces A and B with equal weights kappa2 b_s and zero A–B cross block on this quiet source. The quiet source therefore has false original g-line weight kappa2 b_s after the next write, despite no correct exchange. The false opening comes from a source-independent re-encoding, not conservation requiring a source-specific action.
+
+The complete old receiver flags after the old face and original remaining U differ substantially from the actual untouched call in numerical controls: at the raw source K0 changes by +0.1099377491, whereas at the truly quiet pure x source it changes by +0.1625333061. This is a conditional matrix diagnostic under the extra old range-face call. Contrast magnitude by itself would make the incorrect mechanism appear more convincing than the tiny exact §139 signal; the source-specific quiet control rejects it. The numerical contrasts are not presented as exact radical formulas or new physical data.
+
+### 3. The existing scalar face or its relative phase does not cure the wrong-source response
+
+The old PR342 scalar sector A0=|F0><F0|⊗I_P is already defined by the unique scalar Kraus axis. Consider either its original unread sharp face, or the same old projector-phase type used in PR358 (phase theta on the scalar sector), before F_s. These are conditional invocations, not prescribed new triggers. They leave L_beta Omega_2=0. The overlap <t_(z,z)|t_(d,d)> for d=x,u separates into scalar p0 and traceless −kappa/3. A scalar phase replaces lambda by exp(i theta)p0−kappa/3 for both d. The exact new beta-block weight is therefore
+
+    b_(s,theta) = 2s kappa kappa2 [p0²+kappa²/9−(2 p0 kappa/3) cos(theta)].
+
+At s>0,kappa>0 it is strictly positive, because p0>kappa/3 for the entire original strength range, and bounded below by b_s. The same proof gives b_(s,pinch)=2s kappa kappa2(p0²+kappa²/9) for unread scalar pinching. All have the same source-independent normalized beta block on P=x,S=z. Neither existing scalar operation distinguishes the source that must remain silent. No selection of an old scalar phase cures this in the displayed one-range-call interface.
+
+**Premise ledger:** INHERITED: original PR358 V, exchange products A,B,g; PR342 original unread scalar/intact joint range faces; original atomic_actualization minimal_face_path; PR365 source and old S effects; PR367 actual original unread writer and original controlled U. DERIVED: exact joint face reaches earlier T1 on this recontact with source-independent beta block b_s; previously dark boundary; exact unchanged exchange-pair block; exact B contamination after next original writer and pure-x false g opening; exact scalar-phase lower bound and scalar pinch failure; full receiver numerical adverse control. SUPPLIED: coherent custody of prior token, original calls, insertion/invocation of the old joint range face (and optional scalar face/phase), optional next call and receiver read. RULED OUT for this interface: the old joint range face, even with a preceding scalar phase or unread scalar face, realizes the desired source-specific exchange or yields its quiet/active distinction intrinsically. NOT_DERIVED: native joint-face invocation, a source-specific action on the retained first token, physical first event. The original prior token can be reached mathematically by an existing operation, but reaching it is not sufficient: the action has to retain the identity of the source relation.
+
+**Next:** examine the exact old source of the source-independent overlap lambda at the prior logical z range. Can an actual inherited pointer-side relationship before the existing joint face exclude the contribution from the quiet x source while retaining the original u source, without selecting a q, reading an extra label, choosing hand-tuned phases, or supplying a trigger? Test the existing pointer projectors/conditional transport in their actual original caller and retain all outcomes. A new designed source-controlled filter is not an answer. If the old operations instead admit quiet and active contamination, preserve the precise insufficiency and return to the original source-binding requirement.
+
+**Verification:** initial standalone 4,982 assertions PASS (maximum residual 2.220446049250313e−16); extended section 5,882 assertions in full candidate replay 9,933,855 PASS (maximum residual 1.7053025658242404e-13), including the exact quiet third-write flag and receiver target block. Four original first strengths, four actual source priors including arbitrary coherence and the two pure boundaries, three unread-face strengths, three scalar phases and scalar pinching, original actual U and subsequent stock unread writer. Numerical matrix controls, not replay of original Python runtime.
