@@ -1,0 +1,8 @@
+# Adversarial controls
+- Permute all 24 label orders, test both exact Gram null relations and rank.
+- All four proper triples: construct exact phase Gram realizations with faithful two-dimensional sigma; 14 distinct nonempty proper subsets covered. 144 full matrix-unit inverse checks across triple implementations. Product stationarity checked as matrix equality, not spectra. Relabeling cannot repair the four-label contradiction.
+- Removing stationarity admits the explicit pure-record global reversible implementation, checked for all 16 Gram entries and global state inverse; its final full state differs. No blank state adopted in the theorem.
+- Replace the independent imaginary ray by the real ray: U1=I,U2=iZ,U3=U4=(I+iZ)/sqrt2 with sigma=I/2 now satisfies Gram and stationarity. This changes H; it is a premise-removal control, not an implementation of the target.
+- Identity/common phase stationary, kernel J not target H. A static four-ray tuple requires no transformation, and matches its full projector words by construction; this is an analytic scope control, not independently measured history. Rejecting algebra check confirms simultaneous Hermitian/anti-Hermitian equations force W=0; unitarity forbids it.
+- No correlated-input model or nonfinite carrier tested. No independent algorithmic verification of all prior inherited numbered stages. Python SymPy exact tests are author tests, same environment; not CI or independent review.
+- Prospective scope e9caac7d22ebebc7f706d03fc085b71baac4c454 discloses exploratory algebra; arbitrary-unitary reduction is a later analytic strengthening. Routing unavailable.
