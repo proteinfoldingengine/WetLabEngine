@@ -5034,3 +5034,87 @@ The new connection is more informative than a general statement that information
 **Premise ledger:** DERIVED: exact no-pure-output bound for the old weak writer on any pure joint input; faithful original raw source and two-round maps; exact joint comparison decay, both complete-record loss components, nonmonotone matched pointer contrast and first-step transfer of all remaining joint phase distinguishability to the pointer, exact stock ray-density diagnostic with old receiver-only blindness. CONDITIONAL: original raw preparation, original writer and transport invocations, coherent custody of the mathematical writer tokens for full-record verification, hypothetical matched dephasing for comparison and chosen phase-ray read for diagnostic. RULED OUT: ordinary repetitions of this original unread writer force pure output/complete complementary privacy on this raw pair; joint HS contraction implies every local distinction must contract; pointer accessibility alone establishes receiver activity or physical invocation. NOT_DERIVED: native physical first action, necessity of recontact, actual reference/read invocation, R29 unique channel or saturation from the qutrit source. No independent external review.
 
 **Verification:** exact original stock operator basis, on all 81 joint matrix units the archived Hermitian-basis Kraus writer plus transport against its unread recurrence, three writer strengths, actual raw covariance and coherent token amplitudes at zero/one/two rounds, complete-record overlap and impurity calculations, source phase controls and pure-input purity bound. 45,574 numerical comparisons PASS in local verification; full candidate replay 7,051,797 assertions PASS, maximum residual 1.7694179454963432e−14; no full archived Python runtime replay or external peer review claimed. 
+
+## 118. The second original writer records more of the raw phase than the first, and the two original records retain a further joint distinction (2027-01-01 00:38 UTC)
+
+Sec.117 found that the archived PR365 raw source and first PR367 controlled transport temporarily concentrate the remaining matched phase distinction on the pointer P. Does that greater local visibility actually feed another existing quantum interaction, or would it require a new read before it has any consequence?
+
+Use the exact original two-round sequence V1,U,V2,U of §§99–101 and §117. The stored [PR367 audit.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py) uses the same unread writer and original controlled receiver U twice. The [PR365 raw source](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py) and precise [PR358 original writer](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py) are unchanged. The caller traces the new record, so we examine the coherent lift of the original instrument with each of its actual nine-coordinate writer records T1,T2 retained; doing so commutes with the reduced U operation and leaves every old reduced prediction intact. Retention/custody of those physical records is not inferred. No inserted R, chosen ray, new temporal schedule, or additional coupling is used in this two-round mathematical comparison.
+
+### Exact transfer to the second existing writer record
+
+The raw loss density has original coherence c O+c O†, O=|x,n2><u,z| and c=−sqrt(12)/14. Compare it to the same diagonal covariance without this coherence, as in §117. Let D(T) denote the half-trace-norm distance of the corresponding marginal states of an existing record T. It is an optimal mathematical discrimination distance, not evidence that the archive performed a coherent record read.
+
+For the original qutrit pointer writer with depolarizing lambda=1−3 kappa, the earlier general complementary trace-distance theorem of §6 applies to any traceless Hermitian rank-two pointer difference a(P_+−P_-), in ANY orthonormal eigenbasis and for any minimal pure representation. Its full complementary marginal trace distance is
+
+    D(T) = |a| f,     f = 2 kappa + sqrt(kappa²+2 lambda kappa).
+
+This follows either from §6's identity plus matrix-unit Kraus representation, or an isometric basis change to the actual original nine-coordinate Hermitian writer. The general formula is inherited analytical work; the present contribution applies it to both ACTUAL source records in the archived sequential interaction rather than supplying a second phase-sensitive read by hand.
+
+For the initial pointer marginal the raw phase difference is of exactly that traceless rank-two form with |a|=1/7. T1 is the first writer's complementary output, so D(T1)=f/7. The first controlled U maps the x-associated target n2 to z, while the u-associated target is already z. Therefore the actual pointer difference after the first old round, before the next original writer, has |a|=sqrt(3)/8 at the stock strength (more generally |c| lambda). The second original writer carries this input's phase difference into T2. Tracing or retaining T1 does not change this calculation because the second record marginal is determined by the actual incoming reduced pointer state and its source-defined isometry. Later P,S operations alone cannot change the old T1 marginal (trace preservation on its complement).
+
+At eta=1/2, f=(2+sqrt(43))/24; the exact record contrasts are
+
+    D(T1) = (2+sqrt(43))/168 = 0.0509371340732...,
+    D(T2) = sqrt(3)(2+sqrt(43))/192 = 0.0771974911809...,
+    D(T2)/D(T1) = 7sqrt(3)/8 = 1.51554445662....
+
+The second original interaction therefore independently records 51.55% more of the original matched cross-label phase distinction than the first, under precisely the same writer law and with no separate phase-read invocation between them. This is not an assumed selection of a favorable outcome or a foreordained increase of total information: the joint raw source phase distance falls during the first round. The greater record contrast follows from the source-relative alignment carried by an original receiver relationship. It is a particular channel-composition effect in standard QIT.
+
+The ratio for equal arbitrary source writer strengths is sqrt(3) lambda. Hence an exact increase in this specific second-record contrast occurs only when lambda>1/sqrt(3); no unconditional monotone law of record gain is inferred. The stock writer satisfies the inequality. The record marginal change is a well-defined conditional consequence of the already specified second original writer, distinct from native retention/access or first physical initiation.
+
+### The joint two-record state has additional distinguishable phase content
+
+The complete phase-sensitive records of both the original writer calls also contain a distinction not exhausted by either standalone marginal. We compute the joint contrast using only the same original Kraus operators, with the following independent exact structural reduction.
+
+Change the Hermitian operator-basis Kraus record coordinates of PR358 to the equivalent vectorized-coordinate form
+
+    L_ij = h E_ji + b delta_ij I,
+    h = sqrt(kappa), b = [sqrt(3−8 kappa)−h]/3.
+
+This is a unitary change within the full nine-coordinate Kraus space, not a changed physical writer. Indeed in an orthonormal operator basis the identity coordinate coefficient is sqrt(3lambda+kappa) and all traceless coordinates have coefficient sqrt(kappa); resolving the standard matrix units gives the displayed L_ij because h+3b=sqrt(3lambda+kappa). The numerical replay checks the resulting writer and U against the actual unread channel on all 81 P,S matrix units.
+
+Let A_p and B_p be the 81×3 real amplitude matrices of the two full token coordinates and target S, for the original raw source columns a,b at current pointer p after the two calls, including the original transport. The rows enumerate T1,T2, and the columns enumerate S. Their full complementary cross operator is
+
+    C = sum_p A_p B_p†,
+    Delta_T1T2 = c(C+C†).
+
+The source's actual phase representation of §103 gives an exact sparse block pattern. A token coordinate (i,j) has charge g_i conjugate(g_j) under diagonal pointer rephasing, and the two token charges multiply. If the original pointer label was x, the two-record charge at current p must be g_x conjugate(g_p); if it was u, it must be g_u conjugate(g_p). These constraints come directly from the original matrix entries of both writers and the pointer-controlled target rotations, not a new physical symmetry. Tracing the current P,S connects only the same p. Hence the contrast has:
+
+* an isolated pair of charge sectors x/z and u/z, with cross block c A_z B_z†;
+* a central three-sector chain, with charge-zero sector connected to u/x and x/u, with combined rectangular cross block c [ A_x B_x† , B_u A_u† ];
+* zero entries on the remaining charge sectors.
+
+The two-sector block and the chain have the Hermitian off-diagonal form [[0,M],[M†,0]], whose trace distance is the nuclear norm of M because its nonzero eigenvalues are plus/minus the singular values of M. Thus the FULL record distance is exactly
+
+    D(T1,T2) =
+       |c| ( ||A_z B_z†||_* + ||[A_x B_x† , B_u A_u†]||_* ).
+
+Here the horizontal combination is interpreted in the disjoint complementary charge columns. This expression uses only the original amplitudes. It includes all phase-sensitive correlations of the mathematically intact T1,T2 record, not the sum of separate marginal contrasts. It can be evaluated by small Gram blocks of the two original source pure-state columns.
+
+At stock strength the exact charge subspaces have total dimensions 16,31,34 for isolated, chain, and zero respectively. The nonzero singular values of the isolated block, including |c|, are approximately 0.01501098, 0.00073364, 0.00047411; the central block values are approximately 0.07147818, 0.01548845, 0.00136190, 0.00129942, 0.00007758, 0.00007390. Diagonalization is a numerical evaluation with orthogonal spectral reconstruction checks. It gives
+
+    D(T1,T2) ~= 0.1059981556666.
+
+This is greater than the larger individual marginal 0.07719749118 and less than their sum 0.12813462525. It retains about 42.84% of the original raw joint phase trace distance sqrt(3)/7. No assumption of independent record histories or addition of distances is used.
+
+### Strict joint advantage does not depend on numerical eigenvalue accuracy
+
+The advantage over T2 alone admits an exact lower bound. Nuclear norms dominate Frobenius norms. At each pointer p, define B^a_p=A_p†A_p transposed in the target basis, and B^b_p analogously. Frobenius square of A_p B_p† is Tr(B^a_p B^b_p). Their states after the second old transport have the exact original recurrence from §117. For a at the first boundary the pointer weights are (1,22,1)/24; for b, (1,1,22)/24. Under the second writer, the coefficient of the i-th first-round target ray in each p block is multiplied by kappa+lambda delta_pi. The second U_p is common on that block and cancels in the overlap. All contributions to Tr(B^a_p B^b_p) are nonnegative.
+
+Retain just the terms from the first-round a target at pointer x (which is z), paired with the three first-round b target rays U_z z, U_x z, U_u z. The respective squared overlaps are 1/2,1/3,1. For p=z these give a contribution to |c|² Tr(B^a_z B^b_z) of exactly 2200/(49·576²). For p=x and p=u combined, the contribution is 150634/(2·49·576²). Hence the joint trace distance obeys
+
+    D(T1,T2) >= sqrt[2200/(49·576²)] + sqrt[150634/(2·49·576²)]
+             > 0.0796 > D(T2).
+
+The last inequalities follow directly by squaring rational lower bounds 0.0116 and 0.068 for the two terms, and the radical upper bound D(T2)<0.078. This is a strict joint advantage on the actual raw source even without assigning significance to the numerical small eigenvalues. It says that mathematical coherent access to both existing records would extract strictly more of the initial raw-phase distinction than arbitrary coherent access to either single record. We have not shown that such access occurs.
+
+### Scientific implication and the native boundary
+
+The original archived source now supplies a three-part conditional sequence with a real mathematical consequence of one informational relationship for another: joint P,S phase information is partly lost to the first complete record; the old controlled receiver relationship aligns the participating rays and **increases the pointer portion of the surviving distinction**; the same second writer automatically maps that more pronounced local distinction into a stronger complementary record when the prescribed call is executed. The full earlier and later writer records jointly retain more than either individually. This is not two independent memories or an additional observer; it is a demonstrable relation between source-defined recorded comparisons, with no extra instrument inserted between the two archived calls.
+
+But the exact charge decomposition also supplies the boundary: all raw-versus-dephased difference terms in T1,T2 cross different total coordinate charges. An invariant effect on the two records cannot have a nonzero expectation difference on any such block. The restricted all-depth phase blindness of §103 therefore still applies; these trace distances describe optimally permitted coherent access to a marginal, not a derived reference frame or an actual phase-sensitive read in the original menu. The old target S alone remains phase blind. Native invocation and custody remain separate unsupported arrows. The research question is now whether an existing INVARIANT source-defined relation can turn a distinction into accessible within-sector information without supplying a phase reference, rather than merely proposing larger record readouts. No general physical law or first actor is established by this result.
+
+**Premise ledger:** DERIVED: exact second-record increase on original archived source, first record unchanged by later system-only operations, exact complementary trace-distance expressions inherited from §6, original charge-block decomposition of complete two-record difference and rigorous strict joint-record advantage; relative phase still invisible to invariant restricted menu. CONDITIONAL: actual original raw preparation and stipulated two-round call, coherent custody of both original writer records for record-marginal analysis, matched dephased control and arbitrary coherent access when interpreting trace distance. RULED OUT: a separate new read/gate between the old calls is mathematically necessary to transfer increased local phase into the second existing record; either marginal alone exhausts the two-record phase contrast; these gains automatically supply an invariant reader. NOT_DERIVED: native cause of the first and second calls, actual coherent token availability, phase-breaking access or a first physical event. All results are within standard QIT with no independent external review.
+
+**Verification:** 3 original writer strength variants; complete vectorized-coordinate writer reconstruction on all matrix units, marginal matches, exact §6 record-contrast ratio, total-charge support, isolated/central decomposition, joint spectral reconstruction with orthogonality, positivity/data-processing checks and exact rational strict-advantage bounds. 155,003 numerical comparisons passed; full candidate replay 7,206,800 assertions PASS, maximum residual 1.7694179454963432e−14. The exact individual distances and the strict joint advantage follow analytically; only the displayed joint norm and singular values are numerical.
