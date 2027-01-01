@@ -1,0 +1,25 @@
+shared outcomes () TV 1/5 (20.000000 points)
+shared outcomes (1,) TV 84/697 (12.051650 points)
+shared outcomes (1, 3) TV 423/3625 (11.668966 points)
+shared outcomes (1, 3, 2) TV 3807/15481 (24.591435 points)
+next face 3 245/3288 869/2712
+above initial TV [(1, 3, 2), (2, 3, 1), (3, 1, 2), (3, 2, 1)] masses [Fraction(137, 17280), Fraction(137, 17280)]
+distinct predictions for all common continuations checked 87381
+changes 0 leaves 1 TV interval numerators 0 4 denominator 5
+changes 1 leaves 3 TV interval numerators 24 43 denominator 75
+changes 2 leaves 9 TV interval numerators 432 560 denominator 1125
+changes 3 leaves 27 TV interval numerators 6792 7798 denominator 16875
+changes 6 leaves 729 TV interval numerators 24305232 24697318 denominator 56953125
+changes 10 leaves 59049 TV interval numerators 1237206263808 1238621186726 denominator 2883251953125
+changes 14 leaves 4782969 TV interval numerators 62655088842957792 62660632164337815 denominator 145964630126953125
+limiting equal-prior accuracy interval 69539906323303639/97309753417968750 6954175409709698/9730975341796875
+limiting equal-prior accuracy rounded to 0.01 percentage point: 71.46%
+n 0 words 1 mean conditional TV 0.200000000 unread TV 1/5 record TV 0 accuracy 1/2
+n 1 words 4 mean conditional TV 0.158249641 unread TV 1/6 record TV 1/5 accuracy 3/5
+n 2 words 16 mean conditional TV 0.120985139 unread TV 5/36 record TV 3/10 accuracy 13/20
+n 3 words 64 mean conditional TV 0.090616198 unread TV 25/216 record TV 253/720 accuracy 973/1440
+n 4 words 256 mean conditional TV 0.067262019 unread TV 125/1296 record TV 821/2160 accuracy 2981/4320
+n 5 words 1024 mean conditional TV 0.049801810 unread TV 625/7776 record TV 65923/165888 accuracy 231811/331776
+n 6 words 4096 mean conditional TV 0.036890877 unread TV 3125/46656 record TV 4064243/9953280 accuracy 14017523/19906560
+All 5,461 direct comparisons passed.
+matrix words 4782969 lower 62655088842957792 upper 62660632164337815 denominator 145964630126953125
