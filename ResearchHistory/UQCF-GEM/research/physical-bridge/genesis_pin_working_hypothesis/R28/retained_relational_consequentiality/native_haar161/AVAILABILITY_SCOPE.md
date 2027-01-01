@@ -1,0 +1,3 @@
+# §161 auxiliary: native outcome availability before and after the normalized Haar calls
+
+Dreamer predictions disclosed. Verify original first-nine amplitude matrices and two complementary native effects in exact rational arithmetic. Test algebraic zero/positive effect relation on the original active plane and known silent ray. Prove full-rank support after n≥1 original normalized Haar calls, and for common finite carrier-only adaptive instruments, all branch effects have same support/availability. Derive uniform conditional probability-ratio bound for two calls. Distinguish outcome availability from choice/invocation of operation; no new interaction claimed. Independent review not requested.
