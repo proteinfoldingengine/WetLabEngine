@@ -1191,3 +1191,105 @@ This is a useful parsimony distinction: even in the existing finite model, memor
 **Next:** Rather than adding a joint compressor, test whether the original support's unavoidable correlations themselves impose a *consequence* or availability of one record to the other. In particular, can the same original retained support be supplied by an actual existing transfer/compatibility relation and preserve local original read algebras, or are separate local custody and collective access fundamentally distinct requirements within this model? Compare existing old token/record ownership and actual two-call receiver sequence, preserving exact original effects and source identity.
 
 **Verification:** original 81 block product matrix rank and exact restricted span, support orthonormality and reconstruction of all amplitudes, original path-vector support basis and local ranks, fixed late read amplitude preservation, numerical compressed effect commutator/product defect, exact modular word-span and source-vector rank certificates including original support Gram and inverse plus nonzero algebraic commutator entries. Standalone 3,926 assertions PASS (maximum residual 7.771561172376096e−16). Full candidate replay 9,904,369 assertions PASS (maximum residual 2.842170943040401e-14).
+
+## §138 — The original coherent record associations are necessarily entangled, and the old read laws can distinguish them from separable records on the derived support
+
+**Target:** §137 established a small, correlated joint support and the failure of separate compressed local reads to preserve their original algebra. Does that support merely represent classical association, or does the original model preserve a specifically quantum relationship which its existing read laws can witness? This is a conditional test of the same two original writer/transport calls; neither a new physical reader nor a means of compelling the calls is supplied.
+
+**Sources.** The original PR358 Hermitian operator-coordinate writer ([paired.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), blob 22344bc87078f992bade8ed5ead9e297a0d144b9), original PR367 controlled U and stock weak recontact ([audit.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6), old Dec2 sharp corank-one amplitude and actual PR365 source/receiver as pinned in §§134–137. Use only the original two writer families at matched supplied eta=5/6 and stock eta=.5 respectively; retain their original quantum outputs until late read as in §136. Actual physical custody of both outputs remains open.
+
+### All density matrices on the original two-dimensional source produce nonseparable two-token states
+
+On the original source code let b=x,u label the input pointer and s_x=n2, s_u=z label the corresponding receiver states. Write rho_bd for the source covariance. For the original raw source rho_xx=9/14, rho_uu=5/14, rho_xu=−sqrt(3)/7; in this section the first result holds for *any density matrix* on the same code, including either codeword. §137 expressed the original two-token support as the linearly independent vectors
+
+    beta_(ak) ⊗ alpha_(kb),  a,k∈{z,x,u}, b∈{x,u},
+
+where beta, alpha are respectively the actual second and first writer coefficient vectors. Both full sets are independent nine-dimensional bases. Thus there exist invertible local coordinate maps taking these coefficient vectors to the corresponding matrix-unit coordinate basis. These are mathematical changes of coordinates for expressing the support and dual witnesses, not assumed physical local filters or gates.
+
+In those nonorthogonal coefficient coordinates the two-token density has coefficient matrix X with entries
+
+    X_(a,k,b),(a',l,d) = delta_(a,a') rho_bd <U_l s_d | U_k s_b>.
+
+This follows directly by tracing the final carrier in the old amplitude expansion U(E_ab⊗U_k), since the final common U cancels. X is not itself normalized in the Euclidean matrix-unit basis (the coordinate transform need not preserve trace); it specifies the actual normalized density via the given coefficient maps.
+
+In the transformed support, the second record coordinate is |a,k> and the first is |k,b>. Every vector in the support has matching intermediate index k. **Every product vector in that support must have a single common value of k:** if a nonzero second-record factor includes any value of k and a nonzero first-record factor includes a different l, their product has a nonzero component outside the support; terms with different coordinate labels cannot cancel. Therefore any separable positive operator supported there is block diagonal in k. Positivity ensures that any product constituents in a separable mixture of a supported state must themselves lie in the supported subspace. This characterization is invariant under the invertible local coefficient maps. It gives an exact supporting constraint on separable alternatives; it is not a selection of one k by nature.
+
+The actual X has a nonzero cross-k matrix element even for either individual source codeword. With a=z, k=z, l=x and b=d, the original U matrices give
+
+    <U_x n2|U_z n2> = <U_x z|U_z z> = sqrt(2/3).
+    X_(z,z,b),(z,x,b) = rho_bb sqrt(2/3).
+
+At least one rho_bb is positive for every density matrix on the original two-dimensional source. Thus the original joint pair cannot be a separable mixture, even after discarding the final carrier. A more direct proof is partial transpose: transpose the first-token coordinate and the cross-k element now couples the two mismatched-index vectors |z,z>_T2|x,b>_T1 and |z,x>_T2|z,b>_T1, whose diagonal entries are zero. The corresponding Hermitian 2×2 compression has eigenvalues ±rho_bb sqrt(2/3). Nonpositivity of partial transpose persists under invertible local congruences, so the actual original physical-coordinate two-token state is NPT (negative partial transpose), not just the algebraic coordinate representation. For the original support the entanglement does not depend on an assumed superposition or prior off-diagonal source coherence.
+
+### Exact witness in the actual old coordinates, without implementing a local filter
+
+The Hermitian operator basis F_i of the actual writer is orthonormal, with nonzero block weights a_i,b_j. The first token dual to alpha_(kb) is
+
+    d^A_(kb)[i] = F_i[k,b]/a_i,
+
+and analogously d^B_(ak)[j]=F_j[a,k]/b_j. Their defining pairings with all original coefficients are Kronecker delta by Hilbert-Schmidt completeness. Conjugating the first-token dual is required when the partial transpose is taken in the original token coordinates. Let
+
+    w1(b)=d^B_(zz) ⊗ conj(d^A_(xb)),
+    w2(b)=d^B_(zx) ⊗ conj(d^A_(zb)).
+
+Their diagonal expectations against the actual two-token partial transpose vanish; the off-diagonal pairing is rho_bb sqrt(2/3) as above. Each pair is orthogonal, and the normalized difference vectors for b=x and b=u are mutually orthogonal as well. Their norms follow from the original nonzero writer coefficients: off-diagonal first dual norm²=8, diagonal first dual norm²=11/2; off-diagonal second dual norm²=24, diagonal second dual norm²=129/8. In particular the actual mismatched witness norms are
+
+    b=x: ||w1||²=1419/16, ||w2||²=192;
+    b=u: ||w1||²=129,     ||w2||²=192.
+
+The normalized difference w=(w1/||w1||−w2/||w2||)/sqrt(2) therefore has exact negative expectation −rho_bb sqrt(2/3)/(||w1|| ||w2||). For the actual raw source these two separate expectations are −0.00402241637024 and −0.00185289525704, with orthogonal witnesses. Summing yields an analytic **lower bound** on the original physical-coordinate negativity (sum of absolute negative eigenvalues) of
+
+    N >= sqrt(2/3)[rho_xx/sqrt(17028)+rho_uu/sqrt(24768)]
+      = 0.00587531162728... for the actual source,
+      >= sqrt(2/3)/sqrt(24768) = 0.00518810671970... for any source-code density.
+
+The bound is not the actual complete negativity; it is an exact witness lower bound in the original record coordinates. No partial-transpose measurement, local filtering operation or new quantum receiver is proposed as physical.
+
+### The existing original token reads already have a support-conditioned nonseparability witness
+
+Can the original recorded effects see the k-coherence, rather than merely a newly described entanglement test? Yes, conditionally on access to the same old alternative first read settings and stock second read. For either b=x or u define r_±=(z±b)/sqrt(2) from the original continuous ray outcome law. Denote the existing first weak and sharp reads by E_w(q)=9|v_+(q)><v_+(q)| and E_s(q)=9|v_−(q)><v_−(q)|. Consider the following linear combination **of the four already available record densities**, not a new physical measurement:
+
+    L_b = E_w(r_+)−E_s(r_+)−E_w(r_−)+E_s(r_−).
+
+The old token contractions map each first reader effect to the outer product of its existing amplitude entries in the alpha matrix-unit coordinates. In those coordinates
+
+    E_w(Q)−E_s(Q)
+      = −(4/3)|I>><<I| + 2(|I>><<Q|+|Q>><<I|),
+    L_b = 2(|I>><<DeltaQ_b|+|DeltaQ_b>><<I|),
+    DeltaQ_b = |z><b|+|b><z|.
+
+Here double-kets denote vectorized matrices in coefficient coordinates (the displayed rays are real; for complex Q the pulled-back effect vector is the entrywise conjugate amplitude in this ordering). The factor 9 of the Haar read has canceled the 1/3 factors of the individual token amplitude contraction. On the actual source support b′∈{x,u}, every fixed-k diagonal block of L_b is identically zero: for k=z the I entry vanishes; for k=x,u the DeltaQ entry vanishes. Therefore for **every separable state supported on the derived original 18-dimensional joint support**, the old joint record contrast
+
+    Tr[ sigma (E_stock(r_+) ⊗ L_b) ] 
+
+is exactly zero, whatever the state within the support. This is not a device-independent witness for unknown source geometry; the original support is an essential mathematical premise. Nor does it assume a physically realizable negative POVM: compute the four probabilities with their signs after reading the available old settings.
+
+For the actual original two-token state, expand using X. The only contributions are the k=z↔b coherence with original input b and equal output pointer value a. The stock second read amplitude is M=(I+Q)/sqrt(2) and its cross entry after summing over a is (M†M)_(z,b)=3/4 at q2=r_+. Consequently the old source-specific contrast is
+
+    W_x = 3 rho_xx <U_x n2|U_z n2> = (9sqrt(6))/14 = 1.57467197750347...,
+    W_u = 3 rho_uu <U_u z|U_z z> = 15/(14sqrt(2)) = 0.75761440841416...
+
+for the original raw source, with the corresponding expressions 3 rho_xx sqrt(2/3), 3 rho_uu/sqrt(2) for arbitrary source-code priors. At least one is strictly positive for every such density. These are signed combinations of joint Haar outcome densities, not probabilities (their values can exceed one).
+
+For example, b=x uses these four old joint densities, with identical stock second ray q2=(z+x)/sqrt(2):
+
+| original first ray and reader | original joint density |
+|---|---:|
+| r+, weak | 1.66023975487460 |
+| r+, sharp | 0.57528471850381 |
+| r−, weak | 0.67606976893493 |
+| r−, sharp | 1.16578671006762 |
+
+Their signed sum is the exact W_x above. The individual first q densities are unchanged between r+ and r− for each read, since both have identical original source overlap with x,u; the first-only signed marginal is zero. The second-only law is also independent of the first read setting (trace over first token). It is the joint existing record law that permits the support-conditioned witness, not an extra optimized detector or knowledge of a hidden source index. The two first read settings cannot be performed simultaneously on one record; this is an alternative-setting comparison across realizations of the same supplied source construction, not a claim of simultaneous compatible measurement or a signal to the past.
+
+**No reliance on an exactly selected zero-measure ray.** The same witness can use finite mirrored outcome bins of the existing continuous original record. Replace r+ by any small projective region B around r+ and r− by its reflection Z_z B, Z_z=I−2|z><z|. For Q and Z_z Q Z_z, their difference has nonzero entries only between z and its complement, so the fixed-k diagonal-block proof of L_b holds pointwise and hence after integrating. No Z_z need physically act on the record: this identifies which existing labels are tallied in the other bin. Use a second q region around r+ and integrate the same four signed joint densities. Strict positivity for the actual source persists on a product neighborhood by continuity. Quantitatively, if both projector deviations are at most epsilon in operator norm, each of the four joint density deviations is at most 8 epsilon_first+(16/3)epsilon_second (use the norms of K_0,K_pi,M and the common unitaries as in §135). Thus with epsilon=3 W_x/320 (about 0.01476 here), the signed integrand is at least W_x/2 for b=x on the two projective balls (and mirrored first ball), each of Haar mass epsilon^4. The integrated contrast is strictly positive, at least (W_x/2)epsilon^8. This is a deliberately conservative positive bound, not an expected detection rate. It is zero for every separable state on the exact support. The two original setting choices and custody of the two record outputs are still supplied. Finite experimental precision or leakage outside the verified support would require a separate robust error analysis.
+
+### A matched-marginal classical-association control
+
+For orientation, replacing the actual original two-token state by the product of its own two marginals preserves *all* individual token read statistics but need not preserve their joint law. For two original weak coordinate outcomes q1=x and q2=x the exact joint density is 83/24, while the marginal densities are 149/84 and 289/224, and the product control yields (149/84)(289/224), a difference of 1.16980229591837. This is not by itself an entanglement witness (classically correlated separable mixtures can also differ from a product). It simply confirms that the original read law is consequentially sensitive to cross-record association beyond the two marginals. Unlike that product comparison, the preceding support-conditioned L_b witness rules out every separable state *on the actual derived joint support*, not just independent records. No claim is made that entanglement is necessary for every possible classical report in arbitrary alternative support.
+
+**Premise ledger.** INHERITED: original two writer basis families and controlled U, original raw code and covariance, original late token outcome alternatives (weak/sharp) and stock second weak read as in §136, exact original 18-dimensional path-support theorem §137. DERIVED: every state on the source code gives NPT two-token state after original two-call construction, exact physical-coordinate dual witness negativity bounds, separable support restriction, positive support-conditioned entanglement witness from four original read densities and finite symmetric bins (no chosen single q required), matched individual marginals/product control. SUPPLIED: actual preparation and occurrence of two original writes/transports, coherent custody and actual choice of alternative first read setting on separate realizations, access to stock second records and classical binning; product control is diagnostic, not inherited state. NOT_DERIVED: native first actor, obligatory interaction or measurement, actual use of either first setting, exact support maintained physically, independent reader access. This is original source-matrix mathematics, not a new universal law of nature or externally reviewed proof of physical initiation.
+
+**Next:** The information dependency is now not merely a dimension-count compression: the two original records necessarily have coherent association on the derived support and existing records can certify it. Return to the first unsupported step. Does an actual earlier transfer or retained-record mechanism generate continued source-bound custody of these two coherent tokens without handing their association or a separate initiating caller? Compare the original PR358 paired/custody operations, actual PR367 recontact and inherited reader/control relation. Test one source-bound route on the exact same matched construction; do not add an entangling gate, independent sensor, selected history or temporal schedule simply because the conditional state is now demonstrably nonseparable.
+
+**Verification:** all original coefficient/dual pairings; exact matched-support partial transpose entries and dual norm identities for original covariance and five distinct diagnostic priors; orthogonal negative witness bounds; exact first-read pullback zeros on each fixed-k source block and original x/u read-density witnesses; matched-marginal product control on both actual token states. Standalone 1,050 assertions PASS (maximum residual 1.7053025658242404e−13). Full candidate replay 9,905,419 assertions PASS (maximum residual 1.7053025658242404e-13).
