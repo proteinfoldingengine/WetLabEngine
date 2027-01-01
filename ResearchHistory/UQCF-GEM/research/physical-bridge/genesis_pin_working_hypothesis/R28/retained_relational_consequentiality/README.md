@@ -5639,3 +5639,101 @@ Every gate used above, even a source-derived non-discrete phase from §122, pres
 **Premise ledger:** DERIVED: two independent target-valued dark witnesses on actual source sectors, exact common-block receiver compressions; modular nonzero minors plus exact dependencies prove finite three-call stock obstruction in stated library; one-call supremum 1 but unattained, explicit exact nonzero near-perfect regression word and finite enumeration; S-only blindness to the actual cross-label raw phase at all depths of this label-preserving library. CONDITIONAL: supplied coherent access and invocation of the existing phase type on two source projections, original receiver and required ordering, same absorber task. RULED OUT: exact source settlement with ≤3 original U calls in this library; inferring exact settlement from rounded high scores or inferring physical access to the phase from exact anchor settlement alone. NOT_DERIVED: native action, sector-breaking operation, reader custody/access, physical initiation. No novelty or peer acceptance claim.
 
 **Verification:** five inherited writer strengths; independent exact D and D' geometry, compressions on all target coordinate rays, 1,280 full complex actual-vector witness controls for all first/second orientations and fixed phase pairs, 8 explicit modular minors and exact column dependency checks, exact 66,430-word Gaussian-integer enumeration, full-matrix comparison of near-perfect but strictly nonexact actual source. Standalone candidate 10,894 numerical/exact checks PASS, max residual 2.2648549702353193e−14. Full local candidate replay: 7,934,302 assertions PASS, maximum residual 2.2648549702353193e−14.
+
+
+## §125. Existing records can mirror old target events probabilistically, but better anchor settlement weakens alternative event access
+
+2027-01-01 UTC | Independent mathematical continuation; not independently reviewed. The question is no longer how many chosen control calls approximate settlement. Instead, can the old retained relationship carry the action of an actual old sharp event on its original target, without adding a reference or selecting another receiver?
+
+**Source binding.** The older balanced N1 sharp-mirror identity (§74) concerned a specific two-support coherent guard and the original [PR348 event normals and projectors](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py), blob 9ecbd92ccde7c8e60b245d5939551ed02e384ae0. The present test uses the different actual full-rank x/u raw source of [PR365](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py) and its [PR367 original pointer-controlled receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), using the original intact PR342/358 writer from §121. The old Q0,Q1,Q2 are respectively the rank-one projectors onto z,n1,n2, with old complementary P0,P1,P2. No new source ray or sharp event is inserted. We ask for exact equality of *conditional amplitudes* on the actual two-column source, not equality of statistics alone.
+
+### The old source determines a unique mirrored amplitude on its occupied record support
+
+For one original receiver U, take L=I for the actual old unbracketed construction, or the already tested conditional range word L of §123. After U and optional L†, the source column for d has the exact Schmidt-matrix representation
+
+    |Omega_d> = sum_p sqrt(w_(d,p)) |R_(d,p)> tensor v_(d,p),
+    v_(d,p)=U_p n_d,
+    w_(d,d)=1−2w, w_(d,p≠d)=w.
+
+Here the three record basis vectors are the normalized nonzero pointer components of L psi_d, with the same L† restoration applied to them; no extra record is created. They are orthonormal because their original pointer coordinates were orthogonal and L† is unitary. The old label sectors remain orthogonal across d. For L=I the actual wrong-pointer weight is w=kappa. For a common two-sector range word, w=3r/8 as in §123, with r its non-scalar weight. The original receiver rays are not necessarily orthogonal; this expression is a coefficient-matrix representation, not an assumption that v_(d,p) already form an orthogonal Schmidt basis.
+
+Let T_d be the 3 by 3 real matrix with p-th row sqrt(w_(d,p)) v_(d,p)^T in that normalized record basis and original S basis. Then rho_d=T_d†T_d is the actual reduced S state of that column,
+
+    rho_d=(1−2w)|z><z| + w sum_(p≠d) |v_(d,p)><v_(d,p)|.
+
+The convention for T_d is real because the phase of its normalized record vectors includes their amplitudes; the statement is covariant under a change of record basis. No physical relative phase is selected by this algebraic representation. The original rays give exactly
+
+    det rho_x = (1−2w)w²/9,
+    det rho_u = (1−2w)w²/6.
+
+For every 0<w<1/2 both are full rank, and T_d is invertible. On the occupied record span, any operator B_(d,Q) that mirrors the *existing target event Q* on the complete original source column satisfies
+
+    (B_(d,Q) tensor I)|Omega_d> = (I tensor Q)|Omega_d>,
+    B_(d,Q) T_d = T_d Q^T,
+    B_(d,Q)=T_d Q^T T_d^(-1).
+
+It is unique there. Its complementary event action is I−B_(d,Q). On the complete two-column source, use the direct sum on the two orthogonal *existing* record sectors. This construction does not read the source label; it specifies the uniquely required restriction on each occupied source subspace. A common branch operator satisfying both restrictions also reproduces the cross-column amplitudes, not just the diagonal density contributions. The actual mixed raw covariance has full rank on these columns, so this tests coherent source retention rather than a chosen pure representative. We do not assume the direct-sum amplitude is an available physical gate.
+
+### No nontrivial sharp mirror exists for the actual stock source, even if allowed to choose a common sharp Q
+
+For any Hermitian projection Q, the forced mirror is idempotent, but is an **orthogonal** projection if and only if Q commutes with the original target reduced state rho_d (with transpose in general complex coordinates). Indeed self-adjointness of T_d Q^T T_d^(-1) is equivalent, after multiplication by T_d† and T_d, to Q^T commuting with T_d†T_d. In the actual real original coordinates that is [Q,rho_d]=0. A nonorthogonal idempotent is not a trace-nonincreasing branch unless appropriately scaled. This is the full-rank version of the bounded balanced-source calculation of §74.
+
+At stock w=1/24, not only do all three old Q0,Q1,Q2 fail this joint sharpness criterion: the common commutant of rho_x and rho_u consists only of scalar matrices. This statement was tested by an exact nonzero determinant, not a numerical eigenvalue tolerance. Reduce the actual two density matrices at the same split prime 1009 used by original PR367 and §124 (1/sqrt(2)→724, 1/sqrt(3)→386). They reduce to
+
+    rho_x = [[43,995,903],[995,995,995],[903,995,981]],
+    rho_u = [[50,35,14],[35,974,995],[14,995,995]].
+
+The commutation equations [X,rho_x]=[X,rho_u]=0 are linear. Subtract the scalar X_22 I so the bottom-right coordinate is zero; use the first eight row-major entries of X as columns. Stack the nine row-major equations for x then u, using X rho−rho X. The original minor of rows (1,0,2,3,5,4,10,11), zero-based and in that order, has determinant 504 mod 1009, nonzero. Thus their joint commutant has no nonscalar solution over the original coefficient ring's field or over the complex numbers. No nontrivial common sharp target event can be mirrored sharply on both complete old record supports at stock, even if one was permitted to choose a new Q. This is not a claim about every writer strength or unrelated source family.
+
+### A precise probabilistic record-only mirror of both old outcomes is possible, but not deterministic
+
+The old target event need not be replaced by an invented direction. For each old rank-one Q=|v><v|, the forced real mirror in the occupied support is rank one:
+
+    B=a b^T, a=T_d v, b=T_d^(-T) v, b^T a=1.
+    m_d=||B||² = <v|rho_d|v> <v|rho_d^(-1)|v> >= 1.
+
+The two exact target outcome amplitudes are B and I−B. To implement *both* outcomes on the record with the original relative probabilities and original cross-column coherences, allow a single common scalar sqrt(s) multiplying both amplitudes for every occupied input. Then their combined effect is s K_d with
+
+    K_d=B†B+(I−B)†(I−B).
+
+In an orthonormal basis beginning with the range of B, its nontrivial two-dimensional block has B=[[1,beta],[0,0]], |beta|²=m_d−1, and there may be one orthogonal coordinate. Thus the eigenvalues of K_d are 1 and m_d±sqrt(m_d(m_d−1)). A trace-nonincreasing complete accepted operation exists precisely when s K_d<=I on all occupied supports. Hence the exact maximum common success probability of the two-outcome mirror is
+
+    s_max = min_(d=x,u) [1/(m_d+sqrt(m_d(m_d−1)))]
+          = min_(d=x,u) [1−sqrt(1−1/m_d)].
+
+At that scale the positive remaining effect defines a failure Kraus operator sqrt(I−s K) on the occupied record support, if such an instrument is supplied. The accepted pair of operators is one direct sum on the two existing orthogonal record spaces, not a source-label-conditioned read or a separately supplied input ray. On every pure superposition (and any entangled extension) of the original source columns, both successful branches exactly equal the original target branch amplitudes up to one common scalar. Their total accepted probability is s, because the original two target branches have effects summing to I. This proves the sharp upper bound for a common undistorted two-amplitude mirror and constructs its mathematical attaining instrument. Allowing separate scale factors for each label/outcome, or reproducing only some probabilities, would be a different task. **The failure and physical instrument are conditional resources**, not asserted to occur in the original process.
+
+The exact values can be calculated without a numerical inverse fit. Expand v=sum_p c_p v_(d,p) in the original three target rays; then <v|rho_d^(-1)|v>=sum_p c_p²/w_(d,p). Put s2=1/sqrt(2), s3=1/sqrt(3). In p-order (z,x,u) the original expansions are:
+
+| Origin label | v=z | v=n1 | v=n2 |
+|---|---|---|---|
+| x | (0,1,0) | (−s2/s3,1,s2/s3) | (0,0,1) |
+| u | (0,0,1) | (−1,0,2s2) | (0,−1,2s3) |
+
+Writing P_d(v)=<v|rho_d|v>, the resulting pairs (P_d,m_d/P_d) are:
+
+* Q0: x (1−w,1/(1−2w)); u (1−7w/6,1/(1−2w)).
+* Q1: x (1/2,3/w+1/(1−2w)); u ((1−2w)/2,1/w+2/(1−2w)).
+* Q2: x (1/3+(6+2sqrt(2))w/9,1/w); u (1/3−5w/9,1/w+4/[3(1−2w)]).
+
+At the actual stock writer, m_x(Q0)=23/22, m_u(Q0)=137/132; m_x(Q1)=402/11, m_u(Q1)=12. This is exact arithmetic on the source-derived inverse, not an observer's fitted operation. The maximal common success follows from the formulas for the actual original U and the fixed-quarter partial settlement of §123:
+
+| Same original target event | Original w=1/24 | Quarter-phase bracket w=49/1944 |
+|---|---:|---:|
+| Q0, P0 (anchor and complement) | 79.1486% | 83.9197% |
+| Q1, P1 | 1.3776% | 0.8363% |
+| Q2, P2 | 5.7316% | 3.5840% |
+
+The worsening in the other source-derived event mirrors is not a new fitted tradeoff. As w→0 from positive values, the same original exact formulas give
+
+    s_max(Q0) = 1−sqrt(w/(1−w)) → 1,
+    s_max(Q1) ~ w/3 → 0,
+    s_max(Q2) ~ 3w/2 → 0.
+
+The first formula follows since x is the tighter anchor constraint. In Q1, the x inverse term dominates as 3/w with probability 1/2; in Q2 both leading products are 1/(3w). The common two-branch mirror probability tends to zero for the two alternative old event normals, even though the anchor restoration score from §123 tends to one. At exactly w=0 the target S is the pure anchor z for each label. Q1 or Q2 changes that ray to a nonparallel direction, and no record-only operation can reproduce the branch amplitude on S; the full-rank mirror formula no longer applies. Q0 becomes the trivial record identity branch. This boundary is not an assumed resource loss or external clock. It follows from the old target rays and state amplitudes.
+
+**Scientific interpretation.** A relationship can carry the exact *conditional amplitude* needed to reproduce a known old event, but being able to calculate it is not the same as having an admissible deterministic physical operation. On the actual old source, improving settlement onto one geometric relation can reduce the ability of its existing record to reproduce other old relations. Information is globally preserved by the coherent bracket and the exact sharp source events remain mathematically defined, yet the usable mirror of the alternatives becomes vanishingly unlikely. This is a concrete distinction between preservation, geometrical alignment and consequential accessibility. This construction does not claim old S reads can themselves see the raw x/u relative phase: §124's source-label sector proof still applies to these label-preserving operations. Nor is a conditional accepted mirror a proof of native initiation.
+
+**Premise ledger:** DERIVED: exact source-bound unique mirror of each original target event on current occupied record support; full-rank post-U geometry; necessary/sufficient sharpness condition; modular proof of trivial common commutant at stock, matching exact bound for probabilistic common two-outcome mirror; exact inverse coefficients and tradeoff in the old restoration limit. CONDITIONAL: original full writer custody and U, optional original fixed-phase bracket, access to coherent occupied record, physically invoking the constructed scaled amplitudes and complement, original event task. RULED OUT: deterministic, nontrivial common sharp mirror on the stock x/u source for undistorted amplitude equality; greater anchor settlement necessarily improves alternative event accessibility. NOT_DERIVED: existence of a native caller for the mirror instrument, failure routing, physically compelled event, source-phase access at S, fundamental physical law. No independent review.
+
+**Verification:** exact source-ray decompositions and Schmidt determinant identities, five inherited strength values, original/quarter/small-residual cases, 90 actual amplitude-mirror controls for original Q0/Q1/Q2 and complements plus oblique norm and complete instrument spectral invariants, stock and small-leakage controls, exact modular common commutant determinant. Standalone candidate 3,344 numerical and exact checks PASS (maximum near-check residual 2.842170943040401e−14; the oblique determinant diagnostic separately uses relative tolerance 1e−6 because direct determinant subtraction is ill-conditioned). Full local candidate replay 7,937,646 assertions PASS, maximum residual 2.842170943040401e−14.
