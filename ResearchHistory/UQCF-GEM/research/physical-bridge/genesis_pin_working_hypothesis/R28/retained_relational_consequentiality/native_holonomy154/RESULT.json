@@ -1,0 +1,281 @@
+{
+  "direct_control": {
+    "commutant_dims": [
+      9,
+      3
+    ],
+    "paths": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0
+      ]
+    ]
+  },
+  "scan": [
+    {
+      "closed": 2,
+      "collisions": 0,
+      "depth": 2,
+      "keys": 2,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 0
+    },
+    {
+      "closed": 2,
+      "collisions": 0,
+      "depth": 3,
+      "keys": 2,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 0
+    },
+    {
+      "closed": 6,
+      "collisions": 0,
+      "depth": 4,
+      "keys": 6,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 0
+    },
+    {
+      "closed": 10,
+      "collisions": 0,
+      "depth": 5,
+      "keys": 10,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 0
+    },
+    {
+      "closed": 22,
+      "collisions": 1,
+      "depth": 6,
+      "keys": 21,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 0
+    },
+    {
+      "closed": 42,
+      "collisions": 2,
+      "depth": 7,
+      "keys": 40,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 0
+    },
+    {
+      "closed": 86,
+      "collisions": 7,
+      "depth": 8,
+      "keys": 79,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 0
+    },
+    {
+      "closed": 170,
+      "collisions": 17,
+      "depth": 9,
+      "keys": 153,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 1
+    },
+    {
+      "closed": 342,
+      "collisions": 43,
+      "depth": 10,
+      "keys": 299,
+      "new_commutant_collisions": 2,
+      "new_residue_collisions": 2
+    },
+    {
+      "closed": 682,
+      "collisions": 103,
+      "depth": 11,
+      "keys": 579,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 9
+    },
+    {
+      "closed": 1366,
+      "collisions": 237,
+      "depth": 12,
+      "keys": 1129,
+      "new_commutant_collisions": 20,
+      "new_residue_collisions": 20
+    },
+    {
+      "closed": 2730,
+      "collisions": 542,
+      "depth": 13,
+      "keys": 2188,
+      "new_commutant_collisions": 0,
+      "new_residue_collisions": 56
+    },
+    {
+      "closed": 5462,
+      "collisions": 1205,
+      "depth": 14,
+      "keys": 4257,
+      "new_commutant_collisions": 124,
+      "new_residue_collisions": 126
+    }
+  ],
+  "scope": "matched supplied histories; equal selected CP maps; Kato loop and conditional commutant are computed from words, no availability or invocation derived",
+  "source_blobs": {
+    "branch_order": "6f089b7ff2e64a78abed41bf78af42c6307a8f82",
+    "closure_descent": "b9d4f093c7bf84e2c6f94d9694972adeca1fa070",
+    "predictive_consumer": "9ecbd92ccde7c8e60b245d5939551ed02e384ae0",
+    "subspace_holonomy": "b98ed71c7faa01a501c6de62b269d4b5ff2645c5"
+  },
+  "witnesses": [
+    {
+      "branch_density_error": 3.040470972244059e-16,
+      "branch_probability_error": 0.0,
+      "common_amplitude": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "5/36",
+        "-8/27",
+        "0",
+        "-1/9",
+        "10/27"
+      ],
+      "common_density": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1249/2993",
+        "-20/41",
+        "0",
+        "-20/41",
+        "1744/2993"
+      ],
+      "common_success_weight": "2993/34992",
+      "commutant_dimensions": [
+        9,
+        3
+      ],
+      "noncentrality": [
+        1.864456080109082e-15,
+        0.7071067811865471
+      ],
+      "pinched_probe_gap": 0.707106781186548,
+      "polar_unitary_gap": 2.952546240158549e-15,
+      "winding_residues": [
+        0,
+        2
+      ],
+      "words": [
+        [
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "branch_density_error": 1.1188630228279524e-16,
+      "branch_probability_error": 2.7755575615628914e-17,
+      "common_amplitude": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "5/36",
+        "-1/9",
+        "0",
+        "-8/27",
+        "10/27"
+      ],
+      "common_density": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "9/73",
+        "-960/2993",
+        "0",
+        "-960/2993",
+        "64/73"
+      ],
+      "common_success_weight": "2993/34992",
+      "commutant_dimensions": [
+        9,
+        3
+      ],
+      "noncentrality": [
+        1.9543942878466166e-15,
+        0.7071067811865461
+      ],
+      "pinched_probe_gap": 0.7071067811865462,
+      "polar_unitary_gap": 1.167055121521967e-15,
+      "winding_residues": [
+        0,
+        22
+      ],
+      "words": [
+        [
+          0,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      ]
+    }
+  ]
+}
