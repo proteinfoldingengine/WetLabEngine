@@ -1,0 +1,188 @@
+{
+  "exact_replay": [
+    {
+      "coarse_n": 3,
+      "distinct_endpoint_obstruction_matrices": 1,
+      "distinct_full_flags": 24,
+      "distinct_intermediate_and_final_carriers": 15,
+      "fine_n": 7,
+      "orders": 24
+    },
+    {
+      "coarse_n": 3,
+      "distinct_endpoint_obstruction_matrices": 1,
+      "distinct_full_flags": 6,
+      "distinct_intermediate_and_final_carriers": 7,
+      "fine_n": 6,
+      "orders": 6
+    },
+    {
+      "coarse_n": 4,
+      "distinct_endpoint_obstruction_matrices": 1,
+      "distinct_full_flags": 6,
+      "distinct_intermediate_and_final_carriers": 7,
+      "fine_n": 7,
+      "orders": 6
+    },
+    {
+      "coarse_n": 5,
+      "distinct_endpoint_obstruction_matrices": 1,
+      "distinct_full_flags": 2,
+      "distinct_intermediate_and_final_carriers": 3,
+      "fine_n": 7,
+      "orders": 2
+    }
+  ],
+  "interpretation": "The rank test is determined by the kernel dimension, not actual retained source values; final obstruction and pushforward forget order. Positive source twins are algebraic controls, not physical preparations.",
+  "original_gate": {
+    "all_valid": true,
+    "metrics": {
+      "descending_stages": 4,
+      "history_retaining_stages": 8,
+      "stages": 12
+    },
+    "records": [
+      {
+        "descends_to_new_grade": true,
+        "fine_count": 7,
+        "fixture": 1,
+        "kernel_dim": 1,
+        "obstruction_rank_on_kernel": 1,
+        "obstruction_rank_on_previous_kernel": 0,
+        "previous_kernel_dim": 0,
+        "retained_count": 6,
+        "stage": 1
+      },
+      {
+        "descends_to_new_grade": false,
+        "fine_count": 7,
+        "fixture": 1,
+        "kernel_dim": 2,
+        "obstruction_rank_on_kernel": 2,
+        "obstruction_rank_on_previous_kernel": 1,
+        "previous_kernel_dim": 1,
+        "retained_count": 5,
+        "stage": 2
+      },
+      {
+        "descends_to_new_grade": false,
+        "fine_count": 7,
+        "fixture": 1,
+        "kernel_dim": 3,
+        "obstruction_rank_on_kernel": 3,
+        "obstruction_rank_on_previous_kernel": 2,
+        "previous_kernel_dim": 2,
+        "retained_count": 4,
+        "stage": 3
+      },
+      {
+        "descends_to_new_grade": false,
+        "fine_count": 7,
+        "fixture": 1,
+        "kernel_dim": 4,
+        "obstruction_rank_on_kernel": 4,
+        "obstruction_rank_on_previous_kernel": 3,
+        "previous_kernel_dim": 3,
+        "retained_count": 3,
+        "stage": 4
+      },
+      {
+        "descends_to_new_grade": true,
+        "fine_count": 6,
+        "fixture": 2,
+        "kernel_dim": 1,
+        "obstruction_rank_on_kernel": 1,
+        "obstruction_rank_on_previous_kernel": 0,
+        "previous_kernel_dim": 0,
+        "retained_count": 5,
+        "stage": 1
+      },
+      {
+        "descends_to_new_grade": false,
+        "fine_count": 6,
+        "fixture": 2,
+        "kernel_dim": 2,
+        "obstruction_rank_on_kernel": 2,
+        "obstruction_rank_on_previous_kernel": 1,
+        "previous_kernel_dim": 1,
+        "retained_count": 4,
+        "stage": 2
+      },
+      {
+        "descends_to_new_grade": false,
+        "fine_count": 6,
+        "fixture": 2,
+        "kernel_dim": 3,
+        "obstruction_rank_on_kernel": 3,
+        "obstruction_rank_on_previous_kernel": 2,
+        "previous_kernel_dim": 2,
+        "retained_count": 3,
+        "stage": 3
+      },
+      {
+        "descends_to_new_grade": true,
+        "fine_count": 7,
+        "fixture": 3,
+        "kernel_dim": 1,
+        "obstruction_rank_on_kernel": 1,
+        "obstruction_rank_on_previous_kernel": 0,
+        "previous_kernel_dim": 0,
+        "retained_count": 6,
+        "stage": 1
+      },
+      {
+        "descends_to_new_grade": false,
+        "fine_count": 7,
+        "fixture": 3,
+        "kernel_dim": 2,
+        "obstruction_rank_on_kernel": 2,
+        "obstruction_rank_on_previous_kernel": 1,
+        "previous_kernel_dim": 1,
+        "retained_count": 5,
+        "stage": 2
+      },
+      {
+        "descends_to_new_grade": false,
+        "fine_count": 7,
+        "fixture": 3,
+        "kernel_dim": 3,
+        "obstruction_rank_on_kernel": 3,
+        "obstruction_rank_on_previous_kernel": 2,
+        "previous_kernel_dim": 2,
+        "retained_count": 4,
+        "stage": 3
+      },
+      {
+        "descends_to_new_grade": true,
+        "fine_count": 7,
+        "fixture": 4,
+        "kernel_dim": 1,
+        "obstruction_rank_on_kernel": 1,
+        "obstruction_rank_on_previous_kernel": 0,
+        "previous_kernel_dim": 0,
+        "retained_count": 6,
+        "stage": 1
+      },
+      {
+        "descends_to_new_grade": false,
+        "fine_count": 7,
+        "fixture": 4,
+        "kernel_dim": 2,
+        "obstruction_rank_on_kernel": 2,
+        "obstruction_rank_on_previous_kernel": 1,
+        "previous_kernel_dim": 1,
+        "retained_count": 5,
+        "stage": 2
+      }
+    ],
+    "scope": "Intrinsic full-fine obstruction QG_f on nested pruning kernels; retained-boundary theorem unchanged.",
+    "verdict": "OBSTRUCTION_RETAINS_PRIOR_GRADE_HISTORY",
+    "version": "16.15F"
+  },
+  "source_blobs": {
+    "gate": "8b0ebe14f073437f3f5f97c3e750aa09fc86531a",
+    "pc": "94d946dfc5fb5aa150834a807eb35c29b3133604"
+  },
+  "total_histories": 38,
+  "total_path_stages": 136
+}
