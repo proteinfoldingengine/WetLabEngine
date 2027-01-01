@@ -5081,4 +5081,95 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.originalRecordVisibility=report;
 }
 
+
+ // §119: original PR348 absorber boundary forces coherent factorization, not occurrence; PR365 writer gives rank-six reset obstruction.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I2=id(2),I3=id(3),I9=id(9),E=(i,j)=>out(I3[i],I3[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ tr=M=>M.reduce((s,r,i)=>add(s,r[i]),C()),norm2=X=>X.flat().reduce((s,z)=>s+dot(z,z),0),
+ tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ inner=(a,b)=>a.reduce((s,v,i)=>add(s,mul(conj(v),b[i])),C()),act=(U,X)=>mMul(mMul(U,X),dag(U)),
+ adj=A=>A[0].map((_,j)=>A.map(r=>conj(r[j]))),mulR=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ ptrP=M=>I3.map((r,i)=>r.map((v,j)=>[0,1,2].reduce((s,k)=>add(s,M[3*k+i][3*k+j]),C()))),
+ ptrS=M=>I3.map((r,i)=>r.map((v,j)=>[0,1,2].reduce((s,k)=>add(s,M[3*i+k][3*j+k]),C()))),
+ z=I3[0],x=I3[1],u=I3[2],s2=1/Math.sqrt(2),s3=1/Math.sqrt(3),n1=[C(s2),C(s2),C()],n2=[C(s3),C(s3),C(s3)],
+ Az=[[s2,s2,0],[-s2,s2,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[s3,s3,s3],[-s3,(1+s3)/2,(s3-1)/2],[-s3,(s3-1)/2,(1+s3)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],U=blocks.map((v,j)=>tens(E(j,j),v)).reduce(mAdd),T=[[s2,0],[0,s3],[-.5,-1/3]].map(r=>r.map(v=>C(v))),
+ M=[[.5,-1/3],[0,2/3]].map(r=>r.map(v=>C(v))),
+ H=mulR(adj(T),T),det=H[0][0][0]*H[1][1][0]-H[0][1][0]*H[1][0][0],rt=Math.sqrt(det),
+ sqrtH=mSc(mAdd(H,mSc(I2,rt)),1/Math.sqrt(tr(H)[0]+2*rt)),
+ inv2=A=>{let d=A[0][0][0]*A[1][1][0]-A[0][1][0]*A[1][0][0];return mSc([[A[1][1],sc(A[0][1],-1)],[sc(A[1][0],-1),A[0][0]]],1/d)},R=mulR(T,inv2(sqrtH)),
+ lift=(R,rays)=>R.flatMap((r,k)=>rays[k].map(v=>r.map(w=>mul(v,w)))),
+ raw=lift(R,[n1,n2,z]),settled=lift(R,[z,z,z]),phaseDiag=a=>I3.map((r,i)=>r.map(v=>mul(v,C(Math.cos(a[i]),Math.sin(a[i]))))),
+ report={closureControls:0,phaseControls:0,rankControls:0,stock:{}};
+ nearM(H,mSub(I2,mMul(dag(M),M)),'original PR348 defect exact');
+ nearM(mMul(sqrtH,sqrtH),H,'positive square root of actual defect');
+ nearM(mulR(adj(R),R),I2,'actual normalized defect pointer encoding isometry');
+ nearM(mulR(adj(raw),raw),I2,'raw loss pointer-carrier coherent encoding already isometry');
+ nearM(mulR(U,raw),settled,'archived canonical controlled transport settles original rays exactly');
+ let chi=[C(Math.sqrt(3/11)),C(Math.sqrt(2/11)),C(Math.sqrt(6/11))];
+ nearM(mulR(R,adj(R)),mSub(I3,out(chi,chi)),'no externally prescribed pointer two-plane');
+ for(let step=0;step<12;step++){let D=phaseDiag([step*.2,step*.37,-step*.11]),r=mulR(D,R),V=lift(r,[z,z,z]);
+  nearM(mulR(adj(V),V),I2,'same exact absorber with arbitrary relative output record phases');
+  for(let i=0;i<2;i++)for(let j=0;j<2;j++){
+   let e=out(I2[i],I2[j]),a=mulR(mulR(raw,e),adj(raw)),b=mulR(mulR(V,e),adj(V)),w=mulR(mulR(r,e),adj(r));
+   nearM(ptrP(b),mSc(E(0,0),+(i===j)),'entire loss effect in old anchor output when settled');
+   nearM(ptrS(b),w,'coherent original logical defect entirely in old pointer when settled');
+   for(let p=0;p<3;p++)near(ptrS(a)[p][p][0],w[p][p][0],'all label effects preserved independent of record phases');
+   report.closureControls++;
+  }
+  if(step>0)test(norm2(mSub(mulR(r,adj(r)),mulR(R,adj(R))))>1e-7,'arbitrary phase does change actual pointer output support in supplied coordinates');
+  report.phaseControls++;
+ }
+ // Source label probabilities alone do not require alignment: identity preserves all, yet raw carrier isn't anchor.
+ let rhoLogical=mSc(I2,.5),rawC=mulR(mulR(raw,rhoLogical),adj(raw)),settledC=mulR(mulR(settled,rhoLogical),adj(settled));
+ near(tr(rawC)[0],1,'raw defect global state normalized');near(tr(settledC)[0],1,'settled defect global state normalized');
+ test(ptrP(rawC)[0][0][0]<1,'global preservation and all label weights allow unaligned raw state');
+ // Actual PR365 selected x,u raw pair.
+ let a=tk(x,n2),b=tk(u,z),O=out(a,b),co=-Math.sqrt(12)/14,
+ rho=mAdd(mAdd(mSc(out(a,a),9/14),mSc(out(b,b),5/14)),mSc(mAdd(O,dag(O)),co)),
+ src=ptrP(rho),p0=(1-Math.sqrt(19)/7)/2;
+ near(tr(src)[0],1,'old target density trace');
+ near(norm2(src),34/49,'old target density purity from source Gram');
+ const kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12;
+ for(let eta of [.25,.5,.75,1]){
+  let k=kap(eta),l=1-3*k,after=mAdd(mSc(rho,l),mSc(tens(I3,src),k)),
+      orig=act(U,after),mu=(1+Math.sqrt(19)/7)/2,gap=3*k*p0,
+      pAnchor=ptrP(orig)[0][0][0];
+  near(tr(after)[0],1,'actual unread write preserves trace');
+  // Spectrum of src on the n2,z plane is (mu,1-mu); support derived by Gram projection.
+  let plane=mAdd(E(0,0),out([C(),C(s2),C(s2)],[C(),C(s2),C(s2)])),S6=tens(I3,plane);
+  nearM(mMul(mMul(S6,after),S6),after,'old weak writer output support contained in exactly six-dimensional product space');
+  near(norm2(src),mu*mu+p0*p0,'exact two target-support eigenvalues');
+  // Positivity: lower bound k*p0 times support; check PSD by shifted source matrix on its 2D plane.
+  let srcLo=mSub(src,mSc(plane,p0)),v=[C(),C(s2),C(s2)],B=[[inner(z,mv(srcLo,z)),inner(z,mv(srcLo,v))],[inner(v,mv(srcLo,z)),inner(v,mv(srcLo,v))]];
+  test(B[0][0][0]>=-1e-12&&B[1][1][0]>=-1e-12,'source spectral lower bound nonnegative');
+  near(B[0][0][0]*B[1][1][0]-dot(B[0][1],B[0][1]),0,'source lower bound exact minimum eigenvalue');
+  test(k*p0>0,'rank six strict bound for every nonzero strength');
+  test(pAnchor<=1-gap+1e-12,'actual controlled unitary cannot reset complete post-writer carrier');
+  // Original offdiagonal residuals under arbitrary controlled target overlap theta; exact increase condition.
+  for(let theta of [0,.1,.4,Math.acos(s3),1.2,Math.PI/2]){
+   let r=[C(Math.cos(theta)),C(Math.sin(theta)),C()],v=mSc(tens(E(1,2),out(r,z)),l);
+   let old=1/7,now=Math.abs(co)*Math.hypot(...ptrS(v)[1][2]);
+   near(now,Math.abs(co)*l*Math.cos(theta),'pointer contrast depends only on actual relative target overlap');
+   test((now>old+1e-12)===(l*Math.cos(theta)>s3+1e-12),'sharp alignment threshold');
+  }
+  let opt=0;
+  for(let p=0;p<3;p++){
+   let a=9/14*(k+(p===1?l:0)),b=5/14*(k+(p===2?l:0)),bp=I3.map((r,i)=>r.map((v,j)=>after[3*p+i][3*p+j])),ev=(a+b+Math.sqrt((a-b)**2+4*a*b/3))/2,small=a+b-ev;
+   nearM(bp,mAdd(mSc(out(n2,n2),a),mSc(E(0,0),b)),'actual pointer block equals two known target rays');
+   near(ev+small,tr(bp)[0],'two-block eigenvalues sum to trace');near(ev*ev+small*small,norm2(bp),'two-block eigenvalues squared sum');
+   opt+=ev;
+  }
+  test(pAnchor<=opt+1e-12&&opt<=1-gap+1e-12,'controlled reset bound tight over arbitrary target rotations and respects global rank bound');
+  if(eta===.5){near(pAnchor,1927/2016,'original controlled anchor weight exact rational');report.stock={rank:6,carrierAnchorWeight:pAnchor,controlledMaximum:opt,controlledMiss:1-opt,guaranteedMiss:gap,witnessThreshold:s3/l,initialTargetOverlap:s3};}
+  report.rankControls++;
+ }
+ counts.archivedResetCompatibility=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
