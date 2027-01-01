@@ -5425,4 +5425,107 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedMatchedProjectorPhases=report;
 }
 
+
+// §123: original fixed quarter-phase pair improves the actual one-receiver-call
+// full-code anchor overlap, but one or two old receiver calls cannot settle exactly.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ nearV=(a,b,msg)=>a.forEach((v,j)=>{near(v[0],b[j][0],msg);near(v[1],b[j][1],msg)}),
+ I3=id(3),I9=id(9),I27=id(27),E=(i,j)=>out(I3[i],I3[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ adj=A=>A[0].map((_,j)=>A.map(r=>conj(r[j]))),mulR=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),norm=v=>v.reduce((s,x)=>s+dot(x,x),0),
+ inner=(a,b)=>a.reduce((s,x,j)=>add(s,mul(conj(x),b[j])),C()),norm2=M=>M.flat().reduce((s,v)=>s+dot(v,v),0),
+ z=I3[0],s2=1/Math.sqrt(2),s3=1/Math.sqrt(3),n1=[C(s2),C(s2),C()],n2=[C(s3),C(s3),C(s3)],
+ Az=[[s2,s2,0],[-s2,s2,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[s3,s3,s3],[-s3,(1+s3)/2,(s3-1)/2],[-s3,(s3-1)/2,(1+s3)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],oldPS=blocks.map((m,i)=>tens(E(i,i),m)).reduce(mAdd),U=tens(I9,oldPS),
+ Z=tens(I27,mSub(I3,mSc(E(0,0),2))),rawRays=[n1,n2,z],
+ scalar=Array.from({length:9},(_,i)=>C(i%4===0?s3:0)),A=tens(out(scalar,scalar),I3),
+ kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ phase=(P,w)=>mAdd(I27,times(P,add(w,C(-1)))),
+ dec=n=>[Math.floor(n/9),Math.floor(n/3)%3,n%3],ix=(i,j,p)=>9*i+3*j+p,
+ plus=(a,b)=>a.map((v,i)=>add(v,b[i])),minus=(a,b)=>a.map((v,i)=>add(v,sc(b[i],-1))),
+ subspaceRead=(v,d)=>I3.map((_,j)=>d.reduce((s,x,k)=>add(s,mul(conj(x),v[k*3+j])),C())),
+ anchor=v=>v.filter((_,i)=>i%3===0).reduce((s,x)=>s+dot(x,x),0),
+ report={strengthCases:0,oneCallControls:0,intertwinerControls:0,orientationControls:0,stock:{}};
+ nearM(mMul(mMul(Z,U),Z),dag(U),'old anchor reverses receiver orientation');
+ for(let eta of [.125,.25,.5,.75,1]){
+  let k=kap(eta),h=Math.sqrt(k),b=(Math.sqrt(3-8*k)-h)/3,p=1-8*k/3,q=1-p,
+   V=I27.map((r,v)=>{let [i,j,p]=dec(v);return I3[0].map((_,d)=>C(h*+(i===d&&j===p)+b*+(i===j&&p===d)))}),
+   psi=adj(V).map(r=>r.map(conj)),Pi=mulR(V,adj(V)),B=mSc(mulR(A,V),1/Math.sqrt(p)),Ci=mSc(mulR(mSub(I27,A),V),1/Math.sqrt(q)),
+   Bv=adj(B).map(r=>r.map(conj)),Cv=adj(Ci).map(r=>r.map(conj)),
+   wanted=psi.map(v=>tk(v,z)),input=psi.map((v,d)=>tk(v,rawRays[d])),
+   hit=(a,b)=>dot(inner(a,b),inner(a,b));
+  near(k/q,3/8,'source offdiagonal intensity per wrong pointer coordinate');
+  let table=[];
+  for(let root of [C(1),C(0,1),C(-1),C(0,-1)]){
+   let L=mMul(phase(Pi,root),phase(A,root)),Lp=tens(L,I3),back=dag(Lp),leak=q*(1-2*p*(1-root[0]))**2,w=3*leak/8;
+   let marg=[],joint=[],ampl=[];
+   for(let d=0;d<3;d++){
+    let first=mv(Lp,input[d]),result=mv(back,mv(U,first)),
+      c=inner(Cv[d],mv(L,psi[d])),
+      expectedAnchor=1-w*[5/6,1,7/6][d],
+      expectedAmp=1-w*[2-Math.sqrt(2/3)-s2,2-Math.sqrt(2/3)-s3,2-s2-s3][d];
+    near(dot(c,c),leak,'exact deviation of equal two-pulse sequence from scalar range');
+    near(anchor(result),expectedAnchor,'one-call exact S anchor probability');
+    nearV([inner(wanted[d],result)],[C(expectedAmp)],'one-call exact returned old code and anchor amplitude');
+    near(norm(result),1,'coherent whole-source norm remains one');
+    for(let j=0;j<3;j++)if(j!==d)nearV([inner(wanted[j],result)],[C()],'no incorrect returned source labels');
+    marg.push(anchor(result));joint.push(hit(wanted[d],result));ampl.push(expectedAmp);
+    report.oneCallControls++;
+   }
+   const weighted=v=>9/14*v[1]+5/14*v[2],jointRaw=weighted(joint),anchorRaw=weighted(marg);
+   near(anchorRaw,1-89*leak/224,'old raw x/u mixture exact anchor weight');
+   table.push({phase:root,leak,anchorRaw,jointRaw,crossAmplitude:ampl[1]*ampl[2]});
+  }
+  // Difference witnesses in the joint orthogonal complement of BOTH old ranges.
+  // Each witness has only two equal-amplitude wrong-pointer coordinates in one old source label sector.
+  for(let d of [1,2]){
+   let wrong=[0,1,2].filter(j=>j!==d),w=I27[0].map((_,i)=>C(i===ix(d,wrong[0],wrong[0])?s2:i===ix(d,wrong[1],wrong[1])?-s2:0));
+   near(norm(w),1,'old dark coordinate-difference witness normalized');
+   near(norm(mv(A,w)),0,'dark witness orthogonal scalar range');near(norm(mv(Pi,w)),0,'dark witness orthogonal intact range');
+   for(let root of [C(1),C(0,1),C(-1),C(0,-1)]){
+    nearV(mv(phase(A,root),w),w,'all fixed scalar phases leave dark witness unchanged');
+    nearV(mv(phase(Pi,root),w),w,'all fixed intact phases leave dark witness unchanged');
+   }
+   for(let sigma of [1,-1]){
+    let bb= sigma===1?blocks:blocks.map(dag),us=sigma===1?U:dag(U),
+      f=minus(mv(bb[wrong[0]],rawRays[d]),mv(bb[wrong[1]],rawRays[d])),
+      fB=subspaceRead(mv(us,tk(Bv[d],rawRays[d])),w),
+      fC=subspaceRead(mv(us,tk(Cv[d],rawRays[d])),w),factor=h/Math.sqrt(2*q);
+    nearV(fB,[C(),C(),C()],'scalar sector carries no wrong-coordinate difference');
+    nearV(fC,f.map(v=>sc(v,factor)),'first receiver call creates exact dark witness coefficient');
+    for(let tau of [1,-1]){
+     let ub=tau===1?dag(U):U,invb=tau===1?blocks.map(dag):blocks,
+      g=minus(mv(invb[wrong[0]],z),mv(invb[wrong[1]],z)),
+      gB=subspaceRead(mv(ub,tk(Bv[d],z)),w),
+      gC=subspaceRead(mv(ub,tk(Cv[d],z)),w);
+     nearV(gB,[C(),C(),C()],'inverse last call scalar sector has zero witness');
+     nearV(gC,g.map(v=>sc(v,factor)),'inverse last receiver call exact dark witness coefficient');
+     let det=mul(f[0],g[1]);det=add(det,sc(mul(f[1],g[0]),-1));
+     if(d===2&&sigma===tau){near(det[0],2*sigma*(s2-s3)**2,'same orientations incompatible dark witness on u source');test(Math.abs(det[0])>1e-4,'same orientations cannot cancel without exact scalar exposure');report.orientationControls++;}
+     if(d===1&&sigma===-tau){near(det[0],-2*s3*(1-s2),'opposite orientations incompatible dark witness on x source');test(Math.abs(det[0])>1e-4,'opposite orientations cannot cancel without exact scalar exposure');report.orientationControls++;}
+     // Intervening arbitrary complex phases cannot alter projection on dark witness.
+     let y=mv(us,tk(Cv[d],rawRays[d])),mid=tens(mMul(phase(Pi,C(0,1)),phase(A,C(-1))),I3);
+     nearV(subspaceRead(mv(mid,y),w),subspaceRead(y,w),'intervening range phases leave exact target-valued dark witness unchanged');
+     report.intertwinerControls++;
+    }
+   }
+  }
+  if(eta===.5){
+   near(table[0].anchorRaw,1927/2016,'unchanged one-call original anchor');
+   near(table[1].leak,49/729,'exact stock quarter phase residual');
+   near(table[1].anchorRaw,1-89*49/(224*729),'quarter phase anchor exact stock');
+   near(table[1].anchorRaw,table[3].anchorRaw,'both quarter roots same anchor');
+   test(table[1].jointRaw>table[0].jointRaw,'actual original full-code target improves using old fixed phase type');
+   report.stock=table;
+  }
+  report.strengthCases++;
+ }
+ counts.archivedTwoCallDarkWitness=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
