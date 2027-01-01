@@ -1,0 +1,613 @@
+{
+  "attenuation_controls": [
+    {
+      "distance": 2.129883156657538e-15,
+      "max_read_gap": 1.9137539414306565e-15,
+      "t": 0.0
+    },
+    {
+      "distance": 0.2500000000000008,
+      "max_read_gap": 1.925249224461522e-15,
+      "t": 0.25
+    },
+    {
+      "distance": 0.5000000000000004,
+      "max_read_gap": 1.9211149813493975e-15,
+      "t": 0.5
+    },
+    {
+      "distance": 0.7500000000000004,
+      "max_read_gap": 1.9215594372325025e-15,
+      "t": 0.75
+    },
+    {
+      "distance": 0.9999999999999998,
+      "max_read_gap": 1.938816749570278e-15,
+      "t": 1.0
+    }
+  ],
+  "cases": [
+    {
+      "context": "ROOT",
+      "descendant": "A1=0",
+      "descendant_flags": 8,
+      "event": "A1",
+      "intertwining_choi_error": 4.377659137354497e-16,
+      "outcome": 0
+    },
+    {
+      "context": "ROOT",
+      "descendant": "A1=1",
+      "descendant_flags": 8,
+      "event": "A1",
+      "intertwining_choi_error": 5.570822767885908e-16,
+      "outcome": 1
+    },
+    {
+      "context": "ROOT",
+      "descendant": "B1=0",
+      "descendant_flags": 8,
+      "event": "B1",
+      "intertwining_choi_error": 1.439972555042909e-16,
+      "outcome": 0
+    },
+    {
+      "context": "ROOT",
+      "descendant": "B1=1",
+      "descendant_flags": 8,
+      "event": "B1",
+      "intertwining_choi_error": 1.4992336554623003e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0",
+      "descendant": "A1=0|A2=0",
+      "descendant_flags": 4,
+      "event": "A2",
+      "intertwining_choi_error": 2.1008343406899602e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0",
+      "descendant": "A1=0|A2=1",
+      "descendant_flags": 4,
+      "event": "A2",
+      "intertwining_choi_error": 2.0121337221704943e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0",
+      "descendant": "A1=0|B1=0",
+      "descendant_flags": 4,
+      "event": "B1",
+      "intertwining_choi_error": 1.4257777552723656e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0",
+      "descendant": "A1=0|B1=1",
+      "descendant_flags": 4,
+      "event": "B1",
+      "intertwining_choi_error": 2.398009417425661e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|A2=0",
+      "descendant": "A1=0|A2=0|B1=0",
+      "descendant_flags": 2,
+      "event": "B1",
+      "intertwining_choi_error": 1.7989054434940842e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|A2=0",
+      "descendant": "A1=0|A2=0|B1=1",
+      "descendant_flags": 2,
+      "event": "B1",
+      "intertwining_choi_error": 1.9659256906800937e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|A2=0|B1=0",
+      "descendant": "A1=0|A2=0|B1=0|B2=0",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.0832455991052367e-15,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|A2=0|B1=0",
+      "descendant": "A1=0|A2=0|B1=0|B2=1",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.264707671192855e-15,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|A2=0|B1=1",
+      "descendant": "A1=0|A2=0|B1=1|B2=0",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.083204400259383e-15,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|A2=0|B1=1",
+      "descendant": "A1=0|A2=0|B1=1|B2=1",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.1181972851902936e-15,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|A2=1",
+      "descendant": "A1=0|A2=1|B1=0",
+      "descendant_flags": 2,
+      "event": "B1",
+      "intertwining_choi_error": 1.7989054434940842e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|A2=1",
+      "descendant": "A1=0|A2=1|B1=1",
+      "descendant_flags": 2,
+      "event": "B1",
+      "intertwining_choi_error": 1.9659256906800937e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|A2=1|B1=0",
+      "descendant": "A1=0|A2=1|B1=0|B2=0",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.0832455991052367e-15,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|A2=1|B1=0",
+      "descendant": "A1=0|A2=1|B1=0|B2=1",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.264707671192855e-15,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|A2=1|B1=1",
+      "descendant": "A1=0|A2=1|B1=1|B2=0",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.083204400259383e-15,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|A2=1|B1=1",
+      "descendant": "A1=0|A2=1|B1=1|B2=1",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.1181972851902936e-15,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1",
+      "descendant": "A1=1|A2=0",
+      "descendant_flags": 4,
+      "event": "A2",
+      "intertwining_choi_error": 1.8403169751260742e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1",
+      "descendant": "A1=1|A2=1",
+      "descendant_flags": 4,
+      "event": "A2",
+      "intertwining_choi_error": 1.6566329193464113e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1",
+      "descendant": "A1=1|B1=0",
+      "descendant_flags": 4,
+      "event": "B1",
+      "intertwining_choi_error": 1.6553591254814326e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1",
+      "descendant": "A1=1|B1=1",
+      "descendant_flags": 4,
+      "event": "B1",
+      "intertwining_choi_error": 1.6985183190955897e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|A2=0",
+      "descendant": "A1=1|A2=0|B1=0",
+      "descendant_flags": 2,
+      "event": "B1",
+      "intertwining_choi_error": 1.6502116458941538e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|A2=0",
+      "descendant": "A1=1|A2=0|B1=1",
+      "descendant_flags": 2,
+      "event": "B1",
+      "intertwining_choi_error": 1.5284763060385748e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|A2=0|B1=0",
+      "descendant": "A1=1|A2=0|B1=0|B2=0",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.1476326520886708e-15,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|A2=0|B1=0",
+      "descendant": "A1=1|A2=0|B1=0|B2=1",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.280358575133201e-15,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|A2=0|B1=1",
+      "descendant": "A1=1|A2=0|B1=1|B2=0",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.1476356272284209e-15,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|A2=0|B1=1",
+      "descendant": "A1=1|A2=0|B1=1|B2=1",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.0296311591534206e-15,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|A2=1",
+      "descendant": "A1=1|A2=1|B1=0",
+      "descendant_flags": 2,
+      "event": "B1",
+      "intertwining_choi_error": 1.6502116458941538e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|A2=1",
+      "descendant": "A1=1|A2=1|B1=1",
+      "descendant_flags": 2,
+      "event": "B1",
+      "intertwining_choi_error": 1.5284763060385748e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|A2=1|B1=0",
+      "descendant": "A1=1|A2=1|B1=0|B2=0",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.1476326520886708e-15,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|A2=1|B1=0",
+      "descendant": "A1=1|A2=1|B1=0|B2=1",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.280358575133201e-15,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|A2=1|B1=1",
+      "descendant": "A1=1|A2=1|B1=1|B2=0",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.1476356272284209e-15,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|A2=1|B1=1",
+      "descendant": "A1=1|A2=1|B1=1|B2=1",
+      "descendant_flags": 1,
+      "event": "B2",
+      "intertwining_choi_error": 1.0296311591534206e-15,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|B1=0",
+      "descendant": "A1=0|A2=0|B1=0",
+      "descendant_flags": 2,
+      "event": "A2",
+      "intertwining_choi_error": 2.0578496802475028e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|B1=0",
+      "descendant": "A1=0|A2=1|B1=0",
+      "descendant_flags": 2,
+      "event": "A2",
+      "intertwining_choi_error": 1.182763253620509e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|B1=0",
+      "descendant": "A1=0|B1=0|B2=0",
+      "descendant_flags": 2,
+      "event": "B2",
+      "intertwining_choi_error": 7.358998538489619e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|B1=0",
+      "descendant": "A1=0|B1=0|B2=1",
+      "descendant_flags": 2,
+      "event": "B2",
+      "intertwining_choi_error": 8.56384929281534e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|B1=1",
+      "descendant": "A1=0|A2=0|B1=1",
+      "descendant_flags": 2,
+      "event": "A2",
+      "intertwining_choi_error": 2.3302342801832615e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|B1=1",
+      "descendant": "A1=0|A2=1|B1=1",
+      "descendant_flags": 2,
+      "event": "A2",
+      "intertwining_choi_error": 1.1591837086670954e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|B1=1",
+      "descendant": "A1=0|B1=1|B2=0",
+      "descendant_flags": 2,
+      "event": "B2",
+      "intertwining_choi_error": 7.464549863735156e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|B1=1",
+      "descendant": "A1=0|B1=1|B2=1",
+      "descendant_flags": 2,
+      "event": "B2",
+      "intertwining_choi_error": 7.703639643259496e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|B1=0",
+      "descendant": "A1=1|A2=0|B1=0",
+      "descendant_flags": 2,
+      "event": "A2",
+      "intertwining_choi_error": 2.3886499027024303e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|B1=0",
+      "descendant": "A1=1|A2=1|B1=0",
+      "descendant_flags": 2,
+      "event": "A2",
+      "intertwining_choi_error": 2.1846973499888827e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|B1=0",
+      "descendant": "A1=1|B1=0|B2=0",
+      "descendant_flags": 2,
+      "event": "B2",
+      "intertwining_choi_error": 7.239649706578825e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|B1=0",
+      "descendant": "A1=1|B1=0|B2=1",
+      "descendant_flags": 2,
+      "event": "B2",
+      "intertwining_choi_error": 8.451640979161985e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|B1=1",
+      "descendant": "A1=1|A2=0|B1=1",
+      "descendant_flags": 2,
+      "event": "A2",
+      "intertwining_choi_error": 2.1955290225454793e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|B1=1",
+      "descendant": "A1=1|A2=1|B1=1",
+      "descendant_flags": 2,
+      "event": "A2",
+      "intertwining_choi_error": 2.2724699327281453e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|B1=1",
+      "descendant": "A1=1|B1=1|B2=0",
+      "descendant_flags": 2,
+      "event": "B2",
+      "intertwining_choi_error": 7.372851096782428e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|B1=1",
+      "descendant": "A1=1|B1=1|B2=1",
+      "descendant_flags": 2,
+      "event": "B2",
+      "intertwining_choi_error": 6.963184139637382e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|B1=0|B2=0",
+      "descendant": "A1=0|A2=0|B1=0|B2=0",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 4.696082152958311e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|B1=0|B2=0",
+      "descendant": "A1=0|A2=1|B1=0|B2=0",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 1.1316993474494503e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|B1=0|B2=1",
+      "descendant": "A1=0|A2=0|B1=0|B2=1",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 2.0856288092301855e-17,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|B1=0|B2=1",
+      "descendant": "A1=0|A2=1|B1=0|B2=1",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 4.645045389669113e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|B1=1|B2=0",
+      "descendant": "A1=0|A2=0|B1=1|B2=0",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 4.696082152958311e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|B1=1|B2=0",
+      "descendant": "A1=0|A2=1|B1=1|B2=0",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 1.1316993474494503e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=0|B1=1|B2=1",
+      "descendant": "A1=0|A2=0|B1=1|B2=1",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 2.0856288092301855e-17,
+      "outcome": 0
+    },
+    {
+      "context": "A1=0|B1=1|B2=1",
+      "descendant": "A1=0|A2=1|B1=1|B2=1",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 4.645045389669113e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|B1=0|B2=0",
+      "descendant": "A1=1|A2=0|B1=0|B2=0",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 4.696082152958311e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|B1=0|B2=0",
+      "descendant": "A1=1|A2=1|B1=0|B2=0",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 2.0856288092301855e-17,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|B1=0|B2=1",
+      "descendant": "A1=1|A2=0|B1=0|B2=1",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 1.1316993474494503e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|B1=0|B2=1",
+      "descendant": "A1=1|A2=1|B1=0|B2=1",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 4.643360689337856e-16,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|B1=1|B2=0",
+      "descendant": "A1=1|A2=0|B1=1|B2=0",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 4.696082152958311e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|B1=1|B2=0",
+      "descendant": "A1=1|A2=1|B1=1|B2=0",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 2.0856288092301855e-17,
+      "outcome": 1
+    },
+    {
+      "context": "A1=1|B1=1|B2=1",
+      "descendant": "A1=1|A2=0|B1=1|B2=1",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 1.1316993474494503e-16,
+      "outcome": 0
+    },
+    {
+      "context": "A1=1|B1=1|B2=1",
+      "descendant": "A1=1|A2=1|B1=1|B2=1",
+      "descendant_flags": 1,
+      "event": "A2",
+      "intertwining_choi_error": 4.643360689337856e-16,
+      "outcome": 1
+    },
+    {
+      "context": "B1=0",
+      "descendant": "A1=0|B1=0",
+      "descendant_flags": 4,
+      "event": "A1",
+      "intertwining_choi_error": 6.187371681801945e-16,
+      "outcome": 0
+    },
+    {
+      "context": "B1=0",
+      "descendant": "A1=1|B1=0",
+      "descendant_flags": 4,
+      "event": "A1",
+      "intertwining_choi_error": 8.389269251235986e-16,
+      "outcome": 1
+    },
+    {
+      "context": "B1=1",
+      "descendant": "A1=0|B1=1",
+      "descendant_flags": 4,
+      "event": "A1",
+      "intertwining_choi_error": 5.65529822052068e-16,
+      "outcome": 0
+    },
+    {
+      "context": "B1=1",
+      "descendant": "A1=1|B1=1",
+      "descendant_flags": 4,
+      "event": "A1",
+      "intertwining_choi_error": 7.304561913577e-16,
+      "outcome": 1
+    }
+  ],
+  "descendant_flags": 160,
+  "edges": 72,
+  "max_intertwining_choi_error": 1.280358575133201e-15,
+  "max_pullback_error": 7.304375700277258e-16,
+  "phase_unitary_distance_to_identity_frobenius": 6.1196209427229045,
+  "phase_unitary_read_error": 8.362543943360473e-15
+}
