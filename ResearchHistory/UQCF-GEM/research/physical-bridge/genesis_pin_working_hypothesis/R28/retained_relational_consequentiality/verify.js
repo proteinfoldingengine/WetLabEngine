@@ -5351,4 +5351,78 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedRangeMediatedControl=report;
 }
 
+
+// §122: source-overlap matched projector phases perform conditional coherent range mediation,
+// without an independent phase sign or a separate choice of numerical angle.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ nearV=(a,b,msg)=>a.forEach((v,j)=>{near(v[0],b[j][0],msg);near(v[1],b[j][1],msg)}),
+ I3=id(3),I9=id(9),I27=id(27),E=(i,j)=>out(I3[i],I3[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ adj=A=>A[0].map((_,j)=>A.map(r=>conj(r[j]))),mulR=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),norm2=M=>M.flat().reduce((s,v)=>s+dot(v,v),0),
+ z=I3[0],s2=1/Math.sqrt(2),s3=1/Math.sqrt(3),n1=[C(s2),C(s2),C()],n2=[C(s3),C(s3),C(s3)],
+ Az=[[s2,s2,0],[-s2,s2,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[s3,s3,s3],[-s3,(1+s3)/2,(s3-1)/2],[-s3,(s3-1)/2,(1+s3)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],oldPS=blocks.map((m,i)=>tens(E(i,i),m)).reduce(mAdd),U=tens(I9,oldPS),
+ Z=tens(I27,mSub(I3,mSc(E(0,0),2))),rawRays=[n1,n2,z],
+ scalar=Array.from({length:9},(_,i)=>C(i%4===0?s3:0)),A=tens(out(scalar,scalar),I3),
+ kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ phase=(P,w)=>mAdd(I27,times(P,add(w,C(-1)))),
+ dec=n=>[Math.floor(n/9),Math.floor(n/3)%3,n%3],
+ report={strengthCases:0,phasePairControls:0,sourceColumnControls:0,wrongRootControls:0,stock:{}};
+ for(let eta of [.125,.25,.5,.75,1]){
+  let k=kap(eta),h=Math.sqrt(k),b=(Math.sqrt(3-8*k)-h)/3,p=1-8*k/3,q=1-p,
+   V=I27.map((r,v)=>{let [i,j,p]=dec(v);return I3[0].map((_,d)=>C(h*+(i===d&&j===p)+b*+(i===j&&p===d)))}),
+   psi=adj(V).map(r=>r.map(conj)),Pi=mulR(V,adj(V)),B=mSc(mulR(A,V),1/Math.sqrt(p)),Ci=mSc(mulR(mSub(I27,A),V),1/Math.sqrt(q)),
+   zr=1-1/(2*p),zi=Math.sqrt(1-zr*zr),roots=[C(zr,zi),C(zr,-zi)],
+   Ls=roots.map(w=>mMul(phase(Pi,w),phase(A,w))),alphas=roots.map(w=>sc(add(w,C(-1)),Math.sqrt(p)));
+  for(let i=0;i<2;i++){
+   let w=roots[i],alpha=alphas[i],L=Ls[i],m=add(sc(w,p),C(q));
+   near(dot(w,w),1,'derived phase unit modulus');
+   nearV([add(add(sc(mul(w,w),p),sc(w,1-2*p)),C(p))],[C()],'exact phase polynomial');
+   nearV([add(C(1),mul(add(w,C(-1)),m))],[C()],'non-scalar sector cancellation');
+   near(m[0],.5,'unique real part condition for second unit phase');
+   near(dot(alpha,alpha),1,'common source-independent output phase');
+   nearM(mMul(dag(L),L),I27,'two coherent phases full unitary');
+   nearM(mulR(L,V),times(B,alpha),'exact complete source exposure');
+   nearM(mulR(dag(L),B),times(V,conj(alpha)),'exact complete source restoration');
+   nearM(mMul(mMul(L,Pi),dag(L)),A,'range association exactly transported');
+   near(norm2(mulR(adj(Ci),mulR(phase(A,w),V))),3*q,'one scalar-sector phase leaves discarded component norm unchanged');
+   near(norm2(mulR(adj(Ci),mulR(phase(Pi,w),V))),3*q,'one intact-range phase leaves discarded component norm unchanged');
+   near(norm2(mulR(adj(Ci),mulR(mMul(phase(A,w),phase(Pi,w)),V))),3*q,'reverse order cannot give exact transport');
+   let mixed=mMul(phase(Pi,roots[1-i]),phase(A,w));
+   test(norm2(mulR(adj(Ci),mulR(mixed,V)))>1e-12,'opposite phase roots in a single two-phase transport fail');
+   report.wrongRootControls++;
+   for(let j=0;j<2;j++){
+    let phaseOverall=mul(alpha,conj(alphas[j])),Lp=tens(L,I3),back=tens(dag(Ls[j]),I3);
+    for(let d=0;d<3;d++){
+     let input=tk(psi[d],rawRays[d]),wanted=tk(psi[d],z).map(v=>mul(v,phaseOverall)),old=mv(U,input);
+     nearV(mv(back,mv(U,mv(Lp,input))),wanted,'both independent phase roots realize same conditional whole-source closure');
+     nearV(mv(back,mv(U,mv(Lp,mv(Z,mv(U,mv(Z,old)))))),wanted,'same conditional post-U closure with old anchor sign inversion');
+     report.sourceColumnControls++;
+    }
+    report.phasePairControls++;
+   }
+  }
+  // Any first phase a requires |1-1/(p*a+q)|=1.  Its two solutions are exactly roots above.
+  for(let j=0;j<64;j++){
+   let a=C(Math.cos(j*Math.PI/32),Math.sin(j*Math.PI/32)),m=add(sc(a,p),C(q));
+   near(2*m[0]-1,2*p*(a[0]-zr),'phase compatibility condition from existing overlap only');
+   if(dot(m,m)>1e-12){
+    let b=add(C(1),sc(conj(m),-1/dot(m,m)));
+    near(dot(b,b)-1,(1-2*m[0])/dot(m,m),'second unit modulus iff first phase satisfies overlap equation');
+   }
+  }
+  if(eta===.5){
+   near(zr,7/16,'stock root real');near(zi,3*Math.sqrt(23)/16,'stock root imaginary');
+   report.stock={p,phaseRoots:roots,alpha:alphas};
+  }
+  report.strengthCases++;
+ }
+ counts.archivedMatchedProjectorPhases=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
