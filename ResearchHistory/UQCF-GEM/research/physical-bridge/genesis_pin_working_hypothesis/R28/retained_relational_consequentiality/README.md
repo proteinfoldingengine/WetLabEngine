@@ -4953,3 +4953,84 @@ The [original December 2 record descent theorem](https://github.com/proteinfoldi
 **Premise ledger:** DERIVED: complete record overlap identity and nonnegative loss decomposition; unique compatible channel iff paired complete records coincide purely; under full privacy of both algebraic two-dimensional codes, environment ranks at most two, equal purities, sharp R range bound 1≤R≤2, and one pure vertex suffices; continuous fully recoverable parity channel family reaches R=1 at stock t and basis-only adverse control. CONDITIONAL: actual original hypothetical input-output D, additional complete-code privacy and purity assumptions wherever invoked. RULED OUT: global reversibility, absence of any information about either complete logical code in complementary outputs, or exact logical correctability alone forces saturation; equal basis-label records plus one pure vertex suffices without full code privacy. NOT_DERIVED: native physical reason for complete code privacy and one pure record, actual location/availability of the complete record, invocation or physical consequence. No independent external review or claim beyond standard QIT.
 
 **Verification:** 20 explicit Schur completions, 17 full-private-code Pauli completions, five basis-only counterexamples, 672 matrix-unit complete-record overlaps, 136 full code recovery/complement matrix-unit controls, source attenuation and purification equalities. 19,988 new numerical comparisons PASS. Full candidate replay: 7,006,223 assertions PASS, maximum residual 1.7694179454963432e−14, supplemental to the exact general proof. 
+
+## 117. The actual archived quantum interaction loses joint relational strength while temporarily recovering the entire remaining phase distinction on its written pointer (2027-01-01 00:30 UTC)
+
+Sec.116 separates two mechanisms underlying the local strength criterion from global information conservation. We now return to the exact earlier quantum source rather than introduce another ring completion. The question is whether the original weak writer and controlled transport actually supply the pure/private record property, and whether their existing informational relationships do anything more interesting than monotonically reduce a signal.
+
+**Source pins.** The actual [PR365 receiver.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py) (blob 288277a5e2e6e2054342d177aa748f68d029cc7d) and its [upstream.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py) (blob 7da11ba2da05457de952c20020078f08fe9dc20e) define the raw loss-pair preparation. The [PR358 original writer](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py) supplies the exact Hermitian operator-basis Kraus isometry. [PR367 audit.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py) (blob 334dd2fe78ce6a23a02a428021d150eab08559f6) supplies exactly two repeated unread pointer writers with the original controlled receiver rotations. The present test uses the earlier raw source with that archived two-round map, as in §§98–101. It does not add the inserted exchange R or the separately authored calibrated route.
+
+### The original interaction cannot supply a pure joint record input at its output boundary
+
+For the original pointer P and distinct old target S, the PR358 unread writer at strength eta is
+
+    D_P(X)=lambda X + kappa I_P tensor Tr_P X,
+    kappa=(sqrt(1+2 eta)−sqrt(1−eta))²/12, lambda=1−3 kappa.
+
+At stock eta=1/2, kappa=1/24 and lambda=7/8, exactly PR367's depol_pointer. The original controlled transport U=sum_j E_jj tensor U_j follows it, with the archived U_z=R(n1,z), U_x=R(n2,z), U_u=I in the source convention. Let W=Ad_U composed with D_P.
+
+For every pure joint P,S input rho, its output purity under the actual map is
+
+    Tr[W(rho)²] = lambda² + [(1−lambda²)/3] Tr[(Tr_P rho)²]
+               <= (1+2 lambda²)/3.
+
+This follows by expanding the two terms of D_P and using Tr[rho (I_P tensor Tr_P rho)]=Tr[(Tr_P rho)²]. Equality holds for product input. Since lambda<1 for every nonzero strength, no pure P,S input achieves a pure P,S output at the original unread writer/transport boundary. At stock strength even the best joint output purity is 27/32. Later applications of the same unital channel cannot increase purity (Schwarz plus trace preservation). Thus the older real archived operation does NOT provide the pure-record condition that could close §116 by ordinary repeated use. This is a source-specific no-go for this interface, not every possible physical interaction. The complete coherent lift is still an isometry and globally preserves the original information; the purity is lost only after discarding the newly created writer record.
+
+### Exact comparison law on the actual earlier raw pair
+
+The PR365 actual normalized loss state at its prepare(raw_blocks,I_2/2) boundary has covariance [[9,−sqrt(12)], [−sqrt(12),5]]/14 on the orthonormal raw columns
+
+    |a> = |x>_P |n2>_S,   |b> = |u>_P |z>_S,
+    n2=(z+x+u)/sqrt(3).
+
+This covariance comes from the upstream encoding row Gram I−|chi><chi| with chi=sqrt(3,2,6)/sqrt(11) and the selected p0. Projecting to the x,u rows and renormalizing gives the displayed coefficients (not a new preparation). Its off-diagonal contribution is c(O+O†), O=|a><b| and c=−sqrt(12)/14. Contrast with the same diagonal covariance having this off-diagonal term removed; the latter is solely a matched mathematical control, not a new physical source intervention.
+
+Because the original raw pointer labels x,u differ, Tr_P O=0. The writer multiplies O by lambda. The actual following controlled transport changes its receiver rays, preserving the distinct pointer matrix unit E_xu. Therefore the result of n repeated rounds of this SAME map (n=0,1,2 are the actual history boundaries under test) is exactly
+
+    W^n(O) = lambda^n E_xu tensor |U_x^n n2><U_u^n z|.
+
+The formula for an arbitrary ordered number of these stipulated rounds is available by induction, not by introducing physical time or a compulsory continuation. For the actual archived two rounds, the complete accessible P,S comparison's squared Hilbert–Schmidt strength is lambda^(2n): at stock strength 1,49/64,2401/4096. It is still nonzero but decreases at every writer invocation. The old distinct S receiver by itself has zero marginal phase contrast at all those boundaries (partial trace of E_xu vanishes). This does not contradict the earlier source-conditioned K2 contrast (§101), which concerns diagonal dependence on earlier labels rather than this cross-label coherence.
+
+### Exact complete-record loss accounting in the original source
+
+For each pure raw column, keep the full original nine-coordinate Kraus record of each writer coherently and compute its complete complementary state after the original transport, or both record states after two rounds. These are hypothetical custody of the actual mathematical record (the original reduced caller traces it), not a new carrier or a new interaction. Applying §116 to this SINGLE comparison gives the loss split
+
+    1−lambda^(2n) = 1−(p_a+p_b)/2 + (p_a+p_b)/2−lambda^(2n),
+
+where p_a,p_b are the output vertex purities, equivalently their complete complementary record purities. The second term is exactly half the squared Hilbert–Schmidt separation of the complete record states. At the first stock step both p values are 27/32, so the deficit 15/64 separates exactly into impurity 10/64 and separation 5/64. Both mechanisms are present, even though the complete joint quantum evolution conserves information.
+
+For the actual second round, the original diagonal-block recurrence for each column is B'_i=U_i(lambda B_i+kappa sum_j B_j)U_i†. Hence
+
+    p' = lambda² p + [(1−lambda²)/3] Tr[(sum_j B_j)²].
+
+For source a the first-round weights are (kappa,lambda+kappa,kappa), and squared overlaps of its corresponding target rays are 2/3, (3+2sqrt(2))/9, 1/3 for pairs zx,zu,xu. Source b has weights (kappa,kappa,lambda+kappa) and target squared overlaps 2/3,1/2,1/3. Substitution gives the two-round p_a=39701/55296+5sqrt(2)/82944 and p_b=13217/18432. Independent exact matrix calculation with the full original 81-dimensional two-token record reproduces these quantities.
+
+| Number of actual successive writer/transport rounds | Complete P,S squared strength | Impurity loss | Complete record separation loss |
+|---|---:|---:|---:|
+| 0 | 1 | 0 | 0 |
+| 1 | 0.765625 | 0.156250 | 0.078125 |
+| 2 | 0.586181640625 | 0.282437119817 | 0.131381239558 |
+
+The findings establish both loss mechanisms in the actual prior source; the complete P,S system is not a computationally pure vertex and the complement is not private to the two raw input vertices. These are distinct reasons the source is not itself a proof of maximal relational strength or the R29 selection rule. No identification of the two-dimensional raw qutrit loss pair with the abstract four-ring is claimed.
+
+### A more interesting positive signal: the old interaction restores local relative-phase visibility while losing joint strength
+
+The pointer marginal of the matched raw-versus-dephased difference is c lambda^n <z|U_x^n n2> E_xu plus adjoint. The pointer trace distance between the matched two descriptions is then |c| lambda^n |<z|U_x^n n2>|. Crucially the ORIGINAL archived rotation U_x maps n2 to z exactly, while U_u leaves z unchanged. Thus the original first round aligns the two associated target rays without a newly chosen phase reference, separate recovery map or inserted pulse. At the second existing round, U_x z=(z−x−u)/sqrt(3), and the target overlap falls back to 1/sqrt(3).
+
+| Boundary of the original two-round caller | Joint P,S phase trace distance | Pointer-only phase trace distance | Old S-only phase trace distance |
+|---|---:|---:|---:|
+| Raw source | sqrt(3)/7 ≈ 0.247436 | 1/7 ≈ 0.142857 | 0 |
+| After first old round | sqrt(3)/8 ≈ 0.216506 | sqrt(3)/8 ≈ 0.216506 | 0 |
+| After second old round | 7sqrt(3)/64 ≈ 0.189443 | 7/64 ≈ 0.109375 | 0 |
+
+**The pointer's available relative-phase contrast grows by 51.55% at the first existing round, while the total accessible P,S phase contrast shrinks by 12.5%.** At the first boundary the pointer alone contains all of the remaining P,S contrast for this matched pair; the target rays have become identical for this coherent cross-term. At the second step the same interaction again distributes the relative coherence between two factors and suppresses what the pointer alone can distinguish. In squared strength this is the increase from 1/3 to 49/64 for the matched source matrix unit's pointer marginal (not a gain in its globally retained joint strength). The increase is exact and tied to the original stored source/controlled rotations, rather than a manufactured additional operation converting the phase.
+
+The exact original ray q=(x+u)/sqrt(2) appears in PR367's selected-ray menu. Using its original weak outcome density operator E_q=(I+3 P_q)/2 at eta=1/2, the raw-minus-dephased signed density contrast on P at the three boundaries is −3/14, −3sqrt(3)/16, −21/128 respectively. These are densities relative to the covariant ray measure, not probabilities. This calculation provides a conditional diagnostic in the original library; choosing to invoke that ray effect is not in the original unread two-round caller. It neither contradicts nor removes §103's all-depth phase blindness for its specifically coordinate-invariant unselected interface. That interface does not include an externally chosen coherent phase ray, and all old S-only readouts remain phase-blind here. The mathematical redistribution of a distinction already happens under the archived map, but its pointer-side read or actual physical execution remains unearned.
+
+### Scientific significance and boundary
+
+The new connection is more informative than a general statement that information moves or that a channel has a nonzero correlation. The existing raw relationship carries a distinction across the actual source/receiver pair; the specified original writer loses some joint strength, while the specified original relational alignment makes the rest accessible on the pointer in the sense of reduced-state distinguishability. It illustrates a concrete separation between conservation in the global state, retention in the currently accessible joint system, and accessibility of a local comparison. An internal relative-reference relation can increase local accessibility even as globally unobserved records reduce the joint comparison. This is still standard QIT and a conditional, already supplied two-round schedule. It is neither proof of a new law nor evidence of an unavoidable physical first action.
+
+**Premise ledger:** DERIVED: exact no-pure-output bound for the old weak writer on any pure joint input; faithful original raw source and two-round maps; exact joint comparison decay, both complete-record loss components, nonmonotone matched pointer contrast and first-step transfer of all remaining joint phase distinguishability to the pointer, exact stock ray-density diagnostic with old receiver-only blindness. CONDITIONAL: original raw preparation, original writer and transport invocations, coherent custody of the mathematical writer tokens for full-record verification, hypothetical matched dephasing for comparison and chosen phase-ray read for diagnostic. RULED OUT: ordinary repetitions of this original unread writer force pure output/complete complementary privacy on this raw pair; joint HS contraction implies every local distinction must contract; pointer accessibility alone establishes receiver activity or physical invocation. NOT_DERIVED: native physical first action, necessity of recontact, actual reference/read invocation, R29 unique channel or saturation from the qutrit source. No independent external review.
+
+**Verification:** exact original stock operator basis, on all 81 joint matrix units the archived Hermitian-basis Kraus writer plus transport against its unread recurrence, three writer strengths, actual raw covariance and coherent token amplitudes at zero/one/two rounds, complete-record overlap and impurity calculations, source phase controls and pure-input purity bound. 45,574 numerical comparisons PASS in local verification; full candidate replay 7,051,797 assertions PASS, maximum residual 1.7694179454963432e−14; no full archived Python runtime replay or external peer review claimed. 
