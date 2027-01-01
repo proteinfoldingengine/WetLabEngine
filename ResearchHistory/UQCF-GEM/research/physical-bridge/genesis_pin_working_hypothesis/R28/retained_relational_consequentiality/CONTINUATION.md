@@ -296,3 +296,116 @@ Its integrated TV is (pi/2) times the square of the corresponding aligned single
 **Supplied-premise ledger:** INHERITED: original raw covariance, K(q), U, K_l, original repeated target instrument from first_hit_history; exact pinned source as above and §127. DERIVED: actual survivor's retained phase-dependent matrix, exact next original conditional and joint probability laws, single additional signed branching gain and all-depth saturation, insufficiency of first comparison bit for next predictions, accessible predictive quotient and K2 first-hit blindness. CONDITIONAL: actual invocation/repetition, custody of matching original q and target outcome words, common phase alignment and physical access. SUPPLIED in positive control only: independent paired preparations with a shared unknown frame. RULED OUT for this same receiver: further gain beyond two complete outcomes or recovery of the imaginary component by further real target reads, using first comparison bit as complete next-state predictor, gaining unknown-frame contrast by repeated real target reads alone. NOT_DERIVED: information requires actual generation, invocation or retention of an event, or a native reader of the associated records.
 
 **Verification:** exact original receiver matrices, raw versus dephased joint target states, complete phase-dependent conditional laws across five original strengths, 6,550 phase/ray/strength cases, 104,800 original repeated-survivor depth controls through 16 further outcomes, first-hit law, all-depth analytic sign proof and independent shared-frame angular control. Standalone candidate 1,480,564 assertions PASS, maximum residual 2.220446049250313e−16. Full local candidate replay 9,513,899 assertions PASS, maximum residual 2.842170943040401e−14.
+
+
+## §129. The original three-label loss encoding contains a closed internal phase relationship before the earlier selective projection
+
+2027-01-01 UTC | Independent mathematical continuation; not independently reviewed. The previous raw x/u source discarded the original z loss label by applying p0. This pass removes that supplied selection and returns to the *actual three-label encoding* already calculated in the older source. Its relative phase closure is determined by the original row geometry **conditional on the already supplied isometric normalization and uniform logical prior**. A crucial removal control below shows why that condition matters. A frame-independent statistical test of that closure exists in the old weak-ray outcome law, but needs multiple associated preparations; it is not an internally executed first physical act.
+
+### The missing source label supplies algebraic phase closure
+
+Re-inspected [PR365 single_occurrence_reference/upstream.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/single_occurrence_reference/upstream.py), blob 7da11ba2da05457de952c20020078f08fe9dc20e. It builds three loss rows L from the actual [PR348 predictive_consumer.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py), blob 9ecbd92ccde7c8e60b245d5939551ed02e384ae0, using the logical x,u plane and the three consecutive losses. The actual old rows are obtained by taking the n1,n2,z amplitudes of Q1 P0, Q2 P1 P0 and Q0 P2 P1 P0 respectively. The old code constructs the normalized embedding L(L†L)^(-1/2), then multiplies each row by its retained ray n_d=(n1,n2,z). With the original prior I/2 the **unprojected** raw state has logical coefficient matrix
+
+    C = L(L†L)^(-1)L†/2 = (I−v v†)/2,
+    v = (sqrt(3),sqrt(2),sqrt(6))/sqrt(11).
+
+The three logical carriers |d,n_d> are orthonormal owing to the original label d. Hence C is the actual three-dimensional representation of the full 9D raw state on this support; its eigenvalues are (1/2,1/2,0). Direct inversion of the original two-column loss Gram reproduces the entire projector, rather than handing the source a triangle. The original p0 projection onto x,u subsequently has probability 7/11 and reproduces precisely the covariance used in §§126–128. We do not apply that projection here. The original normalized loss encoding and prior I/2 remain inherited conditional preparation assumptions, not derived Genesis primitives.
+
+For three distinct labels i,j,k its existing off-diagonal entries necessarily satisfy
+
+    C_ij = −2 C_ik C_kj / |v_k|²,
+    |v_k|²=1−2 C_kk.
+
+In particular the original missing z label gives C_xu=−(22/3) C_xz C_zu. This is an algebraic internal reference: the phase of one relationship relative to the other two is forced, including a minus sign. Rephasing individual label coordinates changes the phases of two edges reciprocally without changing the cycle
+
+    J=C_zx C_xu C_uz=−9/2662.
+
+This is the closed, gauge-invariant product of *existing* source relationships, not a new state or preferred frame. It should be distinguished from the physical availability of a process that multiplies their amplitudes.
+
+This closure is not redundant with pairwise strengths. Consider the matched counterexample C' with the same diagonal and all three off-diagonal magnitudes, but the x/u pair sign reversed. Its trace is one, all 2×2 principal minors are positive, and
+
+    det C' = −4J = 18/1331 > 0,
+
+where det C=0. Thus C' is a positive rank-three density, whereas C is rank two. For fixed diagonal and three magnitudes, the determinant identity det C=product of diagonals minus the three diagonal-weighted squared magnitudes plus 2 Re J shows why the negative cycle is forced by the source's rank-two geometry. The alternative is a control outside that rank-two source, not another allowed rank-two encoding. No new sign or external phase calibration is needed for the relational identity itself.
+
+### Crucial removal control: geometry/support alone does not force that phase closure
+
+The actual old loss amplitude rows are, before the normalized embedding is constructed,
+
+    L = [[1/sqrt(2),0],[0,1/sqrt(3)],[-1/2,-1/3]],
+    H=L†L=[[3/4,1/6],[1/6,4/9]].
+
+For the same original I/2 logical input, keeping just all three raw loss amplitudes coherently and normalizing their total trace gives the rank-two density
+
+    C_loss = L L† / Tr(H)
+           = [[18,0,−9sqrt(2)],[0,12,−4sqrt(3)],[−9sqrt(2),−4sqrt(3),13]]/43.
+
+It occupies exactly the same plane v-perpendicular as C, but its zx relationship is zero and its cyclic product vanishes. The ordinary total loss probability before this trace normalization is Tr(H)/2=43/72. Thus neither the original loss geometry, rank two, coherent storage nor simple global trace normalization alone guarantees the nonzero internal phase cycle. The original polar normalization H^(-1/2) creates the missing zx edge. This is a critical boundary of the result, not a reason to discard the construction.
+
+There is nevertheless a precise forcedness statement *if* complete coherent input-information preservation in this particular retained loss map is required. Every invertible logical preconditioner A making LA an isometry satisfies A† H A=I and hence A A†=H^(-1). Equivalently A=H^(-1/2) W for a unitary W. Therefore, from the uniform logical prior I/2, every such preservation realization produces exactly L H^(-1)L†/2=C; the negative triangle is not a choice of whitening convention or input basis. Requiring this isometry (and treating the loss rows as coexisting coherent carriers) is the earliest supplied physical requirement in this construction; no evidence yet establishes that the underlying Genesis law demands it instead of the unnormalized contraction, its trace-normalized state, or a distinct physical completion. This pinpoints the next first-principles question: what existing native relationship requires preserving *all logical amplitudes* in these loss carriers, rather than preserving only a density's total weight?
+
+### Original complete weak-ray outcome law exposes each constituent relationship
+
+As a conditional extension, feed the already constructed unprojected raw state to the same old weak ray K(q)=aI+b|q><q|, a=sqrt(1−eta), b=sqrt(1+2eta)−a, same original controlled U and five K_l as §127. Let E_l=K_l†K_l. For the full three-label original raw state define
+
+    c_(l,p,ij)=<U_p n_j| E_l |U_p n_i> (real).
+
+All target and pointer coordinates and the q outcome are those from the old source. No extra read is introduced; however, the historical caller explicitly applied p0 first, so this unprojected input-to-reader connection is not an inherited invocation. It is supplied as a mathematical test of the existing operators on the fuller original state. The exact first harmonic of the joint, unnormalized density for an outcome l is
+
+    m_(ij,l) = integral q_i conj(q_j) f(q,l) dHaar(q)
+             = C_ij [ a b (c_i+c_j)/12
+                      + b²((c_i+c_j)/30+c_k/60) ],
+
+where c_d=c_(l,d,ij). This follows by taking the pointer trace after K(q), U and the old E_l: each cross term has factor conj(q_i)q_j [ab(1_(p=i)+1_(p=j))+b²|q_p|²], so only its matching harmonic survives Haar phase integration. The squared-amplitude moments are E[p_i p_j]=1/12, E[p_i²p_j]=1/30, E[p_i p_j p_k]=1/60, and the diagonal terms integrate to zero for this harmonic. The old effects sum to identity, so summing l yields
+
+    m_ij=(eta/4) C_ij <n_j|n_i>.
+
+The three existing ray overlaps are 2st,t,s for the oriented edges zx,xu,uz, and their product is 1/3 (s=1/sqrt(2), t=1/sqrt(3)). Therefore the product of the three old outcome moments is exactly (eta/4)^3 J/3. The source closure is recoverable from the complete existing outcome *distribution*, independent of how the common coordinate frame is rephased. This does not mean a single actual q outcome determines its own phase origin.
+
+For reproducibility the exact c tables (rows l=0,...,4 and columns p=z,x,u) are:
+
+    zx: [(2st,2st,st), (0,0,st/2), (0,0,0), (0,0,5st/12), (0,0,st/12)]
+    xu: [(t,t,t), (0,0,0), (0,0,0), (−st/6,0,0), (st/6,0,0)]
+    uz: [(s,2s/3,s), (0,−st(1−t)/4,0), (0,st(1+t)/6,0),
+         (0,5st(5t−1)/72,0), (0,st(11+17t)/72,0)].
+
+At stock the signed coefficients m_(ij,l)/C_ij have signs
+
+    zx: + + 0 + +
+    xu: + 0 0 − +
+    uz: + − + + +.
+
+The last original receiver's flag can therefore protect different structural phase relationships. For each constituent edge, retain the old outcome sign of its coefficient (no postselection). The resulting moment magnitude is H_ij = |C_ij| sum_l |m_(ij,l)/C_ij|. In contrast ignoring l gives h_ij=|m_ij|. At stock:
+
+| Existing phase relationship | Ignoring target flag | Retaining target flag |
+|---|---:|---:|
+| zx | 0.01136363636 | 0.01136363636 |
+| xu | 0.01136363636 | 0.01154219868 |
+| uz | 0.01704545455 | 0.01718410053 |
+
+The product of retained harmonic magnitudes increases from 0.000002201117581 to 0.000002253889801, a relative 2.398% increase in this particular cubic witness. One common deterministic coarse alphabet retaining all edge moments needs exactly three outcome classes: {K1}, {K3}, {K0,K2,K4}. A common binary map cannot reach the full product, because xu needs K3 separated from K0 and K4, while uz needs K1 separated from K3 and K0. All 32 binary maps were checked. The best common binary product retains 99.193% of the full product. This is an exact alphabet minimum for the specified harmonic witness, not a universal minimum of physical memory. If the edge role is already supplied, a different bit per role suffices.
+
+### A closed informational cycle is detectable without specifying its absolute phase, at the level of an ensemble law
+
+The old q-only density is 1−eta+3 eta q† R q, where R_ij=C_ij<n_j|n_i>. Apply the same unknown diagonal rephasing to every preparation in a constructed repeat, with uniform independent relative angles for the three label coordinates. Compare C to the matched C' above. A single old outcome cannot detect their differing cycle: averaging removes every off-diagonal term. Two conditionally independent preparations in that same frame cannot detect it either: only pair products of a harmonic and its conjugate survive the averaging, and their magnitudes are matched. This also holds using the complete q,l outcomes, since the diagonal densities and magnitudes of each edge contribution agree.
+
+For three conditionally independent preparations in the same unknown frame, the cyclic term does survive. Define B_ij=3 eta R_ij; for three recorded q values the exact phase-averaged q-only joint density difference is
+
+    2 Re[(B_zx B_xu B_uz − B'_zx B'_xu B'_uz)
+          sum_over_6_permutations conj(q1_z) q1_x conj(q2_x) q2_u conj(q3_u) q3_z],
+
+where the six permutations assign the three q records to the three edge positions. The other averaged terms consist of pure diagonal terms or matched pair magnitudes and cancel. This is independent of the unknown common rephasing. At diagnostic old rays q1=(z+x)/sqrt(2), q2=(x+u)/sqrt(2), q3=(u+z)/sqrt(2), only one oriented assignment in the sum contributes, giving density difference −0.00190176559 at stock. That is a nonzero pointwise density difference (therefore also nonzero on a neighborhood), not a probability at one exact Haar ray.
+
+A finite bounded witness using the original outcome variables is
+
+    W=8 Re[(q1_z conj(q1_x))(q2_x conj(q2_u))(q3_u conj(q3_z))].
+
+It lies in [−1,1] since each pair product has magnitude at most 1/2. Its expectation is 8 times the corresponding product of first harmonics. In the constructed shared-frame ensemble the products have opposite signs for C,C'. The exact gap in expectation supplies a lower bound on TV (half this gap in absolute value). At stock TV is at least 0.0000176089406461 using only q outcomes; attaching the edge-specific signs of the existing target outcomes increases this particular certified lower bound to 0.0000180311184101. These are lower bounds, **not** exact total variation or claims that the full target flag improves optimal TV by 2.398%. The measured witness itself is 2.398% stronger. This supplies a concrete candidate invariant comparison using only the old complete outcome variables, without adding a quantum measurement or assigning numerical phase reference values. Averaging each preparation's frame independently makes the moment vanish. One or two same-frame trials with matched pair strengths do not suffice for this control; three are sufficient to expose the closed cycle.
+
+### The remaining physical gap is precise
+
+The actual historical full loss encoding contains the relations that determine the sign and phase of its cycle, conditional on the original rank-two prior and encoder. Its available old probability law also contains those constituent harmonics. However a single unknown-frame raw density, averaged into its diagonal coordinate state, cannot yield the phase-sensitive result under any fixed linear instrument. Repeated old operations on that single state are still linear as an unconditional joint instrument; no number of sequential reads turns that average into three independently prepared copies. This distinguishes the mathematical relational reference from the physical availability of a common record and comparison. The three-preparation shared-frame experiment supplies conditions absent from the inherited caller. In the next pass, examine whether the actual original multi-record history contains a joint, phase-reference-bearing relationship before projecting away the third label or tracing out its custody, not whether we can insert an independent second or third copy.
+
+**Premise ledger:** INHERITED: actual original loss row construction, normalized rank-two encoding and I/2 prior (the normalization and prior are supplied within that historical model), original n1,n2,z labels, old weak-ray full Haar outcome, archived U and K_l. DERIVED: original source's three-edge phase closure and exact negative cycle conditional on full isometry, invariance across all isometric preconditioners, exact unwhitened same-support zero-cycle counterexample, matched positive rank-three counterexample, complete original first-harmonic law without p0 selection, exact common three-class alphabet bound for this witness, same-frame three-preparation invariant comparison and its bounded statistical witness. CONDITIONAL: preparation/invocation of existing encoder and reader, the newly tested connection of the unprojected source to those old operators (the historical caller supplied p0 selection), retention of the actual q, target outcome identities, and computation of the witness. SUPPLIED in positive control: independent preparations conditioned on shared unknown label frame, joint record availability and sample comparison. RULED OUT: recovering the cycle with only one or two such unknown-frame records when all pair magnitudes match; inferring observable phase closure from a single fully averaged density under a fixed linear instrument; a common binary label retains every edge harmonic at stock for this witness. NOT_DERIVED: why the native law requires coherent isometric completion of the actual loss rows or uniform prior, native construction/occurrence of the original encoder or outcomes, intrinsic replicated frame custody, actual execution of comparison and necessity of physical continuation. No independent review.
+
+**Verification:** direct exact-form original loss-row Gram inverse, source rank, minors, cyclic closure, old p0 weight and ray overlaps; full original joint matrices and exact Haar first-harmonic quadrature over 2,000 strength/ray cases, matching rotated frame controls, three-record shared-phase average at five strengths and five ray triples, all common binary maps, exact sign and degree argument. Standalone candidate 20,562 assertions PASS, maximum residual 9.992007221626409e−16. Full local candidate replay 9,534,461 assertions PASS, maximum residual 2.842170943040401e−14.
