@@ -6774,4 +6774,47 @@ const vd=(a,b)=>a.reduce((s,z,j)=>add(s,mul(conj(z),b[j])),C()),vnorm=v=>Math.sq
  counts.originalExchangeRecontact=report;
 }
 
+{
+const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),zero=n=>mSc(id(n),0),I=id(3),tr=M=>M.reduce((a,r,k)=>add(a,r[k]),C()),norm=v=>Math.sqrt(v.reduce((a,z)=>a+z[0]**2+z[1]**2,0)),conj=z=>C(z[0],-z[1]),outer=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),unit=v=>v.map(z=>sc(z,1/norm(v))),mv=(M,v)=>M.map(r=>r.reduce((a,z,j)=>add(a,mul(z,v[j])),C())),scalar=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),pr=v=>outer(v,v),mn=(a,b,tag)=>{for(let i=0;i<a.length;i++)for(let j=0;j<a[i].length;j++)for(let k=0;k<2;k++)near(a[i][j][k],b[i][j][k],tag)},kron=(a,b)=>a.flatMap(r=>b.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),F=[mSc(I,1/Math.sqrt(3)),[[C(1),C(),C()],[C(),C(-1),C()],[C(),C(),C()]].map(r=>r.map(z=>sc(z,1/Math.sqrt(2)))),[[C(1),C(),C()],[C(),C(1),C()],[C(),C(),C(-2)]].map(r=>r.map(z=>sc(z,1/Math.sqrt(6))))];
+ for(let [i,j] of [[0,1],[0,2],[1,2]]){let E=outer(I[i],I[j]);F.push(mSc(mAdd(E,dag(E)),1/Math.sqrt(2)),scalar(mSub(E,dag(E)),C(0,1/Math.sqrt(2))))}
+ const op=M=>F.map(f=>tr(mMul(dag(f),M))),kap=(Math.sqrt(1+2*5/6)-Math.sqrt(1-5/6))**2/12,blocks=F.map((f,j)=>mSc(f,Math.sqrt(j?kap:3*(1-3*kap)+kap))),read=(v)=>blocks.reduce((a,b,j)=>mAdd(a,scalar(b,sc(conj(v[j]),3))),zero(3)),token=(Q,th)=>op(mAdd(mSc(I,1/(3*Math.sqrt(3))),scalar(mSub(Q,mSc(I,1/3)),sc(C(Math.cos(th),Math.sin(th)),2/Math.sqrt(3))))),K=(Q,th)=>scalar(mAdd(scalar(I,add(C(2),sc(C(Math.cos(th),-Math.sin(th)),-1))),scalar(Q,sc(C(Math.cos(th),-Math.sin(th)),3))),C(1/Math.sqrt(6))),act=(k,r)=>mMul(mMul(k,r),dag(k));
+ near(kap,1/8,'same strength');for(let i=0;i<9;i++)for(let j=0;j<9;j++)near(tr(mMul(F[i],F[j]))[0],+(i===j),'archived basis');mn(blocks.reduce((a,b)=>mAdd(a,mMul(dag(b),b)),zero(3)),I,'archived isometry');
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){let E=outer(I[i],I[j]);mn(blocks.reduce((a,b)=>mAdd(a,act(b,E)),zero(3)),mAdd(mSc(E,5/8),mSc(I,+(i===j)/8)),'unread exact units')}
+ let phases=[0,Math.PI,Math.acos(-1/4),-Math.acos(-1/4),.3,1.2,2.8];let rays=I.slice();for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)for(let phase of [C(1),C(0,1)])rays.push(unit(I[i].map((z,k)=>add(z,mul(phase,I[j][k])))));
+ for(let j=1;j<=36;j++)rays.push(unit([C(Math.sin(j*.7),Math.cos(j*.6)),C(Math.cos(j*.4),Math.sin(j*.8)),C(Math.sin(j*.3),Math.cos(j*.9))]));
+ let s=1/Math.sqrt(2),t=1/Math.sqrt(3),z=I[0],x=I[1],u=I[2],n1=unit([C(1),C(1),C()]),n2=unit([C(1),C(1),C(1)]),Uz=[[s,s,0],[-s,s,0],[0,0,1]].map(r=>r.map(v=>C(v))),Ux=[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]].map(r=>r.map(v=>C(v))),U=[Uz,Ux,I].reduce((a,b,i)=>mAdd(a,kron(pr(I[i]),b)),zero(9)),P=[z,n1,n2].map(v=>mSub(I,pr(v))),[P0,P1,P2]=P,Q0=pr(z),Q1=pr(n1),Q2=pr(n2),legs=[Q0,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),mMul(mMul(mMul(P0,P2),P1),P0)],E=legs.map(k=>mMul(dag(k),k)),effects=E.map(e=>kron(I,e)),a=x.flatMap(v=>n2.map(w=>mul(v,w))),b=u.flatMap(v=>z.map(w=>mul(v,w))),rho=mAdd(mAdd(mSc(pr(a),9/14),mSc(pr(b),5/14)),mSc(mAdd(outer(a,b),outer(b,a)),-Math.sqrt(3)/7));
+
+
+
+
+
+const vd=(a,b)=>a.reduce((s,z,j)=>add(s,mul(conj(z),b[j])),C()),vnorm=v=>Math.sqrt(vd(v,v)[0]),cp=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),g=unit(cp(op(outer(u,x)),z).map((v,i)=>add(v,sc(cp(op(outer(z,x)),u)[i],-1)))),G=pr(g),gfull=kron(G,I),R=mSub(id(81),mSc(gfull,2)),source=(p,r,im)=>mAdd(mAdd(mSc(pr(a),p),mSc(pr(b),1-p)),mAdd(scalar(outer(a,b),C(r,im)),scalar(outer(b,a),C(r,-im)))),coherent=(ls,prior)=>{let b=ls.map(l=>ls.map(r=>mMul(mMul(l,prior),dag(r))));return Array.from({length:81},(_,i)=>Array.from({length:81},(_,j)=>b[Math.floor(i/9)][Math.floor(j/9)][i%9][j%9]))},partialP=M=>Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>[0,1,2].reduce((a,k)=>add(a,M[Math.floor(i/3)*9+3*k+i%3][Math.floor(j/3)*9+3*k+j%3]),C()))),I_P=M=>Array.from({length:81},(_,i)=>Array.from({length:81},(_,j)=>Math.floor(i%9/3)===Math.floor(j%9/3)?M[Math.floor(i/9)*3+i%3][Math.floor(j/9)*3+j%3]:C())),redT=M=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>[0,1,2,3,4,5,6,7,8].reduce((a,k)=>add(a,M[k*9+i][k*9+j]),C()))),redP=M=>I.map((r,i)=>r.map((_,j)=>[0,1,2].reduce((a,k)=>add(a,M[3*k+i][3*k+j]),C()))),redToken=M=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>Array.from({length:9},(_,k)=>M[9*i+k][9*j+k]).reduce(add,C()))),prob=M=>effects.map(e=>tr(mMul(e,act(U,redT(M))))[0]),traceG=M=>tr(mMul(gfull,M))[0],mix=M=>mAdd(mSc(M,7/8),mSc(I_P(partialP(M)),1/24)),dephase=M=>M.map((r,i)=>r.map((v,j)=>Math.floor(i/9)===Math.floor(j/9)?v:C())),blockPin=M=>M.map((r,i)=>r.map((v,j)=>(Math.floor(i/9)===0)===(Math.floor(j/9)===0)?v:C())),kw=eta=>{let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12;return {kap,As:F.map((f,j)=>kron(mSc(f,Math.sqrt(j?kap:3*(1-3*kap)+kap)),I))}},
+ v=mv(Ux,z),vp=mv(Uz,v),effectlaw=[1/3,-1/6,0,1/36-Math.sqrt(2)/9,-7/36+Math.sqrt(2)/9],Z=mSub(pr(u),pr(z));
+ 
+const alpha=op(outer(u,x)),beta=op(outer(z,x)),ag=cp(alpha,z),bg=cp(beta,u),h=unit(ag.map((v,i)=>add(v,bg[i]))),H=pr(h),Uall=kron(id(9),U),A=kron(pr(ag),I),B=kron(pr(bg),I),Q=mAdd(A,B),fH=kron(H,I),ex=(M,w)=>vd(w,mv(M,w)),trp=(M,P)=>tr(mMul(M,P))[0],phase=(theta)=>mAdd(id(81),scalar(gfull,add(C(Math.cos(theta),Math.sin(theta)),C(-1)))),flag3=M=>E.map(e=>trp(e,M)),dU=mSc(mSub(Uz,I),1/2),d0=mSc(mAdd(Uz,I),1/2),fs=(v,w)=>outer(v,w),compress=(M,L,R)=>I.map((r,i)=>r.map((_,j)=>vd(cp(L,I[i]),mv(M,cp(R,I[j]))))),qFrom=(pop,phi)=>pop.map((p,i)=>sc(C(Math.cos(phi[i]),Math.sin(phi[i])),Math.sqrt(p))),pops=[[.2,.3,.5],[.5,.5,0],[.6,.1,.3],[0,1,0],[1/3,1/3,1/3]],avg=(dr,pop,theta)=>{let res=0;for(let j=0;j<5;j++)for(let k=0;k<5;k++){let q=qFrom(pop,[0,2*Math.PI*j/5,2*Math.PI*k/5]);res+=9*ex(dr,token(pr(q),theta))[0]/25}return res};
+mn(compress(Uall,g,g),d0,'actual U gg block');mn(compress(Uall,h,h),d0,'actual U hh block');mn(compress(Uall,g,h),dU,'actual U gh block');mn(compress(Uall,h,g),dU,'actual U hg block');near(vnorm(mv(dU,v))**2,(2-Math.sqrt(2))/6,'original U cross amplitude squared');mn(mMul(Uall,Q),mMul(Q,Uall),'old U preserves pair support');
+let report={};
+for(let et of [0,.5,5/6,1]){let {kap,As}=kw(et);for(let [px,r,im] of [[9/14,-Math.sqrt(3)/7,0],[1,0,0],[0,0,0],[.5,.2,.1]]){
+ let om=coherent(As.map(a=>mMul(U,a)),source(px,r,im)),wr=mix(om),out=act(Uall,wr),c=kap*(1-px)/24,rt=redToken(wr),pair=act(Q,wr),after=act(Q,out);
+ mn(compress(pair,ag,ag),mSc(pr(v),c),'actual pair a only');mn(compress(pair,bg,bg),zero(3),'actual pair b absent');mn(compress(pair,ag,bg),zero(3),'actual pair no ab cross');mn(compress(after,ag,ag),mSc(pr(vp),c),'actual pair old U rotates a');mn(compress(after,bg,bg),zero(3),'old U does not populate b');mn(compress(after,g,h),mSc(pr(vp),c/2),'old U retains perfect g h coherence');
+ near(traceG(out),c/2,'actual g occupancy unchanged under U');near(trp(fH,out),c/2,'actual h occupancy unchanged under U');mn(redToken(out),rt,'old U leaves first token marginal intact');near(ex(rt,beta)[0],0,'first token beta absent');
+ let contribution=flag3(redP(redT(after))).map((x,i)=>x-flag3(redP(redT(pair)))[i]);for(let j=0;j<5;j++)near(contribution[j],-c*effectlaw[j],'actual pair contributes old U receiver change');
+ // Arbitrary sampled old phase; comparison with no inserted exchange.
+ for(let th of [0,Math.PI/2,Math.PI,.63]){
+ let refl=act(phase(th),wr),dr=mSub(redToken(refl),rt),w=c*Math.sin(th/2)**2;
+ near(ex(dr,beta)[0],w,'exchange creates beta population');near(ex(dr,alpha)[0],-w,'exchange removes alpha population');
+ for(let p of pops)for(let reader of [0,Math.PI])near(avg(dr,p,reader),12*w*p[1]*(p[0]-p[2]),'old complete first-ray density phase average');
+ for(let reader of [0,Math.PI])near(9*ex(dr,token(pr(n1),reader))[0],3*w,'old n1 density exact');
+ if(et===5/6&&px===9/14&&th===Math.PI)report={oldPairWeight:c,oldPairContribution:contribution,oldUTransitionWeight:(2-Math.sqrt(2))/6,firstTokenBeta:w,firstReadDensityAtN1:3*w,firstReadBinProbabilityDifference:w/2};
+ }
+}}
+ // Integrate phase-averaged density over |q_z|²>|q_u|² in uniform Dirichlet(1,1,1) exactly by inner integral:
+ // x fixed, z uniform in [0,1-x]; integral_{(1-x)/2}^{1-x} 2*(z-(1-x-z)) dz=(1-x)^2/2.
+ // density shift =12*w * integral_0^1 x (1-x)^2/2 dx = w/2.
+ near(6*(1/2-2/3+1/4),.5,'exact uniform Haar bin integral coefficient');
+ // independent midpoint integration of same polynomial (not proof of derivation).
+ let N=4096,bin=0;for(let j=0;j<N;j++){let p=(j+.5)/N;bin+=6*p*(1-p)**2/N}test(Math.abs(bin-.5)<1e-7,'Haar bin integral numeric control');
+ counts.originalExchangeSelection=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
