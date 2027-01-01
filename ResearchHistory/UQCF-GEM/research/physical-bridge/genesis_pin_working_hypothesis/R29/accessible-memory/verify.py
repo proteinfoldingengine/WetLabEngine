@@ -144,3 +144,109 @@ for z in [1j,-1]:
         n = compression(H,t)
         print("z",z,"t",t,"28 distances, Kraus and symmetry checks PASS. Nullities",16,n)
 print("Exact reduced commutant rank 15, averaging gap 1/2. t=0 control nullity 16. PASS")
+
+# Publication checks that supplement the frozen replay. Test the endpoints,
+# the nonzero mixing used in the same-edge argument, and the delayed test.
+def additional(z):
+    H = units(z)
+    f = I.ravel()/2
+    F = np.outer(f,f.conj())
+    for rho in probes(H):
+        close(4*F@np.kron(rho,I)@F,F)  # t=1
+        close(np.trace((np.kron(rho,I)/4).reshape(4,4,4,4),axis1=1,axis2=3),rho)
+    for t in (0.01,0.25,0.5,0.75,0.99):
+        a,b = np.sqrt((1-t)/4),np.sqrt((1+15*t)/4)
+        c = np.sqrt((a*a+b*b)/2)
+        A = a*U+(b-a)*F
+        for h in H:
+            val,Q = np.linalg.eigh(h)
+            u,v = Q[:,-1],Q[:,0]
+            p,n = np.kron(u,u.conj()),np.kron(v,v.conj())
+            s,w = (p+n)/np.sqrt(2),(p-n)/np.sqrt(2)
+            delta = A@np.kron(h,I)@A
+            for sign,opposite in [(1,n),(-1,p)]:
+                y = (A@s/c+sign*w)/np.sqrt(2)
+                close(np.vdot(y,y),1)
+                close(delta@y,sign*a*c*y)
+                mix = np.vdot(opposite,y)
+                close(mix,((a+b)/(2*c)-1)/2)
+                assert abs(mix)>1e-8
+    # Average optimal guessing benchmark for the four opposite-edge comparisons at t=1/2.
+    base = (39+np.sqrt(17))/64
+    cap = base-(1-np.sqrt(7/8))/8
+    benchA = np.sqrt(1/8)*U+(np.sqrt(17/8)-np.sqrt(1/8))*F
+    close([(1+d(benchA@np.kron(L,I)@benchA/4))/2 for L in involutions(H)],base)
+    assert 0.673798<base<0.673799 and 0.665725<cap<0.665726
+
+    # Pure Choi components with Schmidt rank 1, 2 or 3 in complex bases.
+    # Optimise each of the four binary observables by spectral sign.
+    basis = np.array([[1j**(i*j) for i in range(4)] for j in range(4)])/2
+    close(adj(basis)@basis,I)
+    cases = 0
+    for r in (1,2,3):
+        for columns in combinations(range(4),r):
+            for weights in ([np.ones(r)] if r==1 else [np.ones(r),np.arange(1,r+1)]):
+                cases += 1
+                Q = basis[:,columns]
+                state = Q@np.diag(np.sqrt(weights/sum(weights)))
+                X = state@adj(Q)
+                close(np.trace(X@X),1)
+                overlaps,upper = [],[]
+                for L in involutions(H):
+                    Ht = L.T
+                    B = adj(state)@Ht@state
+                    corr = abs(np.linalg.eigvalsh(B)).sum()
+                    top = np.trace(X@Ht@X@Ht).real
+                    assert corr**2<=top+1e-10
+                    overlaps.append(corr)
+                    upper.append(top)
+                assert np.mean(upper)<=0.5+r/8+1e-10
+                assert np.mean(overlaps)<=np.sqrt(7/8)+1e-10
+    return cases,base,cap
+total = 0
+for z in [1j,-1]:
+    cases,base,cap = additional(z)
+    total += cases
+assert total==48
+print("Endpoint, edge mixing and",total,"pure-component tests PASS")
+print(f"Half attenuation: full success {base:.6%}, three-level upper bound {cap:.6%} (rounded)")
+
+# Review follow-up. Symbolic spectral and rank-k checks plus tests near t=1/2.
+def spectral():
+    a,b = sp.symbols('a b',positive=True)
+    c = sp.sqrt((a*a+b*b)/2)
+    f = sp.eye(4).reshape(16,1)/2
+    A = a*sp.eye(16)+(b-a)*f*f.T
+    def zero(M): assert all(sp.simplify(x)==0 for x in M)
+    for z in [sp.I,-1]:
+        HH = []
+        for j,phase in enumerate([1,1,1,z]):
+            x = sp.zeros(4)
+            x[j,(j+1)%4] = phase
+            HH.append(x+x.H)
+        for j,sgn in product(range(2),(1,-1)):
+            W = sp.kronecker_product(HH[j]+sgn*HH[j+2],sp.eye(4))
+            g = W*f
+            assert W*W==sp.eye(16) and (f.H*g)[0]==0
+            zero(A*W*A-a*a*W-(a*b-a*a)*(f*g.H+g*f.H))
+        for j in range(4):
+            h = HH[j]
+            H = sp.kronecker_product(h,sp.eye(4))
+            p,n = [(h*h+sign*h).reshape(16,1)/2 for sign in (1,-1)]
+            s,w = (p+n)/sp.sqrt(2),(p-n)/sp.sqrt(2)
+            zero(A*w-a*w)
+            assert sp.simplify((s.H*A*A*s)[0]-c*c)==0
+            vec = (A*s/c-w)/sp.sqrt(2)
+            zero(A*H*A*vec+a*c*vec)
+            assert sp.simplify((p.H*vec)[0]-((a+b)/(2*c)-1)/2)==0
+    assert sp.simplify(c**2-((a+b)/2)**2-(b-a)**2/4)==0
+spectral()
+for z in [1j,-1]:
+    for t in (0.49,0.51):
+        thresholds(units(z),t,z)
+        assert compression(units(z),t)==1
+factors = [sp.Rational(1,2)+sp.Rational(k,8) for k in range(1,5)]
+assert factors==[sp.Rational(5,8),sp.Rational(3,4),sp.Rational(7,8),1]
+print("Symbolic eigenvector checks and t=0.49, 0.51 tests PASS")
+print("Half-attenuation lower bounds in percentage points for k=1..4:",
+      [round(float(100*(1-sp.sqrt(f))/8),6) for f in factors])
