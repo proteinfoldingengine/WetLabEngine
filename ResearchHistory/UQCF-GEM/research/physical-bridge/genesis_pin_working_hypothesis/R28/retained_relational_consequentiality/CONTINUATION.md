@@ -1031,3 +1031,77 @@ No new S receiver, complex calibrated S gate, selected physical event, force law
 **Premise ledger:** INHERITED: same original matched first source construction of §134, actual PR367 eta=.5 continuous weak ray family, archived controlled U, original recontact caller's unread pointer map, PR365 exact S-only original legs/E2. DERIVED: exact common diagonal-block invariant and full unread all-depth receiver blindness; before-U all non-K0 signed densities zero even with the second selected writer; matched two-label q2 diagnostic with exact existing receiver response, opposite signs and 8.679-point conditional distinguishability; strictly positive complete continuous-record gain beyond q-only, without q2 selection. SUPPLIED: first strength match, source preparation/initial call, recontact while original joint association survives, access to retained q1 and q2 records. CONDITIONAL: the existing original selected branch occurrence law. NOT_DERIVED: native recontact invocation, actual record custody or why a correspondence happens at all. These are pinned source-matrix derivations and numerical replay, not historical Python runtime or independently reviewed native physical milestones.
 
 **Verification:** exact old block identities and all-depth invariant, direct controls to depth 16 of unread recontact, each of the nine archived probes, complete old receiver flags before/after second U, matched ray and 64 balanced-ray phase checks against explicit analytic matrix. Standalone 2,824 assertions PASS (maximum residual 8.881784197001252e−16). Full candidate replay 9,850,076 assertions PASS (maximum residual 2.842170943040401e-14).
+
+## §136 — No early classical label is needed for the existing recontact: the original quantum records hold the joint evidence until a late read
+
+**Target.** §135 still supplied the first and second resolved outcome labels before the respective carrier calls. Can the original coherent writers themselves retain that information without those early reads? Distinguish elimination of mathematical dependence on an early outcome from the unearned physical continuation and custody of records.
+
+**Pinned provenance.** [PR358 paired.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), blob 22344bc87078f992bade8ed5ead9e297a0d144b9: original 9D Hermitian operator coordinate writer, actual token formula, paired record and scalar projector. [Dec2 record_dilation.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/record_dilation.py), blob 2b722dc944b0c36361265fcdc6e37bc2d841067b: isometry_from_kraus, record_projectors, dephase_pointer, pointer_probabilities and parameterized fourier_matrix(dimension). [PR367 recontact audit](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6: original stock second writer and repeated controlled U. PR365 immutable source and old five-leg S effects as in §§134–135. The recontact source explicitly implements the unread writer by a pointer partial trace; it does not retain both coherent environment tokens before S read. The following construction uses original writer isometries in place of that unread reduction, retaining their original outputs *conditionally*; it is not claimed to be the historical PR367 executable.
+
+### The two retained quantum tokens supply the earlier labels without classical feedforward
+
+Denote the first original PR358 isometry of strength eta=5/6 by V1, with 9 native token blocks A_i, and the second stock eta=.5 by V2, with blocks B_j in the same original Hermitian basis F0,...,F8:
+
+    A0=sqrt(2) F0, Ai=Fi/sqrt(8) for i>0;
+    B0=sqrt(8/3) F0, Bj=Fj/sqrt(24) for j>0.
+
+Here each block on the original pointer P is tensored with I_S. In the original PR367 actual controlled U the controls are the pointer values, not outcomes of an earlier q record. The composed isometry to T1×T2×P×S is
+
+    W = sum_{i,j} |i>_T1 |j>_T2 ⊗ U B_j U A_i.
+
+It is an isometry since both original stacks satisfy sum A_i†A_i=sum B_j†B_j=I, so no reset, copying of an earlier quantum state, or extra detector is needed to form the two actual writer outputs. There is no inserted classical conditional gate between them. Note that *keeping* both of those outputs through the original calls is still a supplied hypothesis rather than something their existence alone guarantees.
+
+Let v1(q1,theta) be the original token read orbit of §134, and v2(q2,0) the original stock weak token vector. Both original continuous read densities are 9 times the corresponding rank-one projector. For either reading order, a late contraction of W on the two original tokens equals
+
+    9(<v1|⊗<v2|⊗I) W
+      = U K_stock(Q2) U K_theta(Q1),
+
+which is exactly the two-call amplitude of §135. The original final receiver effects still act solely on S. The same proof holds for arbitrary initial P×S input (including an untouched quantum reference) and arbitrary two token read vectors, with their individual measurement density normalizations. This follows by linearity/factorization, not by optimization or matching a single scalar. The two token measurements also commute with the final S flag read because they act on different systems. Classical q1 and q2 therefore do not have to exist *before* the archived interactions for their full joint record law to be recovered. The physical interactions are still assumed to occur and the original tokens must be retained coherently. This removes a specific early-read/feedforward premise, not the first-actor premise.
+
+There is an equally important negative result. Without reading T1, K_0 and K_pi are not distinct physical states of W: both are alternative decompositions of the **same original quantum isometry**. If the first scalar/traceless block of T1 is dephased, the two first read effects 9|v_+><v_+| and 9|v_-><v_-| have the same block diagonal part for every q1; their difference is exactly the cross-block coherence. Thus any downstream record, including the late T2+S outcome, is insensitive to the alternative first reading when that coherence is lost before the read. A later assignment of a rank-two conditional past event does not, on its own, establish that an objective rank-loss event occurred before the read. This is the precise separation between conditional histories and compulsory physical actualization in this original model.
+
+### The original second token is more than its classical Kraus index
+
+Fix the same matched first q1=(z+x+i u)/sqrt(3) of §135. Let R+, R− be the two trace-one P×S conditional states immediately after first U, D their difference. Keep the original second token with no classical resolve and run the same original U. For each existing old receiver flag l, the difference in the unnormalized second token density has entries
+
+    [G_l]_{jk} = Tr[(I_P⊗E_l) U B_j D B_k† U†].
+
+The complete joint second token/effect record has five such Hermitian matrices (their sum is the second token marginal). All nine diagonal elements of every G_l are exactly zero, not merely small. To see why, F0,F1,F2 are diagonal; each of F3,...,F8 is a monomial partial matrix with at most one nonzero entry per row and column. For each fixed j a diagonal P block of B_j D B_j† comes entirely from a single diagonal P block of D, or is zero. Its scalar multiplier is real and nonnegative, so §135's purely imaginary antisymmetric diagonal-block invariant is preserved. The unchanged U is real and controlled on P; all real E_l are blind. Thus measuring the original Kraus-record coordinate j (or retaining a completely dephased token) leaves **the entire joint j+S flag law** identical for the two matched first histories. This is an all-outcome proof, not a selected dark flag. It is specific to the original F ordering, amplitude family and matched source history.
+
+But the G_l have nonzero off-diagonal entries, including scalar/traceless cross terms and terms wholly within the traceless sector. The original Dec2 generic dilation helper explicitly defines a Fourier matrix for any integer dimension and pointer_probabilities for a supplied basis. Evaluate that *unchanged formula* at the original second token's dimension 9, in the actual PR358 F0,...,F8 order. This is a fixed source-independent read of the existing token, not selection of a later q2 label. The archival helper was not shown to be called on this second token; using it here is a conditional interface choice, not a new physical operation derived from Genesis.
+
+With f_k(j)=exp(2π i j k/9)/3, the old token+receiver complete discrete outcome law difference is g_{kl}=f_k†G_l f_k. The original basis read alone has TV=0, yet the Fourier formula gives (for the matched first record):
+
+    TV(all 9 Fourier indices alone)            = 0.06907367930557...
+    TV(all 9 Fourier indices and all 5 flags)   = 0.08262112240332...
+    extra old receiver distinction             = 0.01354744309775....
+
+The entire joint read gains about **1.355 percentage points over the fixed second-token read alone**, without asking for a particular q2. The numerical totals are finite direct matrix evaluations of the exact original root-of-unity Fourier formula, not optimized read choices.
+
+For an exact rejecting control, the uniform Fourier column k=0 has vector entries 1/3. The five output differences are calculated in the number field Q(sqrt2,sqrt3) using the displayed W and the original E_l (each row below lists coefficients of 1,sqrt2,sqrt3,sqrt6 in order):
+
+| old flag l | coefficient vector for g_(0,l) | numerical value |
+|---|---|---:|
+| 0 | (431/40824, −853/81648, −251/40824, 55/27216) | −0.009916322096617 |
+| 1 | (137/20412, −277/163296, −125/81648, 19/54432) | +0.002516112193006 |
+| 2 | (215/122472, −241/244944, −1/8748, −29/81648) | −0.000703950693897 |
+| 3 | (3457/734832, −6511/2939328, −719/1469664, −95/979776) | +0.000486935060467 |
+| 4 | (4055/734832, −4259/2939328, −1867/1469664, −37/139968) | +0.000621275744744 |
+
+Their sum is approximately −0.0069959497923; the first row negative and second positive already prove strict gain for the full Fourier joint record beyond Fourier index alone by the triangle inequality. The exact rational coefficients and signs, including radical square brackets, are verified with BigInt arithmetic in the field, rather than inferred from rounded values. In particular positive contribution in column 0 alone is at least g_(0,1)>0. The ratio here is not the §135 selected-q2 conditional 8.679-point witness; it is the advantage of the full fixed discrete read without selecting any second outcome.
+
+### Which original information is necessary?
+
+Dephasing T1 between scalar and traceless sectors makes the two first reading choices identical for every q1 and all later tests, as proved above. By contrast it is not necessary to preserve *that same* cross-sector coherence in T2 once the first record has been resolved/conditioned. Apply the exact block pinching T2→Pi0 T2 Pi0+(I−Pi0)T2(I−Pi0) (using the existing scalar decomposition of the old record). This is another adverse control, not an inherited event. It retains the traceless-sector off-diagonals but not the scalar/traceless cross block. The same Fourier+flag test still gives:
+
+    TV(Fourier only) = 0.02602066099664...
+    TV(Fourier and old flag) = 0.02861764040823...
+    incremental flag distinction = 0.00259697941159... > 0.
+
+If T2 is fully dephased in the original operator-coordinate basis then all G_l diagonals vanish as above, and even the complete recontact record has TV=0. Thus the informational distinction that must remain coherent depends on the position of the token in this original history. The first read distinguishes relative scalar/traceless phase; the second comparison can recover some evidence even from traceless/traceless coherence after loss of the scalar cross term. This is a concrete, source-bound example of consequential relational retention: not every distinction needs to be retained for a subsequent distinction to become accessible, but the old record cannot be reduced to its classical index without erasing this consequence. It is not a universal law of optimal retention or proof that nature selects a preservation pattern.
+
+**Premise ledger.** INHERITED: original V1/V2 block formulas and native outputs; PR358 original token read and scalar projector; PR367 U and stock recontact formula; old S effects; Dec2 parameterized DFT and coordinate-record read formula. DERIVED: exact two-writer isometry and late token contraction equality for both read orders and arbitrary input, elimination of necessity of early classical labels or q-dependent control; exact necessity of first scalar/traceless coherence for comparing opposite readers; all second coordinate+flag differences vanish under old Kraus-basis dephasing; exact nonzero fixed Fourier read joint gain and positive partial block-coherence control. SUPPLIED: first matched source and strength, actual two calls and retention of both original outputs, use of independently derived recorded token read and Fourier formula on that token, custody before physical read; second token block pinching as a diagnostic. NOT_DERIVED: why either writer or U is invoked; original PR367 does not preserve both tokens by itself; actual first phase choice or objective temporal past event, native physical reader access, or physical origin. No new receiver S operation, no extra third state, prescribed time, or imposed optimizer. This is conditional source-matrix mathematics, not an independently reviewed native milestone.
+
+**Next:** Now that both token labels are deferable, determine the exact intrinsic dimension needed for their joint record under the original two calls. The two original writers have 81 labeled block products, but a smaller actual span may arise from U's existing controlled structure. Test that on the full input and original rank-two source, and whether any inherited custody/quotient preserves the late original record effects without handing a separate compressor or dynamically selected event. This addresses what the original relationships require to be retained rather than how to prescribe the retention.
+
+**Verification:** complete 81-block original isometry, both late token contraction orders on original matched and diagnostic rays, three first reading phases and eleven fixed/continuous second token vectors; full nine-by-five Fourier and coordinate outcome records, exact original G_l diagonal blindness, scalar/traceless pinching controls. Independent exact number-field reconstruction within the same GPT verifier of the uniform Fourier column's five signed expressions and rational root/sign bounds. Standalone 50,367 assertions PASS (maximum residual 1.3322676295501878e−15). Full candidate replay 9,900,443 assertions PASS (maximum residual 2.842170943040401e-14).
