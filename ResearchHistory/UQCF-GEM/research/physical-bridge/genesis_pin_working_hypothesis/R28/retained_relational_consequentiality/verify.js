@@ -6382,4 +6382,108 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedPrimitiveContinuationBoundary=report;
 }
 
+
+ 
+// §132: actual original discrete coordinate instrument, extremal support loss,
+// exact predictive record compression, and continuous classical-output boundary.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),I9=id(9),Q=I3.map(x=>out(x,x)),P=Q.map(q=>mSub(I3,q)),K=P.map(q=>mSc(q,1/Math.sqrt(2))),
+ tr=A=>A.reduce((s,r,i)=>s+r[i][0],0),apply=(A,B)=>mMul(mMul(A,B),dag(A)),sum=A=>A.reduce(mAdd),
+ inner=(a,b)=>a.reduce((s,x,j)=>add(s,mul(conj(x),b[j])),C()),
+ norm=v=>v.reduce((s,x)=>s+dot(x,x),0),
+ rectMul=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((a,v,k)=>add(a,mul(v,B[k][j])),C()))),
+ rectDag=A=>A[0].map((_,j)=>A.map(r=>conj(r[j]))),
+ pos2=(A,tol=1e-12)=>{let a=A[0][0][0],b=A[1][1][0];return a>=-tol&&b>=-tol&&a*b-dot(A[0][1],A[0][1])>=-tol},
+ report={frameCases:0,wordCases:0,depthChecks:0,compressionCases:0,stock:{}};
+ nearM(sum(K.map(k=>mMul(dag(k),k))),I3,'actual original coordinate-plane CP instrument complete');
+ const basis=I3, tet=[[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]].map(r=>r.map(v=>C(v/Math.sqrt(3)))),
+ rot=theta=>[[C(Math.cos(theta)),C(-Math.sin(theta)),C()],[C(Math.sin(theta)),C(Math.cos(theta)),C()],[C(),C(),C(1)]],
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ frames=[{r:basis,w:[1/3,1/3,1/3],type:'original'},{r:tet,w:[.25,.25,.25,.25],type:'tetraDiagnostic'},
+ ...[.1,.23,.49,.7,.99].map(p=>({r:[...basis,...tet],w:[...basis.map(()=>p/3),...tet.map(()=>(1-p)/4)],type:'mixture'}))];
+ for(let f of frames)for(let theta of [0,.13,.7,1.2]){
+  let r=f.r.map(v=>mv(rot(theta),v)),W=f.w;
+  nearM(sum(r.map((x,k)=>mSc(out(x,x),W[k]))),mSc(I3,1/3),'finite isotropic normal frame resolution');
+  for(let ni of r){
+   let pi=mSub(I3,out(ni,ni)),contained=r.map((v,j)=>({v,w:W[j]})).filter(({v})=>dot(inner(ni,v),inner(ni,v))<1e-20),
+    S=contained.length?sum(contained.map(({v,w})=>mSc(out(v,v),w))):mSc(I3,0),mass=contained.reduce((s,v)=>s+v.w,0),
+    drop=mSc(mSub(mSc(pi,mass),S),1.5),limit=mSub(mSc(pi,.5),drop),
+    niCheck=mv(limit,ni);
+   near(norm(niCheck),0,'rank-loss bound supported on present plane');
+   // Pick actual orthonormal basis of support for 2×2 PSD.
+   let best=I3.map(x=>mv(pi,x)).sort((a,b)=>norm(b)-norm(a))[0],u=best.map(v=>sc(v,1/Math.sqrt(norm(best)))),
+    other=I3.map(x=>mv(pi,x).map((v,k)=>add(v,sc(mul(u[k],inner(u,x)),-1)))).sort((a,b)=>norm(b)-norm(a))[0],
+    v=other.map(q=>sc(q,1/Math.sqrt(norm(other)))),B=[u,v],compress=A=>B.map(x=>B.map(y=>inner(x,mv(A,y))));
+   test(pos2(compress(drop))&&pos2(compress(limit)),'exact bound 0≤rank-drop effect≤P/2');
+   near(tr(drop)/2,.75*mass,'uniform support rankloss probability .75 times mass');
+   if(f.type==='original'){nearM(drop,mSc(pi,.5),'original coordinate instrument saturates all-state sharp upper bound');}
+   if(f.type==='tetraDiagnostic'){nearM(drop,mSc(pi,0),'nonorthogonal finite tight frame never ranks down');}
+   report.frameCases++;
+  }
+ }
+ // Direct words of actual original coordinate instrument on uniform pin.
+ const initial=mSc(I3,1/3),maskProj=mask=>I3.map((r,i)=>r.map((v,j)=>i===j?C(+( !(mask&(1<<i)))):C())),
+ masks=[1,2,4,3,5,6],bits=m=>[0,1,2].filter(i=>m&(1<<i)).length,p=A=>K.map(k=>tr(apply(k,A))),
+ pred=masks.map(m=>p(mSc(maskProj(m),1/(3-bits(m)))));
+ for(let i=0;i<pred.length;i++)for(let j=i+1;j<pred.length;j++)test(pred[i].some((x,k)=>Math.abs(x-pred[j][k])>1e-10),'six distinct predictive classes for actual uniform pin');
+ let frontier=[{mask:0,A:initial}];
+ for(let n=1;n<=8;n++){
+  let next=[],classMass=Array(8).fill(0);
+  for(let {mask,A} of frontier)for(let i=0;i<3;i++){
+   let m=mask|(1<<i),B=apply(K[i],A),expected=mSc(maskProj(m),1/(3*2**n));
+   nearM(B,expected,'actual complete coordinate word state depends on excluded-label set not order');
+   classMass[m]+=tr(B);report.wordCases++;if(tr(B)>0)next.push({mask:m,A:B});
+  }
+  near(classMass.reduce((a,b)=>a+b),1,'all viable words complete');
+  for(let m of masks)near(classMass[m],bits(m)===1?2/(3*2**n):(2**n-2)/(3*2**n),'exact class mass');
+  near(classMass[1]+classMass[2]+classMass[4],2**(1-n),'original exact probability rank2 remains');
+  frontier=next;report.depthChecks++;
+ }
+ // Same unchanged coordinate instrument on any prior rank-two state: rank-drop
+ // total exactly one half and relative conditional Kraus effects are sharp.
+ for(let i=0;i<3;i++){
+  let survivors=[0,1,2].filter(j=>j!==i);
+  for(let j of survivors){let k=survivors.find(x=>x!==j);nearM(mMul(P[i],mMul(mMul(dag(K[j]),K[j]),P[i])),mSc(Q[k],.5),'old different-label branch is one half sharp relative ray effect');}
+ }
+ // Original 9D carrier/pointer coordinates partition into singleton and pair
+ // classes. Compression onto these classes is an isometry on the old input,
+ // but plain pointer trace is NOT the full-history unread map.
+ const classProjectors=[...P.map((pi,i)=>I9.map((r,j)=>r.map((_,k)=>C(j===k&&Math.floor(j/3)===i&&j%3!==i?1:0)))),
+ ...Q.map((q,i)=>out(I9[i*3+i],I9[i*3+i]))],
+ compV=n=>{let a=2**(-n/2),b=Math.sqrt(1-2**(1-n));return I9.map((_,j)=>I3[0].map((_,i)=>C(j%3===i?(Math.floor(j/3)===i?b:a):0)));},
+ reduceCarrier=A=>I3.map((r,i)=>r.map((_,j)=>[0,1,2].reduce((s,k)=>add(s,A[3*k+i][3*k+j]),C())));
+ nearM(sum(classProjectors),I9,'six sufficient joint class projectors partition original 9D coordinates exactly');
+ for(let n=1;n<=16;n++){
+  let V=compV(n),a=2**(-n/2),b=Math.sqrt(1-2**(1-n)),rho=[[C(.4),C(.1,.06),C(.05)],[C(.1,-.06),C(.35),C(-.08,.02)],[C(.05),C(-.08,-.02),C(.25)]],
+   O=rectMul(rectMul(V,rho),rectDag(V)),fullClass=[];nearM(rectMul(rectDag(V),V),I3,'compressed old coordinate word code remains isometric');
+  for(let i=0;i<6;i++){
+   let actual=reduceCarrier(apply(classProjectors[i],O)),mat=i<3?P[i]:Q[i-3],weight=i<3?a*a:b*b;
+   nearM(actual,mSc(apply(mat,rho),weight),'compressed six classes reproduce original grouped CP maps');fullClass.push(actual);
+  }
+  let expected=rho.map((r,i)=>r.map((x,j)=>sc(x,i===j?1:2**(-n))));
+  nearM(sum(fullClass),expected,'class dephasing reproduces full old unread law');
+  let ordinary=reduceCarrier(O);
+  nearM(ordinary,rho.map((r,i)=>r.map((x,j)=>sc(x,i===j?1:a*a+2*a*b))),'plain pointer trace differs by singleton-pair cross coherence');
+  if(n===2)report.stock.compressedPlainCoherenceFactor=a*a+2*a*b;
+  report.compressionCases++;
+ }
+ // Existing first coordinate writer on each source basis yields nonorthogonal
+ // pure pointer states; stock Fourier read is source-blind. Record labels alone
+ // identify surviving coordinate only once they differ.
+ const pointer=I3.map((_,k)=>I3[0].map((_,i)=>C(i===k?0:1/Math.sqrt(2)))),piMat=pointer.map(a=>pointer.map(b=>inner(a,b)));
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++)near(piMat[i][j][0],i===j?1:.5,'actual first coherent pointer state overlaps');
+ const fourier=I3[0].map((_,j)=>I3[0].map((_,k)=>sc(C(Math.cos(2*Math.PI*j*k/3),Math.sin(2*Math.PI*j*k/3)),1/Math.sqrt(3))));
+ for(let v of pointer)for(let j=0;j<3;j++)near(dot(inner(v,fourier[j]),inner(v,fourier[j])),j===0?2/3:1/6,'original stock Fourier outcome cannot locate surviving coordinate');
+ // Haar plane incidence band probability, showing approximate finite trace
+ // bound D(2epsilon-epsilon^2) for output labels. Exact theorem is by Fubini.
+ for(let eps of [0,.001,.01,.05,.2,.5,1]){
+  let m=0,N=2000;for(let i=0;i<N;i++){let q=eps*(i+.5)/N;m+=2*(1-q)*eps/N;}near(m,2*eps-eps*eps,'Haar incidence band exact probability');
+ }
+ report.stock.historyPredictiveVectors=pred;report.stock.uniformRank2AfterN='2^(1-n)';report.stock.approxIncidenceBoundD9ForOne=1-Math.sqrt(1-1/9);
+ counts.archivedCoordinateContinuationAndRecord=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
