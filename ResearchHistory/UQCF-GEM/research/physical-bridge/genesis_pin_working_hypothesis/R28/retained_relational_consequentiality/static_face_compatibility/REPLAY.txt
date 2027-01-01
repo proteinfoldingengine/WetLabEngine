@@ -1,0 +1,22 @@
+length 0 words 1 compatible probability 0 mean sqrt(det) 3/10
+length 1 words 4 compatible probability 0 mean sqrt(det) 9/40
+length 2 words 16 compatible probability 29/1440 mean sqrt(det) 27/160
+length 3 words 64 compatible probability 29/1280 mean sqrt(det) 81/640
+length 4 words 256 compatible probability 14339/829440 mean sqrt(det) 243/2560
+length 5 words 1024 compatible probability 37457/3317760 mean sqrt(det) 729/10240
+length 6 words 4096 compatible probability 548437/79626240 mean sqrt(det) 2187/40960
+length 7 words 16384 compatible probability 47153249/11466178560 mean sqrt(det) 6561/163840
+length 8 words 65536 compatible probability 135963035/55037657088 mean sqrt(det) 19683/655360
+12 ordered source pairs, 48 spectral tests, 36 scaled-weight controls passed
+maximum possible line weight 73/90, actual unread weight 137/180
+reversal and overlap pairs 7225
+length 0 compatible words 0
+length 1 compatible words 0
+length 2 compatible words 2
+length 3 compatible words 6
+length 4 compatible words 14
+length 5 compatible words 36
+length 6 compatible words 108
+length 7 compatible words 354
+length 8 compatible words 1206
+distinct word identities, traces, determinants and decomposition decisions 87381
