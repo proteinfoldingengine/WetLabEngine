@@ -5689,4 +5689,92 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedThreeCallDarkWitness=report;
 }
 
+
+// §125: source-bound mirror of the old S event on its existing T,P Schmidt support.
+// Exact commutant certificate at stock and joint two-branch contraction bound.
+{
+ const I=[[1,0,0],[0,1,0],[0,0,1]],s=1/Math.sqrt(2),t=1/Math.sqrt(3),Z=[1,0,0],n=[[s,s,0],[t,t,t],Z],
+ U=[[[s,s,0],[-s,s,0],[0,0,1]],[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]],I],
+ tr=A=>A[0].map((_,j)=>A.map(r=>r[j])),
+ mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((z,v,k)=>z+v*B[k][j],0))),
+ mv=(A,v)=>mm(A,v.map(x=>[x])).map(r=>r[0]),dotR=(v,w)=>v.reduce((z,x,i)=>z+x*w[i],0),
+ addR=(A,B)=>A.map((r,i)=>r.map((x,j)=>x+B[i][j])),scR=(A,k)=>A.map(r=>r.map(x=>x*k)),subR=(A,B)=>addR(A,scR(B,-1)),
+ outer=v=>v.map(x=>v.map(y=>x*y)),norm2=A=>A.flat().reduce((z,x)=>z+x*x,0),
+ det=A=>A[0][0]*(A[1][1]*A[2][2]-A[1][2]*A[2][1])-A[0][1]*(A[1][0]*A[2][2]-A[1][2]*A[2][0])+A[0][2]*(A[1][0]*A[2][1]-A[1][1]*A[2][0]),
+ invR=A=>A[0].map((_,i)=>A.map((_,j)=>{let m=A.filter((_,k)=>k!==j).map(r=>r.filter((_,k)=>k!==i));return ((i+j)%2?-1:1)*(m[0][0]*m[1][1]-m[0][1]*m[1][0])/det(A)})),
+ checkR=(A,B,msg)=>A.forEach((r,i)=>r.forEach((x,j)=>near(x,B[i][j],msg))),
+ Q=[Z,n[0],n[1]],kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ coords=[[[0,1,0],[-s/t,1,s/t],[0,0,1]],[[0,0,1],[-1,0,2*s],[0,-1,2*t]]],
+ report={strengthCases:0,mirrorControls:0,commonCommutant:{},stock:{},nearAnchor:[]};
+ function pair(d,w){
+  let rays=U.map(A=>mv(A,n[d])),R=tr(rays),mass=I[0].map((_,i)=>i===d?1-2*w:w),
+   T=rays.map((v,i)=>v.map(x=>x*Math.sqrt(mass[i]))),rho=mm(tr(T),T);
+  return{rays,R,mass,T,rho};
+ }
+ for(let eta of [.125,.25,.5,.75,1]){
+  let k=kap(eta),p=1-8*k/3,q=1-p;
+  for(let kind of ['original','quarter','small']){
+   let w=kind==='original'?k:kind==='quarter'?3/8*q*(1-2*p)**2:k/100,results=[];
+   for(let d of [1,2]){
+    let {rays,R,mass,T,rho}=pair(d,w),ix=d-1,Ti=invR(T);
+    if(w>1e-8){near(det(rho),(1-2*w)*w*w/(d===1?9:6),'full Schmidt rank exact source determinant');}
+    // Work from exact ray decomposition: mirror M=ab^T where a=T v, b=T^{-T}v.
+    // Construct inverse vector from known original ray decomposition to avoid cancellation.
+    let vals=[];
+    for(let j=0;j<3;j++){
+     let v=Q[j],qj=outer(v),pj=subR(I,qj),c=coords[ix][j],a=mv(T,v),b=c.map((x,k)=>x/Math.sqrt(mass[k])),
+      B=a.map(x=>b.map(y=>x*y)),D=subR(I,B),m=dotR(a,a)*dotR(b,b),success=1/(m+Math.sqrt(Math.max(0,m*(m-1)))),
+      K=addR(mm(tr(B),B),mm(tr(D),D)),pr=dotR(a,a);
+     mv(R,c).forEach((x,k)=>near(x,v[k],'exact target ray decomposition into old receiver rays'));
+     checkR(mm(B,T),mm(T,qj),'exact old target sharp branch mirrored on existing record amplitudes');
+     checkR(mm(D,T),mm(T,pj),'exact complementary branch mirrored as well');
+     checkR(mm(B,B),B,'unique source mirror idempotent');
+     near(dotR(a,b),1,'source-bound mirror idempotent trace');
+     // Obliquity and common success scale via two-dimensional rank-one reduction:
+     // tr K=2m+1, tr K^2=4m^2-2m+1 and det K=m, eigenvalues 1,m±sqrt(m(m−1)).
+     near(K.reduce((z,r,i)=>z+r[i],0)/(2*m+1),1,'complete mirror trace invariant');
+     near(norm2(K)/(4*m*m-2*m+1),1,'complete mirror squared trace invariant');
+     test(Math.abs(det(K)/m-1)<1e-6,'complete mirror determinant invariant (oblique numerical conditioning)');
+     let Cmax=1/success;near((Cmax-m)**2/(m*m),1-1/m,'exact maximal eigenvalue formula');
+     // Success complement is positive by analytic spectrum; maximal scale makes one eigenvalue zero.
+     test(success<=1+1e-12&&success>0,'valid common two-branch success scale');
+     if(kind!=='small'){test(norm2(subR(mm(qj,rho),mm(rho,qj)))>1e-10,'old sharp target event not Hermitian mirror on actual support');}
+     vals.push({p:pr,m,success});
+     report.mirrorControls++;
+    }
+    results.push(vals);
+   }
+   let common=Q.map((_,j)=>Math.min(results[0][j].success,results[1][j].success));
+   if(eta===.5){
+    if(kind==='original'){near(results[0][0].m,23/22,'actual anchor mirror norm squared x');near(results[1][0].m,137/132,'actual anchor mirror norm squared u');near(results[0][1].m,402/11,'actual Q1 mirror norm squared x');near(results[1][1].m,12,'actual Q1 mirror norm squared u');}
+    report.stock[kind]={w,results,common};
+   }
+  }
+  report.strengthCases++;
+ }
+ for(let w of [1/24,1e-3,1e-5,1e-7]){
+  let results=[1,2].map(d=>Q.map((v,j)=>{let {rho,mass}=pair(d,w),c=coords[d-1][j],m=dotR(v,mv(rho,v))*c.reduce((z,x,k)=>z+x*x/mass[k],0);return 1/(m+Math.sqrt(Math.max(0,m*(m-1))))})),c=Q.map((_,j)=>Math.min(results[0][j],results[1][j]));
+  report.nearAnchor.push({w,common:c,ratio:[c[1]/w,c[2]/w]});
+ }
+ test(Math.abs(report.nearAnchor[3].ratio[0]-1/3)<1e-6&&Math.abs(report.nearAnchor[3].ratio[1]-1.5)<1e-5,'small leakage asymptotic convergence');
+ // Exact common commutant certificate, using original PR367 prime 1009 and s,t residues.
+ const prime=1009,mod=x=>((x%prime)+prime)%prime,
+ mi=x=>{let v=1,b=mod(x),e=prime-2;while(e){if(e&1)v=mod(v*b);b=mod(b*b);e>>=1}return v},
+ ss=724,tt=386,half=mi(2),mU=[[[ss,ss,0],[mod(-ss),ss,0],[0,0,1]],[[tt,tt,tt],[mod(-tt),mod((1+tt)*half),mod((tt-1)*half)],[mod(-tt),mod((tt-1)*half),mod((1+tt)*half)]],I],
+ mN=[[ss,ss,0],[tt,tt,tt],Z],mV=(A,v)=>A.map(r=>mod(r.reduce((z,x,i)=>z+x*v[i],0))),
+ mR=[1,2].map(d=>I.map((r,i)=>r.map((_,j)=>mod(mU.reduce((z,A,k)=>{let v=mV(A,mN[d]);return z+(k===d?mod(11*mi(12)):mi(24))*v[i]*v[j]},0))))),
+ rows=mR.flatMap(A=>Array.from({length:9},(_,m)=>Array.from({length:8},(_,q)=>{let i=Math.floor(m/3),j=m%3,a=Math.floor(q/3),b=q%3;return mod((i===a?A[b][j]:0)-(b===j?A[i][a]:0))}))),
+ chosen=[1,0,2,3,5,4,10,11],a=chosen.map(i=>rows[i].slice());
+ let de=1;
+ for(let j=0;j<8;j++){
+  let k=a.findIndex((r,i)=>i>=j&&r[j]);test(k>=0,'exact original commutant minor nonzero');
+  if(k!==j){[a[j],a[k]]=[a[k],a[j]];de=mod(-de);}
+  let v=a[j][j];de=mod(de*v);a[j]=a[j].map(x=>mod(x*mi(v)));
+  for(let k=j+1;k<a.length;k++){let b=a[k][j];a[k]=a[k].map((x,l)=>mod(x-b*a[j][l]));}
+ }
+ near(de,504,'exact common commutant determinant');
+ report.commonCommutant={prime,rows:chosen,determinant:de,matrices:mR};
+ counts.archivedActualSourceMirror=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
