@@ -1,0 +1,5 @@
+# Controls and replay
+Scope was committed before execution, after exploratory proof. Read verifier before execution: only SymPy and itertools, no network or writes. Exact arithmetic. Command python verify.py, SymPy 1.14.0, twice in same environment. The second stdout equals first. Author local SHA256:
+verify.py 4438a4c51d398a48ce508498b2a1ebba24ade727a33073b90e3e87f8c3a1ad44
+REPLAY.txt 8a655375d04c723e46514149111b4cb7d04cdbb0a4739df9c2c4b53c8fc71eac
+1251 counted equality checks include repeated label traversal; no statistical independence claim. Additional assertions not counted. Direct channel evaluated via tensor matrices and partial trace, separate from compressed overlaps. Nonuniform p controls, product rival rejected as stationary for this V, incorrect full-rank probe rejected, identity rejected as target but no-execution static account remains. The 32-dimensional unitary inverse follows from exact V*V=I, not just equality of eigenvalues. Smaller n excluded by analytic rank bound; not enumerated. No actual causal inference. Routing file 404; root AGENTS.md unavailable, pinned UQCF-GEM/AGENTS.md read; no numbered closure or CI. 
