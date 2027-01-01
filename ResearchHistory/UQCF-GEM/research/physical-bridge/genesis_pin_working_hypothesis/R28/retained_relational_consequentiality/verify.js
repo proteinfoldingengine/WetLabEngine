@@ -6091,4 +6091,112 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedRepeatedOutcomePhase=report;
 }
 
+
+ 
+// §129: actual unprojected old three-label loss encoding and its cyclic phase certificate.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),z=I3[0],x=I3[1],u=I3[2],s=1/Math.sqrt(2),t=1/Math.sqrt(3),n1=[C(s),C(s),C()],n2=[C(t),C(t),C(t)],rays=[n1,n2,z],
+ Az=[[s,s,0],[-s,s,0],[0,0,1]].map(r=>r.map(v=>C(v))),Ax=[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ inner=(a,b)=>a.reduce((s,x,j)=>add(s,mul(conj(x),b[j])),C()),
+ Q=[out(z,z),out(n1,n1),out(n2,n2)],P=Q.map(A=>mSub(I3,A)),
+ K=[Q[0],mMul(Q[1],P[0]),mMul(mMul(Q[2],P[1]),P[0]),mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0]),mMul(mMul(mMul(P[0],P[2]),P[1]),P[0])],
+ E=K.map(k=>mMul(dag(k),k)),v=[3,2,6].map(n=>C(Math.sqrt(n/11))),S=mSc(mSub(I3,out(v,v)),.5),
+ // Original normalized row Gram: exact route from actual loss rows, not a prescribed triangle.
+ L=[mMul(Q[1],P[0]),mMul(mMul(Q[2],P[1]),P[0]),mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0])],
+ rows=L.map((l,i)=>[1,2].map(j=>inner(rays[i],mv(l,I3[j])))),
+ col1=rows.map(r=>r[0]),col2=rows.map(r=>r[1]),a=inner(col1,col1)[0],b=inner(col1,col2)[0],d=inner(col2,col2)[0],det=a*d-b*b,
+ exactGram=rows.map((r,i)=>rows.map((v,j)=>C((d*r[0][0]*v[0][0]-b*(r[0][0]*v[1][0]+r[1][0]*v[0][0])+a*r[1][0]*v[1][0])/det))),
+ edges=[[0,1],[1,2],[2,0]],prod=(A)=>edges.reduce((acc,[i,j])=>mul(acc,A[i][j]),C(1)),
+ determinant=A=>A[0][0][0]*A[1][1][0]*A[2][2][0]-edges.reduce((acc,[i,j])=>acc+A[3-i-j][3-i-j][0]*dot(A[i][j],A[i][j]),0)+2*prod(A)[0],
+ flip=S.map((r,i)=>r.map((e,j)=>i+j===3&&i!==j?sc(e,-1):e)),omega=prod(S)[0],ov=edges.map(([i,j])=>inner(rays[j],rays[i])[0]),ovProd=ov.reduce((a,b)=>a*b),
+ report={cases:0,phaseChecks:0,stock:{}};
+ nearM(exactGram,mSc(S,2),'actual PR348 raw loss row projector before selective p0');
+ // Crucial premise control: before coherent polar whitening, actual loss rows
+ // do NOT have all three edges. A mere trace normalization cannot generate them.
+ let unscaled=rows.map(r=>rows.map(s=>inner(s,r))),untrace=unscaled.reduce((a,r,i)=>a+r[i][0],0),rawLoss=mSc(unscaled,1/untrace);
+ nearM(rawLoss,[[C(18/43),C(),C(-9*Math.sqrt(2)/43)],[C(),C(12/43),C(-4*Math.sqrt(3)/43)],[C(-9*Math.sqrt(2)/43),C(-4*Math.sqrt(3)/43),C(13/43)]],'actual raw loss row density without isometric polar preconditioner');
+ near(prod(rawLoss)[0],0,'trace normalization alone does not force a cyclic phase');
+ near(determinant(rawLoss),0,'unwhitened same two-dimensional retained support');
+ nearM(mMul(mSc(S,2),rawLoss),rawLoss,'same support as whitened full loss code');
+ // Any prior unitary on the logical input of the whitened isometry cancels
+ // for I/2: the output is the same subspace projector. All isometric
+ // preconditioners have A A†=H^-1 regardless of their unitary factor.
+ near(a,3/4,'original loss Gram diagonal A');near(b,1/6,'original loss Gram cross');near(d,4/9,'original loss Gram diagonal D');
+ report.unwhitened={rawLoss:rawLoss.map(r=>r.map(e=>e[0])),cycle:prod(rawLoss)[0],lossGram:[[a,b],[b,d]],trace:untrace};
+ nearM(mMul(S,S),mSc(S,.5),'unprojected actual source two equal nonzero eigenvalues');
+ near(determinant(S),0,'actual third-label rank-two closure');near(determinant(flip),-4*omega,'matched pair strengths sign-flip changes determinant');
+ for(let [i,j] of edges)test(S[i][i][0]*S[j][j][0]>dot(S[i][j],S[i][j]),'positive matched 2x2 principal minors');
+ test(determinant(flip)>0,'matched-magnitude positive rank-three alternative');
+ near(omega,-9/2662,'actual negative triangle closure exact');
+ nearM(S.map((r,i)=>r.map((v,j)=>i===j?C():v)),S.map((r,i)=>r.map((v,j)=>i===j?C():sc(mul(S[i][3-i-j],S[3-i-j][j]),-2/(1-2*S[3-i-j][3-i-j][0])))),'each original cross amplitude determined by other two and diagonal');
+ near(ovProd,1/3,'old target rays geometry overlap triangle');
+ near(S[1][1][0]+S[2][2][0],7/11,'actual old projection probability');
+ // Exact-degree Haar moments: 4-node Gauss-Legendre simplex with at least five phases.
+ const nodes=[-.8611363115940526,-.3399810435848563,.3399810435848563,.8611363115940526].map(v=>(v+1)/2),
+ weights=[.3478548451374538,.6521451548625461,.6521451548625461,.3478548451374538].map(v=>v/2),
+ phases=Array.from({length:5},(_,i)=>C(Math.cos(2*Math.PI*i/5),Math.sin(2*Math.PI*i/5))),qs=[];
+ for(let i=0;i<4;i++)for(let j=0;j<4;j++)for(let a=0;a<5;a++)for(let b=0;b<5;b++){
+  let pz=nodes[i],px=(1-pz)*nodes[j],pu=(1-pz)*(1-nodes[j]);qs.push({q:[C(Math.sqrt(pz)),sc(phases[a],Math.sqrt(px)),sc(phases[b],Math.sqrt(pu))],w:2*(1-pz)*weights[i]*weights[j]/25});
+ }
+ const c=edges.map(([i,j])=>E.map(e=>blocks.map(B=>inner(mv(B,rays[j]),mv(e,mv(B,rays[i])))[0]))),
+ f=(q,A,eta)=>{let W=mAdd(mSc(I3,Math.sqrt(1-eta)),mSc(out(q,q),Math.sqrt(1+2*eta)-Math.sqrt(1-eta))),a=I3.map(r=>mv(W,r)),targets=rays.map(v=>blocks.map(B=>mv(B,v)));
+  return E.map(e=>{let r=C();for(let i=0;i<3;i++)for(let j=0;j<3;j++)for(let p=0;p<3;p++)r=add(r,mul(A[i][j],mul(mul(a[i][p],conj(a[j][p])),inner(targets[j][p],mv(e,targets[i][p])))));near(r[1],0,'old actual complete joint density real');return r[0]});
+ };
+ const diag=A=>A.map((r,i)=>r.map((v,j)=>i===j?v:C())),
+ gauge=(A,theta)=>A.map((r,i)=>r.map((v,j)=>mul(v,C(Math.cos(theta[i]-theta[j]),Math.sin(theta[i]-theta[j]))))),
+ perm=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+ for(let eta of [.125,.25,.5,.75,1]){
+  let aa=Math.sqrt(1-eta),bb=Math.sqrt(1+2*eta)-aa,
+    M=edges.map(([i,j],k)=>c[k].map(a=>aa*bb*(a[i]+a[j])/12+bb*bb*((a[i]+a[j])/30+a[3-i-j]/60))),
+    integrals=edges.map(()=>E.map(()=>C())),actual=edges.map(()=>E.map(()=>C())),norm=0,phaseTheta=[0,.73,-1.21],rotated=gauge(S,phaseTheta);
+  for(let {q,w} of qs){
+   let base=f(q,S,eta),other=f(q,rotated,eta);norm+=w*base.reduce((a,b)=>a+b);
+   edges.forEach(([i,j],k)=>{let x=sc(mul(q[i],conj(q[j])),w);for(let l=0;l<5;l++){integrals[k][l]=add(integrals[k][l],sc(x,base[l]));actual[k][l]=add(actual[k][l],sc(x,other[l]));}});
+   report.cases++;
+  }
+  near(norm,1,'all original unprojected outcomes complete');
+  for(let k=0;k<3;k++){let [i,j]=edges[k],total=C();for(let l=0;l<5;l++){
+   let exp=sc(S[i][j],M[k][l]),exp2=sc(rotated[i][j],M[k][l]);
+   near(integrals[k][l][0],exp[0],'actual old joint harmonic exact');near(integrals[k][l][1],exp[1],'actual old joint harmonic imaginary');
+   near(actual[k][l][0],exp2[0],'same-frame rotated harmonic');near(actual[k][l][1],exp2[1],'same-frame rotated imaginary');
+   total=add(total,integrals[k][l]);}
+   near(total[0],S[i][j][0]*eta*ov[k]/4,'old q-only harmonic coefficient');near(total[1],0,'old q-only imaginary');
+  }
+  let bare=edges.map(([i,j],k)=>Math.abs(S[i][j][0])*eta*ov[k]/4),
+    enhanced=M.map((r,k)=>r.reduce((a,x)=>a+Math.abs(x),0)*Math.abs(S[edges[k][0]][edges[k][1]][0])),
+    bprod=bare.reduce((a,b)=>a*b,1),eprod=enhanced.reduce((a,b)=>a*b,1);
+  for(let k=0;k<3;k++)test(enhanced[k]>=bare[k]-1e-14,'flag cannot lose harmonic magnitude');
+  // Direct exact phase twirl of full q-only laws for all 6 ray triples,
+  // matched magnitudes and opposite source closure phase.
+  const pDensity=(q,A)=>1-eta+3*eta*A.reduce((sum,r,i)=>sum+r.reduce((s,v,j)=>s+mul(mul(conj(q[i]),v),sc(q[j],inner(rays[j],rays[i])[0]))[0],0),0),
+   qsets=[[n1,[C(),C(s),C(s)],[C(s),C(),C(s)]],[n2,n1,n2],[n2,n2,n2],[qs[137].q,qs[222].q,qs[333].q],[qs[199].q,qs[88].q,qs[322].q]],
+   N=5;
+  for(let qq of qsets){
+   let dif=[0,0,0];for(let p=0;p<N;p++)for(let r=0;r<N;r++){
+    let theta=[0,2*Math.PI*p/N,2*Math.PI*r/N],A=gauge(S,theta),B=gauge(flip,theta),ap=1,bp=1;
+    qq.forEach((q,k)=>{ap*=pDensity(q,A);bp*=pDensity(q,B);dif[k]+=(ap-bp)/(N*N)});
+   }
+   near(dif[0],0,'single common unknown gauge cannot detect triangle');near(dif[1],0,'two trials cannot distinguish matched pair magnitudes');
+   let X=perm.reduce((a,p)=>add(a,edges.reduce((z,[i,j],k)=>mul(z,mul(conj(qq[p[k]][i]),qq[p[k]][j])),C(1))),C()),
+    expected=2*(3*eta)**3*ovProd*(omega-prod(flip)[0])*X[0];
+   near(dif[2],expected,'exact third-order shared-frame difference of original outcome laws');
+   report.phaseChecks+=3;
+  }
+  if(eta===.5){
+   // One common coarse outcome alphabet for all three pair-role moments.
+   // A three-way map {K1},{K3},{K0,K2,K4} achieves all, no binary map does.
+   const factor=labels=>M.map((r,k)=>{let g={};r.forEach((v,i)=>g[labels[i]]=(g[labels[i]]||0)+v);return Object.values(g).reduce((a,b)=>a+Math.abs(b),0)*Math.abs(S[edges[k][0]][edges[k][1]][0])}).reduce((a,b)=>a*b,1);
+   let three=factor([0,1,0,2,0]),bestBinary=0,masks=[];
+   near(three,eprod,'three common retained labels suffice for entire triangle witness');
+   for(let m=0;m<32;m++){let f=factor(Array.from({length:5},(_,i)=>(m>>i)&1));test(f<eprod-1e-10,'no common single binary alphabet retains full triangle witness');if(f>bestBinary+1e-15){bestBinary=f;masks=[m]}else if(Math.abs(f-bestBinary)<1e-15)masks.push(m);}
+   report.coarse={three,bestBinary,masks,ratio:bestBinary/eprod};
+   report.stock={rowGram:exactGram.map(r=>r.map(v=>v[0])),sourceProduct:omega,flipDet:determinant(flip),overlapProduct:ovProd,harmonicM:M,bare,enhanced,bareTriangleMoment:bprod,flaggedTriangleMoment:eprod,bareTVlower:8*bprod,flaggedTVlower:8*eprod,enhancement:eprod/bprod,threeRayDensityDifference:(3*eta)**3*ovProd*omega/2};}
+ }
+ counts.archivedThreeLabelClosure=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
