@@ -1508,3 +1508,111 @@ At s>0,kappa>0 it is strictly positive, because p0>kappa/3 for the entire origin
 **Next:** examine the exact old source of the source-independent overlap lambda at the prior logical z range. Can an actual inherited pointer-side relationship before the existing joint face exclude the contribution from the quiet x source while retaining the original u source, without selecting a q, reading an extra label, choosing hand-tuned phases, or supplying a trigger? Test the existing pointer projectors/conditional transport in their actual original caller and retain all outcomes. A new designed source-controlled filter is not an answer. If the old operations instead admit quiet and active contamination, preserve the precise insufficiency and return to the original source-binding requirement.
 
 **Verification:** initial standalone 4,982 assertions PASS (maximum residual 2.220446049250313e−16); extended section 5,882 assertions in full candidate replay 9,933,855 PASS (maximum residual 1.7053025658242404e-13), including the exact quiet third-write flag and receiver target block. Four original first strengths, four actual source priors including arbitrary coherence and the two pure boundaries, three unread-face strengths, three scalar phases and scalar pinching, original actual U and subsequent stock unread writer. Numerical matrix controls, not replay of original Python runtime.
+
+
+## §142 — The existing second quantum record retains the complete source identity of the apparently source-independent first-record response
+
+2027-01-01 UTC | Independent mathematical continuation. §141 proved that the original unread joint range face reaches the previously retained T1 but creates a beta block that is exactly identical for the quiet x and active u source densities, once the original second writer's record is ignored. Does the full original information still contain the very source distinction that is missing from the local response? The question concerns the actual coherent records of the old writer, not an independently supplied source label or a new program state. This section uses [PR358 paired.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), blob 22344bc87078f992bade8ed5ead9e297a0d144b9, the original [PR342 joint unread range face](https://github.com/proteinfoldingengine/WetLabEngine/blob/4db5d452cd7e3affdcfc235a29eff84c98a7b6e8/ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation/README.md), blob 86e598cea1aa66946fcd89c6b00979f66f732866, [PR365 receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), blob 288277a5e2e6e2054342d177aa748f68d029cc7d, and [PR367 actual repeated unread writer and U](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6. The original Kraus isometry for the stock second writer was already explicitly constructed in §§136–138; we do not replace it with a selected ray or prepare a separate receiver. As before, actual coherent custody of the old second record is conditional; the original reduced caller traces it out. Invocation of the old joint range face in this specific composition is also conditional.
+
+### 1. Exact general boundary on the original pointer-only route to a source-specific first-record response
+
+Keep the actual original first raw source a=|x,n2>, b=|u,z>, with arbitrary original two-dimensional density rho and no initial z pointer component. Write kappa=kappa1, lambda=1−3 kappa. The first original V1 and old controlled U give on basis source d∈{x,u} the column
+
+    |Omega_d> = sum_j t^(1)_(d,j)⊗|j>_P⊗U_j |s_d>_S,
+    t^(1)_(d,j)=sqrt(kappa) op(E_dj)+b1 delta_dj op(I),
+    s_x=n2, s_u=z.
+
+Both U_x s_x and U_u s_u are exactly z. Let |V_z> denote the input-z column of the original V1 on T1×P. Orthonormal operator coordinates and the original writer coefficients give the key identity
+
+    <t^(1)_(z,l)|t^(1)_(d,j)> = lambda delta_(l,z) delta_(j,d),
+    for d∈{x,u}.
+
+Indeed the off-diagonal token coordinates have different first index and are orthogonal; only the two diagonal coordinates share the original scalar/traceless overlap lambda. This excludes all other terms without a fitted overlap or a new reference. For any old pointer-only completely positive operation Lambda on P at this boundary, with Kraus operators M_r (the following is also an arbitrary-channel mathematical control), projection onto V_z leaves amplitude
+
+    (<V_z|⊗I_S)(I_T1⊗M_r⊗I_S)|Omega_d>
+      = lambda <z|M_r|d> |z>_S.
+
+The first beta=op(E_zx) token component is absent before the old joint face, independently of M_r, since this operation does not act on T1. The original unread joint face F_s of §141 thus has the exact post-face beta block
+
+    b_Lambda |beta,x,z><beta,x,z|,
+    b_Lambda = 2s kappa lambda² Tr(E rho),
+    E = [Lambda†(|z><z|)] restricted to the x,u input code.
+
+All quantities are unnormalized joint masses for a trace-decreasing branch. If all outcomes are included, this is the normalized input's actual complete face probability weight in that block. The original source phase enters only through the off-diagonal E_xu. This yields a precise iff condition: an exact quiet x response and nonzero u response occurs if and only if E=a|u><u| on the original x,u code, for some a>0. The necessity uses positivity: E_xx=0 implies E_xu=0. The condition, if met, would remove all quiet-source contribution, not merely reduce it. But it is a requirement on the pre-face operation, not a license to design one and call it native.
+
+In the actual old two-write caller Lambda is the stock unread second writer D2(X)=(7/8)X+Tr(X)I/24. Its dual gives E=I_code/24, reproducing §141. More generally suppose any further pointer-only CP operation Gamma follows that actual second unread writer, before the same first joint range face. Put L=Gamma†(|z><z|)≥0 on the full pointer. The effective pulled-back effect becomes
+
+    E=(7/8)L|_code+(Tr L)/24 I_code.
+
+Therefore if any active response exists, L is nonzero and the quiet x response is strictly positive. More quantitatively,
+
+    E_xx ≥ Tr L/24,
+    E_uu ≤ (7/8+1/24) Tr L = 22 Tr L/24,
+    b_quiet / b_active ≥ 1/22
+
+for any nonzero active joint mass, s,kappa>0. The bound is sharp in the mathematical control L proportional to |u><u| (e.g. Kraus |z><u|), not an identified native operation. A trace-decreasing Gamma still obeys this bound for its *unnormalized* joint masses; conditional probabilities divided by branch-dependent success rates are not the same quantities. Actual source x and u controls using the old weak ray and matrix transport formulas, plus a rank-one extremal control, verify the ratio and full complex coherence formula. No further operation confined to P after the stock second record is ignored can meet the exact original quiet/active condition for this one-range-face route. The obstruction is specific to this original interface; it does not forbid a joint action involving the coherent second record.
+
+**Receiver-inclusive extension.** The same 1/22 joint-mass floor even holds for an arbitrary subsequent CP operation Gamma on P×S (and later ancillary records, if they are traced), so long as it does not act on T1 or the original T2 and the latter has been ignored. The previous overlap identity forces both original contributing S vectors to be z. Set
+
+    L = (I_P⊗<z|_S) Gamma†(|z><z|_P⊗I_S) (I_P⊗|z>_S) ≥ 0.
+
+Then the trace of the V_z-compressed output is lambda² Tr([D2†(L)]_code rho), precisely the previous effect. The normalized beta block's S state can now vary, so only its total mass and quiet/active floor are asserted; the equality of the full beta block does not extend to arbitrary Gamma. This covers the actual old controlled U and additional receiver-only transformations, with the bound verified on the original U and joint P/S CP controls. No operation confined to the later receiver and pointer after ignoring T2 can make the subsequent single old T1 joint range face exactly quiet on x while active on u. A coherent action using T2 itself is not covered by this exclusion.
+
+### 2. Keep the actual second writer record: the complete new beta block is a lossless encoding of the original source
+
+We now remove the diagnostic trace of the second writer record, using its actual old Kraus stack V2 with kappa2=1/24, T2 its original nine-dimensional coherent token. There is no new independently prepared record. On source d, the state after the second original writer (before the remaining old U) is
+
+    |Xi_d> = sum_(j,k) t^(2)_(j,k)⊗t^(1)_(d,j)⊗|k>_P⊗U_j|s_d>_S.
+
+The same exact overlap identity projects onto the original first writer range column V_z only at k=z,j=d. Thus
+
+    (<V_z|⊗I_T2,S)|Xi_d>
+       = lambda sqrt(kappa2) |e_d>_T2⊗|z>_S,
+    e_x=op(E_xz), e_u=op(E_uz).
+
+These are orthonormal traceless directions of the actual original second token; they are not copied classical source labels. Let W be the isometry from the original x/u source code to T2, W|d>=|e_d>. Since the original T1 beta projection of V1|z> is sqrt(kappa) beta⊗x, the beta projection of S_V1|Xi_d> equals
+
+    lambda sqrt(kappa kappa2) |e_d>_T2⊗|beta,x,z>_(T1,P,S).
+
+The original unread face uses K_s=(1−s)I+s S_V1, J_s=sqrt(2s−s²)(I−S_V1). The beta component before this face is exactly absent even with the full T2 retained, so the two projected branches multiply this same amplitude by s and −sqrt(2s−s²), respectively. Summing their full density contributions gives the exact joint block
+
+    Pi_beta F_s(Xi(rho)) Pi_beta
+      = b_s (W rho W†)_T2 ⊗ |beta,x,z><beta,x,z|_(T1,P,S),
+    b_s = 2s kappa kappa2 lambda².
+
+Here Xi(rho) is the actual coherent isometric lift of the input density; Pi_beta denotes the existing original beta coordinate as a mathematical compression, not a newly enacted measurement. This identity is exact for every allowed complex source coherence and four checked original writer strengths. It sharpens §141: **the reduced new first-token beta block is indeed identical for every source, but jointly with its original second record it retains the entire original quantum source state, including its complex coherence.** No new source bit was created. Discarding the second original record loses access to the distinction that remains available in this full mathematical block.
+
+For any two source densities rho,sigma, the trace norm of the corresponding joint beta-block difference is b_s ||rho−sigma||_1. Once normalized on that mathematical block, the actual T2 state retains the full original trace distance. In particular the quiet x and active u states, identical on the new beta response itself, correspond to orthogonal states e_x and e_u in the original T2. This is a source-specific conditional retention result, not an assumption that a physical system selects Pi_beta or can perform the optimal distinguishing read. It distinguishes loss of the local source record from loss of source identity in the full old quantum state.
+
+The next original U sends S=z to v=U_x z because P=x on this block. One more original stock coherent writer, now keeping its original record T3, contributes at P=u the factor sqrt(kappa2) op(E_xu)_T3, independent of source d. The original B=beta⊗u block then obeys exactly
+
+    Pi_B Xi_3(rho) Pi_B
+      = kappa2 b_s (W rho W†)_T2
+          ⊗ |op(E_xu)><op(E_xu)|_T3
+          ⊗ |B,v><B,v|_(T1,P,S).
+
+For the actual matched raw source, b_1=25/6144 and kappa2 b_1=25/147456. The apparently incorrect B response from §141 still holds the original coherent source *in the old second record*. All local first-record and B populations remain identical for pure x and u; full retention is not the same as correct source-selective action.
+
+### 3. The old second-record read recognizes a statistical portion of that original distinction, without choosing a ray
+
+For the normalized T2 state W rho W† in the displayed diagnostic block, consider the original complete Haar token read of PR358, with either of the two original matched reader settings phi=0,pi from §134. The old density is D_phi(q)=9 <t_phi(q)|W rho W†|t_phi(q)> and the original operator-coordinate token gives exactly
+
+    D_phi(q)=12 |q_z|² (q_x*,q_u*) rho (q_x,q_u)^T.
+
+It is independent of phi because the two source code coordinates are traceless. Write q_x,q_u=sqrt(1−Z) qtilde, Z=|q_z|². Complex qutrit Haar measure has Z density 2(1−Z) on [0,1] and conditionally qtilde Haar on the complex two-dimensional unit sphere (up to global phase). The factorization
+
+    D_phi(q)=12 Z(1−Z) <qtilde|rho|qtilde>
+
+shows that the radial factor is the same for every source; integrating Z gives the normalized qubit ray density 2 <qtilde|rho|qtilde>. For two qubit source densities with Bloch vectors r,s, the signed density difference is (r−s)·n, with n uniform on the sphere. Thus the total variation of this entire original read, on the explicitly displayed normalized beta block, is exactly
+
+    TV = ||r−s||/4 = D_tr(rho,sigma)/2.
+
+There is no chosen q point or optimized selected branch. For the previously identical quiet x and active u beta response, this old T2 read gives TV=1/2; the finite bin |q_u|²>|q_x|² gives an exact probability difference 1/2, or b_s/2=25/12288 in unnormalized mass on the actual matched beta block. The measured density on a positive-measure subset is positive for both pure source states except on their Haar-null orthogonal rays, so no finite nonzero-probability subset of this original Haar read perfectly selects u and excludes x. Thus an original statistical read is available in the mathematical block, but the complete read law does not itself perform a perfectly source-selective event.
+
+These statements characterize the old read of the conditional joint block, not a demonstrated physical beta flag. The original reduced caller neither makes this beta projection nor retains or reads T2 in the required way. The full coherent proof does not eliminate the need to derive an actual source-controlled action involving the old T2; it shows exactly what information would make such an action possible and where it already resides.
+
+**Premise ledger:** INHERITED: original PR358 writer coefficients and Haar token read, §134 sharp read setting, PR342 original unread range face F_s; PR365 original raw x/u source and original U; PR367 original stock repeated write; coherent second and third Kraus stacks from the original writer (same as prior §§136–138, no new prepared records). DERIVED: exact general pointer effect necessary/sufficient for quiet/active beta block; sharp 1/22 joint-mass bound on CP preprocessing acting on only P or P/S after dropping the second record; exact full quantum source isometry W into existing T2 in the original beta block, exact B block after next actual original write, complete old q read TV=half original trace distance and finite-bin distinction, no positive-measure perfect selection through that read. SUPPLIED: coherent custody of original records, original writer/U calls, inserted original joint range face and subsequent optional call/read; beta and B block compressions as mathematical diagnostics, not executed selections. NOT_DERIVED: physical access to that joint block, how the source-specific T2 relationship acts on the earlier T1 or the current P in the original caller, necessity of any such action or physical initiation. The earlier source-independent reduced response is not a loss of total information, and the new source retention is not yet a source-dependent physical exchange.
+
+**Next:** the original second coherent record contains the exact source distinction in the otherwise wrong-source beta/B branch. Test the actual old operations on that T2/P relationship, especially the original second writer's own range and scalar projectors, using the original next recontact and unchanged earlier T1 rather than a new T2-conditioned gate or chosen q. Does one of those existing relationships cause a source-dependent old outcome or change without invoking an extra read or source label? Distinguish actual full joint correlations from a conditional beta/B diagnostic; test quiet source and matched-marginal controls. If action on T2 is merely possible, identify the exact unsupported invocation rather than mistaking its retained information for a physical actor.
+
+**Verification:** initial standalone 16,976 assertions PASS and full candidate replay 9,950,831 assertions PASS (maximum residual 1.7053025658242404e-13); extended standalone including receiver-inclusive CP bounds 17,001 assertions PASS (maximum residual 2.220446049250313e-16). The verification program extends the initial full replay by 25 checks. Exact historical coefficient basis, coherent source columns for four first strengths, both branches of original unread face, arbitrary source covariance, exact third-write coherent B subblock, old read density and sharp local quiet floor tested, including general joint P/S controls. Immutable extended full verifier replay recorded in the historical connection map. Numerical controls are not a replay of the original Python runtime.
