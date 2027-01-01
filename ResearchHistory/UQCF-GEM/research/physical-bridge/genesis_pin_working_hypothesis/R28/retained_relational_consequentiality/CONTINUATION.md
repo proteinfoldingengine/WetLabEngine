@@ -505,3 +505,115 @@ The earlier §129 internal phase cycle depended on a supplied loss-only whitenin
 **Premise ledger:** INHERITED: full PR348 stopped amplitudes, original E_l, original M, actual PR365 repeated target instrument, original coherent-output covariance construction only where explicitly conditional. DERIVED: nonzero unwhitened cycles of full stack; robust diagonal-weight four-cycle; exact gauge-invariant cycle of original old outcome-word effects; pairwise overlap closure forcing sign without assuming ambient dimension; exact unnormalized old probability contrast and cancellation law; true first-plus-second outcome gain and all-depth saturation. CONDITIONAL: original input preparation and active domain, actual old instrument invocation and repeated calls, accessibility/retention of corresponding word outcomes and statistical comparison. SUPPLIED for coherent covariance only: coherent physical branch custody; no such grant needed for the word effect invariant. RULED OUT: loss-only whitening is necessary for any cycle in the original complete instrument; coherent joint inter-branch read is mathematically necessary to define the old word-effect invariant; arbitrary phase choices preserving all old pair overlaps alter the cyclic sign; repeating the same real receiver indefinitely supplies additional TV for this phase comparison. NOT_DERIVED: compulsory physical effect execution, endogenous outcome recording, a first information-to-physical-event law. No independent review.
 
 **Verification:** original complete stack isometry and covariance cycle, actual original rank-one word matrices, exact overlap/cyclic traces, 256 relative phase controls, 1,020 initial active density/phase cases, 16,320 depth recurrence controls, nondegenerate diagonal reweighting and gauge invariance, complete word TV and original probability comparison. Standalone candidate 127,188 assertions PASS, maximum residual 2.842170943040401e−14. Full local candidate replay 9,661,649 assertions PASS, maximum residual 2.842170943040401e−14.
+
+
+## §131. Original actuality law does not compel a positive-strength next event; its ambient repeat produces a relative line but not relative support pruning
+
+2027-01-01 UTC | Independent first-principles continuation; not independently reviewed. §130 obtained the reflected phase relationship in the existing first and subsequent receiver word effects without loss-only whitening. We now trace the precise earliest unsupported arrow using the original December 2 primitive actuality package, and investigate its own covariant event law on the support it produces. This is a source-specific boundary and a constructive geometry result. It does not assert a universal impossibility of endogenous events.
+
+### The old primitive package explicitly contains identity and sharp endpoints
+
+Re-inspected original [ATOMIC_ACTUALIZATION.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/ATOMIC_ACTUALIZATION.md), blob 3c4652da3ed31c249d96ca73e7b0deffa681f1f6, its [atomic_actualization.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/atomic_actualization.py), blob 3861dcad6b21d5f29a2888603fa94bb32e6d3c2c, and [test_atomic_actualization.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/test_atomic_actualization.py), blob cb5fbb73a622e992b68d0423af1bf3187bd11510. The historical theorem derives projector form from nonzero CP atomicity, trace-nonincreasingness and repeatability as an actual fact; corank one additionally requires proper, sequentially primitive support loss. The old stable-endpoint control minimal_face_path(P,s) is
+
+    A_s=P+(1−s)Q,   B_s=sqrt(2s−s²) Q,   Q=I−P,  0≤s≤1.
+
+The completeness relation A_s†A_s+B_s†B_s=I holds throughout. The original tests explicitly include s=0 (identity, no event) and s=1 (sharp face). This family is not a new interpolation introduced to manufacture stasis; we retain exactly the historical rule and its parameter. It already acknowledges that invoking the parameter's nontrivial endpoint is a separate requirement.
+
+Now apply this old path to P=P1 on the original K4 survivor of §130 (PR348 original M and PR365 original repeated receiver). The survivor lies in J=span(x,u). The new continuation-failure word effect, on the original logical input J, is
+
+    D_s=J† K4† B_s†B_s K4 J=(2s−s²)D0,
+
+where D0 here denotes the fixed sharp K4→K1 word effect of §130, not the value of D_s at s=0. For *every positive s*, its normalized rank-one effect equals D0/Tr(D0). Thus the same closed effect geometry and cyclic sign derived in §130 remain exactly unchanged while the probability of this consequence can be arbitrarily small. Its s=0 endpoint vanishes, so a normalized nonzero ray ceases to denote an outcome there; this is not a claim that an absent effect has a normalized geometry. To treat the existence of that nonzero effect as an already executed event would supply the nontriviality under investigation.
+
+The exact old rank-one-CP Choi repeatability defects can be computed on this path. Let a=1−s and b=2s−s². With Frobenius norm of the defect of the squared map minus its original map,
+
+    error(A_s)^2=4 a²(1−a)²+a⁴(1−a²)²,
+    error(B_s)=b(1−b).
+
+For 0<s<1 both defects are strictly positive. The endpoints have zero defects (at s=0 the zero failure map is not itself a nonzero atomic branch). Therefore demanding a nonzero, exactly repeatable failure branch selects s=1 within this old family, but demanding only stability of the actual state or the surviving nonzero branch admits the identity endpoint. The historical actualization theorem is preserved: it determines the sharp form *conditional on nontrivial proper support loss*. No inherited condition has been shown to compel such loss from the mere existence of the §130 reflected effect.
+
+In fact, on the actual previously occupied survivor plane J, the nonhit operator A_s has restricted squared singular values
+
+    1, 1−s+s²/2,
+
+which are at least 1/2 for every allowed s. It is injective on J even at s=1. For a faithful rank-two survivor, this nonhit event changes the plane but **does not reduce the rank of its occupied state**. The complementary outcome has restricted positive effect b |x><x|/2, so on the current survivor its probability lies between 0 and b/2 (the endpoints are attainable for pure active states). The original sharp failure therefore has probability at most 1/2 even when this physical interaction is presumed to occur; a faithful survivor gives positive but nonunit probability at all positive strengths. The conditional failure would reduce rank, but its occurrence cannot be inferred from the full rank-two support alone. This distinguishes corank one in the ambient qutrit from a loss of a direction of the actually occupied support.
+
+### The old unchanged covariant primitive law produces a relative line, but not another support loss
+
+The same original December 2 result derives the covariant corank-one instrument in dimension d *conditional on the stated nontrivial event package*:
+
+    G_P(rho) = d/(d−1) P rho P  per normalized Haar face measure.
+
+For d=3 its coefficient is 3/2, and its unread map is 5 rho/8 + Tr(rho) I/8. We ask what this very same ambient law predicts if it is invoked again on the rank-two support it produces. This is a different explicit conditional continuation, not an assertion that the old law calls itself.
+
+For the original uniform Genesis input I/3, the first corank-one outcome P has density one; its normalized state is P/2. Write n for the original excluded unit normal of P. Let the second ambient projector Q=I−|m><m|, with q=|<n,m>|². Decompose m=sqrt(q)e^{i angle}n+sqrt(1−q)v where v lies in P; q has the Beta(1,2) Haar density 2(1−q). Outside the zero-measure cases q=0,1 the existing planes supply their intersection line
+
+    R=P∩Q=P−|v><v|,
+
+and their restricted second outcome effect on the existing input support is
+
+    P Q P = R+q(P−R).
+
+Thus the geometric intersection R has rank one without choosing a new ray. However the actual sharp ambient branch Q rho Q, for any faithful rank-two rho on P, has rank two whenever q>0. The restriction Q|ran(P) is injective; exact loss of a direction of P requires m∈ran(P), i.e. q=0, a Haar-null set. Its Born-weighted ambient outcome density is bounded and gives that set zero probability. No exact finite-probability second pruning can be inferred simply from the dimensionality of that intersection. A generic ambient rank-two event may instead yield a new rank-two support. This result is conditional on the unchanged ambient law and faithful occupied input; it is not a no-go for explicitly support-relative instruments or other original interactions.
+
+For uniform rho=P/2 the actual q density of the second ambient event is
+
+    f(q)=(3/2)(1−q²),  0≤q≤1.
+
+It integrates to one; E(q)=3/8. In the actual normalized QPQ/(1+q) output, the intersection direction R has eigenvalue 1/(1+q); the complementary survivor direction in Q has eigenvalue q/(1+q). Both are nonzero almost surely. The expected actual output purity is
+
+    integral f(q)(1+q²)/(1+q)² dq = 6 log(2)−7/2 ≈ 0.6588830834.
+
+So this same old law does generate measurable spectral and relative geometry change (starting purity 1/2), conditional on invocation. It does **not** produce the pure rank-one state that merely intersecting the two classical face labels might suggest. The geometry of two existing records is not identical to their actual subsequent quantum state.
+
+### The relative line has an exact existing outcome law, and is not a sharp relative measurement
+
+The previous result was for the uniform pin's first conditional state. More generally, for any normalized rho supported on P, let w=Tr(R rho). The original second ambient law's density relative to the Haar decomposition (q,R,relative normal phase) is
+
+    (3/2) Tr(Q rho) = (3/2)[q+(1−q)w].
+
+The labels P and Q define R without requiring an independent preferred axis or comparison basis. Haar conditional on P makes R uniform as a base direction *within P*, and q independent of that base direction. Integrating the actual old outcome density over q and the unused phase gives
+
+    f_existing(R|rho) = 1/2 + Tr(R rho),
+    E_existing(R)=P/2+R  on the prior support.
+
+It is normalized by integral R dHaar(P)=P/2. This is exactly an equal mixture, at the level of outcome probabilities, of a uniform relative line law and the sharp relative Born law. The proper d=2 support-relative covariant law from the same December 2 mathematical formula would instead give
+
+    f_relative(R|rho)=2 Tr(R rho),
+    E_relative(R)=2R.
+
+The actual ambient records therefore supply a nontrivial relative line and an intrinsic probability contrast, *without* adding a quantum read. But even when rho is orthogonal to R their coarse ambient density on R is 1/2, rather than zero. This is a substantive difference in predicted observable statistics. For the uniform first state P/2 the two outcome direction densities happen to agree (both uniform); the actual conditional quantum states do not: ambient remains rank2 with the purity above, relative event is rank1 and pure. Distinguish an outcome-law coincidence from the physical event.
+
+Moreover every original second ambient effect restricted to P is positive definite for Haar almost every Q, with eigenvalues proportional to 1,q. Any nonzero positive classical integration or coarse graining of those actual outcomes also has strictly positive expectation in every input ray of P. Hence no nonzero-mass set of these outcomes, and no complete classical postprocessing into relative R labels, produces a sharp rank-one conditional relative effect. For a continuous coarse label this statement also follows by integrating over any proposed output sets and disintegrating: almost every nonzero coarse outcome density is a positive mixture of the full-rank original effects. One must not treat the null set q=0 as a finite-probability exact selective event.
+
+There is a sharp quantitative diagnostic for approximate relative selection using only q from the existing faces. Grant a rotationally invariant classical acceptance w_acc(q) between zero and one, with no source-dependent selection. Let the total acceptance be a finite positive alpha. The prior-support-relative density after accepting is A P+B R with A+B/2=1, where
+
+    alpha = integral w_acc(q) (3/4)(1+q) 2(1−q) dq,
+    A = integral w_acc(q) (3/2)q 2(1−q) dq / alpha.
+
+The denominator is the acceptance for every normalized rho on P, since the uniform relative direction average has Tr(R rho)=1/2. For fixed alpha, minimizing the floor A requires acceptance of the lowest q first: the ratio of the integrands is 2q/(1+q), strictly increasing. The minimizing threshold 0≤q≤epsilon has
+
+    alpha = (3 epsilon−epsilon³)/2,
+    A = epsilon(3−2epsilon)/(3−epsilon²),    B=2(1−A).
+
+Every epsilon>0 retains a strictly positive floor. Exact proper-support relative probabilities occur only as epsilon→0 with acceptance tending to zero. This diagnostic grants a classical selector the old q labels; it is not an inherited selector, an actual finite event mass at q=0, or a proposal to hand Genesis a preferred threshold.
+
+### Simply changing dimension to the occupied support is not one fixed CP continuation
+
+The historical primitive formula also specifies c=d/(d−1) for d=2. If the next original record *actually supplies* the prior P as the current operational system and the law is invoked relative to that rank-two plane, this fixes the Haar rank-one law within P, conditional on requiring nontrivial proper support descent and covariance under its stabilizer. It does produce rank one. But feeding the occupied support into the formula without deriving that record or routing is a new state-dependent choice of operational domain.
+
+The exact unread support-relative map from that formula is
+
+    Phi_P(rho)=rho/3+P/3,
+
+for normalized rho supported on rank-two P. This is a valid linear CP channel on the fixed known two-dimensional domain (with the trace in the second term if rho is unnormalized). It does not define one fixed linear qutrit channel when P is recomputed from the unknown input density. For example take rho0=(|x><x|+|u><u|)/2 and rho1=(|z><z|+|x><x|)/2. Each uniform rank-two state is unchanged by its own support-relative channel. Their equal mixture is full rank, with diagonal (1/4,1/2,1/4) in z,x,u. On this mixture the adaptive dimension-three rule predicts the original full-space unread law; its difference from the mixture of the two support-relative outputs is
+
+    diag(1/32,−1/16,1/32),    trace distance 1/16.
+
+This is an exact convex-linearity failure, not a dispute about numerical tolerances. Even restricted to all rank-two states on varying planes, no fixed linear qutrit channel can realize all these support-relative unread actions. Every uniform rank-two state (I−|n><n|)/2 would be fixed. Summing three mutually perpendicular such states gives I, so the linear map fixes I; subtracting twice each state gives every rank-one projector fixed. Those projectors span the Hermitian space. The map must be identity, yet a nonuniform rank-two state is changed by Phi_P. This rules out that particular unrecorded state-dependent substitution into a single fixed linear channel, not CP maps conditioned on an actually available support record.
+
+An actual retained first outcome label P could allow a **joint** classical/quantum controlled operation applying the relative law, and all resulting probabilities would be derived from the old dimensional formula once that control is present. The missing premise is physical retention and delivery of the old P as the operational support of the next event, together with actual invocation. Neither the old outcome law nor the intersection relation proves that the system executes this domain selection. This is a specific next target in the Genesis program: derive the endogenous relation that makes a prior outcome's support the operating domain of a subsequent event, without a supplied external receiver, fresh copy, clock or selected threshold.
+
+**Premise ledger:** INHERITED: old PR365 K4 survivor and next original P1 projector, actual December 2 minimal_face_path, stable-endpoint/CP-atomicity theorem, corank-one Haar conditional-law formula. DERIVED: same closed word geometry for every positive old strength with unnormalized scale 2s−s²; conditional endpoint selection under nonzero repeatable branch; occupied support rank preservation on the actual nonhit survivor and probability bound; relative intersection line from two existing ambient face labels, exact Born-weighted ambient repeated outcome and purity law, coarse relative line probability E=P/2+R and positive-definite classical refinement obstruction, optimal finite-acceptance threshold boundary for supplied selector; impossibility of unrecorded support-adaptive unread law as one fixed linear qutrit channel. CONDITIONAL: first and second actual event invocation, physical access to both original face labels, original state preparation. SUPPLIED for comparison only: choice to invoke rank-relative law on an available known P, threshold acceptance, actual joint control from P record. RULED OUT: unchanged ambient Haar repeat almost surely produces another exact drop of faithful rank-two occupied support; its merely intersected label means the physical state is rank one; positive-mass classical refinement of that actual ambient outcome law realizes a proper relative sharp measurement; normalized reflected geometry fixes positive strength or bare repeatability alone rules out identity; unrecorded support-adaptive substitution is a fixed linear qutrit quantum channel. NOT_DERIVED: why a nontrivial CP-atomic operation actually happens, why its previous outcome becomes a physically usable domain record, why proper relative loss must occur rather than ambient continuation. No independent review; no general claim that information cannot account for native events.
+
+**Verification:** exact inherited path matrices and Choi repeatability defects over 129 strengths; 2,048 actual ambient projector intersection, effect, conditional state and probability controls with complex rays and several support densities; normalization and exact Haar moments checked by quadrature, threshold-acceptance controls, explicit adaptive mixture defect and spanning argument controls. Standalone candidate 118,330 assertions PASS, maximum residual 6.661338147750939e−16. Full local candidate replay 9,779,979 assertions PASS, maximum residual 2.842170943040401e−14.
