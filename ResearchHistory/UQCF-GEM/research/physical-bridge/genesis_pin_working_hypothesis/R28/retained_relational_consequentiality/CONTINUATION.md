@@ -946,3 +946,88 @@ These are two independent levels of insufficiency: the unchanged unread writer c
 **Premise ledger:** INHERITED: actual PR358 writer/weak token and scalar projection; its parameter family; Dec 2 proper atomic projector amplitudes, covariance and conditional law; PR365 actual raw source, original U, full old S leg sequence. DERIVED: exact equivalence of the unread maps, common original isometry and token-space read orbit for both actual historical amplitudes, unitary/no-information branch family, uniqueness of corank-one phase in this orbit, disjoint rank-one readouts (no joint classical refinement), exact q+old flag law invariance beyond q-only information, same-density same-all-flags witness with 4sqrt(2)/21 actual S coherence distance and equality of all later old receiver-only words. SUPPLIED/CONDITIONAL: setting eta=5/6 (chosen to match old laws, not physically derived); actual source preparation and original caller execution; selecting any particular reader phase/record occurrence. NOT_DERIVED: physical phase operation/selection, native occurrence of any event, routing before first read or required access to a different physical operation. The source-matrix computation is a reconstruction on pinned formulas, not full original Python runtime execution or independent peer review. No claim of a new physical law, spacetime, gravity or unique physical continuation.
 
 **Verification:** 45 actual/diagnostic rays, seven token phases, all nine matrix units of the original unread channel, full 9D operator basis and Haar token POVM (exact polynomial quadrature), all five archived receiver flags plus full branch matrices at the matched witness. Standalone matrix controls: 19,469 assertions PASS (maximum residual 2.886579864025407e−15). Full candidate replay: 9,847,252 assertions PASS (maximum residual 2.842170943040401e-14).
+
+## §135 — The existing recontact mechanism releases an old receiver distinction that its own repeated read destroys
+
+**Target:** §134's exact same-record counterexample, not a new read or proposed S phase gate. Examine whether a subsequently inherited operation can make the matched first source history consequential. The earliest remaining premise is actual invocation of that recontact while the original joint association is still intact.
+
+**Original source:** [PR367's recontact_observability/audit.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6. It uses the *same* original PR365 controlled transport U, actual weak_ray.kraus(Q,.5) (including complex q), nine concrete weak-ray probes, the native receiver E2, and actual repeated unread writer then U. The source certifies conditional full joint observability, but does not establish the input history, intrinsic invocation, or selection. §134 explicitly supplies the first weak-vs-sharp source occurrence at eta=5/6; the following recontact is at the historical stock eta=.5, not at a newly fitted strength. We reuse the full original five-leg PR365 outcome law, not just E2. The sole preparation is the same supplied raw source from §§126,134, and the exact matched first label q1=(z+x+i u)/sqrt(3). No fresh independent copy is inserted. Evidence and original source pins for the first event and receiver appear in §134.
+
+### Exact unread all-depth obstruction; the existing quantum carrier has not become a classical reference
+
+Write R+ and R− for the full pointer×S states immediately after §134's first original matched call and its controlled U, and D=R+−R−. Both have trace one. The previous section obtained reduced S difference with the z-to-x,u entries 4i/21. Keeping the actual pointer blocks, with block indices z,x,u, gives
+
+    D_zz=0,
+    D_xx=D_uu=[[0,2i/21,2i/21],[-2i/21,0,0],[-2i/21,0,0]],
+    D_zx=[[A+i B,0,0],[-i B,0,0],[G,0,0]],
+    A=sqrt(6)/7, B=sqrt(6)/21, G=sqrt(3)/7.
+
+All blocks have zero compression onto z-perp on both sides. This follows by expanding the original branch difference −4rho/3+2{Q1,rho}: each term has an unmodified source leg and that leg maps under first U to old z. Directly substituting the original raw source, original U and q1 yields the displayed exact blocks. In particular all diagonal pointer blocks are purely imaginary antisymmetric in the old real frame. The original unread pointer channel at eta=.5 acts by
+
+    W(D)=(7/8)D+(1/24)I_P⊗Tr_P D.
+
+Its diagonal blocks mix only the diagonal blocks. Controlled U separately conjugates each of these blocks by a real orthogonal U_i, preserving pure imaginary antisymmetry. By induction, *every number* of the actual old unread W→U recontacts stays inside this diagonal-block subspace. All five final S flag effects are real, so trace against the reduced imaginary antisymmetric difference is zero for every flag. This proves all-depth indistinguishability for the specified original unread recontact sequence; it is not a claim about every quantum interaction. The exact unread source is not physically compelled to make the retained distinction readable.
+
+### The same original writer, conditioned on its own next record, exposes the receiver distinction
+
+Consider the actual continuous weak-ray read of the second stock writer. Its amplitude is
+
+    M(Q2)=(I+Q2)/sqrt(2).
+
+No new gate on S is supplied. For any second q2, applying the selected M on the original pointer while retaining its association with S leaves a difference whose S block compression onto z-perp is still zero (each old block has that property, and the local pointer operation forms linear combinations of those blocks). Therefore a five-leg S read at that point, without the second U, reports zero difference in K1,...,K4 and reports only the second q density difference in K0. This does not provide anything beyond the q record alone.
+
+Now perform the same old archived U on that second pointer-writer output, as in PR367. To distinguish a real receiver consequence from just different frequencies of q2, use the balanced original ray family
+
+    q2(phi)=(z+exp(i phi)x)/sqrt(2).
+
+For these rays the trace of the matched-first-history difference after the second M is exactly
+
+    m(phi)=(3/2)(A cos(phi)−B sin(phi)),
+
+from the original D_zx trace; the diagonal-block trace difference was zero. Thus the second outcome q2 has identical density for the two histories at the two opposite phases with tan(phi)=3. One diagnostic is
+
+    exp(i phi*)=(1+3i)/sqrt(10),
+    q2*=(z+((1+3i)/sqrt(10))x)/sqrt(2).
+
+This ray is a diagnostic point of the *existing continuous original weak-ray outcome family*; it is not a new prescribed outcome or a claim that the original system selects it. The same case is then analyzed over an open set of actual outcomes rather than postselecting this point.
+
+At the matched q2*, the real part of the diagonal-block cross contribution after M has coefficient 3/8, with real vector
+
+    w=(sqrt(6)x+sqrt(3)u)/(7sqrt(10)),
+    H=|w><z|+|z><w|.
+
+All contributions from the original diagonal pointer blocks are purely imaginary and do not affect the real receiver probabilities. For the second controlled U the exact real reduced S difference is therefore
+
+    Re Delta_S = (3/8)(U_z H U_z^T + U_x H U_x^T).
+
+This can be obtained without numerical optimization: the balanced ray has M_zz=M_xx=3/(2sqrt(2)), M_zx=exp(−i phi)/(2sqrt(2)), so each relevant diagonal block gains (3/8)(exp(i phi)D_zx+exp(−i phi)D_xz); the real part of exp(i phi*) times the z component of D_zx vanishes by the matching equation. Use the exact unchanged U_z and U_x from §126. The original K0 and K2 joint density differences are
+
+    g0 = (5sqrt(6)+2sqrt(3))/(56sqrt(10)) = 0.0887219368074598...,
+    g2 = −[(1/sqrt(3)−1)sqrt(2)+(1+1/sqrt(3))]/(56sqrt(10))
+       = −0.00553191510891244....
+
+For g0, the effect |z><z| gives 3/8 times w_x+2(w_x+w_u)/3, hence the positive result. For g2, the old effect is |u><u|/3; the z transport contributes zero since (U_z z)_u=0. The x transport gives −t[(t−1)w_x+(t+1)w_u]/8 for t=1/sqrt(3), which gives the expression above. The other old flags have negative differences at q2*; direct evaluation on the original five effects gives
+
+    (0.08872193680746,−0.03606309574036,−0.00553191510891,
+     −0.03466250904106,−0.01246441691712).
+
+Both second q outcome densities are 1.022227547718... (Haar density, not discrete probability). Thus the old five flag *conditional* law differs in total variation by 0.0867927468845 (about **8.679 percentage points**), equal here to the original K0-vs-rest comparison. In contrast, both first q and second q densities coincide and all original flag distributions measured before the second U coincide; on the same original first history, the old receiver itself reports additional distinguishing information following the second actual archived comparison. This is strictly stronger than the prior §134 result of merely finding hidden coherence with a newly chosen measurement.
+
+### It is not necessary to select the diagnostic q2*
+
+For each allowed q2, let g(q2) be the difference in the existing K0 joint density and m(q2) the second writer's outcome density difference, retaining the given matched q1. The complete old q2+K0-vs-rest record's total variation relative to q2 alone increases by
+
+    integral [|g|+|m−g|−|m|]/2 dmu(q2).
+
+At q2* the integrand is g0>0. It is continuous, giving strict gain on an open set of positive Haar measure. For an explicit admittedly conservative lower bound, let epsilon=g0/8. The trace norm of D is at most 2; every actual weak M has operator norm sqrt(2), and ||M(Q)−M(Q*)||=||Q−Q*||/sqrt(2). Therefore the change of either binary outcome's signed joint density, including after U, is bounded by 4||Q−Q*||, where the norm of the projector difference is its operator norm. On the projective ball ||Q−Q*||≤epsilon, g≥g0/2 and m−g≤−g0/2. The local TV gain is at least g0/2. For Haar qutrit rays the mass of that ball is epsilon^4, since |<q,q*>|² has Beta(1,2) density. Thus
+
+    TV(q2,K0 or not) − TV(q2) ≥ (g0/2)(g0/8)^4
+                              ≈ 6.7106583×10^(−10) > 0.
+
+The lower bound is very loose, not a predicted average size and not the conditional 8.679-point value. It proves a gain for the complete continuous outcome law, including all second q2, with no postselected q2 or chosen basis. By continuity the same strict inequality also holds locally in q1 near the matched q1, hence the full common q1,q2,flag joint law of the two candidate instruments has strictly greater distinguishing power than q1,q2 alone: at the matched pair the binary signed densities have strictly opposite signs, so this persists in a product neighborhood of positive joint Haar reference measure. If q1 is discarded, their first unread joint channel is identical, and no fixed later sequence can distinguish it; if q2 is discarded after the matched q1, the all-depth proof above applies. This exact difference between retained and discarded record laws is central to the thesis. Neither theoretical existence of q records nor a mathematical ability to perform a read proves that they are physically accessible in the native scenario.
+
+No new S receiver, complex calibrated S gate, selected physical event, force law or external time has been introduced. The existing recontact route on the same carrier can expose the distinction *when it is invoked with the original association and the record retained*. It does not show that information itself compels that invocation or preservation. The remaining first unsupported arrow is the actual source-bound continued use of the original coherent pointer×S association together with its own q record, before the existing receiver has erased it. The old repeated S-only call is proven insufficient; the old repeated joint unread call is also proven insufficient. The selected-outcome joint instrument with all labels retained is the relevant existing alternative. Next investigate the original writer's retained quantum pointer token: can its unchanged physical record naturally enable the second recontact while ensuring the distinction is still source-bound, instead of handing the selected classical q label or intermediate joint custody to the caller?
+
+**Premise ledger:** INHERITED: same original matched first source construction of §134, actual PR367 eta=.5 continuous weak ray family, archived controlled U, original recontact caller's unread pointer map, PR365 exact S-only original legs/E2. DERIVED: exact common diagonal-block invariant and full unread all-depth receiver blindness; before-U all non-K0 signed densities zero even with the second selected writer; matched two-label q2 diagnostic with exact existing receiver response, opposite signs and 8.679-point conditional distinguishability; strictly positive complete continuous-record gain beyond q-only, without q2 selection. SUPPLIED: first strength match, source preparation/initial call, recontact while original joint association survives, access to retained q1 and q2 records. CONDITIONAL: the existing original selected branch occurrence law. NOT_DERIVED: native recontact invocation, actual record custody or why a correspondence happens at all. These are pinned source-matrix derivations and numerical replay, not historical Python runtime or independently reviewed native physical milestones.
+
+**Verification:** exact old block identities and all-depth invariant, direct controls to depth 16 of unread recontact, each of the nine archived probes, complete old receiver flags before/after second U, matched ray and 64 balanced-ray phase checks against explicit analytic matrix. Standalone 2,824 assertions PASS (maximum residual 8.881784197001252e−16). Full candidate replay 9,850,076 assertions PASS (maximum residual 2.842170943040401e-14).
