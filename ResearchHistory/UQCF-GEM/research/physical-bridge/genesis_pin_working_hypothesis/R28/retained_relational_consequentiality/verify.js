@@ -6862,4 +6862,69 @@ for(let eta of [0,.5,5/6,1]){let {kap,As}=kw(eta),lambda=1-3*kap,p0=1-8*kap/3,S=
 counts.oldRangeFaceRecontact=raw;
 }
 
+{
+const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),zero=n=>mSc(id(n),0),I=id(3),tr=M=>M.reduce((a,r,k)=>add(a,r[k]),C()),norm=v=>Math.sqrt(v.reduce((a,z)=>a+z[0]**2+z[1]**2,0)),conj=z=>C(z[0],-z[1]),outer=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),unit=v=>v.map(z=>sc(z,1/norm(v))),mv=(M,v)=>M.map(r=>r.reduce((a,z,j)=>add(a,mul(z,v[j])),C())),scalar=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),pr=v=>outer(v,v),mn=(a,b,tag)=>{for(let i=0;i<a.length;i++)for(let j=0;j<a[i].length;j++)for(let k=0;k<2;k++)near(a[i][j][k],b[i][j][k],tag)},kron=(a,b)=>a.flatMap(r=>b.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),F=[mSc(I,1/Math.sqrt(3)),[[C(1),C(),C()],[C(),C(-1),C()],[C(),C(),C()]].map(r=>r.map(z=>sc(z,1/Math.sqrt(2)))),[[C(1),C(),C()],[C(),C(1),C()],[C(),C(),C(-2)]].map(r=>r.map(z=>sc(z,1/Math.sqrt(6))))];
+ for(let [i,j] of [[0,1],[0,2],[1,2]]){let E=outer(I[i],I[j]);F.push(mSc(mAdd(E,dag(E)),1/Math.sqrt(2)),scalar(mSub(E,dag(E)),C(0,1/Math.sqrt(2))))}
+ const op=M=>F.map(f=>tr(mMul(dag(f),M))),kap=(Math.sqrt(1+2*5/6)-Math.sqrt(1-5/6))**2/12,blocks=F.map((f,j)=>mSc(f,Math.sqrt(j?kap:3*(1-3*kap)+kap))),read=(v)=>blocks.reduce((a,b,j)=>mAdd(a,scalar(b,sc(conj(v[j]),3))),zero(3)),token=(Q,th)=>op(mAdd(mSc(I,1/(3*Math.sqrt(3))),scalar(mSub(Q,mSc(I,1/3)),sc(C(Math.cos(th),Math.sin(th)),2/Math.sqrt(3))))),K=(Q,th)=>scalar(mAdd(scalar(I,add(C(2),sc(C(Math.cos(th),-Math.sin(th)),-1))),scalar(Q,sc(C(Math.cos(th),-Math.sin(th)),3))),C(1/Math.sqrt(6))),act=(k,r)=>mMul(mMul(k,r),dag(k));
+ near(kap,1/8,'same strength');for(let i=0;i<9;i++)for(let j=0;j<9;j++)near(tr(mMul(F[i],F[j]))[0],+(i===j),'archived basis');mn(blocks.reduce((a,b)=>mAdd(a,mMul(dag(b),b)),zero(3)),I,'archived isometry');
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){let E=outer(I[i],I[j]);mn(blocks.reduce((a,b)=>mAdd(a,act(b,E)),zero(3)),mAdd(mSc(E,5/8),mSc(I,+(i===j)/8)),'unread exact units')}
+ let phases=[0,Math.PI,Math.acos(-1/4),-Math.acos(-1/4),.3,1.2,2.8];let rays=I.slice();for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)for(let phase of [C(1),C(0,1)])rays.push(unit(I[i].map((z,k)=>add(z,mul(phase,I[j][k])))));
+ for(let j=1;j<=36;j++)rays.push(unit([C(Math.sin(j*.7),Math.cos(j*.6)),C(Math.cos(j*.4),Math.sin(j*.8)),C(Math.sin(j*.3),Math.cos(j*.9))]));
+ let s=1/Math.sqrt(2),t=1/Math.sqrt(3),z=I[0],x=I[1],u=I[2],n1=unit([C(1),C(1),C()]),n2=unit([C(1),C(1),C(1)]),Uz=[[s,s,0],[-s,s,0],[0,0,1]].map(r=>r.map(v=>C(v))),Ux=[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]].map(r=>r.map(v=>C(v))),U=[Uz,Ux,I].reduce((a,b,i)=>mAdd(a,kron(pr(I[i]),b)),zero(9)),P=[z,n1,n2].map(v=>mSub(I,pr(v))),[P0,P1,P2]=P,Q0=pr(z),Q1=pr(n1),Q2=pr(n2),legs=[Q0,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),mMul(mMul(mMul(P0,P2),P1),P0)],E=legs.map(k=>mMul(dag(k),k)),effects=E.map(e=>kron(I,e)),a=x.flatMap(v=>n2.map(w=>mul(v,w))),b=u.flatMap(v=>z.map(w=>mul(v,w))),rho=mAdd(mAdd(mSc(pr(a),9/14),mSc(pr(b),5/14)),mSc(mAdd(outer(a,b),outer(b,a)),-Math.sqrt(3)/7));
+
+
+
+
+
+const vd=(a,b)=>a.reduce((s,z,j)=>add(s,mul(conj(z),b[j])),C()),vnorm=v=>Math.sqrt(vd(v,v)[0]),cp=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),g=unit(cp(op(outer(u,x)),z).map((v,i)=>add(v,sc(cp(op(outer(z,x)),u)[i],-1)))),G=pr(g),gfull=kron(G,I),R=mSub(id(81),mSc(gfull,2)),source=(p,r,im)=>mAdd(mAdd(mSc(pr(a),p),mSc(pr(b),1-p)),mAdd(scalar(outer(a,b),C(r,im)),scalar(outer(b,a),C(r,-im)))),coherent=(ls,prior)=>{let b=ls.map(l=>ls.map(r=>mMul(mMul(l,prior),dag(r))));return Array.from({length:81},(_,i)=>Array.from({length:81},(_,j)=>b[Math.floor(i/9)][Math.floor(j/9)][i%9][j%9]))},partialP=M=>Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>[0,1,2].reduce((a,k)=>add(a,M[Math.floor(i/3)*9+3*k+i%3][Math.floor(j/3)*9+3*k+j%3]),C()))),I_P=M=>Array.from({length:81},(_,i)=>Array.from({length:81},(_,j)=>Math.floor(i%9/3)===Math.floor(j%9/3)?M[Math.floor(i/9)*3+i%3][Math.floor(j/9)*3+j%3]:C())),redT=M=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>[0,1,2,3,4,5,6,7,8].reduce((a,k)=>add(a,M[k*9+i][k*9+j]),C()))),redP=M=>I.map((r,i)=>r.map((_,j)=>[0,1,2].reduce((a,k)=>add(a,M[3*k+i][3*k+j]),C()))),redToken=M=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>Array.from({length:9},(_,k)=>M[9*i+k][9*j+k]).reduce(add,C()))),prob=M=>effects.map(e=>tr(mMul(e,act(U,redT(M))))[0]),traceG=M=>tr(mMul(gfull,M))[0],mix=M=>mAdd(mSc(M,7/8),mSc(I_P(partialP(M)),1/24)),dephase=M=>M.map((r,i)=>r.map((v,j)=>Math.floor(i/9)===Math.floor(j/9)?v:C())),blockPin=M=>M.map((r,i)=>r.map((v,j)=>(Math.floor(i/9)===0)===(Math.floor(j/9)===0)?v:C())),kw=eta=>{let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12;return {kap,As:F.map((f,j)=>kron(mSc(f,Math.sqrt(j?kap:3*(1-3*kap)+kap)),I))}},
+ v=mv(Ux,z),vp=mv(Uz,v),effectlaw=[1/3,-1/6,0,1/36-Math.sqrt(2)/9,-7/36+Math.sqrt(2)/9],Z=mSub(pr(u),pr(z));
+ 
+
+
+const beta=op(outer(z,x)), e=[op(outer(x,z)),op(outer(u,z))],t3=op(outer(x,u)),w2=kw(.5),vecAdd=(a,b)=>a.map((z,i)=>add(z,b[i])),vecSc=(a,c)=>a.map(z=>sc(z,c)),vecZero=n=>Array.from({length:n},()=>C()),vn=(a,b,tag)=>{for(let i=0;i<a.length;i++)for(let j=0;j<2;j++)near(a[i][j],b[i][j],tag)},seg=(a,j)=>a.slice(9*j,9*j+9),lift=(q,M)=>As0=>As0.flatMap((A,j)=>mv(M,seg(A,q))),applyLocal=(M,a)=>Array.from({length:9},(_,j)=>mv(M,seg(a,j))).flat(),projectV=(As,a)=>{let y=As.reduce((acc,A,j)=>vecAdd(acc,mv(dag(A),seg(a,j))),vecZero(9));return As.flatMap(A=>mv(A,y))},cutBeta=a=>Array.from({length:9},(_,i)=>beta.reduce((s,b,j)=>add(s,mul(conj(b),a[9*j+i])),C())),xZ=cp(x,z),uV=cp(u,v),dSource=[a,b],dAxis=[x,u],pWriteB=As=>As.map(A=>mMul(U,A)),makeDensity=(cols,p,r,im)=>mAdd(mAdd(mSc(pr(cols[0]),p),mSc(pr(cols[1]),1-p)),mAdd(scalar(outer(cols[0],cols[1]),C(r,im)),scalar(outer(cols[1],cols[0]),C(r,-im)))),projT2=(cols,p,r,im)=>makeDensity(cols,p,r,im),dotCut=(a,b)=>vd(a,b),readDensity=(M,q,theta)=>9*vd(token(pr(q),theta),mv(M,token(pr(q),theta)))[0],rays2=[...I,n1,n2,unit([C(1),C(),C(1)]),unit([C(0,1),C(1),C(1)]),unit([C(.4,.7),C(.2,-.9),C(.3,.5)])];
+ let info={};
+ for(let eta of [0,.5,5/6,1]){
+ let {kap,As}=kw(eta),lam=1-3*kap,first=dSource.map(s=>As.flatMap(A=>mv(mMul(U,A),s))),cut=amp=>cutBeta(projectV(As,amp)),cons=first.map(s=>w2.As.map(B=>applyLocal(B,s))),target=Math.sqrt(kap*w2.kap)*lam, amp=2*kap*w2.kap*lam*lam;
+ for(let d=0;d<2;d++){
+ for(let j=0;j<9;j++){
+ let in0=cons[d][j];vn(cutBeta(in0),vecZero(9),'beta absent even in full coherent second record');
+ vn(cut(in0),xZ.map(z=>mul(z,sc(e[d][j],target))),'exact coherent T2 retains source in beta-face amplitude');
+ }
+ }
+ let normcheck=0;
+ for(let strength of [0,.3,1]){
+ let colsA=[],colsB=[],colsC=[];
+ for(let i=0;i<2;i++){
+ let m=cons[i].map(a=>cut(a)),f=m.map(a=>vecSc(a,strength)),g=m.map(a=>vecSc(a,-Math.sqrt(2*strength-strength*strength)));
+ let c0=f.map(a=>dotCut(xZ,a)),c1=g.map(a=>dotCut(xZ,a));colsA.push(c0);colsB.push(c1);
+ // third original writer after old U; beta is not acted on, so restrict beta and final P=u, S=v
+ let third=m.flatMap(bb=>w2.As.map(B=>mv(B,mv(U,bb))));let d3=third.map(bb=>dotCut(uV,bb));vn(d3,cp(e[i],t3).map(z=>sc(z,target*Math.sqrt(w2.kap))),'exact B subblock after third original coherent write');colsC.push(d3);
+ }
+ for(let [p,r,im] of [[9/14,-Math.sqrt(3)/7,0],[1,0,0],[0,0,0],[.5,.2,.1]]){
+ let d=mAdd(makeDensity(colsA,p,r,im),makeDensity(colsB,p,r,im)),src=makeDensity(e,p,r,im),w=amp*strength;mn(d,mSc(src,w),'exact entire encoded source after summing both original face outcomes');near(tr(d)[0],w,'beta probability independent source');for(let q of rays2)for(let theta of [0,Math.PI]){
+ let z0=vd(z,q),qx=vd(x,q),qu=vd(u,q),zpop=z0[0]**2+z0[1]**2,qp=add(add(sc(mul(conj(qx),qx),p),sc(mul(conj(qu),qu),1-p)),add(mul(mul(conj(qx),qu),C(r,im)),mul(mul(conj(qu),qx),C(r,-im))))[0];near(readDensity(d,q,theta),12*w*zpop*qp,'complete old T2 q density on coherent beta subblock');}
+ if(eta===5/6&&strength===1&&p===9/14)info={betaBlockWeight:w,thirdExchangeBlockWeight:w*w2.kap,conditionalReadTVOrthogonal:.5,finiteBinUnnormalizedGap:w/2};
+ }
+ }
+ // Any P-only CP operation. Test actual old menu as conditional controls plus exact extremal map.
+ let Klist=[...I.map(q=>mSc(mAdd(I,pr(q)),1/Math.sqrt(2))),mSc(mAdd(I,pr(n1)),1/Math.sqrt(2)),mSc(mAdd(I,pr(n2)),1/Math.sqrt(2)),Uz,Ux,outer(z,u),outer(z,x),[[C(.3,.1),C(.2,-.3),C(.5,0)],[C(.4),C(-.1,.2),C(.2)],[C(.02),C(.04),C(.1)]]];
+ for(let K0 of Klist){
+ let K=kron(K0,I),cs=first.map(c=>cut(applyLocal(K,c))),keff=mMul(dag(K0),mMul(pr(z),K0)),Etr=tr(keff)[0],RR=7/8,ss=1/24,after=cons.map(bs=>bs.map(c=>cut(applyLocal(K,c))));
+ for(let d=0;d<2;d++){let j=d+1;vn(cs[d],xZ.map(z=>mul(z,sc(K0[0][j],Math.sqrt(kap)*lam))),'general P-only branch before second writer exact source amplitude');let mass=after[d].reduce((sum,a)=>sum+vd(a,a)[0],0);let rhs=kap*lam*lam*(RR*keff[j][j][0]+ss*Etr);near(mass,rhs,'general P-only after stock second unselected writer exact mass');}
+ let m0=after[0].reduce((sum,a)=>sum+vd(a,a)[0],0),m1=after[1].reduce((sum,a)=>sum+vd(a,a)[0],0),cross=after[1].reduce((sum,a,j)=>add(sum,vd(a,after[0][j])),C());
+ near(cross[0],kap*lam*lam*RR*keff[2][1][0],'exact source coherence real');near(cross[1],kap*lam*lam*RR*keff[2][1][1],'exact source coherence imag');test(m0+1e-12>=m1/22,'sharp quiet floor all CP branch controls');if(K0===Klist[7]&&eta===5/6){near(m0,m1/22,'extremal rank-one control saturates');info.sharpQuietActiveRatio=m0/m1;}
+ }
+ }
+
+ // Stronger receiver-only control: even arbitrary joint P/S CP map after D2 is covered by
+ // its positive effect on the P input at the common actual aligned S=z.
+ {
+ let {kap,As}=kw(5/6),lam=1-3*kap,first=dSource.map(s=>As.flatMap(A=>mv(mMul(U,A),s))),cons=first.map(c=>w2.As.map(B=>applyLocal(B,c))),Qz=kron(pr(z),I),cut=amp=>cutBeta(projectV(As,amp)),old9=[U,dag(U),kron(outer(z,u),I),mMul(kron(outer(z,u),I),U),mAdd(mSc(id(9),.25),mSc(U,.2))];
+ for(let K9 of old9){let L9=mMul(dag(K9),mMul(Qz,K9)),L=I.map((r,i)=>r.map((_,j)=>L9[3*i][3*j])),D=mAdd(mSc(L,7/8),mSc(I,tr(L)[0]/24)),after=cons.map(bs=>bs.map(c=>cut(applyLocal(K9,c))));
+ let masses=after.map(x=>x.reduce((s,v)=>s+vd(v,v)[0],0)),cross=after[1].reduce((sum,a,j)=>add(sum,vd(a,after[0][j])),C());near(masses[0],kap*lam*lam*D[1][1][0],'arbitrary P/S CP mass quiet');near(masses[1],kap*lam*lam*D[2][2][0],'arbitrary P/S CP mass active');near(cross[0],kap*lam*lam*D[2][1][0],'arbitrary P/S CP coherence real');near(cross[1],kap*lam*lam*D[2][1][1],'arbitrary P/S CP coherence imag');test(masses[0]+1e-12>=masses[1]/22,'arbitrary joint receiver-only sharp floor');}
+ }
+ // Complete old read: Haar qubit sphere average |r dot n| = ||r||/2. Check explicit bin integral.
+ near(6*(1/2-2/3+1/4),.5,'old q bin exact normalized pure-source contrast');counts.retainedSourceAfterRangeFace=info;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
