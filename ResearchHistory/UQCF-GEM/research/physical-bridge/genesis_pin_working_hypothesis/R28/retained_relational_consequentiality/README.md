@@ -5449,3 +5449,97 @@ This two-phase conditional construction belongs to the broader established subje
 **Premise ledger:** DERIVED: complete necessary/sufficient two-call matching formula from original overlap; one-call and reversed-order obstruction; existence across entire inherited qutrit writer strength range; branch-independent channel on occupied original full source, including independently chosen conjugate outward and return phases; no extra direct record-to-S coupling; restricted fixed-gate arithmetic obstruction for individual phase gates and exact finite-word obstruction for every root-of-unity phase menu on the two original projectors. CONDITIONAL: coherent invocation of source-derived phases on both existing projections, matching within each transport, full custody of old writer output, actual receiver operation and required coherent restoration/ordering. SUPPLIED: the task of settling the original raw source against its old absorber anchor. RULED OUT: independent numerical phase choice, orientation selection across outward and return stages, or a separate token-S coupling is mathematically necessary in this particular construction; any finite word in the two original projectors using any root-of-unity phases suffices for exact source exposure. NOT_DERIVED: native access to the specifically derived phase gates, matching or invocation, or physical initiation. No claim of novelty beyond quantum information theory.
 
 **Verification:** exact algebra above; five inherited writer strengths including stock and maximum; 20 independent outward/return root combinations across strengths, 60 full original source columns tested both before and after actual original U, unitary/range controls, opposite-root-in-pair, one-phase and reverse-order tests, 320 sampled first-phase checks of the exact unit-modulus compatibility condition. Standalone candidate: 52,592 checks PASS, max residual 3.1086244689504383e−15. Full local candidate replay: 7,904,366 assertions PASS; maximum residual 1.7694179454963432e−14. The finite-word arithmetic obstruction is proved separately above, not inferred from sampling.
+
+
+## §123. The existing receiver improves conditional closure with fixed phases; exact settlement needs more than two receiver calls in this library
+
+2027-01-01 UTC | Independent mathematical continuation; local matrix replay; not independently reviewed. Native source-to-physical-event bridge remains NOT_DERIVED.
+
+**Question.** §122 proved that finite coherent root-of-unity phase words on the original scalar and intact ranges cannot exactly expose the full source. Does the actual original receiver rotation outside those two ranges overcome the obstruction, without supplying a continuously adjustable phase or a new record? We find a measurable improvement using the four old phase values, and an exact adverse boundary for all finite phase words with at most two original receiver calls.
+
+**Source binding.** Re-read [PR367 original caller and transport](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6; [PR365 original loss-pair receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), blob 288277a5e2e6e2054342d177aa748f68d029cc7d; [PR348 anchor and event projectors](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py), blob 9ecbd92ccde7c8e60b245d5939551ed02e384ae0. Same original writer, scalar/intact projections and phase type as §§121–122. PR367's original receiver uses the reduced pointer, not this new conditional full coherent sequence.
+
+### Existing fixed phase type improves both anchor probability and full-code closure probability
+
+Use the previous notation V=sqrt(p)B+sqrt(q)C, q=1−p=8 kappa/3, and the original vectorized writer
+
+    psi_d = b sum_i |i,i,d> + h sum_j |d,j,j>,
+    h=sqrt(kappa), b=[sqrt(3−8 kappa)−h]/3.
+
+The scalar encoding B_d has only pointer coordinate d. For each other pointer j≠d, C_d has exactly one contribution |d,j,j> with coefficient h/sqrt(q). Both B_d and C_d lie in the original source-label sector H_d, spanned by the three diagonal token coordinates at pointer d and the two off-diagonal coordinates |d,j,j>, j≠d. The three sectors H_z,H_x,H_u are mutually orthogonal. A and Pi act within these sectors, as does the original receiver U=controlled(U_z,U_x,I) on P,S; the target-only anchor sign does likewise. No supplied label-selection operation is needed in the following construction.
+
+Let L_a=S_Pi(a) S_A(a), with the *old fixed phase type* a in {1,i,−1,−i}. Let r_a be the squared coefficient of C in L_a V. The same exact expression as §122 gives, for equal phases a=exp(i phi),
+
+    r_a=q |1+(a−1)(p a+q)|²
+       =q [1−2p(1−cos(phi))]².
+
+Each wrong pointer coordinate j≠d has squared weight w_a=kappa r_a/q=3r_a/8. The right pointer carries the complementary weight 1−2w_a. Apply the unchanged original U, then L_a† on the same old T,P space (the inverse uses the corresponding old opposite phases). Thus
+
+    G_a=L_a† U L_a,
+
+with identity extensions on S understood. No arbitrary numerical phase is needed for this partial calculation. Nor is a direct T-to-S wire, a fresh record or a selected outcome used. The implementation still **conditionally supplies** coherent phase calls on these particular two old projections, and their ordering and restoration.
+
+The original target rays are n_z=(z+x)/sqrt(2), n_x=(z+x+u)/sqrt(3), n_u=z; by construction U_d n_d=z. The probability of the old target anchor z after the operation on original source column psi_d tensor n_d is
+
+    P_d=1−w_a m_d,   (m_z,m_x,m_u)=(5/6,1,7/6).
+
+This follows by summing the squared target components for each wrong pointer coordinate. L_a† does not change that target marginal. More importantly, the simultaneous amplitude to the *full original writer code* and the original anchor, namely <psi_d,z|G_a|psi_d,n_d>, is real and exactly
+
+    g_d=1−w_a l_d,
+    l_z=2−sqrt(2/3)−1/sqrt(2),
+    l_x=2−sqrt(2/3)−1/sqrt(3),
+    l_u=2−1/sqrt(2)−1/sqrt(3).
+
+Indeed compressing U between the identical L_a psi_d states averages its three blocks with their actual pointer weights. The final code and anchor joint projector is Pi tensor |z><z|, a diagnostic product of existing projections. Because the original label sectors are preserved, there are no off-diagonal label transfers in this projection, and the raw x/u cross term is multiplied by g_x g_u. The whole output is a unitary image of the input and retains its global quantum information; conditioning on the diagnostic projection is *not* enacted.
+
+For the actual original PR365 x/u raw covariance, weights 9/14,5/14 and cross coefficient −sqrt(12)/14, the anchor probability is therefore 1−89 r_a/224, and the probability of the full code and anchor together is (9 g_x²+5 g_u²)/14. At stock p=8/9, q=1/9:
+
+| Equal phases on A then Pi | Residual non-scalar weight r_a | Old S anchor | Full old code and anchor | Raw cross-amplitude factor within that diagnostic |
+|---|---:|---:|---:|---:|
+| Identity / original U only | 1/9 | 95.5853% | 94.6959% | 0.9456823 |
+| +i or −i | 49/729 | 97.3294% | 96.7740% | 0.9669612 |
+| −1 | 529/729 | 71.1683% | 67.9877% | 0.6724581 |
+
+The fixed quarter-phase candidate thus improves the actual old joint code-plus-anchor probability by approximately 2.0781 percentage points, and the old target anchor by approximately 1.7441 points, without a fresh receiver or continuously tunable phase. It also improves the retained projected cross amplitude. It does not restore the complete occupied old code exactly; the full output remains coherent and includes residual components outside that diagnostic. The two fixed sign operations alone in this equal two-call ordering actually make the result worse. This is an exact model-specific partial construction, not an observation that the old caller executes it.
+
+### Adverse control: no finite root-of-unity phase sequence with only one old receiver call achieves exact closure
+
+The gate library for this obstruction is arbitrary finite words of S_A(a), S_Pi(a) with root-of-unity phases; the actual U or U†; and the original S anchor sign Z=I−2|z><z| on S. The sign Z commutes with both range phase gates and conjugates U to U†. Move all such signs to the end, changing the orientation of receiver calls as appropriate. The final sign is harmless for an exact z target (a common scalar), and the source rays and gates are otherwise unchanged. Count each U or U† as one primitive receiver call; no new powered gate is provided for free.
+
+A zero-call word cannot turn n_x into z. For exactly one U or U†, any prior phase word puts each intact input into a B+C combination aB_d+cC_d, with the same coefficients across labels. §122's finite root-of-unity obstruction at stock p=8/9 ensures c≠0. On the x source, the wrong pointer u is present with nonzero amplitude c h/sqrt(q) and its receiver block is identity. Its target ray therefore remains n_x, not z, irrespective of receiver orientation. Subsequent T,P-only phase words cannot change the marginal of S. In fact the missing anchor probability in this column is at least (2/3)(kappa/q)|c|²=|c|²/4, even for inverse orientation. Thus one receiver call cannot yield the exact requested complete settlement.
+
+### Two calls fail as well, from a target-valued witness untouched by any intervening range phases
+
+For each d, let j,k be the two pointer labels different from d, in increasing order, and define the normalized original joint coordinate difference
+
+    D_d=(|d,j,j>−|d,k,k>)/sqrt(2).
+
+Both A and Pi annihilate D_d, because its vectors have off-diagonal token coordinates with equal source coefficients. In particular, for *every* coherent phase about A or Pi, D_d is fixed, not just its expectation. With S included, contraction by <D_d| tensor I_S gives a target-valued vector that is unchanged by any word of the intervening range phases.
+
+Consider any two-call word, normalized as above to
+
+    F_2 U^tau F_1 U^sigma F_0,
+
+where sigma,tau are independently ±1, and each F_i is any finite word of the allowed source range phases. Suppose it maps the original source column to the required old code and anchor, allowing even a column-dependent final phase for the sake of the obstruction.
+
+Immediately before the first receiver, the T,P code is aB_d+cC_d. Immediately after the second receiver and before F_2 it would need to be a'B_d+c'C_d tensor z, with a possible overall phase absorbed in a',c'. Since F_0 and F_2† are finite root-of-unity words at stock p=8/9, both c and c' are nonzero by §122. Apply the D_d contraction to the state after the first receiver and to the state obtained by undoing the second receiver from its required output. The B_d part contributes zero; the C_d contractions give respectively
+
+    h c/sqrt(2q) [U_j^sigma n_d − U_k^sigma n_d],
+    h c'/sqrt(2q) [U_j^(−tau) z − U_k^(−tau) z].
+
+These two target vectors must be equal, because the only intervening F_1 fixes the witness. The condition does not depend on the number or choice of phase calls in F_1. In particular the bracket vectors must be complex-collinear for any exact solution, even if c and c' have different complex phases.
+
+Write s=1/sqrt(2), t=1/sqrt(3). The actual two original real rotations of §121 imply:
+
+* If sigma=tau, use d=u, j=z,k=x. Then n_u=z. The bracket vectors in target coordinates are (s−t,−sigma(s−t),sigma t) and (s−t,+sigma(s−t),−sigma t). Their first-two-coordinate determinant is 2 sigma (s−t)²≠0.
+* If sigma=−tau, use d=x, j=z,k=u. The first bracket is t(2s−1,−1,0) for sigma=+1 and t(−1,2s−1,0) for sigma=−1. The second bracket is (s−1,−sigma s,0). In either orientation their first-two-coordinate determinant is −2t(1−s)≠0.
+
+A nonzero real two-coordinate determinant also excludes complex-collinearity. In every possible pair of orientations, at least one of the actual two occupied source labels x or u has an incompatible witness; equality would force c=c'=0, contradicting the finite phase-word obstruction. This is independent of full-space code completion, and it requires neither a new source, arbitrary probe, nor a supplied measurement. The witness is a vector in the original coordinate space used for the proof, not a claimed physically available read.
+
+The actual raw x/u state is positive definite on its two-dimensional associated column span (covariance determinant 33/196). The gates preserve the two mutually orthogonal source-label sectors. Consequently exact settlement of that raw state with its original encoded source in the common anchor subspace would force each occupied column individually to land in its corresponding old code-and-anchor ray. It cannot evade the obstruction by cancellation of mixed-state contributions, arbitrary relative source phase, or label mixing. No exact solution exists using this specified library with at most two receiver calls, even with arbitrarily many fixed root-of-unity range phases between them. A finite random mixture of such words cannot give deterministic exact settlement either, because the error outside the target subspace is nonnegative in each component.
+
+**Boundary and next test.** This proof is not an all-gate or all-length impossibility. At least three invocations of the old receiver are necessary *if* restricted to this finite-word gate library and exact stock settlement is achievable. The proof does not establish that three suffice, and does not cover other two-system operations, arbitrary phases on either projector, selected branch repair, or a new receiver coupling. The quarter-phase result gives a concrete partial improvement using the inherited fixed phase *type* rather than a newly adjustable phase. The physical question stays sharply separated: no rule has yet been found requiring access to, or execution of, even this simpler coherent fixed-phase composition. Next investigate the witness constraints with additional original receiver recontacts or an actual inherited operation outside this algebra, rather than optimizing a supplied new phase or selecting outcomes.
+
+**Premise ledger:** DERIVED: exact pointer leakage and original joint target amplitudes from one unchanged old receiver bracketed by fixed range phases; positive improvement on actual raw x/u covariance and projected cross-amplitude; label-sector preservation; target-valued dark witness lying outside both old ranges; stock no-go for any finite root-of-unity phase word with zero, one or two original receiver calls including anchor sign conjugations. CONDITIONAL: coherent custody/access of the old intact writer and scalar projection, invocation of the old phase type on those actual projections, U and its order, same original absorber task. RULED OUT: exact settlement using at most two original receiver calls in this restricted library (not all possible inherited operations). NOT_DERIVED: native access, obligatory coherent phase execution, physical initiation or law beyond the model. No independent review.
+
+**Verification:** actual original three-column writer and original receiver matrices; five writer strengths, four fixed phase values, 60 original source-column checks of target anchor, full-code amplitude, cross-label exclusion and normalization, 40 dark-witness invariance controls and 20 exact orientation determinant controls. Standalone candidate 19,042 numerical comparisons PASS, max residual 2.3592239273284576e−15. Formal arbitrary-word argument and arithmetic stock condition are exact, not a finite enumeration. Full local candidate replay 7,923,408 assertions PASS; maximum residual 1.7694179454963432e−14.
