@@ -6486,4 +6486,95 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedCoordinateContinuationAndRecord=report;
 }
 
+
+ 
+// §133: actual nonorthogonal closure geometry versus isotropic support transition.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),z=I3[0],x=I3[1],u=I3[2],s=1/Math.sqrt(2),t=1/Math.sqrt(3),n1=[C(s),C(s),C()],n2=[C(t),C(t),C(t)],old=[z,n1,n2],
+ Q=old.map(v=>out(v,v)),P=Q.map(q=>mSub(I3,q)),sum=A=>A.reduce(mAdd),
+ tr=A=>A.reduce((s,r,i)=>s+r[i][0],0),apply=(A,B)=>mMul(mMul(A,B),dag(A)),
+ inner=(a,b)=>a.reduce((s,x,j)=>add(s,mul(conj(x),b[j])),C()),norm=A=>A.flat().reduce((s,v)=>s+dot(v,v),0),
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ report={frames:{},pairControls:0,oldCompletion:{}};
+ const mubs=[...I3];for(let a=0;a<3;a++)for(let b=0;b<3;b++)mubs.push([0,1,2].map(k=>sc(C(Math.cos(2*Math.PI*(a*k*k+b*k)/3),Math.sin(2*Math.PI*(a*k*k+b*k)/3)),t)));
+ const tet=[[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]].map(r=>r.map(v=>C(v*t))),
+ S=sum(Q),pS=l=>l**3-3*l*l+1.5*l-1/6,
+ bisect=(a,b)=>{let fa=pS(a);for(let k=0;k<80;k++){let m=(a+b)/2;if(fa*pS(m)<=0)b=m;else{a=m;fa=pS(a)}}return(a+b)/2},
+ eig=[bisect(0,.2),bisect(.2,1),bisect(2,3)],
+ realCross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],
+ realNorm=a=>Math.sqrt(a.reduce((s,v)=>s+v*v,0)),ev=eig.map(l=>{let A=S.map((r,i)=>r.map((v,j)=>v[0]-(i===j?l:0))),r=[[0,1],[0,2],[1,2]].map(([i,j])=>realCross(A[i],A[j])).sort((a,b)=>realNorm(b)-realNorm(a))[0];return r.map(v=>C(v/realNorm(r)))});
+ near(tr(S),3,'exact old normal frame trace');near(tr(mMul(S,S)),6,'exact old normal frame second trace');
+ near(eig.reduce((a,b)=>a+b),3,'old Gram eigenvalue sum');near(eig.reduce((a,b)=>a*b),1/6,'old Gram determinant');
+ for(let i=0;i<3;i++){
+  near(pS(eig[i]),0,'exact characteristic root');mv(S,ev[i]).forEach((v,j)=>near(v[0],eig[i]*ev[i][j][0],'derived normal completion eigenvector'));
+  for(let j=0;j<3;j++)near(inner(ev[i],ev[j])[0],+(i===j),'orthonormal eigendirections');
+ }
+ const w=1/(3*eig[2]),rema=eig.slice(0,2).map(l=>1/3-w*l),comp={r:[...old,...ev.slice(0,2)],w:[w,w,w,...rema],name:'oldFiveAtomDiagnostic'};
+ const Z=S.map(r=>r.map(v=>Math.round(6*v[0]))); // exact integer Krylov determinant below
+ let krylov= [[1,0,0],[1,1,0],[1,1,1]].map(v=>{let mulv=v=>Z.map(r=>r.reduce((s,x,j)=>s+x*v[j],0)),a=mulv(v),b=mulv(a);return v.reduce((s,x,i)=>s+x*realCross(a,b)[i],0)});
+ for(let k of krylov)test(k!==0,'old normal overlaps every completion eigenray');
+ nearM(sum(comp.r.map((v,i)=>mSc(out(v,v),comp.w[i]))),mSc(I3,1/3),'actual old normal equal-weight residual rank-two diagnostic completion');
+ report.oldCompletion={eig,w,rema,oldTotal:3*w,krylov};
+ let frames=[{r:I3,w:I3.map(()=>1/3),name:'originalCoordinate'},{r:tet,w:tet.map(()=>1/4),name:'tetraDiagnostic'},
+ {r:mubs,w:mubs.map(()=>1/12),name:'fourMUBDiagnostic'},comp];
+ for(let f of frames){
+  nearM(sum(f.r.map((v,i)=>mSc(out(v,v),f.w[i]))),mSc(I3,1/3),'isotropic frame control');
+  let ex=0,ex2=0,c=0,p0=0,p1=0,delta=0,pc=0,loss=0,same=0,rotate=0,normChange=0,planeChange=0,purity=0;
+  for(let i=0;i<f.r.length;i++)for(let j=0;j<f.r.length;j++){
+   let qi=out(f.r[i],f.r[i]),qj=out(f.r[j],f.r[j]),p=mSub(I3,qi),q=mSub(I3,qj),X=dot(inner(f.r[i],f.r[j]),inner(f.r[i],f.r[j])),base=f.w[i]*f.w[j],
+    rho=mSc(p,.5),U=apply(q,rho),z0=tr(U),actual=base*1.5*z0,post=mSc(U,1/z0);
+   near(z0,(1+X)/2,'exact conditional repeat face probability');
+   let co=norm(mSub(mMul(qi,qj),mMul(qj,qi)));near(co,2*X*(1-X),'pairwise noncommutativity exact');
+   near(tr(mMul(post,post)),(1+X*X)/(1+X)**2,'actual output purity from overlap');
+   ex+=base*X;ex2+=base*X*X;c+=base*co;pc+=actual;purity+=actual*tr(mMul(post,post));planeChange+=actual*norm(mSub(p,q));
+   if(X<1e-18){p0+=base;loss+=actual;let R=mMul(p,q);nearM(post,R,'orthogonal normals give exact rank-one intersection physical output');normChange+=actual*norm(mSub(p,R));}
+   else{delta+=base*(1-X);if(1-X<1e-12){p1+=base;same+=actual;nearM(post,rho,'same plane repeat leaves uniform prior unchanged');}else rotate+=actual;normChange+=actual*norm(mSub(p,q));}
+   report.pairControls++;
+  }
+  near(ex,1/3,'first-moment isotropy fixes mean overlap');near(pc,1,'actual joint mass normalized');near(c,2*(1/3-ex2),'commutator mean determined by second overlap moment');
+  near(loss,.75*p0,'rank loss probes atom at exact orthogonality');near(same,1.5*p1,'same support probes atom at exact equality');near(loss+same+rotate,1,'three outcomes exhaustive');
+  near(.5-loss,.75*delta,'exact rank loss deficit from nonorthogonal pair residue');
+  test(loss<=.5-3*c/8+1e-12,'linear noncommuting tradeoff');
+  test(loss<=.75*(1-1/(3-4.5*c))+1e-12,'second-moment Cauchy bound on orthogonal atom');
+  near(planeChange,1+3*c/4,'mean face projector change determined by commutator mean');
+  near(normChange,1+3*c/4-loss,'mean actual occupied support change includes rank drop correction');
+  test(purity<=.75-3*c/16+1e-12&&purity>=.75-3*c/8-1e-12,'purity gain and commutator tradeoff');
+  test(c>=-1e-12&&c<=1/3+1e-12,'universal complex qutrit commutator bounds');
+  report.frames[f.name]={ex2,c,loss,same,rotate,planeChange,normChange,purity};
+ }
+ // Same complete unread CPTP map for the 2-design versus original Haar,
+ // despite different conditional support loss. Check all matrix units and powers.
+ const mP=mubs.map(v=>mSub(I3,out(v,v))),mChannel=A=>sum(mP.map(q=>mSc(apply(q,A),1/8))),
+   haarChannel=A=>mAdd(mSc(A,5/8),mSc(I3,tr(A)/8));
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+   const A=out(I3[i],I3[j]);nearM(mChannel(A),haarChannel(A),'MUB complete unread channel equals original Haar on every matrix unit');
+   let state=A;for(let n=1;n<=8;n++){state=mChannel(state);nearM(state,mAdd(mSc(A,(5/8)**n),mSc(I3,(1-(5/8)**n)*tr(A)/3)),'identical original unread repeat law at every tested depth');}
+ }
+ report.sameUnreadChannelMUBHaar=true;
+ let m=report.frames.fourMUBDiagnostic;near(m.ex2,1/6,'finite four-MUB second moment equals Haar');near(m.loss,1/8,'finite second-design nonzero support loss');near(m.purity,21/32,'exact MUB mean purity');
+ near(report.frames.originalCoordinate.loss,.5,'original commuting maximal loss');near(report.frames.originalCoordinate.c,0,'old coordinate phase commutator zero');
+ let c=report.frames.oldFiveAtomDiagnostic;let w0=w,w1=w,w2=w;
+ test(c.c>=w0*w1+(8/9)*(w0*w2+w1*w2)-1e-12,'inhabited old noncommuting ray weights force positive average commutator');
+ test(c.loss<=.5-.75*w0*w1-w0*w2-.5*w1*w2+1e-12,'actual old nonorthogonal pairs force rank-drop deficit in any completion');
+ near(c.loss,1.5*rema[0]*rema[1],'diagnostic completion only two extra eigenrays orthogonal');
+ // Actual original old M closure still phase-sensitive; old coordinate repeated
+ // effects are diagonal and invariant to changes of input coherence.
+ let K=mMul(mMul(mMul(P[0],P[2]),P[1]),P[0]),K1=mMul(Q[1],P[0]),K3=mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0]),
+  pplus=[C(),C(s),C(s)],pminus=[C(),C(s),C(-s)],diff=mSub(out(pplus,pplus),out(pminus,pminus));
+ near(tr(apply(K3,diff)),1/3,'actual old third loss distinguishes aligned phase');
+ near(tr(apply(K,diff)),-1/3,'actual old survivor opposite distinction');
+ near(tr(apply(K1,diff)),0,'actual old first coordinate-population branch phase blind');
+ for(let a of I3)for(let b of I3){let Ka=mSc(mSub(I3,out(a,a)),s),Kb=mSc(mSub(I3,out(b,b)),s);near(tr(apply(mMul(Kb,Ka),diff)),0,'old commuting coordinate words phase blind on actual active pair');}
+ // Exact Haar moment check. Haar nonorthogonal almost surely, unlike MUB,
+ // despite the same first and second moment and mean face shift.
+ let haar={ex2:1/6,c:1/3,loss:0,same:0,rotate:1,planeChange:1.25,normChange:1.25,purity:6*Math.log(2)-3.5};
+ let N=20000,pur=0,e2=0;for(let i=0;i<N;i++){let q=(i+.5)/N,w=2*(1-q)/N;e2+=w*q*q;pur+=w*.75*(1+q*q)/(1+q);}
+ test(Math.abs(e2-haar.ex2)<1e-8,'Haar second moment');test(Math.abs(pur-haar.purity)<1e-8,'Haar actual mean purity');
+ report.frames.Haar=haar;
+ counts.archivedGeometryPruningTradeoff=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
