@@ -5543,3 +5543,99 @@ The actual raw x/u state is positive definite on its two-dimensional associated 
 **Premise ledger:** DERIVED: exact pointer leakage and original joint target amplitudes from one unchanged old receiver bracketed by fixed range phases; positive improvement on actual raw x/u covariance and projected cross-amplitude; label-sector preservation; target-valued dark witness lying outside both old ranges; stock no-go for any finite root-of-unity phase word with zero, one or two original receiver calls including anchor sign conjugations. CONDITIONAL: coherent custody/access of the old intact writer and scalar projection, invocation of the old phase type on those actual projections, U and its order, same original absorber task. RULED OUT: exact settlement using at most two original receiver calls in this restricted library (not all possible inherited operations). NOT_DERIVED: native access, obligatory coherent phase execution, physical initiation or law beyond the model. No independent review.
 
 **Verification:** actual original three-column writer and original receiver matrices; five writer strengths, four fixed phase values, 60 original source-column checks of target anchor, full-code amplitude, cross-label exclusion and normalization, 40 dark-witness invariance controls and 20 exact orientation determinant controls. Standalone candidate 19,042 numerical comparisons PASS, max residual 2.3592239273284576e−15. Formal arbitrary-word argument and arithmetic stock condition are exact, not a finite enumeration. Full local candidate replay 7,923,408 assertions PASS; maximum residual 1.7694179454963432e−14.
+
+
+## §124. Exact three-receiver-call obstruction, unattained one-call supremum, and the original receiver's remaining blindness
+
+2027-01-01 UTC | Independent mathematical continuation; not independently reviewed. This section uses the same original source and fixed coherent phase type as §§121–123, not a new physical interaction. Native invocation still NOT_DERIVED.
+
+**Question.** Does a third unchanged receiver call remove §123's exact dark-witness obstruction? If not, is the obstruction a substantial error floor, or an exact structural restriction that would be missed by a high numerical success probability? Also: would further anchor-settlement optimization even make the original cross-source distinction accessible at the old target?
+
+**Source binding.** Original [PR367 receiver matrices and modular certification](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py), blob 334dd2fe78ce6a23a02a428021d150eab08559f6, original [PR365 raw loss-pair receiver](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), blob 288277a5e2e6e2054342d177aa748f68d029cc7d; original PR342/358 writer, scalar and intact projection pins in §122. The exact stock coordinate convention and receiver normal z remain unchanged. The original caller has not been shown to invoke the new bracketed coherent phase sequences.
+
+### Two dark witnesses exist inside each original source-label sector
+
+As in §123, B_d occupies the original diagonal token coordinates at P=d and C_d is the orthogonal non-scalar part of the intact writer. Let C_diag,d be its component with P=d and C_off,d its complementary component at the two wrong pointer labels j,k. Directly from the existing writer coefficients, their squared norms are 1/4 and 3/4 for every nonzero writer strength; the latter is divided into two equal wrong-pointer weights 3/8. Let E_d be the orthogonal projection onto the original source-label sector H_d of §123. Both ranges and all allowed transport operations preserve these sectors.
+
+The first witness D_d of §123 and a second, unnormalized witness D'_d are
+
+    D_d  = (|d,j,j>−|d,k,k>)/sqrt(2),
+    D'_d = 3 C_diag,d − C_off,d.
+
+They are orthogonal (the wrong coordinates have equal C coefficients), D'_d has squared norm 3, and both are perpendicular to B_d and C_d. Therefore A and Pi annihilate both witnesses. Every coherent phase word about either original projector fixes them exactly. The second witness is not another source degree, nor a new enacted measurement; it is a direction within the original code's complement.
+
+For any vector-valued target ray n and existing receiver orientation e=±1 (and also e=0,±2 in products), contracting the action of U^e against either witness yields, on C_d tensor n, a common nonzero factor times
+
+    S_(omega)(e) n = sum_p omega_p U_p^e n,
+
+where omega=(0,+1,−1) in the order (d,j,k) for D_d, and omega=(2,−1,−1) for D'_d. The respective common factors are h/sqrt(2q) and 3/8. The same contraction on B_d tensor n is zero. Both statements hold on any target input vector n, not just the original target ray. Compression of U^e between the old B,C embeddings is block diagonal:
+
+    B_d† U^e B_d=U_d^e,
+    C_d† U^e C_d=M_d(e)=(1/4)U_d^e+(3/8)(U_j^e+U_k^e),
+    B_d† U^e C_d=C_d† U^e B_d=0.
+
+Here each scalar embedding in these formulas is implicitly tensored with I_S. Orthogonality of the B and C diagonal components proves the cross terms vanish; they have the same pointer coordinate wherever B is supported. These identities allow an exact witness calculation even when a first receiver interaction creates target-entangled components outside the two-dimensional B,C sector.
+
+### A finite-word three-call obstruction from eight exact rank certificates
+
+As in §123, commute all S anchor signs to the end using Z U Z=U†, which merely modifies receiver orientations; a final Z contributes a common phase on an exact anchor. Any three-call word in the specified library has form
+
+    F3 U^upsilon F2 U^tau F1 U^sigma F0,
+
+with sigma,tau,upsilon independently ±1 and each F an arbitrary finite word in S_A,S_Pi with root-of-unity phases. Each F acts by the same two-dimensional unitary on the B,C coordinates of all three source labels and acts as identity on their common complement. It does not act on S. Put F0 psi_d=X B_d+Y C_d. By §122's exact stock obstruction, Y≠0. For F1 write its B,C matrix as f. After the first U and F1, the *addition* to the C block, compared with the state just before F1, is the target-valued vector
+
+    alpha U_d^sigma n_d + beta M_d(sigma)n_d,
+    alpha=X f_CB, beta=Y(f_CC−1).
+
+The addition to the B block is invisible to either dark witness even after a subsequent U, by the identities above. F2 leaves the witnesses unchanged. If the final state equals the required original column and anchor, undo F3 and U^upsilon from that target. Its C coefficient before undoing U^upsilon is denoted gamma_d; allow independent target-column common phases and independent gamma_x,gamma_u to make this necessary test strictly weaker than the actual common range-word requirement. By §122, gamma_d cannot vanish for either occupied label. Equating the witnesses before F2 and after undoing the final receiver gives the following exact necessary target-vector equation, for both independent omega and both actual occupied labels d=x,u:
+
+    Y S_omega(sigma+tau)n_d
+      + alpha S_omega(tau) U_d^sigma n_d
+      + beta S_omega(tau) M_d(sigma)n_d
+      − gamma_d S_omega(−upsilon) z = 0.
+
+This is a homogeneous linear system of 12 scalar target-coordinate equations in five complex unknowns (Y,alpha,beta,gamma_x,gamma_u), plus the underlying unitarity condition on f. No numerical selection of a viable phase word or bounded search length is involved in this condition.
+
+For reproducibility, sort rows by labels x,u, then by witness D,D', then by target coordinate z,x,u, with zero-based indices. Order columns as the five unknowns above. The matrices lie in the stock ring generated by inverse sqrt(2), inverse sqrt(3) and rationals with denominators dividing powers of 2 and 3. Use exactly the original PR367 split prime 1009, reducing 1/sqrt(2) to 724 and 1/sqrt(3) to 386; their squared residues satisfy the respective defining equations. Both original receiver rotations remain orthogonal in this field. The verifier constructs the original reduced equations and calculates the following nonzero determinants of the displayed original minors (not numerical singular-value ranks):
+
+| (sigma,tau,upsilon) | Columns | Rows | Determinant mod 1009 |
+|---|---|---|---:|
+| +,+,+ | 0,1,2,3,4 | 0,1,3,4,6 | 379 |
+| +,+,− | 0,2,3,4 | 0,1,3,6 | 410 |
+| +,−,+ | 2,3,4 | 0,1,6 | 238 |
+| +,−,− | 1,2,3,4 | 0,1,3,6 | 654 |
+| −,+,+ | 1,2,3,4 | 0,1,3,6 | 41 |
+| −,+,− | 1,2,3,4 | 0,1,3,6 | 364 |
+| −,−,+ | 0,1,2,3,4 | 0,1,3,4,6 | 73 |
+| −,−,− | 0,1,2,3,4 | 0,1,3,4,6 | 961 |
+
+A determinant nonzero after reduction implies the corresponding determinant in the original exact coefficient ring is nonzero. This certifies independence over the complex numbers as well. There is no inference of an upper rank bound from modular rank alone. In the smaller minors, the omitted columns have the following exact dependencies over the original field:
+
+1. If sigma+tau=0, S_omega(0)=0 because the weights sum to zero; the Y column is identically zero.
+2. If sigma=+1 and tau=−upsilon, then the original U_d n_d=z for both occupied labels, so the alpha column is exactly minus the sum of the two gamma columns.
+
+The full five-column certificates force all unknowns zero. For (+,+,−), condition 2 combined with its nonzero minor forces Y=0, impossible. For (+,−,−), (−,+,+), (−,+,−), use condition 1 and the four-column minor: both gamma_d must be zero, impossible. The sole remaining (+,−,+) case has both exact dependencies. Its three-column minor implies beta=0 and gamma_x=gamma_u=alpha. But beta=Y(f_CC−1), and Y≠0; hence f_CC=1. The unitary row of F1 then has f_CB=0 and alpha=0, forcing both gamma_d=0, also impossible.
+
+Thus **every** three-receiver-call orientation fails for the actual occupied source under any finite root-of-unity phase words on the two old projections, with arbitrary length and with the original anchor sign available. Together with §123 this gives a minimum of four original receiver calls *if* exact stock settlement can be accomplished in that restricted library. We do not prove four suffice, or rule out operations outside the library. Because the original raw x/u covariance is full rank on its two occupied columns and the labels remain in orthogonal sectors, a mixture cannot evade the exact obstruction by cancellation. The same positivity argument rules out a finite classical mixture of such imperfect words as deterministic exact settlement.
+
+### No positive error floor at one call: exactness cannot be certified by a rounded success rate
+
+The exact lower call-count restriction is not an accuracy floor. In the stock equal-angle range sectors of §121, the two old coherent sign reflections generate the rotation by twice theta, where theta/pi is irrational. Thus odd multiples of theta are dense modulo pi; old sign words can send the intact vector arbitrarily close to the scalar axis but not onto it in a finite word. Let r>0 be the squared non-scalar coefficient of such a word L on the old intact writer. The §123 amplitude and pointer-weight formulas depend on r alone for any unitary common two-sector L; bracket the unchanged receiver with L and L†. Then the joint code-and-anchor probability tends to 1 as r tends to 0, while exact restoration remains impossible with one receiver call. The norm distance squared in each occupied column to its exact target is 2(1−g_d), which tends uniformly to zero on the complete three-column source. Their label sectors are orthogonal. Hence the entire isometric action converges on the source code, including entangled extensions; this is not merely convergence of one weighted mixture. The supremum is 1 and is unattained by a finite word.
+
+For a concrete mathematical adverse control, alternate phases on A and Pi in execution order, starting with A. Digit 1 denotes +i, 2 denotes −1, and 3 denotes −i. On normalized sector coordinates write the vector as (sqrt(p) f,sqrt(q) g). At stock p=8/9 start f=g=1. An A pulse of phase a sends f→af; a Pi pulse adds (a−1)(8f+g)/9 to both f and g. The ten-pulse outward word
+
+    2123113212
+
+gives exactly f=(3483+62534i)/59049, g=−7i/59049. Therefore r=q|g|²=49/31,381,059,609>0. L†UL uses 20 old range phase pulses and one original receiver call. Applied to the actual raw x/u source, the full-code-and-anchor diagnostic is 0.9999999992443949, or 99.9999999244%, **still not exact**. The explicit full-state squared errors of the three source columns are approximately 5.5790e−10, 7.0986e−10, 8.3796e−10. In particular the residual survives even though ordinary rounded percentages report 100%.
+
+As an adverse verifier test (not a search for new physics), exact Gaussian-integer arithmetic enumerated all 66,430 reduced outward words of up to ten pulses for this particular one-receiver bracket objective. The reduction combines neighboring phases on the same projector, removes initial Pi as an overall phase on V, and omits final A since it does not change the C magnitude. Consequently it is enough to enumerate alternating words starting A and ending Pi, including empty, each nontrivial phase from the three old values. The count is 1+3²+3⁴+3⁶+3⁸+3¹⁰. The stated word and its conjugate 2321331232 tie for the minimum nonzero r in that bounded family. This is not a claim of minimal error over different circuits or multiple receiver calls. It shows why exact occupied-column constraints are needed, not better decimal rounding or an approximation competition.
+
+### Important scientific boundary: exact anchor restoration would still not expose the raw phase at the original target
+
+Every gate used above, even a source-derived non-discrete phase from §122, preserves the original source-label sector H_d of T,P. Any target-only gate or observation on S also preserves that label. For the old cross-source operator |psi_x,n_x><psi_u,n_u|, its output under any such word has T,P support from H_x to H_u. Since these are orthogonal, tracing out T,P gives zero identically. The original raw x/u joint state and its matched dephased version therefore give exactly the same S marginal at every depth in this library, with no requirement of successful restoration or any finite-call restriction. Any fixed mixture of these words with source-independent weights has the same property. This is the same physical-access distinction sharpened in §103: even exact geometric settlement or an arbitrarily high success score does not automatically provide receiver access to relative source phase. The information remains globally preserved in the coherent state, but the existing S-only read cannot access this distinction. The conclusion is about the actual old S read, not every possible receiver or pointer observable.
+
+**Research impact.** The finite-word restriction is precise, but further optimizing the number or length of these chosen calls alone cannot resolve the more fundamental distinction. The next target is an actual inherited quantum operation or retained read that breaks the original source-label sector restriction without a supplied ray choice, newly designated receiver, external reference or selector. The original reduced caller's retained versus discarded records and its known existing weak-ray operations must be traced on their actual source, including unselected and matched quiet controls. Do not equate an attainable approximation, a conditional closure convention, or even an exact gate synthesis with an unavoidable physical event.
+
+**Premise ledger:** DERIVED: two independent target-valued dark witnesses on actual source sectors, exact common-block receiver compressions; modular nonzero minors plus exact dependencies prove finite three-call stock obstruction in stated library; one-call supremum 1 but unattained, explicit exact nonzero near-perfect regression word and finite enumeration; S-only blindness to the actual cross-label raw phase at all depths of this label-preserving library. CONDITIONAL: supplied coherent access and invocation of the existing phase type on two source projections, original receiver and required ordering, same absorber task. RULED OUT: exact source settlement with ≤3 original U calls in this library; inferring exact settlement from rounded high scores or inferring physical access to the phase from exact anchor settlement alone. NOT_DERIVED: native action, sector-breaking operation, reader custody/access, physical initiation. No novelty or peer acceptance claim.
+
+**Verification:** five inherited writer strengths; independent exact D and D' geometry, compressions on all target coordinate rays, 1,280 full complex actual-vector witness controls for all first/second orientations and fixed phase pairs, 8 explicit modular minors and exact column dependency checks, exact 66,430-word Gaussian-integer enumeration, full-matrix comparison of near-perfect but strictly nonexact actual source. Standalone candidate 10,894 numerical/exact checks PASS, max residual 2.2648549702353193e−14. Full local candidate replay: 7,934,302 assertions PASS, maximum residual 2.2648549702353193e−14.
