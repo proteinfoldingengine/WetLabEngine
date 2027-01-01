@@ -4783,4 +4783,80 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.mixedLocalRecordCountermodel=report;
 }
 
+
+ // §115: strength-only preservation of the original even-word algebra; distinguishability versus HS retention.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I4=id(4),E=(i,j)=>out(I4[i],I4[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),act=(U,X)=>mMul(mMul(U,X),dag(U)),norm2=X=>X.flat().reduce((s,z)=>s+dot(z,z),0),
+ ch=(X,M)=>X.map((r,i)=>r.map((v,j)=>mul(v,M[i][j]))),
+ cb=(t,a,b)=>[[C(1),C(t),a,C(t)],[C(t),C(1),C(t),b],[conj(a),C(t),C(1),C(t)],[C(t),conj(b),C(t),C(1)]],
+ P=mAdd(E(0,0),E(2,2)),Q=mSub(I4,P),A=E(0,2),B=E(1,3),S=mAdd(A,B),
+ Vphase=theta=>I4.map((r,i)=>r.map(v=>mul(v,i%2===0?C(Math.cos(theta),Math.sin(theta)):C(1)))),
+ rotation=(i,j,a,b)=>I4.map((r,k)=>r.map((v,l)=>k===i&&l===i||k===j&&l===j?C(Math.cos(a)):k===i&&l===j?sc(C(Math.cos(b),Math.sin(b)),Math.sin(a)):k===j&&l===i?sc(C(Math.cos(b),-Math.sin(b)),-Math.sin(a)):v)),
+ // Kraus map id(position) tensor qubit depolarization: sum parity trace and I_parity/2
+ dep=(X,t)=>X.map((r,i)=>r.map((v,j)=>add(sc(v,t),i%2===j%2?sc(add(X[i-i%2][j-j%2],X[i-i%2+1][j-j%2+1]),(1-t)/2):C()))),
+ report={sourceCases:0,phaseUndoCases:0,twistedCases:0,traceDistanceControls:0,weightedWordControls:0,stock:{}};
+ for(let phase of [C(-1),C(0,1),C(Math.cos(.47),Math.sin(.47))]){
+  let H=Array.from({length:4},(_,j)=>{let x=times(E(j,(j+1)%4),j===3?phase:C(1));return mAdd(x,dag(x))}),sq=H.map(h=>mMul(h,h));
+  nearM(mMul(sq[0],sq[1]),E(1,1),'first two squared source edges distinguish site1');nearM(mMul(sq[1],sq[2]),E(2,2),'next two squared edges distinguish site2');
+  nearM(mSub(sq[0],E(1,1)),E(0,0),'site0 algebraic projector');nearM(mSub(sq[2],E(2,2)),E(3,3),'site3 algebraic projector');
+  for(let j=0;j<3;j++){let x=mMul(mMul(E(j,j),H[j]),E(j+1,j+1));nearM(x,E(j,j+1),'original first three edges generate adjacent units');}
+  // Weighted single comparison generates both corner algebras if singular values differ.
+  for(let w of [C(.5),C(2),C(0,2),C(.25,.3)]){
+   let X=mAdd(A,times(B,w)),d=dot(w,w),L=mMul(X,dag(X)),R=mMul(dag(X),X);
+   let E00=mSc(mSub(mSc(L,d),mMul(L,L)),1/(d-1)),E11=mSc(mSub(L,E00),1/d);
+   let E22=mSc(mSub(mSc(R,d),mMul(R,R)),1/(d-1)),E33=mSc(mSub(R,E22),1/d);
+   nearM(E00,E(0,0),'distinct singular values resolve first source projector');nearM(E11,E(1,1),'distinct singular values resolve second source projector');
+   nearM(E22,E(2,2),'distinct singular values resolve third source projector');nearM(E33,E(3,3),'distinct singular values resolve fourth source projector');
+   nearM(mMul(mMul(E00,X),E22),A,'recover first comparison from single weighted word');
+   nearM(times(mMul(mMul(E11,X),E33),sc(conj(w),1/d)),B,'recover second comparison from single weighted word');
+   report.weightedWordControls++;
+  }
+  for(let t of [.125,.25,.5,.75,.875]){
+   let star=cb(t,C(1),C(1)),one=cb(t,C(1),C(t*t,1-t*t)),bar=cb(t,C((1+t*t)/2),C((1+t*t)/2));
+   near(norm2(ch(A,star))+norm2(ch(B,star)),2,'unique completion saturates total separate comparison strength');
+   near(norm2(ch(A,one)),1,'preserving one comparison strength not enough');test(norm2(ch(B,one))<1,'original alternative loses other strength');
+   near(norm2(ch(A,bar))+norm2(ch(B,bar)),2*((1+t*t)/2)**2,'original symmetric higher-rank candidate loses separate strength');
+   for(let k=0;k<8;k++){
+    let theta=k*Math.PI/4+.13,D=Vphase(theta),
+       U=mMul(rotation(0,1,.19+.035*k,.31),mMul(rotation(2,3,.24,.7),rotation(1,2,.43,.21))),
+       // all maps that are multiplicative on both corners are an output twist of a phased block scalar channel.
+       F=X=>act(U,act(D,ch(X,star))),R=mMul(U,D);
+    nearM(mMul(dag(R),R),I4,'norm-retaining twist unitary');
+    for(let x of [A,B])near(norm2(F(x)),1,'twisted completion preserves both strengths without fixing their matrices');
+    for(let h of H){nearM(F(h),mSc(act(R,h),t),'full twisted edge law');near(norm2(F(h)),t*t*norm2(h),'edge norm attenuation ignores the twist');}
+    test(norm2(mSub(F(H[0]),mSc(H[0],t)))>1e-10,'strengths and attenuated edge lengths alone do not identify the channel');
+    // Choosing U=D† removes the phase, but only actual edge output condition enforces this total cancellation.
+    let G=X=>act(dag(D),act(D,ch(X,star)));
+    for(let i=0;i<4;i++)for(let j=0;j<4;j++)nearM(G(E(i,j)),ch(E(i,j),star),'cancelling total twist recovers unique completion on complete matrix-unit basis');
+    report.twistedCases++;report.phaseUndoCases++;
+   }
+   // Equal-weight sum survives exactly under an incompatible CPTP map, and each A/B trace norm is one.
+   nearM(dep(S,t),S,'equal-weight source comparison fixed even though its individual constituents not');
+   nearM(dep(dag(S),t),dag(S),'adjoint equal-weight comparison fixed');
+   let alpha=(1+t)/2,beta=(1-t)/2;
+   nearM(dep(A,t),mAdd(mSc(A,alpha),mSc(B,beta)),'one source comparison mixed into other, with same trace norm');
+   nearM(dep(B,t),mAdd(mSc(B,alpha),mSc(A,beta)),'reciprocal source comparison mixed with first');
+   near(norm2(dep(A,t)),(1+t*t)/2,'Hilbert-Schmidt loss despite trace norm retention');
+   near(norm2(dep(B,t)),(1+t*t)/2,'both separate comparison strengths lose equally');
+   for(let x of [A,B]){
+    let M=dep(x,t),N=mMul(dag(M),M),idx=x===A?[2,3]:[3,2];
+    near(N[idx[0]][idx[0]][0],alpha*alpha,'first singular value squared');near(N[idx[1]][idx[1]][0],beta*beta,'second singular value squared');near(Math.sqrt(N[idx[0]][idx[0]][0])+Math.sqrt(N[idx[1]][idx[1]][0]),1,'exact retained trace norm');
+    let plus=mSc(mAdd(mMul(x,dag(x)),mAdd(mMul(dag(x),x),mAdd(x,dag(x)))),.5),minus=mSc(mSub(mAdd(mMul(x,dag(x)),mMul(dag(x),x)),mAdd(x,dag(x))),.5);
+    nearM(mMul(dep(plus,t),dep(minus,t)),mSc(I4,0),'opposite plus and minus remain perfectly distinguishable after depolarizing parity');
+    near(norm2(dep(plus,t)),(1+t*t)/2,'but retained distinguishable state is mixed');
+    report.traceDistanceControls++;
+   }
+   nearM(dep(mSub(A,B),t),mSc(mSub(A,B),t),'joint comparison difference loses trace norm by t');
+   for(let h of H)nearM(dep(h,t),mSc(h,t),'depolarization of logical parity matches every original ring data pair');
+   near(dep(E(0,0),t)[1][1][0],beta,'counterexample moves original vertex populations');
+   if(phase[1]===0&&phase[0]===-1&&t===.5)report.stock={separateHSStrength:1.25,traceNormEach:1,combinedWordPreserved:true,populationTransfer:beta,crossRelationTraceNorm:2*t};
+   report.sourceCases++;
+  }
+ }
+ counts.strengthOnlyRingSelection=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
