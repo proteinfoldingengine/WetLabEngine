@@ -5528,4 +5528,165 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedTwoCallDarkWitness=report;
 }
 
+
+// §124: complete three-receiver-call obstruction via two dark witnesses per original label,
+// plus exact modular minors at the historical PR367 split prime.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearV=(a,b,msg)=>a.forEach((v,j)=>{near(v[0],b[j][0],msg);near(v[1],b[j][1],msg)}),
+ I3=id(3),I9=id(9),I27=id(27),E=(i,j)=>out(I3[i],I3[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ adj=A=>A[0].map((_,j)=>A.map(r=>conj(r[j]))),mulR=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),norm=v=>v.reduce((s,x)=>s+dot(x,x),0),
+ inner=(a,b)=>a.reduce((s,x,j)=>add(s,mul(conj(x),b[j])),C()),vecScale=(a,c)=>a.map(v=>mul(v,c)),plus=(a,b)=>a.map((v,i)=>add(v,b[i])),
+ z=I3[0],s2=1/Math.sqrt(2),s3=1/Math.sqrt(3),n1=[C(s2),C(s2),C()],n2=[C(s3),C(s3),C(s3)],
+ Az=[[s2,s2,0],[-s2,s2,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[s3,s3,s3],[-s3,(1+s3)/2,(s3-1)/2],[-s3,(s3-1)/2,(1+s3)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],oldPS=blocks.map((m,i)=>tens(E(i,i),m)).reduce(mAdd),U=tens(I9,oldPS),rawRays=[n1,n2,z],
+ pow=(M,e)=>e===0?I3:e===1?M:e===-1?dag(M):e===2?mMul(M,M):mMul(dag(M),dag(M)),
+ W=(w,e)=>blocks.map((m,i)=>mSc(pow(m,e),w[i])).reduce(mAdd),
+ scalar=Array.from({length:9},(_,i)=>C(i%4===0?s3:0)),A=tens(out(scalar,scalar),I3),
+ kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ phase=(P,w)=>mAdd(I27,times(P,add(w,C(-1)))),
+ dec=n=>[Math.floor(n/9),Math.floor(n/3)%3,n%3],ix=(i,j,p)=>9*i+3*j+p,
+ read=(v,d)=>I3.map((_,j)=>d.reduce((s,x,k)=>add(s,mul(conj(x),v[k*3+j])),C())),
+ report={strengthCases:0,fullVectorControls:0,exactDependencies:0,modularMinors:[]};
+ for(let eta of [.125,.25,.5,.75,1]){
+  let k=kap(eta),h=Math.sqrt(k),b=(Math.sqrt(3-8*k)-h)/3,p=1-8*k/3,q=1-p,
+   V=I27.map((r,v)=>{let [i,j,p]=dec(v);return I3[0].map((_,d)=>C(h*+(i===d&&j===p)+b*+(i===j&&p===d)))}),
+   psi=adj(V).map(r=>r.map(conj)),Pi=mulR(V,adj(V)),B=mSc(mulR(A,V),1/Math.sqrt(p)),Ci=mSc(mulR(mSub(I27,A),V),1/Math.sqrt(q)),
+   Bv=adj(B).map(r=>r.map(conj)),Cv=adj(Ci).map(r=>r.map(conj));
+  for(let d of [1,2]){
+   let wrong=[0,1,2].filter(j=>j!==d),D1=I27[0].map((_,i)=>C(i===ix(d,wrong[0],wrong[0])?s2:i===ix(d,wrong[1],wrong[1])?-s2:0)),
+    cDiag=Cv[d].map((v,i)=>dec(i)[2]===d?v:C()),cOff=Cv[d].map((v,i)=>dec(i)[2]!==d?v:C()),
+    D2=cDiag.map((v,i)=>add(sc(v,3),sc(cOff[i],-1))),weights=[[0,1,2].map(i=>i===wrong[0]?1:i===wrong[1]?-1:0),[0,1,2].map(i=>i===d?2:-1)],
+    factors=[h/Math.sqrt(2*q),3/8],Ds=[D1,D2];
+   near(norm(cDiag),1/4,'original C correct-pointer population');near(norm(cOff),3/4,'original C wrong-pointer population');
+   near(norm(D1),1,'first dark witness normalized');near(norm(D2),3,'second dark witness squared norm');
+   nearV([inner(D1,D2)],[C()],'independent old dark witnesses');
+   for(let dvec of Ds){near(norm(mv(A,dvec)),0,'dark witness in scalar null');near(norm(mv(Pi,dvec)),0,'dark witness in intact null');}
+   for(let sigma of [1,-1]){
+    let Us=sigma===1?U:dag(U),Md=W([0,1,2].map(i=>i===d?1/4:3/8),sigma);
+    for(let ray of I3){
+     nearV(read(mv(Us,tk(Bv[d],ray)),Bv[d]),mv(pow(blocks[d],sigma),ray),'scalar compressed receiver');
+     nearV(read(mv(Us,tk(Cv[d],ray)),Cv[d]),mv(Md,ray),'non-scalar compressed receiver');
+     nearV(read(mv(Us,tk(Cv[d],ray)),Bv[d]),[C(),C(),C()],'cross compressed B-C receiver zero');
+     nearV(read(mv(Us,tk(Bv[d],ray)),Cv[d]),[C(),C(),C()],'cross compressed C-B receiver zero');
+     for(let k=0;k<2;k++){
+      nearV(read(mv(Us,tk(Bv[d],ray)),Ds[k]),[C(),C(),C()],'B correction invisible to dark witnesses');
+      nearV(read(mv(Us,tk(Cv[d],ray)),Ds[k]),mv(W(weights[k],sigma),ray).map(v=>sc(v,factors[k])),'dark weighted receiver exact on all target inputs');
+     }
+    }
+    for(let tau of [1,-1]){
+     let Ut=tau===1?U:dag(U),n=rawRays[d];
+     for(let phase0 of [C(1),C(0,1),C(-1),C(0,-1)]){
+      let F0=mMul(phase(Pi,phase0),phase(A,phase0)),v0=mv(F0,psi[d]),XX=inner(Bv[d],v0),YY=inner(Cv[d],v0);
+      for(let phase1 of [C(1),C(0,1),C(-1),C(0,-1)]){
+       let F1=mMul(phase(Pi,phase1),phase(A,conj(phase1))),ac=mul(XX,inner(Cv[d],mv(F1,Bv[d]))),bc=mul(YY,add(inner(Cv[d],mv(F1,Cv[d])),C(-1))),
+        y=mv(Ut,mv(tens(F1,I3),mv(Us,tk(v0,n))));
+       for(let k=0;k<2;k++){
+        let w=weights[k],rhs=plus(plus(vecScale(mv(W(w,sigma+tau),n),YY),vecScale(mv(W(w,tau),mv(pow(blocks[d],sigma),n)),ac)),vecScale(mv(W(w,tau),mv(Md,n)),bc));
+        nearV(read(y,Ds[k]),rhs.map(v=>sc(v,factors[k])),'exact two-receiver dark witness including all intermediate coherent source amplitude changes');report.fullVectorControls++;
+       }
+      }
+     }
+    }
+   }
+  }
+  report.strengthCases++;
+ }
+ // Exact modular nonzero minor certificates. PR367 uses prime 1009 splitting sqrt(2), sqrt(3), i.
+ const prime=1009,mod=x=>((x%prime)+prime)%prime,
+ minv=x=>{let v=1,b=mod(x),e=prime-2;while(e){if(e&1)v=mod(v*b);b=mod(b*b);e>>=1}return v},
+ rt=x=>Array.from({length:prime},(_,i)=>i).find(i=>mod(i*i)===x),
+ s=minv(rt(2)),t=minv(rt(3)),half=minv(2),i3=[[1,0,0],[0,1,0],[0,0,1]],
+ mU=[[[s,s,0],[mod(-s),s,0],[0,0,1]],[[t,t,t],[mod(-t),mod((1+t)*half),mod((t-1)*half)],[mod(-t),mod((t-1)*half),mod((1+t)*half)]],i3],
+ mt=A=>A[0].map((_,j)=>A.map(r=>r[j])),mm=(A,B)=>A.map(r=>B[0].map((_,j)=>mod(r.reduce((z,v,k)=>z+v*B[k][j],0)))),
+ ms=(A,s)=>A.map(r=>r.map(x=>mod(x*s))),ma=(A,B)=>A.map((r,i)=>r.map((v,j)=>mod(v+B[i][j]))),
+ mV=(A,v)=>mm(A,v.map(x=>[x])).map(r=>r[0]),mp=(A,e)=>e===0?i3:e===1?A:e===-1?mt(A):e===2?mm(A,A):mm(mt(A),mt(A)),
+ mS=(w,e)=>mU.map((A,i)=>ms(mp(A,e),w[i])).reduce(ma);
+ near(mod(2*s*s),1,'exact residue inverse sqrt two');near(mod(3*t*t),1,'exact residue inverse sqrt three');
+ for(let A of mU)mm(mt(A),A).forEach((r,i)=>r.forEach((v,j)=>near(v,+(i===j),'modular original receiver orthogonal')));
+ for(let sigma of [1,-1])for(let tau of [1,-1])for(let upsilon of [1,-1]){
+  let rows=[],realRows=[];
+  for(let d of [1,2]){
+   let n=d===1?[t,t,t]:[1,0,0],wrong=[0,1,2].filter(i=>i!==d),weights=[[0,1,2].map(i=>i===wrong[0]?1:i===wrong[1]?-1:0),[0,1,2].map(i=>i===d?2:-1)],
+    Md=mS([0,1,2].map(i=>i===d?minv(4):mod(3*minv(8))),sigma),MR=W([0,1,2].map(i=>i===d?1/4:3/8),sigma),nr=rawRays[d];
+   for(let w of weights){
+    let v0=mV(mS(w,sigma+tau),n),v1=mV(mm(mS(w,tau),mp(mU[d],sigma)),n),v2=mV(mm(mS(w,tau),Md),n),v3=mV(mS(w,-upsilon),[1,0,0]).map(x=>mod(-x)),
+     a0=mv(W(w,sigma+tau),nr),a1=mv(W(w,tau),mv(pow(blocks[d],sigma),nr)),a2=mv(W(w,tau),mv(MR,nr)),a3=mv(W(w,-upsilon),z).map(v=>sc(v,-1));
+    for(let j=0;j<3;j++){
+     rows.push([v0[j],v1[j],v2[j],d===1?v3[j]:0,d===2?v3[j]:0]);
+     realRows.push([a0[j][0],a1[j][0],a2[j][0],d===1?a3[j][0]:0,d===2?a3[j][0]:0]);
+    }
+   }
+  }
+  let cancel=sigma+tau===0,dependency=sigma===1&&tau===-upsilon;
+  if(cancel){for(let i=0;i<rows.length;i++){near(rows[i][0],0,'exact cancellation of Y column');near(realRows[i][0],0,'actual cancellation Y column');}report.exactDependencies++;}
+  if(dependency){for(let i=0;i<rows.length;i++){near(mod(rows[i][1]+rows[i][3]+rows[i][4]),0,'exact modular alpha-gamma dependence');near(realRows[i][1]+realRows[i][3]+realRows[i][4],0,'actual alpha-gamma dependence');}report.exactDependencies++;}
+  let cols=[0,1,2,3,4].filter(j=>!(cancel&&j===0)&&!(dependency&&j===1));
+  // Exhibit a nonzero original minor, including its original row indices.
+  let a=rows.map(r=>cols.map(j=>r[j])),indices=rows.map((_,i)=>i),det=1;
+  for(let j=0;j<cols.length;j++){
+   let k=a.findIndex((r,i)=>i>=j&&r[j]!==0);test(k>=0,'exact full column independence after exact dependencies removed');
+   if(k!==j){[a[j],a[k]]=[a[k],a[j]];[indices[j],indices[k]]=[indices[k],indices[j]];det=mod(-det);}
+   let pivot=a[j][j];det=mod(det*pivot);a[j]=a[j].map(x=>mod(x*minv(pivot)));
+   for(let k=j+1;k<a.length;k++){let b=a[k][j];a[k]=a[k].map((x,i)=>mod(x-b*a[j][i]));}
+  }
+  let selected=indices.slice(0,cols.length).sort((a,b)=>a-b),mtx=selected.map(i=>cols.map(j=>rows[i][j]));
+  // Direct determinant expansion on the certificate minor.
+  function determinant(A){if(A.length===1)return A[0][0];return mod(A[0].reduce((sum,v,j)=>sum+(j%2?-1:1)*v*determinant(A.slice(1).map(r=>r.filter((_,k)=>k!==j))),0))}
+  let witness=determinant(mtx);test(witness!==0,'nonzero exact original minor');
+  report.modularMinors.push({orientations:[sigma,tau,upsilon],columns:cols,rows:selected,determinant:witness});
+ }
+
+ // Exact one-receiver adverse regression: enumerate reduced alternating outward words,
+ // with common Gaussian-integer numerator and denominator increased by each Pi pulse.
+ const gi=(a,b=0n)=>[BigInt(a),BigInt(b)],gadd=(a,b)=>[a[0]+b[0],a[1]+b[1]],
+ gmul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],
+ gscale=(a,b)=>[a[0]*b,a[1]*b],gnorm=a=>a[0]*a[0]+a[1]*a[1],
+ ph=[gi(1),gi(0,1),gi(-1),gi(0,-1)];
+ let bestN=1n,bestD=9n,bestWords=[''],enumerated=0,recordWord;
+ function walk(word,f,g,den){
+  if(word.length%2===0){
+   enumerated++;
+   let rn=gnorm(g),rd=9n*den*den;
+   if(rn*bestD<bestN*rd){bestN=rn;bestD=rd;bestWords=[word];}
+   else if(rn*bestD===bestN*rd&&word.length)bestWords.push(word);
+   if(word==='2123113212')recordWord={f:f.map(String),g:g.map(String),den:String(den)};
+  }
+  if(word.length===10)return;
+  for(let k of [1,2,3]){
+   if(word.length%2===0)walk(word+k,gmul(ph[k],f),g,den);
+   else{
+    let delta=gmul(gadd(ph[k],gi(-1)),gadd(gscale(f,8n),g));
+    walk(word+k,gadd(gscale(f,9n),delta),gadd(gscale(g,9n),delta),9n*den);
+   }
+  }
+ }
+ walk('',gi(1),gi(1),1n);
+ near(enumerated,66430,'exact count all reduced alternating words through ten pulses');
+ test(bestN*31381059609n===49n*bestD,'minimum exact residual for bounded outward word enumeration');
+ test(bestWords.length===2&&bestWords.includes('2123113212'),'two conjugate minimizing words');
+ test(JSON.stringify(recordWord)===JSON.stringify({f:['3483','62534'],g:['0','-7'],den:'59049'}),'exact Gaussian-coordinate certificate');
+ let k=1/24,p=8/9,q=1/9,h=Math.sqrt(k),b=(Math.sqrt(3-8*k)-h)/3,
+ V=I27.map((r,v)=>{let [i,j,p]=dec(v);return I3[0].map((_,d)=>C(h*+(i===d&&j===p)+b*+(i===j&&p===d)))}),
+ Pi=mulR(V,adj(V)),psi=adj(V).map(r=>r.map(conj)),Ci=mSc(mulR(mSub(I27,A),V),1/Math.sqrt(q)),Cv=adj(Ci).map(r=>r.map(conj)),L=I27;
+ for(let [j,c] of '2123113212'.split('').entries())L=mMul(phase(j%2===0?A:Pi,ph[+c].map(Number)),L);
+ let r=49/31381059609,w=3*r/8,lp=tens(L,I3),back=dag(lp),g=[],err=[];
+ for(let d=0;d<3;d++){
+  let actual=mv(back,mv(U,mv(lp,tk(psi[d],rawRays[d])))),wanted=tk(psi[d],z),coeff=inner(wanted,actual),
+   l=[2-Math.sqrt(2/3)-s2,2-Math.sqrt(2/3)-s3,2-s2-s3][d],e=norm(actual.map((v,j)=>add(v,sc(wanted[j],-1))));
+  near(dot(inner(Cv[d],mv(L,psi[d])),inner(Cv[d],mv(L,psi[d]))),r,'exact residual of ten-pulse word matches full complex matrix');
+  nearV([coeff],[C(1-w*l)],'high-accuracy but inexact full target amplitude');
+  near(e,2*w*l,'strict nonzero source-column deviation');
+  test(e>1e-10,'rounded near-perfect outcome not exact');
+  g.push(coeff[0]);err.push(e);
+ }
+ report.nearPerfectControl={enumerated,bestWords,exactResidual:[String(bestN),String(bestD)],recordWord,jointRaw:(9*g[1]**2+5*g[2]**2)/14,sourceErrorSquared:err};
+
+ counts.archivedThreeCallDarkWitness=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
