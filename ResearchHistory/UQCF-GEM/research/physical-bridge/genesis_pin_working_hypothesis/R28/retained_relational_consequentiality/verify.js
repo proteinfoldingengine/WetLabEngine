@@ -5172,4 +5172,109 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedResetCompatibility=report;
 }
 
+
+ // §120: original coherent writer contains exact source association collectively, with omitted-factor reset lower bounds.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I2=id(2),I3=id(3),I27=id(27),E=(i,j)=>out(I3[i],I3[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ adj=A=>A[0].map((_,j)=>A.map(r=>conj(r[j]))),mulR=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,v,k)=>add(s,mul(v,B[k][j])),C()))),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ inner=(a,b)=>a.reduce((s,v,i)=>add(s,mul(conj(v),b[i])),C()),norm2=M=>M.flat().reduce((s,v)=>s+dot(v,v),0),tr=M=>M.reduce((s,r,i)=>add(s,r[i]),C()),
+ z=I3[0],x=I3[1],u=I3[2],s3=1/Math.sqrt(3),s2=1/Math.sqrt(2),n1=[C(s2),C(s2),C()],Az=[[s2,s2,0],[-s2,s2,0],[0,0,1]].map(r=>r.map(v=>C(v))),n2=[C(s3),C(s3),C(s3)],
+ Ax=[[s3,s3,s3],[-s3,(1+s3)/2,(s3-1)/2],[-s3,(s3-1)/2,(1+s3)/2]].map(r=>r.map(v=>C(v))),
+ coeff=-Math.sqrt(12)/14,kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ dec=n=>[Math.floor(n/9),Math.floor(n/3)%3,n%3],
+ ix=(a)=>9*a[0]+3*a[1]+a[2],
+ reduceV=(v,w,keep)=>I3.map((r,i)=>r.map((_,j)=>Array.from({length:27},(_,p)=>p).filter(p=>dec(p)[keep]===i).reduce((s,p)=>{let q=dec(p);q[keep]=j;return add(s,mul(v[p],conj(w[ix(q)])))},C()))),
+ reduceOther=(v,w,drop)=>id(9).map((r,i)=>r.map((_,j)=>[0,1,2].reduce((s,k)=>{let a=[Math.floor(i/3),i%3],b=[Math.floor(j/3),j%3];a.splice(drop,0,k);b.splice(drop,0,k);return add(s,mul(v[ix(a)],conj(w[ix(b)])))},C()))),
+ report={strengthCases:0,projectionControls:0,subsetControls:0,historyControls:0,stock:{}};
+ for(let eta of [.125,.25,.5,.75,1]){
+  let k=kap(eta),l=1-3*k,h=Math.sqrt(k),b=(Math.sqrt(3-8*k)-h)/3,
+   V=I27.map((r,v)=>{let [i,j,p]=dec(v);return I3[0].map((_,d)=>C(h*+(i===d&&j===p)+b*+(i===j&&p===d)))}),
+   psi=adj(V).map(r=>r.map(conj)),Pi=mulR(V,adj(V)),a=psi[1],c=psi[2],
+   coeffs=[3*h*h+2*h*b,2*h*b,l],Dideal=[];
+  nearM(mulR(adj(V),V),I3,'original intact writer isometry');
+  nearM(mMul(Pi,Pi),Pi,'original full writer range projector');
+  for(let i=0;i<3;i++){
+   let Q=tens(id(9),E(i,i)),Cpi=mMul(mMul(Pi,Q),Pi),source=out(psi[i],psi[i]),
+    extracted=mSc(mSub(Cpi,mSc(Pi,k)),1/l);
+   nearM(Cpi,mAdd(mSc(Pi,k),mSc(source,l)),'source label exact compression of current pointer effect');
+   nearM(extracted,source,'derived sharp source projector from two existing projectors');
+   nearM(mMul(extracted,extracted),extracted,'extracted source effect is sharp on complete code');
+   for(let j=0;j<3;j++)near(norm2(out(psi[j],mv(extracted,psi[j]))),+(j===i),'source projector recognizes old code label');
+   report.projectionControls++;
+  }
+  for(let omit=0;omit<3;omit++){
+   let cross=reduceV(a,c,omit),r=coeffs[omit],want=mSc(omit===1?E(2,1):E(1,2),r),
+     A=reduceOther(a,a,omit),B=reduceOther(c,c,omit);
+   nearM(cross,want,'original cross coherence retained in omitted factor');
+   near(tr(mMul(A,B))[0],r*r,'any two accessible factors have nonorthogonal source reduced supports');
+   test(r>0&&(r*r)>0,'proper subset imperfect source discrimination');
+   for(let phase of [0,.17,Math.PI/2,Math.PI,5.1]){
+    let w=C(Math.cos(phase),Math.sin(phase)),err=mul(C(coeff),add(w,C(-s3))),
+     gap=mAdd(times(cross,err),times(dag(cross),conj(err)));
+    near(norm2(gap),2*coeff*coeff*r*r*dot(add(w,C(-s3)),add(w,C(-s3))),'unchanged omitted marginal cannot reach pure anchor and unchanged encoded controls');
+    near(Math.sqrt(norm2(gap)/2),Math.abs(coeff)*r*Math.hypot(...add(w,C(-s3))),'exact omitted marginal trace-distance obstruction');
+    test(Math.sqrt(norm2(gap)/2)>=Math.abs(coeff)*r*(1-s3)-1e-12,'gauge-free reset lower bound');
+   }
+   Dideal.push(Math.abs(coeff)*r*(1-s3));report.subsetControls++;
+  }
+  // Source-defined control using full V-range source projectors; keeps old writer code, changes target only.
+  let Px=out(a,a),Pu=out(c,c),Pz=out(psi[0],psi[0]),Qother=mSub(I27,mAdd(Pz,mAdd(Px,Pu))),U=mAdd(mAdd(tens(Pz,Az),mAdd(tens(Px,Ax),tens(Pu,I3))),tens(Qother,I3)),I81=id(81),
+   ra=tk(a,n2),rb=tk(c,z);
+  nearM(mMul(dag(U),U),I81,'full old record+pointer conditional reset isometry extends to unitary');
+  // Actual archived P-controlled U first; then token-only S correction from the off-diagonal charge label.
+  let oldBlocks=[Az,Ax,I3],oldPS=oldBlocks.map((m,i)=>tens(E(i,i),m)).reduce(mAdd),oldFull=tens(id(9),oldPS),
+      tokenF=Array.from({length:9},(_,k)=>{let i=Math.floor(k/3),p=k%3;let M=i===p?I3:mMul(oldBlocks[i],dag(oldBlocks[p]));return tens(tens(out(id(9)[k],id(9)[k]),I3),M)}).reduce(mAdd);
+  nearM(mMul(dag(tokenF),tokenF),I81,'token-charge controlled correction unitary');
+  for(let d=0;d<3;d++){
+   let before=tk(psi[d],[n1,n2,z][d]),post=mv(oldFull,before),final=mv(tokenF,post),want=tk(psi[d],z);
+   for(let j=0;j<81;j++){near(final[j][0],want[j][0],'actual post-U token correction exact amplitude');near(final[j][1],want[j][1],'token correction preserves full raw phase and all original loss columns');}
+  }
+  // If access only one token index after actual old U, appropriate omitted two-coordinate
+  // marginals change even on the actual raw diagonal terms, irrespective of relative source phases.
+  let postA=mv(oldFull,tk(a,n2)),postB=mv(oldFull,tk(c,z)),finalA=tk(a,z),finalB=tk(c,z);
+  let rho=(a,b,phase)=>mAdd(mAdd(mSc(out(a,a),9/14),mSc(out(b,b),5/14)),mAdd(times(out(a,b),sc(phase,coeff)),times(out(b,a),sc(conj(phase),coeff))));
+  let rawPost=rho(postA,postB,C(1));
+  const ix4=a=>27*a[0]+9*a[1]+3*a[2]+a[3];
+  let reduceExcept=(rho,access)=>id(9).map((r,i)=>r.map((_,j)=>{let a=[Math.floor(i/3),i%3],b=[Math.floor(j/3),j%3];return [0,1,2].reduce((s,k)=>[0,1,2].reduce((t,q)=>{let x=a.slice(),y=b.slice();x.splice(access,0,k);y.splice(access,0,k);x.push(q);y.push(q);return add(t,rho[ix4(x)][ix4(y)])},s),C())}));
+  // keep B=(token j,P) (access i) and B=(token i,P) (access j).
+  let before0=reduceExcept(rawPost,0),before1=reduceExcept(rawPost,1),bound0=(9/14)*(h+b)*h*(1-Math.sqrt(2/3))+(5/14)*h*h*(1-Math.sqrt(2/3)),bound1=(9/14)*h*b*(1-Math.sqrt(2/3));
+  for(let theta of [0,.17,Math.PI/2,Math.PI]){
+   let tar=rho(finalA,finalB,C(Math.cos(theta),Math.sin(theta))),m0=reduceExcept(tar,0),m1=reduceExcept(tar,1);
+   // B=(j,P), compare z,z to x,x. B=(i,P), compare z,x to x,z.
+   near(m0[0][4][0]-before0[0][4][0],bound0,'omitting second token index prevents full settlement with first alone after archived U');
+   near(m1[1][3][0]-before1[1][3][0],bound1,'omitting first token index prevents full settlement with second alone after archived U');
+  }
+  if(eta===.5)report.stockPost={singleCoordinateBounds:[bound0,bound1],bothTokenEnough:true};
+
+  nearM(out(mv(U,ra),mv(U,ra)),out(tk(a,z),tk(a,z)),'full encoded source x controls original anchor transport');
+  nearM(out(mv(U,rb),mv(U,rb)),out(tk(c,z),tk(c,z)),'source u already at anchor');
+  nearM(mMul(mMul(U,out(ra,rb)),dag(U)),out(tk(a,z),tk(c,z)),'full existing joint source code preserves raw relative phase under proposed controlled settlement');
+  for(let d=0;d<3;d++){let v=mv(U,tk(psi[d],[n1,n2,z][d])),want=tk(psi[d],z);for(let j=0;j<81;j++){near(v[j][0],want[j][0],'complete three-label code exact settlement');near(v[j][1],want[j][1],'complete code settlement retains phase');}}
+  // Alternating binary sharp tests of existing Pi and Q_x alone: same support for every finite outcome string.
+  for(let d of [1,2]){
+   let alpha=k+l*+(d===1),Q=[[C(alpha),C(Math.sqrt(alpha*(1-alpha)))],[C(Math.sqrt(alpha*(1-alpha))),C(1-alpha)]],Pe=[[C(1),C()],[C(),C()]],
+    ops=[Pe,mSub(I2,Pe),Q,mSub(I2,Q)],v=[C(1),C()];
+   function recur(depth,lastO,state,prob){
+    if(!depth)return;
+    for(let choice=0;choice<4;choice++){
+      let y=mv(ops[choice],state),p=dot(y[0],y[0])+dot(y[1],y[1]);
+      let allowed=lastO===-1?(choice!==1):Math.floor(lastO/2)!==Math.floor(choice/2)||lastO===choice;
+      test((p>1e-10)===allowed,'finite histories of Pi and Q_x have identical support across source labels');
+      report.historyControls++;
+      if(allowed){recur(depth-1,choice,y.map(v=>sc(v,1/Math.sqrt(p))),prob*p)}
+    }
+   }
+   recur(5,-1,v,1);
+  }
+  if(eta===.5)report.stock={coeffs,gaugeFreeBounds:Dideal,compressedSourceX:[k+l,k],sourceCrossSquared:coeffs.map(v=>v*v)};
+  report.strengthCases++;
+ }
+ counts.archivedCollectiveControl=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
