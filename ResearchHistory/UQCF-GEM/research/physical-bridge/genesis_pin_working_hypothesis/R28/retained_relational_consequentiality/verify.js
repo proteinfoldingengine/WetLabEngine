@@ -5873,4 +5873,132 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.archivedOutcomePhaseRetention=report;
 }
 
+
+// §127: old weak-ray outcome and old five-leg receiver already give a classical
+// joint probability contrast; no new token read is needed in the conditional law.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),I9=id(9),I27=id(27),E=(i,j)=>out(I3[i],I3[j]),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ inner=(a,b)=>a.reduce((s,x,j)=>add(s,mul(conj(x),b[j])),C()),norm=v=>v.reduce((s,x)=>s+dot(x,x),0),
+ z=I3[0],x=I3[1],u=I3[2],s=1/Math.sqrt(2),t=1/Math.sqrt(3),n1=[C(s),C(s),C()],n2=[C(t),C(t),C(t)],
+ Az=[[s,s,0],[-s,s,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],U=blocks.map((m,i)=>tens(E(i,i),m)).reduce(mAdd),
+ Q=[out(z,z),out(n1,n1),out(n2,n2)],P=Q.map(A=>mSub(I3,A)),
+ K=[Q[0],mMul(Q[1],P[0]),mMul(mMul(Q[2],P[1]),P[0]),mMul(mMul(mMul(Q[0],P[2]),P[1]),P[0]),mMul(mMul(mMul(P[0],P[2]),P[1]),P[0])],
+ effects=K.map(A=>mMul(dag(A),A)),kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ absGamma=Math.sqrt(12)/14,dec=n=>[Math.floor(n/9),Math.floor(n/3)%3,n%3],
+ token=q=>mSc(mSub(mSc(out(q,q),2),mSc(I3,1/3)),t).flat(),
+ unit=a=>a.map(v=>sc(v,1/Math.sqrt(norm(a)))),
+ // Haar exact degree-two design via 4-node Gauss-Legendre simplex and four relative phases.
+ nodes=[-.8611363115940526,-.3399810435848563,.3399810435848563,.8611363115940526].map(v=>(v+1)/2),
+ weights=[.3478548451374538,.6521451548625461,.6521451548625461,.3478548451374538].map(v=>v/2),
+ phases=[C(1),C(0,1),C(-1),C(0,-1)],rays=[];
+ for(let i=0;i<4;i++)for(let j=0;j<4;j++)for(let a=0;a<4;a++)for(let b=0;b<4;b++){
+  let pz=nodes[i],px=(1-pz)*nodes[j],pu=(1-pz)*(1-nodes[j]);
+  rays.push({q:[C(Math.sqrt(pz)),sc(phases[a],Math.sqrt(px)),sc(phases[b],Math.sqrt(pu))],w:2*(1-pz)*weights[i]*weights[j]/16});
+ }
+ let meanF=mSc(I9,0);
+ for(let {q,w} of rays){let v=token(q);near(norm(v),1,'original PR358 token ray normalized');meanF=mAdd(meanF,mSc(out(v,v),9*w));}
+ nearM(meanF,I9,'full original Haar token outcome POVM resolution');
+ near(rays.reduce((z,q)=>z+q.w,0),1,'complete normalized Haar measure');
+ const report={strengthCases:0,jointControls:0,coarseControls:0,stock:{}};
+ for(let eta of [.125,.25,.5,.75,1]){
+  let k=kap(eta),h=Math.sqrt(k),b=(Math.sqrt(3-8*k)-h)/3,lam=1-3*k,
+   V=I27.map((r,v)=>{let [i,j,p]=dec(v);return I3[0].map((_,d)=>C(h*+(i===d&&j===p)+b*+(i===j&&p===d)))}),
+   psi=V[0].map((_,d)=>V.map(r=>r[d])),
+   ox=tk(psi[1],n2),ou=tk(psi[2],z),outX=mv(tens(I9,U),ox),outU=mv(tens(I9,U),ou),
+   baseDensity=0,allDiff=[0,0,0,0,0],jointIntegral=[0,0,0,0,0];
+  // Token contractions from the full original 81D vectors, expressed on existing P,S.
+  const contract=(v,q)=>I9[0].map((_,p)=>sc(v.reduce((sum,x,j)=>add(sum,mul(conj(x),q[9*j+p])),C()),3));
+  for(let {q,w} of rays){
+   let v=token(q),weak=mAdd(mSc(I3,Math.sqrt(1-eta)),mSc(out(q,q),Math.sqrt(1+2*eta)-Math.sqrt(1-eta))),
+    a=mv(U,tk(mv(weak,x),n2)),bb=mv(U,tk(mv(weak,u),z)),a2=contract(v,outX),b2=contract(v,outU),
+    pa=9/14*norm(a)+5/14*norm(bb);
+   a.forEach((r,i)=>{near(r[0],a2[i][0],'old pair token contraction equals original weak branch before/after U');near(r[1],a2[i][1],'same exact complex amplitude');});
+   bb.forEach((r,i)=>{near(r[0],b2[i][0],'old pair token contraction equals original weak branch');near(r[1],b2[i][1],'same complex amplitude');});
+   let aD=0;let dz=dot(q[0],q[0]);
+   for(let l=0;l<5;l++){
+    let A=tens(I3,K[l]),aa=mv(A,a),b1=mv(A,bb),cross=inner(b1,aa),prob=9/14*norm(aa)+5/14*norm(b1);
+    jointIntegral[l]+=w*prob;aD+=prob;
+    for(let theta of [0,.37,Math.PI/2,Math.PI]){
+     let gam=C(absGamma*Math.cos(theta),absGamma*Math.sin(theta)),
+      R=mul(gam,mul(conj(q[1]),q[2]))[0],
+      known=[6*eta*t*R,0,0,-4*k*s*t*dz*R,4*k*s*t*dz*R][l],
+      actual=2*mul(gam,cross)[0];
+     near(actual,known,'actual original weak ray plus target receiver joint signed density');
+     if(Math.abs(actual)>1e-12)test(Math.sign(actual)===Math.sign(R)*(l===3?-1:1),'single existing q-sign/outcome parity preserves optimal binary decision');
+     report.jointControls++;
+     if(theta===0)allDiff[l]+=w*actual;
+    }
+   }
+   near(aD,pa,'complete receiver outcome density sums to original weak-ray density');baseDensity+=pa*w;
+  }
+  near(baseDensity,1,'full old q,receiver law normalizes');
+  near(jointIntegral.reduce((a,b)=>a+b),1,'all old target flags retained');
+  for(let l=0;l<5;l++)near(allDiff[l],0,'forget q erases phase distinction in every target outcome');
+  // Exact Haar absolute moments separately derived via simplex and phase integration.
+  const bare=eta*absGamma*t/2,delta=absGamma*k*s*t/6,flagged=bare+delta;
+  // Coarse partitions independent of q: at all nonzero R, the signs differ only at leg3.
+  for(let mask=0;mask<32;mask++){
+   // Integrate coefficient of |Re| analytically; either K3 separate or loses all its increment.
+   let opt=(((mask>>3)&1)!==(mask&1))&&(((mask>>3)&1)!==((mask>>4)&1)),
+    // q_z values spanning interval; signs fixed, test actual density grouping.
+    dzs=[0,.03,.2,.6,.99,1];
+   for(let dz of dzs){
+    let a=[6*eta*t,0,0,-4*k*s*t*dz,4*k*s*t*dz],g=[0,0];
+    for(let i=0;i<5;i++)g[(mask>>i)&1]+=a[i];
+    near(Math.abs(g[0])+Math.abs(g[1]),6*eta*t+(opt?8*k*s*t*dz:0),'exact one-bit coarse joint probability gain');report.coarseControls++;
+   }
+  }
+  // Omitted U on same original weak branch: cross density only K0.
+  for(let {q} of rays.slice(0,12)){
+   let weak=mAdd(mSc(I3,Math.sqrt(1-eta)),mSc(out(q,q),Math.sqrt(1+2*eta)-Math.sqrt(1-eta))),
+    aa=tk(mv(weak,x),n2),bb=tk(mv(weak,u),z);
+   for(let l=1;l<5;l++){let A=tens(I3,K[l]);near(dot(inner(mv(A,bb),mv(A,aa)),inner(mv(A,bb),mv(A,aa))),0,'omitting U removes complementary leg contrast');}
+  }
+  if(eta===.5){near(bare,1/28,'stock actual original weak-ray outcome TV');near(delta,Math.sqrt(2)/2016,'stock native classical joint flag gain');report.stock={bare,delta,flagged,relativeGain:delta/bare,jointIntegral};}
+  report.strengthCases++;
+ }
+ // Independent numerical checks of analytic absolute moments, via substitution t=(1−cos phi)/2.
+ let integral=0,phase=0,N=20000;
+ for(let i=0;i<N;i++){let p=Math.PI*(i+.5)/N;integral+=Math.sin(p)**2/4*Math.PI/N;phase+=Math.abs(Math.cos(2*p))/N;}
+ near(integral,Math.PI/8,'Dirichlet square-root beta integral');
+ test(Math.abs(phase-2/Math.PI)<1e-8,'uniform relative phase mean absolute cosine');
+ near(2/3*integral*2/Math.PI,1/6,'exact first absolute Haar moment');
+ near(1/6*integral*2/Math.PI,1/24,'exact z-weighted absolute Haar moment');
+
+ // §127 supplement to §125: exact all-weight common commutant certificate.
+ // Construct the two original target densities as Z+wX and Z+wY, reduce coefficients
+ // in the old PR367 split-prime field, and certify the two resultant polynomials.
+ const prime=1009,mod=x=>((x%prime)+prime)%prime,mi=x=>{let a=1,b=mod(x),e=prime-2;while(e){if(e&1)a=mod(a*b);b=mod(b*b);e>>=1}return a},
+ ss=724,tt=386,zz=[1,0,0],nn=[tt,tt,tt],I=[[1,0,0],[0,1,0],[0,0,1]],
+ uR=[[[ss,ss,0],[mod(-ss),ss,0],[0,0,1]],[[tt,tt,tt],[mod(-tt),mod((1+tt)*mi(2)),mod((tt-1)*mi(2))],[mod(-tt),mod((tt-1)*mi(2)),mod((1+tt)*mi(2))]],I],
+ oR=v=>v.map(x=>v.map(y=>mod(x*y))),aR=(A,B)=>A.map((r,i)=>r.map((v,j)=>mod(v+B[i][j]))),nR=A=>A.map(r=>r.map(v=>mod(-v))),
+ mR=(A,B)=>A.map(r=>B[0].map((_,j)=>mod(r.reduce((z,v,k)=>z+v*B[k][j],0)))),vR=(A,v)=>mR(A,v.map(x=>[x])).map(r=>r[0]),
+ comm=(A,B)=>aR(mR(A,B),nR(mR(B,A))),vs=(a,b)=>a.map((v,i)=>mod(v+b[i])),cross=(a,b)=>[mod(a[1]*b[2]-a[2]*b[1]),mod(a[2]*b[0]-a[0]*b[2]),mod(a[0]*b[1]-a[1]*b[0])],
+ ax=A=>[A[2][1],A[0][2],A[1][0]],
+ Z=oR(zz),X=aR(aR(oR(vR(uR[0],nn)),oR(nn)),nR(aR(Z,Z))),Y=aR(aR(oR(vR(uR[0],zz)),oR(vR(uR[1],zz))),nR(aR(Z,Z))),
+ c0=ax(aR(comm(Z,Y),comm(X,Z))),c1=ax(comm(X,Y)),
+ r0=vR(Z,c0),r1=vs(vR(Z,c1),vR(X,c0)),r2=vR(X,c1),
+ f0=vs(cross(c0,r1),cross(c1,r0)),f1=vs(cross(c0,r2),cross(c1,r1)),f2=cross(c1,r2),
+ pa=[f2[0],f1[0],f0[0]],pb=[f2[1],f1[1],f0[1]],S=[[...pa,0],[0,...pa],[...pb,0],[0,...pb]];
+ near(mod(2*ss*ss),1,'original split prime sqrt2 residue');near(mod(3*tt*tt),1,'original split prime sqrt3 residue');
+ for(let v of cross(c0,r0))near(v,0,'constant coefficient of commutator-axis wedge vanishes');
+ let det=1;for(let j=0;j<4;j++){let k=S.findIndex((r,i)=>i>=j&&r[j]);test(k>=0,'Sylvester minor nonzero');if(k!==j){[S[j],S[k]]=[S[k],S[j]];det=mod(-det)}let v=S[j][j];det=mod(det*v);S[j]=S[j].map(x=>mod(x*mi(v)));for(let k=j+1;k<4;k++){let b=S[k][j];S[k]=S[k].map((x,l)=>mod(x-b*S[j][l]))}}
+ near(det,195,'all nonzero weights common commutant exclusion exact resultant');
+ report.allWeightMirror={prime,X,Y,c0,c1,pa,pb,det};
+ // Outcome-only replica of each target probability on same logical source rays:
+ // diagonal amplitudes sqrt(P_d), sqrt(1-P_d); maximal phase retention is their fidelity.
+ let w=1/24,pp=[[1-w,1-7*w/6],[.5,(1-2*w)/2],[1/3+(6+2*Math.sqrt(2))*w/9,1/3-5*w/9]];
+ report.outcomeOnlyReplicaRetention=pp.map(([a,b])=>Math.sqrt(a*b)+Math.sqrt((1-a)*(1-b)));
+ for(let f of report.outcomeOnlyReplicaRetention)test(f>0&&f<1,'different old outcome probabilities make logical-ray-preserving replica strictly disturb phase');
+
+ counts.archivedJointOutcomePhase=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
