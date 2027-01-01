@@ -409,3 +409,99 @@ The actual historical full loss encoding contains the relations that determine t
 **Premise ledger:** INHERITED: actual original loss row construction, normalized rank-two encoding and I/2 prior (the normalization and prior are supplied within that historical model), original n1,n2,z labels, old weak-ray full Haar outcome, archived U and K_l. DERIVED: original source's three-edge phase closure and exact negative cycle conditional on full isometry, invariance across all isometric preconditioners, exact unwhitened same-support zero-cycle counterexample, matched positive rank-three counterexample, complete original first-harmonic law without p0 selection, exact common three-class alphabet bound for this witness, same-frame three-preparation invariant comparison and its bounded statistical witness. CONDITIONAL: preparation/invocation of existing encoder and reader, the newly tested connection of the unprojected source to those old operators (the historical caller supplied p0 selection), retention of the actual q, target outcome identities, and computation of the witness. SUPPLIED in positive control: independent preparations conditioned on shared unknown label frame, joint record availability and sample comparison. RULED OUT: recovering the cycle with only one or two such unknown-frame records when all pair magnitudes match; inferring observable phase closure from a single fully averaged density under a fixed linear instrument; a common binary label retains every edge harmonic at stock for this witness. NOT_DERIVED: why the native law requires coherent isometric completion of the actual loss rows or uniform prior, native construction/occurrence of the original encoder or outcomes, intrinsic replicated frame custody, actual execution of comparison and necessity of physical continuation. No independent review.
 
 **Verification:** direct exact-form original loss-row Gram inverse, source rank, minors, cyclic closure, old p0 weight and ray overlaps; full original joint matrices and exact Haar first-harmonic quadrature over 2,000 strength/ray cases, matching rotated frame controls, three-record shared-phase average at five strengths and five ray triples, all common binary maps, exact sign and degree argument. Standalone candidate 20,562 assertions PASS, maximum residual 9.992007221626409e−16. Full local candidate replay 9,534,461 assertions PASS, maximum residual 2.842170943040401e−14.
+
+
+## §130. Complete original stopped-event geometry contains an unwhitened phase cycle in its own outcome effects
+
+2027-01-01 UTC | Independent mathematical continuation; not independently reviewed. §129 identified a nonzero three-loss phase cycle that required the old loss-only polar normalization. This pass returns to the full original loss+survivor instrument. An exact nontrivial cycle exists without that normalization. More importantly, it can be expressed using the original first and subsequent receiver *probability effects*, without requiring coherent comparison or joint custody of mutually exclusive loss amplitudes simply to define the invariant. Physical invocation, record retention and actual comparison remain open.
+
+### Reuse the complete original amplitudes, not the normalized loss-only encoder
+
+Source: [PR348 Sec.1, original defect custody transport](https://github.com/proteinfoldingengine/WetLabEngine/blob/723cf0df4e45890e206925fec0a52c5abb59d8b7/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/README.md), blob 483178eb4a9fbf6aff38d00904a1be82cb73e23b; [predictive_consumer.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/defect_custody_transport/predictive_consumer.py), blob 9ecbd92ccde7c8e60b245d5939551ed02e384ae0; [PR365 receiver.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py), blob 288277a5e2e6e2054342d177aa748f68d029cc7d. The last file's first_hit_history() applies the original five-leg receiver repeatedly to its same residual carrier; its nonhit sum hides the individual nonhit branches. Their fine outcome word weights are the ordinary probabilities of the constituent old Kraus histories, not additional inserted quantum operations.
+
+Use the original active input J=(x,u), old K_l from §§126–129. K0 is zero on this initial active domain. The three first loss rows r_a,r_b,r_c and active survivor rows r_d,r_e, in the original loss+survival label basis, are
+
+    r_a=(1/sqrt(2),0),     r_b=(0,1/sqrt(3)),   r_c=(-1/2,-1/3),
+    r_d=(1/2,-1/3),        r_e=(0,2/3).
+
+The final two are precisely the original K4 survivor matrix M. The earlier PR348 source explicitly gives the complete coherent stopped stack including the B=JM survivor, and its source identity T†T+M†M=I. In its occupied five coordinates let A have the five rows above. Then A†A=I2, without a loss-only polar normalization or postselection. For the original uniform logical prior, the full conditional coherent covariance is G=A A†/2. The existing source already proves the isometry; we do not claim that isometry as new work or infer a physically coherent stopped caller from the formula.
+
+Direct multiplication yields
+
+    G_cd G_de G_ec = -5/5832,
+    G_bd G_de G_eb = +1/486.
+
+The first is a nontrivial negative cycle involving one old loss coordinate and two old survivor coordinates. Thus the loss-only zero-cycle obstruction of §129 does not persist on the *complete* old amplitude stack. Both products are invariant under all independent phase conventions on the five rows, including the survivor-to-loss phase and separate loss phases. More broadly, for every diagonal logical input with positive weights p,1−p, the full covariance G(p)=A diag(p,1−p) A† has the negative four-cycle
+
+    G_ac G_cb G_bd G_da = -p²(1−p)²/216.
+
+This cycle vanishes only at either pure coordinate endpoint, not under ordinary reweighting of the two populated original input coordinates. The particular three-cycle c,d,e can vanish at p=4/13 because r_c diag(p,1−p) r_d† changes sign; the four-cycle avoids that tuning. No claim is made for arbitrary coherent priors. These are conditional coherent-output matrix relations, not by themselves physical observables of an instrument that has already decohered its flags.
+
+### The same phase geometry is already present in rank-one effects of existing outcome words
+
+We can remove the need to grant coherent simultaneous access to those branch amplitudes for a specific mathematical comparison. Let E_l=K_l†K_l, restrict to the old active input plane with J. The following five positive effects are the exact old one- and two-read outcome words:
+
+    A0 = J† E1 J                  = [[1/2,0],[0,0]],
+    B0 = J† E2 J                  = [[0,0],[0,1/3]],
+    C0 = J† E3 J                  = [[1/4,1/6],[1/6,1/9]],
+    D0 = J† K4† E1 K4 J          = [[1/8,-1/12],[-1/12,1/18]],
+    F0 = J† K4† E2 K4 J          = [[0,0],[0,4/27]].
+
+D0 and F0 are the original first-survivor-then-K1/K2 joint probability effects, not conditional effects normalized by the chance of survival. They resolve the existing survivor's row directions by its *already existing* next receiver, rather than adding a sharp read on its coordinates. They differ from the bare r_d,r_e effects by factors 1/2 and 1/3 respectively. The other original two-read outcomes, including the K4 survivor, complete the instrument; none need be discarded to evaluate a word probability.
+
+Normalize each rank-one effect by its trace, writing a,b,c,d,f. Then a,b are the original orthogonal active coordinate projections, f=b; c and d have active ray representatives (3,2)/sqrt(13) and (3,−2)/sqrt(13). The exact gauge-invariant products of these **probability effects** are
+
+    Tr(b c d)   = -20/169,
+    Tr(a c d)   = +45/169,
+    Tr(a c b d) = -36/169.
+
+The unnormalized word effects give Tr(B0 C0 D0)=−5/1944 and Tr(A0 C0 B0 D0)=−1/432. These cyclic traces are determined by the old CP outcome effects, invariant under all phase conventions on individual Kraus amplitudes. An effect trace product is a derived algebraic invariant, not the expectation of a new physical measurement on a single realization. It is especially significant that this particular invariant is already a relation *among* the existing outcome probability laws: unlike the earlier loss-only G covariance construction, it does not require whitening or asserting retained coherence between different mutually exclusive branches just to define it.
+
+### The old pairwise effect geometry forces the closed sign even if its dimension is not prescribed
+
+Suppose an alternative collection of normalized rank-one positive effects, in any ambient dimension, matches the original pairwise overlaps of a,b,c,d. Since Tr(ab)=0, the rays a,b are orthogonal. The pairwise overlaps of c and d to a,b are 9/13 and 4/13, summing to one. Equality in the orthogonal projection norm bound forces *both* c and d to lie in the span of a,b. No rank-two ambient dimension need be prescribed for this conclusion. Rephase coordinates and ray representatives so that c has components (3,2)/sqrt(13); d has components (3,2 exp(i theta))/sqrt(13). The actual remaining overlap is
+
+    |<c,d>|² = |9+4 exp(i theta)|²/169
+             = (97+72 cos(theta))/169 = 25/169.
+
+This is the attainable lower endpoint, requiring exp(i theta)=−1. The closed negative quadrilateral and the two triangle signs follow necessarily; there is **no** positive-sign alternative with all these matched old effect overlaps. For this effect geometry the comparison is forced by the existing pair strengths and orthogonality, not an external phase calibration or a supplied third independent preparation. The premise is precise: the actual rank-one effects and their full overlap set are inherited from the original specified instrument; we have not derived the physical law that selects or executes that instrument.
+
+### A consequence already exists in the original joint word probabilities, not only in the abstract cycle
+
+On an arbitrary initial active logical density tau, with populations p_x,p_u and b_R=Re(tau_xu), the old word probabilities are
+
+    P(K3) = p_x/4+p_u/9+b_R/3,
+    P(K4 then K1) = p_x/8+p_u/18−b_R/6.
+
+Thus the same existing effects give the identity
+
+    P(K3)−2P(K4 then K1) = (2/3)b_R,
+    P(K3)+2P(K4 then K1) = p_x/2+2p_u/9.
+
+In particular 2D0=A0+(2/3)B0−C0: the old future word effect is in the linear span of the existing first-word effects. Its shape is precisely the sign reflection Z C0 Z for Z=a−b, since 2(a C0 a+b C0 b)−C0=Z C0 Z. The original numerical weight of 1/2 relating it to this reflected effect comes from the actual second K1 outcome law; the first algebraic relation does not itself cause that outcome to be evaluated. This separates prediction of a future effect from execution of its physical comparison.
+
+The first comparison isolates a real informational distinction from its matched populations; the second cancels it exactly. The positive and negative dependency comes from the original actual K3 and K4→K1 rows without choosing a new measurement. For the existing active diagnostic rays (x±u)/sqrt(2), both first K1 and first K2 probabilities agree. But P(K3) is 25/72 versus 1/72, and P(K4 then K1) is 1/144 versus 25/144. This is a 1/6 (16.667 percentage point) difference in the unnormalized two-event word, with the opposite change in the first loss probability. The original effects actually assign these distinct probabilities; no selected successful branch or later renormalization creates the contrast. The weighted contrast is a statement about ensemble probabilities, not that one occurrence evaluates both mutually exclusive alternatives.
+
+For a density compared with its label-dephased control at the same populations, the initial real cross difference b_R gives the old first signed probabilities (0,0,0,b_R/3,−b_R/3). On the survivor, the same original five effects give additional joint word signed differences
+
+    (0,−b_R/6,0,+b_R/36,−7b_R/36).
+
+Here K3 reverses the negative parent survivor sign and the old K2 remains completely blind to that unnormalized phase contrast. Consequently the full first-two-word outcome TV is 13|b_R|/36, versus |b_R|/3 on the first outcome alone. This does not rely on an optimal measurement. For the plus/minus diagnostic pair the TV is 13/36=0.361111...; for either one versus the matched dephased state it is 13/72=0.180555....
+
+The exact all-depth boundary can also be derived without a new receiver. After m successive original K4 survivors the real phase difference block on x,u has real x-population d_m and real cross h_m,
+
+    d_m=−4 b_R[(1/3)^m−(1/4)^m],    h_m=b_R(1/3)^m.
+
+Its K1 first-exit signed density is d_m/2, K2 zero, K3 is b_R[(1/4)^m−(2/3)(1/3)^m], K0 zero, and its K4 successor continues the recurrence. The K3 sign matches b_R only for m=0,1, and thereafter is opposite. Rank-one exits fix the input-independent next ray so cannot introduce further sign splitting. Thus at *every depth >=2*, retaining complete ordered original outcome words gives exactly 13|b_R|/36, with no further improvement from repetitions of this receiver. One binary word distinction, first K3 or first K4 followed by K3 versus everything else, preserves that entire particular pairwise TV. The imaginary difference h_im is attenuated by (1/3)^m and remains invisible to all real original effects. This is the earlier first-hit routine's precise limitation for the specified input-phase comparison, not a physical time law.
+
+### Connection to the original December 3 writer phase-gauge boundary
+
+[WRITER_PHASE_GAUGE_AND_CORRELATION_FUEL.md](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/WRITER_PHASE_GAUGE_AND_CORRELATION_FUEL.md), blob eb0d7c08d9e25a7457747e2c6035d4f03ade698b, established that independent branch amplitude phases preserve all labeled CP maps while shifting a fixed coherent pointer Fourier read. It also derived the finite resource decay of repeated selected closures. The present result does not contradict either boundary. It supplies a *different* phase-related invariant already specified by the old CP effects, and an actual conditional word-probability comparison not using coherent cross-branch recombination or entangled reference regeneration. The invariant is a cyclic product of effects on their shared **input domain**, not a fixed Fourier observable acting on the unknown branch complement. This identifies which old phase-information relationships survive the earlier implementation ambiguity, while preserving the earlier no-claim on selecting an actual writer gauge or self-renewing event.
+
+### What was removed, and what remains
+
+The earlier §129 internal phase cycle depended on a supplied loss-only whitening operation. Here the nonzero invariant comes from the full original amplitudes without that operation, and its word-effect form additionally requires no coherent loss-label stack or joint inter-branch read for the mathematical relation. It survives arbitrary independent phase conventions on the constituent effect rays. The old word probability identity gives a measurable distinction with the original receiver when run on an aligned logical state. Neither identity, however, derives the original active plane, projectors or physical invocations from Genesis information alone. The historic source's actual repeated receiver evaluates probabilities, summing all nonhit branches; it need not keep their individual word labels. An actual probability comparator, retention and association of words, and native event initiation are not inferred. No external reference phase is chosen to define the closed effect trace; interpreting an input complex coherence in an actual read still relies on the original physical definition and alignment of its existing projectors. Distinguish the invariant of effects from the state covariance under unknown independent source phases (which can still average away). This is the precise bridge between the structural phase geometry and conditional existing consequence, not a proof of first physical action.
+
+**Premise ledger:** INHERITED: full PR348 stopped amplitudes, original E_l, original M, actual PR365 repeated target instrument, original coherent-output covariance construction only where explicitly conditional. DERIVED: nonzero unwhitened cycles of full stack; robust diagonal-weight four-cycle; exact gauge-invariant cycle of original old outcome-word effects; pairwise overlap closure forcing sign without assuming ambient dimension; exact unnormalized old probability contrast and cancellation law; true first-plus-second outcome gain and all-depth saturation. CONDITIONAL: original input preparation and active domain, actual old instrument invocation and repeated calls, accessibility/retention of corresponding word outcomes and statistical comparison. SUPPLIED for coherent covariance only: coherent physical branch custody; no such grant needed for the word effect invariant. RULED OUT: loss-only whitening is necessary for any cycle in the original complete instrument; coherent joint inter-branch read is mathematically necessary to define the old word-effect invariant; arbitrary phase choices preserving all old pair overlaps alter the cyclic sign; repeating the same real receiver indefinitely supplies additional TV for this phase comparison. NOT_DERIVED: compulsory physical effect execution, endogenous outcome recording, a first information-to-physical-event law. No independent review.
+
+**Verification:** original complete stack isometry and covariance cycle, actual original rank-one word matrices, exact overlap/cyclic traces, 256 relative phase controls, 1,020 initial active density/phase cases, 16,320 depth recurrence controls, nondegenerate diagonal reweighting and gauge invariance, complete word TV and original probability comparison. Standalone candidate 127,188 assertions PASS, maximum residual 2.842170943040401e−14. Full local candidate replay 9,661,649 assertions PASS, maximum residual 2.842170943040401e−14.
