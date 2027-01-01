@@ -212,3 +212,87 @@ A different task would be to reproduce the original target's binary *probabiliti
 **Premise ledger:** DERIVED: exact archived weak token outcome identity and joint probability law; all-outcome phase contrast, exact Haar total variation and half-the-abstract-gain increment; one receiver bit sufficient, specified q-sign/flag aggregation retains full contrast; omitted-Q/flag/receiver and physical-frame controls; all-weight mirror obstruction and outcome-only coherence bound. CONDITIONAL: actual old source preparation, original weak-ray outcome and original receiver calls, retaining both associated outcomes in common source frame and consumer access to them, computation of any coarse bit. No *new* quantum measurement or independently selected ray required in the calculated complete outcome law. RULED OUT: an additional arbitrary Helstrom read is mathematically necessary for some original phase probability contrast; forgetting either outcome retains the extra gain; a near-perfect statistical match establishes the true event mirror; exceptional nonzero common sharp mirror in unchanged weight family. NOT_DERIVED: original information itself requires invocation of the old events, physical q outcome/flag association, native aligned reader or first physical act. No independent review.
 
 **Verification:** independently re-derived complete original PR358 token POVM resolution by exact-degree Haar quadrature and full 81D contraction identity on original source; five inherited strengths, original receiver legs and 25,600 complex phase-controlled old joint density comparisons, 960 deterministic coarse-map controls, density sign aggregation, exact moments with numerical integration checks, omitted-call and complete marginal controls, all-weight modular resultant and outcome-only coherence factors. Standalone candidate 84,233 assertions PASS, maximum residual 5.10702591327572e−15. Full local candidate replay 8,033,335 assertions PASS, maximum residual 2.842170943040401e−14.
+
+
+## §128. An original retained quantum branch changes the next original receiver probabilities; its present-comparison bit is not a sufficient predictor
+
+2027-01-01 UTC | Independent mathematical continuation; not independently reviewed. This is the same original raw source, weak-ray outcome and controlled receiver as §§126–127, followed by a second application of the actual old five-leg receiver to its own surviving target. No new target, independent preparation, quantum read, reset, or elapsed-time parameter is introduced. The repeated receiver itself is already in the original [PR365 receiver.py](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py) (blob 288277a5e2e6e2054342d177aa748f68d029cc7d), first_hit_history(), which applies the same five legs repeatedly to the residual state after excluding the K2 hit. Here the resulting complete word probabilities retain outcomes rather than summing their labels. This is the conditional law of that original instrument, not a demonstration that it initiates or records its own execution.
+
+### The actual survivor carries a distinction that can influence the next old receiver
+
+Keep the notation of §127. Write D for the unnormalized dephased target density after the original q and archived U, T for the coherent-minus-dephased difference on that same target. They are obtained by tracing the original pointer: for a=K(q)x, b=K(q)u, v_p=U_p n2, w_p=U_p z,
+
+    D = sum_p [(9/14)|a_p|² v_p v_p† + (5/14)|b_p|² w_p w_p†],
+    T = sum_p [gamma a_p conj(b_p) v_p w_p† + adjoint].
+
+For each old receiver outcome l let D_l=K_l D K_l†, T_l=K_l T K_l†. The first four K_l have rank one and fix the target ray respectively at z, n1, n2, z, regardless of input. Their surviving original source distinctions, if any, therefore affect only their weights, not the normalized next target. By contrast the original K4 on the active x,u plane is precisely
+
+    M = [[1/2, -1/3], [0, 2/3]].
+
+In K4, both p=x and p=u source cross terms vanish because one member reaches the eliminated anchor z. The surviving p=z pair has active vectors M(0,t) = (-t/3,2t/3) and M(-s,0) = (-s/2,0). With c=gamma a_z conj(b_z), this gives the exact survivor difference
+
+    T_4 on x,u = [[delta, -delta + i beta], [-delta - i beta, 0]],
+    delta=(s t/3) Re(c) = 4 kappa s t p_z R(q),
+    beta=(s t/3) Im(c).
+
+The imaginary term sign follows from the upper-right entry of c v w† + conj(c) w v†; the upper-right is -(s t/3) conj(c). This is a difference of existing retained quantum target states, not a newly inserted memory. The positive or negative population delta and the opposite real coherence are tied to one old cross-source coefficient. In particular the u population itself is unchanged. The actual next old conditional distribution for a nonzero-probability K4 event is
+
+    p_deph(j|q,4)=Tr(E_j D_4)/Tr(D_4),
+    p_raw(j|q,4)=Tr[E_j(D_4+T_4)]/Tr(D_4+T_4).
+
+For the old stock strength and a diagnostic q=n2 (an existing source ray, not an asserted preferred outcome), the K4 joint density is 0.01783877131 dephased and 0.01596811845 coherent. Conditional on that event:
+
+| Next original outcome | Dephased | Coherent |
+|---|---:|---:|
+| K0 | 0 | 0 |
+| K1 | 0.121009269 | 0.076610795 |
+| K2 | 0.252660487 | 0.282259470 |
+| K3 | 0.133739558 | 0.159169481 |
+| K4 | 0.492590685 | 0.481960254 |
+
+The conditional total variation is 0.055028906 (5.503 percentage points). These are calculated from the actual raw covariance and prior old interactions. This example illustrates probability changes, not deterministic selection; the complete law below integrates every old ray and retains every outcome. No actual physical repetition, q label association, or initiation has been inferred.
+
+### Complete repeated outcome law: the second event adds a bounded new distinction; further copies of the same receiver do not
+
+Use the exact effects of §126. The joint density contrast for first K4 and subsequent K_j is
+
+    (0, delta/2, 0, -delta/12, 7delta/12).
+
+The K3 outcome of that second interaction has opposite sign to its parent K4 branch. It follows that the second complete outcome strictly increases distinguishability for nonzero delta. The K2 difference is exactly zero in the unnormalized joint density, even though its probability conditional on the first K4 outcome differs. Normalization must not be confused with increased unconditional K2 probability.
+
+This result generalizes to arbitrary finite repetition of the same instrument without resetting or introducing additional q outcomes. After first K4 and m further K4 outcomes, let d_m and h_m be the x population and real x-u coherence of the unnormalized difference. The real survivor M gives
+
+    d_(m+1)=d_m/4-h_m/3,    h_(m+1)=h_m/3,
+    d_m=delta[4(1/3)^m-3(1/4)^m],     h_m=-delta(1/3)^m.
+
+Its imaginary coherence is multiplied by (1/3)^m and is invisible to every subsequent S-only real effect. The first non-K4 outcome from this prefix has contrast
+
+    K0: 0; K1: d_m/2; K2: 0; K3: d_m/4+h_m/3; K4: d_(m+1).
+
+For m=0 the K3 coefficient is -delta/12; for every integer m>=1 its sign is the sign of delta, since (2/3)(1/3)^m > (3/4)(1/4)^m. All other first-exit coefficients have the sign of delta or are zero. Once a rank-one branch occurs, later outcome laws are identical under both source hypotheses, so merely divide its signed weight among nonnegative probabilities without further sign cancellation. Thus the complete old word law has exactly one further opposite-sign split beyond §127, and no further increase in total variation from subsequent repetition of this receiver alone. No event depth is interpreted as physical time.
+
+If b=eta |gamma| t/2 and g=|gamma| kappa s t/6 are the §127 bare TV and first receiver increment, the exact result for complete outcome retention at every depth N>=2 is
+
+    TV(q, l1,...,lN) = b + (13/12)g.
+
+The gain over the first receiver is g/12. At stock this is TV=0.0364742384387752 versus 0.0364157805368914 after one, an increment of 0.0000584579018838. The numerical conditional example above is much larger than the integrated gain because the survivor branch is uncommon and many conditional differences cancel when its density is accounted for.
+
+As in §127, for the specific raw-vs-dephased comparison the signed word law can be reduced to one q phase sign and one binary receiver distinction: negative receiver sign iff l1=3 or (l1=4 and l2=3); zero-contrast branches can be grouped arbitrarily. This holds for all N>=2 because later descendants preserve these signs. One may equivalently flag whether l1 or l2 is 3, since the differing extra nonzero case is exactly l1=4,l2=3 and the first-3 branch fixes z. This does not prove that a native record keeps the necessary joint labels or executes that coarse graining.
+
+### Comparison sufficiency and predictive sufficiency are different
+
+The §127 bit indicating l1=3 exactly preserves the first comparison contrast but does not identify the next outcome distribution. For instance l1=0 and l1=4 both give bit zero, while the former's normalized target is precisely z, so next K0 has probability one, whereas the latter is supported in x,u so next K0 has probability zero. This counterexample occurs on the same original q and source, with both alternatives of nonzero probability. The first four old outcomes have three distinct predictive target classes (0 and 3 are identical; 1 and 2 differ), while the full-rank active survivor can retain source-dependent information. On the active plane the original E1, E2 read populations and E3 supplies the real coherence. Thus the future S-only outcome algebra distinguishes the two real parameters of a normalized active density (population and real coherence); no sequence of these real target operations can access its imaginary coherence. This identifies the predictive state quotient for arbitrary surviving densities, not a claim that two externally stored real numbers are necessary for a fixed known source. The quantum survivor itself carries the relevant state.
+
+The old first_hit_history() specifically monitors K2 rather than preserving the complete outcome word. Directly, its unnormalized first-hit law for initial target density A is A_uu/3 times (4/9)^m after m nonhits. The coherent-minus-dephased T_uu=0 for the actual original weak q and archived U. Therefore every old K2 first-hit density is identical between these phase hypotheses even for fixed q. The complementary K3 record, rather than the old K2 hit target, is where the new joint probability contrast resides. This is an exact distinction between the existing information and the original program's chosen aggregate. It is not evidence that the chosen aggregate is physically mandated.
+
+### Frame reference control: sequential reuse is not independent repeated preparation
+
+The actual two-event word contrast remains linear in R(q), so uniformly averaging an unknown relative source-record phase still erases it at every word, independent of the number of subsequent S-only events. An independent-preparation positive control is useful but cannot be imported as a factorization of the actual sequential state. Let y=(q,l), t_y=arg(conj(q_x)q_u), A(y)=F_l(p_z) sqrt(p_x p_u) with the five signed coefficients F_l from §127 (F_1=F_2=0). The one-trial difference at unknown frame phase theta is |gamma| A(y) cos(t_y+theta). For the constructed control with two preparations conditionally independent given the same unknown theta, averaging their product laws against the phase-invariant dephased laws leaves the quadratic difference
+
+    |gamma|² A(y1) A(y2) cos(t_y1-t_y2)/2.
+
+Its integrated TV is (pi/2) times the square of the corresponding aligned single-trial TV, by the Haar amplitude moments and E|cos|=2/pi. At stock this is 0.0020830472594 with the old receiver bit per occurrence, or 0.0020035667434 with q alone. The parity of those bits and relative phase sign retains the full pair comparison. Independently averaged frames remove the quadratic term. This is a mathematically valid positive control, not a claim that the original sequential caller supplies two independent old q records in common physical custody. Indeed the actual S-only repeat calculated above does not have this quadratic term. No new assumption is accepted into the thesis from the control.
+
+**Supplied-premise ledger:** INHERITED: original raw covariance, K(q), U, K_l, original repeated target instrument from first_hit_history; exact pinned source as above and §127. DERIVED: actual survivor's retained phase-dependent matrix, exact next original conditional and joint probability laws, single additional signed branching gain and all-depth saturation, insufficiency of first comparison bit for next predictions, accessible predictive quotient and K2 first-hit blindness. CONDITIONAL: actual invocation/repetition, custody of matching original q and target outcome words, common phase alignment and physical access. SUPPLIED in positive control only: independent paired preparations with a shared unknown frame. RULED OUT for this same receiver: further gain beyond two complete outcomes or recovery of the imaginary component by further real target reads, using first comparison bit as complete next-state predictor, gaining unknown-frame contrast by repeated real target reads alone. NOT_DERIVED: information requires actual generation, invocation or retention of an event, or a native reader of the associated records.
+
+**Verification:** exact original receiver matrices, raw versus dephased joint target states, complete phase-dependent conditional laws across five original strengths, 6,550 phase/ray/strength cases, 104,800 original repeated-survivor depth controls through 16 further outcomes, first-hit law, all-depth analytic sign proof and independent shared-frame angular control. Standalone candidate 1,480,564 assertions PASS, maximum residual 2.220446049250313e−16. Full local candidate replay 9,513,899 assertions PASS, maximum residual 2.842170943040401e−14.
