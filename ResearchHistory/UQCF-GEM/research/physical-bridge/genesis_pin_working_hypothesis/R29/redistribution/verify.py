@@ -2,7 +2,6 @@
 No access to archive files. Run with assertions enabled."""
 import sympy as S
 from itertools import product
-from fractions import Fraction
 if not __debug__:
     raise RuntimeError("Enable assertions")
 Q,rt = S.Rational,S.sqrt
@@ -13,6 +12,16 @@ def equal(X,Y):
 def pp(v): return v*v.T
 def decimal(v): return f"{float(v):.10f}"
 def rates(M): return 1-rt(1-1/M)
+# Section 119. The vector orthogonal to the row stack depends on its order.
+T_zxu=S.Matrix([[-Q(1,2),-Q(1,3)],[1/rt(2),0],[0,1/rt(3)]])
+chi_zxu=S.Matrix([rt(6),rt(3),rt(2)])/rt(11)
+perm=I[[1,2,0],:]
+chi_xuz=perm*chi_zxu
+assert S.simplify((T_zxu.T*chi_xuz).norm()**2)>0
+for T,chi in [(T_zxu,chi_zxu),(perm*T_zxu,chi_xuz)]:
+    equal(T.T*chi,S.zeros(2,1))
+    equal(T*(T.T*T).inv()*T.T,I-pp(chi))
+print("section 119 checked z,x,u and x,u,z permutations")
 # Joint raw vs matched dephased cross term. Derive the three reductions.
 h = 1/rt(24)
 b = 7*h/3
@@ -41,6 +50,35 @@ a,t=1/rt(2),1/rt(3)
 R=[S.Matrix([[a,a,0],[-a,a,0],[0,0,1]]),
    S.Matrix([[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]]),I]
 v=[z,S.Matrix([a,a,0]),S.Matrix([t,t,t])]
+# Check the actual local cross terms before U, after U and after correction.
+# Dictionary keys are the two token coordinates followed by the pointer.
+def state(d,stage):
+    y = v[2] if d==1 else z
+    out={}
+    for key in product(range(3),repeat=3):
+        i,j,p=key
+        coeff=amp(d,i,j,p)
+        if not coeff: continue
+        vec=y if stage==0 else R[p]*y
+        if stage==2 and i!=j: vec=R[i]*R[j].T*vec
+        if stage==2: equal(vec,z)
+        out[key]=coeff*vec
+    zero(sum(x.dot(x) for x in out.values())-1)
+    return out
+def marginal(A,B,keep):
+    mat=S.zeros(3)
+    for k,x in A.items():
+        for l,y in B.items():
+            if all(k[j]==l[j] for j in range(3) if j!=keep):
+                mat[k[keep],l[keep]]+=y.dot(x)
+    return mat
+for stage in range(3):
+    A,C=state(1,stage),state(2,stage)
+    assert not set(A).intersection(C)
+    for j in range(3):
+        mult=1 if stage==2 or (stage==1 and j==2) else 1/rt(3)
+        equal(marginal(A,C,j),mult*reduced(1,2,j))
+print("all three stages of the original correction verified")
 qs=list(map(pp,v))
 w=S.Symbol('w',positive=True)
 rho=[]
@@ -105,6 +143,15 @@ for i,D in enumerate(rho):
     B=sum((q*D*q+(I-q)*D*(I-q) for q in qs),S.zeros(3))
     minors=[S.factor((D-B/90)[:j,:j].det()) for j in [1,2,3]]
     assert all(m>0 for m in minors)
+    # Tight upper and lower bounds on Grok's equal-rate threshold.
+    # Both B and D are positive definite. All rates beyond hi fail.
+    for mat in (D,B):
+        assert all(S.factor(mat[:j,:j].det())>0 for j in (1,2,3))
+    lo=[Q(11940675905,10**12),Q(39172425785,10**12)][i]
+    hi=lo+Q(1,10**12)
+    assert all(S.factor((D-lo*B)[:j,:j].det())>0 for j in (1,2,3))
+    assert S.factor((D-hi*B).det())<0
+    print("equal-rate threshold, sector",i,"strictly between",lo,hi)
     print("positive minors",i,*minors)
 excess=sum(2*m.subs(w,W[0])-1 for m in M[0])-90
 zero(excess-4*rt(2)/9+Q(16,33))
