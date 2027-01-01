@@ -5202,3 +5202,106 @@ We have found an exact conditional necessity rather than just another selected t
 **Premise ledger:** DERIVED: exact factorization of any coherent loss-block isometry meeting the original reduced-absorber task with unchanged separate survival; original record-effect preservation fixes pointer encoding up to row phases; raw isometric counterexample to global-conservation-alone anchor selection; exact rank-six obstruction and positive residual-anchor miss bound after original unread weak writer; sharp comparison-localization overlap threshold. CONDITIONAL: original absorber task with survival and coherent full retention, original label-effect preservation for the row-phase claim, actual PR365 raw source and existing writer/transport call. RULED OUT: full exact anchor reset on the original two-factor output via unitary alone after the nonzero unread writer; alignment forced by mere global retention; local phase gain establishes full carrier reset or native invocation. NOT_DERIVED: intrinsic application of the absorber, coherent record custody, an obligatory subsequent action, physical first event. No new theory beyond established QIT or independent external review claimed.
 
 **Verification:** exact PR348 defect and raw/settled isometries, 48 full logical matrix-unit phase-labeled task controls, 12 arbitrary record phase controls and four original writer strengths tested on the exact selected PR365 source, source-support positivity/rank bound, aligned/unaligned relation threshold. 3,035 numerical comparisons supplement the exact derivations; all passed in the candidate. Full suite: 7,209,835 assertions PASS, maximum residual 1.7694179454963432e−14; not a complete historical runtime replay.
+
+## 120. The necessary original source control is encoded collectively; after the actual first transport the existing token alone can conditionally complete the reset (2027-01-01 01:30 UTC)
+
+Sec.119 showed that the original absorber task requires coherent settlement of the old carrier and that the actual weak-written P,S marginal has rank six, so it cannot reach a pure anchor by a unitary on those two factors alone. Is the existing writer record merely a place for information to be stored, or does it already contain the exact control relation needed by this compatibility task?
+
+Use the actual [PR358 writer](https://github.com/proteinfoldingengine/WetLabEngine/blob/4fe6c981cc478a893e42cf1f5b21c020366b3249/ResearchHistory/UQCF-GEM/research/physical-bridge/joint_opening_continuation/paired.py), its original [PR342 intact-record range](https://github.com/proteinfoldingengine/WetLabEngine/blob/4db5d452cd7e3affdcfc235a29eff84c98a7b6e8/ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation/README.md), [PR365 raw source](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py) and the archived [PR367 original pointer-controlled target transport](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py). The existing nine-coordinate token is denoted T=(T_i,T_j) in its vectorized operator coordinates, with P the actual written pointer and S the separate target. This tensor-coordinate split is a representation of the old 9D record, not a derived physical subsystem/accessibility claim.
+
+### The original writer defines a sharp SOURCE control algebra through its two existing relationships
+
+In vectorized Kraus coordinates the actual writer V has columns
+
+    |psi_d> = h sum_j |d,j,j> + b sum_j |j,j,d>,
+    h=sqrt(kappa), b=(sqrt(3−8 kappa)−h)/3,
+    lambda=1−3 kappa.
+
+They are exactly orthonormal. The previously existing intact-range projector is Pi=VV†, and Q_p=I_T tensor E_pp is the current pointer-coordinate effect used to control the actual original receiver transport. Then the compression of that effect onto the intact range is exactly
+
+    Pi Q_p Pi = kappa Pi + lambda V E_pp V†.
+
+This follows directly from the original unread writer (its Heisenberg adjoint multiplies a coordinate projector by lambda and adds kappa I) or from the displayed column amplitudes. It is especially informative that the current pointer label is not in general identical to the earlier source label. Nevertheless the same actual two relationships permit the exact sharp source-label projector to be reconstructed algebraically,
+
+    F_p = (Pi Q_p Pi − kappa Pi)/lambda = V E_pp V†,
+
+without knowing the source label or selecting a writer outcome. Its distinct source-support eigenvalue lambda+kappa vs kappa is intrinsic to the supplied writer. At stock strength the compressed current-pointer effect has probabilities 11/12 for matching source and 1/24 for a different source. The sharp projector F_p is a positive rank-one operator on the intact code. It can equally be described as the support of the displayed shifted positive compression, using the old type of mathematical support construction. This exact source-control relation uses a combination of both original operators; no new source or calibrated coordinate is inserted.
+
+But algebraic definability is not the same as an executed sharp read or controlled gate. The original old Pi and current pointer effect do not by themselves function as such a source-control instruction. In fact consider only successive binary sharp tests of Pi versus I−Pi and Q_x versus I−Q_x, beginning in either of the two intact source columns psi_x or psi_u. Each column lies in a two-dimensional principal-angle sector for those tests, with the above nontrivial probabilities alpha in (0,1). The projectors in that sector are rank-one alternatives with transition probabilities alpha and 1−alpha, and repeating a test repeats its already given value. Every finite history of these two tests therefore has exactly the same support for both source labels, including adaptive choices between these particular tests. None of their finite outcome strings identifies the label with certainty. This exact result concerns the restricted binary outcome interface, not arbitrary coherent control synthesized from the two projections or an arbitrary expanded measurement library.
+
+If coherent joint access to the full old T,P intact range is granted, F_p nevertheless provides an exact control for settlement. Put the original target rotations U_z,U_x,U_u on their corresponding sharp source projectors F_z,F_x,F_u and identity on I−Pi. This constructed joint controlled unitary satisfies, for all three original source loss rays n_d,
+
+    C_full ( |psi_d> tensor n_d ) = |psi_d> tensor z,
+
+since the original U_d n_d=z. The entire old encoded writer state is returned intact for every source superposition with this associated carrier, and no fresh register is required. This supplies a conditional completion of the §119 absorber task, with the relevant source projectors derived from the existing relationship rather than postulated as independent classical labels. The old caller has not been shown to execute this new joint controlled composition.
+
+### Before the archived target rotation, partial access cannot perform that nondisturbing reset
+
+Use the actual selected PR365 raw source pair x,n2 and u,z with covariance [[9,−sqrt(12)], [−sqrt(12),5]]/14, as in §117. After its first coherent writer and before its original U, the two global source columns are psi_x tensor n2 and psi_u tensor z. Let c=−sqrt(12)/14 be their raw coherence. Suppose a subsequent operation is required to settle S at the old anchor and retain the previous coherent writer encoding psi_d intact on each source column, up to arbitrary relative phase. This stronger form of exact settlement is specifically tested, not assumed to be physically compulsory.
+
+Consider omitting any one of the three existing coordinates T_i,T_j,P from access. Call the omitted factor B and the available other two coordinates A. An arbitrary trace-preserving operation on A,S leaves B's marginal unchanged, whereas the desired settlement changes that marginal. The following original cross reductions are exact, obtained by tracing the displayed pure writer columns on the other two coordinates:
+
+    Tr_(T_j P)|psi_x><psi_u| = (3h²+2hb) E_xu on T_i,
+    Tr_(T_i P)|psi_x><psi_u| = 2hb E_ux on T_j,
+    Tr_(T_i T_j)|psi_x><psi_u| = lambda E_xu on P.
+
+The conjugate orientation in T_j is the actual operator-coordinate representation. All three coefficients r_B are positive at any nonzero original strength. Before settlement the source cross term in B is multiplied by <z|n2>=1/sqrt(3). The desired settled carrier has overlap one, with any allowed relative phase e^(i theta). The difference of B marginals is a two-by-two off-diagonal Hermitian matrix of trace distance
+
+    |c| r_B |exp(i theta)−1/sqrt(3)| >= |c| r_B(1−1/sqrt(3)).
+
+Trace-distance contractivity therefore gives this same strictly positive lower bound on error relative to the desired FULL settled state for every trace-preserving operation that does not access B, whatever coherent controls, feedforward or local ancillas it uses on A,S. The proof is on the actual raw mixed covariance, not a new ideal input test. It does not require a new measurement of B to deduce the obstruction.
+
+At the stock strength:
+
+| Omitted original factor | r_B | Guaranteed trace-distance error |
+|---|---:|---:|
+| T_i | 23/72 | 0.03340708 |
+| T_j | 7/36 | 0.02033474 |
+| P | 7/8 | 0.09150635 |
+
+In each case the two available coordinates alone have nonorthogonal source-conditioned density supports: their Hilbert–Schmidt overlap is r_B² by the complementary overlap identity of §116. Full T,P contains the orthogonal code columns, but no proper subset in the stated tensor representation can implement this exact nondisturbing settlement BEFORE the original target rotation. This does not exclude a differently compressed joint control, or a reset that changes/destroys the old record relation, or an already supplied separate reference. It identifies the particular collective control resource that the old writer really supplies.
+
+### The preceding original interaction changes what must participate: a token-only coherent completion
+
+A GPT background cross-check suggested revisiting the same task AFTER the original P-controlled U (rather than only before it). The following exact reconstruction independently verifies and sharpens that suggestion in the source's original coordinates. In the old actual writer L_(i,p)=h E_pi+b delta_ip I, an off-diagonal token coordinate i≠p identifies the original source label i and the new pointer p. On it the old actual target rotation U_p takes n_i to U_p n_i, not in general to z. In a diagonal token coordinate i=p, the Kraus operator never changes the source pointer, whatever its actual source label d, so the already executed original rotation U_d has settled that target at z. Hence no correction is needed in the entire diagonal token subspace.
+
+Define on the EXISTING token and target S, and identity on current pointer P, the following coherent correction:
+
+    F = sum_(i=p) |i,p><i,p|_T tensor I_S
+        + sum_(i≠p) |i,p><i,p|_T tensor U_i U_p†.
+
+All U_i appearing here are the original source-defined canonical rotations. The charge i/p, not an independently delivered classical label or phase reference, specifies the two rotations. The construction is unitary because the record projections are disjoint and complete. The diagonal projector is one common sector; each off-diagonal coordinate is an actual nonzero distinct charge sector of the old writer. This correction commutes with the coordinate-phase symmetry of the existing token, and no phase-sensitive read is used.
+
+For every raw column |d,n_d> the diagonal token sectors are already settled by U; the off-diagonal sector (i,p) has only i=d and after F the target is U_i U_p† U_p n_i = U_i n_i = z. Thus exactly
+
+    F U (V tensor I_S) ( |d> tensor n_d ) = |psi_d> tensor z
+
+on all three original loss columns, not only the selected x,u input. By linearity the equality holds on their whole coherent logical association and with an external reference. No extra quantum memory, selected outcome, copied source label or changed pointer is required. Because the candidate F is local to T,S, the current pointer marginal is unaltered. At the stock point this would settle the remaining 89/2016 non-anchor weight from §119. It is a new proposed *control invocation* on existing records with existing rotations; it is not a newly invented record type or a reconstruction of what the actual reduced caller did. The frozen archived U does not itself include F.
+
+This result does not contradict the pre-rotation omitted-P lower bound. The preceding original U already changed how the target and pointer share the phase distinction, as §117 showed. At the after-U boundary the pointer marginal now agrees with the settled code's marginal, so full token access can suffice even without pointer access. The old interaction itself has changed the minimum source coordinates needed for this conditional task.
+
+### Both token coordinates are needed in the stated token-only access scheme after the old U
+
+There is another strict boundary here rather than merely a possible successful correction. Suppose P is unavailable (as for the full token-only F) and just one of the two existing vectorized token coordinates can be used with S. The remainder is an omitted two-coordinate system B, whose marginal cannot change under any local trace-preserving action.
+
+1. If T_i alone is accessible with S, the omitted B=(T_j,P) contains the matrix element between |z,z> and |x,x>. In the ideal settled state minus the actual state after original U, this element is
+
+    [(9/14) h(h+b) + (5/14) h²] (1−sqrt(2/3)).
+
+    Proof: for each original source label d=x,u those two joint label coordinates have the common first token label d. The two associated old target overlaps are both sqrt(2/3): <U_z n2,U_x n2>=sqrt(2/3) and <U_z z,U_x z>=sqrt(2/3). The ideal settled overlap is one. Cross-source terms vanish after tracing T_i for these coordinates, so the positive deficit depends only on the corresponding raw population weights and cannot be removed by changing relative source phases.
+
+2. If T_j alone is accessible with S, use the omitted B=(T_i,P) matrix element between |z,x> and |x,z>. For those coordinates the contributing raw source is x, with common second token label z, diagonal amplitude b and jump amplitude h. The absent z raw source cannot contribute a second term. The same old target overlap sqrt(2/3) yields the exact ideal-minus-actual deficit
+
+    (9/14) h b (1−sqrt(2/3)).
+
+For Hermitian marginal differences, the half-trace-norm is at least the absolute real part of any off-diagonal entry (the corresponding unit-norm Hermitian dual witness suffices). Thus for the stock writer there are nonzero lower bounds of 0.01911493949 and 0.01146896369 on trace-distance error under the respective restricted access conditions, irrespective of a chosen gauge in the ideal settled source state. Full joint token access is sufficient as the explicit F shows, but neither individual token factor alone, without P, is sufficient for the exact nondisturbing task after the actual old U. As before, this is a result for the specified factor-access representation of the original writer, not a universal lower bound on compressed quantum program dimension or a claim that the token's two coordinates are physically independently accessible.
+
+### What was derived versus what would still have to happen
+
+This gives an actual source-specific control relation and an exact necessary-participation distinction. Before U, nondisturbing full reset requires collective original record/pointer information in this factorization, because every omitted factor carries residual source coherence. The old U itself changes those compatibility constraints: after it, the old whole token is already enough to specify what remains to be settled, and no extra quantum record or current pointer is required in the candidate completion. Nevertheless merely holding this token or knowing its charge decomposition does not physically execute its conditional target rotations.
+
+The old writer is defined by the Kraus isometry and the old target rotation acts from current P. A bounded source comparison also finds the §79 earlier conditional token-controlled swap built from PR358's original exchange and carrier signs, but it acts on its own written carrier P; the actual PR365 separate-receiver audit in §98 excludes redirecting that same-carrier action to S without a new binding. The PR367 audit uses the original current-P-controlled transport, and the PR365 original explicitly traces T before that transport. Neither provides the required token-to-S inverse control. The old range test defines Pi and the original source-defined controlled transport uses Q_p, but neither inspected caller shows the new F_p-controlled pre-transport or the token-charge-controlled post-transport invocation. In particular the inverse U_p† and coherent access from the token to S in F have not been earned as an inherited actual gate sequence. We must trace exactly this original token-to-target control at the next step, not replace it with a different model, copied label, or added phase reference. This is a sharpened conditional compatibility/participant boundary in the original source, not discovery of a compulsory first physical action.
+
+**Premise ledger:** DERIVED: exact sharp original source-control projectors from Pi and Q_p; indistinguishable finite outcome support for restricted binary sharp tests; full joint old-code-controlled settlement; actual raw gauge-free proper-subset error bounds before U; exact complete-token-only post-U correction using old rotations, all three original columns, two single-coordinate-after-U no-go bounds. CONDITIONAL: original coherent writer custody, actual raw association, required exact settlement with intact encoded source, mathematical access to specified factors and implementation of the newly constructed controlled rotations. RULED OUT: need for an independently supplied source label or new record to construct the conditional completion; ordinary sharp readings of only Pi and Q_x necessarily identify the source exactly; omission of any original coordinate can perform the stipulated task before U; either token coordinate alone, without P, can complete it after U; the original P,S rank obstruction is sufficient to show the old token is unusable. NOT_DERIVED: native token-to-target control invocation F, inverse availability on that carrier, original custody/physical access, first event or law beyond QIT. This is author mathematical work; the background suggestion of the token-only construction and its reproduction are GPT cross-checks, not independent external review.
+
+**Verification:** five original strengths, 15 source-projector controls, 15 proper-subset raw marginal controls across five phase gauges, 4,840 binary outcome histories, explicit exact-code coherent controls, all three original loss columns before and after the archived P-controlled U, two source-specific post-U omitted-marginal bounds at four gauges. 411,350 numerical comparisons PASS in local candidate verification; full candidate replay 7,621,185 assertions PASS, maximum residual 1.7694179454963432e−14. 
