@@ -5305,3 +5305,87 @@ The old writer is defined by the Kraus isometry and the old target rotation acts
 **Premise ledger:** DERIVED: exact sharp original source-control projectors from Pi and Q_p; indistinguishable finite outcome support for restricted binary sharp tests; full joint old-code-controlled settlement; actual raw gauge-free proper-subset error bounds before U; exact complete-token-only post-U correction using old rotations, all three original columns, two single-coordinate-after-U no-go bounds. CONDITIONAL: original coherent writer custody, actual raw association, required exact settlement with intact encoded source, mathematical access to specified factors and implementation of the newly constructed controlled rotations. RULED OUT: need for an independently supplied source label or new record to construct the conditional completion; ordinary sharp readings of only Pi and Q_x necessarily identify the source exactly; omission of any original coordinate can perform the stipulated task before U; either token coordinate alone, without P, can complete it after U; the original P,S rank obstruction is sufficient to show the old token is unusable. NOT_DERIVED: native token-to-target control invocation F, inverse availability on that carrier, original custody/physical access, first event or law beyond QIT. This is author mathematical work; the background suggestion of the token-only construction and its reproduction are GPT cross-checks, not independent external review.
 
 **Verification:** five original strengths, 15 source-projector controls, 15 proper-subset raw marginal controls across five phase gauges, 4,840 binary outcome histories, explicit exact-code coherent controls, all three original loss columns before and after the archived P-controlled U, two source-specific post-U omitted-marginal bounds at four gauges. 411,350 numerical comparisons PASS in local candidate verification; full candidate replay 7,621,185 assertions PASS, maximum residual 1.7694179454963432e−14. 
+
+## 121. The old range geometry can conditionally mediate receiver settlement using only the two original interfaces, without a direct token-to-target wire (2027-01-01 02:00 UTC)
+
+Sec.120 supplied two complete mathematical descriptions of source-controlled anchor settlement. In particular its post-transport correction directly couples the existing vectorized token to the distinct old target S. That direct physical interface has not been located in the original reduced caller, which uses a current-pointer-controlled transport. Can the same task instead be realized by reusing the original token+pointer and pointer+target interfaces, with the required source control derived from the old writer's own geometry?
+
+The source here is the exact [PR342 intact-record reactivation](https://github.com/proteinfoldingengine/WetLabEngine/blob/4db5d452cd7e3affdcfc235a29eff84c98a7b6e8/ResearchHistory/UQCF-GEM/research/physical-bridge/intact_record_reactivation/README.md) decomposition of the original covariant weak writer, together with the archive's original full [subspace_holonomy.direct_rotation](https://github.com/proteinfoldingengine/WetLabEngine/blob/33710b92f7d89e6bdc73c31d49f0fe50c6010c38/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_covariant_actualization/subspace_holonomy.py) (blob b98ed71c7faa01a501c6de62b269d4b5ff2645c5). This is the existing Kato transport helper used earlier in §55, accepting equal-rank projections of operator distance below one, not limited to two prescribed pure rays. The actual current-pointer-controlled U and raw loss association remain those of [PR367](https://github.com/proteinfoldingengine/WetLabEngine/blob/fbf42983def3be78ddb939701fe69bb3c084b3c8/ResearchHistory/UQCF-GEM/research/physical-bridge/recontact_observability/audit.py) and [PR365](https://github.com/proteinfoldingengine/WetLabEngine/blob/728d6aabd37a9768fd86a9e9d2c706f96b7740ac/ResearchHistory/UQCF-GEM/research/physical-bridge/native_closure_entry/receiver.py). This tests a concrete new composition of old mathematical operations; it is not an assertion that the original archive executes this composition.
+
+### Exact range transport exposes the earlier source label on the original pointer
+
+Use the usual original writer V and its intact range Pi=VV† on T,P. The unique scalar Kraus sector of the original writer defines A=|vec(I)/sqrt(3)><vec(I)/sqrt(3)| tensor I_P, the same rank-three projector from PR342, not a new prepared blank memory. In the original vectorized coordinates let h=sqrt(kappa), b=[sqrt(3−8 kappa)−h]/3.
+
+PR342 already gives
+
+    p=1−8 kappa/3, q=1−p,
+    B=A V/sqrt(p), C=(I−A)V/sqrt(q),
+    V=sqrt(p) B+sqrt(q) C.
+
+B,C are orthogonal isometries. Direct multiplication of the original writer's diagonal coordinates gives B=|vec(I)/sqrt(3)> tensor I_P with positive scalar coefficient. Thus B has the property that the earlier source is now exactly the old pointer operand while its token is the old scalar sector. This is a relation between the actual original subspaces, not a new physical input.
+
+Let S0=BB†+CC†, the existing two-sector span of rank six. On its coordinates (B,C),
+
+    Pi = [[p,sqrt(pq)],[sqrt(pq),q]] tensor I,
+    A  = [[1,0],[0,0]] tensor I.
+
+Both vanish on S0's complement. Hence (Pi−A)²=q S0 exactly. Since q<1, the original archived direct_rotation(Pi,A) accepts the two subspaces. Its exact implementation is
+
+    W = [A Pi+(I−A)(I−Pi)] [I−(Pi−A)²]^(-1/2).
+
+Here the positive inverse square root is already fixed by the old two-sector overlap:
+
+    [I−(Pi−A)²]^(-1/2) = I+(1/sqrt(p)−1) S0.
+
+On the (B,C) coordinates, W is the direct rotation [[sqrt(p),sqrt(q)], [−sqrt(q),sqrt(p)]] tensor I; it is identity on the orthogonal complement. Consequently
+
+    W V=B,     W† B=V.
+
+In particular this old-geometry transport exposes all the source label amplitudes coherently on the existing pointer, simultaneously for the complete qutrit input: W|psi_d>=|scalar>_T |d>_P. It does not pick a particular source label or add a new receiver. The scalar record is the output of a source-derived reversible transport of the old code, NOT a supplied blank record. The distinction is essential: dynamically invoking such a joint rotation and gaining access to the old code are separate physical premises. The original PR342 caller used unread sharp faces, not this full coherent rotation.
+
+### Exact interface mediation: no direct T,S controlled wire is needed in the constructed completion
+
+Extend W to T,P,S by identity on S, denoting it Wbar. Let U be exactly the old pointer-controlled target transport now extended by identity on T, with U_d n_d=z for the three associated old raw loss rays. For the original encoded source columns |psi_d> tensor n_d,
+
+    G = Wbar† U Wbar,
+    G (|psi_d> tensor n_d) = |psi_d> tensor z.
+
+The middle operation is the SAME original P-controlled rotation, not a different target receiver or a token-controlled rotation. First, Wbar restores the correct earlier source to the current pointer as a coherent operand through the existing intact and scalar sectors. Then that actual old type of controlled receiver unitary addresses the matching n_d ray, and Wbar† restores the entire original writer code. No new record, extra direction, external phase reference or direct token-to-target wire is required in this mathematical circuit. It realizes the old absorber-compatible settlement on all raw source columns and their entangled extensions, not just the particular selected raw pair. It leaves the exact old encoded control intact at the end, though not during the intermediate reversible transport.
+
+If the original current-pointer U has already executed, the conditional post-U completion is
+
+    G_post = Wbar† U Wbar U†.
+
+It satisfies G_post U (|psi_d> tensor n_d)=|psi_d> tensor z for every source column, and therefore agrees on the *occupied original post-U source* with §120's simpler direct token-charge correction. It need not agree on arbitrary off-code states, and indeed the full-space matrices differ (stock squared Frobenius norm difference about 22.31986). Thus the equality is about the old source and task, not interchangeable physical couplings on the whole space.
+
+The new conditional composition acts solely along T,P and P,S, the two interfaces already appearing in the original source; this removes the need to supply a separate direct T,S control wire. It does NOT derive availability of W as an actually callable coherent joint operation, its ordering, or physical execution of the inverse transport. Neither the original helper's ability to compute W nor the source's original unread face calls establishes that physical availability. We have localized the missing interaction to existing-interface coherent range transport and control rather than a new transmitter/receiver.
+
+### Forward maps and old phase signs suffice algebraically; a new inverse primitive is not needed
+
+The old inverse calls also need not be independent gate primitives if the corresponding old coherent signs are available. The original P0 anchor projector normal is z. Its coherent sign Z=I_P tensor (I_S−2|z><z|), extended by identity on T, conjugates each of the original real target rotations to its inverse:
+
+    Z U Z = U†.
+
+Each nonidentity old U_d rotates in the plane spanned by its own n_d and z, and the anchor sign reverses the orientation of that plane while preserving its support; the u block is identity. This equality holds on the entire original target/control space for the actual rotations, not just on their relevant source rays.
+
+Similarly the original intact-range sign J=I−2 Pi, extended by identity on S, conjugates Wbar to Wbar†. This follows from the two-dimensional rotation in each of the original equal-angle sectors; on S0's complement W is identity. The original scalar-sector sign I−2A also conjugates W to W†. Hence
+
+    G_post = J Wbar J U Wbar Z U Z.
+
+Read right to left. This expression uses only forward occurrences of the same U and Wbar plus phase-reflections about the original anchor and intact-range projectors. It removes an independently supplied inverse-gate primitive, conditional on coherent access to those signs. These signs are already the type of coherent projector phase used in the old source research (see §§73,79); the actual PR367 reduced caller has not been shown to enact any of the new sign or range-transport invocations. This is not an inference that the very next call is physically forced.
+
+### Adverse control: the old two projection signs cannot themselves replace the direct rotation
+
+One must still distinguish the original PR342 projection/face interface from coherent transport. At stock strength kappa=1/24, p=8/9 and theta=acos(sqrt(p)). In each original two-dimensional (B,C) sector, the intact range makes angle theta with the scalar axis. The two projector signs J_A=I−2A and J_Pi=I−2Pi act as reflections about orthogonal normals, up to a common sign. Their product is exactly W² on this sector and identity on its orthogonal complement. All finite words in the two reflections generate a dihedral set: as transformations of the initial intact ray their possible angles relative to the scalar axis are odd integer multiples of theta, modulo pi.
+
+At stock, theta/pi is irrational. If it were rational, exp(i theta) would be a root of unity and 2 cos(theta)=4 sqrt(2)/3 would be an algebraic integer. Its square 32/9 is rational but not an integer, an impossibility for an algebraic integer. Thus no finite word in those two fixed coherent signs alone maps even the intact range onto the exact scalar range (the same applies to attempting the half-angle W using only their powers). They can approximate that transformation but cannot give its exact finite operation. This is a precise adverse boundary for the stock two-sign library, not a no-go for more general coherent phase controls or other already derived operators.
+
+In particular the original unread binary faces associated with Pi and A are averages of identity and their signs. A finite nonselective sequence using only those faces is a positive mixture of such words and cannot map the intact input deterministically to the pure scalar code. Selected projection onto A could yield its scalar encoding on a success branch, with probability p, but that would be a different, supplied outcome-selection process, not the deterministic recorded settlement task. The direct rotation is derived as a mathematical operation from the two original source relationships; its coherent invocation is not supplied automatically by the two existing sharp tests.
+
+### Scientific boundary
+
+The source already contains the full geometric data needed for a reversible recovery of the earlier source label as a meaningful operand on the original pointer. The original same-control receiver transport can then use that operand and restore its old writer relation. This is a constructive way to remove the requirement of a new direct coupling from token to separate target S, and the separate inverse primitive can likewise be removed given source-defined coherent signs. It goes beyond supplying a possible control label: it constructs the exact conditional route through the existing relationships. However the original caller still does not actually perform the required coherent range transport and signs, and we proved that the old two-sign/face library cannot itself imply the exact finite rotation. Why the source must carry out that transport or any first physical action remains open.
+
+**Premise ledger:** DERIVED: exact isoclinic direct rotation from two old projections, positive metric inverse square root, perfect source operand exposure W V=B and exact restored code; conditional whole-source closure through only old T,P/P,S interfaces with no direct token-S wire; forward-only representation of the prescribed inverses with original signs; exact stock two-sign finite-word impossibility and nonselective-face boundary; off-code and omitted/incorrect-inverse controls. CONDITIONAL: original full coherent writer custody and T,P access, actual coherent application of old Kato range transport, old P,S control and source-defined sign operations in the required order; stipulated absorber task. RULED OUT: direct T-to-S wire or independent inverse primitive is mathematically necessary in this construction; the stock two-sign or fixed unread-face library suffices to produce exact W by finitely many such operations; exact code agreement implies equal full-space gates. NOT_DERIVED: native invocation of either joint range rotation or coherent signs, actual retention/access, first physical control, law beyond standard QIT. No independent external review.
+
+**Verification:** five inherited writer strengths, exact original scalar and complementary sector geometry, original Kato metric and its inverse square root, inversion by both old signs and target anchor sign, full-space unitary controls including forward-only word, fifteen exact source-column tests with no new read and explicit wrong-order/omitted-restoration/off-code countercontrols. 230,589 numerical comparisons PASS in the local candidate; full candidate replay 7,851,774 assertions PASS, maximum residual 1.7694179454963432e−14. Exact finite-word impossibility has a separate algebraic proof.
