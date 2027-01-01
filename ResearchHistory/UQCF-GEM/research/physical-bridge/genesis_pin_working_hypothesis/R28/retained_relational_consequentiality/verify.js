@@ -4928,4 +4928,81 @@ near(best3.p,.6291567223749601,'best depth-three adaptive exact heralding');near
  counts.completeRecordStrength=report;
 }
 
+
+ // §117: original PR365 raw pair through the actual PR367 writer/transport, complete record loss and pointer phase return.
+{
+ const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),
+ conj=z=>C(z[0],-z[1]),out=(v,w)=>v.map(x=>w.map(y=>mul(x,conj(y)))),
+ nearM=(A,B,msg)=>A.forEach((r,i)=>r.forEach((v,j)=>{near(v[0],B[i][j][0],msg);near(v[1],B[i][j][1],msg)})),
+ I3=id(3),I9=id(9),E=(i,j)=>out(I3[i],I3[j]),times=(A,z)=>A.map(r=>r.map(v=>mul(v,z))),
+ tr=M=>M.reduce((s,r,i)=>add(s,r[i]),C()),norm2=X=>X.flat().reduce((s,z)=>s+dot(z,z),0),
+ tens=(A,B)=>A.flatMap(r=>B.map(s=>r.flatMap(v=>s.map(w=>mul(v,w))))),
+ tk=(a,b)=>a.flatMap(x=>b.map(y=>mul(x,y))),mv=(A,v)=>A.map(r=>r.reduce((s,x,j)=>add(s,mul(x,v[j])),C())),
+ inner=(a,b)=>a.reduce((s,v,i)=>add(s,mul(conj(v),b[i])),C()),act=(U,X)=>mMul(mMul(U,X),dag(U)),
+ ptrP=M=>I3.map((r,i)=>r.map((v,j)=>[0,1,2].reduce((s,k)=>add(s,M[3*k+i][3*k+j]),C()))),
+ ptrS=M=>I3.map((r,i)=>r.map((v,j)=>[0,1,2].reduce((s,k)=>add(s,M[3*i+k][3*j+k]),C()))),
+ sq=(M)=>tr(mMul(M,M))[0],
+ z=I3[0],x=I3[1],u=I3[2],n2=[C(1/Math.sqrt(3)),C(1/Math.sqrt(3)),C(1/Math.sqrt(3))],
+ s2=1/Math.sqrt(2),s3=1/Math.sqrt(3),
+ Az=[[s2,s2,0],[-s2,s2,0],[0,0,1]].map(r=>r.map(v=>C(v))),
+ Ax=[[s3,s3,s3],[-s3,(1+s3)/2,(s3-1)/2],[-s3,(s3-1)/2,(1+s3)/2]].map(r=>r.map(v=>C(v))),
+ blocks=[Az,Ax,I3],
+ U=blocks.map((v,j)=>tens(E(j,j),v)).reduce(mAdd),
+ F=[mSc(I3,1/Math.sqrt(3)),[[1,0,0],[0,-1,0],[0,0,0]].map(r=>r.map(v=>C(v/Math.sqrt(2)))),[[1,0,0],[0,1,0],[0,0,-2]].map(r=>r.map(v=>C(v/Math.sqrt(6))))],
+ rawA=tk(x,n2),rawB=tk(u,z),O=out(rawA,rawB),coef=-Math.sqrt(12)/14,
+ rawDiag=mAdd(mSc(out(rawA,rawA),9/14),mSc(out(rawB,rawB),5/14)),raw=mAdd(rawDiag,mSc(mAdd(O,dag(O)),coef)),
+ q=I3[1].map((v,j)=>sc(add(v,I3[2][j]),s2)),Q=out(q,q),effect=mAdd(mSc(I3,.5),mSc(Q,1.5)),
+ K2=mSc(E(2,2),1/3),report={actualRounds:[],strengthVariants:0,completeRecordTests:0,stock:{}};
+ for(let i=0;i<3;i++)for(let j=i+1;j<3;j++){let H=E(i,j);F.push(mSc(mAdd(H,dag(H)),s2));F.push(times(mSub(H,dag(H)),C(0,s2)))}
+ const kap=eta=>(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12,
+ kraus=eta=>{let k=kap(eta),l=1-3*k;return F.map((f,j)=>mMul(U,tens(mSc(f,Math.sqrt(j===0?3*l+k:k)),I3)))},
+ W=(X,eta)=>{let k=kap(eta),l=1-3*k;return act(U,mAdd(mSc(X,l),mSc(tens(I3,ptrP(X)),k)))},
+ evolve=(amp,K)=>amp.flatMap(v=>K.map(k=>mv(k,v))),
+ rd=(a,b)=>a.map((v,i)=>out(v,b[i])).reduce(mAdd),
+ env=amp=>amp.map(a=>amp.map(b=>inner(b,a))),
+ normTraceOp=(a,b)=>{let c=inner(a,b);return Math.hypot(...c);};
+ nearM(mMul(dag(U),U),I9,'original controlled transport unitary');
+ nearM(out(mv(Ax,n2),mv(Ax,n2)),E(0,0),'original controlled transport aligns x-associated n2 with z');
+ near(sq(raw),65/98,'raw pair density purity');
+ for(let i=0;i<9;i++)for(let j=0;j<9;j++)near(tr(mMul(dag(F[i]),F[j]))[0],+(i===j),'actual original writer operator basis orthonormal');
+ for(let eta of [.25,.5,.75]){
+  let k=kap(eta),l=1-3*k,K=kraus(eta),ap=[rawA],bp=[rawB],J=raw,Ocur=O,Jdiag=rawDiag;
+  nearM(K.map(k=>mMul(dag(k),k)).reduce(mAdd),I9,'original stacked writer/transport TP');
+  nearM(K.map(k=>mMul(k,dag(k))).reduce(mAdd),I9,'original unread writer/transport unital');
+  for(let i=0;i<9;i++)for(let j=0;j<9;j++){let e=out(I9[i],I9[j]);nearM(K.map(k=>act(k,e)).reduce(mAdd),W(e,eta),'stock Hermitian-basis writer matches original unread formula on all matrix units');}
+  let rA=n2,rB=z;
+  for(let n=0;n<=2;n++){
+   let aa=rd(ap,ap),bb=rd(bp,bp),ab=rd(ap,bp),d=env(ap),e=env(bp),sqa=norm2(d),sqb=norm2(e),hs=norm2(ab);
+   nearM(ab,Ocur,'complete actual writer lift reproduces reduced offdiagonal');nearM(J,mAdd(mAdd(mSc(aa,9/14),mSc(bb,5/14)),mSc(mAdd(ab,dag(ab)),coef)),'raw source covariance coherent lift matches original reduced recurrence');
+   let loss=1-hs,imp=1-(sqa+sqb)/2,sep=norm2(mSub(d,e))/2;
+   near(hs,l**(2*n),'raw original source joint comparison squared HS law');near(hs,tr(mMul(d,e))[0],'complete record overlap equals joint strength');
+   near(sqa,sq(aa),'source x vertex complementary/system purity');near(sqb,sq(bb),'source u vertex complementary/system purity');near(loss,imp+sep,'two mechanisms exactly account for archived source');
+   nearM(ptrP(ab),mSc(I3,0),'old distinct receiver alone blind to raw cross-label phase');
+   let overlap=inner(rB,rA);
+   nearM(ab,mSc(tens(E(1,2),out(rA,rB)),l**n),'original repeated transport offdiagonal remains rank one');
+   nearM(ptrS(ab),times(E(1,2),sc(overlap,l**n)),'source pointer reads retained cross-label coherence times existing receiver overlap');
+   let gap=mSub(J,Jdiag),ptr=ptrS(gap),deltap=Math.hypot(...ptr[1][2]),deltaj=Math.abs(coef)*l**n;
+   nearM(ptrP(gap),mSc(I3,0),'matched raw-vs-dephased old receiver contrast exactly zero');near(norm2(gap),2*deltaj*deltaj,'joint trace-distance formula from orthogonal raw labels');
+   near(deltap,Math.abs(coef)*l**n*Math.hypot(...overlap),'pointer matched phase trace distance');
+   near(tr(mMul(effect,ptr))[0],1.5*ptr[1][2][0],'existing q=(x+u)/sqrt2 weak outcome density discriminates matched source phase');
+   if(n===1){near(sqa,(1+2*l*l)/3,'first stock writer joint pure-input purity');near(imp,2*(1-l*l)/3,'first step impurity');near(sep,(1-l*l)/3,'first step separation');}
+   if(eta===.5){
+    report.actualRounds.push({n,hs,sqa,sqb,imp,sep,ptrGap:deltap,jointGap:deltaj,receiverGap:0,weakDensityGap:tr(mMul(effect,ptr))[0]});
+    near(deltap,[1/7,Math.sqrt(3)/8,7/64][n],'exact historic raw comparison pointer contrast nonmonotone');
+   }
+   if(n===2)break;
+   ap=evolve(ap,K);bp=evolve(bp,K);J=W(J,eta);Jdiag=W(Jdiag,eta);Ocur=W(Ocur,eta);
+   rA=mv(Ax,rA);rB=mv(I3,rB);
+   report.completeRecordTests++;
+  }
+  // For any pure joint input the writer purity bound depends only on the pure-state reduced S purity.
+  for(let j=0;j<=4;j++){
+   let v=tk(z,z).map((a,i)=>add(sc(a,Math.sqrt(j/4)),sc(tk(x,x)[i],Math.sqrt(1-j/4)))),rho=out(v,v),p=sq(W(rho,eta)),expected=l*l+(1-l*l)*sq(ptrP(rho))/3;
+   near(p,expected,'arbitrary Schmidt family purity loss exact');test(p<1,'no pure system/old receiver output at nonzero writer strength');
+  }
+  report.strengthVariants++;
+ }
+ counts.archivedRecordStrength=report;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
