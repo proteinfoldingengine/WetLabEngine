@@ -1,0 +1,11 @@
+# Can the records be present with no change to the carrier?
+
+Follow-up to [#816](https://github.com/proteinfoldingengine/WetLabEngine/pull/816) at 344406a9d8a1720ee0fbefaa227a2f588e604270. Current working parent f37cb7186927de0d9221b2aaf83d525988f8b482. Original source history_algebra.py at 6f747e7c2226116e8d8d390c727176a6ff1bb752, blob 44dfe458bfb620ca219c2351f4d4c5fc1d133613. Exploratory research for Aaron Spradlin, January 1, 2027. No numbered-stage, adoption or novelty claim.
+
+## Already known before this freeze
+
+A product of real projection matrices gives a reversible static table. The stationary whole and the outcome table alone need no physical invocation. A stronger static reading would require a single fixed conditional state decomposed into the four destination planes at their prescribed weights. Exploratory derivations suggest an exact 1/4 smaller-eigenvalue threshold, 8/17 permissible proportional weight for the two sources, 4/45 minimum drop along the original principal line if enforcing the weights and supports, and 5/36 actual unread drop. For a common nonrepeat occupancy of 5/8, the minimum separation of compatible label laws appears to exceed the original TV of 1/5. Early exploration includes specific histories and change-only paths from (1,0) through ten changes. Compatibility returns for 1023 and 1032. The determinant moment suggests a summable upper bound. Treat these as exploratory findings, never as blind predictions.
+
+## Verification planned separately
+
+Using no new instrument, check direct plane decompositions, preparation on the exact threshold and both sides, the intrinsic line bound for all ordered distinct pairs, and the static overlap law. Enumerate all unrestricted suffixes through length eight from (1,0), including idle repeats. Compare an independent integer recursion with direct projected matrices on the same named words. Test actual probability masses, both ruling directions, and the determinant moment bound. Include failing candidates as controls. Stop after full bounded verification or report a failure. Any all-length conclusions require proof. This tests consistency of proposed simultaneous relationships and cannot require them to be physically instantiated. Local proofs and scripts only, no CI or independent verdict asserted.
