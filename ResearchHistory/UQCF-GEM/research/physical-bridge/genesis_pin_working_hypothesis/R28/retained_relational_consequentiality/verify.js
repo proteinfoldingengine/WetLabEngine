@@ -6817,4 +6817,49 @@ for(let et of [0,.5,5/6,1]){let {kap,As}=kw(et);for(let [px,r,im] of [[9/14,-Mat
  counts.originalExchangeSelection=report;
 }
 
+{
+const id=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>C(+(i===j)))),zero=n=>mSc(id(n),0),I=id(3),tr=M=>M.reduce((a,r,k)=>add(a,r[k]),C()),norm=v=>Math.sqrt(v.reduce((a,z)=>a+z[0]**2+z[1]**2,0)),conj=z=>C(z[0],-z[1]),outer=(a,b)=>a.map(x=>b.map(y=>mul(x,conj(y)))),unit=v=>v.map(z=>sc(z,1/norm(v))),mv=(M,v)=>M.map(r=>r.reduce((a,z,j)=>add(a,mul(z,v[j])),C())),scalar=(M,z)=>M.map(r=>r.map(v=>mul(v,z))),pr=v=>outer(v,v),mn=(a,b,tag)=>{for(let i=0;i<a.length;i++)for(let j=0;j<a[i].length;j++)for(let k=0;k<2;k++)near(a[i][j][k],b[i][j][k],tag)},kron=(a,b)=>a.flatMap(r=>b.map(s=>r.flatMap(x=>s.map(y=>mul(x,y))))),F=[mSc(I,1/Math.sqrt(3)),[[C(1),C(),C()],[C(),C(-1),C()],[C(),C(),C()]].map(r=>r.map(z=>sc(z,1/Math.sqrt(2)))),[[C(1),C(),C()],[C(),C(1),C()],[C(),C(),C(-2)]].map(r=>r.map(z=>sc(z,1/Math.sqrt(6))))];
+ for(let [i,j] of [[0,1],[0,2],[1,2]]){let E=outer(I[i],I[j]);F.push(mSc(mAdd(E,dag(E)),1/Math.sqrt(2)),scalar(mSub(E,dag(E)),C(0,1/Math.sqrt(2))))}
+ const op=M=>F.map(f=>tr(mMul(dag(f),M))),kap=(Math.sqrt(1+2*5/6)-Math.sqrt(1-5/6))**2/12,blocks=F.map((f,j)=>mSc(f,Math.sqrt(j?kap:3*(1-3*kap)+kap))),read=(v)=>blocks.reduce((a,b,j)=>mAdd(a,scalar(b,sc(conj(v[j]),3))),zero(3)),token=(Q,th)=>op(mAdd(mSc(I,1/(3*Math.sqrt(3))),scalar(mSub(Q,mSc(I,1/3)),sc(C(Math.cos(th),Math.sin(th)),2/Math.sqrt(3))))),K=(Q,th)=>scalar(mAdd(scalar(I,add(C(2),sc(C(Math.cos(th),-Math.sin(th)),-1))),scalar(Q,sc(C(Math.cos(th),-Math.sin(th)),3))),C(1/Math.sqrt(6))),act=(k,r)=>mMul(mMul(k,r),dag(k));
+ near(kap,1/8,'same strength');for(let i=0;i<9;i++)for(let j=0;j<9;j++)near(tr(mMul(F[i],F[j]))[0],+(i===j),'archived basis');mn(blocks.reduce((a,b)=>mAdd(a,mMul(dag(b),b)),zero(3)),I,'archived isometry');
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){let E=outer(I[i],I[j]);mn(blocks.reduce((a,b)=>mAdd(a,act(b,E)),zero(3)),mAdd(mSc(E,5/8),mSc(I,+(i===j)/8)),'unread exact units')}
+ let phases=[0,Math.PI,Math.acos(-1/4),-Math.acos(-1/4),.3,1.2,2.8];let rays=I.slice();for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)for(let phase of [C(1),C(0,1)])rays.push(unit(I[i].map((z,k)=>add(z,mul(phase,I[j][k])))));
+ for(let j=1;j<=36;j++)rays.push(unit([C(Math.sin(j*.7),Math.cos(j*.6)),C(Math.cos(j*.4),Math.sin(j*.8)),C(Math.sin(j*.3),Math.cos(j*.9))]));
+ let s=1/Math.sqrt(2),t=1/Math.sqrt(3),z=I[0],x=I[1],u=I[2],n1=unit([C(1),C(1),C()]),n2=unit([C(1),C(1),C(1)]),Uz=[[s,s,0],[-s,s,0],[0,0,1]].map(r=>r.map(v=>C(v))),Ux=[[t,t,t],[-t,(1+t)/2,(t-1)/2],[-t,(t-1)/2,(1+t)/2]].map(r=>r.map(v=>C(v))),U=[Uz,Ux,I].reduce((a,b,i)=>mAdd(a,kron(pr(I[i]),b)),zero(9)),P=[z,n1,n2].map(v=>mSub(I,pr(v))),[P0,P1,P2]=P,Q0=pr(z),Q1=pr(n1),Q2=pr(n2),legs=[Q0,mMul(Q1,P0),mMul(mMul(Q2,P1),P0),mMul(mMul(mMul(Q0,P2),P1),P0),mMul(mMul(mMul(P0,P2),P1),P0)],E=legs.map(k=>mMul(dag(k),k)),effects=E.map(e=>kron(I,e)),a=x.flatMap(v=>n2.map(w=>mul(v,w))),b=u.flatMap(v=>z.map(w=>mul(v,w))),rho=mAdd(mAdd(mSc(pr(a),9/14),mSc(pr(b),5/14)),mSc(mAdd(outer(a,b),outer(b,a)),-Math.sqrt(3)/7));
+
+
+
+
+
+const vd=(a,b)=>a.reduce((s,z,j)=>add(s,mul(conj(z),b[j])),C()),vnorm=v=>Math.sqrt(vd(v,v)[0]),cp=(v,w)=>v.flatMap(x=>w.map(y=>mul(x,y))),g=unit(cp(op(outer(u,x)),z).map((v,i)=>add(v,sc(cp(op(outer(z,x)),u)[i],-1)))),G=pr(g),gfull=kron(G,I),R=mSub(id(81),mSc(gfull,2)),source=(p,r,im)=>mAdd(mAdd(mSc(pr(a),p),mSc(pr(b),1-p)),mAdd(scalar(outer(a,b),C(r,im)),scalar(outer(b,a),C(r,-im)))),coherent=(ls,prior)=>{let b=ls.map(l=>ls.map(r=>mMul(mMul(l,prior),dag(r))));return Array.from({length:81},(_,i)=>Array.from({length:81},(_,j)=>b[Math.floor(i/9)][Math.floor(j/9)][i%9][j%9]))},partialP=M=>Array.from({length:27},(_,i)=>Array.from({length:27},(_,j)=>[0,1,2].reduce((a,k)=>add(a,M[Math.floor(i/3)*9+3*k+i%3][Math.floor(j/3)*9+3*k+j%3]),C()))),I_P=M=>Array.from({length:81},(_,i)=>Array.from({length:81},(_,j)=>Math.floor(i%9/3)===Math.floor(j%9/3)?M[Math.floor(i/9)*3+i%3][Math.floor(j/9)*3+j%3]:C())),redT=M=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>[0,1,2,3,4,5,6,7,8].reduce((a,k)=>add(a,M[k*9+i][k*9+j]),C()))),redP=M=>I.map((r,i)=>r.map((_,j)=>[0,1,2].reduce((a,k)=>add(a,M[3*k+i][3*k+j]),C()))),redToken=M=>Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>Array.from({length:9},(_,k)=>M[9*i+k][9*j+k]).reduce(add,C()))),prob=M=>effects.map(e=>tr(mMul(e,act(U,redT(M))))[0]),traceG=M=>tr(mMul(gfull,M))[0],mix=M=>mAdd(mSc(M,7/8),mSc(I_P(partialP(M)),1/24)),dephase=M=>M.map((r,i)=>r.map((v,j)=>Math.floor(i/9)===Math.floor(j/9)?v:C())),blockPin=M=>M.map((r,i)=>r.map((v,j)=>(Math.floor(i/9)===0)===(Math.floor(j/9)===0)?v:C())),kw=eta=>{let kap=(Math.sqrt(1+2*eta)-Math.sqrt(1-eta))**2/12;return {kap,As:F.map((f,j)=>kron(mSc(f,Math.sqrt(j?kap:3*(1-3*kap)+kap)),I))}},
+ v=mv(Ux,z),vp=mv(Uz,v),effectlaw=[1/3,-1/6,0,1/36-Math.sqrt(2)/9,-7/36+Math.sqrt(2)/9],Z=mSub(pr(u),pr(z));
+ 
+
+const alpha=op(outer(u,x)),beta=op(outer(z,x)),A=cp(alpha,z),B=cp(beta,u),Q=kron(mAdd(pr(A),pr(B)),I),bfull=kron(pr(beta),id(9)),betax=kron(pr(cp(beta,x)),I),betau=kron(pr(B),I),Sfor=As=>{let V=As.flat();return V.map(r=>V.map(s=>vd(s,r)))},unread=(S,M,str)=>{let N=mSub(id(81),S),k=mAdd(S,mSc(N,1-str)),j=mSc(N,Math.sqrt(2*str-str*str));return mAdd(act(k,M),act(j,M))},ex=(M,P)=>tr(mMul(M,P))[0],betaBlock=M=>I.map((r,i)=>r.map((_,j)=>vd(cp(cp(beta,x),I[i]),mv(M,cp(cp(beta,x),I[j]))))),Qcomp=M=>mMul(mMul(Q,M),Q),Uall=kron(id(9),U),scalarFace=kron(pr(id(9)[0]),id(9)),raw={};
+for(let eta of [0,.5,5/6,1]){let {kap,As}=kw(eta),lambda=1-3*kap,p0=1-8*kap/3,S=Sfor(As);
+ for(let [px,r,im] of [[9/14,-Math.sqrt(3)/7,0],[1,0,0],[0,0,0],[.5,.2,.1]]){
+ let om=coherent(As.map(a=>mMul(U,a)),source(px,r,im)),wr=mix(om);
+ near(ex(bfull,om),0,'original first beta absent');near(ex(bfull,wr),0,'original second beta absent');
+ let early=unread(S,om,1);near(ex(bfull,early),0,'original range face does not create beta before second writer');
+ let amp=2*kap*lambda*lambda/24;
+ for(let strength of [0,.3,1]){
+ let out=unread(S,wr,strength);near(ex(bfull,out),strength*amp,'exact old unread face beta population');near(ex(betax,out),strength*amp,'beta exclusively P=x');near(ex(betau,out),0,'old face cannot populate exchange B');mn(betaBlock(out),mSc(pr(z),strength*amp),'old face beta carries aligned old S=z');
+ near(traceG(out),traceG(wr),'old range face leaves occupied exchange line weight unchanged');
+ // Check both product directions and pair support: only compare full Q-restriction on actual two-factor basis.
+ for(let i of [A,B])for(let j of [A,B])for(let t0=0;t0<3;t0++)for(let u0=0;u0<3;u0++){
+ let vi=cp(i,I[t0]),vj=cp(j,I[u0]),g0=vd(vi,mv(wr,vj)),g1=vd(vi,mv(out,vj));near(g0[0],g1[0],'unchanged exchange pair block real');near(g0[1],g1[1],'unchanged exchange pair block imag')}
+ let next=mix(act(Uall,out));near(ex(betau,next),strength*amp/24,'next original unread write scatters beta into B');let BB=I.map((r,i)=>r.map((_,j)=>vd(cp(B,I[i]),mv(next,cp(B,I[j])))));mn(BB,mSc(pr(v),strength*amp/24),'next B carries exact rotated old target v');if(px===1){near(ex(kron(pr(alpha),id(9)),out),strength*amp,'quiet alpha identical false weight');near(traceG(next),strength*amp/24,'quiet third-write false exchange line exact');near(ex(kron(pr(A),I),next),strength*amp/24,'quiet new A weight exact');}
+ if(eta===5/6&&strength===1&&px===9/14)raw.raw={beta:ex(bfull,out),B:ex(betau,out),nextB:ex(betau,next),g:traceG(out),nextG:traceG(next),flags:prob(out).map((x,i)=>x-prob(wr)[i])};
+ if(eta===5/6&&strength===1&&px===1)raw.quiet={beta:ex(bfull,out),B:ex(betau,out),nextB:ex(betau,next),g:traceG(out),nextG:traceG(next),flags:prob(out).map((x,i)=>x-prob(wr)[i])};
+ }
+ // Old scalar sector phase and old unread scalar face as genuine historical controls, not asserted new calls.
+ for(let theta of [0,Math.PI/2,Math.PI]){
+ let scalarPhase=mAdd(id(81),scalar(scalarFace,add(C(Math.cos(theta),Math.sin(theta)),C(-1)))),rot=act(scalarPhase,wr),o=unread(S,rot,1),v0=p0*p0+kap*kap/9-2*p0*kap*Math.cos(theta)/3;
+ near(ex(bfull,o),2*kap*v0/24,'old scalar phase then range face beta exact');test(ex(bfull,o)+1e-12>=amp,'scalar phase cannot remove false activation')}
+ let scalarPin=unread(scalarFace,wr,1),o=unread(S,scalarPin,1);near(ex(bfull,o),2*kap*(p0*p0+kap*kap/9)/24,'old scalar pinch then range face beta exact');
+ }
+}
+counts.oldRangeFaceRecontact=raw;
+}
+
 console.log(JSON.stringify({checks,largestResidual:largest,counts,pairBounds,tripleOffsets,deltas,cumulativeMeanSpreads:cum,quietGap,status:'PASS',scope:'Numerical controls only; no original runtime replay'},null,2));
