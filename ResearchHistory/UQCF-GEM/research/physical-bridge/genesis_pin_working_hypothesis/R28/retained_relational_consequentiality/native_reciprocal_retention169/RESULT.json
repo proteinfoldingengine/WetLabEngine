@@ -1,0 +1,238 @@
+{
+  "hidden_invisible_dimension": 15,
+  "invisible": [
+    "XYX",
+    "XYY",
+    "XYZ",
+    "XZX",
+    "XZY",
+    "XZZ",
+    "YXX",
+    "YXY",
+    "YXZ",
+    "ZYX",
+    "ZYY",
+    "ZYZ",
+    "ZZX",
+    "ZZY",
+    "ZZZ"
+  ],
+  "max_block_error": 3.3306690738754696e-16,
+  "max_closure_error": 2.7755575615628914e-17,
+  "max_generator_error": 0.0,
+  "max_mixed_sequence_null_error": 8.873255818975584e-17,
+  "minimal_predictive_dimension": 49,
+  "minimum_actual_center_probe_eigenvalue": 0.03833043392524311,
+  "original_reference_probe_cases": 2880,
+  "reciprocal_pairs": [
+    {
+      "hidden": "YZX",
+      "retained": "IYX",
+      "sign": 1
+    },
+    {
+      "hidden": "YZY",
+      "retained": "IYY",
+      "sign": 1
+    },
+    {
+      "hidden": "YZZ",
+      "retained": "IYZ",
+      "sign": 1
+    },
+    {
+      "hidden": "YYX",
+      "retained": "IZX",
+      "sign": -1
+    },
+    {
+      "hidden": "YYY",
+      "retained": "IZY",
+      "sign": -1
+    },
+    {
+      "hidden": "YYZ",
+      "retained": "IZZ",
+      "sign": -1
+    },
+    {
+      "hidden": "ZXX",
+      "retained": "XIX",
+      "sign": 1
+    },
+    {
+      "hidden": "ZXY",
+      "retained": "XIY",
+      "sign": 1
+    },
+    {
+      "hidden": "ZXZ",
+      "retained": "XIZ",
+      "sign": 1
+    },
+    {
+      "hidden": "XXX",
+      "retained": "ZIX",
+      "sign": 1
+    },
+    {
+      "hidden": "XXY",
+      "retained": "ZIY",
+      "sign": 1
+    },
+    {
+      "hidden": "XXZ",
+      "retained": "ZIZ",
+      "sign": 1
+    }
+  ],
+  "retained_dimension": 37,
+  "rows": [
+    {
+      "a": 0.9093653765389907,
+      "b": -0.09063462346100906,
+      "dimension": 49,
+      "lambda": -1.0,
+      "u": 0.1
+    },
+    {
+      "a": 0.8351600230178197,
+      "b": -0.16483997698218034,
+      "dimension": 49,
+      "lambda": -1.0,
+      "u": 0.2
+    },
+    {
+      "a": 0.7246644820586108,
+      "b": -0.2753355179413892,
+      "dimension": 49,
+      "lambda": -1.0,
+      "u": 0.4
+    },
+    {
+      "a": 0.6009482589973277,
+      "b": -0.39905174100267227,
+      "dimension": 49,
+      "lambda": -1.0,
+      "u": 0.8
+    },
+    {
+      "a": 0.9059687004628859,
+      "b": -0.0452607240378281,
+      "dimension": 49,
+      "lambda": -0.5,
+      "u": 0.1
+    },
+    {
+      "a": 0.8228278193588386,
+      "b": -0.08200959867712085,
+      "dimension": 49,
+      "lambda": -0.5,
+      "u": 0.2
+    },
+    {
+      "a": 0.6837711945860042,
+      "b": -0.13495955849197772,
+      "dimension": 49,
+      "lambda": -0.5,
+      "u": 0.4
+    },
+    {
+      "a": 0.48575712897392065,
+      "b": -0.1845629170617186,
+      "dimension": 49,
+      "lambda": -0.5,
+      "u": 0.8
+    },
+    {
+      "a": 0.9048374180359595,
+      "b": 0.0,
+      "dimension": 37,
+      "lambda": 0.0,
+      "u": 0.1
+    },
+    {
+      "a": 0.8187307530779818,
+      "b": 0.0,
+      "dimension": 37,
+      "lambda": 0.0,
+      "u": 0.2
+    },
+    {
+      "a": 0.6703200460356393,
+      "b": 0.0,
+      "dimension": 37,
+      "lambda": 0.0,
+      "u": 0.4
+    },
+    {
+      "a": 0.44932896411722156,
+      "b": 0.0,
+      "dimension": 37,
+      "lambda": 0.0,
+      "u": 0.8
+    },
+    {
+      "a": 0.9059687004628859,
+      "b": 0.0452607240378281,
+      "dimension": 49,
+      "lambda": 0.5,
+      "u": 0.1
+    },
+    {
+      "a": 0.8228278193588386,
+      "b": 0.08200959867712085,
+      "dimension": 49,
+      "lambda": 0.5,
+      "u": 0.2
+    },
+    {
+      "a": 0.6837711945860042,
+      "b": 0.13495955849197772,
+      "dimension": 49,
+      "lambda": 0.5,
+      "u": 0.4
+    },
+    {
+      "a": 0.48575712897392065,
+      "b": 0.1845629170617186,
+      "dimension": 49,
+      "lambda": 0.5,
+      "u": 0.8
+    },
+    {
+      "a": 0.9093653765389907,
+      "b": 0.09063462346100906,
+      "dimension": 49,
+      "lambda": 1.0,
+      "u": 0.1
+    },
+    {
+      "a": 0.8351600230178197,
+      "b": 0.16483997698218034,
+      "dimension": 49,
+      "lambda": 1.0,
+      "u": 0.2
+    },
+    {
+      "a": 0.7246644820586108,
+      "b": 0.2753355179413892,
+      "dimension": 49,
+      "lambda": 1.0,
+      "u": 0.4
+    },
+    {
+      "a": 0.6009482589973277,
+      "b": 0.39905174100267227,
+      "dimension": 49,
+      "lambda": 1.0,
+      "u": 0.8
+    }
+  ],
+  "source_blobs": {
+    "fixture.py": "9a1580fe431a202caecb817545aae0cf894a51e4",
+    "old_candidate.py": "21801ef517a4755e6ac0c72899c06d3a16ed1e45",
+    "original_gate.py": "7efaa4a04579f7f568e417d211d9ec83be83f5cf"
+  },
+  "source_replay": "AST-selected original channel and candidate functions, exact original fixture; not full geometry suite"
+}
