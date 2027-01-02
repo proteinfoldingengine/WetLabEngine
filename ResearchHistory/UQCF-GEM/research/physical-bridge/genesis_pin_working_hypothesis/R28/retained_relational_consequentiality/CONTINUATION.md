@@ -2572,3 +2572,47 @@ Actual unchanged V15.15/V15.14 branch operators and original V15.13 preparation 
 **Premise ledger.** DERIVED — the earlier retained A1 distinction is necessary for *reproducing the model's actual conditional B2 law* on the original fixed B-only interface; original pre-existing source correlations cannot substitute for the specified access there. CONDITIONAL — the exact entire-code compression, entanglement and probability bounds, given the source's original operators and chosen cut. SUPPLIED — all pretime preparation, A/B split, original operations/occurrence and explicit cross-control in T. OPEN — what existing physical relationship enacts cross-access or rules out its non-occurrence. This strengthens the native requirement for an actual relation, not a new physical law or initiation.
 
 [Scope and immutable original-source replay](https://github.com/proteinfoldingengine/WetLabEngine/tree/dd2bfabef8407296a106abc8adddc43ac3920f31/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/native_cross_access167); scope ff7576ee59258fd63e4ad8533fed7c62ecba2c74; original source 8129e79ee00608b6fc760532eff6360019e5f43a, file fdf5367b11729fc1e2bfccd8d8daa2a0c7209049, baselines 44a87e4cc5bcf531ef7798aadab5d9dbba3482cb,95d0303d617422d74e61ae017f0354233ec9454b. Runner 18daed54977c20d6b72dbbf65498472165d0abb7 and RESULT 12ac690a9206034c6caa70a3859f59bee25927ff; byte-identical replay SHA256 83d392b9deed37ae09cd1f21c0132d40c3186af07bf2d13b61077a6591a1a587. All five original legal schedules, six distinct original source context pairs plus supplied extremal diagnostics, original Git blob hashes verified, NumPy 2.3.5. No independent review or physical observation.
+
+
+## §168 — The earlier pretime quantum coupling cannot replace the supplied receiver access at its original strength
+
+**Status: exact bounded source-operation restriction, with actual archived state replay; no independent review.** §167 established that the original B receiver cannot reproduce the historical adaptive outcome law from its own full local state alone. This raises a concrete constructive possibility: the original V15.13 source already used a nonlocal preparation operation. Does that existing operation supply the missing contact? Test its actual unchanged matrix rather than hypothesizing a fresh coupling.
+
+The historical V15.13 source uses the generator
+
+    H=.39 Z_A1 Z_B1 + .27 Z_A2 Z_B2 + .17 Y_A1,    U_pre=exp(-i .9 H).
+
+The two terms on A1B1 (including its Y rotation) commute with the A2B2 term. The original source invokes this preparation in initial_state (line 50); pretime_control (line 55) is an audit of that preparation. Its later V15.14/V15.15 event resolver does not invoke this preparation as another event. A new invocation is not earned. Nevertheless the following deliberately hypothetical reuse establishes a quantitative boundary on using the original interaction itself.
+
+### Fixed A2 and B1 flags: no A1 access through the prior interaction
+
+For the original done-context A=(A1,A2), B=(B1,B2) with A2=a and B1=b fixed, restriction of U_pre to that invariant sector is
+
+    exp[-i .9(.39(-1)^b Z_A1 + .17 Y_A1)] ⊗ exp[-i .243(-1)^a Z_B2].
+
+In particular its B2 action depends on matched A2, not on A1. The same B-local unitary applies to both original A1 alternatives, leaving their B input trace distance unchanged. Hence any subsequent common deterministic B-local processor/read obeys §167's original lower bound, even if this preparation unitary were applied again in that sector. The restriction remains a product under repeated uses and compositions preserving fixed A2, B1 and admitting only local intermediate operations; this is not a no-go for arbitrary additional controls. Also, the A1 rotation generally changes its old flag, so this hypothetical reuse is not demonstrated to be legal within the original retained-flag grammar.
+
+### Before A2 is written: even correlated inputs give an exact single-use cap
+
+After realized A1,B1 with A2 not yet written, the fixed B1 removes the A1–B1 coupling from the B marginal, but the A2–B2 interaction remains a controlled Z rotation with angles ±θ, θ=.243. For any full source density operator on the fixed-B1 sector, trace over A1 and denote the positive subnormalized B2 matrices conditioned on A2 values by X_0,X_1. The new B2 marginal is
+
+    R_+ X_0 R_+† + R_- X_1 R_-†,  R_±=exp(∓i θ Z).
+
+For two arbitrary (possibly A2–B2 correlated) diagnostic inputs with the **same complete B2 marginal** ρ, define Δ=X_0−X'_0=−(X_1−X'_1). Since 0≤X_0,X'_0≤ρ and Tr ρ=1, -ρ≤Δ≤ρ implies ||Δ||_1≤1 by projecting onto positive and negative eigenspaces. The output difference is (Ad_R+−Ad_R-)Δ. Its diagonal vanishes and its off-diagonal entry is multiplied by a complex factor of modulus 2|sin(2θ)|. The Hermitian 2×2 Δ satisfies |Δ_01|≤||Δ||_1/2, for instance by duality against the phase-aligned off-diagonal Pauli. Thus
+
+    D(B2_out,B2'_out) ≤ |sin(2θ)| = sin(.486) ≈ .4670928011.
+
+This cap is sharp: take opposite A2 flags with identical B2 |+> in the original B1=0 sector. The diagonal-control phase produces the stated trace distance. This is a supplied diagnostic input, not the historical fixed preparation. The original adaptive law's equal-B-input probability gap in §167 is sin(1.2)≈.9320390860, so any one hypothetical original U_pre reuse followed by a common B-local read must miss at least one of those original read probabilities by [sin(1.2)−sin(.486)]/2≈.2324731424. This is a bound on one original fixed-strength interaction, not all possible interactions, all possible gates or an interaction count theorem. The absence of a repeat caller remains an earlier obstacle.
+
+### Actual archived preparation, all contexts
+
+No diagnostic preparation is needed for this second test. Replay the six distinct original A1-matched context pairs across all five legal schedules exactly as in §167, but counterfactually apply U_pre at the existing pre-B2 point, then permit any common B-local deterministic read. The four fixed-A2 pairs retain their original B trace distances, as proven. In the two contexts where A2 is not yet realized, U_pre actually lowers the accessible B trace distances:
+
+- B1=0: .0566934171 → .0255929102; original adaptive probability gap .5851952339, which would require ≥.2798011619 error in at least one predicted probability.
+- B1=1: .0970763687 → .0726245491; original gap .5354372643, requiring ≥.2314063576 error.
+
+All six actual pairs still fail any common B-only deterministic read even after this hypothetical old interaction. These are numerical values from the archived source, not exact symbolic coefficients; the fixed-sector and equal-input inequalities are exact. Thus the native interaction already used for initial preparation is insufficient for the needed access at this point/strength and interface, even if reuse is granted. Its mere existence in the old mathematical model does not supply an actor or authorize another action.
+
+[Original source and frozen scope evidence](https://github.com/proteinfoldingengine/WetLabEngine/tree/ae177930f9125b53306cca63105766a5fab22fed/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R28/retained_relational_consequentiality/native_pretime_reuse168), scope 0eda1addfe16212d4ebf76823cde4d660a974c74, original pin 8129e79ee00608b6fc760532eff6360019e5f43a with verified V15.15/V15.14/V15.13 blobs; runner 3173bc82010ce959c483652153b5e9110d15e940, result fe92a1eb68b8e096c9ad7607947a91ca5b28cd5a. Byte-identical rerun SHA256 b696dccdc7129cf32cea697f34f9927bc0bde22bc172d0e385fdfefe271d0ddb. Max fixed-sector product residual 1.88e-16; 1,000 ancillary supplied correlated equal-input controls stayed below the analytic cap, maximum .3648016756. Actual source call sites verified by AST. No physical observation or independent review.
+
+**Premise ledger.** INHERITED — original pretime operation and existing legal prepared states; SUPPLIED — its original invocation and counterfactual repeated invocation for this test. DERIVED — after A2,B1 are fixed, its contact cannot give B2 access to the A1 distinction; before A2 is fixed, a single original-strength reuse cannot reproduce the native adaptive gap and reduces both actual B distinguishabilities in the tested original preparation. OPEN — a native receiver-owned contact that delivers the controller without inserting a physical interaction or event trigger. Do not treat this route's failure as a universal impossibility.
