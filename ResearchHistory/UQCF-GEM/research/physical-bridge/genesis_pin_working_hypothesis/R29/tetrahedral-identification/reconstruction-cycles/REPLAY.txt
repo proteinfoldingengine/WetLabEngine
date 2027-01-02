@@ -1,0 +1,13 @@
+Laurent identities: 24 face orders, normalization, traces, determinants, transpose pairing, difference spectra passed
+Exact phase periods: seventh root 1 -> 4 -> 2 -> 1, inequivalent full-rank cycles n=3..32, eighth-root preimage of F passed
+Exactly two labels among three, model E 131/192
+Exactly two labels among three, model F 113/192
+Anisotropic rejection, channel, signed contrast recovery, traceless fourth moment and all pairs at separations 1..4 passed
+Binary controls, four intersection triples, four normal triples and all 48 allowed ordered root triples passed
+Sharp trace result: full 18-variable cyclic expansion, face coefficients, projected norm and determinant inequalities passed
+Strict physical control: positive coefficient matrices, channel and pairs passed. Total trace 109/1152 excess 1/1152
+Archive digest passed. Real frames: 24 coordinate and scale trials x 24 permutations, output and repeat reconstruction passed
+Complex controls: 63 phases with coordinate changes, full-rank three-cycle, transpose-pairing mismatch and preimage of F passed
+Both archived orientations: all label pairs at separations 1..8, reconstruction and three-position predictions passed
+All native triples and 512 complex state triples: binary equality, median identity and sharp upper bound passed
+256 residual controls at ranks one and two: pair calibration, trace expansion, projection inequality and strictness passed
