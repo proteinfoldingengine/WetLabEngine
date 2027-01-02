@@ -1,0 +1,27 @@
+Plane identities, block multiplication, rational constants and local gap passed
+Quadratic expansion of all three brackets passed
+Tangent frame, common-channel phase constraint and ratio endpoints passed
+endpoint 0 (-1, -1, -1) Schur diagonal (0, 48*sqrt(3)/175 + 18/25, -18/25 + 72*sqrt(3)/35)
+endpoint 0 (-1, 1, 1) Schur diagonal (0, 24*sqrt(3)/25 + 354/175, 342/35)
+endpoint 0 (1, -1, 1) Schur diagonal (0, 24*sqrt(3)/25 + 354/175, 342/35)
+endpoint 0 (1, 1, -1) Schur diagonal (0, 48*sqrt(3)/175 + 18/25, -18/25 + 72*sqrt(3)/35)
+endpoint 0 limiting ratio 21/4 - 3*sqrt(3)/8
+endpoint 1 (-1, -1, -1) Schur diagonal (-153/25 + 81*sqrt(3)/20, 0, 0)
+endpoint 1 (-1, 1, 1) Schur diagonal (9*sqrt(3)/20 + 36/25, 0, 0)
+endpoint 1 (1, -1, 1) Schur diagonal (9*sqrt(3)/20 + 36/25, 0, 0)
+endpoint 1 (1, 1, -1) Schur diagonal (-153/25 + 81*sqrt(3)/20, 0, 0)
+endpoint 1 limiting ratio 51/8
+e=1/100, weight 1/4 positive definite, q 0.682271493567856
+e=1/100, weight 3/4 positive definite, q 0.682267944570337
+Identical outputs, exact distinct q in the same rounding interval
+Pinned archive verified. Native q and T passed
+Largest discrepancy from the limiting affine formula 0.00399
+e=.01, same T 0.093754002027, q 0.682271493568 and 0.682267944570
+e=0.0100, ratios at moving weights 4.77468 and 6.19356
+Largest discrepancy from the limiting affine formula 0.000363
+e=0.0030, ratios at moving weights 4.69739 and 6.27744
+Largest discrepancy from the limiting affine formula 4.06e-05
+e=0.0010, ratios at moving weights 4.65656 and 6.31884
+Largest discrepancy from the limiting affine formula 4.23e-06
+e=0.0003, ratios at moving weights 4.63121 and 6.34426
+20 full-support models, all channel matrix units, 8 pair lags and 1280 triple probabilities passed
