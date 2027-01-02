@@ -1,0 +1,6 @@
+# Controls and provenance
+- Generic midpoint only, both Clifford sign sectors allowed independently. Scope recorded after exploratory algebra, before numerical verifier run.
+- 139 pairs of counts d=1..6; 695 random complex stationary comparisons; 1112 sharp witnesses (four vertices, equal split, three random simplex points per pair). Independent source/target gauge scrambles; pure and mixed sectors; all six permutations of the three relative labels; check density equality, unitarity and inverse on arbitrary joint vectors with a mathematical reference (not an added physical state).
+- Rejecting control: m=4, source signs (+,-), target (+,+). All pairwise complex trace Gram entries agree, but identity has aggregate discrepancy 3/2 and theorem gives sharp floor 1/2. A common exact comparison is excluded despite consistent permanent operator assignments.
+- The formal stationary identity always remains allowed on the source, even when both intrinsic targets are distinct. Dropping the supplied comparison objective defeats any claim of compulsory discrepancy. A supplied anchor and orientation branch are not derived physical choices. No claim about all reference changes.
+- Two identical same-environment NumPy replays, no inherited CI, independent mathematical review pending. This is not a numbered closure or publication.
