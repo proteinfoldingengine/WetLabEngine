@@ -1,0 +1,82 @@
+{
+  "actual_contexts": [
+    {
+      "A2": 0,
+      "B1": 0,
+      "any_common_B_postread_error_lower_bound": 0.04199003209450475,
+      "hypothetical_pretime_B_output_distance": 0.26777849485557603,
+      "old_adaptive_gap": 0.35175855904458553,
+      "original_B_input_distance": 0.26777849485557603
+    },
+    {
+      "A2": 0,
+      "B1": 1,
+      "any_common_B_postread_error_lower_bound": 0.05211534496257497,
+      "hypothetical_pretime_B_output_distance": 0.25154565445967786,
+      "old_adaptive_gap": 0.3557763443848278,
+      "original_B_input_distance": 0.2515456544596779
+    },
+    {
+      "A2": 1,
+      "B1": 0,
+      "any_common_B_postread_error_lower_bound": 0.2816145705710537,
+      "hypothetical_pretime_B_output_distance": 0.13531166805882588,
+      "old_adaptive_gap": 0.6985408092009333,
+      "original_B_input_distance": 0.13531166805882588
+    },
+    {
+      "A2": 1,
+      "B1": 1,
+      "any_common_B_postread_error_lower_bound": 0.2448709811929317,
+      "hypothetical_pretime_B_output_distance": 0.13733569617588195,
+      "old_adaptive_gap": 0.6270776585617454,
+      "original_B_input_distance": 0.1373356961758821
+    },
+    {
+      "A2": null,
+      "B1": 0,
+      "any_common_B_postread_error_lower_bound": 0.27980116185674514,
+      "hypothetical_pretime_B_output_distance": 0.0255929101969877,
+      "old_adaptive_gap": 0.585195233910478,
+      "original_B_input_distance": 0.05669341706311348
+    },
+    {
+      "A2": null,
+      "B1": 1,
+      "any_common_B_postread_error_lower_bound": 0.23140635759477207,
+      "hypothetical_pretime_B_output_distance": 0.07262454911832097,
+      "old_adaptive_gap": 0.5354372643078651,
+      "original_B_input_distance": 0.0970763686931635
+    }
+  ],
+  "arbitrary_read_minimax_error_lower_bound_after_one_pretime": 0.23247314241052555,
+  "commuting_factorization_residual": 3.752139109024437e-16,
+  "correlated_sample_max": 0.36480167555948495,
+  "equal_input_correlated_control_count": 1000,
+  "fixed_sector_product_residuals": [
+    1.8760695545122184e-16,
+    1.8760695545122184e-16,
+    1.8760695545122184e-16,
+    1.8760695545122184e-16
+  ],
+  "numpy": "2.3.5",
+  "old_adaptive_equal_input_gap": 0.9320390859672263,
+  "original_pretime_call_sites": [
+    {
+      "caller": "initial_state",
+      "line": 50
+    },
+    {
+      "caller": "pretime_control",
+      "line": 55
+    }
+  ],
+  "sharp_hypothetical_equal_input_cap": 0.4670928011461752,
+  "sharp_witness": 0.4670928011461749,
+  "source_blobs": {
+    "adaptive.py": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+    "coherent_records.py": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+    "vendor/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "vendor/v1513.py": "95d0303d617422d74e61ae017f0354233ec9454b"
+  }
+}
