@@ -175,3 +175,19 @@ A diagnostic repeats the reversible A1 copy after commitment. It changes the ali
 
 **Consequence for the thesis.** The existing constraints determine recoverability, conditional order and readiness in these examples. All remain compatible with a stationary description. A stronger result would require a permitted relationship that distinguishes the two controllers or excludes idle coexistence without inserting an extra operation. Those are distinct tests. Success on controller identification would still leave physical initiation open.
 
+
+---
+
+## Post-adoption addendum · 1 January 2027 · Supplement G
+
+### When can information exclude a quantum direction?
+
+In the original three-dimensional system, a complete probability table can determine which quantum directions each outcome leaves available. Start from the uniform state $I/3$, hold fixed the channel obtained when the labels are ignored, and require one four-label instrument with no extra memory to account for the exact 256 probabilities at four successive positions. **Every compatible instrument must use the original four plane operations up to relabeling.** Each conditional state occupies exactly two dimensions. We did not prescribe a missing direction or an outcome rank. Multiple hidden operations per label are allowed.
+
+**How much of this relationship can exist without a history?** Given the original four planes, we recovered every one of the 256 weights by pairing their intersections in the stationary state. Even when the four positions are scrambled, the three strongest pairwise agreements recover their adjacency. Reversal leaves the whole table unchanged. The bare state does not supply the planes, the positions, or the pairing rule. The identification theorem constrains an implementation if one is required. A stationary account remains possible.
+
+**A discriminating prediction.** Two instruments preserve the same uniform state, give the same unread channel and agree on every pair of labels at any separation. One excludes a direction under each outcome. The other retains all three. In three consecutive reports the probability that exactly two labels agree is **$131/192$ versus $113/192$**, a difference of **9.375 percentage points**. For one normal operator per label and exact agreement with the three pair marginals, these are the upper and lower limits. The proximity of the true rate to the upper limit bounds the weight remaining in the least occupied direction of each conditional state. The prediction is unmeasured. Finite data alone cannot certify an exact zero.
+
+[Supplement G](R29/tetrahedral-identification/README.md) gives the derivation, a shorter test under an additional reality condition, the proposed blinded comparison, reproducible calculations and the prior-work assessment. The candidate contribution concerns the exact identification of this particular instrument. Priority is unconfirmed. Both predictions follow from standard quantum information theory. Physical initiation remains open.
+
+Aaron Spradlin directed this work. GPT prepared the addendum. [Grok’s AI review](https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8288712601) covers the original four-position result. The new extensions in [#827](https://github.com/proteinfoldingengine/WetLabEngine/pull/827) await separate review. The [31 December text](https://github.com/proteinfoldingengine/WetLabEngine/blob/05d11da08a6d3a44b1b033767644ba1ac738f36c/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/REVISION_29_ADOPTED.md) and its adoption decision are preserved.
