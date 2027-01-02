@@ -1,0 +1,10 @@
+single.txt denominator 24000000 / 10 positive definite blocks / 183 positive pivots / 816 exact cubic tests / altered multiplier rejected
+joint.txt denominator 768000000 / 10 positive definite blocks / 183 positive pivots / 816 exact cubic tests / altered multiplier rejected
+single.txt 10 positive definite blocks and all 816 cubic coefficients verified
+joint.txt 10 positive definite blocks and all 816 cubic coefficients verified
+Archive hash and all 24 relabelings of both orientations passed
+Rounded control at weight 0.25 q 0.682271493568
+Rounded control at weight 0.75 q 0.682267944570
+Eight complex full-support controls passed. Direct triples across all models: 3584
+Channel-preserving half mixture rejected by adjacent calibration
+Rounded threshold, frame bound and native-line weights checked
