@@ -1,0 +1,615 @@
+{
+  "average_local_read_worst_errors": [
+    0.46601954298361264,
+    0.46601954298361264
+  ],
+  "controlled_operator_schmidt_values": [
+    3.3013424596387098,
+    2.2585698935801406,
+    4.947509565363259e-16,
+    1.1262224142177765e-16,
+    1.6836406891407564e-31,
+    2.0745448313921588e-32,
+    3.1842575153124e-33,
+    8.842651585289512e-48,
+    2.1919754856915263e-49,
+    4.7792347291948926e-64,
+    1.0238178280438267e-65,
+    1.7977153723815104e-80,
+    8.43382282707959e-97,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "diagnostic_legal_prefixes": [
+    {
+      "gap": 0.9320390859672251,
+      "input_B_distance": 4.034267187022619e-16,
+      "output_B_distance": 0.9320390859672247,
+      "prefix": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "read_probabilities": [
+        0.9660195429836116,
+        0.03398045701638652
+      ],
+      "schedule": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "gap": 0.9320390859672251,
+      "input_B_distance": 2.5172027167143304e-16,
+      "output_B_distance": 0.9320390859672253,
+      "prefix": [
+        "A1",
+        "B1",
+        "A2"
+      ],
+      "read_probabilities": [
+        0.9660195429836116,
+        0.03398045701638653
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "gap": 0.9320390859672248,
+      "input_B_distance": 2.4825947612514137e-16,
+      "output_B_distance": 0.9320390859672245,
+      "prefix": [
+        "A1",
+        "B1"
+      ],
+      "read_probabilities": [
+        0.9660195429836114,
+        0.03398045701638657
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "B2",
+        "A2"
+      ]
+    },
+    {
+      "gap": 0.9320390859672251,
+      "input_B_distance": 3.3369696118364855e-16,
+      "output_B_distance": 0.9320390859672252,
+      "prefix": [
+        "B1",
+        "A1",
+        "A2"
+      ],
+      "read_probabilities": [
+        0.9660195429836116,
+        0.033980457016386516
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "gap": 0.9320390859672248,
+      "input_B_distance": 2.0684426857832404e-16,
+      "output_B_distance": 0.9320390859672247,
+      "prefix": [
+        "B1",
+        "A1"
+      ],
+      "read_probabilities": [
+        0.9660195429836114,
+        0.03398045701638656
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "B2",
+        "A2"
+      ]
+    }
+  ],
+  "entanglement_entropy_bits": 0.9030948624816019,
+  "entanglement_schmidt_values": [
+    0.8253356149096777,
+    0.564642473395035,
+    0.0,
+    0.0
+  ],
+  "inherited_actual_fixture_context_comparisons": [
+    {
+      "a2": 0,
+      "actual_B_input_distance": 0.2677784948555759,
+      "actual_prob_gap": 0.3517585590445854,
+      "b1": 0,
+      "contractivity_excess": 0.0839800641890095,
+      "minimax_read_error_lower_bound": 0.04199003209450475,
+      "prefix": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "schedule": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "a2": 0,
+      "actual_B_input_distance": 0.25154565445967814,
+      "actual_prob_gap": 0.35577634438482825,
+      "b1": 1,
+      "contractivity_excess": 0.10423068992515011,
+      "minimax_read_error_lower_bound": 0.052115344962575055,
+      "prefix": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "schedule": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "a2": 1,
+      "actual_B_input_distance": 0.13531166805882575,
+      "actual_prob_gap": 0.6985408092009335,
+      "b1": 0,
+      "contractivity_excess": 0.5632291411421078,
+      "minimax_read_error_lower_bound": 0.2816145705710539,
+      "prefix": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "schedule": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "a2": 1,
+      "actual_B_input_distance": 0.13733569617588182,
+      "actual_prob_gap": 0.6270776585617454,
+      "b1": 1,
+      "contractivity_excess": 0.48974196238586354,
+      "minimax_read_error_lower_bound": 0.24487098119293177,
+      "prefix": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "schedule": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "a2": 0,
+      "actual_B_input_distance": 0.26777849485557603,
+      "actual_prob_gap": 0.35175855904458553,
+      "b1": 0,
+      "contractivity_excess": 0.0839800641890095,
+      "minimax_read_error_lower_bound": 0.04199003209450475,
+      "prefix": [
+        "A1",
+        "B1",
+        "A2"
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "a2": 0,
+      "actual_B_input_distance": 0.251545654459678,
+      "actual_prob_gap": 0.3557763443848284,
+      "b1": 1,
+      "contractivity_excess": 0.10423068992515039,
+      "minimax_read_error_lower_bound": 0.052115344962575194,
+      "prefix": [
+        "A1",
+        "B1",
+        "A2"
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "a2": 1,
+      "actual_B_input_distance": 0.13531166805882577,
+      "actual_prob_gap": 0.6985408092009333,
+      "b1": 0,
+      "contractivity_excess": 0.5632291411421075,
+      "minimax_read_error_lower_bound": 0.28161457057105377,
+      "prefix": [
+        "A1",
+        "B1",
+        "A2"
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "a2": 1,
+      "actual_B_input_distance": 0.13733569617588193,
+      "actual_prob_gap": 0.6270776585617455,
+      "b1": 1,
+      "contractivity_excess": 0.48974196238586354,
+      "minimax_read_error_lower_bound": 0.24487098119293177,
+      "prefix": [
+        "A1",
+        "B1",
+        "A2"
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "a2": null,
+      "actual_B_input_distance": 0.056693417063113344,
+      "actual_prob_gap": 0.5851952339104782,
+      "b1": 0,
+      "contractivity_excess": 0.5285018168473649,
+      "minimax_read_error_lower_bound": 0.26425090842368243,
+      "prefix": [
+        "A1",
+        "B1"
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "B2",
+        "A2"
+      ]
+    },
+    {
+      "a2": null,
+      "actual_B_input_distance": 0.09707636869316355,
+      "actual_prob_gap": 0.5354372643078651,
+      "b1": 1,
+      "contractivity_excess": 0.43836089561470154,
+      "minimax_read_error_lower_bound": 0.21918044780735077,
+      "prefix": [
+        "A1",
+        "B1"
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "B2",
+        "A2"
+      ]
+    },
+    {
+      "a2": null,
+      "actual_B_input_distance": 0.056693417063113344,
+      "actual_prob_gap": 0.5851952339104782,
+      "b1": 0,
+      "contractivity_excess": 0.5285018168473649,
+      "minimax_read_error_lower_bound": 0.26425090842368243,
+      "prefix": [
+        "A1",
+        "B1"
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "B2",
+        "A2"
+      ]
+    },
+    {
+      "a2": null,
+      "actual_B_input_distance": 0.09707636869316355,
+      "actual_prob_gap": 0.5354372643078651,
+      "b1": 1,
+      "contractivity_excess": 0.43836089561470154,
+      "minimax_read_error_lower_bound": 0.21918044780735077,
+      "prefix": [
+        "A1",
+        "B1"
+      ],
+      "schedule": [
+        "A1",
+        "B1",
+        "B2",
+        "A2"
+      ]
+    },
+    {
+      "a2": 0,
+      "actual_B_input_distance": 0.26777849485557603,
+      "actual_prob_gap": 0.35175855904458553,
+      "b1": 0,
+      "contractivity_excess": 0.0839800641890095,
+      "minimax_read_error_lower_bound": 0.04199003209450475,
+      "prefix": [
+        "B1",
+        "A1",
+        "A2"
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "a2": 0,
+      "actual_B_input_distance": 0.2515456544596779,
+      "actual_prob_gap": 0.3557763443848278,
+      "b1": 1,
+      "contractivity_excess": 0.10423068992514989,
+      "minimax_read_error_lower_bound": 0.052115344962574944,
+      "prefix": [
+        "B1",
+        "A1",
+        "A2"
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "a2": 1,
+      "actual_B_input_distance": 0.13531166805882588,
+      "actual_prob_gap": 0.6985408092009333,
+      "b1": 0,
+      "contractivity_excess": 0.5632291411421074,
+      "minimax_read_error_lower_bound": 0.2816145705710537,
+      "prefix": [
+        "B1",
+        "A1",
+        "A2"
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "a2": 1,
+      "actual_B_input_distance": 0.1373356961758821,
+      "actual_prob_gap": 0.6270776585617454,
+      "b1": 1,
+      "contractivity_excess": 0.48974196238586326,
+      "minimax_read_error_lower_bound": 0.24487098119293163,
+      "prefix": [
+        "B1",
+        "A1",
+        "A2"
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "A2",
+        "B2"
+      ]
+    },
+    {
+      "a2": null,
+      "actual_B_input_distance": 0.05669341706311348,
+      "actual_prob_gap": 0.585195233910478,
+      "b1": 0,
+      "contractivity_excess": 0.5285018168473645,
+      "minimax_read_error_lower_bound": 0.26425090842368226,
+      "prefix": [
+        "B1",
+        "A1"
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "B2",
+        "A2"
+      ]
+    },
+    {
+      "a2": null,
+      "actual_B_input_distance": 0.0970763686931635,
+      "actual_prob_gap": 0.5354372643078651,
+      "b1": 1,
+      "contractivity_excess": 0.4383608956147016,
+      "minimax_read_error_lower_bound": 0.2191804478073508,
+      "prefix": [
+        "B1",
+        "A1"
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "B2",
+        "A2"
+      ]
+    },
+    {
+      "a2": null,
+      "actual_B_input_distance": 0.05669341706311348,
+      "actual_prob_gap": 0.585195233910478,
+      "b1": 0,
+      "contractivity_excess": 0.5285018168473645,
+      "minimax_read_error_lower_bound": 0.26425090842368226,
+      "prefix": [
+        "B1",
+        "A1"
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "B2",
+        "A2"
+      ]
+    },
+    {
+      "a2": null,
+      "actual_B_input_distance": 0.0970763686931635,
+      "actual_prob_gap": 0.5354372643078651,
+      "b1": 1,
+      "contractivity_excess": 0.4383608956147016,
+      "minimax_read_error_lower_bound": 0.2191804478073508,
+      "prefix": [
+        "B1",
+        "A1"
+      ],
+      "schedule": [
+        "B1",
+        "A1",
+        "B2",
+        "A2"
+      ]
+    }
+  ],
+  "inherited_fixture_contractivity": {
+    "max_excess": 0.5632291411421074,
+    "max_minimax_lower_bound": 0.2816145705710537,
+    "min_excess": 0.0839800641890095,
+    "unique_matched_actual_contexts": 6
+  },
+  "local_event_operator_schmidt_values": {
+    "A1": [
+      3.9999999999999987,
+      1.686368468755498e-15,
+      1.4164208333019583e-15,
+      1.2985176741106584e-15,
+      9.369003676876783e-16,
+      6.860479047506977e-16,
+      5.443663822489995e-16,
+      4.150284276092218e-16,
+      2.2883959457717865e-16,
+      1.714727405237973e-16,
+      1.336742208635242e-16,
+      7.486923267413931e-17,
+      4.4823507126804824e-17,
+      2.404015351035528e-17,
+      1.8519912132762387e-17,
+      8.327580285547805e-18
+    ],
+    "A2": [
+      3.9999999999999996,
+      4.520824824037128e-16,
+      3.2388079038513876e-16,
+      3.167008285998354e-16,
+      1.6485015957281363e-16,
+      5.614885517240965e-32,
+      2.6269841660279293e-32,
+      1.0622727925973501e-32,
+      7.897422167524655e-33,
+      2.9689967599288236e-48,
+      1.2310864514284942e-48,
+      2.6532539411006107e-49,
+      9.080126678446041e-64,
+      9.351758383529247e-65,
+      6.452337857292631e-81,
+      5.658524936430059e-95
+    ],
+    "B1": [
+      4.0,
+      2.751749532531935e-16,
+      2.1126625564585774e-32,
+      7.267427983511572e-49,
+      2.8991844177555725e-65,
+      2.305637895847767e-81,
+      2.699360708626993e-97,
+      3.493249156830137e-113,
+      1.0079137001361671e-113,
+      1.7883125185282953e-129,
+      6.245587743102778e-130,
+      2.730573868962523e-146,
+      1.4558121802827976e-162,
+      1.1498177271905944e-178,
+      3.3617394927314813e-195,
+      2.1400668968848227e-211
+    ],
+    "B2": [
+      3.9999999999999982,
+      1.7497370948036523e-16,
+      1.8338169066734856e-32,
+      1.9378640126242966e-33,
+      3.273856393012412e-48,
+      5.305080746782321e-50,
+      6.433939520960759e-65,
+      4.590385171364668e-66,
+      2.4429231422686264e-81,
+      1.1087958685970365e-82,
+      1.8243078778328545e-97,
+      3.311234795060705e-99,
+      1.3407766328473334e-115,
+      1.5768022347839943e-132,
+      5.311888497778459e-149,
+      3.0316505217598824e-166
+    ]
+  },
+  "native_read_minimax_lower_bound": 0.46601954298361314,
+  "numpy": "2.3.5",
+  "predicted_nonzero_schmidt_values": [
+    3.3013424596387133,
+    2.2585698935801415
+  ],
+  "pretime_operator_schmidt_values": [
+    3.6476809071810954,
+    1.3296955994893125,
+    0.9042553808879087,
+    0.3296298199807119,
+    4.853121701680503e-17,
+    2.7254129056897126e-17,
+    8.484538514302614e-18,
+    1.7638232744916246e-33,
+    1.2750452849096174e-33,
+    1.6702093188201358e-49,
+    5.214894484960894e-50,
+    6.566828603396395e-66,
+    7.177505102010113e-83,
+    5.30380317787678e-100,
+    2.605159617541622e-116,
+    0.0
+  ],
+  "source_blobs": {
+    "adaptive.py": "44a87e4cc5bcf531ef7798aadab5d9dbba3482cb",
+    "coherent_records.py": "fdf5367b11729fc1e2bfccd8d8daa2a0c7209049",
+    "vendor/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "vendor/v1513.py": "95d0303d617422d74e61ae017f0354233ec9454b"
+  }
+}
