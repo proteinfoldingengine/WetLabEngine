@@ -1,0 +1,16 @@
+Branch identities: channel coefficients, one-plane restriction, determinants and exact repeat-probability expansion passed
+Angular exclusion: centered vector expansion, scalar fourth moments, completed square, 2/11 cutoff and cube bound passed
+Compression spectrum, coefficient cap, positive square and strict concavity passed. Endpoints 523208017/522500000 223259/206305
+Plane 131/192 nonplane upper bound 87/128 guaranteed gap 1/384
+Minimum-strength physical models: exact channel, positivity, pairs, normalization, q = 131/192, 113/192, 39677/64896 passed
+Continuous calibrated family: T = 3/32 + t^2/1152, q = 229/384
+Direct five-position ABCBA contraction at six interpolation points passed
+Consecutive positions 1 patterns 1 varying 0
+Consecutive positions 2 patterns 2 varying 0
+Consecutive positions 3 patterns 5 varying 0
+Consecutive positions 4 patterns 15 varying 0
+Consecutive positions 5 patterns 51 varying 51
+ABCBA with A,B,C distinct: 2897/221184 + (95/21233664)t^2. Total variation from zero: 211/5308416 times t^2
+Pinned archive, 24 plane permutations and opposite response passed
+Rotated rational example and at least 100 positive perturbed instruments with complex Kraus operators passed
+17 continuous-family controls passed using direct Kraus propagation
