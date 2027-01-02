@@ -1,0 +1,3668 @@
+{
+  "prior_sha256": "a47f9248012e4936e7aeae0c09ef55ca5897720d138a23bd6260b8d588968ab7",
+  "results": [
+    {
+      "alpha": 0.0001,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          7.81677708282044e-05,
+          8.231918413029354e-05,
+          2.476536832835321e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.07590031422258084,
+              0.03575216642916225,
+              0.02880592262686119
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.10603253290557074,
+              0.0459846285384991,
+              0.01688298516567632
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11394219750088336,
+              0.06891758897195016,
+              3.153770778502468e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.870304242705515e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.816777082818775e-05,
+          8.231918413027672e-05,
+          2.476536833002597e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.07590031422257529,
+              0.03575216642915962,
+              0.028805922626859205
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10603253290556346,
+              0.04598462853849642,
+              0.016882985165675043
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.11394219750087575,
+              0.06891758897194546,
+              3.153770778720846e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.5086091080264455e-14
+    },
+    {
+      "alpha": 0.0001,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          7.80157355319221e-05,
+          8.215895546666277e-05,
+          2.4765415689149414e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.07589138381553215,
+              0.035716518952048054,
+              0.02878197628122904
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10602482573956837,
+              0.04593977346194265,
+              0.01686780192657234
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11397759152528905,
+              0.06885041534011084,
+              3.1558734660257843e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.870304242705515e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.80157355319052e-05,
+          8.215895546664583e-05,
+          2.4765415690590072e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999983,
+            "singular_values": [
+              0.07589138381552657,
+              0.035716518952045424,
+              0.028781976281227025
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10602482573956107,
+              0.0459397734619399,
+              0.016867801926571023
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.1139775915252814,
+              0.06885041534010612,
+              3.1558734662059584e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.5192483846095764e-14
+    },
+    {
+      "alpha": 0.0001,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          7.786368814736674e-05,
+          8.199871863931713e-05,
+          2.4765364078319863e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.07588243728536778,
+              0.03568083588619661,
+              0.02875800000132987
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.10601712279327144,
+              0.04589486898339658,
+              0.016852600192001996
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.11401298247613659,
+              0.06878316296305881,
+              3.1579719460727637e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.870304242705515e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.786368814734973e-05,
+          8.19987186392998e-05,
+          2.4765364079837855e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.0758824372853622,
+              0.03568083588619399,
+              0.02875800000132783
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10601712279326413,
+              0.0458948689833938,
+              0.016852600192000636
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.11401298247612891,
+              0.06878316296305406,
+              3.157971946260816e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.521598326318346e-14
+    },
+    {
+      "alpha": 0.0001,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          7.771162926081085e-05,
+          8.183847428920327e-05,
+          2.4765213495951898e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.0758734746819335,
+              0.0356451172669283,
+              0.028733993757394015
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.10600942409566325,
+              0.04584991514388217,
+              0.016837379972956788
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11404837016549801,
+              0.06871583196080364,
+              3.1600662242206325e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.870304242705515e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.771162926079401e-05,
+          8.183847428918627e-05,
+          2.4765213497444102e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.07587347468192797,
+              0.0356451172669257,
+              0.028733993757391996
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.10600942409565592,
+              0.045849915143879434,
+              0.016837379972955466
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.11404837016549031,
+              0.06871583196079892,
+              3.1600662244158253e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.5191900736705868e-14
+    },
+    {
+      "alpha": 0.001,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          7.813009830771085e-05,
+          8.236725051078961e-05,
+          2.477314598677429e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.07589478229149191,
+              0.03573643108783017,
+              0.028806816945234258
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.10602747548478242,
+              0.045986181925924886,
+              0.016893078299884352
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11393990858270155,
+              0.06893625452576661,
+              3.153970390272605e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.76899639170847e-14,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.813009830769655e-05,
+          8.236725051076634e-05,
+          2.4773145987083167e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.07589478229148675,
+              0.03573643108782805,
+              0.02880681694523265
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10602747548477533,
+              0.04598618192592134,
+              0.016893078299882035
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.1139399085826941,
+              0.06893625452576202,
+              3.153970390311251e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.4400981652323057e-14
+    },
+    {
+      "alpha": 0.001,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          7.797790497751646e-05,
+          8.220692751977486e-05,
+          2.477320820698815e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.07588584776333711,
+              0.03570073708989357,
+              0.028782836442784027
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10601977986985188,
+              0.04594132244374796,
+              0.01687788510733584
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.11397530918925282,
+              0.06886911145960709,
+              3.1560726656179655e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.76899639170847e-14,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.797790497750192e-05,
+          8.220692751975194e-05,
+          2.477320820732537e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.999999999999999,
+            "singular_values": [
+              0.0758858477633319,
+              0.03570073708989142,
+              0.02878283644278241
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.10601977986984476,
+              0.04594132244374449,
+              0.016877885107333547
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.11397530918924534,
+              0.06886911145960248,
+              3.156072665662117e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.4466405940564988e-14
+    },
+    {
+      "alpha": 0.001,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          7.782569998416133e-05,
+          8.204659636182138e-05,
+          2.4773171455716046e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.07587689715939892,
+              0.035665007515044415,
+              0.028758825968710964
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.10601208846992959,
+              0.04589641356537754,
+              0.016862673409334242
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11401070673679534,
+              0.06880188959452173,
+              3.15817073332134e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.76899639170847e-14,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.782569998414695e-05,
+          8.204659636179836e-05,
+          2.4773171456050714e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.07587689715939372,
+              0.03566500751504229,
+              0.02875882596870936
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.10601208846992242,
+              0.045896413565374015,
+              0.016862673409331924
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11401070673678784,
+              0.06880188959451712,
+              3.1581707333648055e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.4459723818011247e-14
+    },
+    {
+      "alpha": 0.001,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          7.767348391468148e-05,
+          8.188625767825374e-05,
+          2.4773035733124704e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.07586793052951013,
+              0.0356292423986375,
+              0.028734785493301072
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.10600440131395258,
+              0.04585145533185347,
+              0.016847443216883286
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.11404610103719504,
+              0.06873458905066084,
+              3.160264598999681e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.76899639170847e-14,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.767348391466714e-05,
+          8.188625767823046e-05,
+          2.477303573345941e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.07586793052950494,
+              0.03562924239863538,
+              0.02873478549329948
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10600440131394546,
+              0.04585145533184995,
+              0.016847443216880965
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.11404610103718754,
+              0.06873458905065623,
+              3.1602645990412936e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.448800976842993e-14
+    },
+    {
+      "alpha": 0.003,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          7.804641422757809e-05,
+          8.247415792930147e-05,
+          7.437524268727421e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.075882510533707,
+              0.035701656068277264,
+              0.028808649635657258
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10601612639029342,
+              0.04598950552926841,
+              0.016915592639406733
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.11393474251606686,
+              0.06897788412500652,
+              9.46373023701383e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.578870698741412e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.804641422756145e-05,
+          8.247415792928506e-05,
+          7.437524268743473e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.07588251053370096,
+              0.035701656068275286,
+              0.028808649635654975
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.10601612639028629,
+              0.04598950552926491,
+              0.016915592639405806
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.11393474251605921,
+              0.06897788412500189,
+              9.463730237036987e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.4056039520465728e-14
+    },
+    {
+      "alpha": 0.003,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          7.789387069041688e-05,
+          8.231362617622582e-05,
+          7.437552809816443e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.07587356716291087,
+              0.035665859127699144,
+              0.028784592971149263
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999988,
+            "singular_values": [
+              0.10600845645758449,
+              0.0459446367492702,
+              0.01690037732431831
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.11397015762254895,
+              0.06891080893888397,
+              9.470034592607419e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.592748486549226e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.789387069040014e-05,
+          8.23136261762093e-05,
+          7.437552809832232e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.07587356716290485,
+              0.03566585912769711,
+              0.02878459297114701
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10600845645757732,
+              0.04594463674926666,
+              0.016900377324317345
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.11397015762254116,
+              0.06891080893887938,
+              9.470034592628271e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.4161122103064354e-14
+    },
+    {
+      "alpha": 0.003,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          7.774131643644786e-05,
+          8.215308624698988e-05,
+          7.437551658144804e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.07586460782156712,
+              0.035630026637651656,
+              0.028760506251538982
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.10600079072995101,
+              0.045899718585952806,
+              0.016885143481477922
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.11400556970298435,
+              0.06884365483368522,
+              9.476326323674951e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.592748486549226e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.774131643643088e-05,
+          8.215308624697309e-05,
+          7.437551658156985e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999984,
+            "singular_values": [
+              0.07586460782156108,
+              0.03563002663764962,
+              0.028760506251536685
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.10600079072994381,
+              0.04589971858594924,
+              0.016885143481476943
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11400556970297655,
+              0.0688436548336806,
+              9.476326323692569e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.42183732604699e-14
+    },
+    {
+      "alpha": 0.003,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          7.758875205440022e-05,
+          8.199253878375303e-05,
+          7.437520813710495e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.0758556325594779,
+              0.03559415863356967,
+              0.028736389447235708
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10599312923622708,
+              0.04585475108039685,
+              0.01686989112191677
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.11404097856877694,
+              0.06877642192987737,
+              9.482605447092639e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.620504062164855e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.758875205438326e-05,
+          8.199253878373628e-05,
+          7.437520813723443e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.07585563255947185,
+              0.03559415863356765,
+              0.028736389447233373
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.10599312923621988,
+              0.04585475108039331,
+              0.016869891121915764
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11404097856876917,
+              0.06877642192987277,
+              9.482605447109936e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.426015690739439e-14
+    },
+    {
+      "alpha": 0.01,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          7.775386720412124e-05,
+          8.284950153670357e-05,
+          2.4865822892835397e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.07583978226553909,
+              0.035582076876592796,
+              0.028813341552765142
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10597521217306925,
+              0.04599972866280928,
+              0.016995358701186656
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.11391580992207125,
+              0.0691253315017007,
+              0.00031577780874598007
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.440092820663267e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.775386720410647e-05,
+          8.284950153669194e-05,
+          2.4865822892833233e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999991,
+            "singular_values": [
+              0.07583978226553409,
+              0.03558207687659048,
+              0.028813341552763473
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.1059752121730624,
+              0.04599972866280682,
+              0.016995358701186285
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.11391580992206352,
+              0.06912533150169593,
+              0.0003157778087460042
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.4449866987127864e-14
+    },
+    {
+      "alpha": 0.01,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          7.760010799787504e-05,
+          8.268824819075872e-05,
+          2.486603223519744e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.07583081135561896,
+              0.03554592446484349,
+              0.028789015214943658
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000016,
+            "singular_values": [
+              0.10596763227862431,
+              0.04595483267557879,
+              0.01698006589906508
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.11395127436672023,
+              0.06905849363590921,
+              0.00031598771976834334
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.440092820663267e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.760010799786028e-05,
+          8.268824819074727e-05,
+          2.4866032235193155e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.07583081135561386,
+              0.03554592446484115,
+              0.028789015214942017
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.10596763227861736,
+              0.04595483267557631,
+              0.01698006589906472
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.11395127436671244,
+              0.06905849363590442,
+              0.00031598771976834735
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.4536180355828594e-14
+    },
+    {
+      "alpha": 0.01,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          7.744634140626378e-05,
+          8.252698661381768e-05,
+          2.4866142553368347e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.07582182484415552,
+              0.03550973661338665,
+              0.028764658523845108
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.10596005655993421,
+              0.04590988735007491,
+              0.016964754489941173
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.11398673590776781,
+              0.06899157642151378,
+              0.00031619720965356854
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.440092820663267e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.744634140624892e-05,
+          8.252698661380624e-05,
+          2.486614255336768e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000016,
+            "singular_values": [
+              0.07582182484415043,
+              0.0355097366133843,
+              0.02876465852384345
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.10596005655992737,
+              0.04590988735007246,
+              0.016964754489940833
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.11398673590776004,
+              0.06899157642150898,
+              0.0003161972096535996
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.4582941195846573e-14
+    },
+    {
+      "alpha": 0.01,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          7.72925680239234e-05,
+          8.236571745092636e-05,
+          2.4866153846914317e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999991,
+            "singular_values": [
+              0.07581282278082169,
+              0.0354735133579858,
+              0.028740271450301984
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.10595248504547305,
+              0.045864892727513464,
+              0.016949424484944967
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.1140221943549564,
+              0.06892457998013597,
+              0.0003164062789680191
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.4539706084710815e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.729256802390884e-05,
+          8.236571745091495e-05,
+          2.4866153846911314e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.07581282278081661,
+              0.03547351335798349,
+              0.028740271450300375
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.10595248504546613,
+              0.045864892727511056,
+              0.01694942448494462
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999987,
+            "singular_values": [
+              0.11402219435494862,
+              0.06892457998013118,
+              0.000316406278968026
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.4591112359031554e-14
+    },
+    {
+      "alpha": 0.03,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          7.692092009734023e-05,
+          8.393642354895446e-05,
+          7.549032061287471e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.07571934400382625,
+              0.03526007729284904,
+              0.028810736979920593
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.1058481247467423,
+              0.046016300558791454,
+              0.01723278981849593
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11385471711871722,
+              0.06956473669427372,
+              0.0009531277094999674
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.523359547510154e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.692092009732834e-05,
+          8.39364235489394e-05,
+          7.549032061284173e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.07571934400382162,
+              0.0352600772928466,
+              0.028810736979919902
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10584812474673533,
+              0.04601630055878813,
+              0.01723278981849519
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.11385471711870941,
+              0.06956473669426914,
+              0.0009531277094996863
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.4886891142517908e-14
+    },
+    {
+      "alpha": 0.03,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          7.676375816191074e-05,
+          8.37731812765539e-05,
+          7.549191285001165e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.0757103235481808,
+              0.03522295326032662,
+              0.02878560488624611
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10584080365987253,
+              0.04597137280347058,
+              0.01721727460674855
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.11389030944888583,
+              0.06949858054029318,
+              0.0009537569647564289
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.523359547510154e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.676375816189848e-05,
+          8.377318127653842e-05,
+          7.549191284997437e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.07571032354817607,
+              0.03522295326032418,
+              0.028785604886245354
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10584080365986556,
+              0.04597137280346725,
+              0.01721727460674773
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.11389030944887787,
+              0.06949858054028855,
+              0.0009537569647561024
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.4974589904600587e-14
+    },
+    {
+      "alpha": 0.03,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          7.660659855864833e-05,
+          8.360993041517032e-05,
+          7.549320667121629e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.07570128855424806,
+              0.035185794249443424,
+              0.02876044150936641
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.1058334867111773,
+              0.04592639583981806,
+              0.017201740549662503
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.11392589929315876,
+              0.06943234372014638,
+              0.0009543849500830655
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.523359547510154e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.660659855863594e-05,
+          8.360993041515501e-05,
+          7.5493206671178074e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.07570128855424323,
+              0.035185794249440995,
+              0.0287604415093656
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.10583348671117034,
+              0.045926395839814706,
+              0.017201740549661726
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.11392589929315079,
+              0.06943234372014175,
+              0.0009543849500827134
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.501003483626628e-14
+    },
+    {
+      "alpha": 0.03,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          7.644944189894166e-05,
+          8.34466716178072e-05,
+          7.549420207132039e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.0756922390711365,
+              0.03514860029749696,
+              0.02873524682110571
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.10582617392809757,
+              0.04588136970937283,
+              0.017186187658674777
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.11396148645609877,
+              0.06936602635919259,
+              0.0009550116672161084
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.537237335317968e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.644944189892957e-05,
+          8.344667161779164e-05,
+          7.54942020712815e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.000000000000002,
+            "singular_values": [
+              0.0756922390711317,
+              0.03514860029749451,
+              0.028735246821104968
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.10582617392809064,
+              0.045881369709369436,
+              0.017186187658673968
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.1139614864560908,
+              0.069366026359188,
+              0.0009550116672157517
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.504175996021341e-14
+    },
+    {
+      "alpha": 0.1,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          7.407233357853897e-05,
+          8.823113348871736e-05,
+          2.7962207601818346e-05
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.07530318083987289,
+              0.03448606416756112,
+              0.028523254277847788
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.10525741730680216,
+              0.04585682947776485,
+              0.01827953418670561
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11356663811969596,
+              0.07155169093900793,
+              0.0034411276593628646
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.6066262743570405e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.407233357852252e-05,
+          8.823113348869573e-05,
+          2.796220760181328e-05
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000013,
+            "singular_values": [
+              0.07530318083986769,
+              0.034486064167558755,
+              0.028523254277845432
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999989,
+            "singular_values": [
+              0.10525741730679496,
+              0.04585682947776115,
+              0.018279534186703847
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.11356663811968803,
+              0.07155169093900322,
+              0.0034411276593627016
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.437331443167664e-14
+    },
+    {
+      "alpha": 0.1,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          7.390320907652061e-05,
+          8.806163031321976e-05,
+          2.7964022835732256e-05
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.07529438803159567,
+              0.03444623674675775,
+              0.028494360010033238
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.10525104951990069,
+              0.045812466900233315,
+              0.01826318877195209
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11360243507259099,
+              0.07148833428239353,
+              0.0034433155958241623
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.620504062164855e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.39032090765042e-05,
+          8.806163031319817e-05,
+          2.796402283572719e-05
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.07529438803159039,
+              0.03444623674675538,
+              0.02849436001003083
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.10525104951989349,
+              0.04581246690022955,
+              0.018263188771950347
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11360243507258302,
+              0.07148833428238877,
+              0.00344331559582401
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.4469384108513194e-14
+    },
+    {
+      "alpha": 0.1,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          7.373412566883776e-05,
+          8.789211396588192e-05,
+          2.7965731086562573e-05
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.07528558474396486,
+              0.03440637919091114,
+              0.028465429137662125
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10524468638418222,
+              0.04576805568130635,
+              0.01824682339778481
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.1136382324292003,
+              0.07142489024242207,
+              0.003445498979578849
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.620504062164855e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.373412566882139e-05,
+          8.789211396586068e-05,
+          2.7965731086557803e-05
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.07528558474395958,
+              0.0344063791909088,
+              0.028465429137659714
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10524468638417502,
+              0.045768055681302704,
+              0.01824682339778314
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.11363823242919233,
+              0.07142489024241734,
+              0.0034454989795787328
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.447669984489347e-14
+    },
+    {
+      "alpha": 0.1,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          7.35650840282932e-05,
+          8.772258512476906e-05,
+          2.796733234747581e-05
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.07527677102123732,
+              0.03436649155515166,
+              0.028436461630987397
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.10523832792328225,
+              0.045723595862853454,
+              0.018230438077074303
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.999999999999999,
+            "singular_values": [
+              0.11367402996628048,
+              0.07136135896683972,
+              0.003447677817265869
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": -1,
+      "max_statistic_residual_through_all_steps": 5.6343818499726694e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          7.356508402827661e-05,
+          8.772258512474755e-05,
+          2.796733234747094e-05
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.07527677102123205,
+              0.03436649155514928,
+              0.02843646163098495
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10523832792327502,
+              0.04572359586284974,
+              0.018230438077072565
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11367402996627254,
+              0.07136135896683497,
+              0.003447677817265739
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.4513518029089e-14
+    },
+    {
+      "alpha": 0.0001,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          4.951073150844656e-05,
+          8.684271645933657e-05,
+          1.2956353690021716e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999991,
+            "singular_values": [
+              0.09525949515309641,
+              0.030901297360430045,
+              0.016819549300400326
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10547390438123663,
+              0.04598886933501084,
+              0.017903405353907224
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11017370545861092,
+              0.06866943184240455,
+              1.7125426048484084e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.6066262743570405e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.9510731508430115e-05,
+          8.684271645931419e-05,
+          1.2956353695805182e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.09525949515309044,
+              0.030901297360428383,
+              0.016819549300396707
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.10547390438122964,
+              0.04598886933500737,
+              0.017903405353905145
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11017370545860311,
+              0.06866943184240007,
+              1.7125426056144474e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.501095790758339e-14
+    },
+    {
+      "alpha": 0.0001,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          4.940876283173876e-05,
+          8.667346584661167e-05,
+          1.2956351867781191e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.09528461705653987,
+              0.030869109516187213,
+              0.016797980976422294
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10546737252536598,
+              0.045944010673290486,
+              0.01788706694263979
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.1102069020682854,
+              0.06860313355282086,
+              1.7136810185664028e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.620504062164855e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.9408762831722525e-05,
+          8.667346584658918e-05,
+          1.2956351873440559e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.09528461705653388,
+              0.030869109516185538,
+              0.016797980976418735
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.10546737252535901,
+              0.045944010673286975,
+              0.017887066942637708
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.11020690206827755,
+              0.06860313355281637,
+              1.713681019322451e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.5079963231955505e-14
+    },
+    {
+      "alpha": 0.0001,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          4.930678511888556e-05,
+          8.650420705605994e-05,
+          1.2956298322973305e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.09530986241598528,
+              0.03083689026401685,
+              0.016776380544898883
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.10546084488695705,
+              0.04589910252443377,
+              0.017870709265555874
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11024010039432788,
+              0.06853675226510808,
+              1.7148171504580289e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.6343818499726694e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.930678511886918e-05,
+          8.650420705603781e-05,
+          1.2956298328508506e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.09530986241597933,
+              0.030836890264015163,
+              0.01677638054489531
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10546084488695004,
+              0.04589910252443033,
+              0.017870709265553814
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.11024010039432006,
+              0.06853675226510354,
+              1.7148171511898867e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.5122168107520772e-14
+    },
+    {
+      "alpha": 0.0001,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          4.920479890828284e-05,
+          8.63349407647164e-05,
+          1.2956193056075359e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.09533523097906842,
+              0.030804639682498216,
+              0.016754748179529103
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.10545432148978867,
+              0.04585414492989235,
+              0.01785433233577611
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.11027330022558778,
+              0.0684702881275767,
+              1.715951003569153e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.648259637780484e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.920479890826641e-05,
+          8.633494076469372e-05,
+          1.2956193061684991e-08
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.09533523097906248,
+              0.030804639682496523,
+              0.01675474817952547
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.10545432148978165,
+              0.04585414492988883,
+              0.017854332335773965
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.11027330022557995,
+              0.0684702881275722,
+              1.715951004310967e-06
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.512850505961801e-14
+    },
+    {
+      "alpha": 0.001,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          4.935264431244418e-05,
+          8.683798465637036e-05,
+          1.296347580880784e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.09523692365913032,
+              0.03083483297211663,
+              0.016805965530606704
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.10547730037608172,
+              0.046002726643259176,
+              0.017896460916449093
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11018769701207412,
+              0.06867907404235446,
+              1.713025879969996e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.620504062164855e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.935264431243349e-05,
+          8.683798465634922e-05,
+          1.2963475808441285e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.09523692365912405,
+              0.030834832972114423,
+              0.01680596553060536
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.10547730037607476,
+              0.04600272664325545,
+              0.017896460916447345
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11018769701206736,
+              0.06867907404234984,
+              1.7130258799224713e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.4369265378429735e-14
+    },
+    {
+      "alpha": 0.001,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          4.925081381724614e-05,
+          8.666874351889144e-05,
+          1.2963488854638922e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.0952620772674154,
+              0.03080264686455501,
+              0.016784380902808486
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999991,
+            "singular_values": [
+              0.10547076050859057,
+              0.04595785575760684,
+              0.017880129714388994
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11022085709738763,
+              0.06861279343465125,
+              1.714166540367511e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.6343818499726694e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.925081381723538e-05,
+          8.666874351887065e-05,
+          1.2963488854274827e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.09526207726740915,
+              0.030802646864552797,
+              0.016784380902807126
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.1054707605085836,
+              0.045957855757603173,
+              0.017880129714387294
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.11022085709738083,
+              0.0686127934346466,
+              1.7141665403201876e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.4436402976071538e-14
+    },
+    {
+      "alpha": 0.001,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          4.914897476783083e-05,
+          8.649949420352097e-05,
+          1.2963450178299704e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.0952873543854601,
+              0.030770429323624896,
+              0.01676276428704097
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.10546422486311977,
+              0.04591293536562922,
+              0.017863779252585126
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.11025401894584301,
+              0.06854642979328224,
+              1.7153049228435422e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.6343818499726694e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.914897476782009e-05,
+          8.649949420349993e-05,
+          1.296345017792569e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999991,
+            "singular_values": [
+              0.09528735438545381,
+              0.030770429323622693,
+              0.0167627642870396
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.10546422486311281,
+              0.04591293536562551,
+              0.017863779252583378
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.11025401894583618,
+              0.06854642979327759,
+              1.7153049227940873e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.4504262518548662e-14
+    },
+    {
+      "alpha": 0.001,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          4.904712770159113e-05,
+          8.633023738725593e-05,
+          1.2963359779883468e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999989,
+            "singular_values": [
+              0.09531275476049139,
+              0.03073818042831731,
+              0.01674111585687259
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10545769346347666,
+              0.04586796550878643,
+              0.0178474095441471
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.11028718234632082,
+              0.06847998326659982,
+              1.7164410304459117e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.648259637780484e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.90471277015805e-05,
+          8.633023738723462e-05,
+          1.2963359779479704e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.09531275476048512,
+              0.030738180428315106,
+              0.016741115856871273
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.1054576934634697,
+              0.045867965508782735,
+              0.01784740954414535
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.11028718234631404,
+              0.06847998326659517,
+              1.7164410303929078e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.4504108550400426e-14
+    },
+    {
+      "alpha": 0.003,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          4.900122780852699e-05,
+          8.682643764525075e-05,
+          3.8938366006013314e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.09518666180827728,
+              0.030687722869479465,
+              0.016775141887490044
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10548491996319041,
+              0.04603310232108334,
+              0.01788098178854957
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.11021871570405474,
+              0.06870068224571191,
+              5.142346382517365e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.7592819402429996e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.900122780851837e-05,
+          8.682643764523117e-05,
+          3.8938366005675565e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.09518666180827075,
+              0.030687722869478188,
+              0.01677514188748891
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10548491996318335,
+              0.046033102321079884,
+              0.017880981788548092
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11021871570404777,
+              0.06870068224570716,
+              5.142346382473701e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.4972732958168978e-14
+    },
+    {
+      "alpha": 0.003,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          4.88997049135502e-05,
+          8.66572184500827e-05,
+          3.8938504559581885e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.09521188558719258,
+              0.03065554123499681,
+              0.01675352060577756
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.10547836228326332,
+              0.04598820439126232,
+              0.017864666528921592
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.1102517945816224,
+              0.06863444097113791,
+              5.1457833853584975e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.773159728050814e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.889970491354143e-05,
+          8.665721845006299e-05,
+          3.8938504559239223e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.095211885587186,
+              0.030655541234995535,
+              0.016753520605776402
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.1054783622832562,
+              0.04598820439125884,
+              0.017864666528920096
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.11025179458161538,
+              0.06863444097113315,
+              5.145783385314085e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.5023670809274103e-14
+    },
+    {
+      "alpha": 0.003,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          4.8798174534286644e-05,
+          8.648799107920182e-05,
+          3.89384879450165e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.0952372329951327,
+              0.0306233281077494,
+              0.016731867604827703
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.10547180883516728,
+              0.0459432569128664,
+              0.017848332023164444
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11028487532649366,
+              0.06856811658371272,
+              5.1492135801705867e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.773159728050814e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.87981745342778e-05,
+          8.6487991079182e-05,
+          3.893848794467875e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.09523723299512621,
+              0.030623328107748125,
+              0.016731867604826513
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10547180883516016,
+              0.04594325691286287,
+              0.017848332023162942
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.11028487532648659,
+              0.06856811658370794,
+              5.1492135801264955e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.5045647502543514e-14
+    },
+    {
+      "alpha": 0.003,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          4.8696637205897384e-05,
+          8.63187562095177e-05,
+          3.893831616240173e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.09526270377841956,
+              0.030591083567649044,
+              0.016710183057909278
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.10546525964277244,
+              0.045898259927374306,
+              0.017831978284363326
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.11031795772761692,
+              0.06850170923188428,
+              5.152636976176851e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.773159728050814e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.869663720588856e-05,
+          8.631875620949823e-05,
+          3.893831616203915e-07
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.095262703778413,
+              0.030591083567647778,
+              0.016710183057908088
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.1054652596427653,
+              0.04589825992737084,
+              0.017831978284361873
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.11031795772760995,
+              0.06850170923187947,
+              5.152636976130667e-05
+            ],
+            "valid": false
+          }
+        ],
+        "valid": false
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.5040421781852927e-14
+    },
+    {
+      "alpha": 0.01,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          4.776969131685264e-05,
+          8.6774873684881e-05,
+          1.303705805361973e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.09500958743014347,
+              0.030179380395035902,
+              0.016659987973561212
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10551238551430249,
+              0.04613491102103023,
+              0.017826285623456686
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.11032652595920783,
+              0.06877832253387857,
+              0.0001718098572540808
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.509481759702339e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.776969131684161e-05,
+          8.67748736848591e-05,
+          1.3037058053643954e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.09500958743013704,
+              0.030179380395033262,
+              0.016659987973559956
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10551238551429559,
+              0.046134911021026716,
+              0.017826285623454716
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.11032652595920028,
+              0.06877832253387393,
+              0.000171809857254419
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.4999368436184763e-14
+    },
+    {
+      "alpha": 0.01,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          4.766925097768265e-05,
+          8.660574078980895e-05,
+          1.3037221389514644e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.09503505375810366,
+              0.03014722146053785,
+              0.016638233388823108
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.10550576539625632,
+              0.046089919692521394,
+              0.017810025323581453
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.11035932002719742,
+              0.06871221945030079,
+              0.00017192619346947864
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.509481759702339e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.7669250977671555e-05,
+          8.660574078978694e-05,
+          1.3037221389538846e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000004,
+            "singular_values": [
+              0.09503505375809723,
+              0.030147221460535185,
+              0.016638233388821838
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.10550576539624949,
+              0.0460899196925179,
+              0.017810025323579462
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11035932002718983,
+              0.06871221945029614,
+              0.0001719261934698164
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.5042669622180884e-14
+    },
+    {
+      "alpha": 0.01,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          4.756880688911668e-05,
+          8.643659975190893e-05,
+          1.3037332992492292e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.0950606441305032,
+              0.03011503079409709,
+              0.016616448058577142
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.1054991495408904,
+              0.0460448786717773,
+              0.017793745826541026
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11039211632963782,
+              0.06864603297416479,
+              0.00017204230569317693
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.523359547510154e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.7568806889105617e-05,
+          8.643659975188666e-05,
+          1.3037332992515032e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.09506064413049674,
+              0.030115030794094423,
+              0.01661644805857588
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10549914954088355,
+              0.04604487867177372,
+              0.017793745826539014
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.11039211632963027,
+              0.06864603297416016,
+              0.00017204230569350248
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.5098181314814992e-14
+    },
+    {
+      "alpha": 0.01,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          4.7468359578486846e-05,
+          8.626745124774447e-05,
+          1.3037392862106794e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.09508635829053014,
+              0.030082808478917145,
+              0.016594632154936746
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.10549253797229535,
+              0.0459997880003381,
+              0.017777447145335586
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999987,
+            "singular_values": [
+              0.11042491465570103,
+              0.06857976325427882,
+              0.00017215819423849625
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.537237335317968e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.746835957847588e-05,
+          8.626745124772241e-05,
+          1.3037392862129004e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.09508635829052367,
+              0.030082808478914497,
+              0.016594632154935493
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10549253797228847,
+              0.045999788000334565,
+              0.017777447145333563
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999987,
+            "singular_values": [
+              0.11042491465569346,
+              0.06857976325427419,
+              0.00017215819423881064
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.509858507831588e-14
+    },
+    {
+      "alpha": 0.03,
+      "angle": -0.784,
+      "count": 784,
+      "geometry": {
+        "determinants": [
+          4.4228004171462875e-05,
+          8.653269334287285e-05,
+          3.965260065282942e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999994,
+            "singular_values": [
+              0.09449267220933327,
+              0.028787662922666015,
+              0.01625896148259176
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.10559786986880505,
+              0.04638782878116428,
+              0.01766530004218733
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.11062920135037267,
+              0.06901866417320873,
+              0.000519320360119507
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.370703881624195e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.422800417145439e-05,
+          8.653269334285332e-05,
+          3.965260065285718e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999993,
+            "singular_values": [
+              0.09449267220932717,
+              0.028787662922663645,
+              0.016258961482591035
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000013,
+            "singular_values": [
+              0.1055978698687982,
+              0.04638782878116056,
+              0.017665300042185927
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0,
+            "singular_values": [
+              0.1106292013503651,
+              0.06901866417320407,
+              0.0005193203601199406
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.54565856967705e-14,
+      "state_difference": 2.5119614573374718e-14
+    },
+    {
+      "alpha": 0.03,
+      "angle": -0.785,
+      "count": 785,
+      "geometry": {
+        "determinants": [
+          4.413071321879945e-05,
+          8.636388594284568e-05,
+          3.965413299234622e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.09451880626476929,
+              0.028755639616874256,
+              0.01623677177285735
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.10559107059044802,
+              0.04634258022735138,
+              0.017649189717026913
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.000000000000001,
+            "singular_values": [
+              0.11066117355123846,
+              0.06895296278558681,
+              0.0005196850882950804
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.384581669432009e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.4130713218790904e-05,
+          8.636388594282605e-05,
+          3.965413299237552e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999989,
+            "singular_values": [
+              0.09451880626476311,
+              0.02875563961687187,
+              0.016236771772856613
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.1055910705904411,
+              0.04634258022734763,
+              0.017649189717025487
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000009,
+            "singular_values": [
+              0.11066117355123085,
+              0.06895296278558213,
+              0.0005196850882955235
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.574796631947921e-14,
+      "state_difference": 2.5208970936845216e-14
+    },
+    {
+      "alpha": 0.03,
+      "angle": -0.786,
+      "count": 786,
+      "geometry": {
+        "determinants": [
+          4.403342913471552e-05,
+          8.619507071261916e-05,
+          3.965550982243599e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000013,
+            "singular_values": [
+              0.09454506553721988,
+              0.028723583626778973,
+              0.016214554392483177
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000013,
+            "singular_values": [
+              0.10558427563246307,
+              0.04629728160597608,
+              0.017633060346203763
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999992,
+            "singular_values": [
+              0.11069314906283248,
+              0.06888717717842067,
+              0.0005200491682876961
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.384581669432009e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.403342913470707e-05,
+          8.619507071259956e-05,
+          3.965550982246396e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999997,
+            "singular_values": [
+              0.09454506553721377,
+              0.02872358362677658,
+              0.016214554392482473
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.10558427563245623,
+              0.04629728160597233,
+              0.017633060346202337
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000002,
+            "singular_values": [
+              0.11069314906282489,
+              0.068887177178416,
+              0.0005200491682881349
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.580652206563097e-14,
+      "state_difference": 2.5254175196980826e-14
+    },
+    {
+      "alpha": 0.03,
+      "angle": -0.787,
+      "count": 787,
+      "geometry": {
+        "determinants": [
+          4.393615242397431e-05,
+          8.602624832745378e-05,
+          3.9656731137587e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.09457144976120314,
+              0.02869149504577003,
+              0.01619230950917918
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999999,
+            "singular_values": [
+              0.10557748501957599,
+              0.04625193295872531,
+              0.017616911942481994
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000007,
+            "singular_values": [
+              0.11072512767483952,
+              0.06882130750177588,
+              0.0005204126010852276
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "lambda_": 1,
+      "max_statistic_residual_through_all_steps": 5.398459457239824e-15,
+      "one_pulse_geometry": {
+        "determinants": [
+          4.393615242396596e-05,
+          8.602624832743422e-05,
+          3.965673113761744e-06
+        ],
+        "edges": [
+          {
+            "polar_determinant": 0.9999999999999998,
+            "singular_values": [
+              0.09457144976119698,
+              0.02869149504576766,
+              0.016192309509178486
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 0.9999999999999996,
+            "singular_values": [
+              0.10557748501956912,
+              0.04625193295872156,
+              0.017616911942480537
+            ],
+            "valid": true
+          },
+          {
+            "polar_determinant": 1.0000000000000016,
+            "singular_values": [
+              0.11072512767483186,
+              0.06882130750177118,
+              0.0005204126010857038
+            ],
+            "valid": true
+          }
+        ],
+        "valid": true
+      },
+      "operator_difference": 9.586529919691964e-14,
+      "state_difference": 2.5257525984958027e-14
+    }
+  ],
+  "source_blobs": {
+    "active-baseline-null/gate.py": "f1e8e5eab4e776dd81f10660174dc744d2604430",
+    "affine-open-null/gate.py": "1170638c632dc76e48b0f100ec066d4fce4c0581",
+    "asymmetric-heldout-ensemble/gate.py": "21801ef517a4755e6ac0c72899c06d3a16ed1e45",
+    "atlas-descent-composition/gate.py": "01639bb958def3ec2e84579dcb4bc540bb8b1c84",
+    "hamiltonian-null-classification/gate.py": "60be7f3046f146c1bf81edb0172c15ecb8c080d4",
+    "independent_hidden_fixture.py": "9a1580fe431a202caecb817545aae0cf894a51e4",
+    "memory-enriched-null/gate.py": "0251091750dfd46d0214fe3b7ddf0e0a621043d6",
+    "source-component-interference/gate.py": "7efaa4a04579f7f568e417d211d9ec83be83f5cf",
+    "two-body-unitary-source/gate.py": "1922f998cf5d4da3c277bacba7fe43f686269ebe"
+  }
+}
