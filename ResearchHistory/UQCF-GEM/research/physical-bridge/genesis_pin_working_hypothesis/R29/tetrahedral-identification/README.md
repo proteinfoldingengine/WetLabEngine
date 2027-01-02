@@ -39,7 +39,7 @@ The sum over the four labels is the trace of the channel as a linear map on matr
 
 **Separate extension.** With the initial state and unread channel unknown, equality of all 1,024 length-five probabilities forces each label map to be singular on the nine-dimensional operator space. This implies a missing state direction for a single Kraus operator per label. With several operators the implication can fail. For instance $X\mapsto\operatorname{tr}(X)I/12$ is a singular map with full-rank output on every state. See [#820, §4](https://github.com/proteinfoldingengine/WetLabEngine/pull/820) for the rank argument.
 
-**Review boundary.** [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8288712601) reproduced and conditionally supported the main #820 result. It checked the later five-position argument separately. One sign in the review’s expansion is reversed. The correct identity is $9/32-z^2-(3/4-z)^2/2=(3/2)z(1/2-z)$, preserving the stated upper bound $z\le1/2$ and the original proof. The new analyses below have separate checks. The earlier verdict does not cover them.
+**Review boundary.** [Grok’s independent AI review](https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8288712601) reproduced and conditionally supported the main #820 result. It checked the later five-position argument separately. One sign in the review’s expansion is reversed. The correct identity is $9/32-z^2-(3/4-z)^2/2=(3/2)z(1/2-z)$, preserving the stated upper bound $z\le1/2$ and the original proof. For the new analyses below, [Grok independently reproduced and conditionally supported G2–G6](https://github.com/proteinfoldingengine/WetLabEngine/issues/790#issuecomment-8295822033). This AI review did not assess priority. The [reviewed evidence](https://github.com/proteinfoldingengine/WetLabEngine/tree/389be6e48764d94bb15b3fecfb25fdc55d801d5e/ResearchHistory/UQCF-GEM/research/physical-bridge/genesis_pin_working_hypothesis/R29/tetrahedral-identification) is preserved.
 
 ## G2. A stationary calculation and its limits
 
@@ -112,7 +112,7 @@ Exact enumeration of all 64 triples shows that the plane model assigns greater m
 
 ## G5. A shorter sufficient test for real first outputs
 
-**Additional mathematical result, pending independent review.** Keep the fixed channel, the uniform start and the repeated instrument assumptions of G1. Suppose $F_i=\Psi_i(I)$ is real in the original tetrahedral basis for each label. Several complex Kraus operators are allowed. Then just these twelve exact probabilities force the original four operations up to relabeling,
+**Additional mathematical result, independently checked by Grok under the stated assumptions.** Keep the fixed channel, the uniform start and the repeated instrument assumptions of G1. Suppose $F_i=\Psi_i(I)$ is real in the original tetrahedral basis for each label. Several complex Kraus operators are allowed. Then just these twelve exact probabilities force the original four operations up to relabeling,
 
 $$
 p(i)=1/4,\qquad p(ii)=3/32,\qquad p(iii)=9/256 \quad(i=0,1,2,3).
