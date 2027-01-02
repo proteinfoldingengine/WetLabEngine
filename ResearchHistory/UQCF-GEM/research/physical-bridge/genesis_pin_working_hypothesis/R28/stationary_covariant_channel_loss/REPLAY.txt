@@ -1,0 +1,5 @@
+n=1 matrix_units=64 rank=2 output_purity=1/2
+n=2 matrix_units=256 rank=8 output_purity=1/4
+n=3 matrix_units=576 rank=18 output_purity=1/6
+n=4 matrix_units=1024 rank=32 output_purity=1/8
+array_assertions=2068; max_residual=2.286e-15
