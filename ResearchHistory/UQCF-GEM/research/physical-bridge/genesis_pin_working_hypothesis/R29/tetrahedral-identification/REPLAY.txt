@@ -1,0 +1,22 @@
+joint TV at lengths 0..4 0 0 0 3/32 11/96
+pair 1 2 best agreement 3/8
+pair 1 3 best agreement 17/48
+pair 1 4 best agreement 97/288
+pair 2 3 best agreement 3/8
+pair 2 4 best agreement 17/48
+pair 3 4 best agreement 3/8
+triple probabilities: all equal, exactly two equal, all distinct 9/64 131/192 17/96
+triple probabilities: all equal, exactly two equal, all distinct 11/64 113/192 23/96
+slot TV spectrum [('0', 2), ('1/32', 4), ('19/576', 2), ('11/288', 6), ('59/1152', 8), ('41/576', 2)]
+distance to exchangeability 41/1152
+decision error at p=131/192 0.01251958
+decision error at p=113/192 0.01456505
+341 paired word weights be998e823d19c2f8c96a438ee5845ba1324519683fb9c79421ead5e7e58e2066
+Git blob validated, nine matrix units and stationary inputs checked, wrong phase rejected
+independent paired weight digest be998e823d19c2f8c96a438ee5845ba1324519683fb9c79421ead5e7e58e2066
+six pair controls and 24 permutations passed
+binomial check 131 0.01251958
+binomial check 113 0.01456505
+real-output lemma: exact moment, gap and tangent identities, boundary and six positive controls passed
+static plane intersections recover all 256 native weights, symmetric Gram rank 6
+repeat bounds and both endpoints checked for the normal single-operator case
