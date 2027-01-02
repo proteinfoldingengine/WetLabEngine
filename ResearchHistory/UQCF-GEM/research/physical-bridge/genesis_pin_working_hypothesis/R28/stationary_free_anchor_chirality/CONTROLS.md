@@ -1,0 +1,7 @@
+# Controls and scope audit
+- Predecessor #832 independent verdict reproduced and conditionally supported; specifically excludes a free anchor from its cost theorem. New calculation does not alter predecessor's result.
+- Exact cost expansion and HS row norm argument independent of random sampling. Rational squared-quaternion simplex enumeration verifies normalization (not an independent proof of the matrix identities). Numerical matrix multiplications separately check attained defects, all 24 simultaneous permutations, coordinate gauges and nonidentity W0, all d=1..5 and k=0..d, 1000 seeded dense independent A,B trials, three generic midpoint values, and inverse on correlated reference inputs.
+- Reject a proposed exact comparison for f>0 and a budget with total below f by the analytic bound. For non-Clifford target (I,I,I), Omega is not a Hermitian involution: no theorem invoked.
+- Identity and shared multiplicity unitary preserve original tuple and density; permanent assignment of identical labeled matrices matches all moments by operator equality, not numerical tomography. No occurrence is established.
+- At r=0 spectral splitting is not selected by rho; r=1 c=0 removes marker information. No extension to those endpoints.
+- Tests use one environment twice, not independent review. Exploratory algebra before scope; no inherited CI, artifacts job or merge performed, no numbered scientific closure. Random checks are finite. Budget verification samples constructed feasible points and rejecting reduced sums; general sufficiency is analytic.
