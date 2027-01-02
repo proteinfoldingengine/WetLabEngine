@@ -1,0 +1,5 @@
+python verify.py (two local executions, same environment, seed fixed)
+configurations=27; random_cost_trials=540; assertions=3267; maximum_equality_residual=1.776e-15
+configurations=27; random_cost_trials=540; assertions=3267; maximum_equality_residual=1.776e-15
+Local verify.py SHA256: 0e4a61658591407c035cc31e75155d1f3e0733f44bf235e364a7f855e838c5b6
+Earlier failed runs: assertion error 0.19200000000000006 on complex rho-weighted pair equality; corrected as documented in CONTROLS.md.
