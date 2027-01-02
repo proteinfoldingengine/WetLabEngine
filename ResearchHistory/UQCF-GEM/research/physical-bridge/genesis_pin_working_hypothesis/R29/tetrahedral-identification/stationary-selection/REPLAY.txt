@@ -1,0 +1,24 @@
+model 0 q 131/192 p(000) 9/256 Gram [(0, 10), (1/192, 2), (7/384, 3), (13/192, 1)]
+model 1 q 113/192 p(000) 11/256 Gram [(0, 12), (23/1152, 3), (13/192, 1)]
+model 2 q 229/384 p(000) 65/1536 Gram [(0, 10), (1/3072, 2), (179/9216, 3), (13/192, 1)]
+341 triples of weights SHA256 65fe77ca2681c6a67b1779b6d6107be0f51da5dee59c16b65c59f3a483dddc91
+9 matrix units, 6 pair marginals, reversals, all 24 relabelings and 256 static weights per model passed
+analytic family q = 113/192 + u/512, u_max = -176/3 + 32*sqrt(37)/3
+q_max sqrt(37)/48 + 91/192 gap 0.0816091139521
+symbolic channel, effects, triple law, PSD endpoints, invalid parameters and wrong calibration checked
+(-1, -1, -1) leading Schur minors -13/600 + 2*sqrt(3)/25 -7/120 + sqrt(3)/25 -143/9600 + 11*sqrt(3)/1200
+(-1, 1, 1) leading Schur minors 2*sqrt(3)/25 + 19/60 sqrt(3)/25 + 23/240 -1181/115200 + 29*sqrt(3)/2400
+(1, -1, 1) leading Schur minors 2*sqrt(3)/25 + 19/60 sqrt(3)/25 + 23/240 -1181/115200 + 29*sqrt(3)/2400
+(1, 1, -1) leading Schur minors -13/600 + 2*sqrt(3)/25 -7/120 + sqrt(3)/25 -143/9600 + 11*sqrt(3)/1200
+Coefficient sum and positive Schur limits verified for all four labels
+All pair coefficients and both spectral factors verified exactly
+q deficit from 131/192 -epsilon**2*(76*sqrt(3)*epsilon**8 + 198*epsilon**8 + 520*sqrt(3)*epsilon**6 + 3331*epsilon**6 + 466*epsilon**4 + 1168*sqrt(3)*epsilon**4 - 5012*epsilon**2 + 864*sqrt(3)*epsilon**2 - 85608)/(43200*(epsilon**2 + 2)**3)
+e=1/100 full rank unaligned, q = 540019*sqrt(3)/21601080000000000 + 1310148949546721896295011/1920288014400240000000000 0.682266899446887
+pinned source and independent three-law digest 65fe77ca2681c6a67b1779b6d6107be0f51da5dee59c16b65c59f3a483dddc91
+all 9 operator units and 340 nonempty positive conditional states per rival checked
+unaligned e=0.04500 min_B=0.0000735475 q=0.681791536324 all pairs through lag 8 passed
+unaligned e=0.01000 min_B=0.0000039161 q=0.682266899447 all pairs through lag 8 passed
+unaligned e=0.00100 min_B=0.0000000393 q=0.682291418959 all pairs through lag 8 passed
+unaligned e=-0.01000 min_B=0.0000039161 q=0.682266899447 all pairs through lag 8 passed
+aligned ideal laws 512 threshold 329 plane 0.02487103 worst rival 0.02876460
+aligned ideal laws 768 threshold 494 plane 0.00953916 worst rival 0.00857435
