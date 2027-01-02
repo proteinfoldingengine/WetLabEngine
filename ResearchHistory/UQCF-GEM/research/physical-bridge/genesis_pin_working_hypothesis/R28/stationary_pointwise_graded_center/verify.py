@@ -5,6 +5,7 @@ def ck(x):
     global checks
     assert x
     checks+=1
+
 def comm(gs,N):
     # Column-vectorization, exact complex rational arithmetic.
     M=s.Matrix.vstack(*[s.kronecker_product(s.eye(N),g)-s.kronecker_product(g.T,s.eye(N)) for g in gs])
