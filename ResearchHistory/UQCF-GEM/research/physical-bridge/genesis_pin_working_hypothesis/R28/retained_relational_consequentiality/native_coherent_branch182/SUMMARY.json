@@ -1,0 +1,248 @@
+{
+  "aggregate_remainder_passes": 0,
+  "counts": [
+    12,
+    240,
+    144,
+    96
+  ],
+  "full_result_sha256": "36752a4640c722bc12a92ff848612d6d718a933a6832935c36efe6d4466a5ccb",
+  "largest_overweight_min_eig": -1.7266038242159595e-08,
+  "max_case": {
+    "geometry": {
+      "determinants": [
+        0.00029697038958749944,
+        2.164363137643149e-07,
+        4.447507575666506e-08
+      ],
+      "minimum_singular_values": [
+        0.05544873805379336,
+        0.0004485433107933829,
+        0.0001047575479251639
+      ],
+      "moment_error": 4.163336342344337e-17,
+      "valid": true
+    },
+    "phi": -0.39269908169872414,
+    "setting": {
+      "aggregate_remainder_geometry": {
+        "determinants": [
+          4.068555660701431e-05,
+          3.48286866229614e-05,
+          -2.128799868459127e-09
+        ],
+        "minimum_singular_values": [
+          0.021739654819833122,
+          0.011143587221233249,
+          9.704680472501533e-07
+        ],
+        "moment_error": 4.85722573273506e-17,
+        "valid": false
+      },
+      "alternative_outcome_geometries": [
+        {
+          "determinants": [
+            0.0002969703895874999,
+            2.164363137643199e-07,
+            4.4475075756655736e-08
+          ],
+          "minimum_singular_values": [
+            0.055448738053793425,
+            0.00044854331079339236,
+            0.00010475754792513339
+          ],
+          "moment_error": 2.0816681711721685e-17,
+          "valid": true
+        },
+        {
+          "determinants": [
+            0.0002962710109307125,
+            -3.463911031899723e-07,
+            5.256913640611198e-08
+          ],
+          "minimum_singular_values": [
+            0.055433994476990725,
+            0.0007793896906914063,
+            8.733054824078619e-05
+          ],
+          "moment_error": 4.163336342344337e-17,
+          "valid": false
+        },
+        {
+          "determinants": [
+            0.0001442882506441836,
+            0.00019930685755331745,
+            3.842770848218141e-08
+          ],
+          "minimum_singular_values": [
+            0.04089947009012338,
+            0.025305377173544065,
+            4.2774534804299666e-06
+          ],
+          "moment_error": 2.0816681711721685e-17,
+          "valid": false
+        },
+        {
+          "determinants": [
+            0.00019981597876367774,
+            7.820472277195821e-05,
+            -1.3771173398275705e-07
+          ],
+          "minimum_singular_values": [
+            0.04629288666373512,
+            0.015524336984186012,
+            1.6591711580142606e-05
+          ],
+          "moment_error": 1.3877787807814457e-17,
+          "valid": false
+        }
+      ],
+      "alternative_outcome_probabilities": [
+        0.3369949472031097,
+        0.3581623452131038,
+        0.21184360613717806,
+        0.09299910144660789
+      ],
+      "choi_error": 2.0218460719353392e-16,
+      "coherent_first_row": [
+        [
+          0.6422307612193552,
+          0.0
+        ],
+        [
+          0.0,
+          0.5373207363519916
+        ],
+        [
+          0.0,
+          -0.47967713940865137
+        ],
+        [
+          -0.2621753565049439,
+          0.0
+        ]
+      ],
+      "depth": 8,
+      "lambda_": 0.5,
+      "native_word_geometries": [
+        {
+          "determinants": [
+            0.00017125897242977804,
+            0.00016952620172979655,
+            3.586698350002575e-07
+          ],
+          "minimum_singular_values": [
+            0.04263693484101427,
+            0.02438315450506976,
+            4.0363515870989616e-05
+          ],
+          "moment_error": 4.163336342344337e-17,
+          "valid": false
+        },
+        {
+          "determinants": [
+            0.00013522747737733826,
+            0.00014789147094379658,
+            -2.501725165015378e-07
+          ],
+          "minimum_singular_values": [
+            0.03832391962461223,
+            0.021097227349732146,
+            2.6947475509633403e-05
+          ],
+          "moment_error": 4.85722573273506e-17,
+          "valid": false
+        },
+        {
+          "determinants": [
+            0.00013522747737733826,
+            0.00014789147094379658,
+            -2.5017251650153513e-07
+          ],
+          "minimum_singular_values": [
+            0.03832391962461223,
+            0.02109722734973214,
+            2.694747550963474e-05
+          ],
+          "moment_error": 4.163336342344337e-17,
+          "valid": false
+        },
+        {
+          "determinants": [
+            0.00017125897242977804,
+            0.00016952620172979625,
+            3.586698350002779e-07
+          ],
+          "minimum_singular_values": [
+            0.04263693484101427,
+            0.024383154505069764,
+            4.036351587098962e-05
+          ],
+          "moment_error": 9.71445146547012e-17,
+          "valid": false
+        }
+      ],
+      "overweight_min_eigenvalue": -1.965655999728421e-06,
+      "pmax": 0.33699494720310985,
+      "positive_remainder_eigenvalues": [
+        -1.0409603419825402e-17,
+        0.06642719549018176,
+        0.18008974723712912,
+        0.4164881100695793
+      ],
+      "state_error": 3.9974325215775654e-17,
+      "supported": true,
+      "trace_preservation_error": 3.2163540107863794e-16,
+      "u": 0.8,
+      "unobserved_geometry": {
+        "determinants": [
+          1.7804921779490324e-05,
+          1.657765338774241e-05,
+          7.788503224266344e-09
+        ],
+        "minimum_singular_values": [
+          0.01460006147086399,
+          0.008136457043029283,
+          9.912110598210993e-06
+        ],
+        "moment_error": 5.551115123125783e-17,
+        "valid": false
+      },
+      "weights": [
+        0.5433526939856241,
+        0.29180732903219553,
+        0.10724441197047682,
+        0.05759556501170351
+      ]
+    },
+    "theta": -1.1780972450961724
+  },
+  "max_choi_error": 8.423160502732416e-16,
+  "max_state_error": 2.7857194851654633e-16,
+  "max_trace_error": 2.5122498305655432e-15,
+  "min_unsupported_weight": 0.06423207600254353,
+  "pmax": 0.33699494720310985,
+  "pmin": 0.002477169583599923,
+  "prior_passing_sha256": "be70efc8428c66345b7b28218e87d57c94bcae5fe07e7081f7d6500ae8b226c0",
+  "prior_seed_sha256": "a47f9248012e4936e7aeae0c09ef55ca5897720d138a23bd6260b8d588968ab7",
+  "row_files": [
+    "ROWS_1.json",
+    "ROWS_2.json",
+    "ROWS_3.json",
+    "ROWS_4.json",
+    "ROWS_5.json",
+    "ROWS_6.json"
+  ],
+  "secondary_positive_outcomes": 6,
+  "source_blobs": {
+    "active-baseline-null/gate.py": "f1e8e5eab4e776dd81f10660174dc744d2604430",
+    "affine-open-null/gate.py": "1170638c632dc76e48b0f100ec066d4fce4c0581",
+    "asymmetric-heldout-ensemble/gate.py": "21801ef517a4755e6ac0c72899c06d3a16ed1e45",
+    "atlas-descent-composition/gate.py": "01639bb958def3ec2e84579dcb4bc540bb8b1c84",
+    "hamiltonian-null-classification/gate.py": "60be7f3046f146c1bf81edb0172c15ecb8c080d4",
+    "independent_hidden_fixture.py": "9a1580fe431a202caecb817545aae0cf894a51e4",
+    "memory-enriched-null/gate.py": "0251091750dfd46d0214fe3b7ddf0e0a621043d6",
+    "source-component-interference/gate.py": "7efaa4a04579f7f568e417d211d9ec83be83f5cf",
+    "two-body-unitary-source/gate.py": "1922f998cf5d4da3c277bacba7fe43f686269ebe"
+  }
+}
