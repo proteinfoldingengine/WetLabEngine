@@ -1,0 +1,24 @@
+record spectrum 2/3, 1/9 (x3), rank 4. Calibration polynomial 8(u-1)(2u+1)
+z 1 T 3/32 det G 0 q 131/192 all reductions, pairs, reconstructions checked
+z -1/2 + sqrt(3)*I/2 T 3/32 det G 1/128 q 113/192 all reductions, pairs, reconstructions checked
+z -1/2 - sqrt(3)*I/2 T 3/32 det G 1/128 q 113/192 all reductions, pairs, reconstructions checked
+three pairwise squared overlaps 1/3
+all nine matrix units checked, including both signs of the commutator
+length 1 words 4 varying 0
+length 2 words 16 varying 0
+length 3 words 64 varying 0
+length 4 words 256 varying 120
+pooled ABAB (24*t**2 + 197)/4608 ABBA -(8*t**2 - 67)/1536
+cycle test, plane 0 lower endpoint -t**2/96
+exact checks passed
+all cyclic response and sign identities and conjugation by K passed
+elimination, all eight sign choices, residual eigenvalues 0,3,3 and native recovery passed
+real ranks: single-branch, three-branch and (1,1,2,2) exclusions checked
+real full-support control ranks 1,1,2,3. Exact q 343/576
+archive SHA-256 matched. Direct 6-position propagation, 4096 words per model
+native q 0.6822916667 reflected matrix positive,negative 6 0
+omega q 0.5885416667 reflected matrix positive,negative 6 3
+conjugate q 0.5885416667 reflected matrix positive,negative 6 3
+real mixture q 0.5885416667 reflected matrix positive,negative 4 0
+nonnormal numerical control q 0.5995481347 reflected matrix positive,negative 6 3
+five direct checks of channel, lag 1 to 12 pairs, reversal and reflected form passed
