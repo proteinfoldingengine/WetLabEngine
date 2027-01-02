@@ -1,0 +1,16 @@
+Complex kernel minors, exceptional lines, trace constraints and residual null vector passed
+whitening, coefficient, imaginary skew, determinant and vertical identities passed
+complex coefficient, residual phase and cone angle identities passed
+All nine matrix units: channel, spectral pairing and two-step uniform bound 1/576 passed
+L T 3/32 q 131/192
+F T 3/32 q 113/192
+R T 3/32 q 229/384
+Reversed repeated-label normalized spectrum through twelve positions passed
+Local control: native branch and complex branch pass partial tests, full calibration fails as expected
+Archive hash and 24 label permutations with complex basis changes: all channel, pair, T and q controls passed
+L 21844 nonempty words through length seven passed
+F 21844 nonempty words through length seven passed
+R 21844 nonempty words through length seven passed
+1024 two-step pure input controls passed
+512 generic complex null vectors violate the channel bound. Four native nulls pass
+528 triangular configurations and strict cosine gap passed
