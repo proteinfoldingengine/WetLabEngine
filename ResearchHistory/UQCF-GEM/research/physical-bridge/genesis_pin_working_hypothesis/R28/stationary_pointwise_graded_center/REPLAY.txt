@@ -1,0 +1,26 @@
+single n=1 k=0 odd support 0 / 2 q 0 D 1
+single n=1 k=1 odd support 2 / 2 q 1 D 0
+phase conflict n=1 odd support 0 / 2 q 0 D 1
+partial phase conflict n=1 k=0 odd support 0 / 2 q 0 D 1
+partial phase conflict n=1 k=1 odd support 2 / 2 q 1 D 0
+single n=2 k=0 odd support 0 / 4 q 0 D 1
+single n=2 k=1 odd support 2 / 4 q 1/2 D 1/2
+single n=2 k=2 odd support 4 / 4 q 1 D 0
+phase conflict n=2 odd support 0 / 4 q 0 D 1
+partial phase conflict n=2 k=0 odd support 0 / 4 q 0 D 1
+partial phase conflict n=2 k=1 odd support 2 / 4 q 1/2 D 1/2
+partial phase conflict n=2 k=2 odd support 4 / 4 q 1 D 0
+single n=3 k=0 odd support 0 / 6 q 0 D 1
+single n=3 k=1 odd support 2 / 6 q 1/3 D 2/3
+single n=3 k=2 odd support 4 / 6 q 2/3 D 1/3
+single n=3 k=3 odd support 6 / 6 q 1 D 0
+phase conflict n=3 odd support 0 / 6 q 0 D 1
+partial phase conflict n=3 k=0 odd support 0 / 6 q 0 D 1
+partial phase conflict n=3 k=1 odd support 2 / 6 q 1/3 D 2/3
+partial phase conflict n=3 k=2 odd support 4 / 6 q 2/3 D 1/3
+partial phase conflict n=3 k=3 odd support 6 / 6 q 1 D 0
+singular symmetric pencil odd support 0 / 6 q 0 D 1
+singular skew pencil odd support 6 / 6 q 1 D 0
+skew pencil phase conflict odd support 0 / 6 q 0 D 1
+one skew link phase rotated odd support 6 / 6 q 1 D 0
+exact assertions 350
