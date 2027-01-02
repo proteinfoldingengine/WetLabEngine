@@ -1,0 +1,6 @@
+# Controls
+1. Identity: B=I yields A=I, W=I, g=1 and R=P, including scalar, repeated, antipodal and non-antipodal anchors. Fixed native algebra anchor cannot compel exchange.
+2. Permutations: exhaustive permutations for each tested phase list (m=1..6), actual B implementing minimum; compare against arbitrary complex Fourier-based B and direct full matrix trace. Exact signed-count formula checked for k=0..m and one-negative controls.
+3. Check all complex matrices are unitary, rho preserved exactly up to roundoff, C fixed, C projection, inverse recovers P; confirm relabeling via simultaneous complex Fourier block change. Antipodal iff minimum cost -m, verify R=Q at attaining B.
+4. Rejecting analytical controls: V scalar forces W=I; V with one negative and three positive forbids full exchange; balanced signs permit both identity and full exchange. Drop C fixed and all stationary W allowed, so the bound can fail. A permanent assignment of P,Q,C,R gives literally identical static words; no native same-instance link follows. r=0 and r=1 outside stated spectral domain; #825 independent endpoint clarification retained.
+5. No additional physical state, locality, optimization law or transformation execution claimed. Same-environment deterministic replays; finite numerical checks not independent proof. 
