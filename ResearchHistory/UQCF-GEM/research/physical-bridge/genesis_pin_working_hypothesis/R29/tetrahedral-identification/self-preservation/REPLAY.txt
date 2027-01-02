@@ -1,0 +1,8 @@
+24 orders and both signs: same reconstruction, one direct fixed point; wrong scale and partial flip rejected
+intersection constraints: nullity counts by subset size [{24: 1}, {19: 6}, {14: 15}, {9: 20}, {4: 15}, {1: 6}, {1: 1}]
+common reversing channel: all 9 units; strength -t/2, squared-commutator factor 1/16, full reversal error 1/6
+noncommutative expansion and cyclic products checked; positive solution mu=512, r=1/64, lambda=32
+non-real frame, attenuated control, original complement and sharp half-strength example passed
+archive hash verified, conjugated reconstructions 576
+nullity tests 768 channel-direction tests 432 unrelated positive controls 144
+attaining Kraus matrices tested for 12 complex bases, both directions and all four inputs
